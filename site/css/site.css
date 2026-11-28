@@ -708,6 +708,10 @@ table.best .sb-row td { padding: 0 12px 12px; background: var(--leaf); }
 /* ---------------- Settings menu and translations ---------------- */
 .settings-menu { width: min(340px, calc(100vw - 32px)); --lang-picker-on: var(--wood-2); --lang-picker-on-ink: #fff; --lang-picker-line: var(--line); --lang-picker-muted: var(--ink-2); }
 .settings-menu h2 { margin: 0; font: 700 18px var(--ui); }
+/* The loading cover (site/js/pixel-loader.js) in the site's green. */
+.pixel-loader { --loader-bg: var(--wood, #1f3a2e); }
+/* Arabic letters join only in a proper font, and CJK reads better in the system fonts: not the bubble's monospace. */
+:root:lang(ar) .pixel-loader, :root:lang(zh) .pixel-loader, :root:lang(ja) .pixel-loader, :root:lang(ko) .pixel-loader { --loader-font: var(--ui); }
 .settings-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .data-menu button.settings-close { display: inline-grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; background: none; font: 400 28px/1 var(--ui); color: var(--ink-2); text-align: center; }
 .data-menu button.settings-close:hover { color: var(--ink); background: rgba(127, 127, 127, 0.15); }

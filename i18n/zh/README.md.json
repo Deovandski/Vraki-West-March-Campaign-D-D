@@ -95,6 +95,10 @@
   "en": "The world, its lore, characters and the Vraki font are human-made by Deovandski Skibinski Junior, and all the art is by the series' illustrators, Mitsukiven and Feiourm; there are no AI-generated images. Much of the West March writing (the World Lore summary, most rules, new stat blocks and the handouts) and the website were made with an AI assistant from that material. The [AI Disclosure](AI-DISCLOSURE.md) lists exactly what came from where, file by file.",
   "t": "世界、设定、角色和Vraki字体都是Deovandski Skibinski Junior亲手创作的，所有美术都出自系列插画师Mitsukiven和Feiourm；没有AI生成的图片。西境的大部分文字（世界设定摘要、大多数规则、新的数据卡和道具）以及网站，是根据这些素材借助AI助手完成的。[AI使用说明](AI-DISCLOSURE.md)逐个文件准确列出了每样东西的来源。"
  },
+ "3ee738bf1124": {
+  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) or a spinning picture under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs, spins and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
+  "t": "页面加载时覆盖全屏的遮罩：一个像素画角色（由 32 × 32 的图形画成，没有图片文件）或一张旋转的图片，出现在对话气泡下面。页面画好、字体就绪后就会消失（最多8秒），按返回键时立刻消失，没有 JavaScript 时不会出现；不开启减少动态效果时才会跳动、旋转和闪烁。通过数据属性设置，不依赖任何库。移植自 Deovandski/Deovandski 的 PixelLoader。"
+ },
  "3f23f466c801": {
   "en": "What is a West Marches campaign?",
   "t": "什么是西境式战役？"
@@ -118,6 +122,10 @@
  "5595e0b4daa9": {
   "en": "Go for it! If you host a game, let us know! Love to see pics!",
   "t": "去吧！如果你开了团，告诉我们！超爱看照片！"
+ },
+ "5bfb2b310adf": {
+  "en": "PixelLoader",
+  "t": "PixelLoader"
  },
  "5c155fa3d212": {
   "en": "SPOILER WARNING!",
@@ -199,6 +207,10 @@
   "en": "An old-school computer terminal (green on black, amber headings, scan lines, a blinking cursor) that types its lines out in about 2 seconds; click or any key shows it all, and reduced motion shows it at once. Always left to right. Set up from data attributes; no libraries. Ported from Deovandski-repo-template's TerminalScreen.",
   "t": "一个老式电脑终端（黑底绿字、琥珀色标题、扫描线、闪烁的光标），大约2秒打完所有行；点击或按任意键会立刻显示全部，减少动态效果时直接全部显示。始终从左到右。通过数据属性设置，不依赖任何库。移植自 Deovandski-repo-template 的 TerminalScreen。"
  },
+ "9d4016f0678c": {
+  "en": "Every visit to the site (the Forway emblem spins under \"Please wait a sec\")",
+  "t": "每次打开网站（福威的徽记在“请稍等一下”下面旋转）"
+ },
  "a0ae90bcaaa5": {
   "en": "[pwa.js](site/js/pwa.js), [sw.js](sw.js), [manifest](site/manifest.webmanifest)",
   "t": "[pwa.js](site/js/pwa.js)、[sw.js](sw.js)、[manifest](site/manifest.webmanifest)"
@@ -274,6 +286,10 @@
  "e254d556a300": {
   "en": "Every picture opens bigger when pressed (handouts, the reference card, pictures in pages), with its caption and its date when there is one; ‹ › between pictures. Keeps working as pages are drawn. Ported from Deovandski/Deovandski by way of HusbandOutWorld.",
   "t": "点击任何图片都会放大显示（道具、速查卡、页面中的图片），附带说明文字，有日期时也会显示日期；用 ‹ › 在图片间切换。页面重新绘制后依然有效。从 Deovandski/Deovandski 经由 HusbandOutWorld 移植而来。"
+ },
+ "e2b752da21a2": {
+  "en": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)",
+  "t": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)"
  },
  "e31a355d960b": {
   "en": "Spot something wrong, or want to make a change?",

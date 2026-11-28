@@ -95,6 +95,10 @@
   "en": "The world, its lore, characters and the Vraki font are human-made by Deovandski Skibinski Junior, and all the art is by the series' illustrators, Mitsukiven and Feiourm; there are no AI-generated images. Much of the West March writing (the World Lore summary, most rules, new stat blocks and the handouts) and the website were made with an AI assistant from that material. The [AI Disclosure](AI-DISCLOSURE.md) lists exactly what came from where, file by file.",
   "t": "العالم وحكايته وشخصياته وخط Vraki من صنع إنسان، هو Deovandski Skibinski Junior، وكل الفن من رسّامَي السلسلة، Mitsukiven وFeiourm؛ ولا توجد صور مولّدة بالذكاء الاصطناعي. وكثير من كتابة ويست مارش (ملخص حكاية العالم، ومعظم القواعد، وبطاقات الإحصاءات الجديدة، والمطبوعات) والموقع صُنعت بمساعد ذكاء اصطناعي من تلك المادة. و[بيان استخدام الذكاء الاصطناعي](AI-DISCLOSURE.md) يسرد بدقة من أين جاء كل شيء، ملفًا بملف."
  },
+ "3ee738bf1124": {
+  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) or a spinning picture under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs, spins and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
+  "t": "غطاء يملأ الشاشة أثناء تحميل الصفحة: شخصية بفن البكسل (مرسومة من أشكال على شبكة 32 × 32، بلا ملف صورة) أو صورة تدور، تحت فقاعة كلام. يختفي حين تُرسم الصفحة وتجهز خطوطها (8 ثوانٍ على الأكثر)، وفورًا عند الرجوع، ولا يظهر أبدًا دون JavaScript؛ ولا يقفز ولا يدور ولا يومض إلا حين لا يُطلب تقليل الحركة. يُضبط من سمات البيانات؛ بلا مكتبات. منقول من PixelLoader في Deovandski/Deovandski."
+ },
  "3f23f466c801": {
   "en": "What is a West Marches campaign?",
   "t": "ما حملة ويست مارشز؟"
@@ -118,6 +122,10 @@
  "5595e0b4daa9": {
   "en": "Go for it! If you host a game, let us know! Love to see pics!",
   "t": "انطلق! وإن أدرت لعبة، أخبرنا! نحب رؤية الصور!"
+ },
+ "5bfb2b310adf": {
+  "en": "PixelLoader",
+  "t": "PixelLoader"
  },
  "5c155fa3d212": {
   "en": "SPOILER WARNING!",
@@ -199,6 +207,10 @@
   "en": "An old-school computer terminal (green on black, amber headings, scan lines, a blinking cursor) that types its lines out in about 2 seconds; click or any key shows it all, and reduced motion shows it at once. Always left to right. Set up from data attributes; no libraries. Ported from Deovandski-repo-template's TerminalScreen.",
   "t": "طرفية حاسوب على الطراز القديم (أخضر على أسود، وعناوين كهرمانية، وخطوط مسح، ومؤشر يومض) تطبع سطورها في نحو ثانيتين؛ والنقر أو أي مفتاح يُظهرها كلها، وتقليل الحركة يُظهرها دفعة واحدة. دائمًا من اليسار إلى اليمين. يُضبط من سمات البيانات؛ بلا مكتبات. منقول من TerminalScreen في Deovandski-repo-template."
  },
+ "9d4016f0678c": {
+  "en": "Every visit to the site (the Forway emblem spins under \"Please wait a sec\")",
+  "t": "كل زيارة للموقع (شعار فورواي يدور تحت «انتظر لحظة من فضلك»)"
+ },
  "a0ae90bcaaa5": {
   "en": "[pwa.js](site/js/pwa.js), [sw.js](sw.js), [manifest](site/manifest.webmanifest)",
   "t": "[pwa.js](site/js/pwa.js)، [sw.js](sw.js)، [manifest](site/manifest.webmanifest)"
@@ -274,6 +286,10 @@
  "e254d556a300": {
   "en": "Every picture opens bigger when pressed (handouts, the reference card, pictures in pages), with its caption and its date when there is one; ‹ › between pictures. Keeps working as pages are drawn. Ported from Deovandski/Deovandski by way of HusbandOutWorld.",
   "t": "كل صورة تُفتح أكبر عند الضغط عليها (المطبوعات، وبطاقة المرجع، والصور داخل الصفحات)، مع تعليقها وتاريخها إن وُجد؛ و‹ › للتنقل بين الصور. يظل يعمل مع رسم الصفحات من جديد. منقول من Deovandski/Deovandski عبر HusbandOutWorld."
+ },
+ "e2b752da21a2": {
+  "en": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)",
+  "t": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)"
  },
  "e31a355d960b": {
   "en": "Spot something wrong, or want to make a change?",

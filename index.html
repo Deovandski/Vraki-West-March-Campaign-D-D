@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="site/css/lang-picker.css">
 <link rel="stylesheet" href="site/css/units.css">
 <link rel="stylesheet" href="site/css/install-app.css">
+<link rel="stylesheet" href="site/css/pixel-loader.css">
 <!-- Early, without defer: it keeps the browser's install offer even if that comes before the rest loads. -->
 <script src="site/js/install-app.js"></script>
 <link rel="stylesheet" href="site/css/photo-viewer.css">
@@ -31,6 +32,14 @@
 <script src="site/js/lang-boot.js"></script>
 </head>
 <body>
+<!-- Covers the page until its first page is drawn (issue #36; site/js/pixel-loader.js, after Deovandski/Deovandski#337):
+     the Forway emblem (art by Mitsukiven & Feiourm) spins under "Please wait a sec"; app.js fires app:ready after the first draw. -->
+<div class="pixel-loader" data-pixel-loader data-label="Loading…" data-wait-for="app:ready" data-strings="VW_I18N">
+  <p class="pixel-loader__bubble" data-i18n>Please wait a sec</p>
+  <img class="pixel-loader__image" src="Handouts/source/assets/forway-emblem.png" alt="" width="360" height="360">
+</div>
+<script src="site/js/pixel-loader.js"></script>
+<noscript><style>[data-pixel-loader]{display:none!important}</style></noscript>
 <a class="skip" href="#main" data-i18n>Skip to content</a>
 <header class="topbar">
   <button class="icon-btn menu-btn" data-action="toggle-nav" aria-label="Open the menu" aria-expanded="false" data-i18n-attr="aria-label">

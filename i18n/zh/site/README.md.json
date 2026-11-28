@@ -287,6 +287,10 @@
   "en": "**DM mode:** everything players see, plus the DM pages and:",
   "t": "**DM模式：** 玩家能看到的一切，加上DM页面以及："
  },
+ "d7f731c7f615": {
+  "en": "`site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: the Forway emblem (art by Mitsukiven & Feiourm) spins under \"Please wait a sec\" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)",
+  "t": "`site/js/pixel-loader.js` 和 `site/css/pixel-loader.css` — 加载遮罩：在第一个页面画好之前，福威的徽记（画作：Mitsukiven & Feiourm）在“请稍等一下”下面旋转（一个可复用组件；`app.js` 会发出 `app:ready`）"
+ },
  "d89a0a9bfcbe": {
   "en": "`site/manifest.webmanifest` and `site/icons/` — the app's name, colours, icons (made from the Forway emblem) and shortcuts",
   "t": "`site/manifest.webmanifest`和`site/icons/`——应用的名称、颜色、图标（用福威徽章制作）和快捷方式"

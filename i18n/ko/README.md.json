@@ -95,6 +95,10 @@
   "en": "The world, its lore, characters and the Vraki font are human-made by Deovandski Skibinski Junior, and all the art is by the series' illustrators, Mitsukiven and Feiourm; there are no AI-generated images. Much of the West March writing (the World Lore summary, most rules, new stat blocks and the handouts) and the website were made with an AI assistant from that material. The [AI Disclosure](AI-DISCLOSURE.md) lists exactly what came from where, file by file.",
   "t": "세계, 설정, 캐릭터, Vraki 글꼴은 Deovandski Skibinski Junior가 사람 손으로 만들었고, 그림은 모두 시리즈의 일러스트레이터 Mitsukiven과 Feiourm의 작품이다. AI로 만든 이미지는 없다. 웨스트 마치의 글 대부분(세계 설정 요약, 대부분의 규칙, 새 능력치, 배포물)과 웹사이트는 그 자료를 바탕으로 AI 어시스턴트와 함께 만들었다. [AI 사용 안내](AI-DISCLOSURE.md)에 무엇이 어디서 왔는지 파일별로 정확히 적어 두었다."
  },
+ "3ee738bf1124": {
+  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) or a spinning picture under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs, spins and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
+  "t": "페이지를 불러오는 동안 화면 전체를 덮는 가림막. 픽셀 아트 캐릭터(32 × 32 도형으로 그려서 이미지 파일이 없다)나 빙글빙글 도는 그림이 말풍선 아래에 나온다. 페이지가 그려지고 글꼴이 준비되면 사라지고(길어야 8초), 뒤로 가기에서는 바로 사라지며, JavaScript가 없으면 나타나지 않는다. 동작 줄이기 설정이 아닐 때만 뛰고, 돌고, 깜박인다. 데이터 속성으로 설정하고 라이브러리는 쓰지 않는다. Deovandski/Deovandski의 PixelLoader에서 옮겨 왔다."
+ },
  "3f23f466c801": {
   "en": "What is a West Marches campaign?",
   "t": "웨스트 마치 캠페인이란?"
@@ -118,6 +122,10 @@
  "5595e0b4daa9": {
   "en": "Go for it! If you host a game, let us know! Love to see pics!",
   "t": "해 보라! 게임을 열면 알려 달라! 사진은 대환영!"
+ },
+ "5bfb2b310adf": {
+  "en": "PixelLoader",
+  "t": "PixelLoader"
  },
  "5c155fa3d212": {
   "en": "SPOILER WARNING!",
@@ -199,6 +207,10 @@
   "en": "An old-school computer terminal (green on black, amber headings, scan lines, a blinking cursor) that types its lines out in about 2 seconds; click or any key shows it all, and reduced motion shows it at once. Always left to right. Set up from data attributes; no libraries. Ported from Deovandski-repo-template's TerminalScreen.",
   "t": "옛날식 컴퓨터 단말기(검은 바탕에 초록 글자, 호박색 제목, 주사선, 깜박이는 커서)가 약 2초 만에 줄들을 타이핑한다. 클릭하거나 아무 키나 누르면 전부 보이고, 동작 줄이기 설정에서는 바로 전부 보인다. 항상 왼쪽에서 오른쪽. 데이터 속성으로 설정하고 라이브러리는 쓰지 않는다. Deovandski-repo-template의 TerminalScreen에서 옮겨 왔다."
  },
+ "9d4016f0678c": {
+  "en": "Every visit to the site (the Forway emblem spins under \"Please wait a sec\")",
+  "t": "사이트를 열 때마다(포웨이 문장이 '잠깐만 기다려 줘' 아래에서 돈다)"
+ },
  "a0ae90bcaaa5": {
   "en": "[pwa.js](site/js/pwa.js), [sw.js](sw.js), [manifest](site/manifest.webmanifest)",
   "t": "[pwa.js](site/js/pwa.js), [sw.js](sw.js), [manifest](site/manifest.webmanifest)"
@@ -274,6 +286,10 @@
  "e254d556a300": {
   "en": "Every picture opens bigger when pressed (handouts, the reference card, pictures in pages), with its caption and its date when there is one; ‹ › between pictures. Keeps working as pages are drawn. Ported from Deovandski/Deovandski by way of HusbandOutWorld.",
   "t": "어떤 그림이든 누르면 크게 열린다(배포물, 참고 카드, 페이지 속 그림). 설명과, 알 수 있으면 날짜도 보여 주며 ‹ ›로 그림을 넘긴다. 페이지가 다시 그려져도 계속 작동한다. Deovandski/Deovandski에서 HusbandOutWorld를 거쳐 옮겨 왔다."
+ },
+ "e2b752da21a2": {
+  "en": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)",
+  "t": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)"
  },
  "e31a355d960b": {
   "en": "Spot something wrong, or want to make a change?",

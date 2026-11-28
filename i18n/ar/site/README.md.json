@@ -287,6 +287,10 @@
   "en": "**DM mode:** everything players see, plus the DM pages and:",
   "t": "**وضع مدير اللعبة:** كل ما يراه اللاعبون، إضافة إلى صفحات مدير اللعبة و:"
  },
+ "d7f731c7f615": {
+  "en": "`site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: the Forway emblem (art by Mitsukiven & Feiourm) spins under \"Please wait a sec\" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)",
+  "t": "`site/js/pixel-loader.js` و`site/css/pixel-loader.css` — غطاء التحميل: شعار فورواي (رسم Mitsukiven & Feiourm) يدور تحت «انتظر لحظة من فضلك» حتى تُرسم الصفحة الأولى (مكوّن قابل لإعادة الاستخدام؛ ويطلق `app.js` الحدث `app:ready`)"
+ },
  "d89a0a9bfcbe": {
   "en": "`site/manifest.webmanifest` and `site/icons/` — the app's name, colours, icons (made from the Forway emblem) and shortcuts",
   "t": "`site/manifest.webmanifest` و`site/icons/` — اسم التطبيق وألوانه وأيقوناته (المصنوعة من شعار فورواي) واختصاراته"

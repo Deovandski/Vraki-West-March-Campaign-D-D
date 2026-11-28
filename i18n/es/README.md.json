@@ -95,6 +95,10 @@
   "en": "The world, its lore, characters and the Vraki font are human-made by Deovandski Skibinski Junior, and all the art is by the series' illustrators, Mitsukiven and Feiourm; there are no AI-generated images. Much of the West March writing (the World Lore summary, most rules, new stat blocks and the handouts) and the website were made with an AI assistant from that material. The [AI Disclosure](AI-DISCLOSURE.md) lists exactly what came from where, file by file.",
   "t": "El mundo, su trasfondo, sus personajes y la fuente Vraki son obra humana de Deovandski Skibinski Junior, y todo el arte es de los ilustradores de la serie, Mitsukiven y Feiourm; no hay imágenes generadas por IA. Gran parte de los textos de la West March (el resumen del trasfondo del mundo, la mayoría de las reglas, los bloques de estadísticas nuevos y el material) y la web se hicieron con un asistente de IA a partir de ese material. La [declaración sobre IA](AI-DISCLOSURE.md) detalla exactamente de dónde viene cada cosa, archivo por archivo."
  },
+ "3ee738bf1124": {
+  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) or a spinning picture under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs, spins and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
+  "t": "Una cubierta a pantalla completa mientras carga la página: un personaje de pixel art (dibujado a partir de formas de 32 × 32, sin archivo de imagen) o una imagen que gira, bajo un bocadillo. Se retira cuando la página está dibujada y sus fuentes han cargado (nunca más de 8 s), al instante al volver atrás, y nunca aparece sin JavaScript; solo salta, gira y parpadea sin movimiento reducido. Se configura con atributos de datos; sin bibliotecas. Adaptado del PixelLoader de Deovandski/Deovandski."
+ },
  "3f23f466c801": {
   "en": "What is a West Marches campaign?",
   "t": "¿Qué es una campaña West Marches?"
@@ -118,6 +122,10 @@
  "5595e0b4daa9": {
   "en": "Go for it! If you host a game, let us know! Love to see pics!",
   "t": "¡Adelante! Si organizas una partida, ¡avísanos! ¡Nos encanta ver fotos!"
+ },
+ "5bfb2b310adf": {
+  "en": "PixelLoader",
+  "t": "PixelLoader"
  },
  "5c155fa3d212": {
   "en": "SPOILER WARNING!",
@@ -199,6 +207,10 @@
   "en": "An old-school computer terminal (green on black, amber headings, scan lines, a blinking cursor) that types its lines out in about 2 seconds; click or any key shows it all, and reduced motion shows it at once. Always left to right. Set up from data attributes; no libraries. Ported from Deovandski-repo-template's TerminalScreen.",
   "t": "Un terminal de ordenador de los de antes (verde sobre negro, títulos en ámbar, líneas de barrido, un cursor que parpadea) que escribe sus líneas en unos 2 segundos; un clic o cualquier tecla lo muestra todo, y con movimiento reducido aparece todo de golpe. Siempre de izquierda a derecha. Se configura con atributos de datos; sin bibliotecas. Adaptado del TerminalScreen de Deovandski-repo-template."
  },
+ "9d4016f0678c": {
+  "en": "Every visit to the site (the Forway emblem spins under \"Please wait a sec\")",
+  "t": "Cada visita a la web (el emblema de Forway gira bajo «Espera un segundo»)"
+ },
  "a0ae90bcaaa5": {
   "en": "[pwa.js](site/js/pwa.js), [sw.js](sw.js), [manifest](site/manifest.webmanifest)",
   "t": "[pwa.js](site/js/pwa.js), [sw.js](sw.js), [manifest](site/manifest.webmanifest)"
@@ -274,6 +286,10 @@
  "e254d556a300": {
   "en": "Every picture opens bigger when pressed (handouts, the reference card, pictures in pages), with its caption and its date when there is one; ‹ › between pictures. Keeps working as pages are drawn. Ported from Deovandski/Deovandski by way of HusbandOutWorld.",
   "t": "Cualquier imagen se abre en grande al pulsarla (el material, la tarjeta de referencia, las imágenes de las páginas), con su pie y su fecha si la tiene; ‹ › para pasar de una a otra. Sigue funcionando cuando se redibujan las páginas. Adaptado de Deovandski/Deovandski a través de HusbandOutWorld."
+ },
+ "e2b752da21a2": {
+  "en": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)",
+  "t": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)"
  },
  "e31a355d960b": {
   "en": "Spot something wrong, or want to make a change?",

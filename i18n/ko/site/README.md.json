@@ -287,6 +287,10 @@
   "en": "**DM mode:** everything players see, plus the DM pages and:",
   "t": "**DM 모드:** 플레이어가 보는 모든 것에 더해 DM 페이지와 다음 것들:"
  },
+ "d7f731c7f615": {
+  "en": "`site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: the Forway emblem (art by Mitsukiven & Feiourm) spins under \"Please wait a sec\" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)",
+  "t": "`site/js/pixel-loader.js`와 `site/css/pixel-loader.css` — 로딩 가림막: 첫 페이지가 그려질 때까지 포웨이 문장(그림: Mitsukiven & Feiourm)이 '잠깐만 기다려 줘' 아래에서 돈다(재사용 가능한 컴포넌트; `app.js`가 `app:ready`를 보낸다)"
+ },
  "d89a0a9bfcbe": {
   "en": "`site/manifest.webmanifest` and `site/icons/` — the app's name, colours, icons (made from the Forway emblem) and shortcuts",
   "t": "`site/manifest.webmanifest`와 `site/icons/` — 앱의 이름, 색, 아이콘(포웨이 문장으로 만듦), 바로가기"

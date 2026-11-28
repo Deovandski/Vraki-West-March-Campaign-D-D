@@ -287,6 +287,10 @@
   "en": "**DM mode:** everything players see, plus the DM pages and:",
   "t": "**Modo Mestre:** tudo o que os jogadores veem, mais as páginas do Mestre e:"
  },
+ "d7f731c7f615": {
+  "en": "`site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: the Forway emblem (art by Mitsukiven & Feiourm) spins under \"Please wait a sec\" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)",
+  "t": "`site/js/pixel-loader.js` e `site/css/pixel-loader.css` — a cobertura de carregamento: o emblema de Forway (arte de Mitsukiven & Feiourm) gira embaixo de \"Espera um segundinho\" até a primeira página ser desenhada (um componente reutilizável; o `app.js` dispara `app:ready`)"
+ },
  "d89a0a9bfcbe": {
   "en": "`site/manifest.webmanifest` and `site/icons/` — the app's name, colours, icons (made from the Forway emblem) and shortcuts",
   "t": "`site/manifest.webmanifest` e `site/icons/` — o nome, as cores, os ícones (feitos a partir do emblema de Forway) e os atalhos do aplicativo"
