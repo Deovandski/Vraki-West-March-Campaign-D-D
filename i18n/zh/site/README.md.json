@@ -311,6 +311,10 @@
   "en": "The site comes in English and six translations: 中文 (Simplified Chinese), 日本語 (Japanese), Português (Brazil), Español (Spain), العربية (Arabic) and 한국어 (Korean). They are AI translations of the English, written ahead of time and kept in the repo; nothing is translated on the fly, and English stays the original.",
   "t": "网站有英文版和六种翻译：中文（简体）、日本語（日语）、Português（巴西葡萄牙语）、Español（西班牙西班牙语）、العربية（阿拉伯语）和한국어（韩语）。这些是从英文出发的AI翻译，事先写好并保存在仓库里；没有任何内容是即时翻译的，原文始终是英文。"
  },
+ "e5d9d7aec266": {
+  "en": "`site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: Peeta the pixel cat says \"Please wait a sec\" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)",
+  "t": "`site/js/pixel-loader.js` 和 `site/css/pixel-loader.css` — 加载遮罩：在第一个页面画好之前，像素猫皮塔会说“请稍等一下”（一个可复用组件；`app.js` 会发出 `app:ready`）"
+ },
  "e887f66aadda": {
   "en": "What's on it",
   "t": "网站上有什么"

@@ -119,6 +119,10 @@
   "en": "Go for it! If you host a game, let us know! Love to see pics!",
   "t": "해 보라! 게임을 열면 알려 달라! 사진은 대환영!"
  },
+ "5bfb2b310adf": {
+  "en": "PixelLoader",
+  "t": "PixelLoader"
+ },
  "5c155fa3d212": {
   "en": "SPOILER WARNING!",
   "t": "스포일러 주의!"
@@ -231,6 +235,10 @@
   "en": "Shows distances in feet and miles or in meters and kilometers (`30 ft` → `9 m`, `1 mile` → `1.5 km`, the D&D metric convention), in English, Spanish, Portuguese, Japanese, Chinese, Korean or Arabic text, plus a picker to switch. Converts a part of the page and anything added to it later, and switching back restores the original text. Set up from data attributes; no libraries.",
   "t": "거리를 피트와 마일, 또는 미터와 킬로미터로 보여 준다(`30 ft` → `9 m`, `1 mile` → `1.5 km`, D&D의 미터법 환산). 영어, 스페인어, 포르투갈어, 일본어, 중국어, 한국어, 아랍어 글에 쓸 수 있고, 전환용 선택기도 함께 있다. 페이지의 일부와 나중에 추가되는 내용까지 변환하며, 되돌리면 원래 글이 돌아온다. 데이터 속성으로 설정하고 라이브러리는 쓰지 않는다."
  },
+ "b7c6ae0ade29": {
+  "en": "Every visit to the site (Peeta says \"Please wait a sec\")",
+  "t": "사이트를 열 때마다(피타가 '잠깐만 기다려 줘'라고 말한다)"
+ },
  "bbd935af3549": {
   "en": "The whole site (offline status in the save menu, handouts, travel map; the Install app button is InstallApp)",
   "t": "사이트 전체(저장 메뉴의 오프라인 상태, 배포물, 여행 지도. 앱 설치 버튼은 InstallApp)"
@@ -250,6 +258,10 @@
  "c1cde754c253": {
   "en": "Summary of the world: calendar, money, laws, peoples, kingdoms, cities, factions, soul energy, nari gels, beasts, history, famous people, food and festivals",
   "t": "세계 요약: 달력, 돈, 법, 종족, 왕국, 도시, 파벌, 영혼 에너지, 나리 젤, 마수, 역사, 유명인, 음식과 축제"
+ },
+ "c3a8365de0c2": {
+  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
+  "t": "페이지를 불러오는 동안 화면 전체를 덮는 가림막. 픽셀 아트 캐릭터(32 × 32 도형으로 그려서 이미지 파일이 없다)가 말풍선 아래에 서 있다. 페이지가 그려지고 글꼴이 준비되면 사라지고(길어야 8초), 뒤로 가기에서는 바로 사라지며, JavaScript가 없으면 나타나지 않는다. 동작 줄이기 설정이 아닐 때만 통통 뛰고 깜박인다. 데이터 속성으로 설정하고 라이브러리는 쓰지 않는다. Deovandski/Deovandski의 PixelLoader에서 옮겨 왔다."
  },
  "c837ad0fb7f7": {
   "en": "Stats for nerds (Settings › DEBUG)",
@@ -274,6 +286,10 @@
  "e254d556a300": {
   "en": "Every picture opens bigger when pressed (handouts, the reference card, pictures in pages), with its caption and its date when there is one; ‹ › between pictures. Keeps working as pages are drawn. Ported from Deovandski/Deovandski by way of HusbandOutWorld.",
   "t": "어떤 그림이든 누르면 크게 열린다(배포물, 참고 카드, 페이지 속 그림). 설명과, 알 수 있으면 날짜도 보여 주며 ‹ ›로 그림을 넘긴다. 페이지가 다시 그려져도 계속 작동한다. Deovandski/Deovandski에서 HusbandOutWorld를 거쳐 옮겨 왔다."
+ },
+ "e2b752da21a2": {
+  "en": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)",
+  "t": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)"
  },
  "e31a355d960b": {
   "en": "Spot something wrong, or want to make a change?",

@@ -93,6 +93,7 @@ Then open http://localhost:8000. (If you do open `index.html` directly, the site
 - `site/js/i18n.js` — the translations: splits pages into pieces, finds each piece's translation and picks the language (works in the browser and in Node)
 - `site/js/lang-picker.js` and `site/css/lang-picker.css` — the language list in Settings (a reusable component)
 - `debug/index.html`, `site/js/debug.js` and `site/js/terminal-screen.js` + `site/css/terminal-screen.css` — **Stats for nerds** (Settings › DEBUG): build, device, network and translation details typed out like an old terminal (the terminal is a reusable component). It reads `stats.json`, which `tools/stats.js` writes when the site is deployed. Not for search engines (noindex, not in the sitemap or llms.txt); it saves and sends nothing
+- `site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: Peeta the pixel cat says "Please wait a sec" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)
 - `site/js/lang-boot.js` — picks the language and theme before a page draws (shared by `index.html` and `debug/index.html`)
 - `site/js/install-app.js` and `site/css/install-app.css` — the Install app button and hints in Settings (a reusable component)
 - `site/js/units.js` and `site/css/units.css` — feet or meters: converts the distances on the page and runs the Distances choice in Settings (a reusable component)

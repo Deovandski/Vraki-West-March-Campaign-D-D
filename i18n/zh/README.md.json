@@ -119,6 +119,10 @@
   "en": "Go for it! If you host a game, let us know! Love to see pics!",
   "t": "去吧！如果你开了团，告诉我们！超爱看照片！"
  },
+ "5bfb2b310adf": {
+  "en": "PixelLoader",
+  "t": "PixelLoader"
+ },
  "5c155fa3d212": {
   "en": "SPOILER WARNING!",
   "t": "剧透警告！"
@@ -231,6 +235,10 @@
   "en": "Shows distances in feet and miles or in meters and kilometers (`30 ft` → `9 m`, `1 mile` → `1.5 km`, the D&D metric convention), in English, Spanish, Portuguese, Japanese, Chinese, Korean or Arabic text, plus a picker to switch. Converts a part of the page and anything added to it later, and switching back restores the original text. Set up from data attributes; no libraries.",
   "t": "以英尺和英里或米和公里显示距离（`30 ft` → `9 m`，`1 mile` → `1.5 km`，即D&D的公制换算），支持英语、西班牙语、葡萄牙语、日语、中文、韩语和阿拉伯语文本，并附带一个切换选择器。它会转换页面的一部分以及之后添加的任何内容，切换回来时会恢复原文。通过数据属性设置，不依赖任何库。"
  },
+ "b7c6ae0ade29": {
+  "en": "Every visit to the site (Peeta says \"Please wait a sec\")",
+  "t": "每次打开网站（皮塔说“请稍等一下”）"
+ },
  "bbd935af3549": {
   "en": "The whole site (offline status in the save menu, handouts, travel map; the Install app button is InstallApp)",
   "t": "整个网站（保存菜单中的离线状态、道具、旅行地图；安装应用按钮是 InstallApp）"
@@ -250,6 +258,10 @@
  "c1cde754c253": {
   "en": "Summary of the world: calendar, money, laws, peoples, kingdoms, cities, factions, soul energy, nari gels, beasts, history, famous people, food and festivals",
   "t": "世界摘要：历法、货币、法律、种族、王国、城市、派系、灵魂能量、纳里凝胶、魔兽、历史、名人、美食和节日"
+ },
+ "c3a8365de0c2": {
+  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
+  "t": "页面加载时覆盖全屏的遮罩：一个像素画角色（由 32 × 32 的图形画成，没有图片文件）站在对话气泡下面。页面画好、字体就绪后就会消失（最多8秒），按返回键时立刻消失，没有 JavaScript 时不会出现；不开启减少动态效果时才会上下跳动和闪烁。通过数据属性设置，不依赖任何库。移植自 Deovandski/Deovandski 的 PixelLoader。"
  },
  "c837ad0fb7f7": {
   "en": "Stats for nerds (Settings › DEBUG)",
@@ -274,6 +286,10 @@
  "e254d556a300": {
   "en": "Every picture opens bigger when pressed (handouts, the reference card, pictures in pages), with its caption and its date when there is one; ‹ › between pictures. Keeps working as pages are drawn. Ported from Deovandski/Deovandski by way of HusbandOutWorld.",
   "t": "点击任何图片都会放大显示（道具、速查卡、页面中的图片），附带说明文字，有日期时也会显示日期；用 ‹ › 在图片间切换。页面重新绘制后依然有效。从 Deovandski/Deovandski 经由 HusbandOutWorld 移植而来。"
+ },
+ "e2b752da21a2": {
+  "en": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)",
+  "t": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)"
  },
  "e31a355d960b": {
   "en": "Spot something wrong, or want to make a change?",

@@ -119,6 +119,10 @@
   "en": "Go for it! If you host a game, let us know! Love to see pics!",
   "t": "Vá em frente! Se você mestrar uma partida, conte para a gente! Adoramos ver fotos!"
  },
+ "5bfb2b310adf": {
+  "en": "PixelLoader",
+  "t": "PixelLoader"
+ },
  "5c155fa3d212": {
   "en": "SPOILER WARNING!",
   "t": "ALERTA DE SPOILER!"
@@ -231,6 +235,10 @@
   "en": "Shows distances in feet and miles or in meters and kilometers (`30 ft` → `9 m`, `1 mile` → `1.5 km`, the D&D metric convention), in English, Spanish, Portuguese, Japanese, Chinese, Korean or Arabic text, plus a picker to switch. Converts a part of the page and anything added to it later, and switching back restores the original text. Set up from data attributes; no libraries.",
   "t": "Mostra as distâncias em pés e milhas ou em metros e quilômetros (`30 ft` → `9 m`, `1 mile` → `1.5 km`, a conversão métrica de D&D), em textos em inglês, espanhol, português, japonês, chinês, coreano ou árabe, com um seletor para trocar. Converte uma parte da página e tudo o que for adicionado depois, e ao voltar o texto original reaparece. Configurado por atributos de dados; sem bibliotecas."
  },
+ "b7c6ae0ade29": {
+  "en": "Every visit to the site (Peeta says \"Please wait a sec\")",
+  "t": "Toda visita ao site (Peeta diz \"Espera um segundinho\")"
+ },
  "bbd935af3549": {
   "en": "The whole site (offline status in the save menu, handouts, travel map; the Install app button is InstallApp)",
   "t": "O site inteiro (status offline no menu de salvar, materiais, mapa de viagem; o botão Instalar app é o InstallApp)"
@@ -250,6 +258,10 @@
  "c1cde754c253": {
   "en": "Summary of the world: calendar, money, laws, peoples, kingdoms, cities, factions, soul energy, nari gels, beasts, history, famous people, food and festivals",
   "t": "Resumo do mundo: calendário, dinheiro, leis, povos, reinos, cidades, facções, energia da alma, géis de nari, feras, história, gente famosa, comida e festas"
+ },
+ "c3a8365de0c2": {
+  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
+  "t": "Uma cobertura de tela cheia enquanto a página carrega: um personagem em pixel art (desenhado a partir de formas de 32 × 32, sem arquivo de imagem) embaixo de um balão de fala. Some quando a página está desenhada e as fontes carregaram (nunca mais de 8 s), na hora ao voltar, e nunca aparece sem JavaScript; só pula e pisca sem movimento reduzido. Configurado por atributos de dados; sem bibliotecas. Adaptado do PixelLoader de Deovandski/Deovandski."
  },
  "c837ad0fb7f7": {
   "en": "Stats for nerds (Settings › DEBUG)",
@@ -274,6 +286,10 @@
  "e254d556a300": {
   "en": "Every picture opens bigger when pressed (handouts, the reference card, pictures in pages), with its caption and its date when there is one; ‹ › between pictures. Keeps working as pages are drawn. Ported from Deovandski/Deovandski by way of HusbandOutWorld.",
   "t": "Qualquer imagem abre maior ao ser tocada (os materiais, o cartão de referência, as imagens nas páginas), com legenda e data quando houver; ‹ › para passar entre elas. Continua funcionando quando as páginas são redesenhadas. Adaptado de Deovandski/Deovandski por meio do HusbandOutWorld."
+ },
+ "e2b752da21a2": {
+  "en": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)",
+  "t": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)"
  },
  "e31a355d960b": {
   "en": "Spot something wrong, or want to make a change?",

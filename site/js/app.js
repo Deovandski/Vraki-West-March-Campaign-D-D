@@ -642,7 +642,8 @@
       if (e.key === "/" && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); document.getElementById("q").focus(); }
     });
     window.addEventListener("hashchange", () => render());
-    render();
+    // The loading cover (site/js/pixel-loader.js) lifts once the first page is drawn.
+    render().catch(() => {}).then(() => document.dispatchEvent(new Event("app:ready")));
   }
 
   VW.app = { start, render, rerender, register: (id, r) => { routes[id] = r; }, go, docHash, rollAndShow, renderNav, get routes() { return routes; } };

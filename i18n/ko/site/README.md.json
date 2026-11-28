@@ -311,6 +311,10 @@
   "en": "The site comes in English and six translations: 中文 (Simplified Chinese), 日本語 (Japanese), Português (Brazil), Español (Spain), العربية (Arabic) and 한국어 (Korean). They are AI translations of the English, written ahead of time and kept in the repo; nothing is translated on the fly, and English stays the original.",
   "t": "사이트는 영어와 여섯 가지 번역으로 볼 수 있다: 中文(중국어 간체), 日本語(일본어), Português(브라질), Español(스페인), العربية(아랍어), 한국어. 영어를 AI로 번역한 것으로, 미리 써서 저장소에 넣어 두었다. 즉석에서 번역되는 것은 없으며, 원본은 여전히 영어다."
  },
+ "e5d9d7aec266": {
+  "en": "`site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: Peeta the pixel cat says \"Please wait a sec\" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)",
+  "t": "`site/js/pixel-loader.js`와 `site/css/pixel-loader.css` — 로딩 가림막: 첫 페이지가 그려질 때까지 픽셀 고양이 피타가 '잠깐만 기다려 줘'라고 말한다(재사용 가능한 컴포넌트; `app.js`가 `app:ready`를 보낸다)"
+ },
  "e887f66aadda": {
   "en": "What's on it",
   "t": "무엇이 있나"

@@ -119,6 +119,10 @@
   "en": "Go for it! If you host a game, let us know! Love to see pics!",
   "t": "どうぞ！ ゲームを開いたら教えてほしい！ 写真は大歓迎！"
  },
+ "5bfb2b310adf": {
+  "en": "PixelLoader",
+  "t": "PixelLoader"
+ },
  "5c155fa3d212": {
   "en": "SPOILER WARNING!",
   "t": "ネタバレ注意！"
@@ -231,6 +235,10 @@
   "en": "Shows distances in feet and miles or in meters and kilometers (`30 ft` → `9 m`, `1 mile` → `1.5 km`, the D&D metric convention), in English, Spanish, Portuguese, Japanese, Chinese, Korean or Arabic text, plus a picker to switch. Converts a part of the page and anything added to it later, and switching back restores the original text. Set up from data attributes; no libraries.",
   "t": "距離をフィートとマイル、またはメートルとキロメートルで表示する（`30 ft` → `9 m`、`1 mile` → `1.5 km`、D&Dのメートル法の換算）。英語、スペイン語、ポルトガル語、日本語、中国語、韓国語、アラビア語の文章に対応し、切り替え用のピッカーも付く。ページの一部と、あとから追加された内容も変換し、元に戻すと元の文章が戻る。データ属性で設定し、ライブラリは使わない。"
  },
+ "b7c6ae0ade29": {
+  "en": "Every visit to the site (Peeta says \"Please wait a sec\")",
+  "t": "サイトを開くたび（ピータが「ちょっと待ってね」と言う）"
+ },
  "bbd935af3549": {
   "en": "The whole site (offline status in the save menu, handouts, travel map; the Install app button is InstallApp)",
   "t": "サイト全体（保存メニューのオフライン表示、配布物、旅の地図。アプリのインストールボタンは InstallApp）"
@@ -250,6 +258,10 @@
  "c1cde754c253": {
   "en": "Summary of the world: calendar, money, laws, peoples, kingdoms, cities, factions, soul energy, nari gels, beasts, history, famous people, food and festivals",
   "t": "世界のまとめ：暦、お金、法律、種族、王国、都市、派閥、魂のエネルギー、ナリジェル、魔獣、歴史、有名人、食べ物と祭り"
+ },
+ "c3a8365de0c2": {
+  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
+  "t": "ページの読み込み中に全画面を覆うカバー。ピクセルアートのキャラクター（32 × 32 の図形から描くので画像ファイルなし）が吹き出しの下に立つ。ページが描かれてフォントがそろったら消え（長くても8秒）、戻るボタンではすぐ消え、JavaScript がなければ出ない。動きを減らす設定でなければ、跳ねて点滅する。データ属性で設定し、ライブラリは使わない。Deovandski/Deovandski の PixelLoader から移植。"
  },
  "c837ad0fb7f7": {
   "en": "Stats for nerds (Settings › DEBUG)",
@@ -274,6 +286,10 @@
  "e254d556a300": {
   "en": "Every picture opens bigger when pressed (handouts, the reference card, pictures in pages), with its caption and its date when there is one; ‹ › between pictures. Keeps working as pages are drawn. Ported from Deovandski/Deovandski by way of HusbandOutWorld.",
   "t": "どの画像も押すと大きく開く（配布物、早見表、ページ内の画像）。キャプションと、わかる場合は日付も表示し、‹ › で画像を切り替えられる。ページが描き直されても動き続ける。Deovandski/Deovandski から HusbandOutWorld を経て移植。"
+ },
+ "e2b752da21a2": {
+  "en": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)",
+  "t": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)"
  },
  "e31a355d960b": {
   "en": "Spot something wrong, or want to make a change?",
