@@ -95,6 +95,10 @@
   "en": "The world, its lore, characters and the Vraki font are human-made by Deovandski Skibinski Junior, and all the art is by the series' illustrators, Mitsukiven and Feiourm; there are no AI-generated images. Much of the West March writing (the World Lore summary, most rules, new stat blocks and the handouts) and the website were made with an AI assistant from that material. The [AI Disclosure](AI-DISCLOSURE.md) lists exactly what came from where, file by file.",
   "t": "العالم وحكايته وشخصياته وخط Vraki من صنع إنسان، هو Deovandski Skibinski Junior، وكل الفن من رسّامَي السلسلة، Mitsukiven وFeiourm؛ ولا توجد صور مولّدة بالذكاء الاصطناعي. وكثير من كتابة ويست مارش (ملخص حكاية العالم، ومعظم القواعد، وبطاقات الإحصاءات الجديدة، والمطبوعات) والموقع صُنعت بمساعد ذكاء اصطناعي من تلك المادة. و[بيان استخدام الذكاء الاصطناعي](AI-DISCLOSURE.md) يسرد بدقة من أين جاء كل شيء، ملفًا بملف."
  },
+ "3ee738bf1124": {
+  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) or a spinning picture under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs, spins and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
+  "t": "غطاء يملأ الشاشة أثناء تحميل الصفحة: شخصية بفن البكسل (مرسومة من أشكال على شبكة 32 × 32، بلا ملف صورة) أو صورة تدور، تحت فقاعة كلام. يختفي حين تُرسم الصفحة وتجهز خطوطها (8 ثوانٍ على الأكثر)، وفورًا عند الرجوع، ولا يظهر أبدًا دون JavaScript؛ ولا يقفز ولا يدور ولا يومض إلا حين لا يُطلب تقليل الحركة. يُضبط من سمات البيانات؛ بلا مكتبات. منقول من PixelLoader في Deovandski/Deovandski."
+ },
  "3f23f466c801": {
   "en": "What is a West Marches campaign?",
   "t": "ما حملة ويست مارشز؟"
@@ -203,6 +207,10 @@
   "en": "An old-school computer terminal (green on black, amber headings, scan lines, a blinking cursor) that types its lines out in about 2 seconds; click or any key shows it all, and reduced motion shows it at once. Always left to right. Set up from data attributes; no libraries. Ported from Deovandski-repo-template's TerminalScreen.",
   "t": "طرفية حاسوب على الطراز القديم (أخضر على أسود، وعناوين كهرمانية، وخطوط مسح، ومؤشر يومض) تطبع سطورها في نحو ثانيتين؛ والنقر أو أي مفتاح يُظهرها كلها، وتقليل الحركة يُظهرها دفعة واحدة. دائمًا من اليسار إلى اليمين. يُضبط من سمات البيانات؛ بلا مكتبات. منقول من TerminalScreen في Deovandski-repo-template."
  },
+ "9d4016f0678c": {
+  "en": "Every visit to the site (the Forway emblem spins under \"Please wait a sec\")",
+  "t": "كل زيارة للموقع (شعار فورواي يدور تحت «انتظر لحظة من فضلك»)"
+ },
  "a0ae90bcaaa5": {
   "en": "[pwa.js](site/js/pwa.js), [sw.js](sw.js), [manifest](site/manifest.webmanifest)",
   "t": "[pwa.js](site/js/pwa.js)، [sw.js](sw.js)، [manifest](site/manifest.webmanifest)"
@@ -235,10 +243,6 @@
   "en": "Shows distances in feet and miles or in meters and kilometers (`30 ft` → `9 m`, `1 mile` → `1.5 km`, the D&D metric convention), in English, Spanish, Portuguese, Japanese, Chinese, Korean or Arabic text, plus a picker to switch. Converts a part of the page and anything added to it later, and switching back restores the original text. Set up from data attributes; no libraries.",
   "t": "يعرض المسافات بالأقدام والأميال أو بالأمتار والكيلومترات (`30 ft` ← `9 m`، `1 mile` ← `1.5 km`، وفق تحويل D&D المتري)، في نصوص بالإنجليزية والإسبانية والبرتغالية واليابانية والصينية والكورية والعربية، مع أداة اختيار للتبديل. يحوّل جزءًا من الصفحة وأي محتوى يُضاف إليه لاحقًا، والعودة تعيد النص الأصلي. يُضبط من سمات البيانات؛ بلا مكتبات."
  },
- "b7c6ae0ade29": {
-  "en": "Every visit to the site (Peeta says \"Please wait a sec\")",
-  "t": "كل زيارة للموقع (بيتا يقول «انتظر لحظة من فضلك»)"
- },
  "bbd935af3549": {
   "en": "The whole site (offline status in the save menu, handouts, travel map; the Install app button is InstallApp)",
   "t": "الموقع كله (حالة العمل دون اتصال في قائمة الحفظ، والمطبوعات، وخريطة السفر؛ وزر تثبيت التطبيق هو InstallApp)"
@@ -258,10 +262,6 @@
  "c1cde754c253": {
   "en": "Summary of the world: calendar, money, laws, peoples, kingdoms, cities, factions, soul energy, nari gels, beasts, history, famous people, food and festivals",
   "t": "ملخص العالم: التقويم، والمال، والقوانين، والشعوب، والممالك، والمدن، والفصائل، وطاقة الروح، وجل ناري، والوحوش، والتاريخ، والمشاهير، والطعام والمهرجانات"
- },
- "c3a8365de0c2": {
-  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
-  "t": "غطاء يملأ الشاشة أثناء تحميل الصفحة: شخصية بفن البكسل (مرسومة من أشكال على شبكة 32 × 32، بلا ملف صورة) تقف تحت فقاعة كلام. يختفي حين تُرسم الصفحة وتجهز خطوطها (8 ثوانٍ على الأكثر)، وفورًا عند الرجوع، ولا يظهر أبدًا دون JavaScript؛ ولا يقفز ولا يومض إلا حين لا يُطلب تقليل الحركة. يُضبط من سمات البيانات؛ بلا مكتبات. منقول من PixelLoader في Deovandski/Deovandski."
  },
  "c837ad0fb7f7": {
   "en": "Stats for nerds (Settings › DEBUG)",

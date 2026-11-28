@@ -287,6 +287,10 @@
   "en": "**DM mode:** everything players see, plus the DM pages and:",
   "t": "**Modo DM:** todo lo que ven los jugadores, más las páginas del DM y:"
  },
+ "d7f731c7f615": {
+  "en": "`site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: the Forway emblem (art by Mitsukiven & Feiourm) spins under \"Please wait a sec\" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)",
+  "t": "`site/js/pixel-loader.js` y `site/css/pixel-loader.css` — la cubierta de carga: el emblema de Forway (arte de Mitsukiven & Feiourm) gira bajo «Espera un segundo» hasta que se dibuja la primera página (un componente reutilizable; `app.js` lanza `app:ready`)"
+ },
  "d89a0a9bfcbe": {
   "en": "`site/manifest.webmanifest` and `site/icons/` — the app's name, colours, icons (made from the Forway emblem) and shortcuts",
   "t": "`site/manifest.webmanifest` y `site/icons/` — el nombre, los colores, los iconos (hechos a partir del emblema de Forway) y los accesos directos de la aplicación"
@@ -310,10 +314,6 @@
  "e56cfa5d7cde": {
   "en": "The site comes in English and six translations: 中文 (Simplified Chinese), 日本語 (Japanese), Português (Brazil), Español (Spain), العربية (Arabic) and 한국어 (Korean). They are AI translations of the English, written ahead of time and kept in the repo; nothing is translated on the fly, and English stays the original.",
   "t": "La web está en inglés y en seis traducciones: 中文 (chino simplificado), 日本語 (japonés), Português (Brasil), Español (España), العربية (árabe) y 한국어 (coreano). Son traducciones del inglés hechas por IA, escritas de antemano y guardadas en el repositorio; nada se traduce sobre la marcha, y el inglés sigue siendo el original."
- },
- "e5d9d7aec266": {
-  "en": "`site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: Peeta the pixel cat says \"Please wait a sec\" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)",
-  "t": "`site/js/pixel-loader.js` y `site/css/pixel-loader.css` — la cubierta de carga: Peeta, el gato pixelado, dice «Espera un segundo» hasta que se dibuja la primera página (un componente reutilizable; `app.js` lanza `app:ready`)"
  },
  "e887f66aadda": {
   "en": "What's on it",

@@ -1,5 +1,6 @@
 /* PixelLoader: a full-screen "one moment" cover shown while a page finishes loading, so visitors never see the
-   half-drawn page. A pixel-art sprite stands under a speech bubble. Reusable component. No libraries.
+   half-drawn page. A pixel-art sprite (or a picture, which spins) stands under a speech bubble. Reusable
+   component. No libraries.
    Ported from Deovandski/Deovandski's src/components/reusable/PixelLoader.astro (#337); issue #36 here.
 
    Usage: put it first thing in <body>, with this script straight after it (not deferred, so the sprite is drawn
@@ -11,6 +12,10 @@
      <script src="site/js/pixel-loader.js"></script>          (plus site/css/pixel-loader.css)
      <noscript><style>[data-pixel-loader]{display:none!important}</style></noscript>
 
+   Or a picture instead of the drawing: put an <img class="pixel-loader__image" src="logo.png" alt=""> in the element
+   (it's decorative: the label says what's happening). It spins in place; with data-spin="none" it bobs like the
+   sprite instead. This site uses the Forway emblem.
+
    The drawing (the JSON): the same 32 × 32 shapes Deovandski's PixelPet takes, later ones painting over earlier
    ones: ellipse {cx, cy, rx, ry}, rect {x, y, w, h}, poly {pts}, px {pts}, each with a colour "c". It's turned
    into crisp pixels (an SVG of runs, with a black outline), so there's no image file.
@@ -18,6 +23,7 @@
    Data attributes:
      data-label      what screen readers hear while it shows (default "Loading")
      data-outline    outline colour, or "none" (default #111)
+     data-spin       for a picture: "spin" (default) or "none"
      data-wait-for   also wait for this event on document before lifting (say, your app's first render)
      data-strings    the name of a global object with a "ui" map from English to the reader's language (this site's
                      window.VW_I18N); the bubble and label are looked up in it, so translations reach them at once
@@ -25,8 +31,8 @@
    It lifts once the page has loaded its scripts (DOMContentLoaded, plus data-wait-for) and its fonts are in (at
    most 1.5 s of waiting for fonts), two frames later, and never more than 8 s in all. It lifts at once when you
    come back with the Back button, and never shows without JavaScript.
-   Accessible: role="status" with the label while it shows, then removed. The sprite bobs and the dots blink only
-   without prefers-reduced-motion; nothing flashes.
+   Accessible: role="status" with the label while it shows, then removed. The sprite bobs, the picture spins and
+   the dots blink only without prefers-reduced-motion; nothing flashes.
    Theme it with --loader-bg (the cover), --loader-bubble, --loader-ink, --loader-px (one pixel's size) and
    --loader-font (the bubble's font; monospace by default, which can't join Arabic letters, so give scripts like it
    a proper font). */
@@ -51,10 +57,24 @@
     dots.innerHTML = "<i>.</i><i>.</i><i>.</i>";
     bubble.appendChild(dots);
 
+    const stage = document.createElement("div");
+    stage.className = "pixel-loader__stage";
+    stage.appendChild(bubble);
+    const img = el.querySelector(".pixel-loader__image");
+    if (img) {
+      // A picture (say, a logo): decorative, spinning unless data-spin="none".
+      img.alt = "";
+      img.setAttribute("aria-hidden", "true");
+      img.setAttribute("data-no-zoom", "");
+      img.classList.toggle("pixel-loader__image--spin", o.spin !== "none");
+      stage.appendChild(img);
+      stage.insertAdjacentHTML("beforeend", '<span class="pixel-loader__shadow" aria-hidden="true"></span>');
+    }
     // The sprite: rasterize the shapes on a 32 × 32 grid (the same way as PixelPet), outline it, crop it.
     let shapes = [];
     const json = el.querySelector(".pixel-loader__shapes");
-    try { shapes = JSON.parse((json && json.textContent) || o.shapes || "[]"); } catch (e) { shapes = []; }
+    if (img) shapes = [];
+    if (!img) try { shapes = JSON.parse((json && json.textContent) || o.shapes || "[]"); } catch (e) { shapes = []; }
     const g = Array.from({ length: 32 }, () => Array(32).fill(null));
     const set = (x, y, c) => { if (x >= 0 && y >= 0 && x < 32 && y < 32) g[y][x] = c; };
     const inPoly = (x, y, pts) => {
@@ -93,10 +113,7 @@
       }
     });
     const vw = Math.max(1, maxX - minX), vh = Math.max(1, maxY - minY);
-    const stage = document.createElement("div");
-    stage.className = "pixel-loader__stage";
-    stage.appendChild(bubble);
-    stage.insertAdjacentHTML("beforeend", `<svg class="pixel-loader__sprite" viewBox="${minX} ${minY} ${vw} ${vh}" width="${vw}" height="${vh}" shape-rendering="crispEdges" aria-hidden="true">${rects}</svg><span class="pixel-loader__shadow" aria-hidden="true"></span>`);
+    if (!img) stage.insertAdjacentHTML("beforeend", `<svg class="pixel-loader__sprite" viewBox="${minX} ${minY} ${vw} ${vh}" width="${vw}" height="${vh}" shape-rendering="crispEdges" aria-hidden="true">${rects}</svg><span class="pixel-loader__shadow" aria-hidden="true"></span>`);
     if (json) json.remove();
     el.appendChild(stage);
 

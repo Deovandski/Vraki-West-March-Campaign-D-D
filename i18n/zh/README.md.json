@@ -95,6 +95,10 @@
   "en": "The world, its lore, characters and the Vraki font are human-made by Deovandski Skibinski Junior, and all the art is by the series' illustrators, Mitsukiven and Feiourm; there are no AI-generated images. Much of the West March writing (the World Lore summary, most rules, new stat blocks and the handouts) and the website were made with an AI assistant from that material. The [AI Disclosure](AI-DISCLOSURE.md) lists exactly what came from where, file by file.",
   "t": "世界、设定、角色和Vraki字体都是Deovandski Skibinski Junior亲手创作的，所有美术都出自系列插画师Mitsukiven和Feiourm；没有AI生成的图片。西境的大部分文字（世界设定摘要、大多数规则、新的数据卡和道具）以及网站，是根据这些素材借助AI助手完成的。[AI使用说明](AI-DISCLOSURE.md)逐个文件准确列出了每样东西的来源。"
  },
+ "3ee738bf1124": {
+  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) or a spinning picture under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs, spins and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
+  "t": "页面加载时覆盖全屏的遮罩：一个像素画角色（由 32 × 32 的图形画成，没有图片文件）或一张旋转的图片，出现在对话气泡下面。页面画好、字体就绪后就会消失（最多8秒），按返回键时立刻消失，没有 JavaScript 时不会出现；不开启减少动态效果时才会跳动、旋转和闪烁。通过数据属性设置，不依赖任何库。移植自 Deovandski/Deovandski 的 PixelLoader。"
+ },
  "3f23f466c801": {
   "en": "What is a West Marches campaign?",
   "t": "什么是西境式战役？"
@@ -203,6 +207,10 @@
   "en": "An old-school computer terminal (green on black, amber headings, scan lines, a blinking cursor) that types its lines out in about 2 seconds; click or any key shows it all, and reduced motion shows it at once. Always left to right. Set up from data attributes; no libraries. Ported from Deovandski-repo-template's TerminalScreen.",
   "t": "一个老式电脑终端（黑底绿字、琥珀色标题、扫描线、闪烁的光标），大约2秒打完所有行；点击或按任意键会立刻显示全部，减少动态效果时直接全部显示。始终从左到右。通过数据属性设置，不依赖任何库。移植自 Deovandski-repo-template 的 TerminalScreen。"
  },
+ "9d4016f0678c": {
+  "en": "Every visit to the site (the Forway emblem spins under \"Please wait a sec\")",
+  "t": "每次打开网站（福威的徽记在“请稍等一下”下面旋转）"
+ },
  "a0ae90bcaaa5": {
   "en": "[pwa.js](site/js/pwa.js), [sw.js](sw.js), [manifest](site/manifest.webmanifest)",
   "t": "[pwa.js](site/js/pwa.js)、[sw.js](sw.js)、[manifest](site/manifest.webmanifest)"
@@ -235,10 +243,6 @@
   "en": "Shows distances in feet and miles or in meters and kilometers (`30 ft` → `9 m`, `1 mile` → `1.5 km`, the D&D metric convention), in English, Spanish, Portuguese, Japanese, Chinese, Korean or Arabic text, plus a picker to switch. Converts a part of the page and anything added to it later, and switching back restores the original text. Set up from data attributes; no libraries.",
   "t": "以英尺和英里或米和公里显示距离（`30 ft` → `9 m`，`1 mile` → `1.5 km`，即D&D的公制换算），支持英语、西班牙语、葡萄牙语、日语、中文、韩语和阿拉伯语文本，并附带一个切换选择器。它会转换页面的一部分以及之后添加的任何内容，切换回来时会恢复原文。通过数据属性设置，不依赖任何库。"
  },
- "b7c6ae0ade29": {
-  "en": "Every visit to the site (Peeta says \"Please wait a sec\")",
-  "t": "每次打开网站（皮塔说“请稍等一下”）"
- },
  "bbd935af3549": {
   "en": "The whole site (offline status in the save menu, handouts, travel map; the Install app button is InstallApp)",
   "t": "整个网站（保存菜单中的离线状态、道具、旅行地图；安装应用按钮是 InstallApp）"
@@ -258,10 +262,6 @@
  "c1cde754c253": {
   "en": "Summary of the world: calendar, money, laws, peoples, kingdoms, cities, factions, soul energy, nari gels, beasts, history, famous people, food and festivals",
   "t": "世界摘要：历法、货币、法律、种族、王国、城市、派系、灵魂能量、纳里凝胶、魔兽、历史、名人、美食和节日"
- },
- "c3a8365de0c2": {
-  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
-  "t": "页面加载时覆盖全屏的遮罩：一个像素画角色（由 32 × 32 的图形画成，没有图片文件）站在对话气泡下面。页面画好、字体就绪后就会消失（最多8秒），按返回键时立刻消失，没有 JavaScript 时不会出现；不开启减少动态效果时才会上下跳动和闪烁。通过数据属性设置，不依赖任何库。移植自 Deovandski/Deovandski 的 PixelLoader。"
  },
  "c837ad0fb7f7": {
   "en": "Stats for nerds (Settings › DEBUG)",

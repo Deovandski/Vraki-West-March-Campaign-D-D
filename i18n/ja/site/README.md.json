@@ -287,6 +287,10 @@
   "en": "**DM mode:** everything players see, plus the DM pages and:",
   "t": "**DMモード：** プレイヤーが見られるものすべてに加えて、DMのページと次のもの："
  },
+ "d7f731c7f615": {
+  "en": "`site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: the Forway emblem (art by Mitsukiven & Feiourm) spins under \"Please wait a sec\" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)",
+  "t": "`site/js/pixel-loader.js` と `site/css/pixel-loader.css` — 読み込み中のカバー：最初のページが描かれるまで、フォーウェイの紋章（絵は Mitsukiven & Feiourm）が「ちょっと待ってね」の下で回る（再利用できるコンポーネント。`app.js` が `app:ready` を出す）"
+ },
  "d89a0a9bfcbe": {
   "en": "`site/manifest.webmanifest` and `site/icons/` — the app's name, colours, icons (made from the Forway emblem) and shortcuts",
   "t": "`site/manifest.webmanifest`と`site/icons/` — アプリの名前、色、アイコン（フォーウェイの紋章から作った）、ショートカット"
@@ -310,10 +314,6 @@
  "e56cfa5d7cde": {
   "en": "The site comes in English and six translations: 中文 (Simplified Chinese), 日本語 (Japanese), Português (Brazil), Español (Spain), العربية (Arabic) and 한국어 (Korean). They are AI translations of the English, written ahead of time and kept in the repo; nothing is translated on the fly, and English stays the original.",
   "t": "サイトは英語と六つの翻訳で読める：中文（簡体字中国語）、日本語、Português（ブラジル）、Español（スペイン）、العربية（アラビア語）、한국어（韓国語）。これは英語からのAI翻訳で、前もって書かれてリポジトリに保存されている。その場で翻訳されるものは何もなく、原文はあくまで英語だ。"
- },
- "e5d9d7aec266": {
-  "en": "`site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: Peeta the pixel cat says \"Please wait a sec\" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)",
-  "t": "`site/js/pixel-loader.js` と `site/css/pixel-loader.css` — 読み込み中のカバー：最初のページが描かれるまで、ピクセルの猫ピータが「ちょっと待ってね」と言う（再利用できるコンポーネント。`app.js` が `app:ready` を出す）"
  },
  "e887f66aadda": {
   "en": "What's on it",

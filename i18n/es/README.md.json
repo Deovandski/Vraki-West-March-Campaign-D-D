@@ -95,6 +95,10 @@
   "en": "The world, its lore, characters and the Vraki font are human-made by Deovandski Skibinski Junior, and all the art is by the series' illustrators, Mitsukiven and Feiourm; there are no AI-generated images. Much of the West March writing (the World Lore summary, most rules, new stat blocks and the handouts) and the website were made with an AI assistant from that material. The [AI Disclosure](AI-DISCLOSURE.md) lists exactly what came from where, file by file.",
   "t": "El mundo, su trasfondo, sus personajes y la fuente Vraki son obra humana de Deovandski Skibinski Junior, y todo el arte es de los ilustradores de la serie, Mitsukiven y Feiourm; no hay imágenes generadas por IA. Gran parte de los textos de la West March (el resumen del trasfondo del mundo, la mayoría de las reglas, los bloques de estadísticas nuevos y el material) y la web se hicieron con un asistente de IA a partir de ese material. La [declaración sobre IA](AI-DISCLOSURE.md) detalla exactamente de dónde viene cada cosa, archivo por archivo."
  },
+ "3ee738bf1124": {
+  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) or a spinning picture under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs, spins and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
+  "t": "Una cubierta a pantalla completa mientras carga la página: un personaje de pixel art (dibujado a partir de formas de 32 × 32, sin archivo de imagen) o una imagen que gira, bajo un bocadillo. Se retira cuando la página está dibujada y sus fuentes han cargado (nunca más de 8 s), al instante al volver atrás, y nunca aparece sin JavaScript; solo salta, gira y parpadea sin movimiento reducido. Se configura con atributos de datos; sin bibliotecas. Adaptado del PixelLoader de Deovandski/Deovandski."
+ },
  "3f23f466c801": {
   "en": "What is a West Marches campaign?",
   "t": "¿Qué es una campaña West Marches?"
@@ -203,6 +207,10 @@
   "en": "An old-school computer terminal (green on black, amber headings, scan lines, a blinking cursor) that types its lines out in about 2 seconds; click or any key shows it all, and reduced motion shows it at once. Always left to right. Set up from data attributes; no libraries. Ported from Deovandski-repo-template's TerminalScreen.",
   "t": "Un terminal de ordenador de los de antes (verde sobre negro, títulos en ámbar, líneas de barrido, un cursor que parpadea) que escribe sus líneas en unos 2 segundos; un clic o cualquier tecla lo muestra todo, y con movimiento reducido aparece todo de golpe. Siempre de izquierda a derecha. Se configura con atributos de datos; sin bibliotecas. Adaptado del TerminalScreen de Deovandski-repo-template."
  },
+ "9d4016f0678c": {
+  "en": "Every visit to the site (the Forway emblem spins under \"Please wait a sec\")",
+  "t": "Cada visita a la web (el emblema de Forway gira bajo «Espera un segundo»)"
+ },
  "a0ae90bcaaa5": {
   "en": "[pwa.js](site/js/pwa.js), [sw.js](sw.js), [manifest](site/manifest.webmanifest)",
   "t": "[pwa.js](site/js/pwa.js), [sw.js](sw.js), [manifest](site/manifest.webmanifest)"
@@ -235,10 +243,6 @@
   "en": "Shows distances in feet and miles or in meters and kilometers (`30 ft` → `9 m`, `1 mile` → `1.5 km`, the D&D metric convention), in English, Spanish, Portuguese, Japanese, Chinese, Korean or Arabic text, plus a picker to switch. Converts a part of the page and anything added to it later, and switching back restores the original text. Set up from data attributes; no libraries.",
   "t": "Muestra las distancias en pies y millas o en metros y kilómetros (`30 ft` → `9 m`, `1 mile` → `1.5 km`, la conversión métrica de D&D), en textos en inglés, español, portugués, japonés, chino, coreano o árabe, con un selector para cambiar. Convierte una parte de la página y todo lo que se le añada después, y al volver se recupera el texto original. Se configura con atributos de datos; sin bibliotecas."
  },
- "b7c6ae0ade29": {
-  "en": "Every visit to the site (Peeta says \"Please wait a sec\")",
-  "t": "Cada visita a la web (Peeta dice «Espera un segundo»)"
- },
  "bbd935af3549": {
   "en": "The whole site (offline status in the save menu, handouts, travel map; the Install app button is InstallApp)",
   "t": "Toda la web (estado sin conexión en el menú de guardado, material, mapa de viaje; el botón Instalar aplicación es InstallApp)"
@@ -258,10 +262,6 @@
  "c1cde754c253": {
   "en": "Summary of the world: calendar, money, laws, peoples, kingdoms, cities, factions, soul energy, nari gels, beasts, history, famous people, food and festivals",
   "t": "Resumen del mundo: calendario, dinero, leyes, pueblos, reinos, ciudades, facciones, energía del alma, geles de nari, bestias, historia, gente famosa, comida y fiestas"
- },
- "c3a8365de0c2": {
-  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
-  "t": "Una cubierta a pantalla completa mientras carga la página: un personaje de pixel art (dibujado a partir de formas de 32 × 32, sin archivo de imagen) bajo un bocadillo. Se retira cuando la página está dibujada y sus fuentes han cargado (nunca más de 8 s), al instante al volver atrás, y nunca aparece sin JavaScript; solo salta y parpadea sin movimiento reducido. Se configura con atributos de datos; sin bibliotecas. Adaptado del PixelLoader de Deovandski/Deovandski."
  },
  "c837ad0fb7f7": {
   "en": "Stats for nerds (Settings › DEBUG)",

@@ -95,6 +95,10 @@
   "en": "The world, its lore, characters and the Vraki font are human-made by Deovandski Skibinski Junior, and all the art is by the series' illustrators, Mitsukiven and Feiourm; there are no AI-generated images. Much of the West March writing (the World Lore summary, most rules, new stat blocks and the handouts) and the website were made with an AI assistant from that material. The [AI Disclosure](AI-DISCLOSURE.md) lists exactly what came from where, file by file.",
   "t": "世界、その設定、キャラクター、Vrakiフォントは、Deovandski Skibinski Juniorによる人の手の作品で、絵はすべてシリーズのイラストレーター、MitsukivenとFeiourmによるもの。AIが生成した画像はない。ウェストマーチの文章の多く（世界設定のまとめ、ほとんどのルール、新しいデータ、配布物）とウェブサイトは、その素材をもとにAIアシスタントと作った。[AIの使用についての説明](AI-DISCLOSURE.md)に、何がどこから来たのかをファイルごとに正確に載せている。"
  },
+ "3ee738bf1124": {
+  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) or a spinning picture under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs, spins and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
+  "t": "ページの読み込み中に全画面を覆うカバー。ピクセルアートのキャラクター（32 × 32 の図形から描くので画像ファイルなし）か回転する画像が吹き出しの下に出る。ページが描かれてフォントがそろったら消え（長くても8秒）、戻るボタンではすぐ消え、JavaScript がなければ出ない。動きを減らす設定でなければ、跳ねたり回ったり点滅したりする。データ属性で設定し、ライブラリは使わない。Deovandski/Deovandski の PixelLoader から移植。"
+ },
  "3f23f466c801": {
   "en": "What is a West Marches campaign?",
   "t": "ウェストマーチ形式のキャンペーンとは？"
@@ -203,6 +207,10 @@
   "en": "An old-school computer terminal (green on black, amber headings, scan lines, a blinking cursor) that types its lines out in about 2 seconds; click or any key shows it all, and reduced motion shows it at once. Always left to right. Set up from data attributes; no libraries. Ported from Deovandski-repo-template's TerminalScreen.",
   "t": "昔ながらのコンピューター端末（黒地に緑、琥珀色の見出し、走査線、点滅するカーソル）が、約2秒で行を打ち出す。クリックかキーで全部を表示し、動きを減らす設定ではすぐに全部を表示する。常に左から右。データ属性で設定し、ライブラリは使わない。Deovandski-repo-template の TerminalScreen から移植。"
  },
+ "9d4016f0678c": {
+  "en": "Every visit to the site (the Forway emblem spins under \"Please wait a sec\")",
+  "t": "サイトを開くたび（フォーウェイの紋章が「ちょっと待ってね」の下で回る）"
+ },
  "a0ae90bcaaa5": {
   "en": "[pwa.js](site/js/pwa.js), [sw.js](sw.js), [manifest](site/manifest.webmanifest)",
   "t": "[pwa.js](site/js/pwa.js)、[sw.js](sw.js)、[manifest](site/manifest.webmanifest)"
@@ -235,10 +243,6 @@
   "en": "Shows distances in feet and miles or in meters and kilometers (`30 ft` → `9 m`, `1 mile` → `1.5 km`, the D&D metric convention), in English, Spanish, Portuguese, Japanese, Chinese, Korean or Arabic text, plus a picker to switch. Converts a part of the page and anything added to it later, and switching back restores the original text. Set up from data attributes; no libraries.",
   "t": "距離をフィートとマイル、またはメートルとキロメートルで表示する（`30 ft` → `9 m`、`1 mile` → `1.5 km`、D&Dのメートル法の換算）。英語、スペイン語、ポルトガル語、日本語、中国語、韓国語、アラビア語の文章に対応し、切り替え用のピッカーも付く。ページの一部と、あとから追加された内容も変換し、元に戻すと元の文章が戻る。データ属性で設定し、ライブラリは使わない。"
  },
- "b7c6ae0ade29": {
-  "en": "Every visit to the site (Peeta says \"Please wait a sec\")",
-  "t": "サイトを開くたび（ピータが「ちょっと待ってね」と言う）"
- },
  "bbd935af3549": {
   "en": "The whole site (offline status in the save menu, handouts, travel map; the Install app button is InstallApp)",
   "t": "サイト全体（保存メニューのオフライン表示、配布物、旅の地図。アプリのインストールボタンは InstallApp）"
@@ -258,10 +262,6 @@
  "c1cde754c253": {
   "en": "Summary of the world: calendar, money, laws, peoples, kingdoms, cities, factions, soul energy, nari gels, beasts, history, famous people, food and festivals",
   "t": "世界のまとめ：暦、お金、法律、種族、王国、都市、派閥、魂のエネルギー、ナリジェル、魔獣、歴史、有名人、食べ物と祭り"
- },
- "c3a8365de0c2": {
-  "en": "A full-screen cover while the page loads: a pixel-art sprite (drawn from 32 × 32 shapes, no image file) under a speech bubble. Lifts once the page is drawn and its fonts are in (never more than 8 s), at once on Back, and never shows without JavaScript; bobs and blinks only without reduced motion. Set up from data attributes; no libraries. Ported from Deovandski/Deovandski's PixelLoader.",
-  "t": "ページの読み込み中に全画面を覆うカバー。ピクセルアートのキャラクター（32 × 32 の図形から描くので画像ファイルなし）が吹き出しの下に立つ。ページが描かれてフォントがそろったら消え（長くても8秒）、戻るボタンではすぐ消え、JavaScript がなければ出ない。動きを減らす設定でなければ、跳ねて点滅する。データ属性で設定し、ライブラリは使わない。Deovandski/Deovandski の PixelLoader から移植。"
  },
  "c837ad0fb7f7": {
   "en": "Stats for nerds (Settings › DEBUG)",
