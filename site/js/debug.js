@@ -324,7 +324,8 @@
     await new Promise((r) => setTimeout(r, Math.max(0, 1050 - performance.now()))); // a first frame-rate count
     live();
     term.addEventListener("terminal:done", () => {
-      setInterval(() => { fps = frames; frames = 0; live(); }, 1000);
+      // Once a second while the tab is showing (no redraws for a hidden tab).
+      setInterval(() => { if (document.hidden) { frames = 0; return; } fps = frames; frames = 0; live(); }, 1000);
     }, { once: true });
     if (window.TerminalScreen) window.TerminalScreen.mount(term);
     term.dispatchEvent(new CustomEvent("terminal:start"));

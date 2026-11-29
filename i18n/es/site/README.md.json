@@ -31,6 +31,10 @@
   "en": "The website",
   "t": "La web"
  },
+ "0edb88e12d72": {
+  "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
+  "t": "`tools/fonts.py` — crea las fuentes WOFF2 pequeñas de `site/fonts/` a partir de los originales de TeX Gyre"
+ },
  "1c08d79c7d17": {
   "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
   "t": "**Google Search Console:** `google0c08003a2b869d98.html`, en la raíz del repositorio, demuestra a Google que la web es de Deovandski. El flujo de trabajo lo copia a la web por su nombre. No lo borres ni lo cambies nunca: Google lo vuelve a comprobar de vez en cuando, y sin él la web deja de estar verificada."
@@ -243,10 +247,6 @@
   "en": "**Party.** HP, temp HP, Soul Points, exhaustion, conditions, revival debt and death tracking, shared with the travel planner's fights.",
   "t": "**Grupo.** HP, HP temporales, Soul Points, cansancio, estados, deuda de resurrección y seguimiento de la muerte, compartidos con los combates del planificador de viajes."
  },
- "b738bde86d8e": {
-  "en": "`site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn, unmodified (GUST Font License, see `GUST-FONT-LICENSE.txt`). The Vraki font and the art come from the `Handouts/source/assets` folder.",
-  "t": "`site/fonts/` — TeX Gyre Schola y TeX Gyre Heros Cn, sin modificar (GUST Font License, ver `GUST-FONT-LICENSE.txt`). La fuente Vraki y el arte vienen de la carpeta `Handouts/source/assets`."
- },
  "bd9e20382f78": {
   "en": "Its step summary also lists how big the deployed site is and what fills it (about 80 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB). The workflows use the Node 24 releases of GitHub's actions.",
   "t": "Su resumen también indica cuánto ocupa la web desplegada y qué la llena (unos 80 MB, sobre todo el mapa para imprimir de 34 MB y el material en siete idiomas; el límite de Pages es de 1 GB). Los flujos de trabajo usan las versiones de Node 24 de las acciones de GitHub."
@@ -335,9 +335,17 @@
   "en": "Change a route's length, or add a route",
   "t": "Cambiar la longitud de una ruta o añadir una ruta"
  },
+ "ebe9a6c9e97e": {
+  "en": "`site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn (GUST Font License, see `GUST-FONT-LICENSE.txt`): the unmodified originals in `source/`, and the small WOFF2 copies the site loads, cut down to the characters it uses and renamed \"VWM\" as the license asks (`MANIFEST-vwm.txt`, made by `tools/fonts.py`). The Vraki font and the art come from the `Handouts/source/assets` folder.",
+  "t": "`site/fonts/` — TeX Gyre Schola y TeX Gyre Heros Cn (GUST Font License, ver `GUST-FONT-LICENSE.txt`): los originales sin modificar en `source/`, y las copias WOFF2 pequeñas que carga la web, recortadas a los caracteres que usa y renombradas \"VWM\" como pide la licencia (`MANIFEST-vwm.txt`, creadas por `tools/fonts.py`). La fuente Vraki y el arte vienen de la carpeta `Handouts/source/assets`."
+ },
  "ee0d90b0fb86": {
   "en": "Edit the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table). The travel map page and the travel planner read it directly.",
   "t": "Edita la tabla **Route lengths** de `Maps/README.md` (From, To, Circles, On the map, Encounter table). La página del mapa de viaje y el planificador de viajes la leen directamente."
+ },
+ "f164e463e3f4": {
+  "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",
+  "t": "`site/js/side-drawer.js` y `site/css/side-drawer.css` — el menú lateral como cajón a 900px o menos (un componente reutilizable)"
  },
  "fe7c0b8f9905": {
   "en": "`site/js/lang-picker.js` and `site/css/lang-picker.css` — the language list in Settings (a reusable component)",

@@ -111,6 +111,10 @@
   "en": "Files",
   "t": "파일"
  },
+ "516f304324e8": {
+  "en": "SideDrawer",
+  "t": "SideDrawer"
+ },
  "51f0f55d762f": {
   "en": "What it is",
   "t": "무엇인가"
@@ -255,6 +259,14 @@
   "en": "The whole site",
   "t": "사이트 전체"
  },
+ "bf3e97c9f5e9": {
+  "en": "A page's side menu that becomes a drawer on narrow screens, behind a ☰ button: Esc closes it and puts focus back on the button, a press outside it or following a link closes it, rows are 44px, it slides in unless reduced motion is on, and comes from the right in a right-to-left page. Wide, it stays a normal sidebar. Set up from data attributes; no libraries, no scroll or resize listeners. Follows the header-menu standard of Deovandski-repo-template#23.",
+  "t": "페이지의 옆 메뉴가 좁은 화면에서는 ☰ 버튼 뒤에 숨은 서랍이 된다. Esc로 닫으면 포커스가 버튼으로 돌아오고, 바깥을 누르거나 링크를 따라가도 닫힌다. 줄 높이는 44px이며, 동작 줄이기 설정이 아니면 미끄러져 나오고, 오른쪽에서 왼쪽으로 읽는 페이지에서는 오른쪽에서 나온다. 넓은 화면에서는 보통 사이드바 그대로다. 데이터 속성으로 설정하고 라이브러리도, 스크롤·크기 조절 리스너도 쓰지 않는다. Deovandski-repo-template#23의 헤더 메뉴 표준을 따른다."
+ },
+ "bf5fec24a2ad": {
+  "en": "[side-drawer.js](site/js/side-drawer.js), [side-drawer.css](site/css/side-drawer.css)",
+  "t": "[side-drawer.js](site/js/side-drawer.js), [side-drawer.css](site/css/side-drawer.css)"
+ },
  "bf6840167bfd": {
   "en": "Travel map page, the Maps page",
   "t": "여행 지도 페이지, 지도 페이지"
@@ -266,6 +278,10 @@
  "c837ad0fb7f7": {
   "en": "Stats for nerds (Settings › DEBUG)",
   "t": "전문가용 통계(설정 › DEBUG)"
+ },
+ "c893738befbb": {
+  "en": "The site menu on phones and small tablets",
+  "t": "휴대폰과 작은 태블릿에서의 사이트 메뉴"
  },
  "cc5640254b75": {
   "en": "Zoom-and-pan viewer for one big picture: drag, pinch, Ctrl + scroll, keyboard, full screen, and a sharper copy loaded when you zoom in. Set up from data attributes; no libraries.",

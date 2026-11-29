@@ -118,12 +118,9 @@
     });
   }
 
-  function toggleNav(force) {
-    const open = force != null ? force : !document.body.classList.contains("nav-open");
-    document.body.classList.toggle("nav-open", open);
-    document.querySelector(".menu-btn").setAttribute("aria-expanded", String(open));
-  }
-  const closeNav = () => toggleNav(false);
+  // The side menu is a drawer on phones (site/js/side-drawer.js): it opens from the ☰ button, and closes itself on
+  // Esc, a press outside it or following a link. Pages close it too when they change.
+  const closeNav = () => { const n = document.getElementById("sidenav"); if (window.SideDrawer && n) window.SideDrawer.close(n, { focus: false }); };
 
   function setRole(role) {
     store.state.role = role === "dm" ? "dm" : "player";
@@ -503,12 +500,6 @@
 
   /* ================= events ================= */
   function onClick(ev) {
-    // With the menu open on a phone, a tap outside it just closes it.
-    if (document.body.classList.contains("nav-open") && !ev.target.closest(".sidenav, .menu-btn")) {
-      ev.preventDefault();
-      closeNav();
-      return;
-    }
     let el = ev.target.closest("[data-action]");
     // Fields and forms act on change/input/submit, not on click. Treating a click on an open
     // dropdown as an action re-drew the page and closed the dropdown.
@@ -521,7 +512,6 @@
     if (!el.closest("#settings-menu") && el.dataset.action !== "settings") settingsMenu(false);
     const a = el.dataset.action;
     switch (a) {
-      case "toggle-nav": toggleNav(); return;
       case "role": {
         ev.preventDefault();
         setRole(el.dataset.role);
@@ -638,7 +628,7 @@
     document.addEventListener("change", onChange);
     document.addEventListener("submit", onSubmit);
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") { openTray(false); dataMenu(false); settingsMenu(false); closeNav(); }
+      if (e.key === "Escape") { openTray(false); dataMenu(false); settingsMenu(false); } // the side menu closes itself
       if (e.key === "/" && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); document.getElementById("q").focus(); }
     });
     window.addEventListener("hashchange", () => render());

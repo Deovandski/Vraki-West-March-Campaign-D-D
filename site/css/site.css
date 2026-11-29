@@ -3,11 +3,13 @@
    mark rank and meaning, and the page is a clean, cool form you fill in at the embassy counter.
    Type: TeX Gyre Schola (an official-forms serif) for reading, TeX Gyre Heros Cn for controls and numbers. */
 
-@font-face { font-family: "Schola"; src: url("../fonts/texgyreschola-regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Schola"; src: url("../fonts/texgyreschola-bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Schola"; src: url("../fonts/texgyreschola-italic.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "HerosCn"; src: url("../fonts/texgyreheroscn-regular.otf") format("opentype"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "HerosCn"; src: url("../fonts/texgyreheroscn-bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
+/* The text fonts: TeX Gyre Schola and Heros Cn, cut down to the characters the site uses and made WOFF2
+   (site/fonts/MANIFEST-vwm.txt, made by tools/fonts.py). unicode-range: only text that needs them downloads them. */
+@font-face { font-family: "Schola"; src: url("../fonts/vwm-schola-regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0000-017F, U+2000-206F, U+20AC, U+2150-218F, U+2190-21FF, U+2212, U+2264-2265; }
+@font-face { font-family: "Schola"; src: url("../fonts/vwm-schola-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0000-017F, U+2000-206F, U+20AC, U+2150-218F, U+2190-21FF, U+2212, U+2264-2265; }
+@font-face { font-family: "Schola"; src: url("../fonts/vwm-schola-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; unicode-range: U+0000-017F, U+2000-206F, U+20AC, U+2150-218F, U+2190-21FF, U+2212, U+2264-2265; }
+@font-face { font-family: "HerosCn"; src: url("../fonts/vwm-heroscn-regular.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0000-017F, U+2000-206F, U+20AC, U+2150-218F, U+2190-21FF, U+2212, U+2264-2265; }
+@font-face { font-family: "HerosCn"; src: url("../fonts/vwm-heroscn-bold.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0000-017F, U+2000-206F, U+20AC, U+2150-218F, U+2190-21FF, U+2212, U+2264-2265; }
 @font-face { font-family: "Vraki"; src: url("../../Handouts/source/assets/VrakiHusbandOutWorldSeries-Rg.ttf") format("truetype"); font-display: swap; }
 
 :root {
@@ -646,13 +648,12 @@ table.best .sb-row td { padding: 0 12px 12px; background: var(--leaf); }
   .brand img { flex: 0 0 auto; }
   .brand-name { overflow: hidden; text-overflow: ellipsis; }
   .search { min-width: 0; }
-  /* The menu slides in below the top bar, scrolls on its own, and dims the page behind it. */
-  .sidenav { position: fixed; z-index: 26; top: var(--top-h); bottom: 0; left: 0; width: min(320px, 86vw);
-    transform: translateX(-102%); transition: transform 0.2s ease, visibility 0s linear 0.2s; overflow-y: auto; overscroll-behavior: contain; visibility: hidden; }
+  /* The menu is a drawer (site/js/side-drawer.js): it slides in below the top bar, scrolls on its own and dims
+     the page behind it. Rows are 44px high, thumb-sized. */
+  .sidenav { --side-drawer-top: var(--top-h); --side-drawer-width: min(320px, 86vw); --side-drawer-z: 26; }
   .nav-inner { position: static; max-height: none; padding-bottom: 40px; }
-  body.nav-open { overflow: hidden; }
-  body.nav-open .sidenav { transform: none; visibility: visible; transition: transform 0.2s ease; }
-  body.nav-open::after { content: ""; position: fixed; z-index: 25; left: 0; right: 0; bottom: 0; top: var(--top-h); background: rgba(0, 0, 0, 0.5); }
+  .sidenav a, .navgroup summary { min-height: 44px; display: flex; align-items: center; box-sizing: border-box; }
+  .navgroup summary { margin-top: 4px; margin-bottom: 0; }
   .save-status { display: none; }
   .hero { grid-template-columns: minmax(0, 1fr); }
   .home-grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
@@ -777,10 +778,6 @@ body.page-terminal .site-footer a:hover { color: #b6ffa6; }
 [dir="rtl"] .skip:focus { right: 8px; }
 [dir="rtl"] .l-total { text-align: left; }
 [dir="rtl"] .route li + li::before { right: auto; left: calc(50% + 46px); }
-@media (max-width: 900px) {
-  [dir="rtl"] .sidenav { left: auto; right: 0; transform: translateX(102%); }
-  [dir="rtl"] body.nav-open .sidenav { transform: none; }
-}
 @media (max-width: 560px) {
   [dir="rtl"] .route li + li::before { left: calc(50% + 38px); }
 }

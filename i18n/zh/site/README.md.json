@@ -31,6 +31,10 @@
   "en": "The website",
   "t": "网站"
  },
+ "0edb88e12d72": {
+  "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
+  "t": "`tools/fonts.py` — 用 TeX Gyre 原版生成 `site/fonts/` 里的小号 WOFF2 字体"
+ },
  "1c08d79c7d17": {
   "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
   "t": "**Google Search Console：** 仓库顶层的`google0c08003a2b869d98.html`向Google证明这个网站属于Deovandski。工作流会按文件名把它复制到网站上。千万不要删除或修改它：Google会不时重新检查，没有它网站就不再处于已验证状态。"
@@ -243,10 +247,6 @@
   "en": "**Party.** HP, temp HP, Soul Points, exhaustion, conditions, revival debt and death tracking, shared with the travel planner's fights.",
   "t": "**队伍。** HP、临时HP、灵魂点数、力竭、状态、复活债和死亡记录，与旅行计划中的战斗共享。"
  },
- "b738bde86d8e": {
-  "en": "`site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn, unmodified (GUST Font License, see `GUST-FONT-LICENSE.txt`). The Vraki font and the art come from the `Handouts/source/assets` folder.",
-  "t": "`site/fonts/`——TeX Gyre Schola和TeX Gyre Heros Cn，未经修改（GUST Font License，见`GUST-FONT-LICENSE.txt`）。Vraki字体和美术来自`Handouts/source/assets`文件夹。"
- },
  "bd9e20382f78": {
   "en": "Its step summary also lists how big the deployed site is and what fills it (about 80 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB). The workflows use the Node 24 releases of GitHub's actions.",
   "t": "它的步骤摘要还会列出部署的网站有多大、里面都是什么（约80 MB，大部分是34 MB的打印用地图和7种语言的道具；Pages的上限是1 GB）。工作流使用GitHub各个action的Node 24版本。"
@@ -335,9 +335,17 @@
   "en": "Change a route's length, or add a route",
   "t": "修改一条路线的长度，或添加一条路线"
  },
+ "ebe9a6c9e97e": {
+  "en": "`site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn (GUST Font License, see `GUST-FONT-LICENSE.txt`): the unmodified originals in `source/`, and the small WOFF2 copies the site loads, cut down to the characters it uses and renamed \"VWM\" as the license asks (`MANIFEST-vwm.txt`, made by `tools/fonts.py`). The Vraki font and the art come from the `Handouts/source/assets` folder.",
+  "t": "`site/fonts/`——TeX Gyre Schola和TeX Gyre Heros Cn（GUST Font License，见`GUST-FONT-LICENSE.txt`）：`source/` 里是未经修改的原版，网站加载的是精简过的 WOFF2 版本，只保留网站用到的字符，并按许可证的要求改名为“VWM”（`MANIFEST-vwm.txt`，由 `tools/fonts.py` 生成）。Vraki字体和美术来自`Handouts/source/assets`文件夹。"
+ },
  "ee0d90b0fb86": {
   "en": "Edit the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table). The travel map page and the travel planner read it directly.",
   "t": "编辑`Maps/README.md`中的**Route lengths**表格（From、To、Circles、On the map、Encounter table）。旅行地图页面和旅行计划会直接读取它。"
+ },
+ "f164e463e3f4": {
+  "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",
+  "t": "`site/js/side-drawer.js` 和 `site/css/side-drawer.css` — 在900px及以下把侧边菜单变成抽屉（一个可复用组件）"
  },
  "fe7c0b8f9905": {
   "en": "`site/js/lang-picker.js` and `site/css/lang-picker.css` — the language list in Settings (a reusable component)",
