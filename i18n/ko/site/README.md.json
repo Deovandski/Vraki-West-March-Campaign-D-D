@@ -31,6 +31,10 @@
   "en": "The website",
   "t": "웹사이트"
  },
+ "0edb88e12d72": {
+  "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
+  "t": "`tools/fonts.py` — TeX Gyre 원본으로 `site/fonts/`의 작은 WOFF2 글꼴을 만든다"
+ },
  "1c08d79c7d17": {
   "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
   "t": "**Google Search Console:** 저장소 맨 위의 `google0c08003a2b869d98.html`는 이 사이트가 Deovandski의 것임을 Google에 증명한다. 워크플로가 이름을 지정해 사이트로 복사한다. 절대 지우거나 바꾸지 말 것: Google이 가끔 다시 확인하며, 이 파일이 없으면 사이트 인증이 풀린다."
@@ -243,10 +247,6 @@
   "en": "**Party.** HP, temp HP, Soul Points, exhaustion, conditions, revival debt and death tracking, shared with the travel planner's fights.",
   "t": "**파티.** HP, 임시 HP, 소울 포인트, 탈진, 상태, 부활 빚과 죽음 기록. 여행 계획의 전투와 공유된다."
  },
- "b738bde86d8e": {
-  "en": "`site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn, unmodified (GUST Font License, see `GUST-FONT-LICENSE.txt`). The Vraki font and the art come from the `Handouts/source/assets` folder.",
-  "t": "`site/fonts/` — TeX Gyre Schola와 TeX Gyre Heros Cn, 수정하지 않음(GUST Font License, `GUST-FONT-LICENSE.txt` 참고). Vraki 글꼴과 그림은 `Handouts/source/assets` 폴더에서 가져온다."
- },
  "bd9e20382f78": {
   "en": "Its step summary also lists how big the deployed site is and what fills it (about 80 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB). The workflows use the Node 24 releases of GitHub's actions.",
   "t": "단계 요약에는 배포되는 사이트의 크기와 무엇이 그 크기를 차지하는지도 나온다(약 80 MB, 대부분 34 MB짜리 인쇄용 지도와 7개 언어의 배포물이며, Pages 한도는 1 GB). 워크플로는 GitHub 액션의 Node 24 버전을 쓴다."
@@ -335,9 +335,17 @@
   "en": "Change a route's length, or add a route",
   "t": "경로 길이를 바꾸거나 경로 추가하기"
  },
+ "ebe9a6c9e97e": {
+  "en": "`site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn (GUST Font License, see `GUST-FONT-LICENSE.txt`): the unmodified originals in `source/`, and the small WOFF2 copies the site loads, cut down to the characters it uses and renamed \"VWM\" as the license asks (`MANIFEST-vwm.txt`, made by `tools/fonts.py`). The Vraki font and the art come from the `Handouts/source/assets` folder.",
+  "t": "`site/fonts/` — TeX Gyre Schola와 TeX Gyre Heros Cn(GUST Font License, `GUST-FONT-LICENSE.txt` 참고): `source/`에 있는 수정하지 않은 원본과, 사이트가 불러오는 작은 WOFF2 사본(사이트가 쓰는 글자만 남기고, 라이선스의 요청에 따라 \"VWM\"으로 이름을 바꿈. `MANIFEST-vwm.txt`, `tools/fonts.py`로 만듦). Vraki 글꼴과 그림은 `Handouts/source/assets` 폴더에서 가져온다."
+ },
  "ee0d90b0fb86": {
   "en": "Edit the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table). The travel map page and the travel planner read it directly.",
   "t": "`Maps/README.md`의 **Route lengths** 표(From, To, Circles, On the map, Encounter table)를 고친다. 여행 지도 페이지와 여행 계획이 그것을 바로 읽는다."
+ },
+ "f164e463e3f4": {
+  "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",
+  "t": "`site/js/side-drawer.js`와 `site/css/side-drawer.css` — 900px 이하에서 옆 메뉴를 서랍으로 만든다(재사용 가능한 컴포넌트)"
  },
  "fe7c0b8f9905": {
   "en": "`site/js/lang-picker.js` and `site/css/lang-picker.css` — the language list in Settings (a reusable component)",

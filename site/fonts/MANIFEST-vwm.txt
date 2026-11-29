@@ -1,0 +1,13 @@
+VWM fonts: the website's text fonts (Vraki West March)
+
+Derived from TeX Gyre Schola and TeX Gyre Heros Cn (GUST e-foundry, GUST Font License, see GUST-FONT-LICENSE.txt),
+as the license asks: cut down to the characters the site uses (Latin with accents, punctuation, arrows, fractions,
+U+0000-017F, U+2000-206F, U+20AC, U+2150-218F, U+2190-21FF, U+2212, U+2264-2265), converted to WOFF2, and renamed
+("TeX Gyre" -> "VWM" in the files and in the fonts' own names). Made by tools/fonts.py from the unmodified
+originals in source/ (which the website doesn't load or deploy).
+
+  vwm-schola-regular.woff2    from source/texgyreschola-regular.otf
+  vwm-schola-bold.woff2       from source/texgyreschola-bold.otf
+  vwm-schola-italic.woff2     from source/texgyreschola-italic.otf
+  vwm-heroscn-regular.woff2   from source/texgyreheroscn-regular.otf
+  vwm-heroscn-bold.woff2      from source/texgyreheroscn-bold.otf

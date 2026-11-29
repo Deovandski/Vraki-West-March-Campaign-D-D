@@ -23,6 +23,7 @@
 <link rel="stylesheet" href="site/css/units.css">
 <link rel="stylesheet" href="site/css/install-app.css">
 <link rel="stylesheet" href="site/css/pixel-loader.css">
+<link rel="stylesheet" href="site/css/side-drawer.css">
 <!-- Early, without defer: it keeps the browser's install offer even if that comes before the rest loads. -->
 <script src="site/js/install-app.js"></script>
 <link rel="stylesheet" href="site/css/photo-viewer.css">
@@ -42,7 +43,7 @@
 <noscript><style>[data-pixel-loader]{display:none!important}</style></noscript>
 <a class="skip" href="#main" data-i18n>Skip to content</a>
 <header class="topbar">
-  <button class="icon-btn menu-btn" data-action="toggle-nav" aria-label="Open the menu" aria-expanded="false" data-i18n-attr="aria-label">
+  <button class="icon-btn menu-btn" data-side-drawer-toggle="sidenav" aria-label="Open the menu" aria-expanded="false" data-i18n-attr="aria-label">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
   </button>
   <a class="brand" href="#/" aria-label="Vraki West March home" data-i18n-attr="aria-label">
@@ -108,7 +109,7 @@
 <div class="lang-banner" id="lang-banner" hidden></div>
 
 <div class="layout">
-  <nav class="sidenav" id="sidenav" aria-label="Site" data-i18n-attr="aria-label"></nav>
+  <nav class="sidenav side-drawer" id="sidenav" aria-label="Site" data-i18n-attr="aria-label" data-side-drawer data-breakpoint="900px"></nav>
   <main id="main" tabindex="-1">
     <noscript>
       <div class="page noscript-note">
@@ -174,6 +175,7 @@
 <script src="site/vendor/marked.umd.js"></script>
 <script src="site/js/i18n.js"></script>
 <script src="site/js/parse.js"></script>
+<script src="site/js/side-drawer.js"></script>
 <script src="site/js/core.js"></script>
 <script src="site/js/content.js"></script>
 <script src="site/js/app.js"></script>

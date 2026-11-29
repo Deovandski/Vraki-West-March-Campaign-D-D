@@ -83,7 +83,10 @@ self.addEventListener('install', (event) => {
       const css = await (await cache.match(f)).text();
       urlsInCss(css, f).forEach((u) => more.add(u));
     }
-    await Promise.allSettled([...more].map((f) => cache.add(new Request(f, { cache: 'no-cache' }))));
+    // Each file once: the page already links some of these (the manifest, an icon), so skip what's saved.
+    const todo = [];
+    for (const f of more) if (!(await cache.match(f))) todo.push(f);
+    await Promise.allSettled(todo.map((f) => cache.add(new Request(f, { cache: 'no-cache' }))));
     await self.skipWaiting();
   })());
 });

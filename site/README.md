@@ -93,6 +93,8 @@ Then open http://localhost:8000. (If you do open `index.html` directly, the site
 - `site/js/i18n.js` — the translations: splits pages into pieces, finds each piece's translation and picks the language (works in the browser and in Node)
 - `site/js/lang-picker.js` and `site/css/lang-picker.css` — the language list in Settings (a reusable component)
 - `debug/index.html`, `site/js/debug.js` and `site/js/terminal-screen.js` + `site/css/terminal-screen.css` — **Stats for nerds** (Settings › DEBUG): build, device, network and translation details typed out like an old terminal (the terminal is a reusable component). It reads `stats.json`, which `tools/stats.js` writes when the site is deployed. Not for search engines (noindex, not in the sitemap or llms.txt); it saves and sends nothing
+- `site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)
+- `tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals
 - `site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: the Forway emblem (art by Mitsukiven & Feiourm) spins under "Please wait a sec" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)
 - `site/js/lang-boot.js` — picks the language and theme before a page draws (shared by `index.html` and `debug/index.html`)
 - `site/js/install-app.js` and `site/css/install-app.css` — the Install app button and hints in Settings (a reusable component)
@@ -104,7 +106,7 @@ Then open http://localhost:8000. (If you do open `index.html` directly, the site
 - `site/manifest.webmanifest` and `site/icons/` — the app's name, colours, icons (made from the Forway emblem) and shortcuts
 - `site/js/pwa.js` — registers the service worker and runs the install button, the iPhone hint, the offline status and the "save for offline" buttons (a reusable component)
 - `site/vendor/marked.umd.js` — [marked](https://github.com/markedjs/marked), the Markdown renderer (MIT License, see `LICENSE-marked.md`)
-- `site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn, unmodified (GUST Font License, see `GUST-FONT-LICENSE.txt`). The Vraki font and the art come from the `Handouts/source/assets` folder.
+- `site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn (GUST Font License, see `GUST-FONT-LICENSE.txt`): the unmodified originals in `source/`, and the small WOFF2 copies the site loads, cut down to the characters it uses and renamed "VWM" as the license asks (`MANIFEST-vwm.txt`, made by `tools/fonts.py`). The Vraki font and the art come from the `Handouts/source/assets` folder.
 
 The site's code and text are AI-assisted; see the [AI Disclosure](../AI-DISCLOSURE.md).
 

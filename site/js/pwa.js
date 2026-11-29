@@ -108,7 +108,10 @@
 
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
     window.addEventListener("load", () => {
-      navigator.serviceWorker.register(swFile, { scope }).catch(() => {});
+      // Register once the browser is idle after loading, so saving the site for offline use (about 2 MB) never
+      // competes with the page's own first load.
+      const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1500));
+      idle(() => navigator.serviceWorker.register(swFile, { scope }).catch(() => {}), { timeout: 4000 });
       navigator.serviceWorker.ready.then(() => {
         const mark = () => { ready = !!navigator.serviceWorker.controller; refresh(); if (ready) window.dispatchEvent(new Event("pwa:ready")); };
         if (navigator.serviceWorker.controller) mark();

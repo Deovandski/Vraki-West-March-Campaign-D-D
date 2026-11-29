@@ -111,6 +111,10 @@
   "en": "Files",
   "t": "文件"
  },
+ "516f304324e8": {
+  "en": "SideDrawer",
+  "t": "SideDrawer"
+ },
  "51f0f55d762f": {
   "en": "What it is",
   "t": "是什么"
@@ -255,6 +259,14 @@
   "en": "The whole site",
   "t": "整个网站"
  },
+ "bf3e97c9f5e9": {
+  "en": "A page's side menu that becomes a drawer on narrow screens, behind a ☰ button: Esc closes it and puts focus back on the button, a press outside it or following a link closes it, rows are 44px, it slides in unless reduced motion is on, and comes from the right in a right-to-left page. Wide, it stays a normal sidebar. Set up from data attributes; no libraries, no scroll or resize listeners. Follows the header-menu standard of Deovandski-repo-template#23.",
+  "t": "页面的侧边菜单在窄屏上变成藏在 ☰ 按钮后的抽屉：按 Esc 关闭并把焦点放回按钮，点击外面或打开一个链接也会关闭；每行44px高；不开启减少动态效果时会滑入；在从右到左的页面里从右边出来。宽屏上它仍是普通的侧边栏。通过数据属性设置，不依赖任何库，也没有滚动或缩放监听。遵循 Deovandski-repo-template#23 的页头菜单标准。"
+ },
+ "bf5fec24a2ad": {
+  "en": "[side-drawer.js](site/js/side-drawer.js), [side-drawer.css](site/css/side-drawer.css)",
+  "t": "[side-drawer.js](site/js/side-drawer.js), [side-drawer.css](site/css/side-drawer.css)"
+ },
  "bf6840167bfd": {
   "en": "Travel map page, the Maps page",
   "t": "旅行地图页面、地图页面"
@@ -266,6 +278,10 @@
  "c837ad0fb7f7": {
   "en": "Stats for nerds (Settings › DEBUG)",
   "t": "详细统计信息（设置 › DEBUG）"
+ },
+ "c893738befbb": {
+  "en": "The site menu on phones and small tablets",
+  "t": "手机和小平板上的网站菜单"
  },
  "cc5640254b75": {
   "en": "Zoom-and-pan viewer for one big picture: drag, pinch, Ctrl + scroll, keyboard, full screen, and a sharper copy loaded when you zoom in. Set up from data attributes; no libraries.",

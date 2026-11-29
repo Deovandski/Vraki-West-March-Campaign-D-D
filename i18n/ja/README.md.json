@@ -111,6 +111,10 @@
   "en": "Files",
   "t": "ファイル"
  },
+ "516f304324e8": {
+  "en": "SideDrawer",
+  "t": "SideDrawer"
+ },
  "51f0f55d762f": {
   "en": "What it is",
   "t": "何か"
@@ -255,6 +259,14 @@
   "en": "The whole site",
   "t": "サイト全体"
  },
+ "bf3e97c9f5e9": {
+  "en": "A page's side menu that becomes a drawer on narrow screens, behind a ☰ button: Esc closes it and puts focus back on the button, a press outside it or following a link closes it, rows are 44px, it slides in unless reduced motion is on, and comes from the right in a right-to-left page. Wide, it stays a normal sidebar. Set up from data attributes; no libraries, no scroll or resize listeners. Follows the header-menu standard of Deovandski-repo-template#23.",
+  "t": "ページのサイドメニューが、狭い画面では ☰ ボタンの奥に隠れる引き出しになる。Esc で閉じてフォーカスがボタンに戻り、外側を押すかリンクをたどると閉じる。行の高さは44px、動きを減らす設定でなければスライドして出てきて、右から左のページでは右から出る。広い画面では普通のサイドバーのまま。データ属性で設定し、ライブラリもスクロールやリサイズのリスナーも使わない。Deovandski-repo-template#23 のヘッダーメニューの標準に沿う。"
+ },
+ "bf5fec24a2ad": {
+  "en": "[side-drawer.js](site/js/side-drawer.js), [side-drawer.css](site/css/side-drawer.css)",
+  "t": "[side-drawer.js](site/js/side-drawer.js), [side-drawer.css](site/css/side-drawer.css)"
+ },
  "bf6840167bfd": {
   "en": "Travel map page, the Maps page",
   "t": "旅の地図のページ、地図のページ"
@@ -266,6 +278,10 @@
  "c837ad0fb7f7": {
   "en": "Stats for nerds (Settings › DEBUG)",
   "t": "詳細統計情報（設定 › DEBUG）"
+ },
+ "c893738befbb": {
+  "en": "The site menu on phones and small tablets",
+  "t": "スマホと小さいタブレットでのサイトのメニュー"
  },
  "cc5640254b75": {
   "en": "Zoom-and-pan viewer for one big picture: drag, pinch, Ctrl + scroll, keyboard, full screen, and a sharper copy loaded when you zoom in. Set up from data attributes; no libraries.",

@@ -111,6 +111,10 @@
   "en": "Files",
   "t": "Arquivos"
  },
+ "516f304324e8": {
+  "en": "SideDrawer",
+  "t": "SideDrawer"
+ },
  "51f0f55d762f": {
   "en": "What it is",
   "t": "O que é"
@@ -255,6 +259,14 @@
   "en": "The whole site",
   "t": "O site inteiro"
  },
+ "bf3e97c9f5e9": {
+  "en": "A page's side menu that becomes a drawer on narrow screens, behind a ☰ button: Esc closes it and puts focus back on the button, a press outside it or following a link closes it, rows are 44px, it slides in unless reduced motion is on, and comes from the right in a right-to-left page. Wide, it stays a normal sidebar. Set up from data attributes; no libraries, no scroll or resize listeners. Follows the header-menu standard of Deovandski-repo-template#23.",
+  "t": "O menu lateral de uma página vira uma gaveta atrás de um botão ☰ em telas estreitas: Esc fecha e devolve o foco ao botão, e tocar fora ou seguir um link também fecha; as linhas têm 44px, ela desliza para dentro a menos que o movimento reduzido esteja ligado e vem da direita numa página da direita para a esquerda. Em telas largas continua uma barra lateral normal. Configurado por atributos de dados; sem bibliotecas nem ouvintes de rolagem ou redimensionamento. Segue o padrão de menu de cabeçalho do Deovandski-repo-template#23."
+ },
+ "bf5fec24a2ad": {
+  "en": "[side-drawer.js](site/js/side-drawer.js), [side-drawer.css](site/css/side-drawer.css)",
+  "t": "[side-drawer.js](site/js/side-drawer.js), [side-drawer.css](site/css/side-drawer.css)"
+ },
  "bf6840167bfd": {
   "en": "Travel map page, the Maps page",
   "t": "Página do mapa de viagem, a página de mapas"
@@ -266,6 +278,10 @@
  "c837ad0fb7f7": {
   "en": "Stats for nerds (Settings › DEBUG)",
   "t": "Estatísticas para nerds (Configurações › DEBUG)"
+ },
+ "c893738befbb": {
+  "en": "The site menu on phones and small tablets",
+  "t": "O menu do site em celulares e tablets pequenos"
  },
  "cc5640254b75": {
   "en": "Zoom-and-pan viewer for one big picture: drag, pinch, Ctrl + scroll, keyboard, full screen, and a sharper copy loaded when you zoom in. Set up from data attributes; no libraries.",

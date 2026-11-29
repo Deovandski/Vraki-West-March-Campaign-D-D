@@ -1,0 +1,19 @@
+/* SideDrawer (site/js/side-drawer.js). Theme it with --side-drawer-top, --side-drawer-width, --side-drawer-z and
+   --side-drawer-backdrop. The drawer styles apply only at the breakpoint and narrower (the script adds
+   .side-drawer--active); wider, the element is left as the page lays it out. */
+.side-drawer--active {
+  position: fixed; top: var(--side-drawer-top, 0); bottom: 0; inset-inline-start: 0; z-index: var(--side-drawer-z, 26);
+  width: var(--side-drawer-width, min(320px, 86vw)); overflow-y: auto; overscroll-behavior: contain;
+  transform: translateX(-102%); visibility: hidden; transition: transform 0.2s ease, visibility 0s linear 0.2s;
+}
+[dir="rtl"] .side-drawer--active { transform: translateX(102%); }
+.side-drawer--active.is-open { transform: none; visibility: visible; transition: transform 0.2s ease; }
+.side-drawer__backdrop {
+  position: fixed; top: var(--side-drawer-top, 0); right: 0; bottom: 0; left: 0;
+  z-index: calc(var(--side-drawer-z, 26) - 1); background: var(--side-drawer-backdrop, rgba(0, 0, 0, 0.5));
+}
+.side-drawer__backdrop[hidden] { display: none; }
+html.side-drawer-open, html.side-drawer-open body { overflow: hidden; }
+@media (prefers-reduced-motion: reduce) {
+  .side-drawer--active, .side-drawer--active.is-open { transition: none; }
+}

@@ -35,4 +35,4 @@ To view a copy of this license, visit [https://creativecommons.org/licenses/by-n
 ## Not covered by this license
 
 - **The Vraki typeface** (`Handouts/source/assets/VrakiHusbandOutWorldSeries-Rg.ttf`), © 2024 Deovandski Skibinski Junior, is included unaltered so the handouts can be rebuilt. It has its own license: [Handouts/source/assets/LICENSE-Vraki-typeface.md](Handouts/source/assets/LICENSE-Vraki-typeface.md). In short: non-commercial use is free with attribution; commercial use needs approval and a fee, kept small for artists and creators to support the community; the font may not be altered without permission.
-- **Third-party files** keep their own licenses: [marked](site/vendor/LICENSE-marked.md) (MIT) and the TeX Gyre fonts ([GUST Font License](site/fonts/GUST-FONT-LICENSE.txt)).
+- **Third-party files** keep their own licenses: [marked](site/vendor/LICENSE-marked.md) (MIT) and the TeX Gyre fonts ([GUST Font License](site/fonts/GUST-FONT-LICENSE.txt); the website loads subset, renamed WOFF2 copies, see [MANIFEST-vwm.txt](site/fonts/MANIFEST-vwm.txt)).
