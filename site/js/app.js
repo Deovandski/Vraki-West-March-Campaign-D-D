@@ -457,6 +457,14 @@
       });
       if (window.InstallApp) window.InstallApp.mount(el);
     });
+    // Share this page, under it (only in the installed app; site/js/share-page.js): its words in this language.
+    document.querySelectorAll("[data-share-page]").forEach((el) => {
+      el.dataset.text = JSON.stringify({
+        share: __("Share this page"), copied: __("Link copied. Paste it anywhere."),
+        failed: __("Couldn’t share it here. The address is {url}")
+      });
+      if (window.SharePage) window.SharePage.mount(el);
+    });
     const banner = document.getElementById("lang-banner");
     if (banner && I18N.lang !== "en") {
       banner.innerHTML = `<p>${esc(I18N.meta.banner || "")} <button class="link" data-action="lang-en" lang="en">${esc(I18N.meta.english || "English")}</button></p>`;

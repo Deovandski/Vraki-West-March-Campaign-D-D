@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="site/css/lang-picker.css">
 <link rel="stylesheet" href="site/css/units.css">
 <link rel="stylesheet" href="site/css/install-app.css">
+<link rel="stylesheet" href="site/css/share-page.css">
 <link rel="stylesheet" href="site/css/pixel-loader.css">
 <link rel="stylesheet" href="site/css/side-drawer.css">
 <!-- Early, without defer: it keeps the browser's install offer even if that comes before the rest loads. -->
@@ -98,6 +99,8 @@
     <div class="settings-app" role="group" aria-labelledby="app-h">
       <h3 id="app-h" data-i18n>App</h3>
       <div class="install-app" data-install-app></div>
+      <!-- Only inside the installed app, which has no address bar (issue #40; site/js/share-page.js). -->
+      <div class="share-page" data-share-page data-when="installed" hidden></div>
     </div>
     <div class="settings-nerds">
       <h3 data-i18n>Stats for nerds</h3>
@@ -176,6 +179,7 @@
 <script src="site/js/i18n.js"></script>
 <script src="site/js/parse.js"></script>
 <script src="site/js/side-drawer.js"></script>
+<script src="site/js/share-page.js"></script>
 <script src="site/js/core.js"></script>
 <script src="site/js/content.js"></script>
 <script src="site/js/app.js"></script>
