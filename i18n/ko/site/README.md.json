@@ -59,6 +59,10 @@
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**플레이어 입문과 DM 입문:** 시작 페이지에서 플레이어나 DM을 고르면, 준비하려면 무엇을 해야 하는지 짧은 단계별 안내가 나오고, 단계마다 관련 페이지와 도구 링크가 있다. 진행 상황이 저장되므로 다시 오면 다음 단계가 열린다."
  },
+ "316cc6878c98": {
+  "en": "`site/js/share-page.js` and `site/css/share-page.css` — **Share this page** under Install app, only in the installed app (a reusable component)",
+  "t": "`site/js/share-page.js`와 `site/css/share-page.css` — 앱 설치 아래의 **이 페이지 공유**, 설치된 앱 안에서만(재사용 가능한 컴포넌트)"
+ },
  "348caab604d6": {
   "en": "**Arabic** reads right to left: the whole layout flips, while dice, numbers and the map don't. Chinese, Japanese, Korean and Arabic use system fonts made for their scripts.",
   "t": "**아랍어**는 오른쪽에서 왼쪽으로 읽는다: 레이아웃 전체가 뒤집히지만, 주사위, 숫자, 지도는 그대로다. 중국어, 일본어, 한국어, 아랍어는 각 문자에 맞게 만든 시스템 글꼴을 쓴다."

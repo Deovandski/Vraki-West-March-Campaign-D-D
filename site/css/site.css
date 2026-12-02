@@ -745,6 +745,7 @@ body.page-terminal .site-footer a:hover { color: #b6ffa6; }
 .settings-more { margin: 0; font: 14px var(--ui); }
 .settings-theme .seg button { padding: 7px 14px; }
 .settings-menu .install-app { font: 15px var(--ui); --install-accent: var(--wood-2); --install-ink: #fff; --install-muted: var(--ink-2); }
+.settings-menu .share-page { font: 15px var(--ui); margin-top: 8px; --share-accent: var(--wood-2); --share-muted: var(--ink-2); }
 .lang-banner { background: var(--wood-2); color: #f3f7f4; font: 14px/1.4 var(--ui); padding: 6px 16px; border-bottom: 1px solid rgba(0, 0, 0, 0.2); }
 .lang-banner p { margin: 0 auto; max-width: 1200px; }
 .lang-banner .link { color: inherit; font: 700 14px var(--ui); text-decoration: underline; padding: 0 2px; }

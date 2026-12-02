@@ -79,6 +79,10 @@
   "en": "Monetized videos, streams and social media posts about the series are welcome, and so are streams and 3D prints made from the source files: just credit us. Any other commercial use needs approval first. See [Permissions beyond the license](LICENSE.md#permissions-beyond-the-license).",
   "t": "シリーズについての収益化された動画、配信、SNSの投稿は歓迎で、元データから作った配信や3Dプリントも歓迎だ：クレジットを入れてくれればいい。それ以外の商用利用は事前に承認が必要。[Permissions beyond the license](LICENSE.md#permissions-beyond-the-license)を参照。"
  },
+ "37cea368e0fe": {
+  "en": "Settings (⚙) › App, in the installed app",
+  "t": "設定（⚙）› アプリ、インストール済みアプリの中"
+ },
  "381c1b4d779c": {
   "en": "[install-app.js](site/js/install-app.js), [install-app.css](site/css/install-app.css)",
   "t": "[install-app.js](site/js/install-app.js), [install-app.css](site/css/install-app.css)"
@@ -183,6 +187,10 @@
   "en": "[Maps](Maps)",
   "t": "[地図](Maps)"
  },
+ "79858384e79d": {
+  "en": "A **Share this page** button: the device's share sheet with the page's title and address as it is right now (query and hash included); without one it copies the address and says \"Link copied. Paste it anywhere.\", and if the clipboard is refused it shows the address. Can show only inside the installed app, which has no address bar. Saves and sends nothing. Words from a data attribute, so translations reach it. Ported from Deovandski/Deovandski's SharePage.",
+  "t": "**このページを共有**ボタン：端末の共有シートに、ページのタイトルといまのアドレス（クエリとハッシュも含む）を渡す。共有シートがなければアドレスをコピーして「リンクをコピーしました。どこにでも貼り付けられます。」と表示し、クリップボードが拒否されたらアドレスを表示する。アドレスバーのないインストール済みアプリの中だけで表示することもできる。何も保存せず、何も送らない。文言はデータ属性から受け取るので、翻訳も届く。Deovandski/Deovandski の SharePage から移植。"
+ },
  "7dec5ba6230f": {
   "en": "PhotoViewer",
   "t": "PhotoViewer"
@@ -206,6 +214,10 @@
  "973414ba2732": {
   "en": "Makes a site an installable app that works offline: registers the service worker and runs an \"Install as an app\" button, the iPhone \"Add to Home Screen\" hint, an offline status line and \"save these files for offline\" buttons. Set up from data attributes; pair it with a service worker like [sw.js](sw.js) (adapted from Deovandski/Deovandski).",
   "t": "サイトを、オフラインでも動くインストール可能なアプリにする：サービスワーカーを登録し、「アプリとしてインストール」ボタン、iPhoneの「ホーム画面に追加」の案内、オフライン状態の表示、「これらのファイルをオフライン用に保存」ボタンを動かす。データ属性で設定する。[sw.js](sw.js)のようなサービスワーカーと組み合わせて使う（Deovandski/Deovandskiから流用）。"
+ },
+ "996221fb895d": {
+  "en": "SharePage",
+  "t": "SharePage"
  },
  "9c11100fd672": {
   "en": "An old-school computer terminal (green on black, amber headings, scan lines, a blinking cursor) that types its lines out in about 2 seconds; click or any key shows it all, and reduced motion shows it at once. Always left to right. Set up from data attributes; no libraries. Ported from Deovandski-repo-template's TerminalScreen.",
@@ -246,6 +258,10 @@
  "b27442511a10": {
   "en": "Shows distances in feet and miles or in meters and kilometers (`30 ft` → `9 m`, `1 mile` → `1.5 km`, the D&D metric convention), in English, Spanish, Portuguese, Japanese, Chinese, Korean or Arabic text, plus a picker to switch. Converts a part of the page and anything added to it later, and switching back restores the original text. Set up from data attributes; no libraries.",
   "t": "距離をフィートとマイル、またはメートルとキロメートルで表示する（`30 ft` → `9 m`、`1 mile` → `1.5 km`、D&Dのメートル法の換算）。英語、スペイン語、ポルトガル語、日本語、中国語、韓国語、アラビア語の文章に対応し、切り替え用のピッカーも付く。ページの一部と、あとから追加された内容も変換し、元に戻すと元の文章が戻る。データ属性で設定し、ライブラリは使わない。"
+ },
+ "b67e6a202987": {
+  "en": "[share-page.js](site/js/share-page.js), [share-page.css](site/css/share-page.css)",
+  "t": "[share-page.js](site/js/share-page.js), [share-page.css](site/css/share-page.css)"
  },
  "bbd935af3549": {
   "en": "The whole site (offline status in the save menu, handouts, travel map; the Install app button is InstallApp)",

@@ -79,6 +79,10 @@
   "en": "Monetized videos, streams and social media posts about the series are welcome, and so are streams and 3D prints made from the source files: just credit us. Any other commercial use needs approval first. See [Permissions beyond the license](LICENSE.md#permissions-beyond-the-license).",
   "t": "欢迎发布关于这个系列的盈利视频、直播和社交媒体帖子，也欢迎用源文件做的直播和3D打印：只要注明出处即可。其他任何商业用途都需要事先获得许可。见[Permissions beyond the license](LICENSE.md#permissions-beyond-the-license)。"
  },
+ "37cea368e0fe": {
+  "en": "Settings (⚙) › App, in the installed app",
+  "t": "设置（⚙）› 应用，在已安装的应用里"
+ },
  "381c1b4d779c": {
   "en": "[install-app.js](site/js/install-app.js), [install-app.css](site/css/install-app.css)",
   "t": "[install-app.js](site/js/install-app.js), [install-app.css](site/css/install-app.css)"
@@ -183,6 +187,10 @@
   "en": "[Maps](Maps)",
   "t": "[地图](Maps)"
  },
+ "79858384e79d": {
+  "en": "A **Share this page** button: the device's share sheet with the page's title and address as it is right now (query and hash included); without one it copies the address and says \"Link copied. Paste it anywhere.\", and if the clipboard is refused it shows the address. Can show only inside the installed app, which has no address bar. Saves and sends nothing. Words from a data attribute, so translations reach it. Ported from Deovandski/Deovandski's SharePage.",
+  "t": "一个**分享此页**按钮：把页面的标题和当前地址（包括查询和哈希部分）交给设备的分享面板；没有分享面板时就复制地址并提示“链接已复制，可以粘贴到任何地方。”，剪贴板也被拒绝时则直接显示地址。可以只在没有地址栏的已安装应用里显示。什么都不保存，也不发送。文字来自数据属性，所以翻译也能用上。移植自 Deovandski/Deovandski 的 SharePage。"
+ },
  "7dec5ba6230f": {
   "en": "PhotoViewer",
   "t": "PhotoViewer"
@@ -206,6 +214,10 @@
  "973414ba2732": {
   "en": "Makes a site an installable app that works offline: registers the service worker and runs an \"Install as an app\" button, the iPhone \"Add to Home Screen\" hint, an offline status line and \"save these files for offline\" buttons. Set up from data attributes; pair it with a service worker like [sw.js](sw.js) (adapted from Deovandski/Deovandski).",
   "t": "把网站变成可安装、能离线使用的应用：注册service worker，并管理“安装为应用”按钮、iPhone的“添加到主屏幕”提示、离线状态栏和“保存这些文件以便离线使用”按钮。通过数据属性设置；需要搭配一个像[sw.js](sw.js)这样的service worker（改编自Deovandski/Deovandski）。"
+ },
+ "996221fb895d": {
+  "en": "SharePage",
+  "t": "SharePage"
  },
  "9c11100fd672": {
   "en": "An old-school computer terminal (green on black, amber headings, scan lines, a blinking cursor) that types its lines out in about 2 seconds; click or any key shows it all, and reduced motion shows it at once. Always left to right. Set up from data attributes; no libraries. Ported from Deovandski-repo-template's TerminalScreen.",
@@ -246,6 +258,10 @@
  "b27442511a10": {
   "en": "Shows distances in feet and miles or in meters and kilometers (`30 ft` → `9 m`, `1 mile` → `1.5 km`, the D&D metric convention), in English, Spanish, Portuguese, Japanese, Chinese, Korean or Arabic text, plus a picker to switch. Converts a part of the page and anything added to it later, and switching back restores the original text. Set up from data attributes; no libraries.",
   "t": "以英尺和英里或米和公里显示距离（`30 ft` → `9 m`，`1 mile` → `1.5 km`，即D&D的公制换算），支持英语、西班牙语、葡萄牙语、日语、中文、韩语和阿拉伯语文本，并附带一个切换选择器。它会转换页面的一部分以及之后添加的任何内容，切换回来时会恢复原文。通过数据属性设置，不依赖任何库。"
+ },
+ "b67e6a202987": {
+  "en": "[share-page.js](site/js/share-page.js), [share-page.css](site/css/share-page.css)",
+  "t": "[share-page.js](site/js/share-page.js), [share-page.css](site/css/share-page.css)"
  },
  "bbd935af3549": {
   "en": "The whole site (offline status in the save menu, handouts, travel map; the Install app button is InstallApp)",

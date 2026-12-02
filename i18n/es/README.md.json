@@ -79,6 +79,10 @@
   "en": "Monetized videos, streams and social media posts about the series are welcome, and so are streams and 3D prints made from the source files: just credit us. Any other commercial use needs approval first. See [Permissions beyond the license](LICENSE.md#permissions-beyond-the-license).",
   "t": "Los vídeos monetizados, los directos y las publicaciones en redes sociales sobre la serie son bienvenidos, y también los directos y las impresiones 3D hechas a partir de los archivos fuente: solo danos el crédito. Cualquier otro uso comercial necesita aprobación previa. Consulta [Permissions beyond the license](LICENSE.md#permissions-beyond-the-license)."
  },
+ "37cea368e0fe": {
+  "en": "Settings (⚙) › App, in the installed app",
+  "t": "Ajustes (⚙) › App, dentro de la aplicación instalada"
+ },
  "381c1b4d779c": {
   "en": "[install-app.js](site/js/install-app.js), [install-app.css](site/css/install-app.css)",
   "t": "[install-app.js](site/js/install-app.js), [install-app.css](site/css/install-app.css)"
@@ -183,6 +187,10 @@
   "en": "[Maps](Maps)",
   "t": "[Mapas](Maps)"
  },
+ "79858384e79d": {
+  "en": "A **Share this page** button: the device's share sheet with the page's title and address as it is right now (query and hash included); without one it copies the address and says \"Link copied. Paste it anywhere.\", and if the clipboard is refused it shows the address. Can show only inside the installed app, which has no address bar. Saves and sends nothing. Words from a data attribute, so translations reach it. Ported from Deovandski/Deovandski's SharePage.",
+  "t": "Un botón **Compartir esta página**: abre el menú de compartir del dispositivo con el título de la página y su dirección tal como está ahora (con la consulta y el hash); si no lo hay, copia la dirección y dice «Enlace copiado. Pégalo donde quieras.», y si el portapapeles se niega, muestra la dirección. Puede mostrarse solo dentro de la aplicación instalada, que no tiene barra de direcciones. No guarda ni envía nada. Los textos llegan por un atributo de datos, así que las traducciones le llegan. Adaptado del SharePage de Deovandski/Deovandski."
+ },
  "7dec5ba6230f": {
   "en": "PhotoViewer",
   "t": "PhotoViewer"
@@ -206,6 +214,10 @@
  "973414ba2732": {
   "en": "Makes a site an installable app that works offline: registers the service worker and runs an \"Install as an app\" button, the iPhone \"Add to Home Screen\" hint, an offline status line and \"save these files for offline\" buttons. Set up from data attributes; pair it with a service worker like [sw.js](sw.js) (adapted from Deovandski/Deovandski).",
   "t": "Convierte una web en una aplicación instalable que funciona sin conexión: registra el service worker y gestiona un botón «Instalar como aplicación», la pista de «Añadir a pantalla de inicio» del iPhone, una línea de estado sin conexión y botones de «guardar estos archivos para usar sin conexión». Se configura con atributos de datos; combínalo con un service worker como [sw.js](sw.js) (adaptado de Deovandski/Deovandski)."
+ },
+ "996221fb895d": {
+  "en": "SharePage",
+  "t": "SharePage"
  },
  "9c11100fd672": {
   "en": "An old-school computer terminal (green on black, amber headings, scan lines, a blinking cursor) that types its lines out in about 2 seconds; click or any key shows it all, and reduced motion shows it at once. Always left to right. Set up from data attributes; no libraries. Ported from Deovandski-repo-template's TerminalScreen.",
@@ -246,6 +258,10 @@
  "b27442511a10": {
   "en": "Shows distances in feet and miles or in meters and kilometers (`30 ft` → `9 m`, `1 mile` → `1.5 km`, the D&D metric convention), in English, Spanish, Portuguese, Japanese, Chinese, Korean or Arabic text, plus a picker to switch. Converts a part of the page and anything added to it later, and switching back restores the original text. Set up from data attributes; no libraries.",
   "t": "Muestra las distancias en pies y millas o en metros y kilómetros (`30 ft` → `9 m`, `1 mile` → `1.5 km`, la conversión métrica de D&D), en textos en inglés, español, portugués, japonés, chino, coreano o árabe, con un selector para cambiar. Convierte una parte de la página y todo lo que se le añada después, y al volver se recupera el texto original. Se configura con atributos de datos; sin bibliotecas."
+ },
+ "b67e6a202987": {
+  "en": "[share-page.js](site/js/share-page.js), [share-page.css](site/css/share-page.css)",
+  "t": "[share-page.js](site/js/share-page.js), [share-page.css](site/css/share-page.css)"
  },
  "bbd935af3549": {
   "en": "The whole site (offline status in the save menu, handouts, travel map; the Install app button is InstallApp)",

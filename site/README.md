@@ -97,6 +97,7 @@ Then open http://localhost:8000. (If you do open `index.html` directly, the site
 - `tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals
 - `site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: the Forway emblem (art by Mitsukiven & Feiourm) spins under "Please wait a sec" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)
 - `site/js/lang-boot.js` — picks the language and theme before a page draws (shared by `index.html` and `debug/index.html`)
+- `site/js/share-page.js` and `site/css/share-page.css` — **Share this page** under Install app, only in the installed app (a reusable component)
 - `site/js/install-app.js` and `site/css/install-app.css` — the Install app button and hints in Settings (a reusable component)
 - `site/js/units.js` and `site/css/units.css` — feet or meters: converts the distances on the page and runs the Distances choice in Settings (a reusable component)
 - `site/i18n/` — what `node tools/i18n.js build` writes for the site to load: `languages.js`, `<lang>.js` (the site's own text and names) and `<lang>.docs.js` (pages and handouts). Generated, not kept in the repo.

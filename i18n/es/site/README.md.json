@@ -59,6 +59,10 @@
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**Jugador 101 y DM 101:** elige Jugador o DM en la página de inicio y una breve guía paso a paso te muestra qué tienes que hacer para prepararte, con enlaces a las páginas y herramientas de cada paso. El progreso se guarda, así que al volver se abre el siguiente paso."
  },
+ "316cc6878c98": {
+  "en": "`site/js/share-page.js` and `site/css/share-page.css` — **Share this page** under Install app, only in the installed app (a reusable component)",
+  "t": "`site/js/share-page.js` y `site/css/share-page.css` — **Compartir esta página** bajo Instalar aplicación, solo dentro de la aplicación instalada (un componente reutilizable)"
+ },
  "348caab604d6": {
   "en": "**Arabic** reads right to left: the whole layout flips, while dice, numbers and the map don't. Chinese, Japanese, Korean and Arabic use system fonts made for their scripts.",
   "t": "El **árabe** se lee de derecha a izquierda: todo el diseño se invierte, pero los dados, los números y el mapa no. El chino, el japonés, el coreano y el árabe usan fuentes del sistema hechas para sus escrituras."
