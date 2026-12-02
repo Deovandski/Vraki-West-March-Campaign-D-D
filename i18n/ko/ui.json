@@ -1519,6 +1519,10 @@
   "en": "(starts on {day})",
   "t": "({day} 시작)"
  },
+ "7ebf3e8de4b7": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "링크를 복사했어요. 어디에든 붙여 넣으세요."
+ },
  "7f882ae74695": {
   "en": "Day {n}",
   "t": "{n}일째"
@@ -2223,6 +2227,10 @@
   "en": "you can cast it",
   "t": "쓸 수 있습니다"
  },
+ "b822d5b7e9c5": {
+  "en": "Share this page",
+  "t": "이 페이지 공유"
+ },
  "b832421bc33a": {
   "en": "Stats for nerds",
   "t": "전문가용 통계"
@@ -2882,6 +2890,10 @@
  "ee5807acbeef": {
   "en": "about <b>{days}</b>",
   "t": "약 <b>{days}</b>"
+ },
+ "ee772f44e0f0": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "여기서는 공유할 수 없어요. 주소는 {url}"
  },
  "ef6a55c5abea": {
   "en": "About this website",

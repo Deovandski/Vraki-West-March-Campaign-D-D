@@ -1519,6 +1519,10 @@
   "en": "(starts on {day})",
   "t": "(تبدأ يوم {day})"
  },
+ "7ebf3e8de4b7": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "نُسخ الرابط. الصقه في أي مكان."
+ },
  "7f882ae74695": {
   "en": "Day {n}",
   "t": "اليوم {n}"
@@ -2223,6 +2227,10 @@
   "en": "you can cast it",
   "t": "يمكنك إلقاؤها"
  },
+ "b822d5b7e9c5": {
+  "en": "Share this page",
+  "t": "مشاركة هذه الصفحة"
+ },
  "b832421bc33a": {
   "en": "Stats for nerds",
   "t": "إحصاءات للخبراء"
@@ -2882,6 +2890,10 @@
  "ee5807acbeef": {
   "en": "about <b>{days}</b>",
   "t": "نحو <b>{days}</b>"
+ },
+ "ee772f44e0f0": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "تعذّرت المشاركة هنا. العنوان هو {url}"
  },
  "ef6a55c5abea": {
   "en": "About this website",

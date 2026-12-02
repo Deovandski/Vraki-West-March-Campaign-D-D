@@ -79,6 +79,10 @@
   "en": "Monetized videos, streams and social media posts about the series are welcome, and so are streams and 3D prints made from the source files: just credit us. Any other commercial use needs approval first. See [Permissions beyond the license](LICENSE.md#permissions-beyond-the-license).",
   "t": "시리즈에 관한 수익 창출 영상, 방송, SNS 게시물을 환영하며, 원본 파일로 만든 방송과 3D 프린트도 환영한다: 출처만 밝혀 주면 된다. 그 밖의 상업적 이용은 먼저 승인이 필요하다. [Permissions beyond the license](LICENSE.md#permissions-beyond-the-license) 참고."
  },
+ "37cea368e0fe": {
+  "en": "Settings (⚙) › App, in the installed app",
+  "t": "설정(⚙) › 앱, 설치된 앱 안에서"
+ },
  "381c1b4d779c": {
   "en": "[install-app.js](site/js/install-app.js), [install-app.css](site/css/install-app.css)",
   "t": "[install-app.js](site/js/install-app.js), [install-app.css](site/css/install-app.css)"
@@ -183,6 +187,10 @@
   "en": "[Maps](Maps)",
   "t": "[지도](Maps)"
  },
+ "79858384e79d": {
+  "en": "A **Share this page** button: the device's share sheet with the page's title and address as it is right now (query and hash included); without one it copies the address and says \"Link copied. Paste it anywhere.\", and if the clipboard is refused it shows the address. Can show only inside the installed app, which has no address bar. Saves and sends nothing. Words from a data attribute, so translations reach it. Ported from Deovandski/Deovandski's SharePage.",
+  "t": "**이 페이지 공유** 버튼: 기기의 공유 시트에 페이지 제목과 지금 그대로의 주소(쿼리와 해시 포함)를 넘긴다. 공유 시트가 없으면 주소를 복사하고 \"링크를 복사했어요. 어디에든 붙여 넣으세요.\"라고 알려 주며, 클립보드도 거부되면 주소를 보여 준다. 주소 표시줄이 없는 설치된 앱 안에서만 보이게 할 수 있다. 아무것도 저장하거나 보내지 않는다. 문구는 데이터 속성으로 받으므로 번역도 닿는다. Deovandski/Deovandski의 SharePage에서 옮겨 왔다."
+ },
  "7dec5ba6230f": {
   "en": "PhotoViewer",
   "t": "PhotoViewer"
@@ -206,6 +214,10 @@
  "973414ba2732": {
   "en": "Makes a site an installable app that works offline: registers the service worker and runs an \"Install as an app\" button, the iPhone \"Add to Home Screen\" hint, an offline status line and \"save these files for offline\" buttons. Set up from data attributes; pair it with a service worker like [sw.js](sw.js) (adapted from Deovandski/Deovandski).",
   "t": "사이트를 오프라인에서도 돌아가는 설치형 앱으로 만든다: 서비스 워커를 등록하고 ‘앱으로 설치’ 버튼, 아이폰의 ‘홈 화면에 추가’ 안내, 오프라인 상태 표시줄, ‘이 파일들을 오프라인용으로 저장’ 버튼을 돌린다. 데이터 속성으로 설정한다. [sw.js](sw.js) 같은 서비스 워커와 함께 쓴다(Deovandski/Deovandski에서 가져와 고침)."
+ },
+ "996221fb895d": {
+  "en": "SharePage",
+  "t": "SharePage"
  },
  "9c11100fd672": {
   "en": "An old-school computer terminal (green on black, amber headings, scan lines, a blinking cursor) that types its lines out in about 2 seconds; click or any key shows it all, and reduced motion shows it at once. Always left to right. Set up from data attributes; no libraries. Ported from Deovandski-repo-template's TerminalScreen.",
@@ -246,6 +258,10 @@
  "b27442511a10": {
   "en": "Shows distances in feet and miles or in meters and kilometers (`30 ft` → `9 m`, `1 mile` → `1.5 km`, the D&D metric convention), in English, Spanish, Portuguese, Japanese, Chinese, Korean or Arabic text, plus a picker to switch. Converts a part of the page and anything added to it later, and switching back restores the original text. Set up from data attributes; no libraries.",
   "t": "거리를 피트와 마일, 또는 미터와 킬로미터로 보여 준다(`30 ft` → `9 m`, `1 mile` → `1.5 km`, D&D의 미터법 환산). 영어, 스페인어, 포르투갈어, 일본어, 중국어, 한국어, 아랍어 글에 쓸 수 있고, 전환용 선택기도 함께 있다. 페이지의 일부와 나중에 추가되는 내용까지 변환하며, 되돌리면 원래 글이 돌아온다. 데이터 속성으로 설정하고 라이브러리는 쓰지 않는다."
+ },
+ "b67e6a202987": {
+  "en": "[share-page.js](site/js/share-page.js), [share-page.css](site/css/share-page.css)",
+  "t": "[share-page.js](site/js/share-page.js), [share-page.css](site/css/share-page.css)"
  },
  "bbd935af3549": {
   "en": "The whole site (offline status in the save menu, handouts, travel map; the Install app button is InstallApp)",

@@ -1519,6 +1519,10 @@
   "en": "(starts on {day})",
   "t": "({day}始まり)"
  },
+ "7ebf3e8de4b7": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "リンクをコピーしました。どこにでも貼り付けられます。"
+ },
  "7f882ae74695": {
   "en": "Day {n}",
   "t": "{n}日目"
@@ -2223,6 +2227,10 @@
   "en": "you can cast it",
   "t": "使える"
  },
+ "b822d5b7e9c5": {
+  "en": "Share this page",
+  "t": "このページを共有"
+ },
  "b832421bc33a": {
   "en": "Stats for nerds",
   "t": "詳細統計情報"
@@ -2882,6 +2890,10 @@
  "ee5807acbeef": {
   "en": "about <b>{days}</b>",
   "t": "約<b>{days}</b>"
+ },
+ "ee772f44e0f0": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "ここでは共有できませんでした。アドレスは {url}"
  },
  "ef6a55c5abea": {
   "en": "About this website",

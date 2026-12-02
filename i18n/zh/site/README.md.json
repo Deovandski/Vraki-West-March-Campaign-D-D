@@ -59,6 +59,10 @@
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**玩家入门和DM入门：** 在开始页选择玩家或DM，一份简短的分步指南会告诉你需要做什么准备，每一步都附有相关页面和工具的链接。进度会保存，所以回来时会打开下一步。"
  },
+ "316cc6878c98": {
+  "en": "`site/js/share-page.js` and `site/css/share-page.css` — **Share this page** under Install app, only in the installed app (a reusable component)",
+  "t": "`site/js/share-page.js` 和 `site/css/share-page.css` — 安装应用下面的**分享此页**，只在已安装的应用里显示（一个可复用组件）"
+ },
  "348caab604d6": {
   "en": "**Arabic** reads right to left: the whole layout flips, while dice, numbers and the map don't. Chinese, Japanese, Korean and Arabic use system fonts made for their scripts.",
   "t": "**阿拉伯语**从右往左读：整个布局都会翻转，但骰子、数字和地图不会。中文、日语、韩语和阿拉伯语使用为各自文字设计的系统字体。"
