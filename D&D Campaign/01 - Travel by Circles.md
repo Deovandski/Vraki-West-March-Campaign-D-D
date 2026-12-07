@@ -37,7 +37,7 @@ Each shift, every character picks one thing: **travel**, **keep watch**, **rest*
 Event rolls are in [Events & Encounters](07%20-%20Events%20&%20Encounters.md). To keep long trips quick, the DM can roll **once per circle** instead of every shift — another knob.
 
 ## Supplies
-- **Food:** 1 ration per person per day (~2–5 pearls in town). Hunting/foraging for a shift: DC 12 Wisdom (Survival) feeds 1d4 people for a day (DC 15 in Slow-pace country).
+- **Food:** 1 ration per person per day (~2–5 pearls in town). Hunting/foraging for a shift: DC 12 Wisdom (Survival) feeds 1d4 people for a day (DC 15 in Slow-pace country). Some of it may be Hash and unfit to eat: see [Hash plants](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna).
 - **Eguas:** no speed or load math. An Egua lets the party carry loot and gear (a pack Egua carries what a wagon would) and is a good reason for **Fast** pace on roads. It eats by grazing during Morning and Night; in deserts or Hifuna, bring Carbey (about 1 pearl a day). A wagon on bad terrain is a good reason for Slow.
 - **Water:** only matters in the desert and on the plateau's dry stretches (see Dangerous Places).
 

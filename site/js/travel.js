@@ -98,6 +98,20 @@
     return out;
   }
 
+  // The Hash roll from Events & Encounters (issue #42): one d100 per encounter that brings fauna or beasts;
+  // on the region's number or lower they're Hash, and then a d20 of 1 is a legend (the DM runs it from the rules).
+  function rollHash(data, r, ev) {
+    const wild = ev.combatants.filter((k) => !k.hash && data.byId[k.ref] && /^(Beast|Fauna)$/.test(data.byId[k.ref].kind));
+    if (!wild.length || !r.hash) return;
+    const d = dice.die(100);
+    const hit = d <= r.hash;
+    const legend = hit && dice.die(20) === 1;
+    ev.hashRoll = "d100 " + String(d).padStart(2, "0") + (hit ? " (" + (legend ? __("Hash legend") : __("Hash")) + ")" : "");
+    if (!hit) return;
+    wild.forEach((k) => { k.hash = true; k.name = __("Hash {name}", { name: k.name }); k.hp *= 2; k.max = k.hp; });
+    ev.text += " " + (legend ? __("They look wrong: bigger, patchy, lopsided. Hash. One of them is huge, a legend.") : __("They look wrong: bigger, patchy, lopsided. Hash."));
+  }
+
   function entryEvent(data, regionId, entryIdx, type) {
     const r = regionById(data, regionId);
     const text = r.entries[entryIdx] || "";
@@ -113,6 +127,8 @@
         ev.text = __("Rolled twice: (1) {a} (2) {b}", { a: a[0], b: a[1] });
         ev.combatants = picks.flatMap((i) => makeCombatants(data, r.entries[i]));
       } else ev.combatants = makeCombatants(data, text);
+      rollHash(data, r, ev);
+      if (ev.hashRoll) ev.roll = ev.hashRoll;
     } else if (type === "omen") {
       ev.text = __("Something hints at this: {what} (tracks, smoke, a rumor, a corpse).", { what: plain });
     }
@@ -123,7 +139,7 @@
   function rollEvent(data, t, regionId) {
     const d6 = dice.die(6);
     const enc = t.danger ? 2 : 1;
-    if (d6 <= enc) { const d12 = dice.die(12); const ev = entryEvent(data, regionId, d12 - 1, "encounter"); ev.roll = "d6 " + d6 + ", d12 " + d12; return ev; }
+    if (d6 <= enc) { const d12 = dice.die(12); const ev = entryEvent(data, regionId, d12 - 1, "encounter"); ev.roll = "d6 " + d6 + ", d12 " + d12 + (ev.hashRoll ? ", " + ev.hashRoll : ""); return ev; }
     if (d6 === enc + 1) { const d12 = dice.die(12); const ev = entryEvent(data, regionId, d12 - 1, "omen"); ev.roll = "d6 " + d6 + ", d12 " + d12; return ev; }
     return { type: "quiet", title: __("Quiet"), text: __("Nothing happens. Describe the scenery, or the food."), notes: "", combatants: [], roll: "d6 " + d6, resolved: false };
   }
@@ -757,7 +773,8 @@
         const rid = (ev && ev.region) || regionOf(t, loc.circle);
         const n = dice.die(12);
         const keep = ev ? ev.notes : "";
-        t.events[t.sel] = Object.assign(entryEvent(data, rid, n - 1, ev && ev.type === "omen" ? "omen" : "encounter"), { notes: keep, roll: "d12 " + n });
+        const fresh = entryEvent(data, rid, n - 1, ev && ev.type === "omen" ? "omen" : "encounter");
+        t.events[t.sel] = Object.assign(fresh, { notes: keep, roll: "d12 " + n + (fresh.hashRoll ? ", " + fresh.hashRoll : "") });
         return save();
       }
       case "cb-init": ev.combatants.forEach((c) => { if (!c.partyId) c.init = dice.die(20); }); ev.turn = 0; return save();

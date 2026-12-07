@@ -2,6 +2,8 @@
 
 Game stats are in `D&D Campaign/Stat Blocks/Fauna.md`.
 
+Any fauna, fish included, and any plant can mutate into a **Hash** variant (see Beasts), more rarely the farther from Hifuna. Hash flora is unfit to eat, like Hash meat.
+
 ## Fauna
 ### Herbivores
 - **Cinika** — small cyan butterflies every spring. Swarms paralyze Wozefaries and Sorefaries to lick their sweat, and gather before storms (free weather warning). Gel ingredient.

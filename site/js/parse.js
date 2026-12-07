@@ -157,7 +157,7 @@
     return tables;
   }
 
-  /* ---------- 07 Events & Encounters: region tables (d12) and rumors (d10) ---------- */
+  /* ---------- 07 Events & Encounters: region tables (d12) and rumors (d20) ---------- */
   function parseEncounters(md) {
     md = norm(md);
     const regions = [];
@@ -172,6 +172,18 @@
       });
       regions.push({ id: slug(m[1]), name: m[1].trim(), places: (m[2] || "").trim(), entries, head: lines[0].trim() });
     });
+    // The Hash roll (issue #42): | Region | Hash on a d100 | → region.hash, the highest d100 roll that's Hash.
+    // A region not in the table (Hifuna, whose own table has Hash rows) gets no roll.
+    parseTables(md).forEach((t) => {
+      const rc = t.head.findIndex((h) => /^region$/i.test(stripMd(h))), hc = t.head.findIndex((h) => /hash/i.test(stripMd(h)));
+      if (rc < 0 || hc < 0) return;
+      t.rows.forEach((row) => {
+        const name = stripMd(row[rc] || "").toLowerCase();
+        const nums = /(\d+)(?:\s*[–-]\s*(\d+))?/.exec(stripMd(row[hc] || ""));
+        const reg = regions.find((x) => x.name.toLowerCase() === name);
+        if (reg && nums) reg.hash = parseInt(nums[2] || nums[1], 10);
+      });
+    });
     const r = md.split(/^## /m).find((s) => /^Rumors/i.test(s));
     const rumorLines = r ? r.split("\n").slice(1).filter((l) => l.trim()) : [];
     const rumors = splitRumors(rumorLines.join(" "));
@@ -180,12 +192,19 @@
     return { regions, rumors, rumorLines, eventRoll: stripMd(roll) };
   }
 
-  // "1. "…" 2. "…"" -> ["…", "…"] (also used on the translated line)
+  // "1. "…" 2. "…" 12–20. …" -> ["…", "…", …] (also used on the translated line). A range fills every
+  // number in it. out.quoted[i] says whether entry i was written in quotes (a rumor) or not (a calm day).
   function splitRumors(body) {
     const out = [];
-    const re = /(\d+)\.\s+(.*?)(?=\s+\d+\.\s+|$)/g;
+    out.quoted = [];
+    const re = /(\d+)(?:\s*[–-]\s*(\d+))?\.\s+(.*?)(?=\s+\d+(?:\s*[–-]\s*\d+)?\.\s+|$)/g;
     let m;
-    while ((m = re.exec(body))) out[+m[1] - 1] = stripMd(m[2]).replace(/^["“「«]|["”」»]$/g, "");
+    while ((m = re.exec(body))) {
+      const raw = stripMd(m[3]).trim();
+      const quoted = /^["“「«]/.test(raw);
+      const text = raw.replace(/^["“「«]|["”」»]$/g, "");
+      for (let i = +m[1]; i <= +(m[2] || m[1]) && i <= 100; i++) { out[i - 1] = text; out.quoted[i - 1] = quoted; }
+    }
     return out;
   }
 

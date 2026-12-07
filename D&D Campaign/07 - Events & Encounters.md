@@ -33,6 +33,37 @@ During Graveyard, characters on watch roll Wisdom (Perception) when an encounter
 ## Combat
 Use normal **initiative**. (The Alpha campaign's "turns based on AC" is retired.)
 
+## Hash creatures outside Hifuna
+Hifuna's radiation leeched into the ocean, mostly east of Hifuna, and spread through the ecosystem over time; and nothing controls who goes in or out of Hifuna. So any fauna or beast, fish included, can turn up as its **Hash** variant anywhere, more rarely the farther from Hifuna. Plants too.
+
+**The Hash roll:** when an encounter brings fauna or beasts (not people), roll a d100 once for the group. On the region's number or lower, they're Hash: use the [Hash template](Stat%20Blocks/Beasts.md). The travel planner rolls it for you.
+
+| Region | Hash on a d100 |
+|---|---|
+| Sanbi Coast & Swamps | 01–10 |
+| Buhraies Plains | 01–10 |
+| Sea & Islands | 01–05 (most of the sea is band 4; on other waters, use their band below) |
+| Forway Plains & Roads | 01–03 |
+| Desert | 01–03 |
+| Freeish Forests | 01 |
+
+Hifuna & the Far North has no roll: its own table already brings Hash creatures.
+
+**On the water** (a lake, a river, a swamp or the sea, fish included), use the water's **Hash band** instead of the land region's number. The bands are the series' own, from the Water regions layer of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/):
+
+| Hash band | Hash on a d100 | Waters |
+|---|---|---|
+| 1, Most | 01–25 | Hifuna Lakes (around Hifuna), Badwater (the ocean east of Hifuna), and the north end of Lukewarm Lake |
+| 2, Often | 01–15 | Lukewarm Lake, the Cruro Swamps (Sanbi to Tastyleaf), Eastreach (the east coast from the Aldemeri headland up to Tastyleaf) |
+| 3, Sometimes | 01–10 | Tolerideme Sea (the lakes on the plateau), the Forkwaters (the rivers west and south of Forway), Newland Crossing (the open ocean east) |
+| 4, Rare | 01–05 | Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater (around Endlessfog), the Shared Delta, the Midridge Ponds, Boiling Lake |
+| 5, Rarest | 01 | Freeish Bay, the Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, the Whiteland Sea. **Fost Run: never**, the Fost stones keep Hash fish out |
+
+The Fost stones in the water are also why the Tolerideme Sea, Sanbi Bay and Aldemeri Reach sit lower than their distance from Hifuna alone would put them.
+
+- **A legend:** when a roll comes up Hash, roll a d20. On a **1**, the creature is one of the handful of Hash creatures that became legends: 150% to 200% the size of an adult, with a name and a story. Apply the template, then give it maximum HP, +2 AC and one Legendary Resistance (once a day, turn a failed save into a success). Every embassy nearby has a bounty out on it.
+- **Hash plants:** when the party hunts or forages in one of these regions, roll the same d100. On a hit, some of what they gathered is Hash: bigger, lopsided, an odd color, a rotten metallic smell. A DC 12 Wisdom (Survival) or Intelligence (Nature) check spots it. Hash plants are unfit to eat, like Hash meat: eating them gives 1 **Exposure** (see [Dangerous Places](08%20-%20Dangerous%20Places.md)).
+
 ## Region tables (d12)
 Use the region the party is crossing. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.
 
@@ -134,5 +165,5 @@ Use the region the party is crossing. Stat blocks are in [Stat Blocks](Stat%20Bl
 11. Black Sapphire symbol scratched on a rock
 12. Roll twice
 
-## Rumors (d10)
-1. "Bahyum's mood tracker hit 5 last week." 2. "A Fuhraies was seen near Fuhrair." 3. "The Blue Wozens' den is near Fiera's Hut." 4. "Red Winga is recruiting in Sweetlake." 5. "The Smart Ladies' statue cried beer." 6. "Flingas in winter again — something's coming." 7. "Someone is selling Walking Hearts in Ganyrami." 8. "The Stinger killed a Sand Worm bare-handed." 9. "King Itagiba has bastards all over the kingdoms." 10. "A Sapphire hero didn't die in Hifuna — he was murdered."
+## Rumors (d20)
+1. "Bahyum's mood tracker hit 5 last week." 2. "A Fuhraies was seen near Fuhrair." 3. "The Blue Wozens' den is near Fiera's Hut." 4. "Red Winga is recruiting in Sweetlake." 5. "The Smart Ladies' statue cried beer." 6. "Flingas in winter again — something's coming." 7. "Someone is selling Walking Hearts in Ganyrami." 8. "The Stinger killed a Sand Worm bare-handed." 9. "King Itagiba has bastards all over the kingdoms." 10. "A Sapphire hero didn't die in Hifuna — he was murdered." 11. "A fisher off Endlessfog hauled up a Sanbi twice the size and lopsided. Hash, this far south." 12–20. No rumors this time. It's a calm day.
