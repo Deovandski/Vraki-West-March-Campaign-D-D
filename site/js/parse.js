@@ -172,6 +172,18 @@
       });
       regions.push({ id: slug(m[1]), name: m[1].trim(), places: (m[2] || "").trim(), entries, head: lines[0].trim() });
     });
+    // The Hash roll (issue #42): | Region | Hash on a d100 | → region.hash, the highest d100 roll that's Hash.
+    // A region not in the table (Hifuna, whose own table has Hash rows) gets no roll.
+    parseTables(md).forEach((t) => {
+      const rc = t.head.findIndex((h) => /^region$/i.test(stripMd(h))), hc = t.head.findIndex((h) => /hash/i.test(stripMd(h)));
+      if (rc < 0 || hc < 0) return;
+      t.rows.forEach((row) => {
+        const name = stripMd(row[rc] || "").toLowerCase();
+        const nums = /(\d+)(?:\s*[–-]\s*(\d+))?/.exec(stripMd(row[hc] || ""));
+        const reg = regions.find((x) => x.name.toLowerCase() === name);
+        if (reg && nums) reg.hash = parseInt(nums[2] || nums[1], 10);
+      });
+    });
     const r = md.split(/^## /m).find((s) => /^Rumors/i.test(s));
     const rumorLines = r ? r.split("\n").slice(1).filter((l) => l.trim()) : [];
     const rumors = splitRumors(rumorLines.join(" "));

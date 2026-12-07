@@ -17,6 +17,25 @@ During Graveyard, characters on watch roll Wisdom (Perception) when an encounter
 ## Combat
 Use normal **initiative**. (The Alpha campaign's "turns based on AC" is retired.)
 
+## Hash creatures outside Hifuna
+Hifuna's radiation leeched into the ocean, mostly east of Hifuna, and spread through the ecosystem over time; and nothing controls who goes in or out of Hifuna. So any fauna or beast, fish included, can turn up as its **Hash** variant anywhere, more rarely the farther from Hifuna. Plants too.
+
+**The Hash roll:** when an encounter brings fauna or beasts (not people), roll a d100 once for the group. On the region's number or lower, they're Hash: use the [Hash template](Stat%20Blocks/Beasts.md). The travel planner rolls it for you.
+
+| Region | Hash on a d100 |
+|---|---|
+| Sanbi Coast & Swamps | 01–10 |
+| Buhraies Plains | 01–10 |
+| Sea & Islands | 01–05 (01–15 on the sea east of Hifuna: the east-coast lane up to Tastyleaf and the lane east toward Newland) |
+| Forway Plains & Roads | 01–03 |
+| Desert | 01–03 |
+| Freeish Forests | 01 |
+
+Hifuna & the Far North has no roll: its own table already brings Hash creatures.
+
+- **A legend:** on a **01**, the creature is one of the handful of Hash creatures that became legends: 150% to 200% the size of an adult, with a name and a story. Apply the template, then give it maximum HP, +2 AC and one Legendary Resistance (once a day, turn a failed save into a success). Every embassy nearby has a bounty out on it.
+- **Hash plants:** when the party hunts or forages in one of these regions, roll the same d100. On a hit, some of what they gathered is Hash: bigger, lopsided, an odd color, a rotten metallic smell. A DC 12 Wisdom (Survival) or Intelligence (Nature) check spots it. Hash plants are unfit to eat, like Hash meat: eating them gives 1 **Exposure** (see [Dangerous Places](08%20-%20Dangerous%20Places.md)).
+
 ## Region tables (d12)
 Use the region the party is crossing. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.
 
