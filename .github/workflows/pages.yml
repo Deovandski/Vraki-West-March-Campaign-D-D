@@ -71,6 +71,13 @@ jobs:
           rm -rf _site/site/fonts/source
           # What gets deployed, biggest first (about 80 MB: the 34 MB print map and the handouts in 7 languages).
           { echo "### Site size: $(du -sh _site | cut -f1)"; echo '```'; du -sh _site/* | sort -rh | head -8; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          # The road circles' numbers, X/Y and colours (issue #44): the lore site's world-map.json, checked against
+          # the route table. If it can't be fetched, the travel map shows the picture without the circles.
+          mkdir -p _site/data
+          curl -fsSL --retry 2 https://www.husbandoutworld.com/data/world-map.json -o _site/data/world-map.json \
+            || curl -fsSL --retry 2 https://raw.githubusercontent.com/Deovandski/HusbandOutWorld/main/content/world-map.json -o _site/data/world-map.json \
+            || { rm -f _site/data/world-map.json; echo "::warning title=World map::Couldn't fetch world-map.json; the travel map shows no road circles this deploy."; }
+          node tools/world-map.js check _site/data/world-map.json
           # stats.json: build facts for the "Stats for nerds" page (debug/, issue #34), read from what's deployed.
           node tools/stats.js _site
 

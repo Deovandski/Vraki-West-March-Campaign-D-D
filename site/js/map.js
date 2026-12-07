@@ -1,7 +1,10 @@
 /* Vraki West March site: the travel map page and route lengths.
    The routes come from the "Route lengths" table in Maps/README.md, so the Markdown stays the only place
    the numbers live. VW.routes finds the fewest circles between two places (adding up legs through towns)
-   and turns a route into circles for the travel planner. The map itself is the MapViewer component. */
+   and turns a route into circles for the travel planner. The map itself is the MapViewer component.
+   The road circles' numbers, X/Y and colours come from the lore site's world-map.json, the series' road
+   tracking tool (issue #44): the Pages workflow copies it into data/, and this page draws the chosen route and
+   the circles marked as traveled over the map. Without that file the page shows the picture alone. */
 (function () {
   "use strict";
   const VW = window.VW;
@@ -83,11 +86,54 @@
     zoomIn: __("Zoom in"), zoomOut: __("Zoom out"), reset: __("Show the whole map"), fullscreen: __("Full screen"),
     full: __("Open the full-size file"), help: __("Drag to move around. Pinch, or hold Ctrl and scroll, to zoom. Double-click to zoom in. Keyboard: + and − zoom, arrow keys move, 0 shows the whole map.")
   });
-  VW.routes = { places, find, toCircles, describe, regionId, MAP, viewerText };
+  /* ---------------- road circles (world-map.json) ---------------- */
+  const WORLD = { url: "data/world-map.json", page: "https://www.husbandoutworld.com/lore/map/" };
+  let worldP = null;
+  function world() {
+    if (!worldP) {
+      worldP = fetch(WORLD.url)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d) => (d && Array.isArray(d.circles) && Array.isArray(d.size) && Array.isArray(d.routes) ? d : null))
+        .catch(() => null);
+    }
+    return worldP;
+  }
+  // world-map.json names places by id ("sweetlake"); the route table by name ("SweetLake").
+  const key = (x) => String(x || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+
+  // The circle numbers along a route from find(), in travel order (a circle shared by two legs counts once here).
+  function circleIds(w, res) {
+    const out = [];
+    if (!w || !res) return out;
+    res.legs.forEach((l) => {
+      const r = w.routes.find((x) => (key(x.from) === key(l.from) && key(x.to) === key(l.to)) || (key(x.from) === key(l.to) && key(x.to) === key(l.from)));
+      if (!r || !Array.isArray(r.ids)) return;
+      (key(r.from) === key(l.from) ? r.ids : r.ids.slice().reverse()).forEach((id) => { if (!out.includes(id)) out.push(id); });
+    });
+    return out;
+  }
+
+  // The SVG drawn over the map: the route's line and rings, traveled circles, and the numbers.
+  function layerSvg(w, route, traveled, allNumbers) {
+    const [W, H] = w.size;
+    const R = W / 320; // about the size of a circle on the map
+    const at = new Map(w.circles.map((c) => [c.id, c]));
+    const pts = route.map((id) => at.get(id)).filter(Boolean);
+    const done = new Set(traveled);
+    const label = (c) => `<text x="${c.x}" y="${c.y - R * 1.9}" class="mc-num">${c.id}</text>`;
+    return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="--r:${R}px">
+      ${w.circles.filter((c) => done.has(c.id)).map((c) => `<circle cx="${c.x}" cy="${c.y}" r="${R * 0.9}" class="mc-done"/>`).join("")}
+      ${pts.length > 1 ? `<polyline points="${pts.map((c) => c.x + "," + c.y).join(" ")}" class="mc-line" style="stroke-width:${R * 0.45}"/>` : ""}
+      ${pts.map((c) => `<circle cx="${c.x}" cy="${c.y}" r="${R * 1.8}" class="mc-ring" style="stroke-width:${R * 0.6}"/>`).join("")}
+      <g class="mc-nums" style="font-size:${R * 2.2}px;stroke-width:${R * 0.5}">${(allNumbers ? w.circles : pts).map(label).join("")}</g>
+    </svg>`;
+  }
+
+  VW.routes = { places, find, toCircles, describe, regionId, MAP, viewerText, world, circleIds };
 
   /* ---------------- the map page ---------------- */
   async function render(m) {
-    const data = await VW.content.data();
+    const [data, w] = await Promise.all([VW.content.data(), world()]);
     const s = store.state;
     s.mapRoute = s.mapRoute || { from: "Forway", to: "Sanbi" };
     const ps = places(data);
@@ -111,6 +157,18 @@
         <p class="muted small">${__('The fewest circles, adding up legs through towns. Numbers from the <a href="{url}">route lengths table</a>.', { url: app.docHash("Maps/README.md", "route-lengths") })}</p>
       </section>
 
+      ${w ? `<section class="map-circles panel" aria-labelledby="mc-h">
+        <h2 id="mc-h">${__("Road circles")}</h2>
+        <p>${__('Every circle on the map has a number, from the series’ road tracking tool on the <a href="{url}">Interactive World Map</a>. The route you pick above is ringed on the map.', { url: WORLD.page })}</p>
+        <p class="mc-route" data-mc-route></p>
+        <p><label class="check"><input type="checkbox" data-bind="mapNumbers"${s.mapNumbers ? " checked" : ""}> ${__("Show every circle’s number")}</label></p>
+        <p class="mc-count" data-mc-count aria-live="polite"></p>
+        ${dm ? `<p class="mc-actions">${res ? `<button class="btn" data-action="mc-mark">${__("Mark this route as traveled")}</button>
+          <button class="btn quiet" data-action="mc-unmark">${__("Unmark this route")}</button>` : ""}
+          <button class="btn quiet" data-action="mc-clear">${__("Clear every mark")}</button></p>
+        <p class="muted small">${__("Marks are saved in this browser, with your trips (and in the save file).")}</p>` : ""}
+      </section>` : ""}
+
       <section class="route-table">
         <h2>${__("Every road and sea lane")}</h2>
         <div class="table-wrap"><table>
@@ -119,15 +177,54 @@
         </table></div>
         ${data.map.edges.length ? `<h3>${__("Off the edge of the map")}</h3><ul>${data.map.edges.map((e) => `<li>${__("{from}, heading {heading}: {circles} to the edge", { from: esc(e.fromL || e.from), heading: esc(e.headingL || e.heading), circles: circles(e.circles) })}</li>`).join("")}</ul>` : ""}
       </section>
+      <p class="muted small">${__('Places, villages and landmarks: the <a href="{url}">Interactive World Map</a> on the #HusbandOutWorld site.', { url: WORLD.page })}</p>
       <p class="muted small">${__("Map © Deovandski Skibinski Junior, CC-BY-NC-SA-4.0.")} <a href="${encPath(MAP.full)}" target="_blank" rel="noopener">${__("Full-size file for printing")}</a> (34 MB).</p>
       <p><button class="btn quiet" data-pwa-save="${encPath(MAP.hires)}" data-pwa-saved="${__("Sharp map saved for offline use")}">${__("Save the sharp map for offline zooming (2 MB)")}</button>
         <span class="muted small">${__("The map at normal zoom is already saved when the site is installed.")}</span></p>
     </div>`;
     window.MapViewer.mountAll(m);
+    if (w) drawCircles(m, data, w);
+  }
+
+  // Draws the circles over the map and fills in the lines about them, without redrawing the page (so the
+  // map keeps its zoom when marks change).
+  function drawCircles(m, data, w) {
+    const s = store.state;
+    const viewer = m.querySelector("[data-map-viewer]");
+    if (!viewer || !viewer.mapViewer) return;
+    const res = find(data, s.mapRoute.from, s.mapRoute.to);
+    const route = circleIds(w, res);
+    const traveled = Array.isArray(s.mapTraveled) ? s.mapTraveled : [];
+    viewer.mapViewer.layer(layerSvg(w, route, traveled, !!s.mapNumbers));
+    const line = m.querySelector("[data-mc-route]");
+    if (line) line.innerHTML = route.length ? __("Circles on this route, in order: {list}", { list: `<bdi dir="ltr">${route.map((id) => "#" + id).join(", ")}</bdi>` }) : "";
+    const count = m.querySelector("[data-mc-count]");
+    if (count) {
+      const onRoute = route.filter((id) => traveled.includes(id)).length;
+      count.textContent = traveled.length
+        ? __.n(traveled.length, "{n} circle marked as traveled", "{n} circles marked as traveled") + (route.length ? " · " + __("{done} of {all} on this route", { done: onRoute, all: route.length }) : "")
+        : __("No circles marked as traveled yet.");
+    }
   }
 
   async function onAction(a) {
     const s = store.state;
+    if (a === "mc-mark" || a === "mc-unmark" || a === "mc-clear") {
+      const [data, w] = await Promise.all([VW.content.data(), world()]);
+      if (!w) return;
+      const route = circleIds(w, find(data, s.mapRoute.from, s.mapRoute.to));
+      const set = new Set(Array.isArray(s.mapTraveled) ? s.mapTraveled : []);
+      if (a === "mc-mark") route.forEach((id) => set.add(id));
+      if (a === "mc-unmark") route.forEach((id) => set.delete(id));
+      if (a === "mc-clear") {
+        if (set.size && !confirm(__("Clear every circle marked as traveled?"))) return;
+        set.clear();
+      }
+      s.mapTraveled = [...set].sort((x, y) => x - y);
+      store.save();
+      drawCircles(document.querySelector(".travel-map").parentNode, data, w);
+      return;
+    }
     if (a === "rf-swap") { const r = s.mapRoute; [r.from, r.to] = [r.to, r.from]; store.save(); app.rerender(); }
     if (a === "rf-plan") {
       const data = await VW.content.data();
@@ -138,5 +235,11 @@
     }
   }
 
-  app.register("map", { title: N_("Travel map"), nav: N_("Travel map"), role: "player", order: 5, render, onAction });
+  async function onBind(el) {
+    if (el.dataset.bind !== "mapNumbers") return;
+    const [data, w] = await Promise.all([VW.content.data(), world()]);
+    if (w) drawCircles(document.querySelector(".travel-map").parentNode, data, w);
+  }
+
+  app.register("map", { title: N_("Travel map"), nav: N_("Travel map"), role: "player", order: 5, render, onAction, onBind });
 })();

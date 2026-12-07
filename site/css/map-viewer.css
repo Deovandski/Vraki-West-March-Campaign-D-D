@@ -9,7 +9,11 @@
 }
 .map-viewer__box:focus-visible { outline: 3px solid var(--map-viewer-focus, #2d4fa3); outline-offset: 2px; }
 .map-viewer__box.is-dragging { cursor: grabbing; }
-.map-viewer__img { position: absolute; left: 0; top: 0; max-width: none; transform-origin: 0 0; will-change: transform; pointer-events: none; }
+.map-viewer__stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; pointer-events: none; }
+.map-viewer__img { display: block; width: 100%; height: 100%; max-width: none; pointer-events: none; }
+/* The script's layer (el.mapViewer.layer): SVG over the picture, moving with it. */
+.map-viewer__layer { position: absolute; inset: 0; pointer-events: none; }
+.map-viewer__layer svg { display: block; width: 100%; height: 100%; overflow: visible; }
 .map-viewer__tools { position: absolute; top: 10px; right: 10px; display: grid; gap: 6px; z-index: 1; }
 .map-viewer__tools button, .map-viewer__tools a {
   width: 40px; height: 40px; display: grid; place-items: center; padding: 0; cursor: pointer;
@@ -35,5 +39,5 @@
   .map-viewer__tools button, .map-viewer__tools a { width: 32px; height: 32px; }
   .map-viewer__tools svg { width: 17px; height: 17px; }
 }
-@media (prefers-reduced-motion: reduce) { .map-viewer__img { transition: none !important; } .map-viewer__zoom { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .map-viewer__stage { transition: none !important; } .map-viewer__zoom { transition: none; } }
 @media print { .map-viewer__tools, .map-viewer__help { display: none; } .map-viewer__box { border: 0; } }

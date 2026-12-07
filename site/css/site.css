@@ -782,3 +782,14 @@ body.page-terminal .site-footer a:hover { color: #b6ffa6; }
 @media (max-width: 560px) {
   [dir="rtl"] .route li + li::before { left: calc(50% + 38px); }
 }
+
+/* Travel map: the road circles drawn over the map (world-map.json, issue #44) and their panel. */
+.map-circles { margin: 22px 0; max-width: 760px; }
+.map-circles .mc-route { font: 15px var(--ui); overflow-wrap: anywhere; }
+.map-circles .mc-count { font: 15px var(--ui); }
+.map-circles .mc-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.travel-map .map-viewer { --mc-route: #ffd23f; --mc-done: #e8442e; }
+.map-viewer__layer .mc-line { fill: none; stroke: var(--mc-route); stroke-linecap: round; stroke-linejoin: round; opacity: 0.55; }
+.map-viewer__layer .mc-ring { fill: none; stroke: var(--mc-route); }
+.map-viewer__layer .mc-done { fill: var(--mc-done); stroke: #fff; stroke-width: 3; }
+.map-viewer__layer .mc-nums text { fill: #fff; stroke: #0b1a24; paint-order: stroke; font-family: var(--ui); font-weight: 700; text-anchor: middle; dominant-baseline: auto; }

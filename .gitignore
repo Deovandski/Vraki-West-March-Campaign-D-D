@@ -40,3 +40,6 @@ package-lock.json
 
 # Written by tools/stats.js (the Pages workflow writes a fresh one into the site on every deploy)
 /stats.json
+
+# The lore site's world-map.json (tools/world-map.js; the Pages workflow fetches a fresh copy on every deploy)
+/data/
