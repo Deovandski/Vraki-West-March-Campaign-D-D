@@ -26,7 +26,11 @@
                    "fullscreen", "full", "help"} (any left out stay in English)
 
    Script API: el.mapViewer.zoomTo(fx, fy, zoom) centers on a point given as fractions of the
-   picture (0–1) at that zoom; el.mapViewer.reset().
+   picture (0–1) at that zoom; el.mapViewer.reset(); el.mapViewer.layer(svg) draws SVG markup over the
+   picture (pass "" to clear it). The layer moves and zooms with the picture and lets drags through, so it
+   suits markers and routes. Give the SVG a viewBox in the picture's own shape, e.g.
+     el.mapViewer.layer('<svg viewBox="0 0 4000 2000"><circle cx="1760" cy="820" r="12"/></svg>');
+   The layer is drawn for sighted readers only (aria-hidden), so say what it shows in the page's text too.
 
    Theme it with CSS custom properties on .map-viewer: --map-viewer-bg, --map-viewer-border,
    --map-viewer-btn, --map-viewer-btn-ink, --map-viewer-focus, --map-viewer-radius.
@@ -57,7 +61,10 @@
     root.setAttribute("aria-label", label);
     root.innerHTML = `
       <div class="map-viewer__box" tabindex="0" aria-describedby="${id}-help">
-        <img class="map-viewer__img" src="${esc(o.src)}" alt="${esc(label)}" draggable="false" decoding="async">
+        <div class="map-viewer__stage">
+          <img class="map-viewer__img" src="${esc(o.src)}" alt="${esc(label)}" draggable="false" decoding="async">
+          <div class="map-viewer__layer" aria-hidden="true"></div>
+        </div>
         <div class="map-viewer__tools">
           <button type="button" data-mv="in" aria-label="${esc(T.zoomIn)}" title="${esc(T.zoomIn)}">${icon("M12 5v14M5 12h14")}</button>
           <button type="button" data-mv="out" aria-label="${esc(T.zoomOut)}" title="${esc(T.zoomOut)}">${icon("M5 12h14")}</button>
@@ -73,6 +80,8 @@
 
     const box = root.querySelector(".map-viewer__box");
     const img = root.querySelector(".map-viewer__img");
+    const stage = root.querySelector(".map-viewer__stage");
+    const overlay = root.querySelector(".map-viewer__layer");
     const zoomOut = root.querySelector(".map-viewer__zoom");
     let iw = 0, ih = 0, s = 1, tx = 0, ty = 0, hiresLoaded = !o.hires;
 
@@ -83,10 +92,10 @@
       const b = base(), dw = iw * b * s, dh = ih * b * s;
       tx = dw <= W ? (W - dw) / 2 : Math.min(0, Math.max(W - dw, tx));
       ty = dh <= H ? (H - dh) / 2 : Math.min(0, Math.max(H - dh, ty));
-      img.style.transition = animate && !reduced() ? "transform .18s ease-out" : "none";
-      img.style.width = iw * b + "px";
-      img.style.height = ih * b + "px";
-      img.style.transform = `translate(${tx}px, ${ty}px) scale(${s})`;
+      stage.style.transition = animate && !reduced() ? "transform .18s ease-out" : "none";
+      stage.style.width = iw * b + "px";
+      stage.style.height = ih * b + "px";
+      stage.style.transform = `translate(${tx}px, ${ty}px) scale(${s})`;
       box.classList.toggle("is-zoomed", s > 1.001);
       if (!hiresLoaded && s > 1.6) loadHires();
     }
@@ -214,6 +223,7 @@
         ty = H / 2 - fy * ih * b * s;
         clampAndDraw(true); announce();
       },
+      layer(svg) { overlay.innerHTML = svg || ""; root.classList.toggle("has-layer", !!svg); },
       get zoom() { return s; }
     };
     root.mapViewer = api;

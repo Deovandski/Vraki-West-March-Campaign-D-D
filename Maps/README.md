@@ -12,7 +12,12 @@ The table map for the West March: the world map with **circles drawn along the r
 ### How to use it
 1. **Count the circles** between where the party is and where it's going. Count every circle on the way. A circle next to a town counts for every road that leaves from it, and where two roads share circles (like the two green circles just north of Sanbi), count them on both.
 2. **Each circle is 1, 2 or 3 days of travel. The DM chooses**, trip by trip, to make the journey shorter or longer. Forway to Sanbi is 6 circles: 6 days at Fast, 12 at Standard, 18 at Slow.
-3. **Keep a shared copy** and mark the circles your parties have traveled or explored. DMs can draw new circles as parties push into unknown land.
+3. **Keep a shared copy** and mark the circles your parties have traveled or explored. DMs can draw new circles as parties push into unknown land. On the website's travel map, the DM can mark a route's circles as traveled, and the marks stay in that browser.
+
+### Circle numbers: the road tracking tool
+These road circles are the official road tracking tool for #HusbandOutWorld. Every circle has a number (left to right, top to bottom), and its place and colour are kept on the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/), in [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map reads that file to ring a route's circles and show their numbers. The same page has the places, villages and landmarks.
+
+When a road or a circle changes, change the route table below and the lore repo's `content/world-map.json` together, so the circle counts keep matching. `node tools/world-map.js check` says where they disagree, and every deploy runs it.
 
 Full rules: [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md).
 
