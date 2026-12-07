@@ -236,7 +236,7 @@
         </section>
         <section class="panel">
           <h2>${__("Rumors")}</h2>
-          <div class="btn-row"><button class="btn primary" data-action="g-rumor">${__("Overheard in the tavern (d10)")}</button></div>
+          <div class="btn-row"><button class="btn primary" data-action="g-rumor">${__("Overheard in the tavern (d{n})", { n: d.rumors.length || 10 })}</button></div>
         </section>
         <section class="panel">
           <h2>${__("Inside Job")}</h2>
@@ -282,7 +282,11 @@
         else if (e === 2) { const n = dice.die(12); pushResult(__("Event: sign or omen"), "d6 2, d12 " + n, __("A hint of: {what}", { what: entry(n) })); }
         else pushResult(__("Event: nothing"), "d6 " + e, __("Quiet. Describe the scenery, or the food."));
       }
-      if (a === "g-rumor") { const n = dice.die(10); pushResult(__("Rumor"), "d10 " + n, __("“{text}”", { text: esc((d.rumorsL || d.rumors)[n - 1] || "") })); }
+      if (a === "g-rumor") {
+        // As many sides as the Rumors table has rows; the calm-day rows aren't quotes.
+        const sides = d.rumors.length || 10, n = dice.die(sides), list = d.rumorsL || d.rumors, text = esc(list[n - 1] || d.rumors[n - 1] || "");
+        pushResult(__("Rumor"), "d" + sides + " " + n, d.rumors.quoted && d.rumors.quoted[n - 1] === false ? text : __("“{text}”", { text }));
+      }
       if (a === "g-ij") {
         const T = d.insideJob, TL = d.insideJobL;
         const g = dice.die(8), c = dice.die(6), cg = dice.die(8), pay = dice.die(6);

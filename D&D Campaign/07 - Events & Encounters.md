@@ -137,5 +137,5 @@ Use the region the party is crossing. Stat blocks are in [Stat Blocks](Stat%20Bl
 11. Black Sapphire symbol scratched on a rock
 12. Roll twice
 
-## Rumors (d10)
-1. "Bahyum's mood tracker hit 5 last week." 2. "A Fuhraies was seen near Fuhrair." 3. "The Blue Wozens' den is near Fiera's Hut." 4. "Red Winga is recruiting in Sweetlake." 5. "The Smart Ladies' statue cried beer." 6. "Flingas in winter again — something's coming." 7. "Someone is selling Walking Hearts in Ganyrami." 8. "The Stinger killed a Sand Worm bare-handed." 9. "King Itagiba has bastards all over the kingdoms." 10. "A Sapphire hero didn't die in Hifuna — he was murdered."
+## Rumors (d20)
+1. "Bahyum's mood tracker hit 5 last week." 2. "A Fuhraies was seen near Fuhrair." 3. "The Blue Wozens' den is near Fiera's Hut." 4. "Red Winga is recruiting in Sweetlake." 5. "The Smart Ladies' statue cried beer." 6. "Flingas in winter again — something's coming." 7. "Someone is selling Walking Hearts in Ganyrami." 8. "The Stinger killed a Sand Worm bare-handed." 9. "King Itagiba has bastards all over the kingdoms." 10. "A Sapphire hero didn't die in Hifuna — he was murdered." 11. "A fisher off Endlessfog hauled up a Sanbi twice the size and lopsided. Hash, this far south." 12–20. No rumors this time. It's a calm day.

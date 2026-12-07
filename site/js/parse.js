@@ -157,7 +157,7 @@
     return tables;
   }
 
-  /* ---------- 07 Events & Encounters: region tables (d12) and rumors (d10) ---------- */
+  /* ---------- 07 Events & Encounters: region tables (d12) and rumors (d20) ---------- */
   function parseEncounters(md) {
     md = norm(md);
     const regions = [];
@@ -192,12 +192,19 @@
     return { regions, rumors, rumorLines, eventRoll: stripMd(roll) };
   }
 
-  // "1. "…" 2. "…"" -> ["…", "…"] (also used on the translated line)
+  // "1. "…" 2. "…" 12–20. …" -> ["…", "…", …] (also used on the translated line). A range fills every
+  // number in it. out.quoted[i] says whether entry i was written in quotes (a rumor) or not (a calm day).
   function splitRumors(body) {
     const out = [];
-    const re = /(\d+)\.\s+(.*?)(?=\s+\d+\.\s+|$)/g;
+    out.quoted = [];
+    const re = /(\d+)(?:\s*[–-]\s*(\d+))?\.\s+(.*?)(?=\s+\d+(?:\s*[–-]\s*\d+)?\.\s+|$)/g;
     let m;
-    while ((m = re.exec(body))) out[+m[1] - 1] = stripMd(m[2]).replace(/^["“「«]|["”」»]$/g, "");
+    while ((m = re.exec(body))) {
+      const raw = stripMd(m[3]).trim();
+      const quoted = /^["“「«]/.test(raw);
+      const text = raw.replace(/^["“「«]|["”」»]$/g, "");
+      for (let i = +m[1]; i <= +(m[2] || m[1]) && i <= 100; i++) { out[i - 1] = text; out.quoted[i - 1] = quoted; }
+    }
     return out;
   }
 
