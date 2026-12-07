@@ -99,16 +99,17 @@
   }
 
   // The Hash roll from Events & Encounters (issue #42): one d100 per encounter that brings fauna or beasts;
-  // on the region's number or lower they're Hash. A 01 is a legend, which the DM runs from the rules.
+  // on the region's number or lower they're Hash, and then a d20 of 1 is a legend (the DM runs it from the rules).
   function rollHash(data, r, ev) {
     const wild = ev.combatants.filter((k) => !k.hash && data.byId[k.ref] && /^(Beast|Fauna)$/.test(data.byId[k.ref].kind));
     if (!wild.length || !r.hash) return;
     const d = dice.die(100);
     const hit = d <= r.hash;
-    ev.hashRoll = "d100 " + String(d).padStart(2, "0") + (hit ? " (" + (d === 1 ? __("Hash legend") : __("Hash")) + ")" : "");
+    const legend = hit && dice.die(20) === 1;
+    ev.hashRoll = "d100 " + String(d).padStart(2, "0") + (hit ? " (" + (legend ? __("Hash legend") : __("Hash")) + ")" : "");
     if (!hit) return;
     wild.forEach((k) => { k.hash = true; k.name = __("Hash {name}", { name: k.name }); k.hp *= 2; k.max = k.hp; });
-    ev.text += " " + (d === 1 ? __("They look wrong: bigger, patchy, lopsided. Hash. One of them is huge, a legend.") : __("They look wrong: bigger, patchy, lopsided. Hash."));
+    ev.text += " " + (legend ? __("They look wrong: bigger, patchy, lopsided. Hash. One of them is huge, a legend.") : __("They look wrong: bigger, patchy, lopsided. Hash."));
   }
 
   function entryEvent(data, regionId, entryIdx, type) {
