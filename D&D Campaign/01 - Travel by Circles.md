@@ -5,7 +5,7 @@ Forget kilometers, Egua speeds and load math. The **travel map** (see [Maps](../
 ## 1. Count circles
 Follow the circles from where the party is to where it wants to go and count them. That count is the length of the trip. Count every circle on the way: a circle next to a town counts for every road that leaves from it, and circles shared by two roads count on both.
 
-Some lengths from the map: **Forway to Sanbi is 6 circles**, Forway to Flatland 7, Sanbi to Endlessfog 13 (by sea), Gandew to Sundeath 19 (across the desert). The [route lengths table](../Maps/README.md#route-lengths) has every road and sea lane. For a trip through several towns, add up the legs: Forway → Sanbi → Cruro is 6 + 10 = 16 circles.
+Some lengths from the map: **Forway to Sanbi is 6 circles**, Forway to Flatland 7, Sanbi to Endlessfog 12 (by sea), Gandew to Sundeath 19 (across the desert). The [route lengths table](../Maps/README.md#route-lengths) has every road and sea lane. For a trip through several towns, add up the legs: Forway → Sanbi → Cruro is 6 + 10 = 16 circles.
 
 Going somewhere with no circles drawn — off the routes, into unexplored land? The DM decides how many circles the trip is worth, or draws new ones on the shared map.
 

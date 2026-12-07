@@ -50,9 +50,9 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 | Deltacross | Triangle | 12 | grey | Sea & Islands |
 | Freeish | Triangle | 15 | grey, along the south coast | Sea & Islands |
 | Ganyrami | Triangle | 14 | orange, then grey | Sea & Islands |
-| Sanbi | Endlessfog | 13 | green, then grey | Sea & Islands |
-| Sanbi | Triangle | 17 | green, grey, then white | Sea & Islands |
-| Sanbi | Tastyleaf | 27 | green, grey, white, then grey up the east coast | Sea & Islands |
+| Sanbi | Endlessfog | 12 | green, then grey | Sea & Islands |
+| Sanbi | Triangle | 18 | green, grey, then white | Sea & Islands |
+| Sanbi | Tastyleaf | 25 | green, grey, white, then grey up the east coast | Sea & Islands |
 | Triangle | Endlessfog | 15 | white, then grey | Sea & Islands |
 | Tastyleaf | Endlessfog | 21 | grey, down the east coast | Sea & Islands |
 | Endlessfog | Endlessboil | 2 | grey | Sea & Islands |
