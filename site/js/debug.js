@@ -87,13 +87,22 @@
   const when = (iso) => (iso ? new Date(iso).toLocaleString("en-CA", { hour12: false }).replace(",", "") : NA);
   const yesNo = (b) => (b ? "yes" : "no");
   const bar = (pct, width = 12) => { const full = Math.round((pct / 100) * width); return "[" + "█".repeat(full) + "░".repeat(width - full) + "]"; };
+  // An address this page may link to: one on this site, or an https one. Anything else (javascript:, data:,
+  // plain http) comes back null and is shown as text. stats.json is our own build's file, but it is still data.
+  function safeLink(href) {
+    try {
+      const u = new URL(href, location.href);
+      return u.origin === location.origin || u.protocol === "https:" ? u.href : null;
+    } catch (e) { return null; }
+  }
   // Put text (or a link) in a value.
   function set(key, text, href) {
     const el = term && term.querySelector('[data-v="' + key + '"]');
     if (!el) return;
-    if (href) {
+    const link = href ? safeLink(href) : null;
+    if (link) {
       const a = document.createElement("a");
-      a.href = href; a.rel = "noopener"; a.textContent = text;
+      a.href = link; a.rel = "noopener"; a.textContent = text;
       el.replaceChildren(a);
     } else el.textContent = text == null || text === "" ? NA : String(text);
   }
