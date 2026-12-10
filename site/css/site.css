@@ -795,3 +795,17 @@ body.page-terminal .site-footer a:hover { color: #b6ffa6; }
 .map-circles .mc-route { font: 15px var(--ui); overflow-wrap: anywhere; }
 .map-circles .mc-count { font: 15px var(--ui); }
 .map-circles .mc-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* The lore site's Time Keeper (copied at deploy, #58; site/js/watch.js), in the site's colours. Never restyle its
+   insides here: a new need is an option in the lore repo. */
+.watch-slot .time-keeper {
+  --time-keeper-bg: var(--card); --time-keeper-ink: var(--ink); --time-keeper-line: var(--line); --time-keeper-accent: var(--focus);
+  --time-keeper-muted: var(--ink-2); --time-keeper-link: var(--sapphire); --time-keeper-size: 2.6rem;
+  font-family: var(--ui);
+}
+.watch-slot:empty { display: none; }
+.doc .watch-slot { margin: 4px 0 12px; }
+.today-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.ev-tools .watch-slot { display: inline-flex; vertical-align: middle; }
+.watch-name { font: inherit; color: var(--sapphire); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+.watch-name:hover, .watch-name:focus-visible { text-decoration-style: solid; }

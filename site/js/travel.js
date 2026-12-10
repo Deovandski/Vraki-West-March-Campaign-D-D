@@ -33,10 +33,11 @@
   VW.calendar = { MONTHS, WEEKDAYS, addDays, fmtDate, ord, monthName, dayName };
 
   const SHIFTS = [
-    { id: "graveyard", name: __("Graveyard"), time: __("12am–6am"), always: true },
-    { id: "morning", name: __("Morning"), time: __("6am–12pm") },
-    { id: "afternoon", name: __("Afternoon"), time: __("12pm–6pm") },
-    { id: "night", name: __("Night"), time: __("6pm–12am"), always: true }
+    // from: the minute of the day the shift begins, which the Time Keeper turns into its half timehunks (#58)
+    { id: "graveyard", name: __("Graveyard"), time: __("12am–6am"), from: 0, always: true },
+    { id: "morning", name: __("Morning"), time: __("6am–12pm"), from: 360 },
+    { id: "afternoon", name: __("Afternoon"), time: __("12pm–6pm"), from: 720 },
+    { id: "night", name: __("Night"), time: __("6pm–12am"), from: 1080, always: true }
   ];
   const TYPES = [
     ["", __("Not rolled")], ["quiet", __("Quiet")], ["omen", __("Sign or omen")], ["encounter", __("Encounter")],
@@ -347,6 +348,8 @@
       <div class="ev-head">
         <h2 id="ev-h">${__("Day {n}, {shift}", { n: loc.abs + 1, shift: loc.shift.name })} <span class="muted">${loc.shift.time} · ${fmtDate(date)}${weekday ? __(", ") + esc(dayName(weekday)) : ""}</span></h2>
         <div class="ev-tools">
+          <span class="watch-slot" data-watch-slot></span>
+          <button class="btn quiet" data-watch-from="${loc.shift.from}" hidden>${__("{shift} on the Time Keeper", { shift: loc.shift.name })} <span class="muted" data-watch-span></span></button>
           <button class="btn" data-action="ev-roll">${__("Roll this shift")}</button>
           ${has ? `<button class="btn quiet" data-action="ev-clear">${__("Clear")}</button>` : ""}
         </div>

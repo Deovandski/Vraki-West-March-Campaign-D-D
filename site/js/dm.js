@@ -79,7 +79,7 @@
               <input type="number" min="1" max="110" data-bind="campaign.date.day" data-rerender value="${esc(date.day)}" aria-label="${__("Day")}">
               <input type="number" data-bind="campaign.date.year" data-rerender value="${esc(date.year)}" aria-label="${__("Year")}"><span class="unit">A.G.</span>
             </div></div>
-          <p class="today">${VW.calendar.fmtDate(date, true)}</p>
+          <div class="today-row"><p class="today">${VW.calendar.fmtDate(date, true)}</p><div class="watch-slot" data-watch-slot></div></div>
           <div class="btn-row"><button class="btn" data-action="day" data-d="-1">${__("Back a day")}</button><button class="btn primary" data-action="day" data-d="1">${__("Next day")}</button></div>
           <p class="muted small">${__("Next day also rolls the Castle Mood, as the rules say to at the start of each day.")}</p>
         </section>
