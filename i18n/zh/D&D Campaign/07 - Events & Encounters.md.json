@@ -1,7 +1,15 @@
 {
+ "02051a54e480": {
+  "en": "**Push on**, thinking it's a trap. Nothing is gained or lost.",
+  "t": "**继续赶路**，认为那是陷阱。什么也没得到，也没失去。"
+ },
  "026788607cf3": {
   "en": "Ptaina scrambling every compass",
   "t": "一条普泰纳把所有指南针都搅乱了"
+ },
+ "0278619ff1ae": {
+  "en": "**Spotting a trap:** before anyone searches, one character can make a **DC 14** Wisdom (Survival) or Intelligence (Investigation) check. On a success the DM tells them whether the camp is real or a trap. Saynas, Wozefaries and Darfaries veins grant advantage where it makes sense.",
+  "t": "**识破陷阱：** 在任何人搜查之前，一名角色可以进行一次 **DC 14** 的感知（生存）或智力（调查）检定。成功的话，DM 会告诉他们营地是真的还是陷阱。赛纳、沃泽法里斯和达尔法里斯血脉在合理的情况下获得优势。"
  },
  "04c03bf816a4": {
   "en": "A Koalin in the grass (everyone feels dread)",
@@ -27,6 +35,10 @@
   "en": "Eerie silence — no event, but everyone feels watched from the north",
   "t": "诡异的寂静——没有事件，但每个人都感觉有什么在北方注视着自己"
  },
+ "0f1e4ac23dec": {
+  "en": "The Fost stones in the water are also why the Tolerideme Sea, Sanbi Bay and Aldemeri Reach sit lower than their distance from Hifuna alone would put them.",
+  "t": "水中的福斯特石，也是托勒里德梅海、桑比湾和阿尔德梅里海域的等级比单看离希富纳的距离更低的原因。"
+ },
  "108ae2c42f06": {
   "en": "Sucker Lady begins stalking one character (it attacks in 1d3 nights)",
   "t": "萨克莱迪开始尾随一个角色（它会在1d3个夜晚后发动攻击）"
@@ -35,13 +47,29 @@
   "en": "Black Sapphire symbol scratched on a rock",
   "t": "刻在岩石上的布莱克萨菲尔标志"
  },
+ "12aafe67a085": {
+  "en": "**When:** in a region whose table has bandits (Forway Plains & Roads, Buhraies Plains, Sanbi Coast & Swamps), when the event roll comes up a sign or omen, roll a d6. On a **1**, the sign is this camp. It's rare on purpose: about once in every 36 event rolls there. The DM can also place it after a bandit row on the region table, as what the bandits left behind.",
+  "t": "**何时：** 在遭遇表里有强盗的地区（福威平原与道路、布莱斯平原、桑比海岸与沼泽），当事件掷骰出现迹象或预兆时，掷一个 d6。掷出 **1**，这个迹象就是这个营地。故意设计得很少见：在那里大约每36次事件掷骰出现一次。DM 也可以把它放在地区表的强盗那一行之后，作为强盗留下的东西。"
+ },
  "13cfb6aae192": {
   "en": "Abandoned watchtower with a dead adventurer and a half-full water skin",
   "t": "一座废弃的瞭望塔，里面有一个死去的冒险者和半袋水"
  },
+ "1459ecfcdba9": {
+  "en": "Hash band",
+  "t": "哈什等级"
+ },
  "16234851d29f": {
   "en": "Use the region the party is crossing. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.",
   "t": "使用队伍正在穿越的地区。数据块在[数据卡](Stat%20Blocks)里。按队伍调整数量。"
+ },
+ "1716e8d46d5c": {
+  "en": "**1–3, real leftovers:** 2d6 × 10 pearls, 1d4 days of rations, and one piece of gear of the DM's choice. On a **1–2** on another d6, a tamed young Egua is tied behind the cart. The party can keep it (one is worth about an aquamarine, 500 pearls); a brand on its flank might lead to the merchant it was stolen from, who would pay a reward to have it back.",
+  "t": "**1–3，真的是遗留物：** 2d6 × 10 珀尔、1d4 天的口粮，以及一件 DM 选的装备。再掷一个 d6，掷出 **1–2** 的话，货车后面拴着一匹驯服的年轻埃瓜。队伍可以留下它（一匹大约值一枚阿夸马林，500珀尔）；它侧腹上的烙印也许能找到它被偷走的那个商人，对方会付赏金把它要回去。"
+ },
+ "1732c1d7b13f": {
+  "en": "Hifuna & the Far North has no roll: its own table already brings Hash creatures.",
+  "t": "希富纳与极北之地不掷：它自己的表已经会带来哈什生物。"
  },
  "1bf5868659d3": {
   "en": "A Walking Heart stone glinting in the rubble",
@@ -59,6 +87,10 @@
   "en": "Sanbi Coast & Swamps (Sanbi, Long Bridge, Aldemeri, Cruro, Tastyleaf)",
   "t": "桑比海岸与沼泽（桑比、朗布里奇、阿尔德梅里、克鲁罗、泰斯蒂利夫）"
  },
+ "1feab6f19005": {
+  "en": "**Search it.** Roll a d6 for what the camp really is (the DM rolls it when the camp appears, in secret):",
+  "t": "**搜查。** 掷一个 d6 决定营地的真相（营地出现时由 DM 暗中掷）："
+ },
  "20a0ab641deb": {
   "en": "Wood People bandits herding trees toward a wagon",
   "t": "伍德皮普尔强盗把树往一辆货车那边赶"
@@ -75,6 +107,14 @@
   "en": "Old Fuhrair gamblers with a \"foolproof\" claim map",
   "t": "拿着一张“万无一失”的矿权地图的老弗莱尔赌徒"
  },
+ "24dad8cfb546": {
+  "en": "\"Bahyum's mood tracker hit 5 last week.\" 2. \"A Fuhraies was seen near Fuhrair.\" 3. \"The Blue Wozens' den is near Fiera's Hut.\" 4. \"Red Winga is recruiting in Sweetlake.\" 5. \"The Smart Ladies' statue cried beer.\" 6. \"Flingas in winter again — something's coming.\" 7. \"Someone is selling Walking Hearts in Ganyrami.\" 8. \"The Stinger killed a Sand Worm bare-handed.\" 9. \"King Itagiba has bastards all over the kingdoms.\" 10. \"A Sapphire hero didn't die in Hifuna — he was murdered.\" 11. \"A fisher off Endlessfog hauled up a Sanbi twice the size and lopsided. Hash, this far south.\" 12–20. No rumors this time. It's a calm day.",
+  "t": "“上周巴休姆的心情公告到5了。” 2. “有人在弗莱尔附近看到了一个弗莱斯。” 3. “布卢沃增斯的巢穴就在菲耶拉小屋附近。” 4. “雷德温加正在斯威特莱克招人。” 5. “聪慧女士雕像流出了啤酒眼泪。” 6. “冬天又出现弗林加了——要出事了。” 7. “有人在加尼拉米卖沃金哈特。” 8. “斯廷格赤手空拳杀死了一条桑德沃姆。” 9. “伊塔吉巴国王在各个王国都有私生子。” 10. “一位萨菲尔英雄不是死在希富纳——他是被谋杀的。” 11. “一个渔夫在恩德莱斯福格外海钓上来一条两倍大、身子歪斜的桑比鱼。是哈什，都到南边这么远了。” 12–20. 这次没有传闻。今天很平静。"
+ },
+ "24fe06821a24": {
+  "en": "Lukewarm Lake, the Cruro Swamps (Sanbi to Tastyleaf), Eastreach (the east coast from the Aldemeri headland up to Tastyleaf)",
+  "t": "卢克沃姆湖、克鲁罗沼泽（桑比到泰斯蒂利夫）、伊斯特里奇（从阿尔德梅里岬角到泰斯蒂利夫的东海岸）"
+ },
  "25840c471123": {
   "en": "Sea fog: Survival DC 13 or +1 day",
   "t": "海雾：DC 13求生，失败则+1天"
@@ -86,6 +126,10 @@
  "27dcdf3d3fee": {
   "en": "A Fihi-infested reef",
   "t": "一片菲希出没的礁石"
+ },
+ "28c99cfa5041": {
+  "en": "5, Rarest",
+  "t": "5，最少见"
  },
  "2c647e1774d8": {
   "en": "Brunto stowaway (Endlessfog)",
@@ -131,13 +175,13 @@
   "en": "Crocus pair invisible in the reeds (2)",
   "t": "芦苇丛里一对隐形的克罗卡斯（2）"
  },
- "38d18b46a770": {
-  "en": "Rumors (d10)",
-  "t": "传闻（d10）"
- },
  "3b1ae16b7cbc": {
   "en": "Smugglers with banned gels",
   "t": "带着违禁凝胶的走私者"
+ },
+ "3d717f88ce2c": {
+  "en": "Rumors (d20)",
+  "t": "传闻（d20）"
  },
  "3ea122432636": {
   "en": "A Wozefaries baby glides down from the Goodbye Cliff (if near Gandew)",
@@ -159,9 +203,25 @@
   "en": "Sanbi guards fishing off duty; offer to share",
   "t": "下了班在钓鱼的桑比卫兵；他们愿意分你一些"
  },
+ "42ac971f5d83": {
+  "en": "Tolerideme Sea (the lakes on the plateau), the Forkwaters (the rivers west and south of Forway), Newland Crossing (the open ocean east)",
+  "t": "托勒里德梅海（高原上的湖泊）、福克沃特斯（福威西边和南边的河流）、纽兰航道（东边的外海）"
+ },
  "442f7a4b8526": {
   "en": "Ganyrami squatters offer a \"contract\" — no badges involved",
   "t": "加尼拉米的占屋者提出一份“合同”——不涉及身份牌"
+ },
+ "46a846908c1d": {
+  "en": "3, Sometimes",
+  "t": "3，有时"
+ },
+ "490d89e868ae": {
+  "en": "Special event: A bandit camp left behind",
+  "t": "特殊事件：被丢下的强盗营地"
+ },
+ "4943c07115b8": {
+  "en": "01–05 (most of the sea is band 4; on other waters, use their band below)",
+  "t": "01–05（大部分海域是第4级；在其他水域，使用下面对应的等级）"
  },
  "4a00b48f6453": {
   "en": "**Graveyard** and **Night** shifts: always roll.",
@@ -207,6 +267,18 @@
   "en": "Zico with his journal (he's lost, and happy to see you)",
   "t": "拿着日记本的济科（他迷路了，见到你们很高兴）"
  },
+ "63c12ce39c40": {
+  "en": "Hifuna's radiation leeched into the ocean, mostly east of Hifuna, and spread through the ecosystem over time; and nothing controls who goes in or out of Hifuna. So any fauna or beast, fish included, can turn up as its **Hash** variant anywhere, more rarely the farther from Hifuna. Plants too.",
+  "t": "希富纳的辐射随着时间渗入海洋，主要在希富纳以东，并扩散到整个生态系统；而且没人管控谁进出希富纳。所以任何动物或魔兽（包括鱼）都可能在任何地方以**哈什**变种出现，离希富纳越远越少见。植物也是。"
+ },
+ "640d373a1dc2": {
+  "en": "On a long trip by land, the party comes across a camp that bandits left in a hurry: a cold fire, a cart with a broken wheel, packs scattered in the grass. Sometimes a tamed Egua is still tied behind the cart. It could be loot left behind, or bait.",
+  "t": "在一次长途陆路旅行中，队伍碰到一个强盗匆忙丢下的营地：冷掉的篝火、一辆坏了轮子的货车、散落在草地上的包裹。有时货车后面还拴着一匹驯服的埃瓜。可能是丢下的战利品，也可能是诱饵。"
+ },
+ "685addd5cfe7": {
+  "en": "1, Most",
+  "t": "1，最多"
+ },
  "693417767245": {
   "en": "**Event roll (d6):** **1** = encounter (roll on the region table) · **2** = sign or omen (tracks, smoke, a rumor, a corpse — something that hints at the region table) · **3–6** = nothing (describe the scenery or food).\nIncrease the chance (1–2 = encounter) in Slow-pace regions, at night, or if the party is loud, smelly (Bagarisa musk!) or carrying something valuable.",
   "t": "**事件掷骰（d6）：** **1** = 遭遇（在地区表上掷骰）· **2** = 迹象或预兆（足迹、烟、传闻、尸体——暗示地区表内容的东西）· **3–6** = 无事（描述风景或食物）。\n在慢速地区、夜里，或者队伍吵闹、发臭（巴加里萨麝香！）或携带贵重物品时，提高概率（1–2 = 遭遇）。"
@@ -235,9 +307,25 @@
   "en": "A Sundeath patrol looking for someone guilty (that could be you)",
   "t": "一支桑德斯巡逻队在找有罪的人（可能就是你）"
  },
+ "7c92c3c4192b": {
+  "en": "**A legend:** when a roll comes up Hash, roll a d20. On a **1**, the creature is one of the handful of Hash creatures that became legends: 150% to 200% the size of an adult, with a name and a story. Apply the template, then give it maximum HP, +2 AC and one Legendary Resistance (once a day, turn a failed save into a success). Every embassy nearby has a bounty out on it.",
+  "t": "**传说：** 掷骰出现哈什时，再掷一个 d20。掷出 **1**，这只生物就是成为传说的少数哈什之一：成年体的150%到200%大，有名字也有故事。套用模板，然后给它最大 HP、AC +2，以及一次传奇抗性（每天一次，把失败的豁免变成成功）。附近每个大使馆都悬赏它。"
+ },
  "7d2b5916d0f3": {
   "en": "Forway Plains & Roads (around Forway, Long Bridge and the main roads)",
   "t": "福威平原与道路（福威、朗布里奇和主要道路周边）"
+ },
+ "7dd5936127c5": {
+  "en": "Hash on a d100",
+  "t": "d100 掷出哈什"
+ },
+ "7f1af2ce78c5": {
+  "en": "**Hash plants:** when the party hunts or forages in one of these regions, roll the same d100. On a hit, some of what they gathered is Hash: bigger, lopsided, an odd color, a rotten metallic smell. A DC 12 Wisdom (Survival) or Intelligence (Nature) check spots it. Hash plants are unfit to eat, like Hash meat: eating them gives 1 **Exposure** (see [Dangerous Places](08%20-%20Dangerous%20Places.md)).",
+  "t": "**哈什植物：** 队伍在这些地区打猎或采集时，掷同样的 d100。命中的话，采到的东西里有一部分是哈什：更大、歪斜、颜色奇怪、有腐臭的金属味。DC 12 的感知（生存）或智力（自然）检定能识破。哈什植物和哈什肉一样不能吃：吃了会获得1点**暴露**（见[危险之地](08%20-%20Dangerous%20Places.md)）。"
+ },
+ "803ea64963b0": {
+  "en": "**6, the camp is rigged:** a snare or a hidden pit under the packs. The searcher makes a **DC 13 Dexterity saving throw** or falls 10 feet (1d6 bludgeoning) or is caught (restrained; DC 13 Strength to break free). The noise brings the bandits back on a 1–3 on a d6.",
+  "t": "**6，营地设了机关：** 包裹下面有绳套或暗坑。搜查的人进行一次 **DC 13 的敏捷豁免**，失败则掉下10英尺（1d6 钝击）或被套住（束缚；DC 13 力量检定挣脱）。动静会让强盗回来，d6 掷出 1–3 即是。"
  },
  "82b003aa5aed": {
   "en": "Lukewarm Lake Fihi near the shore",
@@ -250,6 +338,10 @@
  "87b00c3952f5": {
   "en": "Bahyum's mood rises 1 (see Dangerous Places)",
   "t": "巴休姆的心情升1（见“危险之地”）"
+ },
+ "8adb381e97f9": {
+  "en": "Waters",
+  "t": "水域"
  },
  "8b441cd5ef98": {
   "en": "Triangle patrol boat insists everyone bathroom-syncs",
@@ -291,9 +383,17 @@
   "en": "Cinika swarm flees east — storm in 1 shift",
   "t": "一群西尼卡向东逃去——1个时段后有暴风雨"
  },
+ "96ab692f0950": {
+  "en": "Freeish Bay, the Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, the Whiteland Sea. **Fost Run: never**, the Fost stones keep Hash fish out",
+  "t": "弗里伊什湾、布拉德湖群、斯威特莱克、加尼拉米湾、斯托姆沃特、怀特兰海。**福斯特溪：从不**，福斯特石让哈什鱼进不来"
+ },
  "99397a06f8be": {
   "en": "Half-Cruro recruiters negotiating with a frightened Cruro",
   "t": "哈夫·克鲁罗的招募人正在和一个吓坏了的克鲁罗谈判"
+ },
+ "a0e636580696": {
+  "en": "**4–5, the bandits come back:** they were only gone to fetch help. Use that region's bandit row (Blue Wozens, Wood People bandits or Aldemeri bandits), arriving while the party is busy with the packs. If anyone kept watch, a DC 13 Wisdom (Perception) check hears them coming.",
+  "t": "**4–5，强盗回来了：** 他们只是去找帮手了。使用该地区的强盗那一行（布卢沃增斯、伍德皮普尔强盗或阿尔德梅里强盗），在队伍忙着翻包裹时赶到。如果有人在放哨，DC 13 的感知（察觉）检定能听到他们过来。"
  },
  "a0ee6168f2e2": {
   "en": "A Hash creature of the DM's choice",
@@ -314,6 +414,10 @@
  "a9f603c6f080": {
   "en": "Trunk People light up the trees — curious, then protective if you damage a soul tree",
   "t": "特朗克皮普尔照亮了树林——好奇，但如果你伤害了灵魂树就会变得护短"
+ },
+ "aaf0a405d448": {
+  "en": "**The Hash roll:** when an encounter brings fauna or beasts (not people), roll a d100 once for the group. On the region's number or lower, they're Hash: use the [Hash template](Stat%20Blocks/Beasts.md). The travel planner rolls it for you.",
+  "t": "**哈什掷骰：** 当遭遇带来动物或魔兽（不包括人）时，为这一群掷一次 d100。掷出该地区的数值或更低，它们就是哈什：使用[哈什模板](Stat%20Blocks/Beasts.md)。旅行计划会替你掷。"
  },
  "ac3baf674787": {
   "en": "Fake green signal smoke ahead (bandit trap)",
@@ -339,9 +443,17 @@
   "en": "Hash Wozen pack",
   "t": "哈什沃增群"
  },
+ "bb7318a26955": {
+  "en": "**The players choose:**",
+  "t": "**玩家选择：**"
+ },
  "bc51d190846c": {
   "en": "Legunia flock bolts — the desert is getting worse (hump shrinks)",
   "t": "一群莱古尼亚惊飞而逃——沙漠的情况在变糟（驼峰在缩小）"
+ },
+ "bea0a4c54c1a": {
+  "en": "From Sinoi the Fisherman's road event (Sinoi-the-fisherman#279), where it's the `bandit_leftovers` event; the idea came from a friend of Deovandski's while playtesting that game in a bar.",
+  "t": "来自 Sinoi the Fisherman 的路上事件（Sinoi-the-fisherman#279），在那里它是 `bandit_leftovers` 事件；这个点子来自 Deovandski 的一位朋友，当时他们在酒吧里试玩那个游戏。"
  },
  "befdf90eb263": {
   "en": "Sand Worm ambush (DC 15 Perception, or a Sayna, to notice)",
@@ -379,6 +491,10 @@
   "en": "Buhraies Plains (Tolerideme, Bahyum, Wingarest, Waterfall)",
   "t": "布莱斯平原（托勒里德梅、巴休姆、温加雷斯特、沃特福尔）"
  },
+ "d904aa4c8e24": {
+  "en": "Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater (around Endlessfog), the Shared Delta, the Midridge Ponds, Boiling Lake",
+  "t": "桑比湾、阿尔德梅里海域、米德沃特、德尔塔茅斯、阿瑟赛德海峡、福格沃特（恩德莱斯福格周围）、谢尔德三角洲、米德里奇池塘、博伊林湖"
+ },
  "da9c664a5866": {
   "en": "Saynas playing — \"Pohw-pohhhww!\" (one might adopt the party)",
   "t": "玩耍的赛纳——“噗呜—噗呜呜呜！”（可能有一只会认养这支队伍）"
@@ -387,9 +503,21 @@
   "en": "Fishers chanting the Safe Fishing Prayer — a big Sanbi is about to be landed",
   "t": "念着平安捕鱼祈祷的渔民——一条大桑比鱼马上就要被拉上来了"
  },
+ "dc19fa0886dc": {
+  "en": "Hash creatures outside Hifuna",
+  "t": "希富纳之外的哈什生物"
+ },
  "de416f849404": {
   "en": "**Long trips:** roll **once per circle** instead of per shift. The DM's knob again.",
   "t": "**长途旅行：** 改为**每个圈掷一次**，而不是每个时段。又是DM的旋钮。"
+ },
+ "e1e6b051488a": {
+  "en": "Hifuna Lakes (around Hifuna), Badwater (the ocean east of Hifuna), and the north end of Lukewarm Lake",
+  "t": "希富纳湖群（希富纳周围）、巴德沃特（希富纳以东的海洋），以及卢克沃姆湖的北端"
+ },
+ "e53acedaf719": {
+  "en": "**On the water** (a lake, a river, a swamp or the sea, fish included), use the water's **Hash band** instead of the land region's number. The bands are the series' own, from the Water regions layer of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/):",
+  "t": "**在水上**（湖、河、沼泽或海，包括鱼），用水域的**哈什等级**代替陆地地区的数值。这些等级是本系列自己的，来自世界观网站[互动世界地图](https://www.husbandoutworld.com/lore/map/)的水域图层："
  },
  "e572bdfb2b55": {
   "en": "Walking Skin swarm drifting from Bahyum (2d4)",
@@ -411,6 +539,10 @@
   "en": "Freeish Forests (Freeish, Deltacross, Blood, Sweetlake, Ganyrami)",
   "t": "弗里伊什森林（弗里伊什、德尔塔克罗斯、布拉德、斯威特莱克、加尼拉米）"
  },
+ "f3e7fb35341b": {
+  "en": "2, Often",
+  "t": "2，经常"
+ },
  "f44454818331": {
   "en": "Wood People grove wanders across the path (1d4)",
   "t": "一片伍德皮普尔树林横穿道路（1d4）"
@@ -419,9 +551,9 @@
   "en": "Hash Bagarisa (template)",
   "t": "哈什巴加里萨（模板）"
  },
- "fa1cc072e553": {
-  "en": "\"Bahyum's mood tracker hit 5 last week.\" 2. \"A Fuhraies was seen near Fuhrair.\" 3. \"The Blue Wozens' den is near Fiera's Hut.\" 4. \"Red Winga is recruiting in Sweetlake.\" 5. \"The Smart Ladies' statue cried beer.\" 6. \"Flingas in winter again — something's coming.\" 7. \"Someone is selling Walking Hearts in Ganyrami.\" 8. \"The Stinger killed a Sand Worm bare-handed.\" 9. \"King Itagiba has bastards all over the kingdoms.\" 10. \"A Sapphire hero didn't die in Hifuna — he was murdered.\"",
-  "t": "“上周巴休姆的心情公告到5了。” 2.“有人在弗莱尔附近看到了一个弗莱斯。” 3.“布卢沃增斯的巢穴就在菲耶拉小屋附近。” 4.“雷德温加正在斯威特莱克招人。” 5.“聪慧女士雕像流出了啤酒眼泪。” 6.“冬天又出现弗林加了——要出事了。” 7.“有人在加尼拉米卖沃金哈特。” 8.“斯廷格赤手空拳杀死了一条桑德沃姆。” 9.“伊塔吉巴国王在各个王国都有私生子。” 10.“一位萨菲尔英雄不是死在希富纳——他是被谋杀的。”"
+ "fa5f96d36ef7": {
+  "en": "4, Rare",
+  "t": "4，少见"
  },
  "fdf99c0a2bc3": {
   "en": "Sea & Islands (Triangle, Endlessfog, coastal boats)",

@@ -51,10 +51,6 @@
   "en": "**Four Flame Arms.** Two attacks, +4 to hit, 1d6 fire.",
   "t": "**불꽃 팔 넷.** 공격 2회, 명중 +4, 1d6 화염."
  },
- "20f50f45be37": {
-  "en": "Apply to any creature that lived in Hifuna: **+2 CR-ish**. Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
-  "t": "히푸나에서 살았던 크리처라면 무엇에든 적용한다: **CR 약 +2**. HP 2배. 명중 굴림과 피해 굴림에 +2. 지능 절반. 언제나 적대적. 대개 번식하지 못한다. 특수 능력이 강해진다(피해 +1d6, 내성 DC +2). 고기는 방사능을 띤다(먹으면 노출 1). 사냥 증거: 머리."
- },
  "250dd710b6a0": {
   "en": "**Deaf, Talks in Light.** Can't hear; communicates with colors.",
   "t": "**귀가 들리지 않고, 빛으로 말한다.** 듣지 못한다. 색깔로 의사를 전한다."
@@ -215,6 +211,10 @@
   "en": "AC 14 · HP 55 · fly 40 ft",
   "t": "AC 14 · HP 55 · 비행 40피트"
  },
+ "811c0662fc82": {
+  "en": "**Bounties.** Hash creatures damage the ecology, so every Forway embassy posts Hash bounties every day, paid on proof, to keep the land and sea safe for hunters and fishers. Pay it like a Beast Hunt of the creature's rank ([Quest Board](../06%20-%20Quest%20Board.md)).",
+  "t": "**현상금.** 해시 생물은 생태계를 해치기 때문에, 포웨이의 모든 대사관이 매일 해시 현상금을 걸고 증거를 받으면 지급해, 사냥꾼과 어부를 위해 땅과 바다를 안전하게 지킨다. 그 생물 등급의 마수 사냥처럼 지급한다([의뢰 게시판](../06%20-%20Quest%20Board.md))."
+ },
  "837377295439": {
   "en": "**Unstable Form.** When hit by a critical hit, splits into two smaller Muckmen (15 HP each).",
   "t": "**불안정한 형태.** 치명타를 맞으면 작은 머크맨 둘(각 HP 15)로 갈라진다."
@@ -222,10 +222,6 @@
  "8f3ed2abadb4": {
   "en": "**Slow Regeneration.** Regains 5 HP per round unless it took fire or radiant damage.",
   "t": "**느린 재생.** 화염이나 광휘 피해를 받지 않았다면 라운드마다 HP 5를 회복한다."
- },
- "8ff1df9b6292": {
-  "en": "Hash (template) — any CR, Hifuna",
-  "t": "해시(템플릿) — CR 무관, 히푸나"
  },
  "91b6185202f3": {
   "en": "**Decompose Strike.** +5 to hit, 1d8+3 necrotic.",
@@ -311,6 +307,10 @@
   "en": "**Costume Blind.** Ignores creatures in a convincing Sweet Sting costume.",
   "t": "**탈 앞에서는 장님.** 그럴듯한 스위트 스팅 탈을 쓴 크리처는 무시한다."
  },
+ "b93cb83653b3": {
+  "en": "**Hash fish.** About twice the size of the plain fish; they bite only at night, the same all year. Nobody buys them as food, but some markets buy one as a trophy, and a Cruro will barter for one at about half the plain fish's worth. Adventurers fish for the big ones.",
+  "t": "**해시 물고기.** 보통 물고기의 약 두 배 크기로, 밤에만 물며, 일 년 내내 같다. 먹으려고 사는 사람은 없지만, 일부 시장은 전리품으로 한 마리를 사고, 크루로는 보통 물고기 가치의 약 절반에 물물교환해 준다. 모험가들은 큰 놈을 노리고 낚시한다."
+ },
  "c00d5d4d7675": {
   "en": "Crazed Muckman (CR 3) — Blood, Freeish",
   "t": "크레이즈드 머크맨(CR 3) — 블러드, 프리이시"
@@ -395,6 +395,10 @@
   "en": "**Dive Bomb.** If it flies 20 ft straight toward the target, +2d6 damage.",
   "t": "**급강하 폭격.** 목표를 향해 일직선으로 20피트 날면 피해 +2d6."
  },
+ "e1b14e7bc583": {
+  "en": "Hash (template) — any CR, anywhere (most near Hifuna)",
+  "t": "해시(템플릿) — 모든 CR, 어디서나(히푸나 근처에 가장 많음)"
+ },
  "e29aa7a5bd89": {
   "en": "**Soul Drain (Recharge 6).** One creature within 5 ft: DC 14 Con save or lose 1d4 SP.",
   "t": "**영혼 흡수(재충전 6).** 5피트 이내 크리처 하나: DC 14 건강 내성에 실패하면 SP 1d4를 잃는다."
@@ -439,9 +443,17 @@
   "en": "*Loot:* jelly blob in a jar (1 aquamarine to scientists).",
   "t": "*전리품:* 병에 담긴 젤리 덩어리(과학자에게 아쿠아마린 1개)."
  },
+ "f3d74ca3e5d0": {
+  "en": "Apply to any fauna or beast mutated by Hifuna's radiation: **+2 CR-ish**. Most live in Hifuna, but the radiation has spread through the ecosystem, so a Hash variant can turn up anywhere, more rarely the farther from Hifuna (the Hash roll in [Events & Encounters](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
+  "t": "히푸나의 방사능으로 변이한 모든 동물이나 마수에 적용한다: **CR 약 +2**. 대부분 히푸나에 살지만, 방사능이 생태계 전체에 퍼졌기 때문에 해시 변종은 어디서든 나타날 수 있으며, 히푸나에서 멀수록 드물다([이벤트와 조우](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)의 해시 굴림). HP 두 배; 명중 굴림과 피해 굴림 +2; 지능 절반; 항상 적대적; 대개 번식 불가. 특수 능력이 더 강하다(피해 +1d6, 내성 DC +2). 고기는 방사능을 띤다(먹으면 = 노출 1). 처치 증거: 머리."
+ },
  "f3f4304cba13": {
   "en": "AC 14 · HP 110 · burrow 30 ft",
   "t": "AC 14 · HP 110 · 굴착 30피트"
+ },
+ "f86f49cbc4a2": {
+  "en": "**Legends.** A handful of Hash creatures become legends, 150% to 200% the size of an adult: see the Hash roll for how to run one.",
+  "t": "**전설.** 소수의 해시 생물이 전설이 되며, 성체의 150%에서 200% 크기다: 다루는 법은 해시 굴림을 참고."
  },
  "fc948a18033d": {
   "en": "Flinga (CR 6) — the skies",

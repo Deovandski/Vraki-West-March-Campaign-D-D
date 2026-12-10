@@ -3,10 +3,6 @@
   "en": "Getting lost",
   "t": "길을 잃음"
  },
- "195e8301ca04": {
-  "en": "**Food:** 1 ration per person per day (~2–5 pearls in town). Hunting/foraging for a shift: DC 12 Wisdom (Survival) feeds 1d4 people for a day (DC 15 in Slow-pace country).",
-  "t": "**식량:** 하루 1인 1식량(마을에서 ~2–5 펄). 한 시간대를 들여 사냥/채집: DC 12 지혜(생존) 판정에 성공하면 1d4명이 하루를 먹는다(느림 속도의 땅에서는 DC 15)."
- },
  "25066a3e5d92": {
   "en": "Good roads, riding Eguas, traveling light, boats on open sea, or the DM wants to get to the action",
   "t": "좋은 길, 에구아를 타고 감, 가볍게 여행함, 탁 트인 바다의 배, 또는 DM이 본론으로 빨리 가고 싶을 때"
@@ -30,6 +26,10 @@
  "35fc7a0d2c1c": {
   "en": "What happens",
   "t": "무슨 일이 일어나나"
+ },
+ "36f677941c4f": {
+  "en": "**Food:** 1 ration per person per day (~2–5 pearls in town). Hunting/foraging for a shift: DC 12 Wisdom (Survival) feeds 1d4 people for a day (DC 15 in Slow-pace country). Some of it may be Hash and unfit to eat: see [Hash plants](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna).",
+  "t": "**식량:** 1인당 하루 식량 1개(마을에서 약 2–5 펄). 한 시간대 동안 사냥/채집: DC 12 지혜(생존) 판정으로 1d4명을 하루 먹일 수 있다(느린 속도 지역에서는 DC 15). 그중 일부는 해시라 먹을 수 없을 수도 있다: [해시 식물](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna) 참고."
  },
  "430fead4b0dc": {
   "en": "Decide who keeps watch (if anyone). The DM rolls for events.",

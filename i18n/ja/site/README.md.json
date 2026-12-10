@@ -3,10 +3,6 @@
   "en": "**`llms.txt`** ([format](https://llmstxt.org/)): a short summary of the campaign, then every page grouped as in the side menu (Start here, Player rules, Adventurers, World lore, Maps & handouts), each linked to its raw `.md` file with a one-line description. The DM pages come last, in their own **DM only (spoilers)** sections.",
   "t": "**`llms.txt`**（[形式](https://llmstxt.org/)）：キャンペーンの短い要約のあと、サイドメニューと同じようにまとめた全ページ（Start here、Player rules、Adventurers、World lore、Maps & handouts）。どれも元の`.md`ファイルへのリンクと一行の説明つき。DMのページは最後に、専用の**DM only (spoilers)** セクションにまとめてある。"
  },
- "01babe2dbeea": {
-  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page and route lengths), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
-  "t": "`site/js/` — `parse.js`（Markdownをデータに読み込む）、`core.js`（ダイスと保存）、`content.js`（ページ一覧と読み込み）、`app.js`（メニュー、ページ、検索、ダイストレイ）、`tools.js`（計算ツール、冒険者カード、配布物）、`travel.js`（旅のプランナー）、`dm.js`（パーティー、キャンペーン、モンスター図鑑、ランダム表）、`start.js`（プレイヤー入門とDM入門）、`map.js`（旅の地図のページとルートの長さ）、`map-viewer.js`（拡大・移動できる地図ビューア。専用の`site/css/map-viewer.css`を持つ再利用可能なコンポーネント）"
- },
  "038933819340": {
   "en": "Publishing",
   "t": "公開"
@@ -35,6 +31,10 @@
   "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
   "t": "`tools/fonts.py` — TeX Gyre の原本から `site/fonts/` の小さな WOFF2 フォントを作る"
  },
+ "1b09ad8d1b54": {
+  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. The Pages workflow's first step fetches that file and the lore site's world map (`world-map.html`, `layer-map.js`, `layer-map.css`) into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
+  "t": "`tools/world-map.js` — `sync` は世界観サイトの `world-map.json`(道のサークルの正しい情報源)のサークルの数を `Maps/README.md` の道のりの表にコピーし、`check` は食い違う場所を示すだけ。Pages のワークフローの最初のステップがそのファイルと世界観サイトの世界地図(`world-map.html`、`layer-map.js`、`layer-map.css`)を `data/` に取ってきてから `sync` を実行するので、サイト全体が世界観ファイルの数で作られる。警告は出すが、失敗にはしない。`data/` はコミットしない。ローカルのサイトでは:"
+ },
  "1c08d79c7d17": {
   "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
   "t": "**Google Search Console：** リポジトリの一番上にある`google0c08003a2b869d98.html`は、このサイトがDeovandskiのものだとGoogleに示すファイル。ワークフローが名前を指定してサイトにコピーする。消したり変えたりしないこと：Googleはときどき確認し直し、これがないとサイトの確認が外れる。"
@@ -50,6 +50,10 @@
  "239d23dc7c58": {
   "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (with the daily roll), the Inside Job Heat, faction reputation and a session log.",
   "t": "**キャンペーン。** 作中の日付、バヒュムの城の機嫌（毎日のロールつき）、内部の手引きの警戒度、派閥ごとの評判、セッション記録。"
+ },
+ "240c0ac4564f": {
+  "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
+  "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
  },
  "2bb1456e6486": {
   "en": "The publishing workflow does this on every push. To refresh the copy in the repo too, run `node site/build-snapshot.js`.",
@@ -130,6 +134,10 @@
  "5e3b5e9dc9fa": {
   "en": "Running it on your computer",
   "t": "手元のパソコンで動かす"
+ },
+ "5e4d232c5f80": {
+  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
+  "t": "`site/js/` — `parse.js`(Markdown をデータとして読む)、`core.js`(ダイスと保存)、`content.js`(ページ一覧と読み込み)、`app.js`(メニュー、ページ、検索、ダイストレイ)、`tools.js`(計算ツール、冒険者カード、配布物)、`travel.js`(旅のプランナー)、`dm.js`(パーティー、キャンペーン、魔獣図鑑、ランダム表)、`start.js`(プレイヤー入門と DM 入門)、`map.js`(旅の地図のページ:`data/` からの世界観サイトの世界地図、道のりの長さ、道のサークルのパネル)、`map-viewer.js`(ズーム&パンの地図ビューア。専用の `site/css/map-viewer.css` を持つ再利用可能なコンポーネント)"
  },
  "5f7b617d599b": {
   "en": "`index.html` — the page itself",

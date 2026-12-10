@@ -187,6 +187,10 @@
   "en": "Plan a trip",
   "t": "旅を計画する"
  },
+ "108e24335e21": {
+  "en": "No circles marked as traveled yet.",
+  "t": "旅したことにしたサークルはまだありません。"
+ },
  "10aa16e57686": {
   "en": "Amount",
   "t": "金額"
@@ -251,6 +255,10 @@
   "en": "<b>Loot:</b> {loot}",
   "t": "<b>戦利品:</b>{loot}"
  },
+ "1773f1e723bc": {
+  "en": "Every circle on the map has a number, from the series’ road tracking tool on the <a href=\"{url}\">Interactive World Map</a>. The route you pick above is ringed on the map.",
+  "t": "地図上のサークルにはすべて番号があります。シリーズの道の記録ツールである<a href=\"{url}\">インタラクティブ世界地図</a>のものです。上で選んだ道のりは、地図上で輪で囲まれます。"
+ },
  "179a00363c2c": {
   "en": "Saved {saved} of {total}. Try again online for the rest.",
   "t": "{total}件中{saved}件を保存しました。残りはオンラインで再度お試しください。"
@@ -274,6 +282,10 @@
  "1b5a8f5e5d65": {
   "en": "Long rest: HP restored, +1 SP, −1 exhaustion.",
   "t": "大休憩:HPが全回復、SP+1、消耗−1。"
+ },
+ "1b7393a4e0bd": {
+  "en": "Circles on this route, in order: {list}",
+  "t": "この道のりのサークル(順番どおり):{list}"
  },
  "1c037f803608": {
   "en": "Search rules, lore, creatures",
@@ -358,6 +370,10 @@
  "24c09f825407": {
   "en": "Build, device, network and translation details for this site, typed out like an old computer terminal.",
   "t": "このサイトのビルド、端末、ネットワーク、翻訳の詳細を、昔のコンピューター端末のように打ち出すページ。"
+ },
+ "254143d8f752": {
+  "en": "Clear every circle marked as traveled?",
+  "t": "旅したことにしたサークルの印をすべて消しますか?"
  },
  "2568c53f14e4": {
   "en": "Printed {date} from the Vraki West March travel planner.",
@@ -595,6 +611,10 @@
   "en": "Cargo value:",
   "t": "積み荷の価値:"
  },
+ "347a5b34d7d4": {
+  "en": "{n} circle marked as traveled",
+  "t": "旅したサークル {n}個"
+ },
  "3495614e84af": {
   "en": "A nari stone costs 1 amethyst, so {what} burns about {pearls} of stones.",
   "t": "ナリストーンは1つ1アメジストなので、{what}はストーン代で約{pearls}かかります。"
@@ -727,6 +747,10 @@
   "en": "Full-size file for printing",
   "t": "印刷用の原寸ファイル"
  },
+ "40d54bf628ad": {
+  "en": "Overheard in the tavern (d{n})",
+  "t": "酒場で耳にした話(d{n})"
+ },
  "41442d770c33": {
   "en": "Any roll in the rules, like {a}, is a button; the dice tray has the rest.",
   "t": "{a}のように、ルールに書かれたロールはどれもボタンです。それ以外はダイストレイで。"
@@ -770,6 +794,10 @@
  "45694f7c975e": {
   "en": "Maps & handouts",
   "t": "地図と配布物"
+ },
+ "45f17a133098": {
+  "en": "They look wrong: bigger, patchy, lopsided. Hash. One of them is huge, a legend.",
+  "t": "様子がおかしい:大きくて、毛がまだらで、体がいびつだ。ハッシュだ。そのうち1体は巨大な伝説の個体だ。"
  },
  "45f61418b146": {
   "en": "Disadvantage",
@@ -890,10 +918,6 @@
  "4f4baef682e3": {
   "en": "Departure roll: d6 {n}, {what}",
   "t": "出発時のロール:d6 {n}、{what}"
- },
- "4f5df4895274": {
-  "en": "Overheard in the tavern (d10)",
-  "t": "酒場で聞いた話(d10)"
  },
  "4f78c6689c73": {
   "en": "How many",
@@ -1187,6 +1211,10 @@
   "en": "Revival debt",
   "t": "蘇生の借金"
  },
+ "62a18fa04152": {
+  "en": "Marks are saved in this browser, with your trips (and in the save file).",
+  "t": "印はこのブラウザに、旅の記録と一緒に保存されます(セーブファイルにも入ります)。"
+ },
  "6415212afd5e": {
   "en": "Add to the fight",
   "t": "戦闘に追加"
@@ -1338,6 +1366,10 @@
  "6f7d178c16be": {
   "en": "Factions & reputation",
   "t": "派閥と評判"
+ },
+ "6fcd489da8df": {
+  "en": "Hash legend",
+  "t": "ハッシュの伝説"
  },
  "6feb36f59063": {
   "en": "Every shift that needs a roll already has one.",
@@ -1494,6 +1526,10 @@
  "7ce66824a857": {
   "en": "Hash",
   "t": "ハッシュ"
+ },
+ "7d420386e7da": {
+  "en": "They look wrong: bigger, patchy, lopsided. Hash.",
+  "t": "様子がおかしい:大きくて、毛がまだらで、体がいびつだ。ハッシュだ。"
  },
  "7da8b2bfe6b1": {
   "en": "The Inside Job: on cargo escorts, bandits may offer the party a cut.",
@@ -1659,6 +1695,10 @@
   "en": "Distances",
   "t": "距離"
  },
+ "88c191439420": {
+  "en": "{done} of {all} on this route",
+  "t": "この道のりの{all}個中{done}個"
+ },
  "890f19ee4f2b": {
   "en": "The Vraki West March travel map: the world map with coloured circles along the roads and sea lanes between places",
   "t": "Vraki West Marchの旅の地図:場所と場所を結ぶ道や航路に沿って色付きのサークルが描かれた世界地図"
@@ -1722,6 +1762,10 @@
  "8d8164e16035": {
   "en": "Replace the creatures here with the ones from this entry?",
   "t": "ここのクリーチャーをこの項目のものに置き換えますか?"
+ },
+ "8db9e96a339b": {
+  "en": "The map is the <a href=\"{url}\">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, water and economic regions (in English for now). Press a place for its notes.",
+  "t": "この地図は #HusbandOutWorld のサイトの<a href=\"{url}\">インタラクティブ世界地図</a>で、場所、村、名所、水域、経済圏も載っています(今のところ英語のみ)。場所を押すと、その説明が出ます。"
  },
  "8dd63043aa5a": {
   "en": "Cargo value",
@@ -2111,6 +2155,10 @@
   "en": "Calculators",
   "t": "計算ツール"
  },
+ "ab9b6b4e1c00": {
+  "en": "Mark this route as traveled",
+  "t": "この道のりを旅したことにする"
+ },
  "ac408669bedc": {
   "en": "How to use them",
   "t": "使い方"
@@ -2167,6 +2215,10 @@
   "en": "Start over",
   "t": "最初からやり直す"
  },
+ "b04450736194": {
+  "en": "Road circles",
+  "t": "道のサークル"
+ },
  "b04aca8b8ade": {
   "en": "{rank} quest",
   "t": "{rank}の依頼"
@@ -2186,6 +2238,10 @@
  "b3c061949396": {
   "en": "Count the circles on the travel map: Forway to Sanbi is 6, Gandew to Sundeath is 19.",
   "t": "旅の地図のサークルを数える:フォーウェイからサンビまでは6、ガンデューからサンデスまでは19。"
+ },
+ "b3f02e926b7f": {
+  "en": "Mark or unmark a circle by pressing it on the map",
+  "t": "地図上のサークルを押して、印を付けたり外したりする"
  },
  "b4c85155890f": {
   "en": "Save the sharp map for offline zooming (2 MB)",
@@ -2258,6 +2314,14 @@
  "b9afcd4eac9c": {
   "en": "{pearls} left over: buy a round",
   "t": "{pearls}余る:一杯おごろう"
+ },
+ "ba10577c1bf0": {
+  "en": "Clear every mark",
+  "t": "印をすべて消す"
+ },
+ "ba3bdab3eabe": {
+  "en": "Show every circle’s number",
+  "t": "すべてのサークルの番号を表示"
  },
  "ba4a343923db": {
   "en": "Inside Job",
@@ -2350,6 +2414,10 @@
  "c198d1306fd8": {
   "en": "Faction reputation",
   "t": "派閥との評判"
+ },
+ "c1d15e93e4e9": {
+  "en": "Unmark this route",
+  "t": "この道のりの印を外す"
  },
  "c21d0058bbf9": {
   "en": "Label for this circle",
@@ -2798,6 +2866,10 @@
  "e5d3567a4cb3": {
   "en": "Quiet. Doors open; a new room appears 1 in 6.",
   "t": "静か。扉は開いている。1/6の確率で新しい部屋が現れる。"
+ },
+ "e5d5ea0476fc": {
+  "en": "{n} circles marked as traveled",
+  "t": "旅したサークル {n}個"
  },
  "e5e4b9515f93": {
   "en": "Mind the deadline: the round trip in days, plus 50%.",

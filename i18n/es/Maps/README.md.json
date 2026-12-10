@@ -59,6 +59,10 @@
   "en": "On the map",
   "t": "En el mapa"
  },
+ "3366ec4bda5c": {
+  "en": "These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map *is* that map, copied from the lore site on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages, landmarks, water and economic regions too.",
+  "t": "Estos círculos de los caminos son la herramienta oficial de registro de caminos de #HusbandOutWorld, y su **fuente de verdad es el** [Mapa interactivo del mundo](https://www.husbandoutworld.com/lore/map/) de la web de lore: el número de cada círculo (de izquierda a derecha, de arriba abajo), su lugar y su color, y los círculos de cada camino, están en su [world-map.json](https://www.husbandoutworld.com/data/world-map.json). El mapa de viaje de la web *es* ese mapa, copiado de la web de lore en cada despliegue, con la ruta que eliges rodeada y los círculos que has recorrido marcados. También tiene los lugares, aldeas, puntos de referencia y las regiones de agua y económicas."
+ },
  "3c5bbe37d12c": {
   "en": "Endlessboil",
   "t": "Endlessboil"
@@ -66,6 +70,10 @@
  "3eef871173ce": {
   "en": "green",
   "t": "verde"
+ },
+ "47dc4925f40f": {
+  "en": "**Keep a shared copy** and mark the circles your parties have traveled or explored. DMs can draw new circles as parties push into unknown land. On the website's travel map, the DM can mark a route's circles as traveled, and the marks stay in that browser.",
+  "t": "**Ten una copia compartida** y marca los círculos que tus grupos han recorrido o explorado. Los DM pueden dibujar círculos nuevos cuando los grupos se adentran en tierras desconocidas. En el mapa de viaje de la web, el DM puede marcar los círculos de una ruta como recorridos, y las marcas se quedan en ese navegador."
  },
  "4aa393c4643f": {
   "en": "**Full size, for printing:** [Vraki World Map - West March.png](Vraki%20World%20Map%20-%20West%20March.png) (8000 × 4000, 34 MB). It's a 2:1 map: print it 24 × 12 in, 36 × 18 in or bigger.",
@@ -219,10 +227,6 @@
   "en": "**Count the circles** between where the party is and where it's going. Count every circle on the way. A circle next to a town counts for every road that leaves from it, and where two roads share circles (like the two green circles just north of Sanbi), count them on both.",
   "t": "**Cuenta los círculos** entre donde está el grupo y adonde va. Cuenta cada círculo del camino. Un círculo junto a un pueblo cuenta para cada camino que sale de él, y donde dos caminos comparten círculos (como los dos círculos verdes justo al norte de Sanbi), cuéntalos en los dos."
  },
- "a35ba9a0312e": {
-  "en": "**Keep a shared copy** and mark the circles your parties have traveled or explored. DMs can draw new circles as parties push into unknown land.",
-  "t": "**Guardad una copia compartida** y marcad los círculos que vuestros grupos han recorrido o explorado. Los DM pueden dibujar círculos nuevos cuando los grupos se adentren en tierras desconocidas."
- },
  "a522d847927c": {
   "en": "Hifuna",
   "t": "Hifuna"
@@ -275,6 +279,10 @@
   "en": "yellow, then orange",
   "t": "amarillo, luego naranja"
  },
+ "c54f62514da3": {
+  "en": "Circle numbers: the road tracking tool",
+  "t": "Números de los círculos: la herramienta de registro de caminos"
+ },
  "c6154c9d7a78": {
   "en": "From",
   "t": "Desde"
@@ -314,6 +322,10 @@
  "f669e2224c59": {
   "en": "west",
   "t": "oeste"
+ },
+ "fb05e9ec9959": {
+  "en": "**The circle counts below come from that file; don't change them by hand.** A road changes in the HusbandOutWorld repo (`content/world-map.json`, where road counts are Deovandski's to rule). Every deploy copies the new counts into this table before it builds the site, and `node tools/world-map.js sync` does the same here, to commit.",
+  "t": "**Los recuentos de círculos de abajo vienen de ese archivo; no los cambies a mano.** Un camino cambia en el repositorio HusbandOutWorld (`content/world-map.json`, donde los recuentos de los caminos los decide Deovandski). Cada despliegue copia los recuentos nuevos a esta tabla antes de construir la web, y `node tools/world-map.js sync` hace lo mismo aquí, para hacer commit."
  },
  "fcd11baaa769": {
   "en": "Bahyum",

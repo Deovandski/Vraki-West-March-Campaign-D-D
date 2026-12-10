@@ -51,10 +51,6 @@
   "en": "**Four Flame Arms.** Two attacks, +4 to hit, 1d6 fire.",
   "t": "**Cuatro brazos de llama.** Dos ataques, +4 para impactar, 1d6 fuego."
  },
- "20f50f45be37": {
-  "en": "Apply to any creature that lived in Hifuna: **+2 CR-ish**. Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
-  "t": "Aplícala a cualquier criatura que haya vivido en Hifuna: **+2 CR aprox.** HP doble; +2 a las tiradas de ataque y de daño; Inteligencia a la mitad; siempre hostil; normalmente estéril. Sus capacidades especiales son más fuertes (+1d6 de daño, +2 a las DC de salvación). La carne está irradiada (comerla = 1 de Exposición). Prueba de la caza: la cabeza."
- },
  "250dd710b6a0": {
   "en": "**Deaf, Talks in Light.** Can't hear; communicates with colors.",
   "t": "**Sordos, hablan con luz.** No oyen; se comunican con colores."
@@ -215,6 +211,10 @@
   "en": "AC 14 · HP 55 · fly 40 ft",
   "t": "AC 14 · HP 55 · volar 40 pies"
  },
+ "811c0662fc82": {
+  "en": "**Bounties.** Hash creatures damage the ecology, so every Forway embassy posts Hash bounties every day, paid on proof, to keep the land and sea safe for hunters and fishers. Pay it like a Beast Hunt of the creature's rank ([Quest Board](../06%20-%20Quest%20Board.md)).",
+  "t": "**Recompensas.** Las criaturas Hash dañan el ecosistema, así que todas las embajadas de Forway publican recompensas por Hash cada día, pagadas con prueba, para mantener la tierra y el mar seguros para cazadores y pescadores. Págala como una Caza de Bestia del rango de la criatura ([Tablón de misiones](../06%20-%20Quest%20Board.md))."
+ },
  "837377295439": {
   "en": "**Unstable Form.** When hit by a critical hit, splits into two smaller Muckmen (15 HP each).",
   "t": "**Forma inestable.** Cuando recibe un impacto crítico, se divide en dos Muckmen más pequeños (15 HP cada uno)."
@@ -222,10 +222,6 @@
  "8f3ed2abadb4": {
   "en": "**Slow Regeneration.** Regains 5 HP per round unless it took fire or radiant damage.",
   "t": "**Regeneración lenta.** Recupera 5 HP por asalto salvo que haya recibido daño de fuego o radiante."
- },
- "8ff1df9b6292": {
-  "en": "Hash (template) — any CR, Hifuna",
-  "t": "Hash (plantilla) — cualquier CR, Hifuna"
  },
  "91b6185202f3": {
   "en": "**Decompose Strike.** +5 to hit, 1d8+3 necrotic.",
@@ -311,6 +307,10 @@
   "en": "**Costume Blind.** Ignores creatures in a convincing Sweet Sting costume.",
   "t": "**Ciego al disfraz.** Ignora a las criaturas con un disfraz convincente de Sweet Sting."
  },
+ "b93cb83653b3": {
+  "en": "**Hash fish.** About twice the size of the plain fish; they bite only at night, the same all year. Nobody buys them as food, but some markets buy one as a trophy, and a Cruro will barter for one at about half the plain fish's worth. Adventurers fish for the big ones.",
+  "t": "**Peces Hash.** Cerca del doble del tamaño del pez normal; solo pican de noche, igual todo el año. Nadie los compra para comer, pero algunos mercados compran uno como trofeo, y un Cruro trueca uno por más o menos la mitad del valor del pez normal. Los aventureros pescan los grandes."
+ },
  "c00d5d4d7675": {
   "en": "Crazed Muckman (CR 3) — Blood, Freeish",
   "t": "Crazed Muckman (CR 3) — Blood, Freeish"
@@ -395,6 +395,10 @@
   "en": "**Dive Bomb.** If it flies 20 ft straight toward the target, +2d6 damage.",
   "t": "**Bombardeo en picado.** Si vuela 20 pies en línea recta hacia el objetivo, +2d6 de daño."
  },
+ "e1b14e7bc583": {
+  "en": "Hash (template) — any CR, anywhere (most near Hifuna)",
+  "t": "Hash (plantilla) — cualquier CR, en cualquier sitio (sobre todo cerca de Hifuna)"
+ },
  "e29aa7a5bd89": {
   "en": "**Soul Drain (Recharge 6).** One creature within 5 ft: DC 14 Con save or lose 1d4 SP.",
   "t": "**Drenaje de alma (Recarga 6).** Una criatura a 5 pies o menos: salvación de Con DC 14 o pierde 1d4 SP."
@@ -439,9 +443,17 @@
   "en": "*Loot:* jelly blob in a jar (1 aquamarine to scientists).",
   "t": "*Botín:* una masa gelatinosa en un tarro (1 aquamarine para los científicos)."
  },
+ "f3d74ca3e5d0": {
+  "en": "Apply to any fauna or beast mutated by Hifuna's radiation: **+2 CR-ish**. Most live in Hifuna, but the radiation has spread through the ecosystem, so a Hash variant can turn up anywhere, more rarely the farther from Hifuna (the Hash roll in [Events & Encounters](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
+  "t": "Aplícala a cualquier fauna o bestia mutada por la radiación de Hifuna: **+2 de CR, más o menos**. La mayoría vive en Hifuna, pero la radiación se ha extendido por el ecosistema, así que una variante Hash puede aparecer en cualquier sitio, más raramente cuanto más lejos de Hifuna (la tirada Hash en [Eventos y encuentros](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). HP dobles; +2 a las tiradas de ataque y de daño; Inteligencia a la mitad; siempre hostil; normalmente estéril. Sus habilidades especiales son más fuertes (+1d6 de daño, +2 a las DC de salvación). Su carne está irradiada (comerla = 1 de Exposición). Prueba de la muerte: la cabeza."
+ },
  "f3f4304cba13": {
   "en": "AC 14 · HP 110 · burrow 30 ft",
   "t": "AC 14 · HP 110 · excavar 30 pies"
+ },
+ "f86f49cbc4a2": {
+  "en": "**Legends.** A handful of Hash creatures become legends, 150% to 200% the size of an adult: see the Hash roll for how to run one.",
+  "t": "**Leyendas.** Un puñado de criaturas Hash se vuelve leyenda, entre el 150 % y el 200 % del tamaño de un adulto: mira la tirada Hash para saber cómo llevar una."
  },
  "fc948a18033d": {
   "en": "Flinga (CR 6) — the skies",

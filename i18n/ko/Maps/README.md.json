@@ -59,6 +59,10 @@
   "en": "On the map",
   "t": "지도에서"
  },
+ "3366ec4bda5c": {
+  "en": "These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map *is* that map, copied from the lore site on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages, landmarks, water and economic regions too.",
+  "t": "이 도로 서클들은 #HusbandOutWorld의 공식 도로 기록 도구이며, **기준이 되는 출처는 세계관 사이트의** [인터랙티브 세계 지도](https://www.husbandoutworld.com/lore/map/)예요: 모든 서클의 번호(왼쪽에서 오른쪽, 위에서 아래), 위치와 색, 그리고 모든 도로의 서클이 그 [world-map.json](https://www.husbandoutworld.com/data/world-map.json)에 있어요. 웹사이트의 여행 지도는 배포할 때마다 세계관 사이트에서 복사해 오는 *바로 그 지도*로, 고른 경로에 고리가 표시되고 지나간 서클에 표시가 붙어요. 장소, 마을, 명소, 수역, 경제권도 있어요."
+ },
  "3c5bbe37d12c": {
   "en": "Endlessboil",
   "t": "엔들리스보일"
@@ -66,6 +70,10 @@
  "3eef871173ce": {
   "en": "green",
   "t": "초록"
+ },
+ "47dc4925f40f": {
+  "en": "**Keep a shared copy** and mark the circles your parties have traveled or explored. DMs can draw new circles as parties push into unknown land. On the website's travel map, the DM can mark a route's circles as traveled, and the marks stay in that browser.",
+  "t": "**공유 사본을 두고**, 파티가 지나가거나 탐험한 서클을 표시하세요. 파티가 미지의 땅으로 나아가면 DM이 새 서클을 그려 넣을 수 있어요. 웹사이트의 여행 지도에서는 DM이 경로의 서클을 지나간 것으로 표시할 수 있고, 그 표시는 그 브라우저에 남아요."
  },
  "4aa393c4643f": {
   "en": "**Full size, for printing:** [Vraki World Map - West March.png](Vraki%20World%20Map%20-%20West%20March.png) (8000 × 4000, 34 MB). It's a 2:1 map: print it 24 × 12 in, 36 × 18 in or bigger.",
@@ -219,10 +227,6 @@
   "en": "**Count the circles** between where the party is and where it's going. Count every circle on the way. A circle next to a town counts for every road that leaves from it, and where two roads share circles (like the two green circles just north of Sanbi), count them on both.",
   "t": "일행이 있는 곳부터 가려는 곳까지 **서클을 세라**. 가는 길의 서클은 모두 센다. 마을 옆의 서클은 그곳에서 나가는 모든 길에 포함되고, 두 길이 서클을 같이 쓰는 곳(산비 바로 북쪽의 초록 서클 두 개처럼)은 양쪽 길에서 다 센다."
  },
- "a35ba9a0312e": {
-  "en": "**Keep a shared copy** and mark the circles your parties have traveled or explored. DMs can draw new circles as parties push into unknown land.",
-  "t": "**공유 사본을 두고**, 일행들이 지나가거나 탐험한 서클에 표시하라. 일행이 미지의 땅으로 들어가면 DM이 새 서클을 그려 넣어도 된다."
- },
  "a522d847927c": {
   "en": "Hifuna",
   "t": "히푸나"
@@ -275,6 +279,10 @@
   "en": "yellow, then orange",
   "t": "노랑, 그다음 주황"
  },
+ "c54f62514da3": {
+  "en": "Circle numbers: the road tracking tool",
+  "t": "서클 번호: 도로 기록 도구"
+ },
  "c6154c9d7a78": {
   "en": "From",
   "t": "출발지"
@@ -314,6 +322,10 @@
  "f669e2224c59": {
   "en": "west",
   "t": "서쪽"
+ },
+ "fb05e9ec9959": {
+  "en": "**The circle counts below come from that file; don't change them by hand.** A road changes in the HusbandOutWorld repo (`content/world-map.json`, where road counts are Deovandski's to rule). Every deploy copies the new counts into this table before it builds the site, and `node tools/world-map.js sync` does the same here, to commit.",
+  "t": "**아래 서클 수는 그 파일에서 와요. 손으로 바꾸지 마세요.** 도로는 HusbandOutWorld 저장소에서 바뀌어요(`content/world-map.json`, 도로의 서클 수는 Deovandski가 정해요). 배포할 때마다 사이트를 만들기 전에 새 수가 이 표에 복사되고, `node tools/world-map.js sync`는 여기서 같은 일을 해서 커밋할 수 있게 해요."
  },
  "fcd11baaa769": {
   "en": "Bahyum",

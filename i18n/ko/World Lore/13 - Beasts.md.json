@@ -3,6 +3,10 @@
   "en": "**Flinga** — huge pteranodon-like birds that fly high and never land, with unpredictable paths. Stunning screams and air gusts; untamable, unhatchable. Campfire tales tell of a child-sized wooden rider on one. Seeing them in **winter** is an omen.",
   "t": "**플링가** — 높이 날며 절대 내려앉지 않는, 프테라노돈 같은 거대한 새로, 나는 길을 예측할 수 없다. 기절시키는 비명과 돌풍. 길들일 수도, 알을 부화시킬 수도 없다. 모닥불 괴담에서는 아이만 한 나무 기수가 그 위에 타고 있다고 한다. **겨울**에 보이면 징조다."
  },
+ "1260023a1186": {
+  "en": "**Hifuna People** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — Wood People mutated by Hifuna; scientists mostly agree they became a species of their own once the Hash variant started to reproduce. They pulp everything nearby (each other included) and squat on it to absorb it. Sonic booms, razor vines, launched spikes, and branches they rip off and throw to explode. Sapphire-level danger. Their fruit sells on the black market.",
+  "t": "**히푸나 피플**([그림](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — 히푸나에 의해 변이한 우드 피플. 해시 변종이 번식하기 시작한 뒤로 독자적인 종이 되었다는 데 학자들의 의견이 대체로 일치한다. 근처의 모든 것(서로까지도)을 짓이겨 그 위에 쪼그려 앉아 흡수한다. 음속 폭음, 칼날 같은 덩굴, 쏘아 보내는 가시, 뜯어서 던지면 폭발하는 나뭇가지. 사파이어급 위험. 그 열매는 암시장에서 팔린다."
+ },
  "17390f9a49f9": {
   "en": "**Bruntos** — chimp-like creatures on Endlessfog, protected there. Tool users, no fire, great porters over rough ground. Humans are \"Naked Bruntos\".",
   "t": "**브룬토스** — 엔들리스포그에 사는 침팬지 같은 생물로, 그곳에서 보호받는다. 도구를 쓰지만 불은 쓰지 않고, 험한 땅에서 짐을 잘 나른다. 인간은 ‘벌거벗은 브룬토스’라고 불린다."
@@ -10,10 +14,6 @@
  "1a7b95d34fd6": {
   "en": "Adventurers butcher kills in the field to save on hauling. Bring back a head (or the Walking Heart stone and skull) to prove an extermination.",
   "t": "모험가들은 운반을 줄이려고 잡은 짐승을 현장에서 해체한다. 퇴치를 증명하려면 머리(또는 워킹 하트 돌과 두개골)를 가져와라."
- },
- "22fabbdd57cb": {
-  "en": "**Hash {creature}** — any fauna, beast or person that lived too long in **Hifuna**: bigger, patchy hair, lopsided body parts, half as smart, far more aggressive, usually sterile, stronger versions of its old abilities. Its meat is irradiated — it smells rotten and metallic, tastes like sulfur and singed hair, and turns odd colors. *Use it as a template on any creature.*",
-  "t": "**해시 {creature}** — **히푸나**에서 너무 오래 산 동물, 마수, 사람. 더 크고, 털이 듬성듬성하고, 몸의 부위가 비뚤어져 있고, 지능은 절반, 공격성은 훨씬 높고, 대개 번식하지 못하며, 원래 능력이 더 강해진다. 고기는 방사능에 오염되어 썩은 금속 냄새가 나고, 유황과 그을린 머리카락 맛이 나며, 이상한 색으로 변한다. *어떤 생물에든 템플릿으로 쓸 수 있다.*"
  },
  "239c7830c1b2": {
   "en": "**White Roundies** — intelligent seal-like mammals from Whiteland that visit northern shores every winter. Play fetch, rub their bellies (they purr through neck tentacles), and trade them good food for what they find on the sea floor — gold or a half-eaten fish.",
@@ -55,9 +55,9 @@
   "en": "Defensive",
   "t": "방어적"
  },
- "8bc7ec1dea56": {
-  "en": "**Hifuna People** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — Wood People mutated by Hifuna. They pulp everything nearby (each other included) and squat on it to absorb it. Sonic booms, razor vines, launched spikes, and branches they rip off and throw to explode. Sapphire-level danger. Their fruit sells on the black market.",
-  "t": "**히푸나 피플**([그림](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — 히푸나에서 변이한 우드 피플. 근처의 모든 것(서로까지 포함해)을 짓이겨 곤죽으로 만들고 그 위에 쭈그려 앉아 흡수한다. 음속 폭음, 칼날 같은 덩굴, 쏘아 대는 가시, 그리고 뜯어서 던지면 폭발하는 가지. 사파이어급 위험. 열매는 암시장에서 팔린다."
+ "6c2e96bb7ad1": {
+  "en": "**Hash {creature}** — any fauna, beast or person mutated by **Hifuna**'s radiation: bigger, patchy hair, lopsided body parts, half as smart, far more aggressive, usually sterile, stronger versions of its old abilities. Its meat is irradiated — it smells rotten and metallic, tastes like sulfur and singed hair, and turns odd colors. The radiation leeched into the ocean, mostly east of Hifuna, and spread through the ecosystem, and nothing controls who goes in or out of Hifuna, so any fauna (fish included) or plant can turn Hash anywhere, more rarely the farther from Hifuna. Hash plants are unfit to eat, like Hash meat. Hash fish are about twice the plain size, bite only at night, and sell only as trophies (Cruros barter for them at half price). Forway embassies post Hash bounties every day to protect the ecology for hunters and fishers, and a handful of Hash creatures have become legends. *Use it as a template on any creature.*",
+  "t": "**해시 {creature}** — **히푸나**의 방사능으로 변이한 모든 동물, 마수, 사람: 더 크고, 털이 듬성듬성하고, 몸 부위가 비뚤어졌고, 지능은 절반, 훨씬 공격적이고, 대개 번식하지 못하며, 원래 능력이 더 강해진다. 고기는 방사능을 띠어 — 썩은 금속 냄새가 나고, 유황과 그을린 털 맛이 나며, 이상한 색으로 변한다. 방사능은 바다로, 주로 히푸나 동쪽으로 스며들어 생태계 전체에 퍼졌고, 히푸나를 드나드는 것을 통제하는 사람도 없어서, 어떤 동물(물고기 포함)이나 식물도 어디서든 해시가 될 수 있으며, 히푸나에서 멀수록 드물다. 해시 식물은 해시 고기처럼 먹을 수 없다. 해시 물고기는 보통의 약 두 배 크기이고, 밤에만 물며, 전리품으로만 팔린다(크루로는 반값에 물물교환한다). 포웨이 대사관은 사냥꾼과 어부를 위해 생태계를 지키려고 매일 해시 현상금을 걸고, 전설이 된 해시도 소수 있다. *어떤 생물에든 템플릿으로 쓸 수 있다.*"
  },
  "8c4d38b077d8": {
   "en": "Beasts",

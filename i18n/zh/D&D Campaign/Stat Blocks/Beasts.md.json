@@ -51,10 +51,6 @@
   "en": "**Four Flame Arms.** Two attacks, +4 to hit, 1d6 fire.",
   "t": "**四条火焰手臂。** 两次攻击，命中+4，1d6火焰。"
  },
- "20f50f45be37": {
-  "en": "Apply to any creature that lived in Hifuna: **+2 CR-ish**. Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
-  "t": "适用于任何在希富纳生活过的生物：**CR大约+2**。HP翻倍；攻击检定和伤害骰+2；智力减半；总是敌对；通常不育。特殊能力更强（伤害+1d6，豁免DC +2）。肉带有辐射（吃了=1点暴露）。击杀证明：头。"
- },
  "250dd710b6a0": {
   "en": "**Deaf, Talks in Light.** Can't hear; communicates with colors.",
   "t": "**耳聋，用光说话。** 听不见；用颜色交流。"
@@ -215,6 +211,10 @@
   "en": "AC 14 · HP 55 · fly 40 ft",
   "t": "AC 14 · HP 55 · 飞行40尺"
  },
+ "811c0662fc82": {
+  "en": "**Bounties.** Hash creatures damage the ecology, so every Forway embassy posts Hash bounties every day, paid on proof, to keep the land and sea safe for hunters and fishers. Pay it like a Beast Hunt of the creature's rank ([Quest Board](../06%20-%20Quest%20Board.md)).",
+  "t": "**悬赏。** 哈什生物会破坏生态，所以福威的每个大使馆每天都发布哈什悬赏，凭证明支付，为猎人和渔夫保住陆地和海洋的安全。按该生物等级的狩猎魔兽委托支付（[委托板](../06%20-%20Quest%20Board.md)）。"
+ },
  "837377295439": {
   "en": "**Unstable Form.** When hit by a critical hit, splits into two smaller Muckmen (15 HP each).",
   "t": "**不稳定形态。** 被重击命中时，分裂成两个较小的马克曼（各15 HP）。"
@@ -222,10 +222,6 @@
  "8f3ed2abadb4": {
   "en": "**Slow Regeneration.** Regains 5 HP per round unless it took fire or radiant damage.",
   "t": "**缓慢再生。** 除非受到火焰或光耀伤害，否则每轮恢复5点HP。"
- },
- "8ff1df9b6292": {
-  "en": "Hash (template) — any CR, Hifuna",
-  "t": "哈什（模板）——任意CR，希富纳"
  },
  "91b6185202f3": {
   "en": "**Decompose Strike.** +5 to hit, 1d8+3 necrotic.",
@@ -311,6 +307,10 @@
   "en": "**Costume Blind.** Ignores creatures in a convincing Sweet Sting costume.",
   "t": "**看不穿戏服。** 无视穿着逼真斯威特斯廷戏服的生物。"
  },
+ "b93cb83653b3": {
+  "en": "**Hash fish.** About twice the size of the plain fish; they bite only at night, the same all year. Nobody buys them as food, but some markets buy one as a trophy, and a Cruro will barter for one at about half the plain fish's worth. Adventurers fish for the big ones.",
+  "t": "**哈什鱼。** 大约是普通鱼的两倍大；只在夜里咬钩，一年四季都一样。没人买来吃，但有些市场会买一条当战利品，克鲁罗会以普通鱼大约一半的价值换一条。冒险者专门钓大的。"
+ },
  "c00d5d4d7675": {
   "en": "Crazed Muckman (CR 3) — Blood, Freeish",
   "t": "克雷兹德·马克曼（CR 3）——布拉德、弗里伊什"
@@ -395,6 +395,10 @@
   "en": "**Dive Bomb.** If it flies 20 ft straight toward the target, +2d6 damage.",
   "t": "**俯冲轰炸。** 如果它朝目标直线飞行20尺，伤害+2d6。"
  },
+ "e1b14e7bc583": {
+  "en": "Hash (template) — any CR, anywhere (most near Hifuna)",
+  "t": "哈什（模板）—— 任何 CR，任何地方（希富纳附近最多）"
+ },
  "e29aa7a5bd89": {
   "en": "**Soul Drain (Recharge 6).** One creature within 5 ft: DC 14 Con save or lose 1d4 SP.",
   "t": "**灵魂汲取（充能6）。** 5尺内一个生物：DC 14体质豁免，失败则失去1d4 SP。"
@@ -439,9 +443,17 @@
   "en": "*Loot:* jelly blob in a jar (1 aquamarine to scientists).",
   "t": "*战利品：* 装在罐子里的一团果冻（卖给科学家值1个阿夸马林）。"
  },
+ "f3d74ca3e5d0": {
+  "en": "Apply to any fauna or beast mutated by Hifuna's radiation: **+2 CR-ish**. Most live in Hifuna, but the radiation has spread through the ecosystem, so a Hash variant can turn up anywhere, more rarely the farther from Hifuna (the Hash roll in [Events & Encounters](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
+  "t": "套用在任何被希富纳辐射变异的动物或魔兽上：**CR 约+2**。大多数住在希富纳，但辐射已经扩散到整个生态系统，所以哈什变种可能出现在任何地方，离希富纳越远越少见（见[事件与遭遇](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)里的哈什掷骰）。HP 翻倍；攻击检定和伤害检定 +2；智力减半；永远敌对；通常不育。特殊能力更强（伤害 +1d6，豁免 DC +2）。肉带有辐射（吃了 = 1点暴露）。击杀证明：头。"
+ },
  "f3f4304cba13": {
   "en": "AC 14 · HP 110 · burrow 30 ft",
   "t": "AC 14 · HP 110 · 掘穴30尺"
+ },
+ "f86f49cbc4a2": {
+  "en": "**Legends.** A handful of Hash creatures become legends, 150% to 200% the size of an adult: see the Hash roll for how to run one.",
+  "t": "**传说。** 少数哈什生物会成为传说，是成年体的150%到200%大：怎么运用见哈什掷骰。"
  },
  "fc948a18033d": {
   "en": "Flinga (CR 6) — the skies",

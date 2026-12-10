@@ -51,10 +51,6 @@
   "en": "**Four Flame Arms.** Two attacks, +4 to hit, 1d6 fire.",
   "t": "**أربع أذرع لهب.** هجومان، +4 للإصابة، 1d6 نار."
  },
- "20f50f45be37": {
-  "en": "Apply to any creature that lived in Hifuna: **+2 CR-ish**. Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
-  "t": "طبّقه على أي مخلوق عاش في هيفونا: **+2 CR تقريبًا**. ضِعف HP؛ +2 على رميات الهجوم والضرر؛ الذكاء إلى النصف؛ عدائي دائمًا؛ عقيم عادةً. وقدراته الخاصة أقوى (+1d6 ضرر، و+2 على DC الإنقاذ). لحمه مشعّ (أكله = 1 تعرّض). دليل القتل: الرأس."
- },
  "250dd710b6a0": {
   "en": "**Deaf, Talks in Light.** Can't hear; communicates with colors.",
   "t": "**صُمّ، يتكلمون بالضوء.** لا يسمعون؛ يتواصلون بالألوان."
@@ -215,6 +211,10 @@
   "en": "AC 14 · HP 55 · fly 40 ft",
   "t": "AC 14 · HP 55 · الطيران 40 قدمًا"
  },
+ "811c0662fc82": {
+  "en": "**Bounties.** Hash creatures damage the ecology, so every Forway embassy posts Hash bounties every day, paid on proof, to keep the land and sea safe for hunters and fishers. Pay it like a Beast Hunt of the creature's rank ([Quest Board](../06%20-%20Quest%20Board.md)).",
+  "t": "**المكافآت.** مخلوقات الهاش تضر البيئة، لذا تنشر كل سفارة في فورواي مكافآت على الهاش كل يوم، تُدفع مقابل الدليل، لتبقى البر والبحر آمنين للصيادين. ادفعها كصيد وحش برتبة المخلوق ([لوحة المهام](../06%20-%20Quest%20Board.md))."
+ },
  "837377295439": {
   "en": "**Unstable Form.** When hit by a critical hit, splits into two smaller Muckmen (15 HP each).",
   "t": "**هيئة غير مستقرة.** حين تصيبه ضربة حرجة، ينقسم إلى ماكمان أصغر اثنين (15 HP لكل منهما)."
@@ -222,10 +222,6 @@
  "8f3ed2abadb4": {
   "en": "**Slow Regeneration.** Regains 5 HP per round unless it took fire or radiant damage.",
   "t": "**تجدّد بطيء.** يستعيد 5 HP كل جولة ما لم يتلقَّ ضرر نار أو إشعاعي."
- },
- "8ff1df9b6292": {
-  "en": "Hash (template) — any CR, Hifuna",
-  "t": "هاش (قالب) — أي CR، هيفونا"
  },
  "91b6185202f3": {
   "en": "**Decompose Strike.** +5 to hit, 1d8+3 necrotic.",
@@ -311,6 +307,10 @@
   "en": "**Costume Blind.** Ignores creatures in a convincing Sweet Sting costume.",
   "t": "**عمى أمام الأزياء.** يتجاهل المخلوقات التي تلبس زيّ سويت ستينغ مقنعًا."
  },
+ "b93cb83653b3": {
+  "en": "**Hash fish.** About twice the size of the plain fish; they bite only at night, the same all year. Nobody buys them as food, but some markets buy one as a trophy, and a Cruro will barter for one at about half the plain fish's worth. Adventurers fish for the big ones.",
+  "t": "**أسماك الهاش.** نحو ضعف حجم السمكة العادية؛ لا تعضّ الطُّعم إلا ليلًا، والأمر سواء طوال السنة. لا أحد يشتريها طعامًا، لكن بعض الأسواق تشتري واحدة غنيمةً، والكرورو يقايض بها بنحو نصف قيمة السمكة العادية. ويصطاد المغامرون الكبيرة منها."
+ },
  "c00d5d4d7675": {
   "en": "Crazed Muckman (CR 3) — Blood, Freeish",
   "t": "كريزد ماكمان (CR 3) — بلاد، فريئيش"
@@ -395,6 +395,10 @@
   "en": "**Dive Bomb.** If it flies 20 ft straight toward the target, +2d6 damage.",
   "t": "**القصف الانقضاضي.** إن طار 20 قدمًا مستقيمًا نحو الهدف، +2d6 ضرر."
  },
+ "e1b14e7bc583": {
+  "en": "Hash (template) — any CR, anywhere (most near Hifuna)",
+  "t": "هاش (قالب) — أي CR، في أي مكان (أكثرها قرب هيفونا)"
+ },
  "e29aa7a5bd89": {
   "en": "**Soul Drain (Recharge 6).** One creature within 5 ft: DC 14 Con save or lose 1d4 SP.",
   "t": "**امتصاص الروح (إعادة شحن 6).** مخلوق واحد ضمن 5 أقدام: إنقاذ بنية DC 14 أو يفقد 1d4 SP."
@@ -439,9 +443,17 @@
   "en": "*Loot:* jelly blob in a jar (1 aquamarine to scientists).",
   "t": "*الغنيمة:* كتلة هلامية في جرة (أكوامارين واحدة عند العلماء)."
  },
+ "f3d74ca3e5d0": {
+  "en": "Apply to any fauna or beast mutated by Hifuna's radiation: **+2 CR-ish**. Most live in Hifuna, but the radiation has spread through the ecosystem, so a Hash variant can turn up anywhere, more rarely the farther from Hifuna (the Hash roll in [Events & Encounters](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
+  "t": "يُطبَّق على أي حيوان أو وحش حوّره إشعاع هيفونا: **+2 CR تقريبًا**. معظمها يعيش في هيفونا، لكن الإشعاع انتشر في النظام البيئي، لذا قد يظهر نوع هاش في أي مكان، ويندر كلما ابتعدنا عن هيفونا (رمية الهاش في [الأحداث واللقاءات](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). ضعف HP؛ و+2 لرميات الهجوم والضرر؛ ونصف الذكاء؛ وعدائي دائمًا؛ وعقيم عادةً. قدراته الخاصة أقوى (+1d6 ضررًا، و+2 لـDC الإنقاذ). لحمه مشعّ (أكله = 1 من التعرّض). دليل القتل: الرأس."
+ },
  "f3f4304cba13": {
   "en": "AC 14 · HP 110 · burrow 30 ft",
   "t": "AC 14 · HP 110 · الحفر 30 قدمًا"
+ },
+ "f86f49cbc4a2": {
+  "en": "**Legends.** A handful of Hash creatures become legends, 150% to 200% the size of an adult: see the Hash roll for how to run one.",
+  "t": "**الأساطير.** قلة من مخلوقات الهاش تصير أساطير، بين 150% و200% من حجم البالغ: انظر رمية الهاش لمعرفة كيف تديرها."
  },
  "fc948a18033d": {
   "en": "Flinga (CR 6) — the skies",

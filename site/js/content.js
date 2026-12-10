@@ -189,7 +189,10 @@
       const [label, places] = en ? [r.name, r.places] : head(plain(r.head));
       r.label = label; r.placesL = places; r.entriesL = r.entries.map((e) => tx(e));
     });
-    d.rumorsL = en ? d.rumors : (() => { const r = P.splitRumors(d.rumorLines.map((l) => tx(l)).join(" ")); return r.length >= d.rumors.length ? r : d.rumors; })();
+    // A rumor line is a Markdown list item ("1. …"); its translation is stored without the "1. ", so look up the
+    // rest and put the number back for splitRumors.
+    const txItem = (l) => { const m = /^(\s*\d+\.\s+)([\s\S]*)$/.exec(l); return m ? m[1] + tx(m[2]) : tx(l); };
+    d.rumorsL = en ? d.rumors : (() => { const r = P.splitRumors(d.rumorLines.map(txItem).join(" ")); return r.length >= d.rumors.length ? r : d.rumors; })();
     Object.values(d.quests).forEach((list) => list.forEach((q) => {
       if (!q || q.titleL != null) return;
       if (en) { q.titleL = q.title; q.textL = q.text; return; }

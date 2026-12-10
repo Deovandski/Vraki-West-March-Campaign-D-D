@@ -187,6 +187,10 @@
   "en": "Plan a trip",
   "t": "规划一次旅程"
  },
+ "108e24335e21": {
+  "en": "No circles marked as traveled yet.",
+  "t": "还没有标记为已走过的圈。"
+ },
  "10aa16e57686": {
   "en": "Amount",
   "t": "数额"
@@ -251,6 +255,10 @@
   "en": "<b>Loot:</b> {loot}",
   "t": "<b>战利品：</b>{loot}"
  },
+ "1773f1e723bc": {
+  "en": "Every circle on the map has a number, from the series’ road tracking tool on the <a href=\"{url}\">Interactive World Map</a>. The route you pick above is ringed on the map.",
+  "t": "地图上的每个圈都有编号，来自本系列的道路记录工具<a href=\"{url}\">互动世界地图</a>。你在上面选的路线会在地图上圈出来。"
+ },
  "179a00363c2c": {
   "en": "Saved {saved} of {total}. Try again online for the rest.",
   "t": "已保存 {total} 个中的 {saved} 个。其余的请联网后重试。"
@@ -274,6 +282,10 @@
  "1b5a8f5e5d65": {
   "en": "Long rest: HP restored, +1 SP, −1 exhaustion.",
   "t": "长休：HP全满，SP +1，力竭 −1。"
+ },
+ "1b7393a4e0bd": {
+  "en": "Circles on this route, in order: {list}",
+  "t": "这条路线上的圈，按顺序：{list}"
  },
  "1c037f803608": {
   "en": "Search rules, lore, creatures",
@@ -358,6 +370,10 @@
  "24c09f825407": {
   "en": "Build, device, network and translation details for this site, typed out like an old computer terminal.",
   "t": "本网站的构建、设备、网络和翻译详情，像老式电脑终端一样逐字打出来。"
+ },
+ "254143d8f752": {
+  "en": "Clear every circle marked as traveled?",
+  "t": "要清除所有标记为已走过的圈吗？"
  },
  "2568c53f14e4": {
   "en": "Printed {date} from the Vraki West March travel planner.",
@@ -595,6 +611,10 @@
   "en": "Cargo value:",
   "t": "货物价值："
  },
+ "347a5b34d7d4": {
+  "en": "{n} circle marked as traveled",
+  "t": "{n} 个圈已标记为走过"
+ },
  "3495614e84af": {
   "en": "A nari stone costs 1 amethyst, so {what} burns about {pearls} of stones.",
   "t": "一颗纳里石值1阿米西斯特，所以{what}大约要烧掉价值 {pearls} 的纳里石。"
@@ -727,6 +747,10 @@
   "en": "Full-size file for printing",
   "t": "用于打印的原尺寸文件"
  },
+ "40d54bf628ad": {
+  "en": "Overheard in the tavern (d{n})",
+  "t": "在酒馆里听到的（d{n}）"
+ },
  "41442d770c33": {
   "en": "Any roll in the rules, like {a}, is a button; the dice tray has the rest.",
   "t": "规则里的任何掷骰，比如 {a}，都是一个按钮；其余的用骰盘。"
@@ -770,6 +794,10 @@
  "45694f7c975e": {
   "en": "Maps & handouts",
   "t": "地图与道具"
+ },
+ "45f17a133098": {
+  "en": "They look wrong: bigger, patchy, lopsided. Hash. One of them is huge, a legend.",
+  "t": "它们看起来不对劲：更大、毛发斑驳、身体歪斜。是哈什。其中一只巨大无比，是传说。"
  },
  "45f61418b146": {
   "en": "Disadvantage",
@@ -890,10 +918,6 @@
  "4f4baef682e3": {
   "en": "Departure roll: d6 {n}, {what}",
   "t": "出发检定：d6 {n}，{what}"
- },
- "4f5df4895274": {
-  "en": "Overheard in the tavern (d10)",
-  "t": "酒馆里听来的（d10）"
  },
  "4f78c6689c73": {
   "en": "How many",
@@ -1187,6 +1211,10 @@
   "en": "Revival debt",
   "t": "复活债"
  },
+ "62a18fa04152": {
+  "en": "Marks are saved in this browser, with your trips (and in the save file).",
+  "t": "标记保存在这个浏览器里，和你的旅程放在一起（也会存进存档文件）。"
+ },
  "6415212afd5e": {
   "en": "Add to the fight",
   "t": "加入战斗"
@@ -1338,6 +1366,10 @@
  "6f7d178c16be": {
   "en": "Factions & reputation",
   "t": "派系与声望"
+ },
+ "6fcd489da8df": {
+  "en": "Hash legend",
+  "t": "哈什传说"
  },
  "6feb36f59063": {
   "en": "Every shift that needs a roll already has one.",
@@ -1494,6 +1526,10 @@
  "7ce66824a857": {
   "en": "Hash",
   "t": "哈什"
+ },
+ "7d420386e7da": {
+  "en": "They look wrong: bigger, patchy, lopsided. Hash.",
+  "t": "它们看起来不对劲：更大、毛发斑驳、身体歪斜。是哈什。"
  },
  "7da8b2bfe6b1": {
   "en": "The Inside Job: on cargo escorts, bandits may offer the party a cut.",
@@ -1659,6 +1695,10 @@
   "en": "Distances",
   "t": "距离"
  },
+ "88c191439420": {
+  "en": "{done} of {all} on this route",
+  "t": "这条路线上 {all} 个中的 {done} 个"
+ },
  "890f19ee4f2b": {
   "en": "The Vraki West March travel map: the world map with coloured circles along the roads and sea lanes between places",
   "t": "Vraki West March 的旅行地图：一张世界地图，各地之间的道路和航线上画着彩色的圈"
@@ -1722,6 +1762,10 @@
  "8d8164e16035": {
   "en": "Replace the creatures here with the ones from this entry?",
   "t": "用这个条目里的生物替换这里的生物？"
+ },
+ "8db9e96a339b": {
+  "en": "The map is the <a href=\"{url}\">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, water and economic regions (in English for now). Press a place for its notes.",
+  "t": "这张地图就是 #HusbandOutWorld 网站上的<a href=\"{url}\">互动世界地图</a>，上面有地点、村庄、地标、水域和经济区（目前只有英文）。点一个地点就能看它的说明。"
  },
  "8dd63043aa5a": {
   "en": "Cargo value",
@@ -2111,6 +2155,10 @@
   "en": "Calculators",
   "t": "计算器"
  },
+ "ab9b6b4e1c00": {
+  "en": "Mark this route as traveled",
+  "t": "把这条路线标记为已走过"
+ },
  "ac408669bedc": {
   "en": "How to use them",
   "t": "使用方法"
@@ -2167,6 +2215,10 @@
   "en": "Start over",
   "t": "重新开始"
  },
+ "b04450736194": {
+  "en": "Road circles",
+  "t": "道路圈"
+ },
  "b04aca8b8ade": {
   "en": "{rank} quest",
   "t": "{rank}委托"
@@ -2186,6 +2238,10 @@
  "b3c061949396": {
   "en": "Count the circles on the travel map: Forway to Sanbi is 6, Gandew to Sundeath is 19.",
   "t": "数旅行地图上的圈：福威到桑比是6个，甘杜到桑德斯是19个。"
+ },
+ "b3f02e926b7f": {
+  "en": "Mark or unmark a circle by pressing it on the map",
+  "t": "在地图上点一个圈来标记或取消标记"
  },
  "b4c85155890f": {
   "en": "Save the sharp map for offline zooming (2 MB)",
@@ -2258,6 +2314,14 @@
  "b9afcd4eac9c": {
   "en": "{pearls} left over: buy a round",
   "t": "剩下 {pearls}：请大家喝一轮"
+ },
+ "ba10577c1bf0": {
+  "en": "Clear every mark",
+  "t": "清除所有标记"
+ },
+ "ba3bdab3eabe": {
+  "en": "Show every circle’s number",
+  "t": "显示每个圈的编号"
  },
  "ba4a343923db": {
   "en": "Inside Job",
@@ -2350,6 +2414,10 @@
  "c198d1306fd8": {
   "en": "Faction reputation",
   "t": "派系声望"
+ },
+ "c1d15e93e4e9": {
+  "en": "Unmark this route",
+  "t": "取消这条路线的标记"
  },
  "c21d0058bbf9": {
   "en": "Label for this circle",
@@ -2798,6 +2866,10 @@
  "e5d3567a4cb3": {
   "en": "Quiet. Doors open; a new room appears 1 in 6.",
   "t": "安静。门是开着的；有1/6的几率出现新房间。"
+ },
+ "e5d5ea0476fc": {
+  "en": "{n} circles marked as traveled",
+  "t": "{n} 个圈已标记为走过"
  },
  "e5e4b9515f93": {
   "en": "Mind the deadline: the round trip in days, plus 50%.",
