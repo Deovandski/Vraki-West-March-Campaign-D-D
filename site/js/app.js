@@ -52,6 +52,7 @@
       }
     }
     markCurrent();
+    if (VW.watch) VW.watch.place(m);   // the Time Keeper, on a page with a slot for it (#58)
     if (keepScroll) window.scrollTo(0, y);
     else if (!(r.name === "doc" && r.params.get("h"))) window.scrollTo(0, 0);
     void html;
@@ -65,6 +66,7 @@
     const sel = a && "selectionStart" in a ? [a.selectionStart, a.selectionEnd] : null;
     const y = window.scrollY;
     await current.route.render(main(), current.params);
+    if (VW.watch) VW.watch.place(main());
     window.scrollTo(0, y);
     if (focusId) {
       const el = document.getElementById(focusId) || main().querySelector('[data-focus="' + CSS.escape(focusId) + '"]');
@@ -229,6 +231,7 @@
 
   function enhanceDoc(root, path, en) {
     const seen = {};
+    const timeOfDay = /World Lore\/02 - Time, Calendar & Units\.md$/.test(path);
     const heads = englishHeadings(en);
     root.querySelectorAll("h1,h2,h3,h4").forEach((h, k) => {
       let id = VW.parse.slug(heads && heads[k] != null ? heads[k] : h.textContent) || "section";
@@ -262,6 +265,20 @@
         window.MapViewer.mount(fig);
       }
     });
+    // The Time Keeper (#58) sits in "Time of day", after its first paragraph, and the list of half timehunks under it
+    // opens it on the one you press (VW.watch.place wraps the names once the watch is in).
+    if (timeOfDay) {
+      const h = root.querySelector('h2[id^="time-of-day"]');
+      const p = h && h.nextElementSibling;
+      if (p) {
+        const slot = document.createElement("div");
+        slot.className = "watch-slot";
+        slot.setAttribute("data-watch-slot", "");
+        p.after(slot);
+        const list = slot.nextElementSibling;
+        if (list && list.tagName === "UL") list.setAttribute("data-watch-names", "");
+      }
+    }
     root.querySelectorAll("table").forEach((t) => {
       const w = document.createElement("div");
       w.className = "table-wrap";

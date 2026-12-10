@@ -118,27 +118,8 @@
     return out;
   }
 
-  // The LayerMap component's script and stylesheet, loaded the first time the map page opens. They aren't in
-  // index.html on purpose: the service worker saves everything index.html links and its install fails if one
-  // file is missing, and these come from another site at deploy time (see sw.js).
-  let layerMapP = null;
-  function layerMap() {
-    if (window.LayerMap) return Promise.resolve(window.LayerMap);
-    if (!layerMapP) {
-      layerMapP = new Promise((resolve, reject) => {
-        const css = document.createElement("link");
-        css.rel = "stylesheet";
-        css.href = WORLD.css;
-        document.head.appendChild(css);
-        const js = document.createElement("script");
-        js.src = WORLD.js;
-        js.onload = () => (window.LayerMap ? resolve(window.LayerMap) : reject(new Error("no LayerMap")));
-        js.onerror = () => { css.remove(); js.remove(); layerMapP = null; reject(new Error("no " + WORLD.js)); };
-        document.head.appendChild(js);
-      });
-    }
-    return layerMapP;
-  }
+  // The LayerMap component's script and stylesheet, loaded the first time the map page opens (VW.loadOnce).
+  const layerMap = () => VW.loadOnce("LayerMap", WORLD.js, WORLD.css);
 
   VW.routes = { places, find, toCircles, describe, regionId, MAP, viewerText, world, circleIds };
 

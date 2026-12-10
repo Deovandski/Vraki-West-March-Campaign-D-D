@@ -32,7 +32,7 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Take the world map from the lore site (road circles, their counts and the map itself)
+      - name: Take the world map and the Time Keeper from the lore site (road circles, their counts, the map, the watch)
         run: |
           # The road circles' source of truth is HusbandOutWorld's content/world-map.json (issues #44, #54, #55).
           # Its circle counts go into Maps/README.md before anything is built, and the travel map page shows the
@@ -44,13 +44,20 @@ jobs:
           get() {  # get <address> <fallback address or ""> <file> <what happens without it>
             curl -fsSL --retry 2 "$1" -o "$3" \
               || { [ -n "$2" ] && curl -fsSL --retry 2 "$2" -o "$3"; } \
-              || { rm -f "$3"; echo "::warning title=World map::Couldn't fetch $(basename "$3"); $4"; }
+              || { rm -f "$3"; echo "::warning title=Lore site::Couldn't fetch $(basename "$3"); $4"; }
           }
           get "$LORE/data/world-map.json" "$RAW/content/world-map.json" data/world-map.json "the route table keeps the repo's counts and the travel map lists no circle numbers."
           get "$LORE/data/world-map.html" "" data/world-map.html "the travel map shows the campaign's own picture."
           get "$LORE/js/layer-map.js" "$RAW/site/js/layer-map.js" data/layer-map.js "the travel map shows the campaign's own picture."
           get "$LORE/css/layer-map.css" "$RAW/site/css/layer-map.css" data/layer-map.css "the travel map shows the campaign's own picture."
           if [ -f data/world-map.json ]; then node tools/world-map.js sync data/world-map.json; fi
+          # The Time Keeper pocket watch (issue #58): the component as it is, and the finished watch in each language.
+          get "$LORE/js/time-keeper.js" "$RAW/site/js/time-keeper.js" data/time-keeper.js "no Time Keeper this deploy."
+          get "$LORE/css/time-keeper.css" "$RAW/site/css/time-keeper.css" data/time-keeper.css "no Time Keeper this deploy."
+          for l in "" zh ja pt es ar ko; do
+            f=data/time-keeper${l:+.$l}.html
+            get "$LORE/$f" "" "$f" "no Time Keeper in that language this deploy."
+          done
 
       - name: Refresh the bundled copy of the pages
         run: node site/build-snapshot.js
