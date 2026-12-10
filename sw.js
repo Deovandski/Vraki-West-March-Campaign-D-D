@@ -8,7 +8,8 @@
 //   - the fonts and images those stylesheets use, read from the CSS;
 //   - site/snapshot.js, the bundled copy of every rules and lore page, so all of them read offline,
 //     even ones never opened;
-//   - the manifest, the app icons and the travel map at normal zoom (Maps/web/west-march-map-2400.jpg).
+//   - the manifest, the app icons and the travel map at normal zoom (Maps/web/west-march-map-2400.jpg);
+//   - the lore site's world map and its LayerMap files in data/ (issue #55), if the deploy could copy them.
 // The language in use: the page asks for its two files (site/i18n/<lang>.js and <lang>.docs.js) to be saved
 // once the worker is in control (site/js/app.js).
 // Saved when you use them: any Markdown page you open, and pictures you look at (handouts, the sharper
@@ -16,7 +17,7 @@
 // from other websites. The page can also ask it to save a list of files (see site/js/pwa.js).
 //
 // How it answers:
-//   - the page, Markdown files, scripts, styles, the manifest and site/i18n/: network first, always asking
+//   - the page, Markdown files, scripts, styles, the manifest, site/i18n/ and data/: network first, always asking
 //     the server (cache: 'no-cache', so the browser's own copy is never used without checking; unchanged
 //     files cost a quick "not modified"). With no answer in 4 seconds, or no signal, the saved copy.
 //     Their file names don't change between deploys, so saved-first would run a new page with old scripts,
@@ -39,6 +40,11 @@ const EXTRA = [
   'site/icons/icon-maskable-512.png',
   'site/icons/apple-touch-icon.png',
   'Maps/web/west-march-map-2400.jpg',
+  // The lore site's world map (issue #55): copied at deploy, so it may be missing; saved here, not from index.html.
+  'data/world-map.html',
+  'data/world-map.json',
+  'data/layer-map.js',
+  'data/layer-map.css',
 ].map((p) => new URL(p, SCOPE).href);
 const MAX_SAVE = 6 * 1024 * 1024; // pictures bigger than this are never saved
 const WAIT = 4000;
@@ -154,7 +160,7 @@ self.addEventListener('fetch', (event) => {
   }
   const key = keyOf(url);
   // The site's own text and code: always the latest deploy when there's a signal.
-  if (['style', 'script', 'manifest'].includes(request.destination) || /\.(md|js|css|json|webmanifest)$/i.test(url.pathname)) {
+  if (['style', 'script', 'manifest'].includes(request.destination) || /\.(md|js|css|json|webmanifest|html)$/i.test(url.pathname)) {
     event.respondWith(networkFirst(request, key));
     return;
   }

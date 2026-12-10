@@ -15,9 +15,9 @@ The table map for the West March: the world map with **circles drawn along the r
 3. **Keep a shared copy** and mark the circles your parties have traveled or explored. DMs can draw new circles as parties push into unknown land. On the website's travel map, the DM can mark a route's circles as traveled, and the marks stay in that browser.
 
 ### Circle numbers: the road tracking tool
-These road circles are the official road tracking tool for #HusbandOutWorld. Every circle has a number (left to right, top to bottom), and its place and colour are kept on the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/), in [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map reads that file to ring a route's circles and show their numbers. The same page has the places, villages and landmarks.
+These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map *is* that map, copied from the lore site on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages, landmarks, water and economic regions too.
 
-When a road or a circle changes, change the route table below and the lore repo's `content/world-map.json` together, so the circle counts keep matching. `node tools/world-map.js check` says where they disagree, and every deploy runs it.
+**The circle counts below come from that file; don't change them by hand.** A road changes in the HusbandOutWorld repo (`content/world-map.json`, where road counts are Deovandski's to rule). Every deploy copies the new counts into this table before it builds the site, and `node tools/world-map.js sync` does the same here, to commit.
 
 Full rules: [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md).
 
@@ -46,7 +46,7 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 | Flatland | Fuhrair | 5 | white | Desert |
 | Flatland | Hifuna | 11 | grey, across the lake to the north edge | Hifuna & the Far North |
 | Old Fuhrair | Freeish | 13 | white | Freeish Forests |
-| Sundeath | SweetLake | 8 | yellow, then orange | Freeish Forests |
+| Sundeath | SweetLake | 7 | yellow, then orange | Freeish Forests |
 | Sundeath | Blood | 10 | yellow, then orange | Freeish Forests |
 | SweetLake | Blood | 8 | orange | Freeish Forests |
 | Blood | Freeish | 4 | orange | Freeish Forests |
@@ -55,9 +55,9 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 | Deltacross | Triangle | 12 | grey | Sea & Islands |
 | Freeish | Triangle | 15 | grey, along the south coast | Sea & Islands |
 | Ganyrami | Triangle | 14 | orange, then grey | Sea & Islands |
-| Sanbi | Endlessfog | 12 | green, then grey | Sea & Islands |
-| Sanbi | Triangle | 18 | green, grey, then white | Sea & Islands |
-| Sanbi | Tastyleaf | 25 | green, grey, white, then grey up the east coast | Sea & Islands |
+| Sanbi | Endlessfog | 13 | green, then grey | Sea & Islands |
+| Sanbi | Triangle | 17 | green, grey, then white | Sea & Islands |
+| Sanbi | Tastyleaf | 26 | green, grey, white, then grey up the east coast | Sea & Islands |
 | Triangle | Endlessfog | 15 | white, then grey | Sea & Islands |
 | Tastyleaf | Endlessfog | 21 | grey, down the east coast | Sea & Islands |
 | Endlessfog | Endlessboil | 2 | grey | Sea & Islands |

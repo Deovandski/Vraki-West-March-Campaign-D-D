@@ -46,4 +46,10 @@ Every picture on the website opens bigger when pressed, in the one photo viewer 
 - **Nothing to wire up:** any `<img>` with alt text opens by itself, and so does a link straight to an image file (a handout opens in the viewer, not a new tab). Pictures drawn later by the page's scripts work too.
 - **Give every content picture real alt text** (in Markdown, `![what it shows](file.jpg)`). It becomes the viewer's caption. `![](…)` / `alt=""` means decorative, and those don't open.
 - **Dates:** the viewer shows the date when it knows one: `data-date="YYYY-MM-DD"` (or `data-date-label`) on the picture or link, or a `YYYY-MM-DD` at the start of the file name.
-- **The travel map keeps MapViewer** (its own zoom and pan); the viewer skips it. Opt anything else out with `data-no-zoom`.
+- **The travel map is the lore site's world map** (LayerMap, its own zoom and pan, inside `data-no-zoom`), with MapViewer only as its fallback; the viewer skips both. Opt anything else out with `data-no-zoom`.
+
+## The world map comes from the lore site (#44, #54, #55)
+The road circles' source of truth is the HusbandOutWorld repo's `content/world-map.json`, and the travel map page shows its Interactive World Map. The Pages workflow's first step copies `world-map.json`, `world-map.html`, `layer-map.js` and `layer-map.css` from www.husbandoutworld.com into `data/` (not committed), then `node tools/world-map.js sync` copies the counts into `Maps/README.md` before anything is built.
+- **Never change a circle count in `Maps/README.md` by hand,** and never keep a second copy of a circle or a road here: a road changes in the lore repo (road counts are Deovandski's to rule there). Run `sync` and commit the table so the repo's copy matches.
+- **Never edit `layer-map.js` or `layer-map.css` here,** and don't restyle the component's insides: theme it with the `--layer-map-…` custom properties, and drive it through `el.layerMap` and the `layer-map:open` event (`site/js/map.js`). A new need is a new option in the lore repo.
+- **Don't link those files from `index.html`:** the service worker saves everything `index.html` links and its install fails if one is missing. `map.js` loads them when the map page opens, and `sw.js` saves them in its optional `EXTRA` list.

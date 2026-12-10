@@ -783,13 +783,15 @@ body.page-terminal .site-footer a:hover { color: #b6ffa6; }
   [dir="rtl"] .route li + li::before { left: calc(50% + 38px); }
 }
 
-/* Travel map: the road circles drawn over the map (world-map.json, issue #44) and their panel. */
+/* Travel map: the lore site's world map (LayerMap, copied at deploy, issue #55) in the site's colours, and the
+   road circles panel (issue #44). Never restyle the component's insides here: a new need is an option in the lore repo. */
+.travel-world { margin: 0 0 18px; }
+.travel-world .layer-map {
+  --layer-map-card: var(--card); --layer-map-line: var(--line); --layer-map-ink: var(--ink); --layer-map-muted: var(--ink-2);
+  --layer-map-accent: var(--focus); --layer-map-warn: var(--blood); --layer-map-ring: #ffd23f; --layer-map-marked: var(--blood);
+  font-family: var(--ui);
+}
 .map-circles { margin: 22px 0; max-width: 760px; }
 .map-circles .mc-route { font: 15px var(--ui); overflow-wrap: anywhere; }
 .map-circles .mc-count { font: 15px var(--ui); }
 .map-circles .mc-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.travel-map .map-viewer { --mc-route: #ffd23f; --mc-done: #e8442e; }
-.map-viewer__layer .mc-line { fill: none; stroke: var(--mc-route); stroke-linecap: round; stroke-linejoin: round; opacity: 0.55; }
-.map-viewer__layer .mc-ring { fill: none; stroke: var(--mc-route); }
-.map-viewer__layer .mc-done { fill: var(--mc-done); stroke: #fff; stroke-width: 3; }
-.map-viewer__layer .mc-nums text { fill: #fff; stroke: #0b1a24; paint-order: stroke; font-family: var(--ui); font-weight: 700; text-anchor: middle; dominant-baseline: auto; }
