@@ -1,10 +1,12 @@
 /* Vraki West March site: the travel map page and route lengths.
    The routes come from the "Route lengths" table in Maps/README.md, so the Markdown stays the only place
    the numbers live. VW.routes finds the fewest circles between two places (adding up legs through towns)
-   and turns a route into circles for the travel planner. The map itself is the MapViewer component.
-   The road circles' numbers, X/Y and colours come from the lore site's world-map.json, the series' road
-   tracking tool (issue #44): the Pages workflow copies it into data/, and this page draws the chosen route and
-   the circles marked as traveled over the map. Without that file the page shows the picture alone. */
+   and turns a route into circles for the travel planner.
+   The map itself is the lore site's Interactive World Map (issue #55): its LayerMap component and the finished
+   map (data/world-map.html), copied from www.husbandoutworld.com by the Pages workflow and never edited here.
+   This page only drives it through its hooks: it rings the chosen route, marks traveled circles and shows the
+   numbers. The road circles' numbers and roads come from the same place (data/world-map.json, issue #44). When
+   those files are missing, the page shows the campaign's own map picture in MapViewer instead. */
 (function () {
   "use strict";
   const VW = window.VW;
@@ -87,7 +89,10 @@
     full: __("Open the full-size file"), help: __("Drag to move around. Pinch, or hold Ctrl and scroll, to zoom. Double-click to zoom in. Keyboard: + and − zoom, arrow keys move, 0 shows the whole map.")
   });
   /* ---------------- road circles (world-map.json) ---------------- */
-  const WORLD = { url: "data/world-map.json", page: "https://www.husbandoutworld.com/lore/map/" };
+  const WORLD = {
+    url: "data/world-map.json", page: "https://www.husbandoutworld.com/lore/map/",
+    html: "data/world-map.html", js: "data/layer-map.js", css: "data/layer-map.css"
+  };
   let worldP = null;
   function world() {
     if (!worldP) {
@@ -113,20 +118,26 @@
     return out;
   }
 
-  // The SVG drawn over the map: the route's line and rings, traveled circles, and the numbers.
-  function layerSvg(w, route, traveled, allNumbers) {
-    const [W, H] = w.size;
-    const R = W / 320; // about the size of a circle on the map
-    const at = new Map(w.circles.map((c) => [c.id, c]));
-    const pts = route.map((id) => at.get(id)).filter(Boolean);
-    const done = new Set(traveled);
-    const label = (c) => `<text x="${c.x}" y="${c.y - R * 1.9}" class="mc-num">${c.id}</text>`;
-    return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="--r:${R}px">
-      ${w.circles.filter((c) => done.has(c.id)).map((c) => `<circle cx="${c.x}" cy="${c.y}" r="${R * 0.9}" class="mc-done"/>`).join("")}
-      ${pts.length > 1 ? `<polyline points="${pts.map((c) => c.x + "," + c.y).join(" ")}" class="mc-line" style="stroke-width:${R * 0.45}"/>` : ""}
-      ${pts.map((c) => `<circle cx="${c.x}" cy="${c.y}" r="${R * 1.8}" class="mc-ring" style="stroke-width:${R * 0.6}"/>`).join("")}
-      <g class="mc-nums" style="font-size:${R * 2.2}px;stroke-width:${R * 0.5}">${(allNumbers ? w.circles : pts).map(label).join("")}</g>
-    </svg>`;
+  // The LayerMap component's script and stylesheet, loaded the first time the map page opens. They aren't in
+  // index.html on purpose: the service worker saves everything index.html links and its install fails if one
+  // file is missing, and these come from another site at deploy time (see sw.js).
+  let layerMapP = null;
+  function layerMap() {
+    if (window.LayerMap) return Promise.resolve(window.LayerMap);
+    if (!layerMapP) {
+      layerMapP = new Promise((resolve, reject) => {
+        const css = document.createElement("link");
+        css.rel = "stylesheet";
+        css.href = WORLD.css;
+        document.head.appendChild(css);
+        const js = document.createElement("script");
+        js.src = WORLD.js;
+        js.onload = () => (window.LayerMap ? resolve(window.LayerMap) : reject(new Error("no LayerMap")));
+        js.onerror = () => { css.remove(); js.remove(); layerMapP = null; reject(new Error("no " + WORLD.js)); };
+        document.head.appendChild(js);
+      });
+    }
+    return layerMapP;
   }
 
   VW.routes = { places, find, toCircles, describe, regionId, MAP, viewerText, world, circleIds };
@@ -140,10 +151,15 @@
     const res = find(data, s.mapRoute.from, s.mapRoute.to);
     const opt = (v) => ps.map((p) => `<option value="${esc(p)}"${same(p, v) ? " selected" : ""}>${esc(nm(p))}</option>`).join("");
     const dm = s.role === "dm";
+    // The loaded world map survives a redraw of the page (picking another route), so it keeps its zoom.
+    const old = m.querySelector(".travel-world");
+    const kept = old && old.layerMap ? old : null;
     m.innerHTML = `<div class="page wide tool travel-map">
       <h1>${__("Travel map")}</h1>
       <p class="lede">${__("Count the circles between two places. Each circle is 1, 2 or 3 days of travel, and the DM picks which.")} <a href="${app.docHash("D&D Campaign/01 - Travel by Circles.md")}">${__("Travel by circles")}</a></p>
-      <figure class="map-viewer" data-map-viewer data-src="${encPath(MAP.src)}" data-hires="${encPath(MAP.hires)}" data-full="${encPath(MAP.full)}" data-label="${esc(MAP.label)}" data-text="${esc(JSON.stringify(viewerText()))}"></figure>
+      <div class="travel-world" data-world-map data-without="picker" data-no-zoom>
+        <figure class="map-viewer" data-map-viewer data-src="${encPath(MAP.src)}" data-hires="${encPath(MAP.hires)}" data-full="${encPath(MAP.full)}" data-label="${esc(MAP.label)}" data-text="${esc(JSON.stringify(viewerText()))}"></figure>
+      </div>
 
       <section class="route-finder panel" aria-labelledby="rf-h">
         <h2 id="rf-h">${__("How far is it?")}</h2>
@@ -162,6 +178,7 @@
         <p>${__('Every circle on the map has a number, from the series’ road tracking tool on the <a href="{url}">Interactive World Map</a>. The route you pick above is ringed on the map.', { url: WORLD.page })}</p>
         <p class="mc-route" data-mc-route></p>
         <p><label class="check"><input type="checkbox" data-bind="mapNumbers"${s.mapNumbers ? " checked" : ""}> ${__("Show every circle’s number")}</label></p>
+        ${dm ? `<p><label class="check"><input type="checkbox" data-bind="mapPressMark"${s.mapPressMark ? " checked" : ""}> ${__("Mark or unmark a circle by pressing it on the map")}</label></p>` : ""}
         <p class="mc-count" data-mc-count aria-live="polite"></p>
         ${dm ? `<p class="mc-actions">${res ? `<button class="btn" data-action="mc-mark">${__("Mark this route as traveled")}</button>
           <button class="btn quiet" data-action="mc-unmark">${__("Unmark this route")}</button>` : ""}
@@ -177,25 +194,55 @@
         </table></div>
         ${data.map.edges.length ? `<h3>${__("Off the edge of the map")}</h3><ul>${data.map.edges.map((e) => `<li>${__("{from}, heading {heading}: {circles} to the edge", { from: esc(e.fromL || e.from), heading: esc(e.headingL || e.heading), circles: circles(e.circles) })}</li>`).join("")}</ul>` : ""}
       </section>
-      <p class="muted small">${__('Places, villages and landmarks: the <a href="{url}">Interactive World Map</a> on the #HusbandOutWorld site.', { url: WORLD.page })}</p>
+      <p class="muted small">${__('The map is the <a href="{url}">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, water and economic regions (in English for now). Press a place for its notes.', { url: WORLD.page })}</p>
       <p class="muted small">${__("Map © Deovandski Skibinski Junior, CC-BY-NC-SA-4.0.")} <a href="${encPath(MAP.full)}" target="_blank" rel="noopener">${__("Full-size file for printing")}</a> (34 MB).</p>
       <p><button class="btn quiet" data-pwa-save="${encPath(MAP.hires)}" data-pwa-saved="${__("Sharp map saved for offline use")}">${__("Save the sharp map for offline zooming (2 MB)")}</button>
         <span class="muted small">${__("The map at normal zoom is already saved when the site is installed.")}</span></p>
     </div>`;
-    window.MapViewer.mountAll(m);
+    const spot = m.querySelector(".travel-world");
+    if (kept) spot.replaceWith(kept);
+    else {
+      window.MapViewer.mountAll(m);   // shown until the world map is in, and instead of it when it can't load
+      if (w) loadWorld(spot, data, w);
+    }
     if (w) drawCircles(m, data, w);
   }
 
-  // Draws the circles over the map and fills in the lines about them, without redrawing the page (so the
-  // map keeps its zoom when marks change).
+  // Swaps the map picture for the lore site's world map. A failure leaves the picture where it is.
+  function loadWorld(el, data, w) {
+    layerMap()
+      .then((LM) => LM.load(el, WORLD.html))
+      .then(() => {
+        el.addEventListener("layer-map:open", (e) => {   // a DM marking circles by pressing them
+          const s = store.state;
+          const n = parseInt(e.detail && e.detail.data && e.detail.data.n, 10);
+          if (s.role !== "dm" || !s.mapPressMark || !Number.isFinite(n)) return;
+          e.preventDefault();
+          const set = new Set(Array.isArray(s.mapTraveled) ? s.mapTraveled : []);
+          if (set.has(n)) set.delete(n); else set.add(n);
+          s.mapTraveled = [...set].sort((x, y) => x - y);
+          store.save();
+          drawCircles(el.closest(".travel-map").parentNode, data, w);
+        });
+        const page = el.closest(".travel-map");
+        if (page) drawCircles(page.parentNode, data, w);
+      })
+      .catch(() => {});
+  }
+
+  // Rings the route, marks the traveled circles and switches the numbers on the world map, and fills in the lines
+  // about them, without redrawing the page (so the map keeps its zoom when marks change).
   function drawCircles(m, data, w) {
     const s = store.state;
-    const viewer = m.querySelector("[data-map-viewer]");
-    if (!viewer || !viewer.mapViewer) return;
     const res = find(data, s.mapRoute.from, s.mapRoute.to);
     const route = circleIds(w, res);
     const traveled = Array.isArray(s.mapTraveled) ? s.mapTraveled : [];
-    viewer.mapViewer.layer(layerSvg(w, route, traveled, !!s.mapNumbers));
+    const world = m.querySelector(".travel-world");
+    if (world && world.layerMap) {
+      world.layerMap.tag("ringed", route);
+      world.layerMap.tag("marked", traveled);
+      world.layerMap.option("show-numbers", !!s.mapNumbers);
+    }
     const line = m.querySelector("[data-mc-route]");
     if (line) line.innerHTML = route.length ? __("Circles on this route, in order: {list}", { list: `<bdi dir="ltr">${route.map((id) => "#" + id).join(", ")}</bdi>` }) : "";
     const count = m.querySelector("[data-mc-count]");
@@ -236,7 +283,7 @@
   }
 
   async function onBind(el) {
-    if (el.dataset.bind !== "mapNumbers") return;
+    if (el.dataset.bind !== "mapNumbers") return;   // mapPressMark only needs saving, which the binding does
     const [data, w] = await Promise.all([VW.content.data(), world()]);
     if (w) drawCircles(document.querySelector(".travel-map").parentNode, data, w);
   }

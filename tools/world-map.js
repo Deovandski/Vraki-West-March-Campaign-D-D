@@ -1,14 +1,19 @@
-/* Checks the lore site's world-map.json against this repo's route table (issue #44).
-   The road circles of the travel map are the series' official road tracking tool. Their X/Y, colour and number
-   live in the HusbandOutWorld repo's content/world-map.json (published as
-   https://www.husbandoutworld.com/data/world-map.json); the circle counts live here, in the "Route lengths"
-   table of Maps/README.md. When a road changes, both change together, and this says where they disagree.
+/* The lore site's world-map.json and this repo's route table (issues #44, #55).
+   The road circles are the series' official road tracking tool, and their source of truth is the HusbandOutWorld
+   repo's content/world-map.json (published as https://www.husbandoutworld.com/data/world-map.json): every circle's
+   X/Y, colour and number, and every road's circles. The "Route lengths" and "Off the edge" tables of Maps/README.md
+   take their circle counts from it; never change a count there by hand.
 
-     node tools/world-map.js check [file]     (default: data/world-map.json)
+     node tools/world-map.js sync [file]      copy the file's counts into Maps/README.md (default: data/world-map.json)
+     node tools/world-map.js check [file]     only say where they disagree
 
-   It reports, for every road and lane: a road in one place and not the other, a count that differs, and a
+   The Pages workflow runs sync before it builds anything, so the site always shows the lore file's counts; running
+   it here and committing the table keeps the repo's copy (and what reads it, like Sinoi the Fisherman) the same.
+
+   check reports, for every road and lane: a road in one place and not the other, a count that differs, and a
    road whose list of circle numbers in world-map.json isn't as long as its own count. Then the circles that are on no road or lane.
-   It never fails the build: in GitHub Actions each finding is a warning on the run.
+   Neither fails the build: in GitHub Actions each finding is a warning on the run (sync reports only what it
+   couldn't copy, like a road that's in one place and not the other).
 
    To get a copy for the local site:
      mkdir -p data && curl -fsSL https://www.husbandoutworld.com/data/world-map.json -o data/world-map.json
@@ -20,8 +25,8 @@ const P = require("../site/js/parse.js");
 
 const ROOT = path.resolve(__dirname, "..");
 const [cmd, file] = process.argv.slice(2);
-if (cmd !== "check") {
-  console.log("Usage: node tools/world-map.js check [data/world-map.json]");
+if (cmd !== "check" && cmd !== "sync") {
+  console.log("Usage: node tools/world-map.js sync|check [data/world-map.json]");
   process.exit(cmd ? 1 : 0);
 }
 const src = path.resolve(file || path.join(ROOT, "data/world-map.json"));
@@ -37,7 +42,37 @@ const say = (msg) => { found.push(msg); console.log(ci ? `::warning title=World 
 // world-map.json names places by id ("sweetlake"); the table by name ("SweetLake").
 const key = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
 const pair = (a, b) => [key(a), key(b)].sort().join("|");
-const { routes, edges } = P.parseRoutes(fs.readFileSync(path.join(ROOT, "Maps/README.md"), "utf8"));
+const MD = path.join(ROOT, "Maps/README.md");
+const lanesOf = (map) => (map.lanes || []).filter((l) => l.from);
+const laneFor = (lanes, from, heading) => lanes.find((x) => key(x.from) === key(from) && key(x.heading).startsWith(key(heading).slice(0, 4)));
+
+if (cmd === "sync") {
+  // Rewrites only the Circles cell of rows whose road or lane is in the file with another count.
+  const theirsBy = new Map((map.routes || []).map((r) => [pair(r.from, r.to), r]));
+  const lanes = lanesOf(map);
+  let table = null, changed = 0;
+  const lines = fs.readFileSync(MD, "utf8").split("\n").map((line) => {
+    if (!/^\|/.test(line)) { table = null; return line; }
+    const cells = line.split("|").slice(1, -1).map((c) => c.trim());
+    if (!table) {   // the header row says which table this is
+      const h = cells.map((c) => c.toLowerCase());
+      table = h[0] === "from" && h[1] === "to" && /^circles/.test(h[2]) ? "routes" : h[0] === "from" && h[1] === "heading" && /edge/.test(h[2]) ? "lanes" : "other";
+      return line;
+    }
+    if (table === "other" || /^-+$/.test(cells[0].replace(/:/g, ""))) return line;
+    const t = table === "routes" ? theirsBy.get(pair(cells[0], cells[1])) : laneFor(lanes, cells[0], cells[1]);
+    const n = parseInt(cells[2], 10);
+    if (!t || !Number.isFinite(n) || t.circles === n) return line;
+    console.log(`  ${cells[0]} → ${cells[1]}: ${n} → ${t.circles}`);
+    changed++;
+    cells[2] = String(t.circles);
+    return "| " + cells.join(" | ") + " |";
+  });
+  if (changed) fs.writeFileSync(MD, lines.join("\n"));
+  console.log(changed ? `Copied ${changed} circle count${changed === 1 ? "" : "s"} from world-map.json into Maps/README.md.` : "Maps/README.md already has world-map.json's circle counts.");
+}
+
+const { routes, edges } = P.parseRoutes(fs.readFileSync(MD, "utf8"));
 
 const theirs = new Map((map.routes || []).map((r) => [pair(r.from, r.to), r]));
 const ours = new Map(routes.map((r) => [pair(r.from, r.to), r]));
@@ -51,9 +86,9 @@ routes.forEach((r) => {
 });
 theirs.forEach((t, k) => { if (!ours.has(k)) say(`${t.from} → ${t.to} is in world-map.json but not in the route table.`); });
 
-const lanes = (map.lanes || []).filter((l) => l.from);
+const lanes = lanesOf(map);
 edges.forEach((e) => {
-  const l = lanes.find((x) => key(x.from) === key(e.from) && key(x.heading).startsWith(key(e.heading).slice(0, 4)));
+  const l = laneFor(lanes, e.from, e.heading);
   if (!l) return say(`The lane from ${e.from} heading ${e.heading} is in the route table but not in world-map.json.`);
   if (l.circles !== e.circles) say(`Lane from ${e.from} heading ${e.heading}: ${e.circles} circles to the edge in the route table, ${l.circles} in world-map.json.`);
   if ((l.ids || []).length !== l.circles) say(`Lane from ${e.from} heading ${e.heading}: world-map.json counts ${l.circles} circles to the edge but lists ${(l.ids || []).length} circle numbers for it.`);
