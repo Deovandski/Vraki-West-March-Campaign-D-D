@@ -3,6 +3,10 @@
   "en": "**Flinga** — huge pteranodon-like birds that fly high and never land, with unpredictable paths. Stunning screams and air gusts; untamable, unhatchable. Campfire tales tell of a child-sized wooden rider on one. Seeing them in **winter** is an omen.",
   "t": "**弗林加**——像无齿翼龙的巨鸟，飞得很高，从不落地，路线无法预测。会发出让人昏眩的尖叫和阵阵狂风；无法驯服，蛋也孵不出来。篝火边的故事说，有一只上骑着一个孩子大小的木头骑手。在**冬天**看见它们是一种预兆。"
  },
+ "1260023a1186": {
+  "en": "**Hifuna People** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — Wood People mutated by Hifuna; scientists mostly agree they became a species of their own once the Hash variant started to reproduce. They pulp everything nearby (each other included) and squat on it to absorb it. Sonic booms, razor vines, launched spikes, and branches they rip off and throw to explode. Sapphire-level danger. Their fruit sells on the black market.",
+  "t": "**希富纳皮普尔**（[图](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)）——被希富纳变异的伍德皮普尔；学者们大多认为，自从这个哈什变种开始繁殖，它们就成了独立的物种。它们会把附近的一切（包括同类）捣成浆，再蹲在上面吸收。音爆、利刃般的藤蔓、射出的尖刺，还有扯下来扔出去会爆炸的树枝。萨菲尔级的危险。它们的果实在黑市上能卖钱。"
+ },
  "17390f9a49f9": {
   "en": "**Bruntos** — chimp-like creatures on Endlessfog, protected there. Tool users, no fire, great porters over rough ground. Humans are \"Naked Bruntos\".",
   "t": "**布伦托斯**——恩德莱斯福格上像黑猩猩的生物，在那里受到保护。会使用工具，不用火，是在崎岖地面上搬运货物的好手。人类被称为“光溜溜的布伦托斯”。"
@@ -10,10 +14,6 @@
  "1a7b95d34fd6": {
   "en": "Adventurers butcher kills in the field to save on hauling. Bring back a head (or the Walking Heart stone and skull) to prove an extermination.",
   "t": "冒险者会在野外就地肢解猎物，省得搬运。带回一个头（或沃金哈特石和头骨）来证明完成了清剿。"
- },
- "22fabbdd57cb": {
-  "en": "**Hash {creature}** — any fauna, beast or person that lived too long in **Hifuna**: bigger, patchy hair, lopsided body parts, half as smart, far more aggressive, usually sterile, stronger versions of its old abilities. Its meat is irradiated — it smells rotten and metallic, tastes like sulfur and singed hair, and turns odd colors. *Use it as a template on any creature.*",
-  "t": "**哈什{creature}**——任何在**希富纳**住得太久的动物、魔兽或人：体型更大，毛发斑驳，身体部位歪斜，智力减半，攻击性高得多，通常不育，原有能力变得更强。它的肉带辐射——闻起来像腐烂和金属，吃起来像硫磺和烧焦的头发，还会变成奇怪的颜色。*可以作为模板套用在任何生物上。*"
  },
  "239c7830c1b2": {
   "en": "**White Roundies** — intelligent seal-like mammals from Whiteland that visit northern shores every winter. Play fetch, rub their bellies (they purr through neck tentacles), and trade them good food for what they find on the sea floor — gold or a half-eaten fish.",
@@ -55,9 +55,9 @@
   "en": "Defensive",
   "t": "防御性"
  },
- "8bc7ec1dea56": {
-  "en": "**Hifuna People** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — Wood People mutated by Hifuna. They pulp everything nearby (each other included) and squat on it to absorb it. Sonic booms, razor vines, launched spikes, and branches they rip off and throw to explode. Sapphire-level danger. Their fruit sells on the black market.",
-  "t": "**希富纳皮普尔**（[图](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)）——被希富纳变异的伍德皮普尔。它们会把附近的一切（包括同类）捣成浆，再蹲在上面吸收。音爆、锋利如刀的藤蔓、射出的尖刺，还会扯下树枝扔出去爆炸。萨菲尔级的危险。果实在黑市上出售。"
+ "6c2e96bb7ad1": {
+  "en": "**Hash {creature}** — any fauna, beast or person mutated by **Hifuna**'s radiation: bigger, patchy hair, lopsided body parts, half as smart, far more aggressive, usually sterile, stronger versions of its old abilities. Its meat is irradiated — it smells rotten and metallic, tastes like sulfur and singed hair, and turns odd colors. The radiation leeched into the ocean, mostly east of Hifuna, and spread through the ecosystem, and nothing controls who goes in or out of Hifuna, so any fauna (fish included) or plant can turn Hash anywhere, more rarely the farther from Hifuna. Hash plants are unfit to eat, like Hash meat. Hash fish are about twice the plain size, bite only at night, and sell only as trophies (Cruros barter for them at half price). Forway embassies post Hash bounties every day to protect the ecology for hunters and fishers, and a handful of Hash creatures have become legends. *Use it as a template on any creature.*",
+  "t": "**哈什{creature}** —— 任何被**希富纳**辐射变异的动物、魔兽或人：更大、毛发斑驳、身体部位歪斜、智力减半、凶猛得多、通常不育，原有能力更强。它的肉带有辐射——闻起来腐臭带金属味，尝起来像硫磺和烧焦的毛发，还会变成奇怪的颜色。辐射渗入了海洋，主要在希富纳以东，并扩散到整个生态系统，而且没人管控谁进出希富纳，所以任何动物（包括鱼）或植物都可能在任何地方变成哈什，离希富纳越远越少见。哈什植物和哈什肉一样不能吃。哈什鱼大约是普通鱼的两倍大，只在夜里咬钩，只能当战利品卖（克鲁罗会以半价换）。福威的大使馆每天发布哈什悬赏，为猎人和渔夫保护生态，还有少数哈什成了传说。*可以作为模板套用在任何生物上。*"
  },
  "8c4d38b077d8": {
   "en": "Beasts",

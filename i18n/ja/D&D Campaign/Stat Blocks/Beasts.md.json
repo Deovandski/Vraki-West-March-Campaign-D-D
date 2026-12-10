@@ -51,10 +51,6 @@
   "en": "**Four Flame Arms.** Two attacks, +4 to hit, 1d6 fire.",
   "t": "**四本の炎の腕。** 攻撃2回、命中+4、1d6の火。"
  },
- "20f50f45be37": {
-  "en": "Apply to any creature that lived in Hifuna: **+2 CR-ish**. Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
-  "t": "ヒフナで暮らしていたクリーチャーなら何にでも適用する：**CRおよそ+2**。HP 2倍。攻撃ロールとダメージ・ロールに+2。【知力】半分。常に敵対的。たいてい繁殖できない。特殊能力が強化される（ダメージ+1d6、セーヴDC +2）。肉は放射能を帯びている（食べると曝露1）。討伐の証：頭。"
- },
  "250dd710b6a0": {
   "en": "**Deaf, Talks in Light.** Can't hear; communicates with colors.",
   "t": "**耳が聞こえず、光で話す。** 音が聞こえない。色で意思を伝える。"
@@ -215,6 +211,10 @@
   "en": "AC 14 · HP 55 · fly 40 ft",
   "t": "AC 14 · HP 55 · 飛行40フィート"
  },
+ "811c0662fc82": {
+  "en": "**Bounties.** Hash creatures damage the ecology, so every Forway embassy posts Hash bounties every day, paid on proof, to keep the land and sea safe for hunters and fishers. Pay it like a Beast Hunt of the creature's rank ([Quest Board](../06%20-%20Quest%20Board.md)).",
+  "t": "**賞金。** ハッシュの生き物は生態系を傷つけるので、フォーウェイのどの大使館も毎日ハッシュの賞金首を出し、証拠と引き換えに支払って、狩人や漁師のために陸と海を安全に保っている。その生き物のランクの魔獣狩りと同じ額を払う([依頼掲示板](../06%20-%20Quest%20Board.md))。"
+ },
  "837377295439": {
   "en": "**Unstable Form.** When hit by a critical hit, splits into two smaller Muckmen (15 HP each).",
   "t": "**不安定な形。** クリティカル・ヒットを受けると、小さなマックマン2体（各HP 15）に分裂する。"
@@ -222,10 +222,6 @@
  "8f3ed2abadb4": {
   "en": "**Slow Regeneration.** Regains 5 HP per round unless it took fire or radiant damage.",
   "t": "**緩やかな再生。** 火か光輝のダメージを受けていなければ、毎ラウンドHPを5回復する。"
- },
- "8ff1df9b6292": {
-  "en": "Hash (template) — any CR, Hifuna",
-  "t": "ハッシュ（テンプレート） — CR不問、ヒフナ"
  },
  "91b6185202f3": {
   "en": "**Decompose Strike.** +5 to hit, 1d8+3 necrotic.",
@@ -311,6 +307,10 @@
   "en": "**Costume Blind.** Ignores creatures in a convincing Sweet Sting costume.",
   "t": "**着ぐるみが見えない。** 本物そっくりのスイートスティングの着ぐるみを着たクリーチャーを無視する。"
  },
+ "b93cb83653b3": {
+  "en": "**Hash fish.** About twice the size of the plain fish; they bite only at night, the same all year. Nobody buys them as food, but some markets buy one as a trophy, and a Cruro will barter for one at about half the plain fish's worth. Adventurers fish for the big ones.",
+  "t": "**ハッシュの魚。** 普通の魚の約2倍の大きさで、夜にしか食いつかず、一年中同じ。食用に買う者はいないが、戦利品として1匹買う市場もあり、クルロは普通の魚の約半値で物々交換する。冒険者は大物を狙って釣る。"
+ },
  "c00d5d4d7675": {
   "en": "Crazed Muckman (CR 3) — Blood, Freeish",
   "t": "クレイズド・マックマン（CR 3） — ブラッド、フリーイッシュ"
@@ -395,6 +395,10 @@
   "en": "**Dive Bomb.** If it flies 20 ft straight toward the target, +2d6 damage.",
   "t": "**急降下爆撃。** 目標に向かってまっすぐ20フィート飛んだら、ダメージ+2d6。"
  },
+ "e1b14e7bc583": {
+  "en": "Hash (template) — any CR, anywhere (most near Hifuna)",
+  "t": "ハッシュ(テンプレート)— 任意の CR、どこでも(ヒフナの近くに多い)"
+ },
  "e29aa7a5bd89": {
   "en": "**Soul Drain (Recharge 6).** One creature within 5 ft: DC 14 Con save or lose 1d4 SP.",
   "t": "**魂吸い（再チャージ6）。** 5フィート以内のクリーチャー1体：DC 14の【耐久力】セーヴに失敗するとSPを1d4失う。"
@@ -439,9 +443,17 @@
   "en": "*Loot:* jelly blob in a jar (1 aquamarine to scientists).",
   "t": "*戦利品：* 瓶詰めのゼリー状の塊（科学者にはアクアマリン1個）。"
  },
+ "f3d74ca3e5d0": {
+  "en": "Apply to any fauna or beast mutated by Hifuna's radiation: **+2 CR-ish**. Most live in Hifuna, but the radiation has spread through the ecosystem, so a Hash variant can turn up anywhere, more rarely the farther from Hifuna (the Hash roll in [Events & Encounters](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
+  "t": "ヒフナの放射能で変異したあらゆる動物や魔獣に適用する:**CR +2 程度**。大半はヒフナに住むが、放射能は生態系に広がっているので、ハッシュの変種はどこにでも現れうる。ヒフナから遠いほどまれになる([イベントと遭遇](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)のハッシュのロール)。HP 2倍、攻撃ロールとダメージ・ロールに +2、【知力】半分、常に敵対的、たいてい繁殖できない。特殊能力は強化される(ダメージ +1d6、セーヴの DC +2)。肉は放射能を帯びている(食べると曝露1)。討伐の証:頭。"
+ },
  "f3f4304cba13": {
   "en": "AC 14 · HP 110 · burrow 30 ft",
   "t": "AC 14 · HP 110 · 穴掘り30フィート"
+ },
+ "f86f49cbc4a2": {
+  "en": "**Legends.** A handful of Hash creatures become legends, 150% to 200% the size of an adult: see the Hash roll for how to run one.",
+  "t": "**伝説。** わずかなハッシュの生き物が伝説になり、大人の150%〜200%の大きさになる:扱い方はハッシュのロールを参照。"
  },
  "fc948a18033d": {
   "en": "Flinga (CR 6) — the skies",

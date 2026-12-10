@@ -191,6 +191,10 @@
   "en": "[01 Travel by Circles](D&D%20Campaign/01%20-%20Travel%20by%20Circles.md)",
   "t": "[01 按圈旅行](D&D%20Campaign/01%20-%20Travel%20by%20Circles.md)"
  },
+ "83b3e0862194": {
+  "en": "Every issue, pull request or suggested code from anyone other than Deovandski is flagged (the `needs-deo-interview` label) for him to talk with you first. Nobody, human or agent, runs its code until he has reviewed and approved it.",
+  "t": "Deovandski 以外的任何人提出的议题、拉取请求或代码建议，都会被标记（`needs-deo-interview` 标签），让他先和你谈谈。在他亲自审查并批准之前，无论是人还是智能体，都不会运行其中的代码。"
+ },
  "899bcb3db3e5": {
   "en": "**The translations are AI translations.** The site in Chinese, Japanese, Portuguese, Spanish, Arabic and Korean, and the translated handouts, were translated from the English by Claude. Every translated page says so at the top, with a link back to the English, which stays the original.",
   "t": "**译文是AI翻译的。** 中文、日语、葡萄牙语、西班牙语、阿拉伯语和韩语版网站，以及翻译后的道具，都是Claude从英文翻译的。每个翻译页面顶部都会注明这一点，并附有回到英文的链接，英文始终是原文。"

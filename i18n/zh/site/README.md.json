@@ -3,10 +3,6 @@
   "en": "**`llms.txt`** ([format](https://llmstxt.org/)): a short summary of the campaign, then every page grouped as in the side menu (Start here, Player rules, Adventurers, World lore, Maps & handouts), each linked to its raw `.md` file with a one-line description. The DM pages come last, in their own **DM only (spoilers)** sections.",
   "t": "**`llms.txt`**（[格式](https://llmstxt.org/)）：先是战役的简短概述，然后是按侧边菜单分组的所有页面（Start here、Player rules、Adventurers、World lore、Maps & handouts），每个页面都链接到原始的`.md`文件并附一行说明。DM页面放在最后，在单独的**DM only (spoilers)** 部分里。"
  },
- "01babe2dbeea": {
-  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page and route lengths), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
-  "t": "`site/js/`——`parse.js`（把Markdown读成数据）、`core.js`（骰子和保存）、`content.js`（页面列表和加载）、`app.js`（菜单、页面、搜索、骰盘）、`tools.js`（计算器、冒险者卡片、道具）、`travel.js`（旅行计划）、`dm.js`（队伍、战役、怪物图鉴、随机表）、`start.js`（玩家入门和DM入门）、`map.js`（旅行地图页面和路线长度）、`map-viewer.js`（可缩放平移的地图查看器，一个可复用组件，有自己的`site/css/map-viewer.css`）"
- },
  "038933819340": {
   "en": "Publishing",
   "t": "发布"
@@ -35,6 +31,10 @@
   "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
   "t": "`tools/fonts.py` — 用 TeX Gyre 原版生成 `site/fonts/` 里的小号 WOFF2 字体"
  },
+ "1b09ad8d1b54": {
+  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. The Pages workflow's first step fetches that file and the lore site's world map (`world-map.html`, `layer-map.js`, `layer-map.css`) into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
+  "t": "`tools/world-map.js` —— `sync` 把世界观网站 `world-map.json`（道路圈的权威来源）里的圈数复制到 `Maps/README.md` 的路线表；`check` 只指出哪里不一致。Pages 工作流的第一步把那个文件和世界观网站的世界地图（`world-map.html`、`layer-map.js`、`layer-map.css`）取到 `data/`，然后运行 `sync`，所以整个网站都用世界观文件的圈数构建。它只警告，从不让构建失败。`data/` 不提交。本地网站："
+ },
  "1c08d79c7d17": {
   "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
   "t": "**Google Search Console：** 仓库顶层的`google0c08003a2b869d98.html`向Google证明这个网站属于Deovandski。工作流会按文件名把它复制到网站上。千万不要删除或修改它：Google会不时重新检查，没有它网站就不再处于已验证状态。"
@@ -50,6 +50,10 @@
  "239d23dc7c58": {
   "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (with the daily roll), the Inside Job Heat, faction reputation and a session log.",
   "t": "**战役。** 游戏内日期、巴休姆的城堡心情（含每日掷骰）、内应计划的热度、派系声望和跑团日志。"
+ },
+ "240c0ac4564f": {
+  "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
+  "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
  },
  "2bb1456e6486": {
   "en": "The publishing workflow does this on every push. To refresh the copy in the repo too, run `node site/build-snapshot.js`.",
@@ -130,6 +134,10 @@
  "5e3b5e9dc9fa": {
   "en": "Running it on your computer",
   "t": "在你的电脑上运行"
+ },
+ "5e4d232c5f80": {
+  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
+  "t": "`site/js/` —— `parse.js`（把 Markdown 读成数据）、`core.js`（骰子和保存）、`content.js`（页面列表和加载）、`app.js`（菜单、页面、搜索、骰子盘）、`tools.js`（计算器、冒险者卡片、道具）、`travel.js`（旅行计划）、`dm.js`（队伍、战役、魔兽图鉴、随机表）、`start.js`（玩家入门和 DM 入门）、`map.js`（旅行地图页：来自 `data/` 的世界观网站世界地图、路线长度和道路圈面板）、`map-viewer.js`（缩放平移地图查看器，一个可复用组件，有自己的 `site/css/map-viewer.css`）"
  },
  "5f7b617d599b": {
   "en": "`index.html` — the page itself",

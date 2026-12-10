@@ -59,6 +59,10 @@
   "en": "On the map",
   "t": "地图上的样子"
  },
+ "3366ec4bda5c": {
+  "en": "These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map *is* that map, copied from the lore site on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages, landmarks, water and economic regions too.",
+  "t": "这些道路圈是 #HusbandOutWorld 官方的道路记录工具，它们的**权威来源是世界观网站的**[互动世界地图](https://www.husbandoutworld.com/lore/map/)：每个圈的编号（从左到右、从上到下）、位置和颜色，以及每条道路的圈，都在它的 [world-map.json](https://www.husbandoutworld.com/data/world-map.json) 里。网站的旅行地图*就是*那张地图，每次部署时从世界观网站复制过来，你选的路线会被圈出，你走过的圈会被标记。上面也有地点、村庄、地标、水域和经济区。"
+ },
  "3c5bbe37d12c": {
   "en": "Endlessboil",
   "t": "恩德莱斯博伊尔"
@@ -66,6 +70,10 @@
  "3eef871173ce": {
   "en": "green",
   "t": "绿色"
+ },
+ "47dc4925f40f": {
+  "en": "**Keep a shared copy** and mark the circles your parties have traveled or explored. DMs can draw new circles as parties push into unknown land. On the website's travel map, the DM can mark a route's circles as traveled, and the marks stay in that browser.",
+  "t": "**保留一份共享副本**，标记你们队伍走过或探索过的圈。队伍进入未知之地时，DM 可以画上新的圈。在网站的旅行地图上，DM 可以把一条路线的圈标记为已走过，标记会留在那个浏览器里。"
  },
  "4aa393c4643f": {
   "en": "**Full size, for printing:** [Vraki World Map - West March.png](Vraki%20World%20Map%20-%20West%20March.png) (8000 × 4000, 34 MB). It's a 2:1 map: print it 24 × 12 in, 36 × 18 in or bigger.",
@@ -219,10 +227,6 @@
   "en": "**Count the circles** between where the party is and where it's going. Count every circle on the way. A circle next to a town counts for every road that leaves from it, and where two roads share circles (like the two green circles just north of Sanbi), count them on both.",
   "t": "**数一数**队伍所在地和目的地之间的圈。路上的每个圈都要数。城镇旁边的圈对从那里出发的每条路都算数；两条路共用圈的地方（比如桑比正北的那两个绿圈），两条路都要算上。"
  },
- "a35ba9a0312e": {
-  "en": "**Keep a shared copy** and mark the circles your parties have traveled or explored. DMs can draw new circles as parties push into unknown land.",
-  "t": "**保留一份共享的副本**，在上面标出你们的队伍走过或探索过的圈。当队伍深入未知之地时，DM可以画上新的圈。"
- },
  "a522d847927c": {
   "en": "Hifuna",
   "t": "希富纳"
@@ -275,6 +279,10 @@
   "en": "yellow, then orange",
   "t": "黄色，然后橙色"
  },
+ "c54f62514da3": {
+  "en": "Circle numbers: the road tracking tool",
+  "t": "圈的编号：道路记录工具"
+ },
  "c6154c9d7a78": {
   "en": "From",
   "t": "出发地"
@@ -314,6 +322,10 @@
  "f669e2224c59": {
   "en": "west",
   "t": "西"
+ },
+ "fb05e9ec9959": {
+  "en": "**The circle counts below come from that file; don't change them by hand.** A road changes in the HusbandOutWorld repo (`content/world-map.json`, where road counts are Deovandski's to rule). Every deploy copies the new counts into this table before it builds the site, and `node tools/world-map.js sync` does the same here, to commit.",
+  "t": "**下面的圈数来自那个文件；不要手动修改。** 道路在 HusbandOutWorld 仓库里修改（`content/world-map.json`，道路的圈数由 Deovandski 裁定）。每次部署都会在构建网站之前把新的圈数复制进这张表，`node tools/world-map.js sync` 也会在这里做同样的事，方便提交。"
  },
  "fcd11baaa769": {
   "en": "Bahyum",

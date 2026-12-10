@@ -3,10 +3,6 @@
   "en": "Getting lost",
   "t": "الضياع"
  },
- "195e8301ca04": {
-  "en": "**Food:** 1 ration per person per day (~2–5 pearls in town). Hunting/foraging for a shift: DC 12 Wisdom (Survival) feeds 1d4 people for a day (DC 15 in Slow-pace country).",
-  "t": "**الطعام:** حصة واحدة لكل شخص في اليوم (~2–5 بيرل في البلدة). الصيد/الجمع لنوبة: اختبار حكمة (النجاة) DC 12 يُطعم 1d4 أشخاص ليوم (DC 15 في أرض ذات إيقاع بطيء)."
- },
  "25066a3e5d92": {
   "en": "Good roads, riding Eguas, traveling light, boats on open sea, or the DM wants to get to the action",
   "t": "طرق جيدة، أو ركوب الإيغوا، أو السفر بحمل خفيف، أو قوارب في البحر المفتوح، أو يريد مدير اللعبة الوصول إلى الحدث"
@@ -30,6 +26,10 @@
  "35fc7a0d2c1c": {
   "en": "What happens",
   "t": "ماذا يحدث"
+ },
+ "36f677941c4f": {
+  "en": "**Food:** 1 ration per person per day (~2–5 pearls in town). Hunting/foraging for a shift: DC 12 Wisdom (Survival) feeds 1d4 people for a day (DC 15 in Slow-pace country). Some of it may be Hash and unfit to eat: see [Hash plants](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna).",
+  "t": "**الطعام:** حصة واحدة لكل شخص في اليوم (~2–5 بيرل في البلدة). الصيد/الجمع لنوبة: اختبار حكمة (النجاة) DC 12 يُطعم 1d4 أشخاص ليوم (DC 15 في أرض ذات إيقاع بطيء). قد يكون بعضه هاش وغير صالح للأكل: انظر [نباتات الهاش](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)."
  },
  "430fead4b0dc": {
   "en": "Decide who keeps watch (if anyone). The DM rolls for events.",

@@ -3,10 +3,6 @@
   "en": "Getting lost",
   "t": "迷路"
  },
- "195e8301ca04": {
-  "en": "**Food:** 1 ration per person per day (~2–5 pearls in town). Hunting/foraging for a shift: DC 12 Wisdom (Survival) feeds 1d4 people for a day (DC 15 in Slow-pace country).",
-  "t": "**食物：** 每人每天1份口粮（镇上约2–5珀尔）。用一个时段打猎／采集：一次DC 12的感知（求生）检定能喂饱1d4个人一天（在慢速的地区为DC 15）。"
- },
  "25066a3e5d92": {
   "en": "Good roads, riding Eguas, traveling light, boats on open sea, or the DM wants to get to the action",
   "t": "好路、骑着埃瓜、轻装出行、在开阔海面上乘船，或者DM想尽快进入正题"
@@ -30,6 +26,10 @@
  "35fc7a0d2c1c": {
   "en": "What happens",
   "t": "发生了什么"
+ },
+ "36f677941c4f": {
+  "en": "**Food:** 1 ration per person per day (~2–5 pearls in town). Hunting/foraging for a shift: DC 12 Wisdom (Survival) feeds 1d4 people for a day (DC 15 in Slow-pace country). Some of it may be Hash and unfit to eat: see [Hash plants](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna).",
+  "t": "**食物：** 每人每天1份口粮（在城里约2–5珀尔）。打猎/采集一个时段：DC 12 的感知（生存）检定可以养活1d4人一天（慢速地区为 DC 15）。其中一部分可能是哈什，不能吃：见[哈什植物](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)。"
  },
  "430fead4b0dc": {
   "en": "Decide who keeps watch (if anyone). The DM rolls for events.",

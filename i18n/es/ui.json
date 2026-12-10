@@ -187,6 +187,10 @@
   "en": "Plan a trip",
   "t": "Planificar un viaje"
  },
+ "108e24335e21": {
+  "en": "No circles marked as traveled yet.",
+  "t": "Todavía no hay círculos marcados como recorridos."
+ },
  "10aa16e57686": {
   "en": "Amount",
   "t": "Cantidad"
@@ -251,6 +255,10 @@
   "en": "<b>Loot:</b> {loot}",
   "t": "<b>Botín:</b> {loot}"
  },
+ "1773f1e723bc": {
+  "en": "Every circle on the map has a number, from the series’ road tracking tool on the <a href=\"{url}\">Interactive World Map</a>. The route you pick above is ringed on the map.",
+  "t": "Cada círculo del mapa tiene un número, de la herramienta de registro de caminos de la serie en el <a href=\"{url}\">Mapa interactivo del mundo</a>. La ruta que elijas arriba queda rodeada en el mapa."
+ },
  "179a00363c2c": {
   "en": "Saved {saved} of {total}. Try again online for the rest.",
   "t": "Guardados {saved} de {total}. Vuelve a intentarlo con conexión para el resto."
@@ -274,6 +282,10 @@
  "1b5a8f5e5d65": {
   "en": "Long rest: HP restored, +1 SP, −1 exhaustion.",
   "t": "Descanso largo: HP recuperados, +1 SP, −1 de cansancio."
+ },
+ "1b7393a4e0bd": {
+  "en": "Circles on this route, in order: {list}",
+  "t": "Círculos de esta ruta, en orden: {list}"
  },
  "1c037f803608": {
   "en": "Search rules, lore, creatures",
@@ -358,6 +370,10 @@
  "24c09f825407": {
   "en": "Build, device, network and translation details for this site, typed out like an old computer terminal.",
   "t": "Detalles de la compilación, el dispositivo, la red y las traducciones de esta web, escritos como en un terminal de ordenador antiguo."
+ },
+ "254143d8f752": {
+  "en": "Clear every circle marked as traveled?",
+  "t": "¿Borrar todos los círculos marcados como recorridos?"
  },
  "2568c53f14e4": {
   "en": "Printed {date} from the Vraki West March travel planner.",
@@ -595,6 +611,10 @@
   "en": "Cargo value:",
   "t": "Valor de la carga:"
  },
+ "347a5b34d7d4": {
+  "en": "{n} circle marked as traveled",
+  "t": "{n} círculo marcado como recorrido"
+ },
  "3495614e84af": {
   "en": "A nari stone costs 1 amethyst, so {what} burns about {pearls} of stones.",
   "t": "Una nari stone cuesta 1 amethyst, así que {what} quema unos {pearls} en stones."
@@ -727,6 +747,10 @@
   "en": "Full-size file for printing",
   "t": "Archivo a tamaño completo para imprimir"
  },
+ "40d54bf628ad": {
+  "en": "Overheard in the tavern (d{n})",
+  "t": "Oído en la taberna (d{n})"
+ },
  "41442d770c33": {
   "en": "Any roll in the rules, like {a}, is a button; the dice tray has the rest.",
   "t": "Cualquier tirada de las reglas, como {a}, es un botón; la bandeja de dados tiene el resto."
@@ -770,6 +794,10 @@
  "45694f7c975e": {
   "en": "Maps & handouts",
   "t": "Mapas y material"
+ },
+ "45f17a133098": {
+  "en": "They look wrong: bigger, patchy, lopsided. Hash. One of them is huge, a legend.",
+  "t": "Tienen algo raro: más grandes, con el pelo a calvas, deformes. Hash. Uno de ellos es enorme, una leyenda."
  },
  "45f61418b146": {
   "en": "Disadvantage",
@@ -890,10 +918,6 @@
  "4f4baef682e3": {
   "en": "Departure roll: d6 {n}, {what}",
   "t": "Tirada al partir: d6 {n}, {what}"
- },
- "4f5df4895274": {
-  "en": "Overheard in the tavern (d10)",
-  "t": "Oído en la taberna (d10)"
  },
  "4f78c6689c73": {
   "en": "How many",
@@ -1187,6 +1211,10 @@
   "en": "Revival debt",
   "t": "Deuda de reanimación"
  },
+ "62a18fa04152": {
+  "en": "Marks are saved in this browser, with your trips (and in the save file).",
+  "t": "Las marcas se guardan en este navegador, con tus viajes (y en el archivo de guardado)."
+ },
  "6415212afd5e": {
   "en": "Add to the fight",
   "t": "Añadir al combate"
@@ -1338,6 +1366,10 @@
  "6f7d178c16be": {
   "en": "Factions & reputation",
   "t": "Facciones y reputación"
+ },
+ "6fcd489da8df": {
+  "en": "Hash legend",
+  "t": "Leyenda Hash"
  },
  "6feb36f59063": {
   "en": "Every shift that needs a roll already has one.",
@@ -1494,6 +1526,10 @@
  "7ce66824a857": {
   "en": "Hash",
   "t": "Hash"
+ },
+ "7d420386e7da": {
+  "en": "They look wrong: bigger, patchy, lopsided. Hash.",
+  "t": "Tienen algo raro: más grandes, con el pelo a calvas, deformes. Hash."
  },
  "7da8b2bfe6b1": {
   "en": "The Inside Job: on cargo escorts, bandits may offer the party a cut.",
@@ -1659,6 +1695,10 @@
   "en": "Distances",
   "t": "Distancias"
  },
+ "88c191439420": {
+  "en": "{done} of {all} on this route",
+  "t": "{done} de {all} en esta ruta"
+ },
  "890f19ee4f2b": {
   "en": "The Vraki West March travel map: the world map with coloured circles along the roads and sea lanes between places",
   "t": "El mapa de viaje de la Vraki West March: el mapa del mundo con círculos de colores a lo largo de los caminos y rutas marítimas entre lugares"
@@ -1722,6 +1762,10 @@
  "8d8164e16035": {
   "en": "Replace the creatures here with the ones from this entry?",
   "t": "¿Sustituir las criaturas de aquí por las de esta entrada?"
+ },
+ "8db9e96a339b": {
+  "en": "The map is the <a href=\"{url}\">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, water and economic regions (in English for now). Press a place for its notes.",
+  "t": "El mapa es el <a href=\"{url}\">Mapa interactivo del mundo</a> de la web de #HusbandOutWorld, con sus lugares, aldeas, puntos de referencia, regiones de agua y regiones económicas (de momento en inglés). Pulsa un lugar para ver sus notas."
  },
  "8dd63043aa5a": {
   "en": "Cargo value",
@@ -2111,6 +2155,10 @@
   "en": "Calculators",
   "t": "Calculadoras"
  },
+ "ab9b6b4e1c00": {
+  "en": "Mark this route as traveled",
+  "t": "Marcar esta ruta como recorrida"
+ },
  "ac408669bedc": {
   "en": "How to use them",
   "t": "Cómo usarlos"
@@ -2167,6 +2215,10 @@
   "en": "Start over",
   "t": "Empezar de cero"
  },
+ "b04450736194": {
+  "en": "Road circles",
+  "t": "Círculos de los caminos"
+ },
  "b04aca8b8ade": {
   "en": "{rank} quest",
   "t": "Misión {rank}"
@@ -2186,6 +2238,10 @@
  "b3c061949396": {
   "en": "Count the circles on the travel map: Forway to Sanbi is 6, Gandew to Sundeath is 19.",
   "t": "Cuenta los círculos del mapa de viaje: de Forway a Sanbi son 6, de Gandew a Sundeath son 19."
+ },
+ "b3f02e926b7f": {
+  "en": "Mark or unmark a circle by pressing it on the map",
+  "t": "Marcar o desmarcar un círculo pulsándolo en el mapa"
  },
  "b4c85155890f": {
   "en": "Save the sharp map for offline zooming (2 MB)",
@@ -2258,6 +2314,14 @@
  "b9afcd4eac9c": {
   "en": "{pearls} left over: buy a round",
   "t": "Sobran {pearls}: paga una ronda"
+ },
+ "ba10577c1bf0": {
+  "en": "Clear every mark",
+  "t": "Borrar todas las marcas"
+ },
+ "ba3bdab3eabe": {
+  "en": "Show every circle’s number",
+  "t": "Mostrar el número de cada círculo"
  },
  "ba4a343923db": {
   "en": "Inside Job",
@@ -2350,6 +2414,10 @@
  "c198d1306fd8": {
   "en": "Faction reputation",
   "t": "Reputación con las facciones"
+ },
+ "c1d15e93e4e9": {
+  "en": "Unmark this route",
+  "t": "Desmarcar esta ruta"
  },
  "c21d0058bbf9": {
   "en": "Label for this circle",
@@ -2798,6 +2866,10 @@
  "e5d3567a4cb3": {
   "en": "Quiet. Doors open; a new room appears 1 in 6.",
   "t": "Tranquilo. Las puertas se abren; aparece una sala nueva con 1 en 6."
+ },
+ "e5d5ea0476fc": {
+  "en": "{n} circles marked as traveled",
+  "t": "{n} círculos marcados como recorridos"
  },
  "e5e4b9515f93": {
   "en": "Mind the deadline: the round trip in days, plus 50%.",

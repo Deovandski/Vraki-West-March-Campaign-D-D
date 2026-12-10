@@ -3,6 +3,10 @@
   "en": "**Flinga** — huge pteranodon-like birds that fly high and never land, with unpredictable paths. Stunning screams and air gusts; untamable, unhatchable. Campfire tales tell of a child-sized wooden rider on one. Seeing them in **winter** is an omen.",
   "t": "**Flinga** — enormes aves parecidas a pteranodontes que vuelan alto y nunca se posan, con rutas impredecibles. Gritos aturdidores y ráfagas de aire; imposibles de domar o de incubar. Las historias de hoguera hablan de un jinete de madera del tamaño de un niño montado en una. Verlas en **invierno** es un presagio."
  },
+ "1260023a1186": {
+  "en": "**Hifuna People** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — Wood People mutated by Hifuna; scientists mostly agree they became a species of their own once the Hash variant started to reproduce. They pulp everything nearby (each other included) and squat on it to absorb it. Sonic booms, razor vines, launched spikes, and branches they rip off and throw to explode. Sapphire-level danger. Their fruit sells on the black market.",
+  "t": "**Hifuna People** ([arte](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — Wood People mutados por Hifuna; los científicos coinciden en general en que se volvieron una especie propia cuando la variante Hash empezó a reproducirse. Machacan todo lo que tienen cerca (también a los suyos) y se agachan encima para absorberlo. Estampidos sónicos, lianas como cuchillas, púas lanzadas y ramas que arrancan y lanzan para que exploten. Peligro de nivel Sapphire. Su fruto se vende en el mercado negro."
+ },
  "17390f9a49f9": {
   "en": "**Bruntos** — chimp-like creatures on Endlessfog, protected there. Tool users, no fire, great porters over rough ground. Humans are \"Naked Bruntos\".",
   "t": "**Bruntos** — criaturas parecidas a chimpancés de Endlessfog, protegidas allí. Usan herramientas, no fuego, y son grandes porteadores por terreno abrupto. Los humanos son «Bruntos desnudos»."
@@ -10,10 +14,6 @@
  "1a7b95d34fd6": {
   "en": "Adventurers butcher kills in the field to save on hauling. Bring back a head (or the Walking Heart stone and skull) to prove an extermination.",
   "t": "Los aventureros despiezan las presas sobre el terreno para ahorrarse el transporte. Trae una cabeza (o la piedra Walking Heart y el cráneo) para demostrar un exterminio."
- },
- "22fabbdd57cb": {
-  "en": "**Hash {creature}** — any fauna, beast or person that lived too long in **Hifuna**: bigger, patchy hair, lopsided body parts, half as smart, far more aggressive, usually sterile, stronger versions of its old abilities. Its meat is irradiated — it smells rotten and metallic, tastes like sulfur and singed hair, and turns odd colors. *Use it as a template on any creature.*",
-  "t": "**Hash {creature}** — cualquier fauna, bestia o persona que haya vivido demasiado tiempo en **Hifuna**: más grande, pelo a calvas, partes del cuerpo desiguales, la mitad de lista, mucho más agresiva, normalmente estéril, con versiones más fuertes de sus antiguas habilidades. Su carne está irradiada — huele a podrido y a metal, sabe a azufre y a pelo chamuscado, y adquiere colores raros. *Úsalo como plantilla sobre cualquier criatura.*"
  },
  "239c7830c1b2": {
   "en": "**White Roundies** — intelligent seal-like mammals from Whiteland that visit northern shores every winter. Play fetch, rub their bellies (they purr through neck tentacles), and trade them good food for what they find on the sea floor — gold or a half-eaten fish.",
@@ -55,9 +55,9 @@
   "en": "Defensive",
   "t": "Defensivas"
  },
- "8bc7ec1dea56": {
-  "en": "**Hifuna People** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — Wood People mutated by Hifuna. They pulp everything nearby (each other included) and squat on it to absorb it. Sonic booms, razor vines, launched spikes, and branches they rip off and throw to explode. Sapphire-level danger. Their fruit sells on the black market.",
-  "t": "**Hifuna People** ([arte](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — Wood People mutados por Hifuna. Hacen papilla todo lo que tienen cerca (incluso a los suyos) y se sientan encima para absorberlo. Estampidos sónicos, lianas cortantes, púas lanzadas y ramas que se arrancan y arrojan para que exploten. Peligro de nivel Sapphire. Sus frutos se venden en el mercado negro."
+ "6c2e96bb7ad1": {
+  "en": "**Hash {creature}** — any fauna, beast or person mutated by **Hifuna**'s radiation: bigger, patchy hair, lopsided body parts, half as smart, far more aggressive, usually sterile, stronger versions of its old abilities. Its meat is irradiated — it smells rotten and metallic, tastes like sulfur and singed hair, and turns odd colors. The radiation leeched into the ocean, mostly east of Hifuna, and spread through the ecosystem, and nothing controls who goes in or out of Hifuna, so any fauna (fish included) or plant can turn Hash anywhere, more rarely the farther from Hifuna. Hash plants are unfit to eat, like Hash meat. Hash fish are about twice the plain size, bite only at night, and sell only as trophies (Cruros barter for them at half price). Forway embassies post Hash bounties every day to protect the ecology for hunters and fishers, and a handful of Hash creatures have become legends. *Use it as a template on any creature.*",
+  "t": "**Hash {creature}** — cualquier fauna, bestia o persona mutada por la radiación de **Hifuna**: más grande, pelo a calvas, partes del cuerpo desiguales, la mitad de lista, mucho más agresiva, normalmente estéril, con versiones más fuertes de sus antiguas habilidades. Su carne está irradiada — huele a podrido y a metal, sabe a azufre y a pelo chamuscado, y se vuelve de colores raros. La radiación se filtró al océano, sobre todo al este de Hifuna, y se extendió por el ecosistema, y nadie controla quién entra o sale de Hifuna, así que cualquier fauna (peces incluidos) o planta puede volverse Hash en cualquier sitio, más raramente cuanto más lejos de Hifuna. Las plantas Hash no son aptas para comer, igual que la carne Hash. Los peces Hash miden cerca del doble de lo normal, solo pican de noche y solo se venden como trofeo (los Cruros los truecan a mitad de precio). Las embajadas de Forway publican recompensas por Hash cada día para proteger el ecosistema para cazadores y pescadores, y un puñado de criaturas Hash se ha vuelto leyenda. *Úsalo como plantilla en cualquier criatura.*"
  },
  "8c4d38b077d8": {
   "en": "Beasts",

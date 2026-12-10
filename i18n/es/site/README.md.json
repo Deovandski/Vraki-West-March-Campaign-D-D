@@ -3,10 +3,6 @@
   "en": "**`llms.txt`** ([format](https://llmstxt.org/)): a short summary of the campaign, then every page grouped as in the side menu (Start here, Player rules, Adventurers, World lore, Maps & handouts), each linked to its raw `.md` file with a one-line description. The DM pages come last, in their own **DM only (spoilers)** sections.",
   "t": "**`llms.txt`** ([formato](https://llmstxt.org/)): un breve resumen de la campaña y luego cada página agrupada como en el menú lateral (Start here, Player rules, Adventurers, World lore, Maps & handouts), cada una enlazada a su archivo `.md` en bruto con una descripción de una línea. Las páginas del DM van al final, en sus propias secciones **DM only (spoilers)**."
  },
- "01babe2dbeea": {
-  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page and route lengths), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
-  "t": "`site/js/` — `parse.js` (convierte el Markdown en datos), `core.js` (dados y guardado), `content.js` (lista de páginas y carga), `app.js` (menús, páginas, búsqueda, bandeja de dados), `tools.js` (calculadoras, fichas de aventureros, material), `travel.js` (planificador de viajes), `dm.js` (grupo, campaña, bestiario, tablas aleatorias), `start.js` (Jugador 101 y DM 101), `map.js` (página del mapa de viaje y longitudes de ruta), `map-viewer.js` (el visor del mapa con zoom y desplazamiento, un componente reutilizable con su propio `site/css/map-viewer.css`)"
- },
  "038933819340": {
   "en": "Publishing",
   "t": "Publicación"
@@ -35,6 +31,10 @@
   "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
   "t": "`tools/fonts.py` — crea las fuentes WOFF2 pequeñas de `site/fonts/` a partir de los originales de TeX Gyre"
  },
+ "1b09ad8d1b54": {
+  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. The Pages workflow's first step fetches that file and the lore site's world map (`world-map.html`, `layer-map.js`, `layer-map.css`) into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
+  "t": "`tools/world-map.js` — `sync` copia los recuentos de círculos del `world-map.json` de la web de lore (la fuente de verdad de los círculos de los caminos) a la tabla de rutas de `Maps/README.md`; `check` solo dice dónde no coinciden. El primer paso del workflow de Pages trae ese archivo y el mapa del mundo de la web de lore (`world-map.html`, `layer-map.js`, `layer-map.css`) a `data/` y luego ejecuta `sync`, así que toda la web se construye con los recuentos del archivo de lore. Avisa y nunca falla. `data/` no se sube al repositorio. Para la web local:"
+ },
  "1c08d79c7d17": {
   "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
   "t": "**Google Search Console:** `google0c08003a2b869d98.html`, en la raíz del repositorio, demuestra a Google que la web es de Deovandski. El flujo de trabajo lo copia a la web por su nombre. No lo borres ni lo cambies nunca: Google lo vuelve a comprobar de vez en cuando, y sin él la web deja de estar verificada."
@@ -50,6 +50,10 @@
  "239d23dc7c58": {
   "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (with the daily roll), the Inside Job Heat, faction reputation and a session log.",
   "t": "**Campaña.** La fecha del mundo, el humor del castillo de Bahyum (con la tirada diaria), la Sospecha del Trabajo Interno, la reputación con las facciones y un diario de sesiones."
+ },
+ "240c0ac4564f": {
+  "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
+  "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
  },
  "2bb1456e6486": {
   "en": "The publishing workflow does this on every push. To refresh the copy in the repo too, run `node site/build-snapshot.js`.",
@@ -130,6 +134,10 @@
  "5e3b5e9dc9fa": {
   "en": "Running it on your computer",
   "t": "Ejecutarla en tu ordenador"
+ },
+ "5e4d232c5f80": {
+  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
+  "t": "`site/js/` — `parse.js` (lee el Markdown como datos), `core.js` (dados y guardado), `content.js` (lista de páginas y carga), `app.js` (menús, páginas, búsqueda, bandeja de dados), `tools.js` (calculadoras, fichas de aventurero, handouts), `travel.js` (planificador de viajes), `dm.js` (grupo, campaña, bestiario, tablas aleatorias), `start.js` (Jugador 101 y DM 101), `map.js` (página del mapa de viaje: el mapa del mundo de la web de lore en `data/`, las longitudes de las rutas y el panel de los círculos de los caminos), `map-viewer.js` (el visor de mapa con zoom y desplazamiento, un componente reutilizable con su propio `site/css/map-viewer.css`)"
  },
  "5f7b617d599b": {
   "en": "`index.html` — the page itself",

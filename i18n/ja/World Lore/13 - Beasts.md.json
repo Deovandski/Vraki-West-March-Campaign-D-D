@@ -3,6 +3,10 @@
   "en": "**Flinga** — huge pteranodon-like birds that fly high and never land, with unpredictable paths. Stunning screams and air gusts; untamable, unhatchable. Campfire tales tell of a child-sized wooden rider on one. Seeing them in **winter** is an omen.",
   "t": "**フリンガ** — 高く飛んで決して地上に降りない、プテラノドンのような巨大な鳥で、飛ぶ道筋は予測できない。気絶させる叫び声と突風。手なずけることも卵をかえすこともできない。焚き火の怪談では、子どもくらいの大きさの木の乗り手がまたがっているという。**冬**に見かけるのは凶兆だ。"
  },
+ "1260023a1186": {
+  "en": "**Hifuna People** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — Wood People mutated by Hifuna; scientists mostly agree they became a species of their own once the Hash variant started to reproduce. They pulp everything nearby (each other included) and squat on it to absorb it. Sonic booms, razor vines, launched spikes, and branches they rip off and throw to explode. Sapphire-level danger. Their fruit sells on the black market.",
+  "t": "**ヒフナピープル**([画像](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png))— ヒフナで変異したウッドピープル。ハッシュの変種が繁殖を始めてから独自の種になった、というのが学者たちのおおむね一致した見方だ。近くのものを何でも(仲間同士でも)すり潰し、その上にしゃがんで吸収する。ソニックブーム、刃のようなつる、撃ち出すとげ、引きちぎって投げると爆発する枝。サファイア級の危険。その果実は闇市場で売れる。"
+ },
  "17390f9a49f9": {
   "en": "**Bruntos** — chimp-like creatures on Endlessfog, protected there. Tool users, no fire, great porters over rough ground. Humans are \"Naked Bruntos\".",
   "t": "**ブルントス** — エンドレスフォグにいるチンパンジーのような生き物で、島で保護されている。道具は使うが火は使わず、険しい地面を行く優れた荷運び役。人間は「ネイキッド・ブルントス」と呼ばれる。"
@@ -10,10 +14,6 @@
  "1a7b95d34fd6": {
   "en": "Adventurers butcher kills in the field to save on hauling. Bring back a head (or the Walking Heart stone and skull) to prove an extermination.",
   "t": "冒険者は運ぶ手間を省くため、仕留めた獲物をその場で解体する。駆除の証明には頭（またはウォーキングハートの石と頭蓋骨）を持ち帰ること。"
- },
- "22fabbdd57cb": {
-  "en": "**Hash {creature}** — any fauna, beast or person that lived too long in **Hifuna**: bigger, patchy hair, lopsided body parts, half as smart, far more aggressive, usually sterile, stronger versions of its old abilities. Its meat is irradiated — it smells rotten and metallic, tastes like sulfur and singed hair, and turns odd colors. *Use it as a template on any creature.*",
-  "t": "**ハッシュ{creature}** — **ヒフナ**に長く住みすぎた動物、魔獣、人。体が大きく、毛はまだらで、体の部位が左右ちぐはぐ。知能は半分、攻撃性ははるかに高く、たいてい繁殖できず、元の能力がより強力になっている。肉は放射能を帯び、腐ったような金属臭がし、硫黄と焦げた髪の味がして、奇妙な色に変わる。*どんな生き物にもテンプレートとして使える。*"
  },
  "239c7830c1b2": {
   "en": "**White Roundies** — intelligent seal-like mammals from Whiteland that visit northern shores every winter. Play fetch, rub their bellies (they purr through neck tentacles), and trade them good food for what they find on the sea floor — gold or a half-eaten fish.",
@@ -55,9 +55,9 @@
   "en": "Defensive",
   "t": "防御的"
  },
- "8bc7ec1dea56": {
-  "en": "**Hifuna People** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — Wood People mutated by Hifuna. They pulp everything nearby (each other included) and squat on it to absorb it. Sonic booms, razor vines, launched spikes, and branches they rip off and throw to explode. Sapphire-level danger. Their fruit sells on the black market.",
-  "t": "**ヒフナピープル**（[絵](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)） — ヒフナで変異したウッドピープル。近くのものを（仲間も含めて）すべてどろどろに潰し、その上に座り込んで吸収する。衝撃波、刃のようなつる、撃ち出すとげ、そして引きちぎって投げると爆発する枝。サファイア級の危険。実は闇市場で売られる。"
+ "6c2e96bb7ad1": {
+  "en": "**Hash {creature}** — any fauna, beast or person mutated by **Hifuna**'s radiation: bigger, patchy hair, lopsided body parts, half as smart, far more aggressive, usually sterile, stronger versions of its old abilities. Its meat is irradiated — it smells rotten and metallic, tastes like sulfur and singed hair, and turns odd colors. The radiation leeched into the ocean, mostly east of Hifuna, and spread through the ecosystem, and nothing controls who goes in or out of Hifuna, so any fauna (fish included) or plant can turn Hash anywhere, more rarely the farther from Hifuna. Hash plants are unfit to eat, like Hash meat. Hash fish are about twice the plain size, bite only at night, and sell only as trophies (Cruros barter for them at half price). Forway embassies post Hash bounties every day to protect the ecology for hunters and fishers, and a handful of Hash creatures have become legends. *Use it as a template on any creature.*",
+  "t": "**ハッシュ{creature}** — **ヒフナ**の放射能で変異したあらゆる動物、魔獣、人:より大きく、毛がまだらで、体の部位がいびつで、知能は半分、はるかに攻撃的で、たいてい繁殖できず、元の能力が強化されている。肉は放射能を帯び、腐った金属のようなにおいがし、硫黄と焦げた毛のような味で、妙な色に変わる。放射能は海にも、主にヒフナの東に染み出して生態系に広がり、ヒフナへの出入りを管理する者もいないため、どんな動物(魚を含む)や植物もどこででもハッシュになりうる。ヒフナから遠いほどまれになる。ハッシュの植物は、ハッシュの肉と同じく食べられない。ハッシュの魚は普通の約2倍の大きさで、夜にしか食いつかず、戦利品としてしか売れない(クルロは半値で物々交換する)。フォーウェイの大使館は、狩人や漁師のために生態系を守ろうと毎日ハッシュの賞金首を出しており、伝説になったハッシュもわずかにいる。*どんな生き物にもテンプレートとして使える。*"
  },
  "8c4d38b077d8": {
   "en": "Beasts",

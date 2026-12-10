@@ -43,6 +43,10 @@
   "en": "What is this?",
   "t": "これは何？"
  },
+ "1cd71ccc7384": {
+  "en": "LayerMap *(from HusbandOutWorld)*",
+  "t": "LayerMap *(HusbandOutWorld から)*"
+ },
  "1edf385a3514": {
   "en": "The campaign takes place **in the world** of the light novels, but it is **not tied to their story**. The famous characters exist and might show up as NPCs or rumors, but the West March has its own adventures, set by default in the 1040s A.G.",
   "t": "キャンペーンはライトノベルの**世界が舞台**だが、**その物語には縛られない**。有名なキャラクターは存在し、NPCや噂として登場するかもしれないが、ウェストマーチには独自の冒険があり、標準では1040年代A.G.が舞台だ。"
@@ -175,6 +179,10 @@
   "en": "The Four Kingdoms were practically built for it: Forway's embassies already run a quest board, a ranking system from Pearl to Sapphire, revival services (for a fee, of course), and a decentralized army of adventurers deep in debt. Pick up a quest, sign the contract in blood, and try not to come back as Walking Flesh.",
   "t": "四王国はほとんどそのためにできているようなものだ：フォーウェイの大使館にはすでに依頼掲示板があり、パールからサファイアまでの階級制度があり、蘇生サービス（もちろん有料）があり、借金まみれの冒険者という分散した軍隊がいる。依頼を取り、血で契約書に署名し、ウォーキング・フレッシュになって帰ってこないようにしよう。"
  },
+ "74298f28aebf": {
+  "en": "Zoom-and-pan viewer for one big picture: drag, pinch, Ctrl + scroll, keyboard, full screen, and a sharper copy loaded when you zoom in. An optional SVG layer (markers, routes) moves and zooms with the picture. Set up from data attributes; no libraries.",
+  "t": "大きな画像1枚のためのズーム&パン表示:ドラッグ、ピンチ、Ctrl + スクロール、キーボード、全画面、ズームするとより鮮明な画像を読み込みます。任意のSVGレイヤー(マーカー、道のり)が画像と一緒に動き、ズームします。データ属性で設定し、ライブラリは不要です。"
+ },
  "763a23d69043": {
   "en": "Units",
   "t": "Units"
@@ -198,6 +206,10 @@
  "80b07d3b198f": {
   "en": "A complete, self-contained campaign: a summary of the world's lore, rules for running an open-table West March, travel maps, quests, encounters, stat blocks and pre-generated adventurers. You don't need anything from the main #HusbandOutWorld repo to play.",
   "t": "完結した、これだけで遊べるキャンペーン：世界設定のまとめ、誰でも参加できる卓でウェストマーチを回すためのルール、旅の地図、依頼、遭遇、データ、作成済みの冒険者。遊ぶのに#HusbandOutWorldの本体リポジトリのものは何もいらない。"
+ },
+ "83d70367628f": {
+  "en": "[layer-map.js](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/js/layer-map.js), [layer-map.css](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/css/layer-map.css) (in HusbandOutWorld)",
+  "t": "[layer-map.js](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/js/layer-map.js)、[layer-map.css](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/css/layer-map.css)(HusbandOutWorld 内)"
  },
  "89f6cc559e3e": {
   "en": "[terminal-screen.js](site/js/terminal-screen.js), [terminal-screen.css](site/css/terminal-screen.css)",
@@ -247,6 +259,10 @@
   "en": "The West March travel map (circles along the roads and sea lanes), how many circles every route takes, and links to the world maps",
   "t": "ウェストマーチの旅の地図（道と航路に沿ったサークル）、各ルートのサークルの数、世界地図へのリンク"
  },
+ "ad8f69d7a2eb": {
+  "en": "The lore site's Interactive World Map: layers to switch on and off, road circles with their numbers, places that open a panel, zoom. **Not kept here:** the Pages workflow copies `layer-map.js`, `layer-map.css` and the finished map (`world-map.html`) from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo, so both sites stay the same. This site drives it through its hooks (`el.layerMap.tag(\"ringed\", …)`, `.tag(\"marked\", …)`, `.option(\"show-numbers\", …)` and the `layer-map:open` event) and themes it with the `--layer-map-…` custom properties.",
+  "t": "世界観サイトのインタラクティブ世界地図:オン・オフできるレイヤー、番号付きの道のサークル、パネルが開く場所、ズーム。**ここでは管理しません:** Pages のワークフローが、デプロイのたびに `layer-map.js`、`layer-map.css` と完成した地図(`world-map.html`)を www.husbandoutworld.com から `data/` にコピーします。ここでは決して編集しないでください。新しく必要なものは HusbandOutWorld リポジトリの新しいオプションにし、両方のサイトを同じに保ちます。このサイトはフック(`el.layerMap.tag(\"ringed\", …)`、`.tag(\"marked\", …)`、`.option(\"show-numbers\", …)` と `layer-map:open` イベント)で操作し、`--layer-map-…` カスタムプロパティでテーマを付けます。"
+ },
  "aff8b55f5ee0": {
   "en": "Folder",
   "t": "フォルダー"
@@ -283,10 +299,6 @@
   "en": "[side-drawer.js](site/js/side-drawer.js), [side-drawer.css](site/css/side-drawer.css)",
   "t": "[side-drawer.js](site/js/side-drawer.js), [side-drawer.css](site/css/side-drawer.css)"
  },
- "bf6840167bfd": {
-  "en": "Travel map page, the Maps page",
-  "t": "旅の地図のページ、地図のページ"
- },
  "c1cde754c253": {
   "en": "Summary of the world: calendar, money, laws, peoples, kingdoms, cities, factions, soul energy, nari gels, beasts, history, famous people, food and festivals",
   "t": "世界のまとめ：暦、お金、法律、種族、王国、都市、派閥、魂のエネルギー、ナリジェル、魔獣、歴史、有名人、食べ物と祭り"
@@ -299,13 +311,13 @@
   "en": "The site menu on phones and small tablets",
   "t": "スマホと小さいタブレットでのサイトのメニュー"
  },
- "cc5640254b75": {
-  "en": "Zoom-and-pan viewer for one big picture: drag, pinch, Ctrl + scroll, keyboard, full screen, and a sharper copy loaded when you zoom in. Set up from data attributes; no libraries.",
-  "t": "一枚の大きな絵のための拡大・移動ビューア：ドラッグ、ピンチ、Ctrl＋スクロール、キーボード、全画面、そして拡大すると読み込まれる鮮明な版。データ属性で設定する。ライブラリ不要。"
- },
  "d181774a8c61": {
   "en": "[photo-viewer.js](site/js/photo-viewer.js), [photo-viewer.css](site/css/photo-viewer.css), the `<dialog id=\"photo-viewer\">` in [index.html](index.html)",
   "t": "[photo-viewer.js](site/js/photo-viewer.js), [photo-viewer.css](site/css/photo-viewer.css), [index.html](index.html) の `<dialog id=\"photo-viewer\">`"
+ },
+ "d1e590800c7c": {
+  "en": "The Maps page; the travel map page when the world map can't load",
+  "t": "マップのページ。世界地図を読み込めないときの旅の地図のページ"
  },
  "d7cd62355106": {
   "en": "The site also comes in 中文, 日本語, Português, Español, العربية and 한국어: pick one under Settings (⚙) in the top bar. These are AI translations of the English, made ahead of time; English stays the original. [How the translations work](i18n/README.md).",
@@ -358,6 +370,10 @@
  "f8b3f111065d": {
   "en": "Want to reach out to the author? We’re open to a copyright/trademark transfer for an Omnibus vol or other publishing ideas, including a new version through a ghostwriter. Reach out on [LinkedIn](https://www.linkedin.com/in/deovandski/) or email [Deovandski@outlook.com](mailto:Deovandski@outlook.com) for more info!",
   "t": "作者に連絡したい？ 合本版などの出版企画、ゴーストライターによる新しい版も含め、著作権・商標の譲渡に前向きだ。詳しくは[LinkedIn](https://www.linkedin.com/in/deovandski/)か、メール[Deovandski@outlook.com](mailto:Deovandski@outlook.com)で連絡してほしい！"
+ },
+ "fca0668bb1ab": {
+  "en": "Travel map page",
+  "t": "旅の地図のページ"
  },
  "fea886aea96d": {
   "en": "The originals (the novels, the full raw World Lore, every illustration, the spreadsheets and fonts) live in the main repo's [Legacy folder](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy).",

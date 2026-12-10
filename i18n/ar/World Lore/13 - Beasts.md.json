@@ -3,6 +3,10 @@
   "en": "**Flinga** — huge pteranodon-like birds that fly high and never land, with unpredictable paths. Stunning screams and air gusts; untamable, unhatchable. Campfire tales tell of a child-sized wooden rider on one. Seeing them in **winter** is an omen.",
   "t": "**فلينغا** — طيور ضخمة تشبه البتيرانودون، تطير عاليًا ولا تهبط أبدًا، بمسارات لا يمكن التنبؤ بها. صرخات تصعق وهبّات هواء؛ لا تُروَّض ولا يفقس بيضها. تحكي قصص السمر عن راكب خشبي بحجم طفل على ظهر أحدها. ورؤيتها في **الشتاء** نذير."
  },
+ "1260023a1186": {
+  "en": "**Hifuna People** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — Wood People mutated by Hifuna; scientists mostly agree they became a species of their own once the Hash variant started to reproduce. They pulp everything nearby (each other included) and squat on it to absorb it. Sonic booms, razor vines, launched spikes, and branches they rip off and throw to explode. Sapphire-level danger. Their fruit sells on the black market.",
+  "t": "**هيفونا بيبول** ([رسم](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — وود بيبول حوّرتهم هيفونا؛ ويتفق العلماء في الغالب على أنهم صاروا نوعًا مستقلًا منذ بدأ نوع الهاش يتكاثر. يهرسون كل ما حولهم (وبعضهم بعضًا) ويجثمون فوقه ليمتصّوه. انفجارات صوتية، وكروم كالشفرات، وأشواك تُقذف، وأغصان يقتلعونها ويرمونها فتنفجر. خطر بمستوى سافاير. وتُباع ثمارهم في السوق السوداء."
+ },
  "17390f9a49f9": {
   "en": "**Bruntos** — chimp-like creatures on Endlessfog, protected there. Tool users, no fire, great porters over rough ground. Humans are \"Naked Bruntos\".",
   "t": "**برونتوس** — مخلوقات تشبه الشمبانزي في إندلس فوغ، محمية هناك. تستخدم الأدوات، ولا تستخدم النار، وحمّالة ممتازة على الأرض الوعرة. والبشر هم «برونتوس العراة»."
@@ -10,10 +14,6 @@
  "1a7b95d34fd6": {
   "en": "Adventurers butcher kills in the field to save on hauling. Bring back a head (or the Walking Heart stone and skull) to prove an extermination.",
   "t": "يقطّع المغامرون صيدهم في الميدان توفيرًا للحمل. أحضِر رأسًا (أو حجر ووكينغ هارت والجمجمة) لتثبت الإبادة."
- },
- "22fabbdd57cb": {
-  "en": "**Hash {creature}** — any fauna, beast or person that lived too long in **Hifuna**: bigger, patchy hair, lopsided body parts, half as smart, far more aggressive, usually sterile, stronger versions of its old abilities. Its meat is irradiated — it smells rotten and metallic, tastes like sulfur and singed hair, and turns odd colors. *Use it as a template on any creature.*",
-  "t": "**هاش {creature}** — أي حيوان أو وحش أو شخص عاش طويلًا في **هيفونا**: أكبر، شعره متقطع، أعضاؤه غير متناظرة، ذكاؤه نصف ما كان، أكثر عدوانية بكثير، عقيم عادةً، وقدراته القديمة أقوى. لحمه مشعّ — رائحته عفنة ومعدنية، وطعمه كالكبريت والشعر المحروق، ويتلوّن بألوان غريبة. *استخدمه قالبًا على أي مخلوق.*"
  },
  "239c7830c1b2": {
   "en": "**White Roundies** — intelligent seal-like mammals from Whiteland that visit northern shores every winter. Play fetch, rub their bellies (they purr through neck tentacles), and trade them good food for what they find on the sea floor — gold or a half-eaten fish.",
@@ -55,9 +55,9 @@
   "en": "Defensive",
   "t": "دفاعية"
  },
- "8bc7ec1dea56": {
-  "en": "**Hifuna People** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — Wood People mutated by Hifuna. They pulp everything nearby (each other included) and squat on it to absorb it. Sonic booms, razor vines, launched spikes, and branches they rip off and throw to explode. Sapphire-level danger. Their fruit sells on the black market.",
-  "t": "**هيفونا بيبول** ([رسم](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Hifuna%20Wood%20People.png)) — وود بيبول حوّرتهم هيفونا. يهرسون كل ما حولهم (بما في ذلك بعضهم بعضًا) ويجثمون عليه ليمتصّوه. انفجارات صوتية، وكروم كالشفرات، وأشواك مقذوفة، وأغصان يقتلعونها ويرمونها فتنفجر. خطر من مستوى السافاير. تُباع ثمارهم في السوق السوداء."
+ "6c2e96bb7ad1": {
+  "en": "**Hash {creature}** — any fauna, beast or person mutated by **Hifuna**'s radiation: bigger, patchy hair, lopsided body parts, half as smart, far more aggressive, usually sterile, stronger versions of its old abilities. Its meat is irradiated — it smells rotten and metallic, tastes like sulfur and singed hair, and turns odd colors. The radiation leeched into the ocean, mostly east of Hifuna, and spread through the ecosystem, and nothing controls who goes in or out of Hifuna, so any fauna (fish included) or plant can turn Hash anywhere, more rarely the farther from Hifuna. Hash plants are unfit to eat, like Hash meat. Hash fish are about twice the plain size, bite only at night, and sell only as trophies (Cruros barter for them at half price). Forway embassies post Hash bounties every day to protect the ecology for hunters and fishers, and a handful of Hash creatures have become legends. *Use it as a template on any creature.*",
+  "t": "**هاش {creature}** — أي حيوان أو وحش أو شخص حوّره إشعاع **هيفونا**: أكبر، شعره متقطع، أعضاؤه غير متناظرة، ذكاؤه نصف ما كان، أكثر عدوانية بكثير، عقيم عادةً، وقدراته القديمة أقوى. لحمه مشعّ — رائحته عفنة ومعدنية، وطعمه كالكبريت والشعر المحروق، ويتلوّن بألوان غريبة. تسرّب الإشعاع إلى المحيط، شرق هيفونا في الغالب، وانتشر في النظام البيئي، ولا أحد يتحكم بمن يدخل هيفونا أو يخرج منها، لذا قد يصير أي حيوان (والأسماك منها) أو نبات هاش في أي مكان، ويندر ذلك كلما ابتعدنا عن هيفونا. نباتات الهاش غير صالحة للأكل، مثل لحم الهاش. أسماك الهاش نحو ضعف الحجم العادي، ولا تعضّ الطُّعم إلا ليلًا، ولا تُباع إلا غنائم (الكرورو يقايضون بها بنصف الثمن). تنشر سفارات فورواي مكافآت على الهاش كل يوم لحماية البيئة من أجل الصيادين، وقلة من مخلوقات الهاش صارت أساطير. *استخدمه قالبًا على أي مخلوق.*"
  },
  "8c4d38b077d8": {
   "en": "Beasts",

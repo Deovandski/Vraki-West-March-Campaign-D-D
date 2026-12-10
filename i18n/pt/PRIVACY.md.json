@@ -11,6 +11,10 @@
   "en": "Privacy",
   "t": "Privacidade"
  },
+ "38e2f7a94c94": {
+  "en": "The website at https://deovandski.github.io/Vraki-West-March-Campaign-D-D/ has no cookies, no analytics, no ads and no accounts. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) sees your IP address when it sends you a page. One picture on the Maps page comes straight from GitHub too (the original world map in the HusbandOutWorld repository). The travel map page shows the Interactive World Map from the #HusbandOutWorld website: the map itself is copied onto this site, but its pictures load from www.husbandoutworld.com, so that site (also on GitHub Pages) sees your IP address when you open the travel map; its links to the World Lore go there too. Only its pictures load from there: no script or cookie from that site runs on this one.",
+  "t": "O site em https://deovandski.github.io/Vraki-West-March-Campaign-D-D/ não tem cookies, nem análises, nem anúncios, nem contas. Tudo nele roda no seu navegador; nada do que você digita é enviado a lugar nenhum. O site é hospedado no GitHub Pages, então o [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) vê o seu endereço IP quando te envia uma página. Uma imagem da página Maps também vem direto do GitHub (o mapa-múndi original no repositório HusbandOutWorld). A página do mapa de viagem mostra o Mapa-múndi interativo do site #HusbandOutWorld: o mapa em si é copiado para este site, mas as imagens dele carregam de www.husbandoutworld.com, então aquele site (também no GitHub Pages) vê o seu endereço IP quando você abre o mapa de viagem; os links dele para a Ambientação do mundo também vão para lá. De lá só carregam as imagens: nenhum script ou cookie daquele site roda neste."
+ },
  "5d46612b9306": {
   "en": "**What your browser keeps.** The site saves these in your browser's local storage, so they're there next time. They never leave your device; clearing the site's data removes them, and the save menu can download them as a file.",
   "t": "**O que o seu navegador guarda.** O site salva isto no armazenamento local do seu navegador, para que continue lá na próxima vez. Nunca sai do seu dispositivo; limpar os dados do site apaga tudo, e o menu de salvar pode baixar como arquivo."
@@ -19,20 +23,16 @@
   "en": "`vraki-west-march:v1`: everything you enter in the tools (adventurers, party, trips, campaign tracker, dice log) and whether you're a player or the DM.",
   "t": "`vraki-west-march:v1`: tudo o que você digita nas ferramentas (aventureiros, grupo, viagens, acompanhamento da campanha, histórico de dados) e se você é jogador ou Mestre."
  },
- "934cb8cf9501": {
-  "en": "**Offline copies.** So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the site's pages, scripts, styles and fonts, and of the pictures you look at, in your browser's Cache Storage. Nothing from other websites is saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
-  "t": "**Cópias offline.** Para que o site (e o app, se você instalar) abra sem conexão, um service worker salva cópias das páginas, scripts, estilos e fontes do site, e das imagens que você vê, no Cache Storage do navegador. Nada de outros sites é salvo. As cópias ficam no seu dispositivo e nunca são enviadas para lugar nenhum; limpar os dados do site apaga tudo."
- },
  "9a24b3414369": {
   "en": "`vraki-west-march:lang`, `vraki-west-march:theme` and `vraki-west-march:units`: your Language, Theme (light or dark) and Distances choices from Settings.",
   "t": "`vraki-west-march:lang`, `vraki-west-march:theme` e `vraki-west-march:units`: o que você escolheu em Configurações para idioma, tema (claro ou escuro) e distâncias."
  },
+ "9bffa3f165d6": {
+  "en": "**Offline copies.** So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the site's pages, scripts, styles and fonts, and of the pictures you look at, in your browser's Cache Storage (the travel map's world map included, once you've opened it). Nothing from other websites is saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
+  "t": "**Cópias offline.** Para o site (e o app, se você instalar) abrir sem conexão, um service worker salva cópias das páginas, scripts, estilos e fontes do site, e das imagens que você vê, no Cache Storage do seu navegador (inclusive o mapa-múndi do mapa de viagem, depois que você o abrir). Nada de outros sites é salvo. As cópias ficam no seu aparelho e nunca são enviadas a lugar nenhum; limpar os dados do site as apaga."
+ },
  "da768e5a7605": {
   "en": "**Translations.** The website is also offered in Chinese, Japanese, Portuguese, Spanish, Arabic and Korean. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top; nothing is sent to a translation service while you read.",
   "t": "**Traduções.** O site também é oferecido em chinês, japonês, português, espanhol, árabe e coreano. Essas versões foram traduzidas antes por IA (Claude) a partir do original em inglês, e um aviso no topo diz isso; nada é enviado a um serviço de tradução enquanto você lê."
- },
- "da7d6a7450aa": {
-  "en": "The website at https://deovandski.github.io/Vraki-West-March-Campaign-D-D/ has no cookies, no analytics, no ads and no accounts. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) sees your IP address when it sends you a page. One picture on the Maps page comes straight from GitHub too (the original world map in the HusbandOutWorld repository).",
-  "t": "O site https://deovandski.github.io/Vraki-West-March-Campaign-D-D/ não tem cookies, nem análise de uso, nem anúncios, nem contas. Tudo nele roda no seu navegador; nada do que você digita é enviado para lugar nenhum. O site é hospedado no GitHub Pages, então o [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) vê o seu endereço IP quando envia uma página. Uma imagem da página de mapas também vem direto do GitHub (o mapa-múndi original no repositório HusbandOutWorld)."
  }
 }
