@@ -8,6 +8,7 @@
   const I18N = VW.i18n;
   const { __ } = I18N;
   const REPO = "https://github.com/Deovandski/Vraki-West-March-Campaign-D-D";
+  const SOUND_ALIKE = "https://deovandski.github.io/HusbandOutWorld-SoundAlike/";
 
   const main = () => document.getElementById("main");
   const routes = {};          // tool pages registered by tools.js, travel.js, dm.js
@@ -91,7 +92,9 @@
     const sharedTools = toolLinks.filter(([, r]) => r.role !== "dm");
     const link = ([id, r]) => `<li><a href="#/t/${id}" data-tool="${id}">${esc(__(r.nav))}</a></li>`;
     let html = '<div class="nav-inner">';
-    if (role === "dm") html += `<section><h2>${__("At the table")}</h2><ul>${dmTools.map(link).join("")}${sharedTools.map(link).join("")}</ul></section>`;
+    // Sound-Alike (#60): the series' site where you type something and hear it in a character's voice.
+    const soundAlike = `<li><a class="nav-ext" href="${SOUND_ALIKE}" target="_blank" rel="noopener" title="${esc(__("Type something and hear it in a #HusbandOutWorld character's voice (opens the HusbandOutWorld Sound-Alike site)"))}">${__("Character voices (Sound-Alike)")}</a></li>`;
+    if (role === "dm") html += `<section><h2>${__("At the table")}</h2><ul>${dmTools.map(link).join("")}${sharedTools.map(link).join("")}${soundAlike}</ul></section>`;
     else html += `<section><h2>${__("Tools")}</h2><ul>${sharedTools.map(link).join("")}</ul></section>`;
     const order = role === "dm" ? ["dm", "stats", "rules", "pregens", "lore", "more", "start"] : ["start", "rules", "pregens", "lore", "more"];
     order.forEach((gid) => {
@@ -461,6 +464,13 @@
       if (window.LanguagePicker) window.LanguagePicker.mount(el);
     });
     setupUnits();
+    // Every #HusbandOutWorld on the pages links to the series' site (AutoLink, #60), in this language when it has it.
+    const LORE_LANGS = ["zh", "ja", "pt", "es", "ar", "ko"];
+    document.querySelectorAll("[data-auto-link]").forEach((el) => {
+      el.dataset.autoLinkHref = "https://www.husbandoutworld.com/" + (LORE_LANGS.includes(I18N.lang) ? I18N.lang + "/" : "");
+      el.dataset.autoLinkTitle = __("The #HusbandOutWorld series' website");
+      if (window.AutoLink) window.AutoLink.mount(el);
+    });
     // Settings › Stats for nerds opens debug/ in this language.
     document.querySelectorAll("[data-debug-link]").forEach((a) => { a.href = "debug/" + (I18N.lang !== "en" ? "?lang=" + I18N.lang : ""); });
     // The Install app button in Settings (site/js/install-app.js): its words in this language.
