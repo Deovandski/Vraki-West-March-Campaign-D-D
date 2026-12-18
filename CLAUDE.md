@@ -41,6 +41,9 @@ Settings › **Stats for nerds** (the black DEBUG button) opens `debug/index.htm
 ## One source
 Anything the site shows in more than one place comes from one source; never paste it twice. The rules, lore, stat blocks, tables, quests and handout list live in the Markdown files, and every page and tool reads them from there (`site/snapshot.js` and the `site/i18n/` bundles are generated from them; don't edit those by hand). Pieces of UI used in several places are the reusable components above. The handout pictures are rendered from `Handouts/source/handouts.html`. If something truly has to exist twice, say why in the PR.
 
+## #HusbandOutWorld links itself (#60)
+Every "#HusbandOutWorld" on the website links to www.husbandoutworld.com (in the reader's language when the lore site has it), added as the page is drawn by AutoLink (`site/js/auto-link.js`, set up on `<main>` in `index.html`). Write it as plain text in the Markdown and the site's text; don't hand-link it (that would also send the sentence back to English in every translation until the next batch). A mention that's already a link, like "the [#HusbandOutWorld repo](…)", stays as it is.
+
 ## Pictures are clickable
 Every picture on the website opens bigger when pressed, in the one photo viewer (`site/js/photo-viewer.js`, `site/css/photo-viewer.css`, and the `<dialog id="photo-viewer">` in `index.html`). The same standard is in Deovandski/Deovandski, Deovandski-repo-template, HusbandOutWorld and sinoi-the-fisherman.
 - **Nothing to wire up:** any `<img>` with alt text opens by itself, and so does a link straight to an image file (a handout opens in the viewer, not a new tab). Pictures drawn later by the page's scripts work too.

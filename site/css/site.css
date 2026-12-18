@@ -809,3 +809,6 @@ body.page-terminal .site-footer a:hover { color: #b6ffa6; }
 .ev-tools .watch-slot { display: inline-flex; vertical-align: middle; }
 .watch-name { font: inherit; color: var(--sapphire); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
 .watch-name:hover, .watch-name:focus-visible { text-decoration-style: solid; }
+
+/* A sidebar link to another site (Sound-Alike, #60): a small arrow says it leaves this one. */
+.sidenav a.nav-ext::after { content: " \2197"; content: " \2197" / ""; font-size: 0.85em; opacity: 0.75; }
