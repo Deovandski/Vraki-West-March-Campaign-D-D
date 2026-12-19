@@ -41,6 +41,12 @@ Event rolls are in [Events & Encounters](07%20-%20Events%20&%20Encounters.md). T
 - **Eguas:** no speed or load math. An Egua lets the party carry loot and gear (a pack Egua carries what a wagon would) and is a good reason for **Fast** pace on roads. It eats by grazing during Morning and Night; in deserts or Hifuna, bring Carbey (about 1 pearl a day). A wagon on bad terrain is a good reason for Slow.
 - **Water:** only matters in the desert and on the plateau's dry stretches (see Dangerous Places).
 
+## Sleeping at an inn
+Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **5 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person.
+- A night at an inn is a **long rest** with no Graveyard event roll; the town's own trouble (a thief, a brawl, a quest-giver at the door) is the DM's call.
+- A **road inn** on the party's road lets them stop for the night there instead of camping. The DM decides which circle it sits on.
+- Pearl tier: share a room, keep your valuables close. Sapphire tier: the staff remember your name, and so do the people who matter.
+
 ## Getting lost
 Off the drawn routes, or at Slow pace in the wild, the navigator makes a DC 12 Wisdom (Survival) check per circle (DC 15 in fog, desert storms or Hifuna). On a failure, that circle takes **one extra day**. Maps (1 amethyst; 1 aquamarine for detailed ones) or a local guide grant advantage.
 

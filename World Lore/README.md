@@ -29,6 +29,7 @@ The West March campaign takes place **in the same world** as the light novels, b
 | 15 | [History](15%20-%20History.md) | Timeline from the Finaies to today |
 | 16 | [Notable People](16%20-%20Notable%20People.md) | Famous NPCs |
 | 17 | [Daily Life, Food & Festivals](17%20-%20Daily%20Life,%20Food%20&%20Festivals.md) | Taverns, sports, games, festivals, food |
+| 18 | [Places to Sleep](18%20-%20Places%20to%20Sleep.md) | Hostels, inns and hotels in every town, and the road inns |
 
 Maps: see [Maps](../Maps).
 
