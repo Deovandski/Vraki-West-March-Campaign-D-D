@@ -2,6 +2,8 @@
 
 Track the party's (or each character's) reputation with factions from **−3 to +3**. Start at 0. Shared reputation is part of the shared world: one party's choices affect everyone.
 
+The website's [travel map](../Maps/README.md) has a **Factions** layer: switch it on to see which faction holds each area, which helps when a party's route crosses someone's turf.
+
 | Rep | Meaning |
 |---|---|
 | −3 | Kill on sight / hunted |

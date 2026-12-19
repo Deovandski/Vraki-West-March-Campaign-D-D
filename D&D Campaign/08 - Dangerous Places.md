@@ -2,6 +2,8 @@
 
 Special rules for the places that make West March parties famous — or dead.
 
+On the website's [travel map](../Maps/README.md), switch on the **Danger types** layer to see where bandits, beasts or nature are the danger along each road; a road circle's notes show its danger too.
+
 ## Bahyum Castle — the Castle Mood
 The castle is alive, moody, and still running Buhraies experiments. Bahyum village posts **"Today's Castle Mood"** every morning.
 
