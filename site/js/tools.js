@@ -117,7 +117,7 @@
       <div><dt>${__("Round trip")}</dt><dd><b>${__.n(round, "{n} day", "{n} days")}</b></dd></div>
       <div><dt>${__("Quest deadline")}</dt><dd><b>${__.n(deadline, "{n} day", "{n} days")}</b></dd></div>
       <div><dt>${__("Rations, round trip")}</dt><dd><b>${fmt(round * ppl)}</b> <span class="muted">${__("(about {low}–{high} pearls)", { low: fmt(round * ppl * 2), high: fmt(round * ppl * 5) })}</span></dd></div>
-      <div><dt>${__("Winga mail there")}</dt><dd>${__("about <b>{days}</b>", { days: __.n(Math.max(1, Math.ceil(n / 3)), "{n} day", "{n} days") })}</dd></div></dl>
+      <div><dt>${__("Winga mail there")}</dt><dd>${__("about <b>{days}</b>", { days: __.n(Math.max(1, Math.ceil(oneWay / 2)), "{n} day", "{n} days") })}</dd></div></dl>
       <p class="muted">${__("Deadline = round trip plus 50%, rounded up. Each shift of travel is one of four per day.")}</p>`);
     // revival
     const L = clamp(num(c.revival.level, 1), 1, 20);
