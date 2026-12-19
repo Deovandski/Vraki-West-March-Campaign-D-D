@@ -126,8 +126,10 @@
     return out;
   }
 
-  // Gives a trip's circles (from toCircles, same legs and order) their map number and the lore's danger levels
-  // [bandits, beasts, nature] (world-map.json "danger", HusbandOutWorld #426; issue #76). Returns how many it found.
+  // Gives a trip's circles (from toCircles, same legs and order) their map number, the lore's danger levels and their
+  // Hash band (world-map.json "danger", HusbandOutWorld #426 and #435; issue #76). The levels are [bandits, nature]
+  // since Hash replaced beasts (#435), [bandits, beasts, nature] before; the band (1 Most to 5 Rarest) is in the
+  // published "danger" › "hash" › "bands". Returns how many it found.
   function attachDanger(w, res, list) {
     if (!w || !w.danger || !w.danger.circles || !res || !Array.isArray(list)) return 0;
     let i = 0, found = 0;
@@ -136,15 +138,21 @@
       const ids = r && Array.isArray(r.ids) ? (key(r.from) === key(l.from) ? r.ids : r.ids.slice().reverse()) : [];
       for (let k = 0; k < l.circles; k++, i++) {
         const c = list[i], n = ids[k], d = n != null ? w.danger.circles[String(n)] : null;
+        const band = n != null ? hashBand(w, n) : null;
         if (!c) continue;
         if (n != null) c.n = n;
-        if (Array.isArray(d) && d.length === 3) { c.danger = d.map((x) => clampLevel(x)); found++; }
+        if (Array.isArray(d) && (d.length === 2 || d.length === 3)) { c.danger = d.map((x) => clampLevel(x)); found++; }
+        if (band) c.hash = band;
       }
     });
     return found;
   }
+  const hashBand = (w, n) => {
+    const b = w.danger.hash && w.danger.hash.bands && w.danger.hash.bands.circles ? parseInt(w.danger.hash.bands.circles[String(n)], 10) : 0;
+    return b >= 1 && b <= 5 ? b : null;
+  };
   const clampLevel = (x) => Math.min(3, Math.max(1, parseInt(x, 10) || 1));
-  // A circle's danger level for the event roll: the DM's own pick, else the highest of the map's three, else Low.
+  // A circle's danger level for the event roll: the DM's own pick, else the highest of the map's levels, else Low.
   const dangerLevel = (c) => (c && c.level ? clampLevel(c.level) : c && Array.isArray(c.danger) ? Math.max(...c.danger) : 1);
 
   // The LayerMap component's script and stylesheet, loaded the first time the map page opens (VW.loadOnce).
