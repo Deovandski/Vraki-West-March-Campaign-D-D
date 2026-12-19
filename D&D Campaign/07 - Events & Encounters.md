@@ -21,7 +21,7 @@ On a long trip by land, the party comes across a camp that bandits left in a hur
 **The players choose:**
 - **Search it.** Roll a d6 for what the camp really is (the DM rolls it when the camp appears, in secret):
   - **1–3, real leftovers:** 2d6 × 10 pearls, 1d4 days of rations, and one piece of gear of the DM's choice. On a **1–2** on another d6, a tamed young Egua is tied behind the cart. The party can keep it (one is worth about an aquamarine, 500 pearls); a brand on its flank might lead to the merchant it was stolen from, who would pay a reward to have it back.
-  - **4–5, the bandits come back:** they were only gone to fetch help. Use that region's bandit row (Blue Wozens, Wood People bandits or Aldemeri bandits), arriving while the party is busy with the packs. If anyone kept watch, a DC 13 Wisdom (Perception) check hears them coming.
+  - **4–5, the bandits come back:** they were only gone to fetch help. Use that region's bandit row (Blue Wozens, Wood People bandits or Beer Balls), arriving while the party is busy with the packs. If anyone kept watch, a DC 13 Wisdom (Perception) check hears them coming.
   - **6, the camp is rigged:** a snare or a hidden pit under the packs. The searcher makes a **DC 13 Dexterity saving throw** or falls 10 feet (1d6 bludgeoning) or is caught (restrained; DC 13 Strength to break free). The noise brings the bandits back on a 1–3 on a d6.
 - **Push on**, thinking it's a trap. Nothing is gained or lost.
 
@@ -75,7 +75,7 @@ Use the region the party is crossing. Stat blocks are in [Stat Blocks](Stat%20Bl
 5. Night Wozens (1d3) stalk the camp
 6. Corpse with a Monika butterfly on it — a dead adventurer; badge still on them (return it for 1 amethyst)
 7. Fake green signal smoke ahead (bandit trap)
-8. Pussy Power members interrogating a frightened man
+8. PPs members interrogating a frightened man
 9. A Fanchaki swarm stampedes through camp
 10. Travelers going the other way: swap gossip (roll a rumor)
 11. Cinika swarm flees east — storm in 1 shift
@@ -116,7 +116,7 @@ Use the region the party is crossing. Stat blocks are in [Stat Blocks](Stat%20Bl
 4. Barina frogs in a pond — toxic gas
 5. Sanbi guards fishing off duty; offer to share
 6. A Koalin in the grass (everyone feels dread)
-7. Aldemeri bandits in the ruins (escorting cargo? one of them comes to camp with a proposal: [The Inside Job](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md))
+7. Beer Balls bandits in the Aldemeri ruins (escorting cargo? one of them comes to camp with a proposal: [The Inside Job](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md))
 8. Fishers chanting the Safe Fishing Prayer — a big Sanbi is about to be landed
 9. Teefyro wandering down from Hifuna (near Tastyleaf)
 10. Zico with his journal (he's lost, and happy to see you)

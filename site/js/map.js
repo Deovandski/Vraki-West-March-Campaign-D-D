@@ -148,7 +148,7 @@
     m.innerHTML = `<div class="page wide tool travel-map">
       <h1>${__("Travel map")}</h1>
       <p class="lede">${__("Count the circles between two places. Each circle is 1, 2 or 3 days of travel, and the DM picks which.")} <a href="${app.docHash("D&D Campaign/01 - Travel by Circles.md")}">${__("Travel by circles")}</a></p>
-      <div class="travel-world" data-world-map data-without="picker" data-no-zoom>
+      <div class="travel-world" data-world-map data-without="picker" data-remember="vraki-west-march:map" data-no-zoom>
         <figure class="map-viewer" data-map-viewer data-src="${encPath(MAP.src)}" data-hires="${encPath(MAP.hires)}" data-full="${encPath(MAP.full)}" data-label="${esc(MAP.label)}" data-text="${esc(JSON.stringify(viewerText()))}"></figure>
       </div>
 
@@ -185,7 +185,7 @@
         </table></div>
         ${data.map.edges.length ? `<h3>${__("Off the edge of the map")}</h3><ul>${data.map.edges.map((e) => `<li>${__("{from}, heading {heading}: {circles} to the edge", { from: esc(e.fromL || e.from), heading: esc(e.headingL || e.heading), circles: circles(e.circles) })}</li>`).join("")}</ul>` : ""}
       </section>
-      <p class="muted small">${__('The map is the <a href="{url}">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, water and economic regions, factions and danger types (in English for now). Switch layers on under the map, and press a place or a road circle for its notes.', { url: WORLD.page })}</p>
+      <p class="muted small">${__('The map is the <a href="{url}">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, water and economic regions, factions and danger types (in English for now). Pick layers in the Layers list beside the map (on a phone, the Layers tab at the bottom of the screen), and press a place or a road circle for its notes.', { url: WORLD.page })}</p>
       <p class="muted small">${__("Map © Deovandski Skibinski Junior, CC-BY-NC-SA-4.0.")} <a href="${encPath(MAP.full)}" target="_blank" rel="noopener">${__("Full-size file for printing")}</a> (34 MB).</p>
       <p><button class="btn quiet" data-pwa-save="${encPath(MAP.hires)}" data-pwa-saved="${__("Sharp map saved for offline use")}">${__("Save the sharp map for offline zooming (2 MB)")}</button>
         <span class="muted small">${__("The map at normal zoom is already saved when the site is installed.")}</span></p>

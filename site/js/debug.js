@@ -17,7 +17,7 @@
   const term = document.querySelector(".debug-terminal");
   const nav = navigator;
   const NA = "n/a";
-  const KEYS = { state: "vraki-west-march:v1", lang: "vraki-west-march:lang", theme: "vraki-west-march:theme", units: "vraki-west-march:units" };
+  const KEYS = { state: "vraki-west-march:v1", lang: "vraki-west-march:lang", theme: "vraki-west-march:theme", units: "vraki-west-march:units", map: "vraki-west-march:map" };
 
   /* ---------------- the page around the terminal (translated) ---------------- */
   const lang = I ? I.lang : "en";
@@ -204,7 +204,7 @@
     set("readyLangs", ready.length ? ready.join(" ") : "en");
     set("storeKey", Object.values(KEYS).join(" · "));
     const state = getItem(KEYS.state);
-    set("saved", "lang " + (getItem(KEYS.lang) || "-") + " · theme " + (getItem(KEYS.theme) || "system") + " · units " + (getItem(KEYS.units) || "default") +
+    set("saved", "lang " + (getItem(KEYS.lang) || "-") + " · theme " + (getItem(KEYS.theme) || "system") + " · units " + (getItem(KEYS.units) || "default") + " · map " + (getItem(KEYS.map) ? "layers kept" : "defaults") +
       " · " + KEYS.state.split(":")[1] + " " + (state ? bytes(state.length * 2) : "none"));
     set("display", mq("(display-mode: standalone)") || nav.standalone ? "installed app" : "browser tab");
     // Distances: the saved choice, else the language's default (i18n/<lang>/meta.json "units").
