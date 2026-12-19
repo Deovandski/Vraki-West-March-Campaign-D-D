@@ -64,12 +64,12 @@ Everyone born after 671 A.G. is registered as **NAME PLACE GUILD** — e.g., *Ma
 - Important contracts are signed at an embassy with an official witness. Kingdoms run their own contract offices too.
 
 ## News
-- Every evening at **Monnalow**, the local captain shouts the Forway news in the public square. Weekly printouts (*Forway News*, *Forway and You*) come out on Forrday/Freeday — mostly read in Forway and Tolerideme.
+- Every evening at **Monnalow**, the local captain shouts the Forway news in the public square. Weekly printouts (*Forway News*, *Forway and You*) are posted outside every embassy's door on Forrday — mostly read in Forway and Tolerideme.
 - Anyone can pay to post:
   1. **General** (1 pearl): general board + weekly printout. Turned into a marketplace for odd items.
   2. **Local Warning** (1 amethyst): the quest board; announced at Monnalow. All quests are posted here.
   3. **Kingdom Alert** (1 aquamarine): shouted across the kingdom's cities and villages to gather every adventurer.
-  4. **Emergency** (1 sapphire): invasion-level. Never used. Requires housing, feeding and arming 100 adventurers within 3 days.
+  4. **Emergency** (1 sapphire): invasion-level, or any payer's hostage or kingdom-scale case. Nobody has paid for one since Forway was established. Requires housing, feeding and arming 100 adventurers within 3 days.
 
 ## Signal smoke (Forway-official colors)
 **Red** = help · **Cyan** = conquered/complete · **Green** = safe/go ahead · **Yellow** = retreat. Misuse is punished. Bandits fake them to set traps.

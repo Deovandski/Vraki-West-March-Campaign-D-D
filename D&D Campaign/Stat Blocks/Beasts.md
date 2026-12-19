@@ -87,7 +87,7 @@ AC 13 · HP 75
 - **Unstable Form.** When hit by a critical hit, splits into two smaller Muckmen (15 HP each).
 - Not aggressive unless provoked or hungry.
 
-## Sucker Lady (CR 3) — forests near towns, Hifuna
+## Sucker Lady (CR 3) — towns and roads west of Blood into Freeish, at night
 AC 14 · HP 60
 - **Stalker.** Picks one target and follows them for 1d3 nights (DC 15 Perception to notice). Advantage on attacks against isolated targets.
 - **Soul Drain Grapple.** +6 to hit, 1d8+4 bludgeoning, grappled (escape DC 14).

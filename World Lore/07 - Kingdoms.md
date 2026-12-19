@@ -16,7 +16,7 @@ Royals have **blue strands of hair**. All royals belong to the **Sanbi Royal** g
 
 **People.** Live-in-the-present, physically affectionate, direct, frugal, a bit sloppy but street-smart. Few festivals because every weekend is a party. Strangers may offer you a couch if you overdrink. Names are unique, Brazilian-Indigenous or Indian-sounding, and **can be changed freely** (the royals subsidize badge remakes). Gesture for "you're done for": flat hands clapping three times like a Sanbi fish mouth.
 
-**Religion.** They pray to the sea every day ("our soul is tied to the sea") and honor the legend of the **True Sanbi King**, a giant fish that made a pact with one fishing family.
+**Customs.** They pray to the sea every day ("our soul is tied to the sea") and honor the legend of the **True Sanbi King**, a giant fish that made a pact with one fishing family.
 
 **Law.** Forway Law. Minor crimes are repaid by replacement; major criminals are **thrown into the sea** (survive and you're absolved).
 
@@ -24,7 +24,7 @@ Royals have **blue strands of hair**. All royals belong to the **Sanbi Royal** g
 
 **Post.** Kingdom courier for 1 pearl flat, white envelopes, no Wingas (slow).
 
-**Places.** Sanbi Castle (three floors plus three five-story towers: west = Soul Energy department and labs, south = royal quarters, east = guest rooms and a playroom; only one gate, by the **Sanbi Fish Fountain**), the Dockyard, the **Old Wharf** (burials), Ungandy's factory (deep-blue nari bombs), Main Street Market, the Fish Drier and Fish Oil factories, **The Dead Wozen** tavern, Miirin's Cookery (tapas and killer desserts), **Broken Beak Hotel** (adventurers from Tastyleaf), the **Shaved Bagarisa** tavern, the Fish Gut Triage suburbs. Two-to-three-story buildings with white lime interiors.
+**Places.** Sanbi Castle (three floors plus three five-story towers: west = Soul Energy department and labs, south = royal quarters, east = guest rooms and a playroom; only one gate, by the **Sanbi Fish Fountain**), the Dockyard, the **Old Wharf** (burials), Ungady's factory (deep-blue nari bombs), Main Street Market, the Fish Drier and Fish Oil factories, **The Dead Wozen** tavern, Miirin's Cookery (tapas and killer desserts), **Broken Beak Hotel** (adventurers from Tastyleaf), the **Shaved Bagarisa** tavern, the Fish Gut Triage suburbs. Two-to-three-story buildings with white lime interiors.
 
 **Food.** Fried Fish Balls (5 pearls/stick of 10), Sanbi Beer (with fish oil; supposedly an aphrodisiac; ~6/L), Bread Beer (~3/L), Hard Mud snack.
 
@@ -70,12 +70,12 @@ Royals have **blue strands of hair**. All royals belong to the **Sanbi Royal** g
 ## Gandew (Gandewian) — a lone 6 km mountain in the western desert
 *Darfaries-only kingdom of duels and cave homes. ~43,000 people.*
 
-**Government.** The king is whoever wins the **King Fest** (every Asa) by killing the old king and ripping out both his tusks. The loser's daughter must be given in marriage; sons can't challenge their father; there is no queen-regnant. The king is also the courtroom scientist unless he appoints one. Currently **King Nooru** and **Queen Satomi**.
+**Government.** The king is whoever wins the **King Fest** (every Asa) by ripping out both of the old king's tusks (killing him is allowed, not required). The loser's daughter must be given in marriage; sons can't challenge their father; there is no queen-regnant. The king is also the courtroom scientist unless he appoints one. Currently **King Nooru** and **Queen Satomi**.
 
 **People.** Only Darfaries may live here; visitors are welcome. Private people who rarely make friends — but friends for life. They avoid soul energy when hands will do (hence great preserved foods). Communal and very clean. Shoes off indoors. Drink from two-handed bowls. **Mountain Greeting:** hands up, touch noses, stare, shake bellies. Names are Chinese/Japanese-sounding; your badge must say **High-, Medium- (Mid-) or Low-Gandew**.
 **Blood Book:** families review each other every spring and villages every fall — promises read out, failures confessed, duels challenged, everything signed in blood, then a feast.
 
-**Religion.** The ancient Darfaries who cleansed the mountain; spirits get lost in the desert without proper rites.
+**Customs.** The ancient Darfaries who cleansed the mountain; spirits get lost in the desert without proper rites.
 
 **Law.** Everything by duel (see Law). **Goodbye Cliff:** a ballista that launches Wozefaries and Sorefaries babies — and troublemakers — toward Flatland.
 
@@ -89,7 +89,7 @@ Royals have **blue strands of hair**. All royals belong to the **Sanbi Royal** g
 
 **Marriage.** Two Darfaries who like each other duel; a **draw** means they mate for life.
 
-**Economy.** Wooly milk, wool and jerky, Rakuja, minerals, blacksmithing, **minting Sapphires and Aquamarines**.
+**Economy.** Wooly milk, wool and jerky, Rakuja, minerals, blacksmithing, **cutting Sapphire and Aquamarine balls for Forway's mint**.
 
 **Local quests.** Desert road clearing, mining-hole maintenance, west and north exploration. Travel to Sundeath goes overland — tunnels are full of beasts.
 

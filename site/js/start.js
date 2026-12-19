@@ -78,6 +78,7 @@
           why: __("Travel is the heart of the game, and it has no math: circles on the map, and you turn the pace knob."),
           todo: [__("Count the circles on the travel map: Forway to Sanbi is 6, Gandew to Sundeath is 19."),
             __("Each circle is 1, 2 or 3 days (Fast, Standard, Slow). You choose, to make a trip shorter or longer."),
+            __("A circle is a stage of the road (a stop or a leg), not a fixed distance: that's why you pick its days."),
             __("Each day has four shifts. Roll the event die on Graveyard and Night: {a}, 1 is an encounter, 2 a sign of one.", { a: roll("d6") }),
             __("Encounters come from the d12 table for the region.")],
           links: [doc(D + "01 - Travel by Circles.md", __("Travel by circles"), true), doc(D + "07 - Events & Encounters.md", __("Events & encounters")), tool("map", __("The travel map"))] },

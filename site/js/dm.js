@@ -33,7 +33,7 @@
     onAction(a, el) {
       if (M.memberAction(a, el)) return;
       if (a === "p-add") { store.state.party.push(M.blankMember()); store.save(); app.rerender(); }
-      if (a === "p-rest") { store.state.party.forEach(M.longRest); store.save(); app.rerender(); VW.toast(__("Long rest: HP restored, +1 SP, −1 exhaustion for everyone still standing.")); }
+      if (a === "p-rest") { store.state.party.forEach(M.longRest); store.save(); app.rerender(); VW.toast(__("Long rest: HP restored, SP back (proficiency bonus + 1), −1 exhaustion for everyone still standing.")); }
     },
     async onInput(el) {
       if (el.dataset.action === "p-pregen" && el.value !== "") {

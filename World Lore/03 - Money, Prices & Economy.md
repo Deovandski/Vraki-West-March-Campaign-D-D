@@ -1,7 +1,7 @@
 # Money, Prices & Economy
 
 ## Balls (the common currency)
-Introduced by the Prosperity Treaty (Section 3). **Bartering between treaty citizens is illegal**; haggling is fine if the seller agrees (Toleridemians never agree). Coins are marble-sized gemstone **balls** (~2 cm) wrapped in golden metal filigree that protects the stone and stops counterfeits. Each kingdom mints under embassy oversight; Gandew mints Sapphires and Aquamarines, Flatland mines Amethysts.
+Introduced by the Prosperity Treaty (Section 3). **Bartering between treaty citizens is illegal**; haggling is fine if the seller agrees (Toleridemians never agree). Coins are marble-sized gemstone **balls** (~2 cm) wrapped in golden metal filigree that protects the stone and stops counterfeits. Forway mints every ball; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint, and Flatland mines Amethysts.
 
 | Ball | Worth | What it buys |
 |---|---|---|
@@ -32,7 +32,7 @@ Pearls are harvested by Cruros in Sanbi's swamps; the gems are mined ~1 km deep 
 - Wine mug: 13 / 16 / 23 / 29 / 2 amethysts / 3 aquamarines
 
 **Services**
-- Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls)
+- Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies there in about half the days of the road
 - Sanbi kingdom post: 1 pearl flat
 - Embassy badge: **1 amethyst**
 - News/quest postings: 1 pearl (general), 1 amethyst (local warning/quest), 1 aquamarine (kingdom alert), 1 sapphire (emergency)
@@ -55,11 +55,13 @@ The farther goods travel, the more they cost. Goods are grouped by how much dist
 The treaty bans mass production of goods unless a region holds a **comparative advantage** granted by Forway (renewed every 5 years, with price ceilings and quotas). Forway sits in every region.
 - **Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath): flora and fauna.
 - **Gandew region** (Gandew, Flatland, Sundeath): minerals, Wooly products, chitin.
-- **Sanbi region** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog): Sanbi fish, fish meal, fish oil, salt.
-- **Tolerideme region** (Tolerideme, Waterfall, Tastyleaf, Wingarest): Domar Carbey, Wood People goods, Wingas, booze.
+- **Sanbi region** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, Endlessboil, Sandwich, Cruro, Aldemeri): Sanbi fish, fish meal, fish oil, salt.
+- **Tolerideme region** (Tolerideme, Waterfall, Wingarest; it ends right at the cliff, so not Tastyleaf): Domar Carbey, Wood People goods, Wingas, booze.
 
 ## Taxes
 Forway cities pay 20% of their wealth, villages 15%, kingdoms 10%. A city or village whose debt to Forway reaches 50% of its estimated output gets a Forway battalion and new leaders.
 
 ## Banking
-Any embassy banks for you. Withdrawals and deposits take a few days while the embassy confirms with Forway. Loans are available (rates differ for individuals and guilds). Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.
+Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds). Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.
+
+Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, but interest is added daily: about 7% a day around Sanbi, more the farther you go. Deadlines are short, and the debt is paid to a shark in the region it was taken in.

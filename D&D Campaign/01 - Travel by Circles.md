@@ -22,6 +22,8 @@ The knob is a **storytelling tool**, not physics. The DM can set it once for the
 
 > **Days = circles × the DM's pace (1, 2 or 3).** Forway to Sanbi, 6 circles: 6 days Fast, 12 Standard, 18 Slow.
 
+> **For the DM: a circle is a stage.** In the #HusbandOutWorld lore a road circle is a stop or a stage of the journey, not a fixed distance (Lore Consistency #262). Measured on the map, circles run from about 100 to 240 km apart, so don't turn circles into kilometers or back. That's what the pace knob is for: a stage can be one day for riders on a good road, or two or three for a heavy wagon or rough country. Where the lore does give a speed: a merchant's wagon makes about 65 km a day; riders who change to fresh Eguas at relays, or take a river boat for part of the way, go much farther; and a Winga flies about 130 km a day.
+
 ## 3. Play out the days (or skip them)
 Each day has four **shifts**, kept from the Alpha campaign:
 
@@ -50,7 +52,7 @@ The party can push one step faster than the DM's knob (Slow → Standard, Standa
 ## Ferries, elevators, boats and mail
 - The **Deltacross ferry** and the **Waterfall elevators** don't add time; they cost balls (see World Lore: Money).
 - **Boats** along the coast or between islands are usually a good fit for **Fast**. Passage costs about 5 pearls per person per circle on a merchant boat.
-- **Winga mail** flies much faster than people: about **one day for every three circles**.
+- **Winga mail** flies faster than people: it arrives in about **half the days the trip would take by road** (the lore's ruling; a Winga flies about 130 km a day).
 
 ## Quick reference
 > **Count the circles. Each circle is 1, 2 or 3 days — the DM chooses.** Roll events per shift (or per circle). Feed people and eguas. Get home before the quest deadline.

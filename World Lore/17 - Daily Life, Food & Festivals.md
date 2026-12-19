@@ -1,7 +1,7 @@
 # Daily Life, Food & Festivals
 
 ## Taverns and pastimes
-- **Taverns are second homes.** Dedicated restaurants are a strange idea; everyone has a favorite tavern, and some Forway taverns are members-only. Adventurers love **tavern-hopping**.
+- **Taverns are second homes.** Restaurants exist, but most people still eat at their favorite tavern, and some Forway taverns are members-only. Adventurers love **tavern-hopping**.
 - Bring your own **Picker** (personal utensil) — everyone does, and many decorate theirs. Poor folk eat from **bread bowls** that get handed to beggars afterward.
 - **Brothels** are a normal pastime. **Reading** is for the rich. **Theaters** in Forway stage novels. **Tourism** is for adventurers and the wealthy. **Music** is medieval with a modern swing (no electric anything).
 
@@ -62,5 +62,5 @@
 | Endlessfog | Before the elder, then bond with a Brunto | Naked in the fields |
 | Wingarest | Teach a Winga to ask | Cremated with Wood People wood |
 | Waterfall | Declare it in a descending elevator | Sanbi or Tolerideme style |
-| Triangle | In the cathedral before both guilds | Sea, with triangle stones |
+| Triangle | In the Triangle Hall before both guilds | Sea, with triangle stones |
 | Tastyleaf | A heart of perfect leaves | Sea or cremation |

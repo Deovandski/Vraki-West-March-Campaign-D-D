@@ -13,7 +13,7 @@ A spell's **level** is its **Tier** (a 3rd-level spell is a Tier III spell). Can
 - **Maximum SP** = proficiency bonus + Constitution modifier (minimum 1). Your badge shows your current SP.
 - **1 SP = 1 nari stone's worth of energy.**
 - **Recovering SP:**
-  - Finish a long rest: regain **1 SP** (about a nari stone's worth a day, as in the lore).
+  - Finish a long rest: regain **SP equal to your proficiency bonus + 1** (3 at level 1, up to 7), never above your maximum. In the lore, humans recharge 3 to 40 a day, and adventurers recharge more as they train their soul's capacity and how fast it refills.
   - **Strong emotion:** when the DM awards Inspiration, or something truly moving, terrifying, triumphant or lustful happens to you, regain 1 SP (DM's call; max once per day).
   - **Eat something alive** (or freshly killed) that has a soul: regain 1 SP (once per day).
   - A **Nari Worm egg** restores up to 4 SP.
