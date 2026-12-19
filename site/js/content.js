@@ -54,7 +54,8 @@
       [L + "14 - Fauna & Flora.md", "Fauna & flora"],
       [L + "15 - History.md", "History"],
       [L + "16 - Notable People.md", "Notable people"],
-      [L + "17 - Daily Life, Food & Festivals.md", "Daily life, food & festivals"]
+      [L + "17 - Daily Life, Food & Festivals.md", "Daily life, food & festivals"],
+      [L + "18 - Places to Sleep.md", "Places to sleep"]
     ] },
     { id: "dm", title: "Running the game", role: "dm", docs: [
       [D + "README.md", "DM guide"],
