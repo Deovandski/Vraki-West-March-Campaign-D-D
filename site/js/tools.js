@@ -137,7 +137,7 @@
       <div><dt>${__("If the quest fails")}</dt><dd>${__("<b>{pearls}</b> penalty", { pearls: pearls(Math.ceil(R * 0.1)) })}</dd></div></dl>`);
     // soul
     const SL = clamp(num(c.soul.level, 1), 1, 20), maxSp = Math.max(1, pb(SL) + num(c.soul.con));
-    set("o-soul1", `<p>${__("Proficiency bonus <b>+{pb}</b>, so maximum Soul Points are <b>{max}</b>. Regain 1 SP per long rest.", { pb: pb(SL), max: maxSp })}</p>`);
+    set("o-soul1", `<p>${__("Proficiency bonus <b>+{pb}</b>, so maximum Soul Points are <b>{max}</b>. Regain {back} SP per long rest (proficiency bonus + 1).", { pb: pb(SL), max: maxSp, back: pb(SL) + 1 })}</p>`);
     const t = clamp(num(c.soul.tier), 0, 9), cost = tierCost(t), have = num(c.soul.stones) + num(c.soul.sp);
     let best = -1; for (let i = 0; i <= 9; i++) if (tierCost(i) <= have) best = i;
     const roman = (i) => (i === 0 ? __("a cantrip ring") : __("Tier {roman}", { roman: ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"][i - 1] }));
@@ -278,7 +278,7 @@
   function longRest(mb) {
     if (mb.status === "dead" || mb.status === "away") return;
     mb.hp = num(mb.maxHp); mb.tempHp = 0;
-    mb.sp = Math.min(num(mb.maxSp), num(mb.sp) + 1);
+    mb.sp = Math.min(num(mb.maxSp), num(mb.sp) + pb(num(mb.level, 1)) + 1);   // proficiency bonus + 1 (#72: the lore's 3-40 a day)
     mb.exhaustion = Math.max(0, num(mb.exhaustion) - 1);
     if (mb.status === "down") mb.status = "ok";
   }
@@ -309,7 +309,7 @@
       if (VW.members.memberAction(a, el)) return;
       const list = store.state.player.characters;
       if (a === "pc-add") { list.push(blankMember()); store.save(); app.rerender(); }
-      if (a === "pc-rest") { list.forEach(longRest); store.save(); app.rerender(); VW.toast(__("Long rest: HP restored, +1 SP, −1 exhaustion.")); }
+      if (a === "pc-rest") { list.forEach(longRest); store.save(); app.rerender(); VW.toast(__("Long rest: HP restored, SP back (proficiency bonus + 1), −1 exhaustion.")); }
     },
     async onInput(el) {
       if (el.dataset.action === "pc-pregen" && el.value !== "") {
