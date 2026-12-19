@@ -15,7 +15,7 @@ The table map for the West March: the world map with **circles drawn along the r
 3. **Keep a shared copy** and mark the circles your parties have traveled or explored. DMs can draw new circles as parties push into unknown land. On the website's travel map, the DM can mark a route's circles as traveled, and the marks stay in that browser.
 
 ### Circle numbers: the road tracking tool
-These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map *is* that map, copied from the lore site on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages, landmarks, water and economic regions too.
+These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map *is* that map, copied from the lore site on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages, landmarks, water and economic regions too, and the **Factions** and **Danger types** layers (who holds each area, and where bandits, beasts and nature are the danger): switch them on under the map.
 
 **The circle counts below come from that file; don't change them by hand.** A road changes in the HusbandOutWorld repo (`content/world-map.json`, where road counts are Deovandski's to rule). Every deploy copies the new counts into this table before it builds the site, and `node tools/world-map.js sync` does the same here, to commit.
 
@@ -62,6 +62,16 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 | Triangle | Endlessfog | 15 | white, then grey | Sea & Islands |
 | Tastyleaf | Endlessfog | 21 | grey, down the east coast | Sea & Islands |
 | Endlessfog | Endlessboil | 2 | grey | Sea & Islands |
+
+### Village roads
+Roads to three villages, ruled on 2026-12-13. Count the circles as for any road; the village itself isn't counted.
+
+| From | To | Circles | On the map | Encounter table |
+|---|---|---|---|---|
+| Midridge | Freeish | 5 | white | Freeish Forests |
+| Cocona Island | Freeish | 8 | grey, by sea | Sea & Islands |
+| Sandwich | Endlessfog | 11 | grey | Sea & Islands |
+| Sandwich | Sanbi | 17 | grey | Sea & Islands |
 
 ### Off the edge of the map
 These lanes run off the map. The count is to the edge; the DM decides how far the rest is.
