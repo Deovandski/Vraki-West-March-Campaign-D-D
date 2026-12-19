@@ -6,7 +6,16 @@
 - **Long trips:** roll **once per circle** instead of per shift. The DM's knob again.
 
 **Event roll (d6):** **1** = encounter (roll on the region table) · **2** = sign or omen (tracks, smoke, a rumor, a corpse — something that hints at the region table) · **3–6** = nothing (describe the scenery or food).
-Increase the chance (1–2 = encounter) in Slow-pace regions, at night, or if the party is loud, smelly (Bagarisa musk!) or carrying something valuable.
+
+**Danger sets the range.** Every road circle on the [travel map](../Maps/README.md) has three danger levels from the lore, for **bandits**, **beasts** and **nature**: 1 Low, 2 Watch out, 3 High (tick the Danger types layer to see them, or press a circle). The circle's highest level sets the encounter range:
+
+| Highest level on the circle | Encounter | Sign | Nothing |
+|---|---|---|---|
+| 1 Low | 1 | 2 | 3–6 |
+| 2 Watch out | 1–2 | 3 | 4–6 |
+| 3 High | 1–3 | 4 | 5–6 |
+
+The type that's highest tells the DM what kind of trouble fits: bandits, a beast, or the land and weather itself. Increase the range by one more (up to 1–4) in Slow-pace regions, at night, or if the party is loud, smelly (Bagarisa musk!) or carrying something valuable. Off the drawn routes, the DM picks the level. The DM's travel planner reads each circle's levels from the map and rolls with them.
 
 ## Special event: The Inside Job
 On any wagon or cargo escort, a go-between may offer the party a cut for helping the bandits rob the wagon they're guarding. Roll a d6 at departure (offer on a **1**), or swap it in for a night encounter, once per escort. Full rules: [The Inside Job](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md).
