@@ -52,7 +52,7 @@ Add loot: Bagarisa meat and hides, Wood People vines and wood, chitin, rare nari
 1. **Wagon to Sanbi** — Escort a merchant wagon from Forway to Sanbi. Blue Wozens "tax" this road. 5 amethysts.
 2. **Smelly Killer Bagarisa** — A huge two-hearted Bagarisa with a blazing crest terrorizes Freeish hunters. 6 amethysts.
 3. **Village Checker: Tobame** — A Tolerideme vassal village stopped sending its booze shipments. 4 amethysts.
-4. **Bandit Traps on the Delta** — Set traps on the trails around Deltacross where Beer Balls copycats rob travelers. 4 amethysts.
+4. **Bandit Traps on the Delta** — Set traps on the trails around Deltacross where Beer Balls bandits rob travelers. 4 amethysts.
 5. **Missing Person: the Tea-Drinkers' Recruit** — Borrow the badge, find him, bring him back. 5 amethysts.
 6. **Sand Worm Season** — Escort chitin hunters out of Flatland (a Sayna is provided). 7 amethysts + chitin share.
 7. **Wood People Control** — Herd or paralyze a Wood People grove that wandered onto a Tolerideme road. 5 amethysts + vines.
@@ -87,7 +87,7 @@ Add loot: Bagarisa meat and hides, Wood People vines and wood, chitin, rare nari
 14. **Nari Cache Recovery** — Recover a stolen nari stone cache before it's sold. 6 aquamarines.
 15. **Walking Flesh Loose** — A docile Walking Flesh wandered into a vassal village and the villagers named it. 3 aquamarines.
 16. **Newland Survey** — Map a landing site. Watch out for giant sloths. 8 aquamarines.
-17. **Pussy Power Problem** — Pussy Power vigilantes beat a man half to death. He might have deserved it. Investigate. 3 aquamarines.
+17. **PPs Problem** — PPs vigilantes beat a man half to death. He might have deserved it. Investigate. 3 aquamarines.
 18. **Endlessboil Samples** — Scientists want water from the boiling lake. 4 aquamarines.
 19. **Kidnapped Courtroom Apprentice** — Ransom note, no badge, a trail into Ganyrami. 7 aquamarines.
 20. **Sand Sea Raid** — The Sand Sea guild is "capturing" Wozefaries in the desert again. Prove it. 5 aquamarines.

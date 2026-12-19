@@ -6,6 +6,7 @@
 - Founded by **three Sapphire adventurers**, now including a handful of Forway city officials. Goal: unify Forway into a single nation and topple every king — "finishing what the courtroom scientists started".
 - Their plans are slow, so they research **eternal life**. In **Fuhrair** they keep **Fuhraies prisoners** in a hidden torture lab, studying how they live for thousands of years.
 - The Sapphire hero **Fernan Blood** found that prison. His Black Sapphire colleagues killed him and hid the body; officially he died in Hifuna. A look-alike carried his armor and bow to Tastyleaf to bury the trail. His daughter **Magi** is still searching. A Blue Wozens bandit, **Wilson**, once tried to steal Fernan's bow from the group, got punched senseless, and later built a replica — a clue.
+- They have a small presence in Old Fuhrair, Fuhrair, Flatland and Forway.
 - They recruit only trustworthy Sapphires and leave no paper trail. Forway's loud "investigation" of them was partly cover.
 
 ## Red Winga
@@ -15,7 +16,7 @@
 - Laura's rule: sell information, don't make enemies of black-badge officials.
 
 ## Hidden Sorenos
-Four of Forway's richest aristocrats and 15+ trusted agents who quietly ruin rivals without paper or blood trails. Slow, precise. They use trained Sorenos to relay messages and hide a Soreno badge in their underwear.
+Four of Forway's richest aristocrats and 15+ trusted agents who quietly ruin rivals without paper or blood trails. Slow, precise. They use trained Sorenos to relay messages and hide a Soreno badge in their underwear. They act out of Forway, and Flatland's bandit guilds answer to them.
 
 ## Blue Wozens
 - Boss **Kozaku Forway** (b. 931), mixed Human–Darfaries, bitter about Darfaries smugness and a rich family that screwed him with a contract. He fused with a red **Walking Heart**: one-punch head-ripping strength, rage he barely controls, and a soul that can burn out if nobody stops him. He's forgotten why he founded the gang.
@@ -33,7 +34,7 @@ The **Finaies** still live north of Hifuna. They have a pact with the **Flingas*
 - Remnant Buhraies may live far west of Sundeath or in the southern woods; a few Lishies may survive in the far south-west woodland.
 
 ## Flatland's ruling guilds
-Ex-bandit families still run underground operations from the **Life 'n' Oasis** resort, put cute Wozefaries out front, and kill anyone who pries. The **Sand Sea** guild kidnaps Wozefaries and Sorefaries in the desert; some end up with Red Winga.
+Ex-bandit families still run underground operations from the **Life 'n' Oasis** resort (Flatland's bandit guilds answer to the Hidden Sorenos), put cute Wozefaries out front, and kill anyone who pries. The **Sand Sea** guild kidnaps Wozefaries and Sorefaries in the desert; some end up with Red Winga.
 
 ## Royal secrets (useful for intrigue)
 - King **Itagiba** fathered bastards as "Juno Triangle Trader" — at least **Kaiana Cliff-Jumper**. He'd pay to know the others.

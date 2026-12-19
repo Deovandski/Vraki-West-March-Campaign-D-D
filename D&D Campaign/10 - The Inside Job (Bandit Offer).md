@@ -21,7 +21,7 @@ The bandits rarely come themselves. Someone passes by "on their behalf."
 | 3 | A courtesan wearing a **choker** at the tavern | Red Winga hired out to the bandits — or the bandits are using her |
 | 4 | A friendly **fellow adventurer** in the embassy lounge | Secretly **Fallen Tree**; hates adventurers who still serve Forway (−1 on the Deal roll) |
 | 5 | One of the wagon's own **passengers**, or the merchant's assistant | An inside man. If the party refuses, he signals the bandits anyway (see Refuse) |
-| 6 | A very drunk **Beer Balls** copycat | Terrible at secrets: start with +1 Heat (−1 on the Deal roll) |
+| 6 | A very drunk **Beer Balls** bandit | Terrible at secrets: start with +1 Heat (−1 on the Deal roll) |
 | 7 | A **Wood People** bandit herding a "lost" tree near camp | Tolerideme roads; the "ambush" will involve angry trees |
 | 8 | A kid with a note and a smoke bomb | The party never sees the boss — anyone could be behind it |
 

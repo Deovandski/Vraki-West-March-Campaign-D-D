@@ -7,6 +7,7 @@ The website at https://deovandski.github.io/Vraki-West-March-Campaign-D-D/ has n
 **What your browser keeps.** The site saves these in your browser's local storage, so they're there next time. They never leave your device; clearing the site's data removes them, and the save menu can download them as a file.
 - `vraki-west-march:v1`: everything you enter in the tools (adventurers, party, trips, campaign tracker, dice log) and whether you're a player or the DM.
 - `vraki-west-march:lang`, `vraki-west-march:theme` and `vraki-west-march:units`: your Language, Theme (light or dark) and Distances choices from Settings.
+- `vraki-west-march:map`: the travel map's Layers list: which layers are on, their order and how see-through they are. Reset in the list clears it.
 
 **Offline copies.** So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the site's pages, scripts, styles and fonts, and of the pictures you look at, in your browser's Cache Storage (the travel map's world map included, once you've opened it). Nothing from other websites is saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.
 

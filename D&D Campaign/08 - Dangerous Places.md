@@ -2,10 +2,10 @@
 
 Special rules for the places that make West March parties famous — or dead.
 
-On the website's [travel map](../Maps/README.md), switch on the **Danger types** layer to see where bandits, beasts or nature are the danger along each road; a road circle's notes show its danger too.
+On the website's [travel map](../Maps/README.md), tick the **Danger types** layer in the map's Layers list to see where bandits, beasts or nature are the danger along each road; a road circle's notes show its danger too.
 
 ## Bahyum Castle — the Castle Mood
-The castle is alive, moody, and still running Buhraies experiments. Bahyum village posts **"Today's Castle Mood"** every morning.
+The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **"Today's Castle Mood"** every morning.
 
 **Mood track (1–6).** At the start of each in-world day, roll a d6: on a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day they spend there.
 
@@ -66,4 +66,6 @@ Irradiated land. Everything mutates.
 
 ## Fuhrair
 - Altitude ~9 km: −20 °C or colder. Without cold-weather gear, DC 13 Con save each hour or 1 exhaustion. Winga Skin and Wooly Skin gels help a lot.
+- Basically abandoned, but about 2,500 people still live there.
+- Its beasts keep to the cold, as if guarding something. Leftover experiments and the lack of people make it a strange land where Hash develops more.
 - Doorless snow houses connect by tunnels. Old Fuhraies traps. Hidden Forway science stations. Something kept prisoner in the dark (see DM Secrets).

@@ -2,7 +2,7 @@
 
 Track the party's (or each character's) reputation with factions from **−3 to +3**. Start at 0. Shared reputation is part of the shared world: one party's choices affect everyone.
 
-The website's [travel map](../Maps/README.md) has a **Factions** layer: switch it on to see which faction holds each area, which helps when a party's route crosses someone's turf.
+The website's [travel map](../Maps/README.md) has a **Factions** layer: tick it in the map's Layers list to see which faction holds each area, which helps when a party's route crosses someone's turf.
 
 | Rep | Meaning |
 |---|---|
@@ -27,7 +27,7 @@ See [The Inside Job](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md) for 
 | **Gandew** | Strength, privacy, tradition | A Blood Book signature (lifelong ally), chitin gear | Cowards, people who mock the Goodbye Cliff |
 | **Freeish villages** | Their village to win | Village guides, hunting grounds, a free guild if you marry in | The other village |
 | **Red Winga** | Information, loyalty, silence | Secrets about anyone, safe houses in brothels | Snitches, runaways and anyone who helps them |
-| **Pussy Power** | Protection for women and kids | Bodyguards, intel on abusers | Abusers — and people who report them to Forway |
+| **PPs** (formerly Pussy Power) | Protection for women and kids | Bodyguards, intel on abusers | Abusers — and people who report them to Forway |
 | **Black Magina** | Profit without bodies | Sleep Inducer gels, smugglers' routes | Anyone who burns a field |
 | **Blue Wozens** | "Donations" | Safe passage on the Forway–Sanbi road | Adventurers who find their den |
 | **Bagarisa Brothers** | Bandits punished, Sundeath law | Vigilante muscle, bandit hideout locations | Forway Law defenders |
