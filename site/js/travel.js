@@ -296,12 +296,16 @@
 
   const tp = (t) => "trips." + store.state.trips.indexOf(t);
 
-  // The circle's danger (issue #76): the lore map's three levels when the trip came from the map, the DM's pick, and
-  // what the event roll uses here.
+  // The circle's danger (issue #76): the lore map's levels when the trip came from the map (bandits and nature since
+  // HusbandOutWorld #435; a trip saved before keeps its bandits, beasts and nature), its Hash band, the DM's pick, and
+  // what the event roll uses here. The Hash band is for the DM: it doesn't change the roll.
   const LEVELS = [N_("Low"), N_("Watch out"), N_("High")];
-  const DANGER_TYPES = [N_("Bandits"), N_("Beasts"), N_("Nature")];
+  const DANGER_TYPES = { 2: [N_("Bandits"), N_("Nature")], 3: [N_("Bandits"), N_("Beasts"), N_("Nature")] };
+  const HASH_BANDS = [N_("Most"), N_("Often"), N_("Sometimes"), N_("Rare"), N_("Rarest")];
   function dangerLine(t, c, ci) {
-    const fromMap = Array.isArray(c.danger) ? c.danger.map((v, i) => __("{type} {n} {level}", { type: __(DANGER_TYPES[i]), n: v, level: __(LEVELS[v - 1]) })).join(" · ") : "";
+    const types = Array.isArray(c.danger) && DANGER_TYPES[c.danger.length];
+    const fromMap = types ? c.danger.map((v, i) => __("{type} {n} {level}", { type: __(types[i]), n: v, level: __(LEVELS[v - 1]) }))
+      .concat(c.hash ? [__("Hash band {n} {band}", { n: c.hash, band: __(HASH_BANDS[c.hash - 1]) })] : []).join(" · ") : "";
     const pick = `<select data-bind="${tp(t)}.circles.${ci}.level" data-type="number" data-rerender aria-label="${__("Danger level for this circle")}">
       <option value="0"${!c.level ? " selected" : ""}>${fromMap ? __("From the map") : __("Low (no map levels)")}</option>
       ${[1, 2, 3].map((n) => `<option value="${n}"${+c.level === n ? " selected" : ""}>${n} ${__(LEVELS[n - 1])}</option>`).join("")}</select>`;
