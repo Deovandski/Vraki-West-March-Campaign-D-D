@@ -137,8 +137,10 @@
   }
 
   // The event roll from Events & Encounters: d6, encounter on 1 up to the circle's danger level (1 Low, 2 Watch out,
-  // 3 High; one more on a dangerous trip), a sign on the next number, nothing on the rest (issue #76).
-  const encRange = (t, c) => Math.min(4, VW.routes.dangerLevel(c) + (t.danger ? 1 : 0));
+  // 3 High; one more on a dangerous trip; two more in Hash band 1 and one more in band 2), at most 1–4, a sign on the
+  // next number, nothing on the rest (issues #76, #80).
+  const HASH_MORE = { 1: 2, 2: 1 };
+  const encRange = (t, c) => Math.min(4, VW.routes.dangerLevel(c) + (t.danger ? 1 : 0) + (HASH_MORE[c && c.hash] || 0));
   const rangeText = (n) => (n > 1 ? "1–" + n : "1");
   function rollEvent(data, t, regionId, circle) {
     const d6 = dice.die(6);
@@ -298,7 +300,7 @@
 
   // The circle's danger (issue #76): the lore map's levels when the trip came from the map (bandits and nature since
   // HusbandOutWorld #435; a trip saved before keeps its bandits, beasts and nature), its Hash band, the DM's pick, and
-  // what the event roll uses here. The Hash band is for the DM: it doesn't change the roll.
+  // what the event roll uses here. Hash bands 1 and 2 widen the range even over the DM's pick (encRange).
   const LEVELS = [N_("Low"), N_("Watch out"), N_("High")];
   const DANGER_TYPES = { 2: [N_("Bandits"), N_("Nature")], 3: [N_("Bandits"), N_("Beasts"), N_("Nature")] };
   const HASH_BANDS = [N_("Most"), N_("Often"), N_("Sometimes"), N_("Rare"), N_("Rarest")];
