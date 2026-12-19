@@ -6,7 +6,7 @@
 
 The table map for the West March: the world map with **circles drawn along the roads and sea lanes connecting places**. Each road has its own colour so you can follow it across the map.
 
-- **Full size, for printing:** [Vraki World Map - West March.png](Vraki%20World%20Map%20-%20West%20March.png) (8000 × 4000, 34 MB). It's a 2:1 map: print it 24 × 12 in, 36 × 18 in or bigger.
+- **Full size, for printing:** [Vraki World Map - West March.png](Vraki%20World%20Map%20-%20West%20March.png) (8000 × 4000, 34 MB). It's a 2:1 map: print it 24 × 12 in, 36 × 18 in or bigger. Its circles are hand-drawn and older than the lore map's: the circles themselves are now drawn by code from the lore site's data (Deovandski's ruling, 2026-12-19), so newer ones like #269 and the village roads' are only on the website's travel map.
 - **For screens:** [2400 px](web/west-march-map-2400.jpg) and [5000 px](web/west-march-map-5000.jpg) copies. The website has the map with zoom and pan.
 
 ### How to use it
@@ -64,7 +64,7 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 | Endlessfog | Endlessboil | 2 | grey | Sea & Islands |
 
 ### Village roads
-Roads to three villages, ruled on 2026-12-13. Count the circles as for any road; the village itself isn't counted.
+Roads to three villages, ruled on 2026-12-13 (Triangle to Sandwich on 2026-12-19). Count the circles as for any road; the village itself isn't counted. To travel the southern road from Triangle, go to Sandwich: players pick where they're going, not the road.
 
 | From | To | Circles | On the map | Encounter table |
 |---|---|---|---|---|
@@ -72,6 +72,7 @@ Roads to three villages, ruled on 2026-12-13. Count the circles as for any road;
 | Cocona Island | Freeish | 8 | grey, by sea | Sea & Islands |
 | Sandwich | Endlessfog | 11 | grey | Sea & Islands |
 | Sandwich | Sanbi | 17 | grey | Sea & Islands |
+| Sandwich | Triangle | 8 | white | Sea & Islands |
 
 ### Off the edge of the map
 These lanes run off the map. The count is to the edge; the DM decides how far the rest is.
