@@ -326,6 +326,14 @@
   /* ---------- Maps README: route lengths in circles ---------- */
   // Reads the "Route lengths" table: | From | To | Circles | On the map | Encounter table |
   // and the "Off the edge of the map" table: | From | Heading | Circles to the edge |
+  // A second road between the same two places names a place it passes, in the From cell: "Triangle (by Sandwich)".
+  // Returns [place, via] ("" when the cell names no road).
+  function splitVia(cell) {
+    const m = /^(.*?)\s*\((?:by|via)\s+([^)]+)\)\s*$/i.exec(String(cell || "").trim());
+    return m ? [m[1].trim(), m[2].trim()] : [String(cell || "").trim(), ""];
+  }
+
+  // Routes come back as { from, to, via, circles, look, region }: via is "" except where two roads join the same places.
   function parseRoutes(md) {
     const tables = parseTables(md);
     const col = (t, re) => t.head.findIndex((h) => re.test(stripMd(h)));
@@ -336,7 +344,8 @@
         const look = col(t, /on the map/i), reg = col(t, /encounter/i);
         t.rows.forEach((r) => {
           const n = parseInt(stripMd(r[c]), 10);
-          if (n > 0) routes.push({ from: stripMd(r[f]), to: stripMd(r[to]), circles: n, look: look >= 0 ? stripMd(r[look]) : "", region: reg >= 0 ? stripMd(r[reg]) : "" });
+          const [from, v1] = splitVia(stripMd(r[f])), [dest, v2] = splitVia(stripMd(r[to]));
+          if (n > 0) routes.push({ from, to: dest, via: v1 || v2, circles: n, look: look >= 0 ? stripMd(r[look]) : "", region: reg >= 0 ? stripMd(r[reg]) : "" });
         });
       }
       const h = col(t, /^heading$/i), e = col(t, /edge/i);
@@ -345,7 +354,7 @@
     return { routes, edges };
   }
 
-  const api = { norm, slug, stripMd, traitOf, splitRumors, parseBeasts, parseFauna, parsePeople, parseTables, parseEncounters, parseQuests, parseAdventurer, parseFactions, parseRoutes, spawnsFor };
+  const api = { norm, slug, stripMd, traitOf, splitRumors, parseBeasts, parseFauna, parsePeople, parseTables, parseEncounters, parseQuests, parseAdventurer, parseFactions, parseRoutes, splitVia, spawnsFor };
   root.VW = root.VW || {};
   root.VW.parse = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;

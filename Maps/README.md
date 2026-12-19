@@ -22,7 +22,7 @@ These road circles are the official road tracking tool for #HusbandOutWorld, and
 Full rules: [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md).
 
 ## Route lengths
-How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country.
+How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country. Where two roads join the same places, the longer one names a place it passes in brackets: Triangle to Endlessfog is 15 circles on the northern lane, or 17 by Sandwich.
 
 | From | To | Circles | On the map | Encounter table |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 | Sanbi | Endlessfog | 13 | green, then grey | Sea & Islands |
 | Sanbi | Triangle | 17 | green, grey, then white | Sea & Islands |
 | Sanbi | Tastyleaf | 26 | green, grey, white, then grey up the east coast | Sea & Islands |
+| Triangle (by Sandwich) | Endlessfog | 17 | grey, then white, south past Sandwich | Sea & Islands |
 | Triangle | Endlessfog | 15 | white, then grey | Sea & Islands |
 | Tastyleaf | Endlessfog | 21 | grey, down the east coast | Sea & Islands |
 | Endlessfog | Endlessboil | 2 | grey | Sea & Islands |

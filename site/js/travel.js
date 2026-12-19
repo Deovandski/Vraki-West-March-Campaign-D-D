@@ -722,7 +722,8 @@
     const ev = t.events[t.sel];
     switch (a) {
       case "trip-from-map": {
-        const res = VW.routes.find(data, t.from, t.to);
+        // The road picked on the travel map page counts here too, where two roads join the same places (#64).
+        const res = VW.routes.find(data, t.from, t.to, (store.state.mapRoute || {}).roads);
         if (!res) { VW.toast(t.from && t.to ? __("No route on the map joins {a} and {b}. Check the spelling, or set the circles yourself.", { a: t.from, b: t.to }) : __("Fill in From and To first."), "error"); return; }
         if (Object.keys(t.events).length && !confirm(__("This replaces the circles and clears this trip's events. Go ahead?"))) return;
         applyRoute(data, t, res);

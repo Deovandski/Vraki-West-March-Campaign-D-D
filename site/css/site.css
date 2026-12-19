@@ -539,6 +539,8 @@ input.tiny { width: 4em; }
 .rf-total { font-size: 1.15em; margin: 8px 0 2px; }
 .rf-days { font: 15px var(--ui); margin: 0 0 6px; }
 .rf-legs { margin: 4px 0 8px; padding-left: 1.3em; font-size: 15px; }
+.rf-road { display: block; margin: 4px 0 2px; }
+.rf-road select { max-width: 100%; }
 .route-table td.num { text-align: right; font: 700 15px var(--ui); }
 .map-count > div { display: flex; flex-wrap: wrap; gap: 6px; }
 

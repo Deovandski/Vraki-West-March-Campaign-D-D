@@ -32,8 +32,19 @@
   }
   const same = (a, b) => String(a).trim().toLowerCase() === String(b).trim().toLowerCase();
 
-  // Fewest circles from a to b. Returns { circles, legs: [{from, to, circles, region, look}] } or null.
-  function find(data, a, b) {
+  // Two roads can join the same two places (Triangle to Endlessfog: 15 circles, or 17 by Sandwich, issue #64).
+  // A road is its two ends and its via; pairKey names the two ends either way round.
+  const pairKey = (a, b) => [key(a), key(b)].sort().join("-");
+  const sameRoad = (r, l) => pairKey(r.from, r.to) === pairKey(l.from, l.to) && key(r.via) === key(l.via);
+  // The roads between the two ends of a leg, shortest first.
+  const roadsFor = (data, l) => data.map.routes.filter((r) => pairKey(r.from, r.to) === pairKey(l.from, l.to)).sort((x, y) => x.circles - y.circles);
+  // A road's name for a choice: "15 circles" or "17 circles, by Sandwich".
+  const roadName = (r) => (r.via ? __("{circles}, by {place}", { circles: circles(r.circles), place: nm(r.via) }) : circles(r.circles));
+
+  // Fewest circles from a to b. Returns { circles, legs: [{from, to, via, circles, region, look}] } or null.
+  // roads picks one road where two join the same places: { "endlessfog-triangle": "sandwich" } (a via's key,
+  // or "-" for the road with no via). Without a pick the shorter road is taken.
+  function find(data, a, b, roads) {
     const all = places(data);
     const A = all.find((p) => same(p, a)), B = all.find((p) => same(p, b));
     if (!A || !B || A === B) return null;
@@ -46,6 +57,8 @@
       data.map.routes.forEach((r) => {
         const v = r.from === u ? r.to : r.to === u ? r.from : null;
         if (v === null || done.has(v)) return;
+        const pick = roads && roads[pairKey(r.from, r.to)];
+        if (pick && (key(r.via) || "-") !== pick) return;
         const d = dist[u] + r.circles;
         if (dist[v] == null || d < dist[v]) { dist[v] = d; prev[v] = { u, r }; }
       });
@@ -54,7 +67,7 @@
     const legs = [];
     for (let v = B; v !== A; v = prev[v].u) {
       const { u, r } = prev[v];
-      legs.unshift({ from: u, to: v, circles: r.circles, region: r.region, look: r.look });
+      legs.unshift({ from: u, to: v, via: r.via || "", circles: r.circles, region: r.region, look: r.look });
     }
     return { from: A, to: B, circles: dist[B], legs };
   }
@@ -70,17 +83,25 @@
   function toCircles(data, res, pace) {
     const out = [];
     res.legs.forEach((leg) => {
-      for (let i = 0; i < leg.circles; i++) out.push({ id: VW.util.uid("c"), pace: pace || 2, region: regionId(data, leg.region), label: nm(leg.from) + " " + VW.i18n.arrow + " " + nm(leg.to) });
+      for (let i = 0; i < leg.circles; i++) out.push({ id: VW.util.uid("c"), pace: pace || 2, region: regionId(data, leg.region), label: nm(leg.from) + " " + VW.i18n.arrow + " " + nm(leg.to) + (leg.via ? " " + __("(by {place})", { place: nm(leg.via) }) : "") });
     });
     return out;
   }
 
   function describe(res, data) {
     const n = res.circles;
-    const leg = (l) => data.map.routes.find((r) => (r.from === l.from && r.to === l.to) || (r.from === l.to && r.to === l.from)) || {};
+    const leg = (l) => data.map.routes.find((r) => sameRoad(r, l)) || {};
+    // A leg with another road between the same places gets a choice of road.
+    const choose = (l) => {
+      const all = roadsFor(data, l);
+      if (all.length < 2) return "";
+      const k = pairKey(l.from, l.to);
+      return ` <label class="rf-road"><span class="sr">${__("Road from {from} to {to}", { from: esc(nm(l.from)), to: esc(nm(l.to)) })}</span><select data-bind="mapRoute.roads.${k}" data-rerender>${all.map((r) => `<option value="${esc(key(r.via) || "-")}"${key(r.via) === key(l.via) ? " selected" : ""}>${esc(roadName(r))}</option>`).join("")}</select></label>`;
+    };
+    const via = (l) => (l.via ? " " + __("(by {place})", { place: esc(nm(l.via)) }) : "");
     return `<p class="rf-total"><b>${esc(nm(res.from))} ${VW.i18n.arrow} ${esc(nm(res.to))}: ${circles(n)}</b>${res.legs.length > 1 ? ` <span class="muted">(${res.legs.map((l) => l.circles).join(" + ")})</span>` : ""}</p>
       <p class="rf-days">${__("{fast} days at Fast · {std} at Standard · {slow} at Slow", { fast: n, std: n * 2, slow: n * 3 })}</p>
-      <ol class="rf-legs">${res.legs.map((l) => `<li>${esc(nm(l.from))} ${VW.i18n.arrow} ${esc(nm(l.to))}: ${circles(l.circles)} <span class="muted">(${esc(leg(l).lookL || l.look)}${l.region ? "; " + esc(leg(l).regionL || l.region) : ""})</span></li>`).join("")}</ol>`;
+      <ol class="rf-legs">${res.legs.map((l) => `<li>${esc(nm(l.from))} ${VW.i18n.arrow} ${esc(nm(l.to))}${via(l)}: ${circles(l.circles)} <span class="muted">(${esc(leg(l).lookL || l.look)}${l.region ? "; " + esc(leg(l).regionL || l.region) : ""})</span>${choose(l)}</li>`).join("")}</ol>`;
   }
 
   // The map viewer's own words (its buttons and help), passed in through data-text.
@@ -111,7 +132,7 @@
     const out = [];
     if (!w || !res) return out;
     res.legs.forEach((l) => {
-      const r = w.routes.find((x) => (key(x.from) === key(l.from) && key(x.to) === key(l.to)) || (key(x.from) === key(l.to) && key(x.to) === key(l.from)));
+      const r = w.routes.find((x) => sameRoad(x, l));
       if (!r || !Array.isArray(r.ids)) return;
       (key(r.from) === key(l.from) ? r.ids : r.ids.slice().reverse()).forEach((id) => { if (!out.includes(id)) out.push(id); });
     });
@@ -121,7 +142,9 @@
   // The LayerMap component's script and stylesheet, loaded the first time the map page opens (VW.loadOnce).
   const layerMap = () => VW.loadOnce("LayerMap", WORLD.js, WORLD.css);
 
-  VW.routes = { places, find, toCircles, describe, regionId, MAP, viewerText, world, circleIds };
+  VW.routes = { places, find, toCircles, describe, regionId, MAP, viewerText, world, circleIds, roadsFor };
+  // The route picked on the travel map page, with its choice of road where two join the same places.
+  const picked = (data) => { const r = store.state.mapRoute; return find(data, r.from, r.to, r.roads); };
 
   /* ---------------- the map page ---------------- */
   async function render(m) {
@@ -129,7 +152,7 @@
     const s = store.state;
     s.mapRoute = s.mapRoute || { from: "Forway", to: "Sanbi" };
     const ps = places(data);
-    const res = find(data, s.mapRoute.from, s.mapRoute.to);
+    const res = picked(data);
     const opt = (v) => ps.map((p) => `<option value="${esc(p)}"${same(p, v) ? " selected" : ""}>${esc(nm(p))}</option>`).join("");
     const dm = s.role === "dm";
     // The loaded world map survives a redraw of the page (picking another route), so it keeps its zoom.
@@ -171,7 +194,7 @@
         <h2>${__("Every road and sea lane")}</h2>
         <div class="table-wrap"><table>
           <thead><tr><th scope="col">${__("From")}</th><th scope="col">${__("To")}</th><th scope="col">${__("Circles")}</th><th scope="col">${__("On the map")}</th><th scope="col">${__("Encounter table")}</th></tr></thead>
-          <tbody>${data.map.routes.map((r) => `<tr><td>${esc(r.fromL || r.from)}</td><td>${esc(r.toL || r.to)}</td><td class="num">${r.circles}</td><td>${esc(r.lookL || r.look)}</td><td>${esc(r.regionL || r.region)}</td></tr>`).join("")}</tbody>
+          <tbody>${data.map.routes.map((r) => `<tr><td>${esc(r.fromL || r.from)}${r.via ? " " + __("(by {place})", { place: esc(nm(r.via)) }) : ""}</td><td>${esc(r.toL || r.to)}</td><td class="num">${r.circles}</td><td>${esc(r.lookL || r.look)}</td><td>${esc(r.regionL || r.region)}</td></tr>`).join("")}</tbody>
         </table></div>
         ${data.map.edges.length ? `<h3>${__("Off the edge of the map")}</h3><ul>${data.map.edges.map((e) => `<li>${__("{from}, heading {heading}: {circles} to the edge", { from: esc(e.fromL || e.from), heading: esc(e.headingL || e.heading), circles: circles(e.circles) })}</li>`).join("")}</ul>` : ""}
       </section>
@@ -215,7 +238,7 @@
   // about them, without redrawing the page (so the map keeps its zoom when marks change).
   function drawCircles(m, data, w) {
     const s = store.state;
-    const res = find(data, s.mapRoute.from, s.mapRoute.to);
+    const res = picked(data);
     const route = circleIds(w, res);
     const traveled = Array.isArray(s.mapTraveled) ? s.mapTraveled : [];
     const world = m.querySelector(".travel-world");
@@ -240,7 +263,7 @@
     if (a === "mc-mark" || a === "mc-unmark" || a === "mc-clear") {
       const [data, w] = await Promise.all([VW.content.data(), world()]);
       if (!w) return;
-      const route = circleIds(w, find(data, s.mapRoute.from, s.mapRoute.to));
+      const route = circleIds(w, picked(data));
       const set = new Set(Array.isArray(s.mapTraveled) ? s.mapTraveled : []);
       if (a === "mc-mark") route.forEach((id) => set.add(id));
       if (a === "mc-unmark") route.forEach((id) => set.delete(id));
@@ -256,7 +279,7 @@
     if (a === "rf-swap") { const r = s.mapRoute; [r.from, r.to] = [r.to, r.from]; store.save(); app.rerender(); }
     if (a === "rf-plan") {
       const data = await VW.content.data();
-      const res = find(data, s.mapRoute.from, s.mapRoute.to);
+      const res = picked(data);
       if (!res) return;
       VW.travel.planRoute(data, res);
       app.go("#/t/travel");
