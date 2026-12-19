@@ -15,7 +15,7 @@
 - Creed: "We are here to please you." Always watch your surroundings. Agents who rise become proxies.
 - Laura's rule: sell information, don't make enemies of black-badge officials.
 
-## Hidden Sorenos
+## Hidden Soreno
 Four of Forway's richest aristocrats and 15+ trusted agents who quietly ruin rivals without paper or blood trails. Slow, precise. They use trained Sorenos to relay messages and hide a Soreno badge in their underwear. They act out of Forway, and Flatland's bandit guilds answer to them.
 
 ## Blue Wozens
@@ -34,7 +34,7 @@ The **Finaies** still live north of Hifuna. They have a pact with the **Flingas*
 - Remnant Buhraies may live far west of Sundeath or in the southern woods; a few Lishies may survive in the far south-west woodland.
 
 ## Flatland's ruling guilds
-Ex-bandit families still run underground operations from the **Life 'n' Oasis** resort (Flatland's bandit guilds answer to the Hidden Sorenos), put cute Wozefaries out front, and kill anyone who pries. The **Sand Sea** guild kidnaps Wozefaries and Sorefaries in the desert; some end up with Red Winga.
+Ex-bandit families still run underground operations from the **Life 'n' Oasis** resort (Flatland's bandit guilds answer to the Hidden Soreno), put cute Wozefaries out front, and kill anyone who pries. The **Sand Sea** guild kidnaps Wozefaries and Sorefaries in the desert; some end up with Red Winga.
 
 ## Royal secrets (useful for intrigue)
 - King **Itagiba** fathered bastards as "Juno Triangle Trader" — at least **Kaiana Cliff-Jumper**. He'd pay to know the others.

@@ -32,7 +32,7 @@ See [The Inside Job](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md) for 
 | **Blue Wozens** | "Donations" | Safe passage on the Forway–Sanbi road | Adventurers who find their den |
 | **Bagarisa Brothers** | Bandits punished, Sundeath law | Vigilante muscle, bandit hideout locations | Forway Law defenders |
 | **Fallen Tree** | Forway's money | Fences for stolen goods, tips on Forway convoys | Revival-debt collectors |
-| **Hidden Sorenos** | Rivals ruined, no trails | Blackmail, sabotage done quietly | Loose lips |
+| **Hidden Soreno** | Rivals ruined, no trails | Blackmail, sabotage done quietly | Loose lips |
 | **Half-Cruro** | Cruros becoming citizens | Cruro guides, swamp passage | Cruro hunters |
 | **Flatland guilds** | Customers, privacy | Resort access, Sorefaries companions at a discount | Investigators |
 | **Triangle Lovers** | The Triangle Way | Safe passage on Triangle | Forway inspectors |
