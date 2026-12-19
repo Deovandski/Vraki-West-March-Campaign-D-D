@@ -126,10 +126,31 @@
     return out;
   }
 
+  // Gives a trip's circles (from toCircles, same legs and order) their map number and the lore's danger levels
+  // [bandits, beasts, nature] (world-map.json "danger", HusbandOutWorld #426; issue #76). Returns how many it found.
+  function attachDanger(w, res, list) {
+    if (!w || !w.danger || !w.danger.circles || !res || !Array.isArray(list)) return 0;
+    let i = 0, found = 0;
+    res.legs.forEach((l) => {
+      const r = w.routes.find((x) => sameRoad(x, l));
+      const ids = r && Array.isArray(r.ids) ? (key(r.from) === key(l.from) ? r.ids : r.ids.slice().reverse()) : [];
+      for (let k = 0; k < l.circles; k++, i++) {
+        const c = list[i], n = ids[k], d = n != null ? w.danger.circles[String(n)] : null;
+        if (!c) continue;
+        if (n != null) c.n = n;
+        if (Array.isArray(d) && d.length === 3) { c.danger = d.map((x) => clampLevel(x)); found++; }
+      }
+    });
+    return found;
+  }
+  const clampLevel = (x) => Math.min(3, Math.max(1, parseInt(x, 10) || 1));
+  // A circle's danger level for the event roll: the DM's own pick, else the highest of the map's three, else Low.
+  const dangerLevel = (c) => (c && c.level ? clampLevel(c.level) : c && Array.isArray(c.danger) ? Math.max(...c.danger) : 1);
+
   // The LayerMap component's script and stylesheet, loaded the first time the map page opens (VW.loadOnce).
   const layerMap = () => VW.loadOnce("LayerMap", WORLD.js, WORLD.css);
 
-  VW.routes = { places, find, toCircles, describe, regionId, MAP, viewerText, world, circleIds };
+  VW.routes = { places, find, toCircles, describe, regionId, MAP, viewerText, world, circleIds, attachDanger, dangerLevel };
   // The route picked on the travel map page.
   const picked = (data) => { const r = store.state.mapRoute; return find(data, r.from, r.to); };
 

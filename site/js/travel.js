@@ -136,10 +136,13 @@
     return ev;
   }
 
-  // The event roll from Events & Encounters: d6, 1 = encounter, 2 = sign, 3–6 = nothing.
-  function rollEvent(data, t, regionId) {
+  // The event roll from Events & Encounters: d6, encounter on 1 up to the circle's danger level (1 Low, 2 Watch out,
+  // 3 High; one more on a dangerous trip), a sign on the next number, nothing on the rest (issue #76).
+  const encRange = (t, c) => Math.min(4, VW.routes.dangerLevel(c) + (t.danger ? 1 : 0));
+  const rangeText = (n) => (n > 1 ? "1–" + n : "1");
+  function rollEvent(data, t, regionId, circle) {
     const d6 = dice.die(6);
-    const enc = t.danger ? 2 : 1;
+    const enc = encRange(t, circle);
     if (d6 <= enc) { const d12 = dice.die(12); const ev = entryEvent(data, regionId, d12 - 1, "encounter"); ev.roll = "d6 " + d6 + ", d12 " + d12 + (ev.hashRoll ? ", " + ev.hashRoll : ""); return ev; }
     if (d6 === enc + 1) { const d12 = dice.die(12); const ev = entryEvent(data, regionId, d12 - 1, "omen"); ev.roll = "d6 " + d6 + ", d12 " + d12; return ev; }
     return { type: "quiet", title: __("Quiet"), text: __("Nothing happens. Describe the scenery, or the food."), notes: "", combatants: [], roll: "d6 " + d6, resolved: false };
@@ -167,7 +170,7 @@
         if (has) return;
         const days = clamp(num(c.pace, 2), 1, 3);
         const d = dice.die(days) - 1, s = dice.die(2) === 1 ? "graveyard" : "night";
-        t.events[keyOf(c.id, d, s)] = rollEvent(data, t, regionOf(t, c));
+        t.events[keyOf(c.id, d, s)] = rollEvent(data, t, regionOf(t, c), c);
         filled++;
       });
     } else {
@@ -176,7 +179,7 @@
           if (!s.always && !t.rollDay) return;
           const k = keyOf(circle.id, d, s.id);
           if (t.events[k] && t.events[k].type) return;
-          t.events[k] = rollEvent(data, t, regionOf(t, circle));
+          t.events[k] = rollEvent(data, t, regionOf(t, circle), circle);
           filled++;
         });
       });
@@ -257,7 +260,7 @@
             <label><input type="radio" name="mode" value="shift" data-bind="${tp(t)}.mode"${t.mode !== "circle" ? " checked" : ""} data-rerender> ${__("Every Graveyard and Night shift")}</label>
             <label><input type="radio" name="mode" value="circle" data-bind="${tp(t)}.mode"${t.mode === "circle" ? " checked" : ""} data-rerender> ${__("Once per circle (faster for long trips)")}</label>
             <label><input type="checkbox" data-bind="${tp(t)}.rollDay"${t.rollDay ? " checked" : ""}> ${__("Roll Morning and Afternoon too")}</label>
-            <label><input type="checkbox" data-bind="${tp(t)}.danger"${t.danger ? " checked" : ""}> ${__("Dangerous trip: encounters on 1–2 (slow country, night, loud or smelly party, valuable cargo)")}</label>
+            <label><input type="checkbox" data-bind="${tp(t)}.danger"${t.danger ? " checked" : ""}> ${__("Dangerous trip: one more encounter number on every circle (slow country, night, loud or smelly party, valuable cargo)")}</label>
           </fieldset>
           <fieldset class="f wide2 checks"><legend class="f-label">${__("Cargo")}</legend>
             <label><input type="checkbox" data-bind="${tp(t)}.escort"${t.escort ? " checked" : ""} data-rerender> ${__("This is a cargo escort (the Inside Job offer can happen)")}</label>
@@ -293,6 +296,21 @@
 
   const tp = (t) => "trips." + store.state.trips.indexOf(t);
 
+  // The circle's danger (issue #76): the lore map's three levels when the trip came from the map, the DM's pick, and
+  // what the event roll uses here.
+  const LEVELS = [N_("Low"), N_("Watch out"), N_("High")];
+  const DANGER_TYPES = [N_("Bandits"), N_("Beasts"), N_("Nature")];
+  function dangerLine(t, c, ci) {
+    const fromMap = Array.isArray(c.danger) ? c.danger.map((v, i) => __("{type} {n} {level}", { type: __(DANGER_TYPES[i]), n: v, level: __(LEVELS[v - 1]) })).join(" · ") : "";
+    const pick = `<select data-bind="${tp(t)}.circles.${ci}.level" data-type="number" data-rerender aria-label="${__("Danger level for this circle")}">
+      <option value="0"${!c.level ? " selected" : ""}>${fromMap ? __("From the map") : __("Low (no map levels)")}</option>
+      ${[1, 2, 3].map((n) => `<option value="${n}"${+c.level === n ? " selected" : ""}>${n} ${__(LEVELS[n - 1])}</option>`).join("")}</select>`;
+    const n = encRange(t, c);
+    return `<p class="cd-danger small"><span class="lvl lvl-${VW.routes.dangerLevel(c)}">${__("Danger")}</span> ${pick}
+      ${fromMap ? `<span class="muted">${__("Map{n}: {levels}", { n: c.n != null ? " #" + c.n : "", levels: esc(fromMap) })}</span>` : ""}
+      <span>${__("Encounter on {enc}, sign on {sign}.", { enc: rangeText(n), sign: n + 1 })}</span></p>`;
+  }
+
   function renderCircle(data, t, c) {
     const ci = t.circles.indexOf(c);
     const startAbs = t.circles.slice(0, ci).reduce((a, x) => a + num(x.pace, 2), 0);
@@ -321,6 +339,7 @@
         <label class="inline">${__("Region")} <select data-bind="${tp(t)}.circles.${ci}.region" data-rerender>${regionOptions(data, c.region, __("Same as trip ({region})", { region: rl.label || rl.name }))}</select></label>
         <input class="c-label" data-bind="${tp(t)}.circles.${ci}.label" value="${esc(c.label || "")}" placeholder="${__("Label, like Long Bridge")}" aria-label="${__("Label for this circle")}">
       </div>
+      ${dangerLine(t, c, ci)}
       <p class="muted small">${r.places ? __("Encounters here use the {region} table ({places}).", { region: esc(r.label || r.name), places: esc(r.placesL || r.places) }) : __("Encounters here use the {region} table.", { region: esc(r.label || r.name) })}</p>
       ${rows}
     </section>`;
@@ -645,11 +664,11 @@
             <div><dt>${__("Events")}</dt><dd>${t.mode === "circle" ? __("One roll per circle") : t.rollDay ? __("Every Graveyard and Night shift, plus Morning and Afternoon") : __("Every Graveyard and Night shift")}</dd></div>
           </dl>
           <ul class="ps-flags">
-            ${flag(t.danger, __("Dangerous trip: encounters on 1–2"))}
+            ${flag(t.danger, __("Dangerous trip: one more encounter number on every circle"))}
             ${flag(t.escort, t.valuable ? __("Cargo escort: the Inside Job offer can happen (valuable cargo)") : __("Cargo escort: the Inside Job offer can happen"))}
             ${flag(t.departure, t.departure ? __("Departure roll d6 {n}: {what}", { n: t.departure.d6, what: t.departure.offer ? __("the offer comes before they leave") : __("no offer at departure") }) : "")}
           </ul>
-          <p class="ps-rule">${__("<b>Event roll:</b> d6 per shift that rolls. {enc} = encounter (d12 on the region table), {sign} = a sign of one (d12), the rest = quiet.", { enc: t.danger ? "1–2" : "1", sign: t.danger ? "3" : "2" })}</p>
+          <p class="ps-rule">${__("<b>Event roll:</b> d6 per shift that rolls. An encounter (d12 on the region table) on 1 up to the circle's danger level (1 Low, 2 Watch out, 3 High){plus}, a sign of one (d12) on the next number, the rest = quiet.", { plus: t.danger ? __(", plus one for a dangerous trip") : "" })}</p>
         </header>
 
         ${o.party && party.length ? `<section class="ps-party"><h2>${__("The party")}</h2>
@@ -686,6 +705,10 @@
   function applyRoute(data, t, res) {
     const pace = t.circles.length && t.circles.every((c) => +c.pace === +t.circles[0].pace) ? +t.circles[0].pace : 2;
     t.circles = VW.routes.toCircles(data, res, pace);
+    const list = t.circles;
+    VW.routes.world().then((w) => {   // the lore map's danger levels for each circle (issue #76); none offline or without the file
+      if (t.circles === list && VW.routes.attachDanger(w, res, list)) { store.save(); app.rerender(); }
+    });
     t.events = {}; t.departure = null;
     t.from = res.from; t.to = res.to;
     const first = res.legs[0] && VW.routes.regionId(data, res.legs[0].region);
@@ -752,7 +775,7 @@
       case "ev-roll": {
         const loc = locate(t, t.sel);
         if (ev && (ev.notes || (ev.combatants || []).length) && !confirm(__("Replace this shift's event? Its notes and fight go too."))) return;
-        t.events[t.sel] = rollEvent(data, t, regionOf(t, loc.circle));
+        t.events[t.sel] = rollEvent(data, t, regionOf(t, loc.circle), loc.circle);
         return save();
       }
       case "ev-clear": delete t.events[t.sel]; return save();

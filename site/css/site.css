@@ -407,6 +407,11 @@ input[type="checkbox"], input[type="radio"] { width: 18px; height: 18px; accent-
 .circle-detail { margin: 6px 0 18px; }
 .cd-head { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; }
 .cd-head h2 { margin: 0; font-size: 24px; }
+/* a circle's danger (issue #76): the lore map's colours for 1 Low, 2 Watch out, 3 High */
+.cd-danger { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin: 8px 0; }
+.cd-danger .lvl { padding: 1px 8px; border-radius: 999px; font-weight: 600; color: #1d1d1d; background: #f2d15c; }
+.cd-danger .lvl-2 { background: #ef8a2b; }
+.cd-danger .lvl-3 { background: #c8231a; color: #fff; }
 .c-label { font-size: 15px; }
 .day { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 12px; padding: 10px 0; border-top: 1px solid var(--line-2); align-items: stretch; }
 .day-label { display: grid; align-content: center; font: 15px/1.3 var(--ui); }
