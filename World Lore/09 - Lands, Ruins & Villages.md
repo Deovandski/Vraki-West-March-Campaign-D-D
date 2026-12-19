@@ -4,7 +4,7 @@ The wild between the cities is where West March parties earn their balls.
 
 ## Adventure sites
 - **Bahyum Castle** — the Buhraies' greatest research station, built to be an automated army factory. It never stopped working. A "moody" ruin full of undead (Walking Flesh, Walking Skin, Walking Flatheads); new rooms appear now and then, as if the castle were alive. The village of **Bahyum** next door posts a daily **"Today's Castle Mood"** tracker. When the mood maxes out, undead spill onto the plains and every adventurer is called. Favorite site for adventurers, bandits and researchers. Also called **Moody Castle**; its bandits are Wood People bandits (see Factions).
-- **Buhraies Plains** (the plateau north-east of Forway) — a 2 km-high cliff-plateau raised by the Buhraies; erosion doesn't touch it, soul energy does. Covered in pink-red **Wood People** forests. The **East Dip** collapsed long ago (how humans escaped); the **South Dip** road was blown up in 572 A.G.
+- **Buhraies Plains** (the plateau north-east of Forway) — a 2 km-high cliff-plateau raised by the Buhraies; erosion doesn't touch it, soul energy does. Covered in pink-red **Wood People** forests. The **East Dip** collapsed long ago (how humans escaped); the **South Dip** road was blown up in 572 A.G. New roads were built into the cliff side near the old ones; the Forway to Bahyum road climbs it.
 - **Hifuna** (row 1–2 across the north) — an irradiated wasteland made by Finaies meteors. Everything that lives there mutates into a bigger, nastier "Hash" version, and nothing there is safe to eat. The radiation also leeched into the ocean, mostly east of Hifuna, and spread through the ecosystem; with nobody controlling who goes in or out, Hash animals and plants turn up far from it, more rarely the farther away. **Walking Heart** stones grow here. Exile destination for the worst criminals.
 - **Lukewarm Lake** — Buhraies-dug lake; its giant **Fihi** eat people.
 - **Nari Caverns** (under Blood) — home of the protected **Nari Worms**. Noise causes tremors. The **Deep Hole Chamber** is rumored to hold the Queen Nari Worm and chunks of every mineral.
@@ -15,7 +15,7 @@ The wild between the cities is where West March parties earn their balls.
 - **Aldemeri** — once the biggest livestock and farm region of the ancients; now ruined plains with bandits, Cruros and small farming villages.
 - **Endlessboil** — a forever-boiling lake on Endlessfog's mountain, made by the Buhraies to change the island's climate.
 - **Sweetlake Sweet Sting Nest** — an island of giant bee nests and huge flowers. Deadly unless you wear a Sweet Sting costume.
-- **Woodland** — dense forest west of Sweetlake full of Tree Trunks (Trunk People) that grow more aggressive the farther south-west you go, as if trained to keep humans out.
+- **Woodland** — dense forest west of Sweetlake full of Trunk People that grow more aggressive the farther south-west you go, as if trained to keep humans out.
 - **Newland** (across the eastern sea) — a land of giant mammals ruled by **giant sloths**. Lots to explore and eat.
 - **Whiteland** (south pole) — home of the White Roundies. Nobody goes unless they're running from everyone.
 - **Sunland** — unexplored far north-west.

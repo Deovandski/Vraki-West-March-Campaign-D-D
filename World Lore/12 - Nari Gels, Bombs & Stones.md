@@ -27,7 +27,7 @@ The market is cutthroat; new gels sometimes ship with buyers as the testers.
 | **Winga Flight** | Winga parts | Light bones, feathers → arms become wings, you can glide → beak, faster flight, lose speech → nearly a Winga | 35–55 |
 | **Winga Skin** | Winga feathers | Feather hair → feathered body, claws → cold-proof → smothered in feathers | 25–55 |
 | **Wooly Skin** | Wooly skin, gyut milk | Wool hair → horns, deep voice → covered → hooves and tail. The most customized gel around | 25–35 |
-| **Water Breath** | Fish gills, seawater | Malformed gills → breathe water while swimming (no air) → breathe water standing still → fish-person in swamp water | 35–105 |
+| **Water Breath** | Fish gills, seawater | Malformed gills → breathe water while swimming (no air) → breathe water perfectly, but keep swimming → breathe standing still, even in murky water | 35–105 |
 | **No Breath** | Lakata, Fihi gills, Barina lungs | Hold breath ~1 min → neck gills, mute, ~6 min → ~20 min underwater → can't breathe air | 55–75 |
 | **Water Walk** | Egua hoof and leg hair | Walk on water (light → human → Darfaries weight) → hooves | 45–65 |
 | **Wozen Smell** | Wozen nose and whiskers | Keen smell → track a scent → identify anyone by smell (nosebleeds, vomiting) → overload | 125–185 |

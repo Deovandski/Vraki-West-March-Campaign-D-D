@@ -17,7 +17,7 @@ There are no gods and no "magic" in Vraki — there is **Soul Energy**, and ever
 - Recharged by **emotions** and **eating** (eating something alive absorbs some of its soul energy). On average you recover about **one nari stone's worth a day**.
 - You can **expand** your soul's capacity with training, like exercise. The rich tend to have small souls — they just buy nari stones.
 - Your **badge** shows your current SE (only to you).
-- SE comes in **tiers** (I, II, III… X and up). Each tier needs double the energy of the one before it: **1 nari stone for Tier I, 2 for Tier II, 4 for Tier III, 8 for Tier IV…**
+- SE comes in **tiers** (I, II, III… X and up). Each tier needs double the energy of the one before it: **1 nari stone for Tier I, 2 for Tier II, 4 for Tier III, 8 for Tier IV…** Nobody reaches Tier X on their own soul energy; nari stones can push past it, at ruinous cost and risk.
 
 ## Interfaces
 An **interface** turns soul energy into an effect. Many creatures have one built into their bodies (a Bagarisa's fire tusks, a Crocus's invisibility). People use these:
