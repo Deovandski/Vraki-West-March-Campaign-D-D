@@ -36,15 +36,11 @@
   // A road is its two ends and its via; pairKey names the two ends either way round.
   const pairKey = (a, b) => [key(a), key(b)].sort().join("-");
   const sameRoad = (r, l) => pairKey(r.from, r.to) === pairKey(l.from, l.to) && key(r.via) === key(l.via);
-  // The roads between the two ends of a leg, shortest first.
-  const roadsFor = (data, l) => data.map.routes.filter((r) => pairKey(r.from, r.to) === pairKey(l.from, l.to)).sort((x, y) => x.circles - y.circles);
-  // A road's name for a choice: "15 circles" or "17 circles, by Sandwich".
-  const roadName = (r) => (r.via ? __("{circles}, by {place}", { circles: circles(r.circles), place: nm(r.via) }) : circles(r.circles));
 
   // Fewest circles from a to b. Returns { circles, legs: [{from, to, via, circles, region, look}] } or null.
-  // roads picks one road where two join the same places: { "endlessfog-triangle": "sandwich" } (a via's key,
-  // or "-" for the road with no via). Without a pick the shorter road is taken.
-  function find(data, a, b, roads) {
+  // Players pick where they're going, never the road (Deovandski, 2026-12-19): where two roads join the same
+  // places the shorter is taken, and each leg carries its road's via so it's drawn and described as that road.
+  function find(data, a, b) {
     const all = places(data);
     const A = all.find((p) => same(p, a)), B = all.find((p) => same(p, b));
     if (!A || !B || A === B) return null;
@@ -57,8 +53,6 @@
       data.map.routes.forEach((r) => {
         const v = r.from === u ? r.to : r.to === u ? r.from : null;
         if (v === null || done.has(v)) return;
-        const pick = roads && roads[pairKey(r.from, r.to)];
-        if (pick && (key(r.via) || "-") !== pick) return;
         const d = dist[u] + r.circles;
         if (dist[v] == null || d < dist[v]) { dist[v] = d; prev[v] = { u, r }; }
       });
@@ -91,17 +85,10 @@
   function describe(res, data) {
     const n = res.circles;
     const leg = (l) => data.map.routes.find((r) => sameRoad(r, l)) || {};
-    // A leg with another road between the same places gets a choice of road.
-    const choose = (l) => {
-      const all = roadsFor(data, l);
-      if (all.length < 2) return "";
-      const k = pairKey(l.from, l.to);
-      return ` <label class="rf-road"><span class="sr">${__("Road from {from} to {to}", { from: esc(nm(l.from)), to: esc(nm(l.to)) })}</span><select data-bind="mapRoute.roads.${k}" data-rerender>${all.map((r) => `<option value="${esc(key(r.via) || "-")}"${key(r.via) === key(l.via) ? " selected" : ""}>${esc(roadName(r))}</option>`).join("")}</select></label>`;
-    };
     const via = (l) => (l.via ? " " + __("(by {place})", { place: esc(nm(l.via)) }) : "");
     return `<p class="rf-total"><b>${esc(nm(res.from))} ${VW.i18n.arrow} ${esc(nm(res.to))}: ${circles(n)}</b>${res.legs.length > 1 ? ` <span class="muted">(${res.legs.map((l) => l.circles).join(" + ")})</span>` : ""}</p>
       <p class="rf-days">${__("{fast} days at Fast · {std} at Standard · {slow} at Slow", { fast: n, std: n * 2, slow: n * 3 })}</p>
-      <ol class="rf-legs">${res.legs.map((l) => `<li>${esc(nm(l.from))} ${VW.i18n.arrow} ${esc(nm(l.to))}${via(l)}: ${circles(l.circles)} <span class="muted">(${esc(leg(l).lookL || l.look)}${l.region ? "; " + esc(leg(l).regionL || l.region) : ""})</span>${choose(l)}</li>`).join("")}</ol>`;
+      <ol class="rf-legs">${res.legs.map((l) => `<li>${esc(nm(l.from))} ${VW.i18n.arrow} ${esc(nm(l.to))}${via(l)}: ${circles(l.circles)} <span class="muted">(${esc(leg(l).lookL || l.look)}${l.region ? "; " + esc(leg(l).regionL || l.region) : ""})</span></li>`).join("")}</ol>`;
   }
 
   // The map viewer's own words (its buttons and help), passed in through data-text.
@@ -142,9 +129,9 @@
   // The LayerMap component's script and stylesheet, loaded the first time the map page opens (VW.loadOnce).
   const layerMap = () => VW.loadOnce("LayerMap", WORLD.js, WORLD.css);
 
-  VW.routes = { places, find, toCircles, describe, regionId, MAP, viewerText, world, circleIds, roadsFor };
-  // The route picked on the travel map page, with its choice of road where two join the same places.
-  const picked = (data) => { const r = store.state.mapRoute; return find(data, r.from, r.to, r.roads); };
+  VW.routes = { places, find, toCircles, describe, regionId, MAP, viewerText, world, circleIds };
+  // The route picked on the travel map page.
+  const picked = (data) => { const r = store.state.mapRoute; return find(data, r.from, r.to); };
 
   /* ---------------- the map page ---------------- */
   async function render(m) {
