@@ -57,7 +57,7 @@ The party can push one step faster than the DM's knob (Slow → Standard, Standa
 
 ## Ferries, elevators, boats and mail
 - The **Deltacross ferry** and the **Waterfall elevators** don't add time; they cost balls (see World Lore: Money).
-- **Boats** along the coast or between islands are usually a good fit for **Fast**. Passage costs about 5 pearls per person per circle on a merchant boat.
+- **Boats** along the coast, between islands, across the lakes and up the rivers are usually a good fit for **Fast**. Passage costs about 5 pearls per person per circle on a merchant boat. Every waterway is **deep blue** on the map: the DM's travel planner marks those circles as boat legs, starts them at Fast and adds up the passage.
 - **Winga mail** flies faster than people: it arrives in about **half the days the trip would take by road** (the lore's ruling; a Winga flies about 130 km a day).
 
 ## Quick reference

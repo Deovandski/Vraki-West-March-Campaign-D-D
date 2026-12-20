@@ -2,9 +2,10 @@
    The road circles are the series' official road tracking tool, and their source of truth is the HusbandOutWorld
    repo's content/world-map.json (published as https://www.husbandoutworld.com/data/world-map.json): every circle's
    X/Y, colour and number, and every road's circles. The "Route lengths" and "Off the edge" tables of Maps/README.md
-   take their circle counts from it; never change a count there by hand.
+   take their circle counts from it, and the route tables' "On the map" words (each road's "look", issue #82); never
+   change either there by hand.
 
-     node tools/world-map.js sync [file]      copy the file's counts into Maps/README.md (default: data/world-map.json)
+     node tools/world-map.js sync [file]      copy the file's counts and looks into Maps/README.md (default: data/world-map.json)
      node tools/world-map.js check [file]     only say where they disagree
 
    The Pages workflow runs sync before it builds anything, so the site always shows the lore file's counts; running
@@ -54,30 +55,34 @@ const lanesOf = (map) => (map.lanes || []).filter((l) => l.from);
 const laneFor = (lanes, from, heading) => lanes.find((x) => key(x.from) === key(from) && key(x.heading).startsWith(key(heading).slice(0, 4)));
 
 if (cmd === "sync") {
-  // Rewrites only the Circles cell of rows whose road or lane is in the file with another count.
+  // Rewrites only the Circles cell (and a road's "On the map" cell) of rows whose road or lane is in the file with
+  // another count (or look).
   const theirsBy = new Map((map.routes || []).map((r) => [roadOf(r), r]));
   const lanes = lanesOf(map);
-  let table = null, changed = 0;
+  let table = null, lookCol = -1, changed = 0;
   const lines = fs.readFileSync(MD, "utf8").split("\n").map((line) => {
     if (!/^\|/.test(line)) { table = null; return line; }
     const cells = line.split("|").slice(1, -1).map((c) => c.trim());
     if (!table) {   // the header row says which table this is
       const h = cells.map((c) => c.toLowerCase());
       table = h[0] === "from" && h[1] === "to" && /^circles/.test(h[2]) ? "routes" : h[0] === "from" && h[1] === "heading" && /edge/.test(h[2]) ? "lanes" : "other";
+      lookCol = h.findIndex((c) => /on the map/.test(c));
       return line;
     }
     if (table === "other" || /^-+$/.test(cells[0].replace(/:/g, ""))) return line;
     const ends = () => { const [a, v1] = P.splitVia(cells[0]), [b, v2] = P.splitVia(cells[1]); return pair(a, b, v1 || v2); };
     const t = table === "routes" ? theirsBy.get(ends()) : laneFor(lanes, cells[0], cells[1]);
     const n = parseInt(cells[2], 10);
-    if (!t || !Number.isFinite(n) || t.circles === n) return line;
-    console.log(`  ${cells[0]} → ${cells[1]}: ${n} → ${t.circles}`);
+    if (!t || !Number.isFinite(n)) return line;
+    const look = lookCol >= 0 && t.look && cells[lookCol] !== t.look;
+    if (t.circles === n && !look) return line;
+    if (t.circles !== n) { console.log(`  ${cells[0]} → ${cells[1]}: ${n} → ${t.circles}`); cells[2] = String(t.circles); }
+    if (look) { console.log(`  ${cells[0]} → ${cells[1]}: "${cells[lookCol]}" → "${t.look}"`); cells[lookCol] = t.look; }
     changed++;
-    cells[2] = String(t.circles);
     return "| " + cells.join(" | ") + " |";
   });
   if (changed) fs.writeFileSync(MD, lines.join("\n"));
-  console.log(changed ? `Copied ${changed} circle count${changed === 1 ? "" : "s"} from world-map.json into Maps/README.md.` : "Maps/README.md already has world-map.json's circle counts.");
+  console.log(changed ? `Copied ${changed} row${changed === 1 ? "" : "s"} (counts and looks) from world-map.json into Maps/README.md.` : "Maps/README.md already has world-map.json's circle counts and looks.");
 }
 
 const { routes, edges } = P.parseRoutes(fs.readFileSync(MD, "utf8"));
@@ -92,6 +97,7 @@ routes.forEach((r) => {
   const t = theirs.get(roadOf(r));
   if (!t) return say(`${named(r)} is in the route table but not in world-map.json.`);
   if (t.circles !== r.circles) say(`${named(r)}: ${r.circles} circles in the route table, ${t.circles} in world-map.json.`);
+  if (t.look && r.look !== t.look) say(`${named(r)}: "${r.look}" on the map in the route table, "${t.look}" in world-map.json.`);
   if ((t.ids || []).length !== t.circles) say(`${named(r)}: world-map.json counts ${t.circles} circles but lists ${(t.ids || []).length} circle numbers for it.`);
 });
 theirs.forEach((t, k) => { if (!ours.has(k)) say(`${named(t)} is in world-map.json but not in the route table.`); });

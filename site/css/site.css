@@ -407,6 +407,10 @@ input[type="checkbox"], input[type="radio"] { width: 18px; height: 18px; accent-
 .circle-detail { margin: 6px 0 18px; }
 .cd-head { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; }
 .cd-head h2 { margin: 0; font-size: 24px; }
+/* boat legs (issue #82): the lore map's deep blue for water */
+.circle.boat { border-color: #1c3a9e; border-style: double; border-width: 5px; }
+.cd-boat { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin: 8px 0; }
+.boat-tag { padding: 1px 8px; border-radius: 999px; font-weight: 600; color: #fff; background: #1c3a9e; }
 /* a circle's danger (issue #76): the lore map's colours for 1 Low, 2 Watch out, 3 High */
 .cd-danger { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin: 8px 0; }
 .cd-danger .lvl { padding: 1px 8px; border-radius: 999px; font-weight: 600; color: #1d1d1d; background: #f2d15c; }
