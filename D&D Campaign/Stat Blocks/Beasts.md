@@ -144,4 +144,3 @@ AC 12 · HP 19 · climb 30 ft
 ## Monica Swarm (CR 2) — lower plains
 AC 12 · HP 30 · swarm, fly 30 ft
 - **Strip Flesh.** Swarm attack: 2d6 piercing to creatures in its space; a corpse is stripped in hours.
-- **Storm Warning.** A blue wall of them means a storm within the day.

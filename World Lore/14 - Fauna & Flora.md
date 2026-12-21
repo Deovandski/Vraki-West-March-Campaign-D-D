@@ -34,6 +34,7 @@ Any fauna, fish included, and any plant can mutate into a **Hash** variant (see 
 ## Flora
 - **Basi** — Freeish berry crushed into a thick, earthy, bittersweet pulp. Cheap and filling.
 - **Black Sapphire** (black wood) — endangered tree that kills life around it; the best soul energy container.
+- **Buzeta** — the mango of the southern forests (the Freeish Forests and Woodland): a fruit of about 9 cm and 150 g, 80% of it edible. A tree takes about ten months to give a harvest, so none of it goes to waste: it's dried for food stocks, road snacks and baking, pressed into juice, or fermented into **Buzeta Hard Juice**.
 - **Cadioca** — cassava-like root, poisonous raw; soaked, dried and fried. Farmed in Freeish.
 - **Carbey** — the staple grass; sets the base value of a pearl; Egua fodder.
 - **Cocona** — invasive Buhraies fruit with unpredictable water and flavor; gel base.
