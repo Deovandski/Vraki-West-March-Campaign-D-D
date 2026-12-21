@@ -19,6 +19,8 @@ Every gel comes in four **tiers**: **I Cosmetic · II Localized · III Regional 
 
 The market is cutthroat; new gels sometimes ship with buyers as the testers.
 
+Every kingdom and Forway has **Nari Gel shops**: a shop sells its gels at full price, and makes one for less when the customer brings its ingredient (Zanfuku eyes for a night-sight gel, Hotasol glow, a Rakuja vine for Rakuja Gel). Making a gel is the shop's craft, not a fisher's.
+
 | Gel | Made with | What it does (Tier I → IV) | Price (pearls / ~200 g) |
 |---|---|---|---|
 | **Nari Refresher** | Molten worm shell, nari, Sweetlake water | Antidote to all gel effects of its tier; mild healing | 40–70 |
@@ -48,6 +50,8 @@ The market is cutthroat; new gels sometimes ship with buyers as the testers.
 | **Skin Melt** (Tier II+ banned) | Girdol, seawater, Wood People sap | Laxative → vomit, hair removal → blisters and burns → melts away | 30–60 |
 | **Mind Enabler** (banned) | Koalin brain, eyes, mustache | Confusion → memories and dreams mix → can't form memories → coma | 145–205 (black market) |
 | **Sore Mind** | Sorefaries amygdala | Euphoria → overwhelming → bad trip, split personality → lasting personality change | 450–750 |
+| **Rakuja Gel** | Rakuja vine sap (the vine's own antifreeze) | Rubbed on gear, no frost or ice for about a day (hands smell of passion fruit) → nimble hands or feet in the snow, no frostbite (faintly yellow-green skin) → swallowed, swim in winter water for a while (yellow lips and nails) → no harm from the cold for about a day, even in ice water (passion-fruit yellow skin, sticky sweet sap for sweat). *Ice fishers at the foot of Gandew and Fuhrair invented it.* | ~32 (about 8 a Tier I dose) |
+| **Lure Glow Gel** | Hotasol glow | Rubbed on a lure, it glows yellow through the night like a courting Hotasol, and at dusk and at night the fish that eat Hotasol (Fihi, Luchuka, Rusiara, Botoruka, Tarukapa) follow it → glowing hands, enough to tie a knot or read a chart → swallowed, belly and chest glow at night and can't be put out, drawing those fish and bigger hunters → the whole body glows for about a day, and every predator that hunts by sight finds you. *Invented by a fisherman, but nobody knows where: many stories, many fishermen, so many versions (how big it glows, the kind of light).* | ~24 (about 6 a Tier I dose) |
 | **Big Winga** | Big Winga flesh | Become a giant intelligent bird (used by embassy guards; source is a secret) | not for sale |
 
 ## Walking Heart stones (banned)

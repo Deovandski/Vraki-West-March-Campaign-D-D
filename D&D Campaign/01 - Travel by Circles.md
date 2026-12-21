@@ -34,7 +34,7 @@ Each day has four **shifts**, kept from the Alpha campaign:
 | **Afternoon** | 12pm–6pm | Players choose actions. The DM may roll for events. |
 | **Night** | 6pm–12am | Players choose actions. The DM rolls for events. |
 
-Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage**, **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.
+Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage** (or **fish**: [Fishing](11%20-%20Fishing.md)), **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.
 
 Event rolls are in [Events & Encounters](07%20-%20Events%20&%20Encounters.md). To keep long trips quick, the DM can roll **once per circle** instead of every shift — another knob.
 
