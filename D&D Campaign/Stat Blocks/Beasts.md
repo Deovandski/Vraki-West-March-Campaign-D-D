@@ -65,7 +65,7 @@ AC 13 · HP 65
 - **Random Mutation (Recharge 5–6).** Gains one for 1 minute: +2 AC · +2d6 damage · +20 ft speed · resistance to a random damage type.
 - **Body Explosion.** When reduced to 0 HP, explodes: 4d6 fire in 15 ft, DC 13 Dex half. Leaves a crater.
 
-## Koalin (CR 1) — eastern grasslands
+## Koalin (CR 1) — Sanbi and Cruro Forests, also the lowlands
 AC 12 · HP 40
 - **Dread Aura.** Creatures that start their turn within 30 ft: DC 12 Wis save or frightened until the start of their next turn.
 - **Bigger Looking.** Illusion: appears Large.
@@ -80,7 +80,7 @@ AC 14 · HP 55 · fly 40 ft
 - **Pincher Copy.** Reaction: a spectral pincer duplicate gives +2 AC for 1 round.
 - **Costume Blind.** Ignores creatures in a convincing Sweet Sting costume.
 
-## Crazed Muckman (CR 3) — Blood, Freeish
+## Crazed Muckman (CR 3) — Woodland, also the Freeish Forests
 AC 13 · HP 75
 - **Slam.** +6 to hit, 2d8+4 bludgeoning.
 - **Mutate (Recharge 5–6).** Gains one: +2 AC · +2d6 damage · +20 ft speed · resistance to a random type.
@@ -102,7 +102,7 @@ AC 15 · HP 95 · fly 80 ft
 - **Air Shield.** Reaction: +3 AC against one ranged attack.
 - **Sky Hunter.** Advantage on sight Perception; senses living creatures within 120 ft.
 
-## Shapeshifter (CR 4) — west of Blood
+## Shapeshifter (CR 4) — Woodland
 AC 12 · HP 70 · amorphous
 - **Mimic.** Assumes the form and voice of a Medium or smaller creature it has touched (DC 15 Insight to spot something off).
 - **Engulf.** +5 to hit, 2d6+3 bludgeoning and grappled; 2d6 acid each turn while grappled.
@@ -116,7 +116,7 @@ AC 13 · HP 22 · Small
 - **Deaf, Talks in Light.** Can't hear; communicates with colors.
 - In Freeish they're street lights and guards; groups of 6+ can set a village on fire.
 
-## Flinga (CR 6) — the skies
+## Flinga (CR 6) — from Hifuna, seen everywhere, never lands
 AC 15 · HP 110 · fly 120 ft
 - **Stunning Scream (Recharge 5–6).** 60-ft cone, DC 15 Con save or stunned 1 round.
 - **Gust Stream.** 60-ft line, DC 15 Str save or pushed 30 ft and knocked prone.
