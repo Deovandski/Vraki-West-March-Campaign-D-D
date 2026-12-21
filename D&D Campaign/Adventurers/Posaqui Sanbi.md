@@ -1,6 +1,6 @@
 # Posaqui Sanbi — Level 3 Bard (Glamour)
 **People:** Human · **Class:** Bard (College of Glamour) · **Background:** Information Broker · **Alignment:** Neutral · **Rank:** Pearl
-**Interface:** Darfaries · **Soul Points:** 3
+**Interface:** Darfaries · **Soul Points:** 3 · **Height:** 144 cm
 
 **AC** 14 · **HP** 22 · **Speed** 30 ft
 **STR** 8 · **DEX** 14 · **CON** 12 · **INT** 13 · **WIS** 10 · **CHA** 18
