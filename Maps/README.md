@@ -15,7 +15,7 @@ The table map for the West March: the world map with **circles drawn along the r
 3. **Keep a shared copy** and mark the circles your parties have traveled or explored. DMs can draw new circles as parties push into unknown land. On the website's travel map, the DM can mark a route's circles as traveled, and the marks stay in that browser.
 
 ### Circle numbers: the road tracking tool
-These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map *is* that map, copied from the lore site on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages, landmarks, water and economic regions too, and the **Factions** and **Danger types** layers (who holds each area, where bandits and nature are the danger, and the Hash bands): tick them in the map's Layers list.
+These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map *is* that map, copied from the lore site on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages and landmarks too; the **Regions** (Forests, Highlands, Lowlands, Open Land, Swamps, Water and Economic); **Fauna, Flora and Beasts** (where each creature and plant of the lore lives, one entry at a time); the **Factions** and **Danger types** layers (who holds each area, where bandits and nature are the danger, and the Hash bands); and the lands past the map's edge (Newland, Whiteland, Woodland and Sunland). Tick them in the map's Layers list.
 
 **The circle counts and the "On the map" colours below come from that file; don't change them by hand.** A road changes in the HusbandOutWorld repo (`content/world-map.json`, where road counts are Deovandski's to rule). Every deploy copies the new counts and colours into this table before it builds the site, and `node tools/world-map.js sync` does the same here, to commit.
 
@@ -78,17 +78,20 @@ Roads to the villages, ruled on 2026-12-13 (Triangle to Sandwich, and the boat l
 | Fork Point | Forway | 1 | grey | Forway Plains & Roads |
 
 ### Off the edge of the map
-These lanes run off the map. The count is to the edge; the DM decides how far the rest is.
+These lanes run off the map toward the lands past its edge: **Newland** in the east, **Whiteland** in the south, **Woodland** in the south-west and **Sunland** in the north-west (the lore map's lands past the edge, where each lane's line says which land it leads to). The count is to the edge; the DM decides how far the rest is.
 
-| From | Heading | Circles to the edge |
-|---|---|---|
-| Tastyleaf | east, toward Newland | 7 |
-| Endlessfog | east, toward Newland | 12 |
-| Triangle | south | 3 |
-| Freeish | south-west, along the coast | 8 |
-| SweetLake | west | 2 |
+| From | Heading | Circles to the edge | Leads to | Nature there |
+|---|---|---|---|---|
+| Tastyleaf | east, toward Newland | 7 | Newland | 3, High |
+| Endlessfog | east, toward Newland | 12 | Newland | 3, High |
+| Triangle | south, toward Whiteland | 3 | Whiteland | 2, Watch out |
+| Freeish | south-west, along the coast, toward Whiteland | 8 | Whiteland | 2, Watch out |
+| SweetLake | west, toward Woodland | 2 | Woodland | 2, Watch out |
+| Gandew | north-west, toward Sunland | 4 | Sunland | 3, High |
 
-A deep blue lane also branches south from the Sanbi–Endlessfog lane (where it meets the Triangle lane) and ends in open sea after 11 circles.
+A second lane to **Woodland** leaves circle 216 on the SweetLake to Blood road, follows the lake's south shore and runs straight south-west off the map. A deep blue lane also branches south from the Sanbi–Endlessfog lane (where it meets the Triangle lane) and ends in open sea after 11 circles. The two Hifuna roads (from Flatland and from Tastyleaf) end at circles 1 and 3, in Hifuna itself.
+
+**Trips past the edge.** Past the last circle, the road's own danger no longer counts: roll encounters at the **nature** level of the land the lane leads to, as the [encounter range](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) says for a circle (the lore map's dialog for each land gives it). **Newland** is 3, High. **Whiteland** is 2, Watch out. **Woodland** is 2, Watch out. **Sunland** is 3, High: nothing but desert as far as anyone has seen, and very harsh on the body (use the desert rules in [Dangerous Places](../D&D%20Campaign/08%20-%20Dangerous%20Places.md)).
 
 ## World maps
 The [#HusbandOutWorld repo](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy/Behind%20The%20Scenes/Illustrations/World%20Map) has the full-resolution world map (with and without names), the metadata map (populations, altitudes, villages), a Sanbi city map, embassy art, and the global map of the western continent. The metadata map's kilometer labels are canon, but you don't need them at the table.
