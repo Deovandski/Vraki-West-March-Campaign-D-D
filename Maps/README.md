@@ -26,26 +26,26 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 
 | From | To | Circles | On the map | Encounter table |
 |---|---|---|---|---|
-| Forway | Sanbi | 6 | cyan | Forway Plains & Roads |
-| Forway | Flatland | 7 | purple | Forway Plains & Roads |
-| Forway | Deltacross | 7 | grey | Forway Plains & Roads |
+| Forway | Sanbi | 6 | cyan | Delta & Sanbi Forests |
+| Forway | Flatland | 7 | purple | The Plains |
+| Forway | Deltacross | 7 | grey | Delta & Sanbi Forests |
 | Forway | Bahyum | 9 | red | Buhraies Plains |
 | Forway | Triangle | 14 | deep blue, past Forway's lighthouse | Sea & Islands |
 | Bahyum | Tolerideme | 4 | red | Buhraies Plains |
 | Tolerideme | Wingarest | 3 | deep blue | Buhraies Plains |
 | Tolerideme | Waterfall | 3 | deep blue | Buhraies Plains |
 | Waterfall | Wingarest | 4 | deep blue | Buhraies Plains |
-| Sanbi | Waterfall | 5 | deep blue | Sanbi Coast & Swamps |
-| Sanbi | Cruro | 10 | deep blue | Sanbi Coast & Swamps |
-| Waterfall | Cruro | 10 | deep blue | Sanbi Coast & Swamps |
-| Cruro | Tastyleaf | 5 | deep blue | Sanbi Coast & Swamps |
-| Tastyleaf | Hifuna | 6 | deep blue, then light blue, to the north edge | Hifuna & the Far North |
-| Flatland | Gandew | 10 | yellow | Desert |
-| Flatland | Sundeath | 18 | yellow | Desert |
-| Gandew | Sundeath | 19 | yellow | Desert |
-| Flatland | Fuhrair | 5 | white | Desert |
-| Flatland | Hifuna | 11 | deep blue across the lake, then grey to the north edge | Hifuna & the Far North |
-| Old Fuhrair | Freeish | 13 | white | Freeish Forests |
+| Sanbi | Waterfall | 5 | deep blue | Lakes & Rivers |
+| Sanbi | Cruro | 10 | deep blue | Cruro Swamps & Sanbi Coast |
+| Waterfall | Cruro | 10 | deep blue | Cruro Swamps & Sanbi Coast |
+| Cruro | Tastyleaf | 5 | deep blue | Cruro Swamps & Sanbi Coast |
+| Tastyleaf | Hifuna | 6 | deep blue, then light blue, to the north edge | Hifuna |
+| Flatland | Gandew | 10 | yellow | Gandew Desert |
+| Flatland | Sundeath | 18 | yellow | Gandew Desert |
+| Gandew | Sundeath | 19 | yellow | Gandew Desert |
+| Flatland | Fuhrair | 5 | white | Fuhrair Mountains |
+| Flatland | Hifuna | 11 | deep blue across the lake, then grey to the north edge | Hifuna |
+| Old Fuhrair | Freeish | 13 | white | Fuhrair Mountains |
 | Sundeath | SweetLake | 7 | yellow, orange, then deep blue across SweetLake | Freeish Forests |
 | Sundeath | Blood | 10 | yellow, then orange | Freeish Forests |
 | SweetLake | Blood | 8 | deep blue across SweetLake, then orange | Freeish Forests |
@@ -73,9 +73,9 @@ Roads to the villages, ruled on 2026-12-13 (Triangle to Sandwich, and the boat l
 | Sandwich | Endlessfog | 11 | deep blue | Sea & Islands |
 | Sandwich | Sanbi | 17 | deep blue | Sea & Islands |
 | Sandwich | Triangle | 8 | deep blue | Sea & Islands |
-| Deltacross | Minala | 3 | deep blue, up the river | Forway Plains & Roads |
-| Minala | Fork Point | 3 | deep blue, up the river | Forway Plains & Roads |
-| Fork Point | Forway | 1 | grey | Forway Plains & Roads |
+| Deltacross | Minala | 3 | deep blue, up the river | Lakes & Rivers |
+| Minala | Fork Point | 3 | deep blue, up the river | Lakes & Rivers |
+| Fork Point | Forway | 1 | grey | The Plains |
 
 ### Off the edge of the map
 These lanes run off the map. The count is to the edge; the DM decides how far the rest is.

@@ -184,12 +184,24 @@
         if (reg && nums) reg.hash = parseInt(nums[2] || nums[1], 10);
       });
     });
+    // The band table (issue #86): | Hash band | Hash on a d100 | … | → hashBands[band], the highest d100 roll that's
+    // Hash on a circle in that band. A road circle's own band (land or water, from the lore map) sets its Hash roll.
+    const hashBands = {};
+    parseTables(md).forEach((t) => {
+      const bc = t.head.findIndex((h) => /^hash band$/i.test(stripMd(h))), dc = t.head.findIndex((h) => /d100/i.test(stripMd(h)));
+      if (bc < 0 || dc < 0) return;
+      t.rows.forEach((row) => {
+        const band = /^(\d)/.exec(stripMd(row[bc] || "").trim());
+        const nums = /(\d+)(?:\s*[–-]\s*(\d+))?/.exec(stripMd(row[dc] || ""));
+        if (band && nums) hashBands[band[1]] = parseInt(nums[2] || nums[1], 10);
+      });
+    });
     const r = md.split(/^## /m).find((s) => /^Rumors/i.test(s));
     const rumorLines = r ? r.split("\n").slice(1).filter((l) => l.trim()) : [];
     const rumors = splitRumors(rumorLines.join(" "));
     // The event roll line, so the tool can quote it.
     const roll = (/\*\*Event roll \(d6\):\*\*(.*)/.exec(md) || [])[1] || "";
-    return { regions, rumors, rumorLines, eventRoll: stripMd(roll) };
+    return { regions, hashBands, rumors, rumorLines, eventRoll: stripMd(roll) };
   }
 
   // "1. "…" 2. "…" 12–20. …" -> ["…", "…", …] (also used on the translated line). A range fills every
