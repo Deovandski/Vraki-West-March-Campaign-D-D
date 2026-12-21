@@ -19,7 +19,7 @@ Any fauna, fish included, and any plant can mutate into a **Hash** variant (see 
 - **Barina** — pond frog with toxic gas from an explosive tail, spike-throwing back and camouflage. Its lungs and glands go into gels.
 - **Crocus** — chunky, cute, mean-biting alligators of the Sanbi–Tastyleaf swamps; spike bursts, hardened skin, light-bending invisibility. Ancestors of the Cruros.
 - **Fatupari** — a scary-looking but dumb giant tree boa; it launches itself and hovers. Tear its pink webbing to stop its magic. Bitter meat, waterproof hide.
-- **Fihi** — platypus-eel fish that absorb and release elemental energy and shock things. The huge ones in Lukewarm Lake and Flatland's lake eat people.
+- **Fihi** — platypus-eel fish that absorb and release elemental energy and shock things. The huge ones in Lukewarm Lake (Flatland's Abandoned Dock is on it) eat people.
 - **Sanbi** — tuna-like fish that give people migraines with radio waves and shed fake lips and tails as decoys. It takes a strong fisher to land two a day — unless you're from the one family the True Sanbi King blessed.
 - **Ptaina** — deep fish with a purple glowing head; ultrasonic stuns, compass-scrambling.
 - **Sayna** — fennec fox with horned-lizard armor; goofy and friendly ("Pohw-pohhhww!"). Hears for a mile, spots invisible things and sand worms. Sacred in Sundeath; a top export.
