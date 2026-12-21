@@ -56,7 +56,7 @@ Add loot: Bagarisa meat and hides, Wood People vines and wood, chitin, rare nari
 5. **Missing Person: the Tea-Drinkers' Recruit** — Borrow the badge, find him, bring him back. 5 amethysts.
 6. **Sand Worm Season** — Escort chitin hunters out of Flatland (a Sayna is provided). 7 amethysts + chitin share.
 7. **Wood People Control** — Herd or paralyze a Wood People grove that wandered onto a Tolerideme road. 5 amethysts + vines.
-8. **Koalin Problem** — Farmers in the eastern grasslands are losing their minds. Do NOT harvest the brains. 8 amethysts.
+8. **Koalin Problem** — Farmers by the Sanbi forests are losing their minds. Do NOT harvest the brains. 8 amethysts.
 9. **Cargo: Nari Gels to Waterfall** — Fragile, expensive, and someone wants them. 6 amethysts.
 10. **Bounty: The Bagarisa Brothers' Recruiter** — Bring him to the embassy alive. 1 aquamarine.
 11. **Lansha Herd** — A Lansha herd is trampling Cruro-border farms. 5 amethysts.
