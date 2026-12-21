@@ -64,10 +64,10 @@ Hifuna & the Far North has no roll: its own table already brings Hash creatures.
 
 | Hash band | Hash on a d100 | Waters |
 |---|---|---|
-| 1, Most | 01–25 | Hifuna Lakes (around Hifuna), Badwater (the ocean east of Hifuna), and the north end of Lukewarm Lake |
+| 1, Most | 01–25 | Hifuna Lakes (around Hifuna) and Badwater (the ocean east of Hifuna) |
 | 2, Often | 01–15 | Lukewarm Lake, the Cruro Swamps (Sanbi to Tastyleaf), Eastreach (the east coast from the Aldemeri headland up to Tastyleaf) |
 | 3, Sometimes | 01–10 | Tolerideme Sea (the lakes on the plateau), the Forkwaters (the rivers west and south of Forway), Newland Crossing (the open ocean east) |
-| 4, Rare | 01–05 | Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater (around Endlessfog), the Shared Delta, the Midridge Ponds, Boiling Lake |
+| 4, Rare | 01–05 | Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater (around Endlessfog), the Shared Delta, the Midridge Ponds (the ponds toward Sundeath), the Flatland Lakes (the ponds in Flatland's oasis), Boiling Lake |
 | 5, Rarest | 01 | Freeish Bay, the Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, the Whiteland Sea. **Fost Run: never**, the Fost stones keep Hash fish out |
 
 The Fost stones in the water are also why the Tolerideme Sea, Sanbi Bay and Aldemeri Reach sit lower than their distance from Hifuna alone would put them.
