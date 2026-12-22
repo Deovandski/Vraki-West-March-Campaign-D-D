@@ -22,6 +22,7 @@
       [D + "04 - Nari Gels & Gear.md", "Nari gels & gear"],
       [D + "05 - Death, Revival & Debt.md", "Death, revival & debt"],
       [D + "06 - Quest Board.md", "Quest board"],
+      [D + "11 - Fishing.md", "Fishing"],
       [D + "09 - Factions & Reputation.md", "Factions & reputation"]
     ] },
     { id: "pregens", title: "Adventurers", role: "player", docs: [
