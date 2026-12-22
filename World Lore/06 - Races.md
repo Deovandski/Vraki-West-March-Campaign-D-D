@@ -9,7 +9,7 @@ The most numerous people. The ancient Buhraies created or altered them from **Br
 Almost every human by 1000 A.G. has a little Darfaries or Wozefaries blood, which lets them use the **Darfaries interface** (sigil rings). Rarely, a "pure" human can't use it at all. Humans have the Darfaries nerves inside (enough to cast) but no visible veins; Arm Light gel makes them show. Some show floppy ears or bigger lower teeth.
 
 ### Darfaries
-**Giant tusked humanoids** born from Lishies and Buhraies interbreeding. Tall and muscular (both sexes), with a wide range of hair and eye colors (women lighter, men darker). About **1.5× human intelligence** and longer-lived. Most live in **Gandew** under its rigid laws; those who left young tend to be easygoing. They pick fights fast, especially drunk.
+**Giant tusked humanoids** born from Lishies and Buhraies interbreeding. Tall and muscular (both sexes): adults stand about 2.2 to 3.4 m, some nearly twice as tall as a human. A wide range of hair and eye colors (women lighter, men darker). About **1.5× human intelligence** and longer-lived. Most live in **Gandew** under its rigid laws; those who left young tend to be easygoing. They pick fights fast, especially drunk.
 - **Darfaries veins** (actually nerves) on arms and back — the biggest of any race. They sense Soul Energy disturbances, humidity, wind and pressure ("if a Darfaries tells you to buy an umbrella, buy one").
 - Can soften a fall from about **3 stories**. Can taste/smell leftover soul energy and **neutralize soul energy with their saliva**.
 - ~15-month pregnancy. Darfaries parents sometimes have Wozefaries or Sorefaries babies — which Gandew throws off the **Goodbye Cliff**.

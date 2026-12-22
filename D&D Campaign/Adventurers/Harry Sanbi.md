@@ -1,6 +1,6 @@
 # Harry Sanbi — Level 3 Soul-Touched Wanderer
 **People:** "Pure" human with a Bagarisa-touched soul · **Class:** Soul-Touched (homebrew Ranger/Monk hybrid) · **Background:** Isekai Stranger · **Alignment:** Neutral Good · **Rank:** Pearl
-**Interface:** none (can't use sigil rings) · **Soul Points:** 3 (+1 extra on each long rest: Deep Soul)
+**Interface:** none (can't use sigil rings) · **Soul Points:** 3 (+1 extra on each long rest: Deep Soul) · **Height:** 177 cm
 
 **AC** 13 · **HP** 24 · **Speed** 30 ft
 **STR** 12 · **DEX** 14 · **CON** 13 · **INT** 10 · **WIS** 11 · **CHA** 15
