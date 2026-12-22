@@ -133,11 +133,13 @@
   // Hash band (world-map.json "danger", HusbandOutWorld #426 and #435; issue #76). The levels are [bandits, nature]
   // since Hash replaced beasts (#435), [bandits, beasts, nature] before; the band (1 Most to 5 Rarest) is in the
   // published "danger" › "hash" › "bands". Returns how many it found.
-  // A circle drawn deep blue (the sea) or teal (a lake or a river) is on the water (HusbandOutWorld #447 and M31), so it's
+  // A circle drawn deep blue (the sea), teal (a lake or a river) or deep green (the Cruro swamps) is on the
+  // water (HusbandOutWorld #447 and M31), so it's
   // a boat leg (c.boat, issue #82).
   // A circle in one of the map's zones ("zones", HusbandOutWorld M29 and M31) rolls that zone's table instead of its
   // road's: the desert's edge, the yellow circles round the golden open desert (Deovandski, 2026-12-22), rolls The
-  // Desert's Edge; a sea circle rolls Sea & Islands and a lake or river circle Lakes & Rivers (Deovandski, 2026-12-22).
+  // Desert's Edge; a sea circle rolls Sea & Islands, a lake or river circle Lakes & Rivers and a Cruro swamp circle (deep green) Cruro
+  // Swamps & Sanbi Coast (Deovandski, 2026-12-22).
   // With `data` (the campaign's parsed tables), such a circle gets that region as its own.
   function attachDanger(w, res, list, data) {
     if (!w || !Array.isArray(w.routes) || !res || !Array.isArray(list)) return 0;
@@ -169,8 +171,8 @@
     const b = w.danger.hash && w.danger.hash.bands && w.danger.hash.bands.circles ? parseInt(w.danger.hash.bands.circles[String(n)], 10) : 0;
     return b >= 1 && b <= 5 ? b : null;
   };
-  const BOAT_LOOKS = ["deep blue", "teal"];
-  const ZONE_TABLES = { "desert-edge": "The Desert's Edge", "sea": "Sea & Islands", "lakes-rivers": "Lakes & Rivers" };
+  const BOAT_LOOKS = ["deep blue", "teal", "deep green"];
+  const ZONE_TABLES = { "desert-edge": "The Desert's Edge", "sea": "Sea & Islands", "lakes-rivers": "Lakes & Rivers", "swamps": "Cruro Swamps & Sanbi Coast" };
   const clampLevel = (x) => Math.min(3, Math.max(1, parseInt(x, 10) || 1));
   // A circle's danger level for the event roll: the DM's own pick, else the highest of the map's levels, else Low.
   const dangerLevel = (c) => (c && c.level ? clampLevel(c.level) : c && Array.isArray(c.danger) ? Math.max(...c.danger) : 1);
