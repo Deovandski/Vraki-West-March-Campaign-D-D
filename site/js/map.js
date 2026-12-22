@@ -101,6 +101,9 @@
     url: "data/world-map.json", page: "https://www.husbandoutworld.com/lore/map/",
     html: "data/world-map.html", js: "data/layer-map.js", css: "data/layer-map.css"
   };
+  // The lore site's travel planner (HusbandOutWorld #519), copied at deploy like the map: from/to anywhere on the map,
+  // with the days and the cost by the World Lore's travel rules, drawn on the map with the chevrons of Sinoi the Fisherman.
+  const PLANNER = { html: "data/travel-planner.html", data: "data/travel.json", js: "data/travel-planner.js", css: "data/travel-planner.css" };
   let worldP = null;
   function world() {
     if (!worldP) {
@@ -180,6 +183,8 @@
     // The loaded world map survives a redraw of the page (picking another route), so it keeps its zoom.
     const old = m.querySelector(".travel-world");
     const kept = old && old.layerMap ? old : null;
+    const oldPlan = m.querySelector(".travel-plan [data-travel-planner-src]");   // and so does the planner, with its trip
+    const keptPlan = oldPlan && oldPlan.querySelector("[data-travel-planner]") ? oldPlan : null;
     m.innerHTML = `<div class="page wide tool travel-map">
       <h1>${__("Travel map")}</h1>
       <p class="lede">${__("Count the circles between two places. Each circle is 1, 2 or 3 days of travel, and the DM picks which.")} <a href="${app.docHash("D&D Campaign/01 - Travel by Circles.md")}">${__("Travel by circles")}</a></p>
@@ -197,6 +202,12 @@
         <div class="rf-out" aria-live="polite">${res ? describe(res, data) : `<p class="muted">${same(s.mapRoute.from, s.mapRoute.to) ? __("Pick two different places.") : __("No road or sea lane on the map joins these. The DM decides how many circles it's worth.")}</p>`}</div>
         ${res && dm ? `<p><button class="btn primary" data-action="rf-plan">${__("Plan this trip in the travel planner")}</button></p>` : ""}
         <p class="muted small">${__('The fewest circles, adding up legs through towns. Numbers from the <a href="{url}">route lengths table</a>.', { url: app.docHash("Maps/README.md", "route-lengths") })}</p>
+      </section>
+
+      <section class="travel-plan panel" aria-label="${__("Days and cost")}">
+        <div data-travel-planner-src="${PLANNER.html}" data-src="${PLANNER.data}" data-map=".travel-world" data-address="off"
+          data-paces="1,2,3" data-pace-label="${__("Days a circle (the DM’s pace)")}"><p class="muted">${__("The travel planner, with the days and the cost of a trip, comes from the #HusbandOutWorld site and couldn’t load here. The circle counts above still work.")}</p></div>
+        <p class="muted small">${__('From the <a href="{url}">Interactive World Map</a>: the World Lore’s fares, ways to travel and nights on the road (Economy › Travel). It counts a circle as one day; the DM’s pace knob turns that into 2 or 3. Proposed numbers wait on the author.', { url: WORLD.page })}</p>
       </section>
 
       ${w ? `<section class="map-circles panel" aria-labelledby="mc-h">
@@ -226,6 +237,9 @@
         <span class="muted small">${__("The map at normal zoom is already saved when the site is installed.")}</span></p>
     </div>`;
     const spot = m.querySelector(".travel-world");
+    const planSpot = m.querySelector(".travel-plan [data-travel-planner-src]");
+    if (keptPlan) planSpot.replaceWith(keptPlan);
+    else VW.loadOnce("TravelPlanner", PLANNER.js, PLANNER.css).then((TP) => TP.mountAll(m)).catch(() => {});
     if (kept) spot.replaceWith(kept);
     else {
       window.MapViewer.mountAll(m);   // shown until the world map is in, and instead of it when it can't load

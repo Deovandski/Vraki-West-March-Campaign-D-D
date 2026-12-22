@@ -9,7 +9,8 @@
 //   - site/snapshot.js, the bundled copy of every rules and lore page, so all of them read offline,
 //     even ones never opened;
 //   - the manifest, the app icons and the travel map at normal zoom (Maps/web/west-march-map-2400.jpg);
-//   - the lore site's world map and its LayerMap files in data/ (issue #55), and its Time Keeper (issue #58),
+//   - the lore site's world map and its LayerMap files in data/ (issue #55), its travel planner (HusbandOutWorld #519)
+//     and its Time Keeper (issue #58),
 //     if the deploy could copy them.
 // The language in use: the page asks for its two files (site/i18n/<lang>.js and <lang>.docs.js) to be saved
 // once the worker is in control (site/js/app.js).
@@ -46,6 +47,11 @@ const EXTRA = [
   'data/world-map.json',
   'data/layer-map.js',
   'data/layer-map.css',
+  // The lore site's travel planner (HusbandOutWorld #519), also copied at deploy.
+  'data/travel-planner.js',
+  'data/travel-planner.css',
+  'data/travel-planner.html',
+  'data/travel.json',
   // The lore site's Time Keeper (issue #58), also copied at deploy: the component, and the watch in each language.
   'data/time-keeper.js',
   'data/time-keeper.css',

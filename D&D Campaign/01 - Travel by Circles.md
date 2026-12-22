@@ -55,9 +55,15 @@ Off the drawn routes, or at Slow pace in the wild, the navigator makes a DC 12 W
 ## Pushing it
 The party can push one step faster than the DM's knob (Slow → Standard, Standard → Fast) for a circle. Everyone makes a DC 12 Constitution save at the end of that circle or gains a level of exhaustion. Eguas pushed too hard get cranky (and kick).
 
+## Fares and the travel planner
+The World Lore prices travel by the circle (Economy › Travel, on the #HusbandOutWorld site):
+- **A seat on the Shared Wagon** (the kingdom's public wagon, with stops along the road; the **Shared Boat** on the water) costs **3 pearls a circle per person on the main roads** between the kingdoms and **5 everywhere else**, by land or by boat.
+- **Walking** is free, but slower, and more trouble finds you on the way. A **Private Wagon** comes with an escort. An Egua travels on boats with people, and keeping one costs about a pearl a day.
+- **The travel planner** on the [travel map](../Maps) adds up a trip from anywhere to anywhere: the fares by the way you travel, the escort, the road inns, Egua upkeep and food, with the DM's pace knob for the days. It comes from the lore site, so its numbers are the lore's; the ones the author hasn't ruled yet say *Proposed*.
+
 ## Ferries, elevators, boats and mail
 - The **Deltacross ferry** and the **Waterfall elevators** don't add time; they cost balls (see World Lore: Money).
-- **Boats** along the coast, between islands, across the lakes and up the rivers are usually a good fit for **Fast**. Passage costs about 5 pearls per person per circle on a merchant boat. Every waterway is **deep blue** on the map: the DM's travel planner marks those circles as boat legs, starts them at Fast and adds up the passage.
+- **Boats** along the coast, between islands, across the lakes and up the rivers are usually a good fit for **Fast**. Passage is the World Lore's fare by the circle (below): 3 pearls a circle per person on the main roads between the kingdoms, 5 everywhere else. Every waterway is **deep blue** on the map: the DM's travel planner marks those circles as boat legs, starts them at Fast and adds up the passage.
 - **Winga mail** flies faster than people: it arrives in about **half the days the trip would take by road** (the lore's ruling; a Winga flies about 130 km a day).
 
 ## Quick reference

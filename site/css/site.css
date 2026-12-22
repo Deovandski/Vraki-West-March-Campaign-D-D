@@ -800,6 +800,12 @@ body.page-terminal .site-footer a:hover { color: #b6ffa6; }
   --layer-map-accent: var(--focus); --layer-map-warn: var(--blood); --layer-map-ring: #ffd23f; --layer-map-marked: var(--blood);
   font-family: var(--ui);
 }
+/* The lore site's travel planner (copied at deploy, HusbandOutWorld #519), in the site's colours. Same rule: no restyling inside. */
+.travel-plan { margin: 22px 0; }
+.travel-plan .travel-planner {
+  --travel-planner-card: var(--card); --travel-planner-line: var(--line); --travel-planner-ink: var(--ink); --travel-planner-muted: var(--ink-2);
+  --travel-planner-accent: var(--focus); font-family: var(--ui); margin: 0;
+}
 .map-circles { margin: 22px 0; max-width: 760px; }
 .map-circles .mc-route { font: 15px var(--ui); overflow-wrap: anywhere; }
 .map-circles .mc-count { font: 15px var(--ui); }
