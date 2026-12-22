@@ -17,7 +17,10 @@
     .replace(/`([^`]+)`/g, "$1")
     .trim();
 
-  // "AC 14 · HP 110 · burrow 30 ft" -> { ac, acNote, hp, speed }
+  // The 5e size a stat line opens with ("Large · AC 14 · …", "Medium swarm of Tiny Monicas · AC 12 · …").
+  const SIZE = /^(Tiny|Small|Medium|Large|Huge|Gargantuan)\b/;
+
+  // "Large · AC 14 · HP 110 · burrow 30 ft" -> { size, ac, acNote, hp, speed }
   function parseDefense(line) {
     const out = {};
     const ac = /AC\s*(\d+)\s*(\(([^)]*)\))?/.exec(line);
@@ -26,6 +29,7 @@
     if (hp) out.hp = +hp[1];
     const rest = line.split("·").map((s) => s.trim())
       .filter((s) => s && !/^AC\b/.test(s) && !/^HP\b/.test(s));
+    if (rest.length && SIZE.test(rest[0])) out.size = rest.shift();
     if (rest.length) out.speed = rest.join(", ");
     return out;
   }
@@ -45,7 +49,7 @@
       lines.slice(1).forEach((l) => {
         l = l.trim();
         if (!l) return;
-        if (/^AC\s*\d/.test(l)) Object.assign(c, parseDefense(l));
+        if (/^AC\s*\d/.test(l) || (SIZE.test(l) && /·\s*AC\s*\d/.test(l))) Object.assign(c, parseDefense(l));
         else if (/^- \*Loot:\*/.test(l) || /^\*Loot:\*/.test(l)) { c.lootRaw = l.replace(/^- /, ""); c.loot = stripMd(c.lootRaw.replace(/^\*Loot:\*\s*/, "")); }
         else if (/^- /.test(l)) c.traits.push(traitOf(l.slice(2)));
       });
@@ -118,7 +122,7 @@
         body.forEach((l) => {
           l = l.trim();
           if (!l) return;
-          if (/^AC\s*\d/.test(l)) Object.assign(c, parseDefense(l));
+          if (/^AC\s*\d/.test(l) || (SIZE.test(l) && /·\s*AC\s*\d/.test(l))) Object.assign(c, parseDefense(l));
           else if (/^- /.test(l)) c.traits.push(traitOf(l.slice(2)));
           else if (!/^Use the 5e blocks/i.test(l)) c.traits.push({ name: "", text: stripMd(l), raw: l });
         });

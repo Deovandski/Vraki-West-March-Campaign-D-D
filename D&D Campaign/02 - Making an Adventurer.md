@@ -19,8 +19,9 @@ No Darfaries or Wozefaries blood at all — maybe from a remote bloodline, or so
 
 ### Darfaries
 Giant tusked people; most come from Gandew.
-- **Size** Medium (2–2.5 m tall). **Speed** 30 ft.
+- **Size** Medium or Large. Adults stand about 2.2 to 3.4 m tall, some nearly twice as tall as a human. Up to about 2.4 m (like Hiromi, 232 cm) you're Medium; taller, you can choose Large. **Speed** 30 ft.
 - **Powerful Build.** You count as one size larger for carrying, pushing, dragging and lifting.
+- **Tall Darfaries** (if you chose Large). You take up a 10-ft square and have to squeeze through spaces narrower than that (as in 5e), and you can't ride a Medium or Large mount. Your reach and your weapons' damage stay as a Medium creature's.
 - **Tusks.** Natural weapon: 1d6 + Strength piercing.
 - **Darfaries Veins.** You sense soul energy: you know when a spell is cast or a nari gel is used within 30 ft, and you can tell the weather coming in the next day (no check).
 - **Soften the Fall.** Reaction when falling: take no damage from the first 30 ft of a fall.

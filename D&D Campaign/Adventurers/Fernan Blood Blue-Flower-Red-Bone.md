@@ -1,6 +1,6 @@
 # Fernan Blood Blue-Flower-Red-Bone — Level 3 Fighter (Arcane Archer-lite)
 **People:** "Pure" human · **Class:** Fighter · **Background:** Sapphire Hero (young) · **Alignment:** Chaotic Good · **Rank:** Pearl
-**Interface:** none (can't use sigil rings) · **Soul Points:** 4 (+1 extra on each long rest: Deep Soul)
+**Interface:** none (can't use sigil rings) · **Soul Points:** 4 (+1 extra on each long rest: Deep Soul) · **Height:** 181 cm
 
 > **Canon note:** in the lore, Fernan is a famous Sapphire who "died in Hifuna". Play him as his **young self** in a flashback/one-shot, as a look-alike, or with your table's blessing to bend canon. The West March doesn't follow the novels, so it's your call.
 

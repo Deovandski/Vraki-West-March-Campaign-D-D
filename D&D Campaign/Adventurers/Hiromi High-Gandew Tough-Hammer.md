@@ -1,6 +1,6 @@
 # Hiromi High-Gandew Tough-Hammer — Level 3 Fighter (Gandew Brawler)
 **People:** Darfaries · **Class:** Fighter (Champion) · **Background:** Royal Runaway (First Prince of Gandew) · **Alignment:** Chaotic Good · **Rank:** Pearl (he never bothered to get promoted)
-**Interface:** Darfaries · **Soul Points:** 5
+**Interface:** Darfaries · **Soul Points:** 5 · **Height:** 232 cm
 
 > **Change from the original Alpha sheet:** it made Hiromi a human interrogator rogue — those traits actually belong to Takeo (see *Takeo Forway Tea-Drinkers*). This sheet matches the lore: a 232 cm Darfaries prince who'd rather drink and wander.
 

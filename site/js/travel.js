@@ -486,7 +486,7 @@
     const nm = c.label || c.name;
     return `<div class="statblock" aria-label="${__("Stat block for {name}", { name: esc(nm) })}">
       <h4>${hash ? esc(__("Hash {name}", { name: nm })) : esc(nm)} <span class="muted">CR ${esc(c.cr)}${hash ? " " + __("(+2-ish, Hash)") : ""} · ${esc(KIND[c.kind] || c.kind)}</span></h4>
-      <p><b>AC</b> ${esc(c.ac)}${c.acNote ? " (" + esc(c.acNote) + ")" : ""} · <b>HP</b> ${hash ? c.hp * 2 : esc(c.hp)}${c.speed ? " · " + esc(c.speed) : ""}${c.statsFrom ? ` · <span class="muted">${__("AC and HP from the 5e {block}", { block: esc(c.statsFrom) })}</span>` : ""}</p>
+      <p>${c.size ? esc(c.size) + " · " : ""}<b>AC</b> ${esc(c.ac)}${c.acNote ? " (" + esc(c.acNote) + ")" : ""} · <b>HP</b> ${hash ? c.hp * 2 : esc(c.hp)}${c.speed ? " · " + esc(c.speed) : ""}${c.statsFrom ? ` · <span class="muted">${__("AC and HP from the 5e {block}", { block: esc(c.statsFrom) })}</span>` : ""}</p>
       ${c.regionL || c.region ? `<p class="muted">${esc(c.regionL || c.region)}</p>` : ""}
       <ul>${(c.traitsL || c.traits).map((tr) => `<li>${tr.name ? `<b>${esc(tr.name)}.</b> ` : ""}${linkDiceText(tr.text)}</li>`).join("")}</ul>
       ${hash ? `<p>${__("<b>Hash:</b> double HP, +2 to attack and damage, special abilities +1d6 damage and +2 save DCs, always hostile. Eating its meat gives 1 Exposure.")}</p>` : ""}

@@ -1,6 +1,6 @@
 # Takeo Forway Tea-Drinkers — Level 3 Rogue (Inquisitive)
 **People:** Human (looks Darfaries — tall, big tusks — but has no Darfaries veins) · **Class:** Rogue · **Background:** Guild Muscle (Tea-Drinkers) · **Alignment:** Lawful Neutral · **Rank:** Pearl
-**Interface:** Darfaries · **Soul Points:** 4
+**Interface:** Darfaries · **Soul Points:** 4 · **Height:** 244 cm
 
 > **New pre-gen:** this sheet carries the interrogator traits that the Alpha campaign had put on Hiromi.
 
