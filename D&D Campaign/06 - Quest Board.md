@@ -59,7 +59,7 @@ Add loot: Bagarisa meat and hides, Wood People vines and wood, chitin, rare nari
 8. **Koalin Problem** — Farmers by the Sanbi forests are losing their minds. Do NOT harvest the brains. 8 amethysts.
 9. **Cargo: Nari Gels to Waterfall** — Fragile, expensive, and someone wants them. 6 amethysts.
 10. **Bounty: The Bagarisa Brothers' Recruiter** — Bring him to the embassy alive. 1 aquamarine.
-11. **Lansha Herd** — A Lansha herd is trampling Cruro-border farms. 5 amethysts.
+11. **Lansha Herd** — A Lansha herd is stripping the crops and trees of Cruro-border farms. 5 amethysts.
 12. **Lighthouse Silence** — Rich Island's lighthouse went dark; ships are wrecking. 8 amethysts.
 13. **Training Day** — Take three Pearls on their first wild hunt and bring them all back alive. 4 amethysts.
 14. **Fihi Fishing** — Lukewarm Lake's Fihi ate a fisher. Get the fisher's badge back. 6 amethysts.

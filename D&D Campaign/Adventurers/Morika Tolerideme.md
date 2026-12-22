@@ -1,6 +1,6 @@
 # Morika Tolerideme — Level 3 Barbarian ("The Stinger")
 **People:** Human · **Class:** Barbarian (Path of the Beast-lite) · **Background:** Unknown Wanderer · **Alignment:** Chaotic Neutral · **Rank:** Pearl (on paper)
-**Interface:** Darfaries · **Soul Points:** 5
+**Interface:** Darfaries · **Soul Points:** 5 · **Height:** 183 cm
 
 **AC** 15 (Stinger chitin armor) / 15 unarmored (10 + Dex + Con) · **HP** 36 · **Speed** 30 ft
 **STR** 16 · **DEX** 14 · **CON** 16 · **INT** 10 · **WIS** 12 · **CHA** 10
