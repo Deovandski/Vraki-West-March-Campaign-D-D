@@ -4,7 +4,7 @@
 
 [![The Vraki West March travel map: the world map with coloured circles along the roads and sea lanes between places](web/west-march-map-2400.jpg)](Vraki%20World%20Map%20-%20West%20March.png)
 
-The table map for the West March: the world map with **circles drawn along the roads and sea lanes connecting places**. Each road has its own colour so you can follow it across the map, and every waterway is blue: the sea lanes are **deep blue**, with their circle numbers in blue, and the lakes and rivers are **teal**, with their numbers in teal (Deovandski, 2026-12-22, HusbandOutWorld's World Map Q&A, M31).
+The table map for the West March: the world map with **circles drawn along the roads and sea lanes connecting places**. Each road has its own colour so you can follow it across the map, and every waterway is blue: the sea lanes are **deep blue**, with their circle numbers in blue, the lakes and rivers are **teal**, with their numbers in teal, and the Cruro swamps are **deep green**, with their numbers in green (Deovandski, 2026-12-22, HusbandOutWorld's World Map Q&A, M31).
 
 - **Full size, for printing:** [Vraki World Map - West March.png](Vraki%20World%20Map%20-%20West%20March.png) (8000 × 4000, 34 MB). It's a 2:1 map: print it 24 × 12 in, 36 × 18 in or bigger. Its circles are hand-drawn and older than the lore map's: the circles themselves are now drawn by code from the lore site's data (Deovandski's ruling, 2026-12-19), so newer ones like #269 and the village roads' are only on the website's travel map.
 - **For screens:** [2400 px](web/west-march-map-2400.jpg) and [5000 px](web/west-march-map-5000.jpg) copies. The website has the map with zoom and pan.
@@ -37,10 +37,10 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 | Bahyum | Waterfall | 9 | red, then teal across the Tolerideme Sea, a lake route | Buhraies Plains |
 | Waterfall | Wingarest | 4 | teal | Buhraies Plains |
 | Sanbi | Waterfall | 5 | deep blue, then teal up the river | Lakes & Rivers |
-| Sanbi | Cruro | 10 | deep blue, then teal up the river | Cruro Swamps & Sanbi Coast |
-| Waterfall | Cruro | 10 | teal | Cruro Swamps & Sanbi Coast |
-| Cruro | Tastyleaf | 5 | teal | Cruro Swamps & Sanbi Coast |
-| Tastyleaf | Hifuna | 6 | teal, then light blue, to the north edge | Hifuna |
+| Sanbi | Cruro | 10 | deep blue, then teal up the river, then deep green through the swamps | Cruro Swamps & Sanbi Coast |
+| Waterfall | Cruro | 10 | teal, then deep green through the swamps | Cruro Swamps & Sanbi Coast |
+| Cruro | Tastyleaf | 5 | deep green | Cruro Swamps & Sanbi Coast |
+| Tastyleaf | Hifuna | 6 | deep green, then light blue, to the north edge | Hifuna |
 | Flatland | Gandew | 10 | yellow by Flatland, then golden | Gandew Desert |
 | Flatland | Sundeath | 18 | yellow by Flatland, then golden | Gandew Desert |
 | Gandew | Sundeath | 19 | golden, then yellow by Sundeath | Gandew Desert |
