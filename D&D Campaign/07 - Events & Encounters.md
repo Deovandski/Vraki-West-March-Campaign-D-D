@@ -129,7 +129,7 @@ Use the region the party is crossing. The tables follow the lore's own regions (
 ### Cruro Swamps & Sanbi Coast (Sanbi, Aldemeri, Cruro, Tastyleaf, and the swamps between them)
 1. Crocus pair invisible in the reeds (2)
 2. Cruro tribal hunters (1d4+1); smart ones draw first, dumb ones bite first
-3. Lansha herd (1d3)
+3. Lansha herd (2d4)
 4. Barina frogs in a coastal pond — toxic gas
 5. Sanbi guards fishing off duty; offer to share
 6. A Koalin at the forest's edge (everyone feels dread)
