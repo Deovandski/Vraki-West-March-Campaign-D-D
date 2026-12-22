@@ -2,30 +2,32 @@
 
 Ported from the original Alpha campaign's `Fauna Stats.md`, with regions, a few fixes, and loot. Fill in ability scores from a similar 5e beast when needed.
 
+Where each one lives comes from the lore: tick **Fauna, Flora and Beasts** in the Layers list of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/) (also the [travel map](../../Maps/README.md)) to see it, and press a name to light up its home. "Also" means it's found there too, fewer and only sometimes.
+
 **Sizes.** Each stat line opens with the creature's 5e size, read from the size its picture in the lore shows (the Harry Height Ruler) by 5e's usual bands: Tiny under 0.6 m (2 ft), Small to 1.2 m (4 ft), Medium to 2.4 m (8 ft), Large to 4.8 m (16 ft), Huge to 9.6 m (32 ft), Gargantuan beyond. A fish or a worm goes by its length. Sizes vary, and some pictures show a younger adult, so a big one can be a size larger (the lore's own note on its pictures).
 
 | Creature | CR | Region | Loot / use |
 |---|---|---|---|
-| Cinika | 0 | Lower plains (spring) | Gel ingredient (Body Paralysis) |
-| Culuim | 1 | Freeish ponds | Street food, gels |
-| Egua | 1 | Everywhere (tamed), Forway plains (wild) | Pack animal; hoof/leg hair for Water Walk |
-| Legunia | 2 | Desert | Fat (delicacy), eggs |
-| Lansha | ½ | Cruro lands | Lamb-like meat, sour glands |
-| Monika | 0 | Lower plains | Monika Sight gel |
-| Winga / Pink Winga | 1 | Lower plains, Buhraies Plains, Wingarest | Courier, sweet meat, Winga dust |
-| Wooly | 1 | Gandew, high mountains (4–6 km) | Milk, wool, cheese |
-| Barina | 2 | Ponds | Lungs and glands for gels |
-| Crocus | 2 | Sanbi–Tastyleaf swamps | Hide, eggs |
-| Fatupari | 2 | Deep southern forests | Waterproof hide and webbing |
-| Fihi | 3 | Lakes, Buhraies region | Oil, gills (gels); giant man-eaters in Lukewarm Lake |
-| Sanbi | 1 | East sea | Sanbi's whole economy |
-| Ptaina | 2 | Seas near deltas | Oil, meat |
-| Sayna | 1 | Desert | Companion; sacred in Sundeath |
-| Wozen | 2 | Freeish, Blood, Forway plains (night) | Pelt; eyes and nose for gels |
-| Bagarisa | 2 | Lower regions | The most-eaten meat; hide |
-| Fanchaki | 1 | Coastal and Freeish forests | Eggs, meat |
-| Soreno | 1 | Everywhere (pest) | Trained message carriers |
-| Yuyta | ½ | Sanbi region forests | Whiskers for gels; harvest omens |
+| Cinika | 0 | The plains (spring) | Gel ingredient (Body Paralysis) |
+| Culuim | 1 | The Freeish Lakes and Sweetlake | Street food, gels |
+| Egua | 1 | The plains (wild); tamed in the four kingdoms outside the desert | Pack animal; hoof/leg hair for Water Walk |
+| Legunia | 2 | The desert, also its fringe toward Forway and down to Sweetlake, and the plains | Fat (delicacy), eggs |
+| Lansha | ½ | The Cruro Swamps | Lamb-like meat, sour glands |
+| Monika | 0 | The plains | Monika Sight gel |
+| Winga / Pink Winga | 1 | Winga: the Delta, Sanbi, Triangle and Cruro Forests and the Endless Forest, also Woodland, the Freeish Forests and the plains. Pink Winga: the plateau (Buhraies Plains) only. Most of all on Wingarest | Courier, sweet meat, Winga dust |
+| Wooly | 1 | Gandew and the Fuhrair Mountains (4–6 km up) | Milk, wool, cheese |
+| Barina | 2 | The Freeish Lakes, Sweetlake, the Flatland Lakes and the coast | Lungs and glands for gels |
+| Crocus | 2 | The Cruro Swamps (Sanbi to Tastyleaf) | Hide, eggs |
+| Fatupari | 2 | Woodland | Waterproof hide and webbing |
+| Fihi | 3 | Lukewarm Lake, also the plateau and the Hifuna Lakes | Oil, gills (gels); giant man-eaters in Lukewarm Lake |
+| Sanbi | 1 | Sanbi Bay, Aldemeri Reach, Eastreach, Fogwater and Stormwater | Sanbi's whole economy |
+| Ptaina | 2 | Deltamouth and the Shared Delta, also the open sea | Oil, meat |
+| Sayna | 1 | The Gandew desert | Companion; sacred in Sundeath |
+| Wozen | 2 | The Freeish Forests and Woodland, also the plains and the other forests (night) | Pelt; eyes and nose for gels |
+| Bagarisa | 2 | The lowlands outside the desert | The most-eaten meat; hide |
+| Fanchaki | 1 | The Delta, Sanbi, Triangle and Cruro Forests and the Endless Forest, also the Freeish Forests | Eggs, meat |
+| Soreno | 1 | The plains, also all four kingdoms (pest) | Trained message carriers |
+| Yuyta | ½ | The Sanbi Forests, also the Cruro Forests | Whiskers for gels; harvest omens |
 
 ---
 
@@ -78,7 +80,7 @@ Distant Hearing: hears up to 1 mile. Cloak Detection: detects invisible creature
 Super Smell: advantage on tracking. Sound Bounce: makes no sound while moving. Light Bounce: +2 Stealth in dim light. Super Jump: 20-ft leaps. Jaw Clench: +5, 2d6+3 piercing, grappled (escape DC 13). Nocturnal; loves Bagarisa — and humans.
 
 **Bagarisa (CR 2)** — Small · AC 14 · HP 40
-**Two Hearts:** the first time it drops to 0 HP it drops to 1 HP instead, unless the hit was a critical (you hit both hearts). Flaming Tusks: +5, 2d6+3 fire. Fireball Gust (Recharge 5–6): 3d10 fire in a 15-ft cone, DC 13 Dex half. Blood Heal: regains 5 HP when it deals fire damage. Musk: smells like shrimp brine; anyone who butchers one smells of it (Wozens track the smell).
+**Two Hearts:** the first time it drops to 0 HP it drops to 1 HP instead, unless the hit was a critical (you hit both hearts). Flaming Tusks: +5, 2d6+3 fire. Fireball Gust (Recharge 5–6): 3d10 fire in a 15-ft cone, DC 13 Dex half. Blood Heal: regains 5 HP when it deals fire damage. Musk (glands at the base of its dark red mane): shrimp brine while it's alive, wet dog once it's dead; anyone who butchers one smells of wet dog (Wozens track the smell).
 
 **Fanchaki (CR 1)** — Tiny · AC 12 · HP 20
 Rapid Breed: once per day, 1d4 chicks appear (no actions). Peck Flurry: two attacks, +4, 1d4+2. Panic Dash: when frightened, moves 40 ft without provoking. Fake Body: the first attack against it each round has disadvantage.
