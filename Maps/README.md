@@ -87,9 +87,10 @@ These lanes run off the map toward the lands past its edge: **Newland** in the e
 | Triangle | south, toward Whiteland | 3 | Whiteland | 2, Watch out |
 | Freeish | south-west, along the coast, toward Whiteland | 8 | Whiteland | 2, Watch out |
 | SweetLake | west, toward Woodland | 2 | Woodland | 2, Watch out |
+| Byblood | south-west, along the lake's south shore, toward Woodland | 10 | Woodland | 2, Watch out |
 | Gandew | north-west, toward Sunland | 4 | Sunland | 3, High |
 
-A second lane to **Woodland** leaves circle 216 on the SweetLake to Blood road, follows the lake's south shore and runs straight south-west off the map. A deep blue lane also branches south from the Sanbi–Endlessfog lane (where it meets the Triangle lane) and ends in open sea after 11 circles. The two Hifuna roads (from Flatland and from Tastyleaf) end at circles 1 and 3, in Hifuna itself.
+The second lane to **Woodland** leaves from **Byblood**, SweetLake's village on the shore by circle 216 of the SweetLake to Blood road: it follows the lake's south shore and runs straight south-west off the map. A deep blue lane also branches south from the Sanbi–Endlessfog lane (where it meets the Triangle lane) and ends in open sea after 11 circles. The two Hifuna roads (from Flatland and from Tastyleaf) end at circles 1 and 3, in Hifuna itself.
 
 **Trips past the edge.** Past the last circle, the road's own danger no longer counts: roll encounters at the **nature** level of the land the lane leads to, as the [encounter range](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) says for a circle (the lore map's dialog for each land gives it). **Newland** is 3, High. **Whiteland** is 2, Watch out. **Woodland** is 2, Watch out. **Sunland** is 3, High: nothing but desert as far as anyone has seen, and very harsh on the body (use the desert rules in [Dangerous Places](../D&D%20Campaign/08%20-%20Dangerous%20Places.md)).
 
