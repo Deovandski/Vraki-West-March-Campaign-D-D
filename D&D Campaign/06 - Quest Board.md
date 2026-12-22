@@ -71,7 +71,7 @@ Add loot: Bagarisa meat and hides, Wood People vines and wood, chitin, rare nari
 20. **Old Fuhrair Debt Collection** — Collect a miner's debt in a town where everyone is armed. 5 amethysts.
 
 ### Aquamarine
-1. **Bahyum: Mood Rising** — The Castle Mood hit 5. Thin the undead before it reaches 6. 4 aquamarines.
+1. **Bahyum: Mood Rising** — The Castle Mood hit 4 (Bad Mood). Thin the undead before it turns Furious. 4 aquamarines.
 2. **Blue Wozens Den** — Find and raid the Blue Wozens' hidden den between Forway and Sanbi. 6 aquamarines.
 3. **Black Magina Franchise** — Shut down this year's new Magina farm (they never kill — they put you to sleep). 4 aquamarines.
 4. **Hifuna Control** — Something Hash crawled down from Hifuna near Tastyleaf. 5 aquamarines.

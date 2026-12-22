@@ -269,6 +269,12 @@
     return t ? t.rows.map((r) => stripMd(r[0])).filter(Boolean) : [];
   }
 
+  /* ---------- Dangerous Places: the Castle Mood table (| Mood | Name | Inside the castle | Outside |) ---------- */
+  function parseMoods(md) {
+    const t = parseTables(md).find((x) => /^Mood$/i.test(x.head[0]) && /^Name$/i.test(x.head[1]));
+    return t ? t.rows.map((r) => ({ name: r[1], inside: r[2], outside: r[3] })) : [];
+  }
+
   /* ---------- Who shows up: spot creatures and counts in an encounter line ---------- */
   // Words that point at a stat block even though the block has a different name.
   const ALIASES = [
@@ -370,7 +376,7 @@
     return { routes, edges };
   }
 
-  const api = { norm, slug, stripMd, traitOf, splitRumors, parseBeasts, parseFauna, parsePeople, parseTables, parseEncounters, parseQuests, parseAdventurer, parseFactions, parseRoutes, splitVia, spawnsFor };
+  const api = { norm, slug, stripMd, traitOf, splitRumors, parseBeasts, parseFauna, parsePeople, parseTables, parseEncounters, parseQuests, parseAdventurer, parseFactions, parseMoods, parseRoutes, splitVia, spawnsFor };
   root.VW = root.VW || {};
   root.VW.parse = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;

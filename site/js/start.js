@@ -91,7 +91,7 @@
           links: [doc(D + "08 - Dangerous Places.md", __("Dangerous places"), true), doc(D + "10 - The Inside Job (Bandit Offer).md", __("The Inside Job")), doc(D + "05 - Death, Revival & Debt.md", "Death, revival & debt"), doc(D + "DM Secrets.md", __("DM secrets"))] },
         { id: "setup", short: __("Set up"), title: __("Set up the campaign"),
           why: __("One shared world needs one shared record. Set it up once; every session adds to it."),
-          todo: [__("On the <b>Campaign</b> page: name it, set the in-world date, and start the Castle Mood, Heat and faction reputation."),
+          todo: [__("On the <b>Campaign</b> page: name it, set the in-world date, choose what sets the Castle Mood (the in-world date, the real date or you), and start the Heat and faction reputation."),
             __("Print or share the handouts: quest board, Party Wanted, badge cards, the players' reference card."),
             __("Keep a shared copy of the travel map to mark explored circles.")],
           links: [tool("campaign", __("Campaign"), true), tool("handouts", __("Handouts")), doc(D + "06 - Quest Board.md", __("Quest board"))] },

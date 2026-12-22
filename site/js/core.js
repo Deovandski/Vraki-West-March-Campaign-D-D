@@ -87,7 +87,7 @@
       party: [],
       campaign: {
         name: __("My West March"), date: { month: "Moacir", day: 1, year: 1042 },
-        mood: 1, moodLog: [], heat: 0, reputation: {}, log: [], notes: ""
+        moodFrom: "vraki", mood: 1, heat: 0, reputation: {}, log: [], notes: ""
       },
       player: { characters: [] },
       diceLog: []
@@ -140,6 +140,13 @@
       });
     });
     out.version = VERSION;
+    // Saves from before the Castle Mood calculator had six moods, moved by a daily roll. One in use (moved off 1, or
+    // rolled) stays as the DM's own pick, on the lore's five; the sixth, Rampage, is part of Furious now.
+    const c = out.campaign;
+    if (s.campaign && !s.campaign.moodFrom && (num(c.mood, 1) !== 1 || (c.moodLog || []).length)) {
+      c.moodFrom = "dm";
+      c.mood = clamp(num(c.mood, 1), 1, 5);
+    }
     return out;
   }
 

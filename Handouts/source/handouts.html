@@ -174,12 +174,12 @@ img.art { mix-blend-mode: multiply; }
 .moodsign h1 { font-size: 46pt; letter-spacing: .04em; }
 .moodsign .kicker { font: bold 13pt var(--head); letter-spacing: .3em; }
 .moodrows { margin-top: 12px; text-align: left; }
-.moodrow { display: grid; grid-template-columns: 0.75in 1.6in 1fr; align-items: center; border-top: 1px solid var(--ink); min-height: 0.86in; }
+.moodrow { display: grid; grid-template-columns: 0.75in 1.6in 1fr; align-items: center; border-top: 1px solid var(--ink); min-height: 1.1in; }
 .moodrow:last-child { border-bottom: 1px solid var(--ink); }
 .moodrow .n { font: bold 34pt var(--head); text-align: center; }
 .moodrow .nm { font: bold 17pt var(--head); }
 .moodrow .tx { font-size: 11pt; line-height: 1.3; padding: 4px 0; }
-.moodrow.rampage { background: rgba(122,36,24,.09); }
+.moodrow.furious { background: rgba(122,36,24,.09); }
 .moodhead { display: grid; grid-template-columns: 1.5in 1fr 1.5in; align-items: center; }
 .moodhead img { height: 2.1in; justify-self: center; }
 .marker { display: inline-flex; align-items: center; gap: 8px; border: 1px dashed var(--ink-soft); padding: 6px 12px; margin-top: 12px; font: bold 10pt var(--head); }
@@ -292,11 +292,11 @@ img.art { mix-blend-mode: multiply; }
     <div class="notice"><div class="pin"></div>
       <div class="rank"><img class="ball" src="assets/aquamarine.png" alt="">AQUAMARINE QUEST · BAHYUM CONTROL</div>
       <h3>Bahyum: Mood Rising</h3>
-      Bahyum village reports Today's Castle Mood at <b>5 (Furious)</b>. Thin the undead before it reaches 6 and a Kingdom Alert is called. Bring nari stones; the fog drinks souls.
+      Bahyum village reports Today's Castle Mood at <b>4 (Bad Mood)</b>. Thin the undead before it turns Furious (5) and every adventurer is called. Bring nari stones; when it's Furious, the fog drinks souls.
       <dl>
         <dt>Reward</dt><dd>4 aquamarines</dd>
-        <dt>Deadline</dt><dd>Before the mood reaches 6</dd>
-        <dt>Proof</dt><dd>Mood sign at 4 or lower, signed by the village watch</dd>
+        <dt>Deadline</dt><dd>Before the mood reaches 5</dd>
+        <dt>Proof</dt><dd>Mood sign at 3 or lower, signed by the village watch</dd>
         <dt>Rank</dt><dd>Aquamarine</dd>
       </dl>
       <img class="seal" src="assets/forway-stamp.png" alt="">
@@ -410,7 +410,7 @@ img.art { mix-blend-mode: multiply; }
     <h1><img src="assets/forway-emblem.png" alt="">FORWAY NEWS<img src="assets/forway-emblem.png" alt=""></h1>
     <div class="vk" style="font-size:10pt">FORWAY NEWS</div>
   </div>
-  <div class="dateline"><span>FREEDAY, MOACIR 12TH, 1042 A.G.</span><span>PRINTED AT THE FORWAY EMBASSY</span><span>SAMPLE ISSUE</span></div>
+  <div class="dateline"><span>FREEDAY, MOACIR 21ST, 1042 A.G.</span><span>PRINTED AT THE FORWAY EMBASSY</span><span>SAMPLE ISSUE</span></div>
   <div class="news">
     <div class="lead">
       <h2>Wagon Vanishes on the Sanbi Road</h2>
@@ -419,8 +419,8 @@ img.art { mix-blend-mode: multiply; }
     </div>
     <div class="box">
       <h3 style="margin-top:0">Today's Castle Mood · Bahyum</h3>
-      <div class="moodbar"><span>1</span><span>2</span><span>3</span><span class="on">4</span><span>5</span><span>6</span></div>
-      <div class="small"><b>ANGRY.</b> Walking Skin packs raiding farms near Bahyum. Bar your doors. An Aquamarine quest goes up if it reaches 5.</div>
+      <div class="moodbar"><span>1</span><span>2</span><span>3</span><span class="on">4</span><span>5</span></div>
+      <div class="small"><b>BAD MOOD.</b> Walking Skin packs raiding farms near Bahyum. Bar your doors. The Good Mood Inn is shut, and an Aquamarine quest is up.</div>
     </div>
     <h3>Homeegg: Sanbi Wins Again</h3>
     <p>Princess Maiara's team took the finals for another year, carrying the ball to the nest on their third chance. The other four teams are reportedly "considering their options," which in Homeegg means buying better gels.</p>
@@ -495,7 +495,7 @@ img.art { mix-blend-mode: multiply; }
       <li>The cargo turns out to be <b>banned or undeclared</b> (banned nari gels, Walking Heart stones, Koalin parts, stolen goods). The Poster then owes the Contracted Adventurers the full reward and answers to Forway Law.</li>
       <li>The Poster <b>lied about the danger</b> of the route or the value of the cargo.</li>
       <li>A <b>Kingdom Alert</b> or an <b>Emergency</b> is called along the route. The deadline is suspended until it ends.</li>
-      <li>The route becomes impassable by the judgment of the nearest embassy (a Bahyum Rampage, a flooded Long Bridge, a Sand Worm season).</li>
+      <li>The route becomes impassable by the judgment of the nearest embassy (a Furious Bahyum, a flooded Long Bridge, a Sand Worm season).</li>
       <li>The Poster dies or abandons the cargo. Delivering it anyway earns half the reward from the destination embassy.</li>
       <li>Every Contracted Adventurer is declared <b>Soul Dead</b>.</li>
       <li>Both parties agree, in front of an embassy witness, and both sign below.</li>
@@ -558,12 +558,11 @@ img.art { mix-blend-mode: multiply; }
       <img class="art" src="assets/flathead.png" alt="" style="transform:scaleX(-1)">
     </div>
     <div class="moodrows">
-      <div class="moodrow"><div class="n">1</div><div class="nm">Sleepy</div><div class="tx">Quiet. The doors stand open. Historians, this is your day.</div></div>
-      <div class="moodrow"><div class="n">2</div><div class="nm">Grumpy</div><div class="tx">Quiet outside. Walking Skin patrol the halls.</div></div>
-      <div class="moodrow"><div class="n">3</div><div class="nm">Restless</div><div class="tx">Stragglers on the plains. Travel in groups.</div></div>
-      <div class="moodrow"><div class="n">4</div><div class="nm">Angry</div><div class="tx">Walking Skin packs raiding nearby farms. Bar your doors. Something big is awake.</div></div>
-      <div class="moodrow"><div class="n">5</div><div class="nm">Furious</div><div class="tx">Stay indoors. The fog drinks souls. An Aquamarine quest is posted at the embassy.</div></div>
-      <div class="moodrow rampage"><div class="n">6</div><div class="nm">RAMPAGE</div><div class="tx"><b>KINGDOM ALERT.</b> Waves of undead led by five commanders. All adventurers report. Everyone else: run.</div></div>
+      <div class="moodrow"><div class="n">1</div><div class="nm">Good Mood</div><div class="tx">Quiet. The doors stand open. Historians, this is your day.</div></div>
+      <div class="moodrow"><div class="n">2</div><div class="nm">Restless</div><div class="tx">Quiet outside. Walking Skin patrol the halls.</div></div>
+      <div class="moodrow"><div class="n">3</div><div class="nm">Moody</div><div class="tx">Stragglers on the plains. Travel in groups.</div></div>
+      <div class="moodrow"><div class="n">4</div><div class="nm">Bad Mood</div><div class="tx">Walking Skin packs raiding nearby farms. Bar your doors. Something big is awake. The Good Mood Inn is shut, and an Aquamarine quest is posted at the embassy.</div></div>
+      <div class="moodrow furious"><div class="n">5</div><div class="nm">FURIOUS</div><div class="tx"><b>ALL ADVENTURERS REPORT.</b> The fog drinks souls, and undead spill onto the plains. If it lasts five days: <b>KINGDOM ALERT</b>, a wave with five commanders. Everyone else: run.</div></div>
     </div>
     <div class="marker"><span class="arrow">◀</span> cut out this marker, or use a paperclip: <i>today's mood</i></div>
   </div>

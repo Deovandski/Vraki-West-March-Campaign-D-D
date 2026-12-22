@@ -44,7 +44,7 @@ The road inns are marked on the [travel map](../Maps/README.md) with the towns' 
 
 **Bahyum** (the village by the castle)
 - **Castle Mood Hostel** (pearl) — relays "Today's Castle Mood". Only its defense preparations change with the mood.
-- **Good Mood Inn** (amethyst) — shut on any day the Moody Castle is in a bad mood.
+- **Good Mood Inn** (amethyst) — shut on any day the Moody Castle is in a bad mood (Bad Mood or Furious).
 
 **Blood**
 - **Warm Ash Hostel** (pearl) — kept by hunters who grew too old. You save some balls, and pay by listening to their stories by the fire.
