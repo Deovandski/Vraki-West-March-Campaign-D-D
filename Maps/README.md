@@ -22,7 +22,7 @@ These road circles are the official road tracking tool for #HusbandOutWorld, and
 Full rules: [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md).
 
 ## Route lengths
-How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country. Where two roads join the same places, the longer one names a place it passes in brackets: Triangle to Endlessfog is 15 circles on the northern lane, or 17 by Sandwich. Players pick where they're going, not the road; the website takes the fewest circles.
+How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country. The open Gandew desert's circles are golden; the yellow circles round it, out of Flatland and Sundeath and on the road from Sundeath to Midridge, are the desert's edge, where you roll The Desert's Edge whatever the road's table (Deovandski, 2026-12-22; the travel planner does it for you). Where two roads join the same places, the longer one names a place it passes in brackets: Triangle to Endlessfog is 15 circles on the northern lane, or 17 by Sandwich. Players pick where they're going, not the road; the website takes the fewest circles.
 
 | From | To | Circles | On the map | Encounter table |
 |---|---|---|---|---|
@@ -40,9 +40,9 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 | Waterfall | Cruro | 10 | deep blue | Cruro Swamps & Sanbi Coast |
 | Cruro | Tastyleaf | 5 | deep blue | Cruro Swamps & Sanbi Coast |
 | Tastyleaf | Hifuna | 6 | deep blue, then light blue, to the north edge | Hifuna |
-| Flatland | Gandew | 10 | yellow | Gandew Desert |
-| Flatland | Sundeath | 18 | yellow | Gandew Desert |
-| Gandew | Sundeath | 19 | yellow | Gandew Desert |
+| Flatland | Gandew | 10 | yellow by Flatland, then golden | Gandew Desert |
+| Flatland | Sundeath | 18 | yellow by Flatland, then golden | Gandew Desert |
+| Gandew | Sundeath | 19 | golden, then yellow by Sundeath | Gandew Desert |
 | Flatland | Fuhrair | 5 | white | Fuhrair Mountains |
 | Flatland | Hifuna | 11 | deep blue across the lake, then grey to the north edge | Hifuna |
 | Old Fuhrair | Freeish | 13 | white | Fuhrair Mountains |
@@ -78,7 +78,7 @@ Roads to the villages, ruled on 2026-12-13 (Triangle to Sandwich, and the boat l
 | Fork Point | Forway | 1 | grey | The Plains |
 | Saltwater | Triangle | 9 | deep blue | Sea & Islands |
 | Ganyrami Bay | Sanbi | 17 | deep blue, straight across the open sea | Sea & Islands |
-| Sundeath | Midridge | 8 | yellow | Gandew Desert |
+| Sundeath | Midridge | 8 | yellow | The Desert's Edge |
 | Ganyrami | Cliffbay | 1 | deep blue, by sea | Sea & Islands |
 | Cliffbay | Deltacross | 6 | deep blue, by circle 192 | Sea & Islands |
 | Cliffbay | Triangle | 10 | deep blue, by circle 210 | Sea & Islands |

@@ -135,10 +135,18 @@
   // published "danger" › "hash" › "bands". Returns how many it found.
   // A circle drawn deep blue is on the water (HusbandOutWorld #447: every waterway is deep blue), so it's a boat leg
   // (c.boat, issue #82).
-  function attachDanger(w, res, list) {
+  // A circle in one of the map's zones ("zones", HusbandOutWorld M29) rolls that zone's table instead of its road's: the
+  // desert's edge, the yellow circles round the golden open desert (Deovandski, 2026-12-22), rolls The Desert's Edge.
+  // With `data` (the campaign's parsed tables), such a circle gets that region as its own.
+  function attachDanger(w, res, list, data) {
     if (!w || !Array.isArray(w.routes) || !res || !Array.isArray(list)) return 0;
     const dangers = (w.danger && w.danger.circles) || {};
     const looks = new Map((w.circles || []).map((x) => [x.id, x.look]));
+    const zoneOf = new Map();
+    (Array.isArray(w.zones) ? w.zones : []).forEach((z) => {
+      const region = data && ZONE_TABLES[z.id] ? regionId(data, ZONE_TABLES[z.id]) : "";
+      if (region && Array.isArray(z.ids)) z.ids.forEach((id) => zoneOf.set(id, region));
+    });
     let i = 0, found = 0;
     res.legs.forEach((l) => {
       const r = w.routes.find((x) => sameRoad(x, l));
@@ -151,6 +159,7 @@
         if (n != null && looks.get(n) === BOAT_LOOK) { c.boat = true; found++; }
         if (Array.isArray(d) && (d.length === 2 || d.length === 3)) { c.danger = d.map((x) => clampLevel(x)); found++; }
         if (band) c.hash = band;
+        if (n != null && zoneOf.has(n)) { c.region = zoneOf.get(n); found++; }
       }
     });
     return found;
@@ -160,6 +169,7 @@
     return b >= 1 && b <= 5 ? b : null;
   };
   const BOAT_LOOK = "deep blue";
+  const ZONE_TABLES = { "desert-edge": "The Desert's Edge" };
   const clampLevel = (x) => Math.min(3, Math.max(1, parseInt(x, 10) || 1));
   // A circle's danger level for the event roll: the DM's own pick, else the highest of the map's levels, else Low.
   const dangerLevel = (c) => (c && c.level ? clampLevel(c.level) : c && Array.isArray(c.danger) ? Math.max(...c.danger) : 1);
