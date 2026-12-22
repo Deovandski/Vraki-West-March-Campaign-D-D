@@ -253,6 +253,9 @@
     layerMap()
       .then((LM) => LM.load(el, WORLD.html))
       .then(() => {
+        // The lore's map now starts with its road circles hidden, since the planner's chevrons show a route; the travel
+        // map counts, rings and marks circles, so it keeps them on (the reader can still switch them off).
+        if (el.layerMap) el.layerMap.layer("roads", true);
         el.addEventListener("layer-map:open", (e) => {   // a DM marking circles by pressing them
           const s = store.state;
           const n = parseInt(e.detail && e.detail.data && e.detail.data.n, 10);
