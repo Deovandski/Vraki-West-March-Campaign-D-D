@@ -301,7 +301,7 @@
 
   const tp = (t) => "trips." + store.state.trips.indexOf(t);
 
-  // Boat legs (issue #82): circles drawn deep blue on the lore map. Passage is about 5 pearls a person per circle
+  // Boat legs (issue #82): circles drawn deep blue (the sea) or teal (a lake or a river) on the lore map. Passage is about 5 pearls a person per circle
   // on a merchant boat (Travel by Circles), one way.
   const BOAT_PEARLS = 5;
   const boatCircles = (t) => t.circles.filter((c) => c.boat).length;
