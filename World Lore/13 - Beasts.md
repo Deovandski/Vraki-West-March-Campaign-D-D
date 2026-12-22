@@ -1,6 +1,6 @@
 # Beasts
 
-Somewhat intelligent or very dangerous creatures. Game stats are in `D&D Campaign/Stat Blocks/Beasts.md`. Art links go to the main #HusbandOutWorld repo.
+Somewhat intelligent or very dangerous creatures. Game stats are in `D&D Campaign/Stat Blocks/Beasts.md`. Art links go to the main #HusbandOutWorld repo. Where each one lives is on the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/), under **Fauna, Flora and Beasts** (the campaign's travel map shows the same map).
 
 Adventurers butcher kills in the field to save on hauling. Bring back a head (or the Walking Heart stone and skull) to prove an extermination.
 
