@@ -1,0 +1,17 @@
+/* ShrugDeo: pixel Deo shrugging (site/js/shrug-deo.js, issue #106). From Deovandski-repo-template's ShrugDeo.astro.
+   Theme: --shrug-width (default 15rem). Height follows, and the pixels stay square at any size. */
+.shrug-deo { display: block; width: var(--shrug-width, 15rem); max-width: 100%; height: auto; flex: none; }
+.shrug-deo__down { visibility: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+  .shrug-deo__down { animation: shrug-deo-down 4.5s step-end infinite; }
+  .shrug-deo__up { animation: shrug-deo-up 4.5s step-end infinite; }
+}
+/* Up most of the time; arms down for a moment, one quick shrug, down, and up again. */
+@keyframes shrug-deo-up { 0% { visibility: visible; } 76% { visibility: hidden; } 86% { visibility: visible; } 92% { visibility: hidden; } 97% { visibility: visible; } }
+@keyframes shrug-deo-down { 0% { visibility: hidden; } 76% { visibility: visible; } 86% { visibility: hidden; } 92% { visibility: visible; } 97% { visibility: hidden; } }
+
+/* The "page not found" page around him (site/js/lost.js): Deo beside the words on a wide screen, above them on a phone. */
+.lost { display: flex; align-items: center; justify-content: center; gap: clamp(1.5rem, 5vw, 3.5rem); padding-block: clamp(1rem, 6vh, 4rem); --shrug-width: clamp(9rem, 30vw, 15rem); }
+.lost-code { margin: 0; font: 700 clamp(3rem, 10vw, 5rem)/1 var(--ui, sans-serif); letter-spacing: .05em; opacity: .8; }
+.lost h1 { margin-top: .2em; }
+@media (max-width: 640px) { .lost { flex-direction: column; text-align: center; } }

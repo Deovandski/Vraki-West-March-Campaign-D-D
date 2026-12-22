@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- GitHub Pages serves this page for any address on the site that doesn't exist, however deep (issue #106), so
+     every link and file starts at the site's root. Not for search engines: noindex here, and site/build-llms.js
+     lists only the home page and the Markdown pages, so it's in neither sitemap.xml nor llms.txt.
+     A wrong route inside the site (#/nope) shows the same page from app.js: both are VW.lostPage (site/js/lost.js). -->
+<meta name="robots" content="noindex, nofollow">
+<title>Page not found | Vraki West March</title>
+<meta name="description" content="There's no page at this address.">
+<link rel="icon" href="/Vraki-West-March-Campaign-D-D/Handouts/source/assets/forway-emblem.png">
+<meta name="theme-color" content="#1f3a2e">
+<link rel="stylesheet" href="/Vraki-West-March-Campaign-D-D/site/css/site.css">
+<link rel="stylesheet" href="/Vraki-West-March-Campaign-D-D/site/css/shrug-deo.css">
+<script src="/Vraki-West-March-Campaign-D-D/site/i18n/languages.js"></script>
+<script src="/Vraki-West-March-Campaign-D-D/site/js/lang-boot.js" data-base="/Vraki-West-March-Campaign-D-D/"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/Vraki-West-March-Campaign-D-D/" aria-label="Vraki West March home">
+    <img src="/Vraki-West-March-Campaign-D-D/Handouts/source/assets/forway-emblem.png" alt="" width="34" height="34">
+    <span class="brand-name">Vraki West March</span>
+  </a>
+</header>
+<main id="main" data-lost>
+  <noscript><div class="page lost"><div><h1>Page not found</h1><p><a class="btn primary" href="/Vraki-West-March-Campaign-D-D/">Go to the start page</a></p></div></div></noscript>
+</main>
+<script src="/Vraki-West-March-Campaign-D-D/site/js/i18n.js"></script>
+<script src="/Vraki-West-March-Campaign-D-D/site/js/shrug-deo.js"></script>
+<script src="/Vraki-West-March-Campaign-D-D/site/js/lost.js"></script>
+<script>
+  (function () {
+    var I = window.VW && VW.i18n, __ = I ? I.__ : function (s) { return s; };
+    document.title = __("Page not found") + " | Vraki West March";
+    document.querySelector("[data-lost]").innerHTML = VW.lostPage("/Vraki-West-March-Campaign-D-D/");
+  })();
+</script>
+</body>
+</html>

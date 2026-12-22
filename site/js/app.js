@@ -75,7 +75,7 @@
     }
   }
 
-  const notFound = () => `<div class="page"><h1>${__("Page not found")}</h1><p>${__("That link doesn't match a page here.")} <a href="#/">${__("Go to the start page")}</a>.</p></div>`;
+  const notFound = () => VW.lostPage("#/");   // pixel Deo shrugging, the same as the 404 page (site/js/lost.js, #106)
   const dmGate = (what) => `<div class="page gate"><h1>${__("{page} is for the DM", { page: esc(__(what)) })}</h1>
     <p>${__("This page can spoil surprises. If you're running the game, switch to DM mode.")}</p>
     <p><button class="btn primary" data-action="role" data-role="dm">${__("Switch to DM mode")}</button> <a class="btn" href="#/">${__("Back to the start page")}</a></p></div>`;
