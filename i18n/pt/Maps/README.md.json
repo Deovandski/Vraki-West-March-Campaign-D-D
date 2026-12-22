@@ -1,4 +1,12 @@
 {
+ "00adc2558cab": {
+  "en": "south, toward Whiteland",
+  "t": "sul, em direção a Whiteland"
+ },
+ "00ccb9554e67": {
+  "en": "orange, then teal into Deltacross",
+  "t": "laranja, depois azul-petróleo chegando a Deltacross"
+ },
  "0210c2d7b398": {
   "en": "yellow",
   "t": "amarelo"
@@ -11,77 +19,141 @@
   "en": "Tastyleaf",
   "t": "Tastyleaf"
  },
+ "09060c6ccc95": {
+  "en": "Delta & Sanbi Forests",
+  "t": "Florestas do Delta e de Sanbi"
+ },
+ "0ace4c6f34ec": {
+  "en": "These lanes run off the map toward the lands past its edge: **Newland** in the east, **Whiteland** in the south, **Woodland** in the south-west and **Sunland** in the north-west (the lore map's lands past the edge, where each lane's line says which land it leads to). The count is to the edge; the DM decides how far the rest is.",
+  "t": "Estas rotas saem do mapa em direção às terras além da borda: **Newland** a leste, **Whiteland** ao sul, **Woodland** a sudoeste e **Sunland** a noroeste (as terras além da borda do mapa de lore, onde a linha de cada rota diz a que terra ela leva). A contagem vai até a borda; o Mestre decide quanto falta depois dela."
+ },
  "11577c2f2403": {
   "en": "Wingarest",
   "t": "Wingarest"
  },
- "14d1d26ca726": {
-  "en": "green, grey, white, then grey up the east coast",
-  "t": "verde, cinza, branco, depois cinza subindo a costa leste"
+ "13b5a78d3dc8": {
+  "en": "deep blue, along Sanbi's south shore",
+  "t": "azul-escuro, pela margem sul de Sanbi"
+ },
+ "15bc9b7a5703": {
+  "en": "**Count the circles** between where the party is and where it's going. Count every circle on the way. A circle next to a town counts for every road that leaves from it, and where two roads share circles (like the two deep blue circles just north of Sanbi), count them on both.",
+  "t": "**Conte os círculos** entre onde o grupo está e para onde vai. Conte cada círculo do caminho. Um círculo ao lado de uma cidade conta para cada estrada que sai dela, e onde duas estradas dividem círculos (como os dois círculos azul-escuros logo ao norte de Sanbi), conte-os nas duas."
+ },
+ "16a6265a17b7": {
+  "en": "These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map *is* that map, copied from the lore site on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages and landmarks too; the **Regions** (Forests, Highlands, Lowlands, Open Land, Swamps, Water and Economic); **Fauna, Flora and Beasts** (where each creature and plant of the lore lives, one entry at a time); the **Factions** and **Danger types** layers (who holds each area, where bandits and nature are the danger, and the Hash bands); and the lands past the map's edge (Newland, Whiteland, Woodland and Sunland). Tick them in the map's Layers list.",
+  "t": "Esses círculos das estradas são a ferramenta oficial de registro de estradas de #HusbandOutWorld, e a **fonte da verdade deles é o** [Mapa-múndi interativo](https://www.husbandoutworld.com/lore/map/) do site de lore: o número de cada círculo (da esquerda para a direita, de cima para baixo), seu lugar e sua cor, e os círculos de cada estrada, estão no [world-map.json](https://www.husbandoutworld.com/data/world-map.json) dele. O mapa de viagem do site *é* esse mapa, copiado do site de lore a cada deploy, com a rota que você escolhe circulada e os círculos que você percorreu marcados. Ele tem também os lugares, as aldeias e os pontos de referência; as **Regiões** (Florestas, Terras altas, Terras baixas, Terra aberta, Pântanos, Água e Econômicas); **Fauna, Flora e Bestas** (onde vive cada criatura e planta do lore, uma entrada por vez); as camadas **Facções** e **Tipos de perigo** (quem controla cada área, onde o perigo são os bandidos e a natureza, e as faixas Hash); e as terras além da borda do mapa (Newland, Whiteland, Woodland e Sunland). Marque-as na lista de camadas do mapa."
+ },
+ "17a9ed2c5d2b": {
+  "en": "The Plains",
+  "t": "As Planícies"
+ },
+ "1af749e9498c": {
+  "en": "**The circle counts and the \"On the map\" colours below come from that file; don't change them by hand.** A road changes in the HusbandOutWorld repo (`content/world-map.json`, where road counts are Deovandski's to rule). Every deploy copies the new counts and colours into this table before it builds the site, and `node tools/world-map.js sync` does the same here, to commit.",
+  "t": "**As contagens de círculos e as cores de «No mapa» abaixo vêm desse arquivo; não as mude à mão.** Uma estrada muda no repositório HusbandOutWorld (`content/world-map.json`, onde as contagens das estradas são decisão do Deovandski). Todo deploy copia as contagens e cores novas para esta tabela antes de montar o site, e `node tools/world-map.js sync` faz o mesmo aqui, para commitar."
  },
  "1b137c5ecaae": {
   "en": "Deltacross",
   "t": "Deltacross"
  },
+ "1bb0779e9182": {
+  "en": "Whiteland",
+  "t": "Whiteland"
+ },
+ "1c9547e2c259": {
+  "en": "deep green, then light blue, to the north edge",
+  "t": "verde-escuro, depois azul-claro, até a borda norte"
+ },
  "1ec59d42d7b9": {
   "en": "Sundeath",
   "t": "Sundeath"
+ },
+ "2310baef877c": {
+  "en": "deep blue by circle 192, then teal into Deltacross",
+  "t": "azul-escuro pelo círculo 192, depois azul-petróleo chegando a Deltacross"
+ },
+ "23197af2e8fa": {
+  "en": "Cliffbay",
+  "t": "Cliffbay"
+ },
+ "256c9b2f7d1b": {
+  "en": "deep blue, straight across the open sea",
+  "t": "azul-escuro, direto pelo mar aberto"
  },
  "289507905090": {
   "en": "Forway",
   "t": "Forway"
  },
- "29aed0bbc0c3": {
-  "en": "light blue",
-  "t": "azul-claro"
- },
  "2a8f515b1158": {
   "en": "Buhraies Plains",
   "t": "Planícies de Buhraies"
- },
- "2acc73d59453": {
-  "en": "The table map for the West March: the world map with **circles drawn along the roads and sea lanes connecting places**. Each road has its own colour so you can follow it across the map.",
-  "t": "O mapa de mesa da West March: o mapa do mundo com **círculos desenhados ao longo das estradas e rotas marítimas que ligam os lugares**. Cada estrada tem sua própria cor para você segui-la pelo mapa."
  },
  "2b51b722702b": {
   "en": "[![The Vraki West March travel map: the world map with coloured circles along the roads and sea lanes between places](web/west-march-map-2400.jpg)](Vraki%20World%20Map%20-%20West%20March.png)",
   "t": "[![O mapa de viagem da West March de Vraki: o mapa do mundo com círculos coloridos ao longo das estradas e rotas marítimas entre os lugares](web/west-march-map-2400.jpg)](Vraki%20World%20Map%20-%20West%20March.png)"
  },
+ "2cce507d74b5": {
+  "en": "Fork Point",
+  "t": "Fork Point"
+ },
  "2e4178e46288": {
   "en": "orange",
   "t": "laranja"
  },
- "2f3b5167d79a": {
-  "en": "grey, across the lake to the north edge",
-  "t": "cinza, atravessando o lago até a borda norte"
+ "3028f1e2c963": {
+  "en": "deep blue, then teal up the river, then deep green through the swamps",
+  "t": "azul-escuro, depois azul-petróleo rio acima, depois verde-escuro pelos pântanos"
+ },
+ "31d0c783e668": {
+  "en": "teal across the lake, then grey to the north edge",
+  "t": "azul-petróleo atravessando o lago, depois cinza até a borda norte"
  },
  "325ff50ba847": {
   "en": "On the map",
   "t": "No mapa"
  },
- "3366ec4bda5c": {
-  "en": "These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map *is* that map, copied from the lore site on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages, landmarks, water and economic regions too.",
-  "t": "Esses círculos das estradas são a ferramenta oficial de registro de estradas de #HusbandOutWorld, e a **fonte da verdade deles é o** [Mapa-múndi interativo](https://www.husbandoutworld.com/lore/map/) do site de lore: o número de cada círculo (da esquerda para a direita, de cima para baixo), seu lugar e sua cor, e os círculos de cada estrada, estão no [world-map.json](https://www.husbandoutworld.com/data/world-map.json) dele. O mapa de viagem do site *é* esse mapa, copiado do site de lore a cada deploy, com a rota que você escolhe circulada e os círculos que você percorreu marcados. Ele tem também os lugares, aldeias, pontos de referência e as regiões de água e econômicas."
+ "3418b95429a6": {
+  "en": "Leads to",
+  "t": "Leva a"
+ },
+ "3890ded1ec00": {
+  "en": "deep blue, down the east coast",
+  "t": "azul-escuro, descendo a costa leste"
+ },
+ "3b90cda00bd7": {
+  "en": "teal down the river, then deep blue along the south coast",
+  "t": "azul-petróleo rio abaixo, depois azul-escuro pela costa sul"
  },
  "3c5bbe37d12c": {
   "en": "Endlessboil",
   "t": "Endlessboil"
  },
- "3eef871173ce": {
-  "en": "green",
-  "t": "verde"
+ "3de90b537d71": {
+  "en": "deep blue, by circles 319 and 198",
+  "t": "azul-escuro, pelos círculos 319 e 198"
+ },
+ "41b7d607a572": {
+  "en": "grey, teal at the delta, then deep blue",
+  "t": "cinza, azul-petróleo no delta, depois azul-escuro"
+ },
+ "423228128d50": {
+  "en": "Lakes & Rivers",
+  "t": "Lagos e rios"
+ },
+ "46e36393adea": {
+  "en": "Gandew Desert",
+  "t": "Deserto de Gandew"
  },
  "47dc4925f40f": {
   "en": "**Keep a shared copy** and mark the circles your parties have traveled or explored. DMs can draw new circles as parties push into unknown land. On the website's travel map, the DM can mark a route's circles as traveled, and the marks stay in that browser.",
   "t": "**Mantenha uma cópia compartilhada** e marque os círculos que seus grupos percorreram ou exploraram. O Mestre pode desenhar círculos novos quando os grupos avançam por terras desconhecidas. No mapa de viagem do site, o Mestre pode marcar os círculos de uma rota como percorridos, e as marcas ficam naquele navegador."
  },
- "4aa393c4643f": {
-  "en": "**Full size, for printing:** [Vraki World Map - West March.png](Vraki%20World%20Map%20-%20West%20March.png) (8000 × 4000, 34 MB). It's a 2:1 map: print it 24 × 12 in, 36 × 18 in or bigger.",
-  "t": "**Tamanho completo, para imprimir:** [Vraki World Map - West March.png](Vraki%20World%20Map%20-%20West%20March.png) (8000 × 4000, 34 MB). É um mapa 2:1: imprima em 24 × 12 polegadas, 36 × 18 ou maior."
- },
  "4b8f1731c75e": {
   "en": "Maps",
   "t": "Mapas"
+ },
+ "4c53a606a08e": {
+  "en": "Byblood",
+  "t": "Byblood"
  },
  "4d005acc69ee": {
   "en": "Cruro",
@@ -91,13 +163,29 @@
   "en": "SweetLake",
   "t": "SweetLake"
  },
- "4d82c9663dd3": {
-  "en": "grey, past Forway's lighthouse",
-  "t": "cinza, passando o farol de Forway"
+ "4e5e34d98b45": {
+  "en": "3, High",
+  "t": "3, Alto"
  },
- "5396de0fb3a7": {
-  "en": "white, then grey",
-  "t": "branco, depois cinza"
+ "4f880bca515e": {
+  "en": "Northpoint",
+  "t": "Northpoint"
+ },
+ "515ea66b496b": {
+  "en": "deep blue, along the north coast by circle 144",
+  "t": "azul-escuro, pela costa norte, pelo círculo 144"
+ },
+ "53bf8228d247": {
+  "en": "Saltwater",
+  "t": "Saltwater"
+ },
+ "53d1d866f611": {
+  "en": "deep blue, by sea",
+  "t": "azul-escuro, por mar"
+ },
+ "54548ffee93b": {
+  "en": "orange, teal by Ganyrami, then deep blue",
+  "t": "laranja, azul-petróleo perto de Ganyrami, depois azul-escuro"
  },
  "5475a939ba73": {
   "en": "Blood",
@@ -107,25 +195,33 @@
   "en": "Off the edge of the map",
   "t": "Além da borda do mapa"
  },
- "5fd86e8c3566": {
-  "en": "Hifuna & the Far North",
-  "t": "Hifuna e o extremo norte"
+ "5eef27262b65": {
+  "en": "golden, then yellow by Sundeath",
+  "t": "dourado, depois amarelo perto de Sundeath"
  },
- "60cf22944d47": {
-  "en": "south-west, along the coast",
-  "t": "sudoeste, pela costa"
+ "60bd553104e5": {
+  "en": "Village roads",
+  "t": "Estradas das aldeias"
  },
  "60f0853dfedc": {
   "en": "Waterfall",
   "t": "Waterfall"
  },
- "65d4ab386238": {
-  "en": "A white lane also branches south from the Sanbi–Endlessfog lane (where it meets the Triangle lane) and ends in open sea after 11 circles.",
-  "t": "Uma rota branca também se separa para o sul da rota Sanbi–Endlessfog (onde encontra a rota de Triangle) e termina em mar aberto depois de 11 círculos."
+ "6100cd4dab97": {
+  "en": "Woodland",
+  "t": "Woodland"
+ },
+ "65a4a40f7bca": {
+  "en": "Cruro Swamps & Sanbi Coast",
+  "t": "Pântanos de Cruro e Costa de Sanbi"
  },
  "6637b6dc488e": {
   "en": "World maps",
   "t": "Mapas do mundo"
+ },
+ "6637f151bdf5": {
+  "en": "Winga Beak",
+  "t": "Winga Beak"
  },
  "67907200c248": {
   "en": "Route lengths",
@@ -139,6 +235,14 @@
   "en": "grey",
   "t": "cinza"
  },
+ "6ace58e81340": {
+  "en": "south-west, along the coast, toward Whiteland",
+  "t": "sudoeste, pela costa, em direção a Whiteland"
+ },
+ "6af576e00ae2": {
+  "en": "Triangle (by Sandwich)",
+  "t": "Triangle (por Sandwich)"
+ },
  "6bdf0cf5986c": {
   "en": "white",
   "t": "branco"
@@ -147,25 +251,53 @@
   "en": "Freeish",
   "t": "Freeish"
  },
+ "7189e6a18c30": {
+  "en": "How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country. The open Gandew desert's circles are golden; the yellow circles round it, out of Flatland and Sundeath and on the road from Sundeath to Midridge, are the desert's edge, where you roll The Desert's Edge whatever the road's table (Deovandski, 2026-12-22; the travel planner does it for you). Where two roads join the same places, the longer one names a place it passes in brackets: Triangle to Endlessfog is 15 circles on the northern lane, or 17 by Sandwich. Players pick where they're going, not the road; the website takes the fewest circles.",
+  "t": "Quantos círculos leva cada estrada ou rota marítima do mapa. Para uma viagem por vários lugares, some os trechos (Forway → Sanbi → Cruro são 6 + 10 = 16 círculos). A tabela de encontros é uma sugestão de em qual tabela de [Eventos e encontros](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) rolar; troque quando a viagem entrar em outro terreno. Os círculos do deserto aberto de Gandew são dourados; os círculos amarelos em volta dele, saindo de Flatland e Sundeath e na estrada de Sundeath a Midridge, são a borda do deserto, onde você rola A Borda do Deserto seja qual for a tabela da estrada (Deovandski, 2026-12-22; o planejador de viagens faz isso por você). Onde duas estradas ligam os mesmos lugares, a mais longa traz entre parênteses um lugar por onde passa: de Triangle a Endlessfog são 15 círculos pela rota do norte, ou 17 por Sandwich. Os jogadores escolhem aonde vão, não a estrada; o site pega o caminho com menos círculos."
+ },
  "71c706a2454c": {
   "en": "Fuhrair",
   "t": "Fuhrair"
  },
- "755e2c251f07": {
-  "en": "Forway Plains & Roads",
-  "t": "Planícies e estradas de Forway"
+ "71d819011963": {
+  "en": "The table map for the West March: the world map with **circles drawn along the roads and sea lanes connecting places**. Each road has its own colour so you can follow it across the map, and every waterway is blue: the sea lanes are **deep blue**, with their circle numbers in blue, the lakes and rivers are **teal**, with their numbers in teal, and the Cruro swamps are **deep green**, with their numbers in green (Deovandski, 2026-12-22, HusbandOutWorld's World Map Q&A, M31).",
+  "t": "O mapa de mesa da West March: o mapa do mundo com **círculos desenhados ao longo das estradas e rotas marítimas que ligam os lugares**. Cada estrada tem sua própria cor para você segui-la pelo mapa, e toda via navegável é azul: as rotas marítimas são **azul-escuras**, com os números dos círculos em azul, os lagos e rios são **azul-petróleo**, com os números em azul-petróleo, e os Cruro Swamps são **verde-escuros**, com os números em verde (Deovandski, 2026-12-22, perguntas e respostas do World Map de HusbandOutWorld, M31)."
  },
  "75b7861847ca": {
   "en": "**For screens:** [2400 px](web/west-march-map-2400.jpg) and [5000 px](web/west-march-map-5000.jpg) copies. The website has the map with zoom and pan.",
   "t": "**Para telas:** cópias de [2400 px](web/west-march-map-2400.jpg) e [5000 px](web/west-march-map-5000.jpg). O site tem o mapa com zoom e arraste."
  },
+ "75d6e09ceae6": {
+  "en": "2, Watch out",
+  "t": "2, Atenção"
+ },
  "7728dc17a25b": {
   "en": "Ganyrami",
   "t": "Ganyrami"
  },
- "7d3b26f4e651": {
-  "en": "green, grey, then white",
-  "t": "verde, cinza, depois branco"
+ "7a8342cd5acd": {
+  "en": "**Full size, for printing:** [Vraki World Map - West March.png](Vraki%20World%20Map%20-%20West%20March.png) (8000 × 4000, 34 MB). It's a 2:1 map: print it 24 × 12 in, 36 × 18 in or bigger. Its circles are hand-drawn and older than the lore map's: the circles themselves are now drawn by code from the lore site's data (Deovandski's ruling, 2026-12-19), so newer ones like #269 and the village roads' are only on the website's travel map.",
+  "t": "**Tamanho real, para imprimir:** [Vraki World Map - West March.png](Vraki%20World%20Map%20-%20West%20March.png) (8000 × 4000, 34 MB). É um mapa 2:1: imprima em 24 × 12 pol, 36 × 18 pol ou maior. Os círculos dele são desenhados à mão e mais antigos que os do mapa de lore: os círculos agora são desenhados por código a partir dos dados do site de lore (decisão do Deovandski, 2026-12-19), então os mais novos, como o nº 269 e os das estradas das aldeias, só estão no mapa de viagem do site."
+ },
+ "7acabaad0ab0": {
+  "en": "deep blue, by Saltwater",
+  "t": "azul-escuro, por Saltwater"
+ },
+ "7d30cfdd5e6e": {
+  "en": "teal across SweetLake, then orange",
+  "t": "azul-petróleo atravessando SweetLake, depois laranja"
+ },
+ "80313d4197e7": {
+  "en": "Newland",
+  "t": "Newland"
+ },
+ "87351d7bcb41": {
+  "en": "Fuhrair Mountains",
+  "t": "Montanhas de Fuhrair"
+ },
+ "87dcbb8922ed": {
+  "en": "teal",
+  "t": "azul-petróleo"
  },
  "88c0b5c816a5": {
   "en": "Sanbi",
@@ -179,17 +311,21 @@
   "en": "Circles",
   "t": "Círculos"
  },
- "8ecfabb247b2": {
-  "en": "green, then grey",
-  "t": "verde, depois cinza"
+ "8bd27ee8ef81": {
+  "en": "deep blue, then teal into Deltacross, by circle 192",
+  "t": "azul-escuro, depois azul-petróleo chegando a Deltacross, pelo círculo 192"
+ },
+ "8eb7ab7d12ea": {
+  "en": "yellow by Flatland, then golden",
+  "t": "amarelo perto de Flatland, depois dourado"
  },
  "8f7eaa47ff4e": {
   "en": "Old Fuhrair",
   "t": "Old Fuhrair"
  },
- "9101cd941d28": {
-  "en": "south",
-  "t": "sul"
+ "8f960792bc4a": {
+  "en": "deep green",
+  "t": "verde-escuro"
  },
  "96a74ffac375": {
   "en": "How to use it",
@@ -203,17 +339,21 @@
   "en": "Tolerideme",
   "t": "Tolerideme"
  },
- "9d508eab4816": {
-  "en": "light blue, to the north edge",
-  "t": "azul-claro, até a borda norte"
+ "980b0e58bb5f": {
+  "en": "Midridge",
+  "t": "Midridge"
+ },
+ "988527d30f6a": {
+  "en": "north-west, toward Sunland",
+  "t": "noroeste, em direção a Sunland"
+ },
+ "9d3cf61a7356": {
+  "en": "teal, then deep green through the swamps",
+  "t": "azul-petróleo, depois verde-escuro pelos pântanos"
  },
  "9db4f13ef375": {
   "en": "Endlessfog",
   "t": "Endlessfog"
- },
- "9e261a7d148e": {
-  "en": "How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country.",
-  "t": "Quantos círculos ocupa cada estrada ou rota marítima do mapa. Para uma viagem por vários lugares, some os trechos (Forway → Sanbi → Cruro são 6 + 10 = 16 círculos). A tabela de encontros é uma sugestão de qual tabela de [Eventos e encontros](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) rolar; troque quando a viagem entrar em outra região."
  },
  "9fbaa09bcb9c": {
   "en": "east, toward Newland",
@@ -223,53 +363,69 @@
   "en": "Full rules: [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md).",
   "t": "Regras completas: [Viajar por círculos](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md)."
  },
- "a0e98cadf6bf": {
-  "en": "**Count the circles** between where the party is and where it's going. Count every circle on the way. A circle next to a town counts for every road that leaves from it, and where two roads share circles (like the two green circles just north of Sanbi), count them on both.",
-  "t": "**Conte os círculos** entre onde o grupo está e para onde vai. Conte cada círculo do caminho. Um círculo ao lado de uma cidade conta para cada estrada que sai dela, e onde duas estradas dividem círculos (como os dois círculos verdes logo ao norte de Sanbi), conte-os nas duas."
+ "a2f702cfe88c": {
+  "en": "red, then teal across the Tolerideme Sea, a lake route",
+  "t": "vermelho, depois azul-petróleo atravessando o Tolerideme Sea, uma rota de lago"
+ },
+ "a37cc44ab2bd": {
+  "en": "The Desert's Edge",
+  "t": "A Borda do Deserto"
  },
  "a522d847927c": {
   "en": "Hifuna",
   "t": "Hifuna"
  },
+ "a737c1adc2bf": {
+  "en": "deep blue, along the south coast",
+  "t": "azul-escuro, pela costa sul"
+ },
  "a7f53e96f0a7": {
   "en": "Encounter table",
   "t": "Tabela de encontros"
  },
- "af8b4adcaa37": {
-  "en": "Desert",
-  "t": "Deserto"
+ "ab863d9bee71": {
+  "en": "Fastwater",
+  "t": "Fastwater"
+ },
+ "ad6172987711": {
+  "en": "teal, up the river",
+  "t": "azul-petróleo, rio acima"
+ },
+ "b2332fb523b8": {
+  "en": "Roads to the villages, ruled on 2026-12-13 (Triangle to Sandwich, and the boat lanes up the river from Deltacross to Minala and Fork Point, on 2026-12-19; Saltwater to Triangle, the lane from Ganyrami Bay straight across the sea to Sanbi, Sundeath to Midridge, the sea roads from Ganyrami to Cliffbay and on from Cliffbay, and the north coast lane and Ganyrami Bay's road along the south coast, on 2026-12-22). Count the circles as for any road; the village itself isn't counted. To travel the southern road from Triangle, go to Sandwich: players pick where they're going, not the road.",
+  "t": "Estradas para as aldeias, decididas em 2026-12-13 (de Triangle a Sandwich, e as rotas de barco rio acima de Deltacross a Minala e Fork Point, em 2026-12-19; de Saltwater a Triangle, a rota de Ganyrami Bay direto pelo mar até Sanbi, de Sundeath a Midridge, as rotas marítimas de Ganyrami a Cliffbay e de Cliffbay em diante, e a rota da costa norte e a estrada de Ganyrami Bay pela costa sul, em 2026-12-22). Conte os círculos como em qualquer estrada; a aldeia em si não conta. Para seguir pela estrada do sul a partir de Triangle, vá a Sandwich: os jogadores escolhem aonde vão, não a estrada."
+ },
+ "b41a05c07028": {
+  "en": "deep blue, south past Sandwich",
+  "t": "azul-escuro, para o sul passando Sandwich"
  },
  "b6013f8a5440": {
   "en": "Heading",
   "t": "Direção"
  },
- "b828d5ecbb59": {
-  "en": "Sanbi Coast & Swamps",
-  "t": "Costa e pântanos de Sanbi"
- },
  "b84d62d2586b": {
   "en": "The West March travel map",
   "t": "O mapa de viagem da West March"
- },
- "b850a37c5ce5": {
-  "en": "blue",
-  "t": "azul"
- },
- "b99b14ddd8ba": {
-  "en": "grey, along the south coast",
-  "t": "cinza, pela costa sul"
- },
- "ba1c35e14ad0": {
-  "en": "green, then light blue",
-  "t": "verde, depois azul-claro"
  },
  "bbeeed41a1f0": {
   "en": "**Each circle is 1, 2 or 3 days of travel. The DM chooses**, trip by trip, to make the journey shorter or longer. Forway to Sanbi is 6 circles: 6 days at Fast, 12 at Standard, 18 at Slow.",
   "t": "**Cada círculo é 1, 2 ou 3 dias de viagem. O Mestre escolhe**, viagem a viagem, para deixar o trajeto mais curto ou mais longo. De Forway a Sanbi são 6 círculos: 6 dias no ritmo Rápido, 12 no Normal, 18 no Lento."
  },
+ "bc1b03639d99": {
+  "en": "The second lane to **Woodland** leaves from **Byblood**, SweetLake's village on the shore by circle 216 of the SweetLake to Blood road: it follows the lake's south shore and runs straight south-west off the map. The two Hifuna roads (from Flatland and from Tastyleaf) end at circles 1 and 3, in Hifuna itself.",
+  "t": "A segunda rota para **Woodland** sai de **Byblood**, a aldeia de SweetLake na margem, junto ao círculo 216 da estrada de SweetLake a Blood: ela segue a margem sul do lago e vai direto para sudoeste, para fora do mapa. As duas estradas de Hifuna (de Flatland e de Tastyleaf) terminam nos círculos 1 e 3, na própria Hifuna."
+ },
+ "bc27d68e853f": {
+  "en": "deep blue, then teal up the river",
+  "t": "azul-escuro, depois azul-petróleo rio acima"
+ },
  "bd487b0038b7": {
   "en": "purple",
   "t": "roxo"
+ },
+ "bd8a09fc6fd6": {
+  "en": "south-west, along the lake's south shore, toward Woodland",
+  "t": "sudoeste, pela margem sul do lago, em direção a Woodland"
  },
  "bddaa0abb34e": {
   "en": "Map © Deovandski Skibinski Junior · CC-BY-NC-SA-4.0",
@@ -279,6 +435,10 @@
   "en": "yellow, then orange",
   "t": "amarelo, depois laranja"
  },
+ "c3a06e3ee40c": {
+  "en": "Sandwich",
+  "t": "Sandwich"
+ },
  "c54f62514da3": {
   "en": "Circle numbers: the road tracking tool",
   "t": "Números dos círculos: a ferramenta de registro de estradas"
@@ -287,21 +447,37 @@
   "en": "From",
   "t": "De"
  },
- "c70adeb9a7f1": {
-  "en": "These lanes run off the map. The count is to the edge; the DM decides how far the rest is.",
-  "t": "Essas rotas saem do mapa. A contagem vai até a borda; o Mestre decide quanto falta."
+ "c6dd60551248": {
+  "en": "Sunland",
+  "t": "Sunland"
+ },
+ "c7153fdcb561": {
+  "en": "Ganyrami Bay",
+  "t": "Ganyrami Bay"
  },
  "cba0eaef0185": {
   "en": "red",
   "t": "vermelho"
  },
- "d0a6dcecf386": {
-  "en": "orange, then grey",
-  "t": "laranja, depois cinza"
+ "d61fe5882cd9": {
+  "en": "yellow, orange, then teal across SweetLake",
+  "t": "amarelo, laranja, depois azul-petróleo atravessando SweetLake"
  },
  "da02cfd46fa7": {
   "en": "Freeish Forests",
   "t": "Florestas de Freeish"
+ },
+ "da46b9a7f0de": {
+  "en": "Minala",
+  "t": "Minala"
+ },
+ "db40fabdb43f": {
+  "en": "deep blue, along the coast to Sanbi's shore by Saltwater",
+  "t": "azul-escuro, pela costa até a margem de Sanbi, por Saltwater"
+ },
+ "dba7459a503f": {
+  "en": "teal down the stream past Lakeeye, then deep blue past Forway's lighthouse",
+  "t": "azul-petróleo descendo o rio por Lakeeye, depois azul-escuro passando pelo farol de Forway"
  },
  "e5512f4a91e6": {
   "en": "Flatland",
@@ -311,21 +487,37 @@
   "en": "Triangle",
   "t": "Triangle"
  },
- "ec7334a81392": {
-  "en": "grey, down the east coast",
-  "t": "cinza, descendo a costa leste"
+ "ec95c002fba6": {
+  "en": "Cocona Island",
+  "t": "Cocona Island"
+ },
+ "ef0c1e8c1bf7": {
+  "en": "**Trips past the edge.** Past the last circle, the road's own danger no longer counts: roll encounters at the **nature** level of the land the lane leads to, as the [encounter range](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) says for a circle (the lore map's dialog for each land gives it). **Newland** is 3, High. **Whiteland** is 2, Watch out. **Woodland** is 2, Watch out, and has its own region table there (Woodland). **Sunland** is 3, High: nothing but desert as far as anyone has seen, and very harsh on the body (use the desert rules in [Dangerous Places](../D&D%20Campaign/08%20-%20Dangerous%20Places.md)).",
+  "t": "**Viagens além da borda.** Depois do último círculo, o perigo da própria estrada deixa de valer: role os encontros no nível de **natureza** da terra a que a rota leva, como diz o [intervalo de encontros](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) para um círculo (a janela de cada terra no mapa de lore o mostra). **Newland** é 3, Alto. **Whiteland** é 2, Atenção. **Woodland** é 2, Atenção, e tem sua própria tabela de região lá (Woodland). **Sunland** é 3, Alto: nada além de deserto até onde alguém já viu, e muito duro para o corpo (use as regras de deserto de [Lugares perigosos](../D&D%20Campaign/08%20-%20Dangerous%20Places.md))."
+ },
+ "ef1df3a7c686": {
+  "en": "Nature there",
+  "t": "Natureza lá"
+ },
+ "f0d7e2fe65fa": {
+  "en": "deep blue",
+  "t": "azul-escuro"
+ },
+ "f34e569d8daa": {
+  "en": "deep blue, up the east coast",
+  "t": "azul-escuro, subindo a costa leste"
+ },
+ "f3901072ce5e": {
+  "en": "cyan",
+  "t": "ciano"
  },
  "f5aea10a8548": {
   "en": "To",
   "t": "Para"
  },
- "f669e2224c59": {
-  "en": "west",
-  "t": "oeste"
- },
- "fb05e9ec9959": {
-  "en": "**The circle counts below come from that file; don't change them by hand.** A road changes in the HusbandOutWorld repo (`content/world-map.json`, where road counts are Deovandski's to rule). Every deploy copies the new counts into this table before it builds the site, and `node tools/world-map.js sync` does the same here, to commit.",
-  "t": "**As contagens de círculos abaixo vêm desse arquivo; não as mude à mão.** Uma estrada muda no repositório HusbandOutWorld (`content/world-map.json`, onde as contagens das estradas são decisão do Deovandski). Todo deploy copia as contagens novas para esta tabela antes de montar o site, e `node tools/world-map.js sync` faz o mesmo aqui, para commitar."
+ "f5dd4f080e2a": {
+  "en": "west, toward Woodland",
+  "t": "oeste, em direção a Woodland"
  },
  "fcd11baaa769": {
   "en": "Bahyum",

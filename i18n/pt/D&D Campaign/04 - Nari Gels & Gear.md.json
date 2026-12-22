@@ -15,9 +15,17 @@
   "en": "Flawless complexion (adv. on one Persuasion)",
   "t": "Pele perfeita (vant. num teste de Persuasão)"
  },
+ "063d14ed00b7": {
+  "en": "**Rubbed on.** Rakuja Gel and Lure Glow Gel work rubbed on gear or skin at Tiers I and II. A rubbed dose lasts about a day, whatever the grade; swallowed (Tiers III and IV), they follow the rules above. The lore prices them per dose: Rakuja Gel ~8 pearls and Lure Glow Gel ~6 pearls for a Tier I dose, so a jar (four doses) is 32 and 24.",
+  "t": "**Esfregados.** Rakuja Gel e Lure Glow Gel funcionam esfregados no equipamento ou na pele nos Níveis I e II. Uma dose esfregada dura cerca de um dia, seja qual for a qualidade; engolidos (Níveis III e IV), seguem as regras acima. O lore dá o preço por dose: Rakuja Gel ~8 pearls e Lure Glow Gel ~6 pearls por uma dose de Nível I, então um pote (quatro doses) custa 32 e 24."
+ },
  "076a428ce1ca": {
   "en": "Signal smoke bomb (red/cyan/green/yellow)",
   "t": "Bomba de fumaça de sinal (vermelho/ciano/verde/amarelo)"
+ },
+ "085ab3f83b7a": {
+  "en": "**Lure Glow Gel**",
+  "t": "**Lure Glow Gel**"
  },
  "0db483b96ea9": {
   "en": "Darkvision 120 ft; you see green as gray (DM describes everything as neon)",
@@ -131,6 +139,10 @@
   "en": "Small horns (1d4 gore), deep voice, resistance to cold",
   "t": "Chifres pequenos (chifrada 1d4), voz grave, resistência a frio"
  },
+ "26dfc3d80946": {
+  "en": "Rubbed on the hands: they shed dim light 5 ft through the night (tie a knot, bait a hook or read a chart without a lamp); faintly yellow by day",
+  "t": "Esfregado nas mãos: elas emitem penumbra num raio de 5 pés a noite toda (dá um nó, isca um anzol ou lê uma carta náutica sem lampião); levemente amarelas de dia"
+ },
  "26f38bb185ba": {
   "en": "**Mind Enabler** (banned)",
   "t": "**Mind Enabler** (proibido)"
@@ -186,10 +198,6 @@
  "303a191a167f": {
   "en": "Wounds won't close: 1d6 bleed each turn until healed",
   "t": "As feridas não fecham: 1d6 de sangramento a cada turno até ser curado"
- },
- "3066d2140b2d": {
-  "en": "Breathe in swamps and murky water; scaly; can't breathe air",
-  "t": "Respira em pântanos e água turva; escamoso; não consegue respirar ar"
  },
  "320b59e8d691": {
   "en": "Gels are **Tier III goods** for distance pricing; banned gels are black-market only (double or triple price and a Forway Law problem if caught).",
@@ -279,6 +287,10 @@
   "en": "**Time Slower**",
   "t": "**Time Slower**"
  },
+ "444f58b51bd0": {
+  "en": "Rubbed on a lure: it glows yellow through the night, and at dusk and at night it counts as bait for the fish that eat Hotasol ([Fishing](11%20-%20Fishing.md#bait))",
+  "t": "Esfregado numa isca artificial: ela brilha em amarelo a noite toda, e ao anoitecer e à noite conta como isca para os peixes que comem Hotasol ([Pesca](11%20-%20Fishing.md#bait))"
+ },
  "466883c9e516": {
   "en": "Nari gels at the table",
   "t": "Géis de nari na mesa"
@@ -339,6 +351,10 @@
   "en": "Gear and materials",
   "t": "Equipamento e materiais"
  },
+ "5ca687987bb3": {
+  "en": "Breathe water standing still, even swamp and murky water; scaly; can't breathe air",
+  "t": "Respira água parado, até em pântano e água turva; escamoso; não consegue respirar ar"
+ },
  "5d8a468a52fd": {
   "en": "Ends Tier ≤III; heal 3d4",
   "t": "Encerra Nível ≤III; cura 3d4"
@@ -374,6 +390,10 @@
  "652ed7ab4428": {
   "en": "Natural AC 14 + Dex",
   "t": "AC 14 natural + Des"
+ },
+ "65b21d7b043c": {
+  "en": "Swallowed: you can swim in frigid water for up to 1 hour without its Constitution saves; lips and nails turn yellow",
+  "t": "Engolido: você pode nadar em água gélida por até 1 hora sem os testes de resistência de Constituição dela; os lábios e as unhas ficam amarelos"
  },
  "66c762d797d5": {
   "en": "Hooves (+10 ft speed), tail, overheating",
@@ -495,6 +515,10 @@
   "en": "Walk on water (Medium)",
   "t": "Anda sobre a água (Médio)"
  },
+ "89bb2d594c1d": {
+  "en": "Rubbed on hands or feet: no numbness or frostbite; advantage on saves against extreme cold, and cold never gives disadvantage on checks with those hands; the skin there turns faintly yellow-green",
+  "t": "Esfregado nas mãos ou nos pés: sem dormência nem queimadura de frio; vantagem em testes de resistência contra frio extremo, e o frio nunca dá desvantagem em testes com essas mãos; a pele ali fica levemente verde-amarelada"
+ },
  "8a6cd49e8d37": {
   "en": "Breathe underwater ~20 minutes; mute; can't breathe air",
   "t": "Respira debaixo d'água ~20 minutos; mudo; não consegue respirar ar"
@@ -543,6 +567,10 @@
   "en": "Fly 60 ft; you can't speak Vraki",
   "t": "Voo 60 pés; você não consegue falar vraki"
  },
+ "94db92c2729a": {
+  "en": "Breathe water freely while you keep swimming, swim speed = speed (not air)",
+  "t": "Respira água livremente enquanto continua nadando, deslocamento de natação = deslocamento (não ar)"
+ },
  "955b3b84b060": {
   "en": "Tier I",
   "t": "Nível I"
@@ -550,10 +578,6 @@
  "95c9ac590ccb": {
   "en": "1 amethyst",
   "t": "1 amethyst"
- },
- "9836e1a5abfb": {
-  "en": "Breathe water freely, swim speed = speed (not air)",
-  "t": "Respira água livremente, deslocamento de natação = deslocamento (não ar)"
  },
  "98888ac1b5b2": {
   "en": "**Sore Mind**",
@@ -647,6 +671,10 @@
   "en": "Bright light 20 ft",
   "t": "Luz plena 20 pés"
  },
+ "b8adc0f2cfc7": {
+  "en": "Swallowed: at dusk and at night your belly and chest shed dim light 10 ft, even underwater, and it can't be put out: no hiding in the dark, and while you're in the water you count as that bait",
+  "t": "Engolido: ao anoitecer e à noite sua barriga e seu peito emitem penumbra num raio de 10 pés, até debaixo d'água, e não dá para apagar: nada de se esconder no escuro, e enquanto estiver na água você conta como essa isca"
+ },
  "b9d9cae46915": {
   "en": "**Ending early:** a **Nari Refresher** of equal or higher tier ends all gel effects on you.",
   "t": "**Terminando antes:** um **Nari Refresher** de nível igual ou maior encerra todos os efeitos de gel em você."
@@ -679,6 +707,10 @@
   "en": "Rare; fire-tusked guard pig",
   "t": "Raro; porco de guarda com presas de fogo"
  },
+ "c4e5eef1bde0": {
+  "en": "**Rakuja Gel**",
+  "t": "**Rakuja Gel**"
+ },
  "c7452be4b9c9": {
   "en": "Lunar mapping (this year)",
   "t": "Mapeamento lunar (deste ano)"
@@ -694,6 +726,10 @@
  "c8731830d000": {
   "en": "Coma",
   "t": "Coma"
+ },
+ "c8e0968aae83": {
+  "en": "Rubbed on gear (a reel, a line, a lock): no frost or ice forms on it for about a day, and cold weather never hampers checks made with it. Your hands smell of passion fruit",
+  "t": "Esfregado no equipamento (um molinete, uma linha, uma fechadura): não se forma geada nem gelo nele por cerca de um dia, e o frio nunca atrapalha testes feitos com ele. Suas mãos ficam com cheiro de maracujá"
  },
  "ca38faeb8b69": {
   "en": "**Winga Skin**",
@@ -726,6 +762,10 @@
  "d2ce8b1191e2": {
   "en": "**Pain:** Tier III and IV gels hurt as your body reshapes. Coarse grade: take 2d6 (Tier III) or 4d6 (Tier IV) psychic damage and you're poisoned until the end of your next turn. Fine grade: no damage.",
   "t": "**Dor:** géis de Nível III e IV doem enquanto seu corpo muda de forma. Grau grosso: sofra 2d6 (Nível III) ou 4d6 (Nível IV) de dano psíquico e fique envenenado até o fim do seu próximo turno. Grau fino: sem dano."
+ },
+ "d37938ac4927": {
+  "en": "About a day: you shed bright light 15 ft and dim light 15 ft more; nothing that hunts by sight at night misses you (no Stealth by sight in darkness, and near water the DM rolls night encounters twice and uses the worse)",
+  "t": "Cerca de um dia: você emite luz plena num raio de 15 pés e penumbra por mais 15 pés; nada que caça pela visão à noite deixa de notar você (sem Furtividade visual na escuridão, e perto da água o Mestre rola os encontros noturnos duas vezes e usa o pior)"
  },
  "d40fc2232f3f": {
   "en": "+1 to sight Perception",
@@ -787,6 +827,10 @@
   "en": "Fost stone (loose)",
   "t": "Pedra fost (avulsa)"
  },
+ "e3fc50f8d13e": {
+  "en": "About a day: immune to extreme cold and frigid water, resistance to cold damage; passion-fruit yellow skin and sticky, sweet sap for sweat",
+  "t": "Cerca de um dia: imune a frio extremo e água gélida, resistência a dano de frio; pele amarela de maracujá e uma seiva doce e grudenta no lugar do suor"
+ },
  "e5e04044d891": {
   "en": "DC 15 Con or drop to 0 HP",
   "t": "Con DC 15 ou cai a 0 HP"
@@ -822,6 +866,10 @@
  "ee3d1e97779b": {
   "en": "Ends Tier I gel effects; heal 1d4",
   "t": "Encerra efeitos de gel de Nível I; cura 1d4"
+ },
+ "ee5c4e4a0b23": {
+  "en": "**Nari Gel shops.** Every kingdom (Freeish, Gandew, Sanbi and Tolerideme) and Forway has Nari Gel shops. A shop sells its gels at full price, and makes one for less when you bring its ingredient (a Rakuja vine for Rakuja Gel, Hotasol glow for Lure Glow Gel, Zanfuku eyes for a night-sight gel): take a quarter off, or the DM's price. Making a gel is the shop's craft, not a fisher's.",
+  "t": "**Lojas de gel de nari.** Todo reino (Freeish, Gandew, Sanbi e Tolerideme) e Forway têm lojas de gel de nari. Uma loja vende seus géis pelo preço cheio, e faz um por menos quando você traz o ingrediente (um cipó de Rakuja para o Rakuja Gel, brilho de Hotasol para o Lure Glow Gel, olhos de Zanfuku para um gel de visão noturna): tire um quarto do preço, ou use o preço do Mestre. Fazer gel é ofício da loja, não do pescador."
  },
  "f0e43fbf33e4": {
   "en": "Big Winga (egg or adult)",

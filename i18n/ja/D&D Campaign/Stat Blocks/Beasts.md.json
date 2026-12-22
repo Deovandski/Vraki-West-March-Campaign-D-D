@@ -1,4 +1,8 @@
 {
+ "060529def457": {
+  "en": "Large · AC 13 · HP 75",
+  "t": "大型 · AC 13 · HP 75"
+ },
  "06fbfa3a380b": {
   "en": "**Vine Strike (Fast Strike).** Reach 15 ft, +6 to hit, 2d8+4 piercing.",
   "t": "**つるの一撃（速い一撃）。** 間合い15フィート、命中+6、2d8+4の刺突。"
@@ -23,6 +27,10 @@
   "en": "**Pincher Copy.** Reaction: a spectral pincer duplicate gives +2 AC for 1 round.",
   "t": "**はさみの複製。** リアクション：霊体のはさみの分身が1ラウンドの間AC +2を与える。"
  },
+ "12e22a9d1b18": {
+  "en": "Tiny in its own shape · AC 12 · HP 70 · amorphous",
+  "t": "本来の姿では超小型 · AC 12 · HP 70 · 不定形"
+ },
  "15391761242c": {
   "en": "**Flathead Slam.** +8 to hit, 2d10+5 bludgeoning.",
   "t": "**平たい頭の叩きつけ。** 命中+8、2d10+5の殴打。"
@@ -30,6 +38,10 @@
  "1634036a1168": {
   "en": "**Acid Spray (Recharge 5–6).** 15-ft cone, 4d10 acid, DC 14 Dex half.",
   "t": "**酸の噴射（再チャージ5–6）。** 15フィートの円錐、4d10の酸、DC 14の【敏捷力】セーヴで半減。"
+ },
+ "195dc03443e3": {
+  "en": "Large · AC 15 · HP 95 · fly 80 ft",
+  "t": "大型 · AC 15 · HP 95 · 飛行80フィート"
  },
  "1c77143cc852": {
   "en": "**Climb Away.** When damaged, it flies straight up out of reach.",
@@ -50,6 +62,10 @@
  "1f4f1e6dafaf": {
   "en": "**Four Flame Arms.** Two attacks, +4 to hit, 1d6 fire.",
   "t": "**四本の炎の腕。** 攻撃2回、命中+4、1d6の火。"
+ },
+ "2406ef65b7b4": {
+  "en": "Shapeshifter (CR 4) — Woodland",
+  "t": "シェイプシフター（CR 4） — ウッドランド"
  },
  "250dd710b6a0": {
   "en": "**Deaf, Talks in Light.** Can't hear; communicates with colors.",
@@ -83,9 +99,9 @@
   "en": "Sand Worm (CR 5) — Desert",
   "t": "サンドワーム（CR 5） — 砂漠"
  },
- "360b6cd2627d": {
-  "en": "AC 14 · HP 80 · speed 20 ft",
-  "t": "AC 14 · HP 80 · 移動速度20フィート"
+ "3070a5ed283f": {
+  "en": "Large · AC 14 · HP 110 · burrow 30 ft",
+  "t": "大型 · AC 14 · HP 110 · 穴掘り30フィート"
  },
  "36c4981670c3": {
   "en": "Big Winga (CR 4) — Wingarest, rare",
@@ -99,9 +115,17 @@
   "en": "**Spike Launch.** Ranged 60 ft, +7 to hit, 2d8 piercing.",
   "t": "**棘の発射。** 射程60フィート、命中+7、2d8の刺突。"
  },
- "40a6e8cd1dc7": {
-  "en": "**Storm Warning.** A blue wall of them means a storm within the day.",
-  "t": "**嵐の警報。** 青い壁のような群れは、その日のうちに嵐が来るという意味だ。"
+ "4251c6ba39df": {
+  "en": "**Mimic.** Assumes the form, size and voice of a Medium or smaller creature it has touched (DC 15 Insight to spot something off).",
+  "t": "**擬態。** 触れたことのある中型以下のクリーチャーの姿、大きさ、声をまねる（違和感に気づくには〈看破〉DC 15）。"
+ },
+ "434d576a689e": {
+  "en": "Medium · AC 14 · HP 55 · fly 40 ft",
+  "t": "中型 · AC 14 · HP 55 · 飛行40フィート"
+ },
+ "4393defd6fe6": {
+  "en": "Medium swarm of Tiny Monicas · AC 12 · HP 30 · fly 30 ft",
+  "t": "超小型のモニカの中型の群れ · AC 12 · HP 30 · 飛行30フィート"
  },
  "4544553d9954": {
   "en": "**Harden Body.** Bonus action: +2 AC until its next turn.",
@@ -131,21 +155,29 @@
   "en": "**Mind Crush (if cornered).** DC 13 Wis save or 3d6 psychic; weak-minded NPCs may flee or worse.",
   "t": "**心を砕く（追い詰められたら）。** DC 13の【判断力】セーヴに失敗すると3d6の精神。気の弱いNPCは逃げ出すか、もっとひどいことになる。"
  },
+ "4e407a6c6b3c": {
+  "en": "Crazed Muckman (CR 3) — Woodland, also the Freeish Forests",
+  "t": "クレイズド・マックマン（CR 3） — ウッドランド、フリーイッシュの森にも"
+ },
  "57c4a973fb92": {
   "en": "**Exploding Branches (1/day).** Thrown 60 ft: 4d8 fire in a 10-ft radius, DC 15 Dex half.",
   "t": "**爆発する枝（1回/日）。** 60フィート投げる：半径10フィートに4d8の火、DC 15の【敏捷力】セーヴで半減。"
  },
- "5c354f34e13b": {
-  "en": "**Mimic.** Assumes the form and voice of a Medium or smaller creature it has touched (DC 15 Insight to spot something off).",
-  "t": "**擬態。** 触れたことのある中型以下のクリーチャーの姿と声をまねる（違和感に気づくには〈看破〉DC 15）。"
+ "587aac3aae90": {
+  "en": "Huge · AC 16 · HP 150",
+  "t": "超大型 · AC 16 · HP 150"
  },
- "6021235d3a4d": {
-  "en": "Sucker Lady (CR 3) — forests near towns, Hifuna",
-  "t": "サッカー・レディ（CR 3） — 町の近くの森、ヒフナ"
+ "5bec0f5a5c82": {
+  "en": "Small · AC 12 · HP 40",
+  "t": "小型 · AC 12 · HP 40"
  },
  "60e1df60d7ac": {
   "en": "**Mindless Rampage.** Must attack the nearest creature.",
   "t": "**心なき暴走。** 最も近いクリーチャーを攻撃しなければならない。"
+ },
+ "619e394c66c9": {
+  "en": "Sucker Lady (CR 3) — towns and roads west of Blood into Freeish, at night",
+  "t": "サッカー・レディ（CR 3） — ブラッドの西からフリーイッシュにかけての町と道、夜"
  },
  "67193f1a6f2e": {
   "en": "*Loot:* chitin (worth 2 aquamarines from an adult), gamey meat.",
@@ -195,37 +227,53 @@
   "en": "Teefyro (CR 4) — Hifuna, near Tastyleaf",
   "t": "ティーフィロ（CR 4） — ヒフナ、テイスティリーフの近く"
  },
+ "745850c6ef17": {
+  "en": "Large · AC 12 · HP 60 · swim 50 ft",
+  "t": "大型 · AC 12 · HP 60 · 水泳50フィート"
+ },
  "75bc37723843": {
   "en": "**Fost Fear.** Won't approach a lit fost lamp (DC 14 Wis save to try). Distractible by \"something finger-shaped\".",
   "t": "**フォストが怖い。** 灯ったフォストランプには近づかない（近づくにはDC 14の【判断力】セーヴ）。「指の形をした何か」で気をそらせる。"
  },
- "7a71057ea560": {
-  "en": "AC 12 · HP 70 · amorphous",
-  "t": "AC 12 · HP 70 · 不定形"
+ "7a91893893a5": {
+  "en": "Koalin (CR 1) — Sanbi and Cruro Forests, also the lowlands",
+  "t": "コアリン（CR 1） — サンビとクルロの森、低地にも"
+ },
+ "7eb6eba961ef": {
+  "en": "Ported from the original Alpha campaign's `Beasts Stats.md`, with regions added and new entries. Light-weight blocks: fill in ability scores from a similar 5e monster of the same CR when you need them. Each AC line opens with the creature's 5e size, read from its picture in the lore by 5e's usual bands (see [Fauna](Fauna.md)); some pictures show a younger adult, so a big one can be a size larger. \"Soul Energy\" damage reduces the target's **Soul Points** (SP); below 0 SP a creature gains exhaustion instead.",
+  "t": "元のアルファ版キャンペーンの`Beasts Stats.md`から移し、地域と新しい項目を加えたもの。軽量版のデータなので、能力値が必要なら同じCRの似た5版のモンスターから借りること。ACの行はどれも、世界観の絵から5版のふつうの区分で読み取ったクリーチャーのサイズで始まる（[動物](Fauna.md)を参照）。若い成体を描いた絵もあるので、大きな個体は一つ上のサイズのこともある。「魂のエネルギー」ダメージは目標の**ソウルポイント**（SP）を減らす。SPが0を下回ったクリーチャーは、代わりに消耗を得る。"
  },
  "7efc593bbe9c": {
   "en": "Not aggressive unless provoked or hungry.",
   "t": "挑発されるか腹を空かせていない限り、攻撃的ではない。"
  },
- "7f7aa2983a19": {
-  "en": "AC 14 · HP 55 · fly 40 ft",
-  "t": "AC 14 · HP 55 · 飛行40フィート"
- },
  "811c0662fc82": {
   "en": "**Bounties.** Hash creatures damage the ecology, so every Forway embassy posts Hash bounties every day, paid on proof, to keep the land and sea safe for hunters and fishers. Pay it like a Beast Hunt of the creature's rank ([Quest Board](../06%20-%20Quest%20Board.md)).",
   "t": "**賞金。** ハッシュの生き物は生態系を傷つけるので、フォーウェイのどの大使館も毎日ハッシュの賞金首を出し、証拠と引き換えに支払って、狩人や漁師のために陸と海を安全に保っている。その生き物のランクの魔獣狩りと同じ額を払う([依頼掲示板](../06%20-%20Quest%20Board.md))。"
  },
- "837377295439": {
-  "en": "**Unstable Form.** When hit by a critical hit, splits into two smaller Muckmen (15 HP each).",
-  "t": "**不安定な形。** クリティカル・ヒットを受けると、小さなマックマン2体（各HP 15）に分裂する。"
+ "81a2b8a2bf0b": {
+  "en": "Flinga (CR 6) — from Hifuna, seen everywhere, never lands",
+  "t": "フリンガ（CR 6） — ヒフナから来て、どこでも見られ、決して降りない"
+ },
+ "837ec0ef4ef2": {
+  "en": "Apply to any fauna or beast mutated by Hifuna's radiation: **+2 CR-ish**. Most live in Hifuna, but the radiation has spread through the ecosystem, so a Hash variant can turn up anywhere, more rarely the farther from Hifuna (the Hash roll in [Events & Encounters](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). Bigger: usually one size larger than the plain creature (Hash fish are about twice the plain size). Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
+  "t": "ヒフナの放射能で変異したあらゆる動物や魔獣に適用する:**CR +2 程度**。大半はヒフナに住むが、放射能は生態系に広がっているので、ハッシュの変種はどこにでも現れうる。ヒフナから遠いほどまれになる([イベントと遭遇](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)のハッシュのロール)。より大きい:たいてい元の生き物より一つ上のサイズ(ハッシュの魚は普通の約2倍)。HP 2倍、攻撃ロールとダメージ・ロールに +2、【知力】半分、常に敵対的、たいてい繁殖できない。特殊能力は強化される(ダメージ +1d6、セーヴの DC +2)。肉は放射能を帯びている(食べると曝露1)。討伐の証:頭。"
  },
  "8f3ed2abadb4": {
   "en": "**Slow Regeneration.** Regains 5 HP per round unless it took fire or radiant damage.",
   "t": "**緩やかな再生。** 火か光輝のダメージを受けていなければ、毎ラウンドHPを5回復する。"
  },
+ "902e2b6e8a00": {
+  "en": "Large · AC 13 · HP 65",
+  "t": "大型 · AC 13 · HP 65"
+ },
  "91b6185202f3": {
   "en": "**Decompose Strike.** +5 to hit, 1d8+3 necrotic.",
   "t": "**腐敗の一撃。** 命中+5、1d8+3の死霊。"
+ },
+ "933a60d06644": {
+  "en": "Huge · AC 14 · HP 105 · speed 20 ft",
+  "t": "超大型 · AC 14 · HP 105 · 移動速度20フィート"
  },
  "941f559e188b": {
   "en": "**Fost Weakness.** A fost stone jammed into its crown (attack vs AC 14, or automatic while it's grappled or prone) **paralyzes** it until removed. It's drawn to fost stones within 60 ft.",
@@ -271,13 +319,13 @@
   "en": "**Enlarge (1/day).** Doubles size: reach +5 ft, damage +1d6.",
   "t": "**巨大化（1回/日）。** 大きさが2倍になる：間合い+5フィート、ダメージ+1d6。"
  },
- "a86fb529a5c8": {
-  "en": "Koalin (CR 1) — eastern grasslands",
-  "t": "コアリン（CR 1） — 東の草原"
- },
  "a8762cbb2e02": {
   "en": "Hifuna People (CR 6) — Hifuna",
   "t": "ヒフナピープル（CR 6） — ヒフナ"
+ },
+ "a9c2a46cf710": {
+  "en": "Huge · AC 18 · HP 200 · burrow 40 ft",
+  "t": "超大型 · AC 18 · HP 200 · 穴掘り40フィート"
  },
  "ab1a46b7fbb5": {
   "en": "**Soul Leaves.** Senses soul energy within 60 ft. Fost stone paralysis works, but the attack is against AC 16.",
@@ -299,9 +347,17 @@
   "en": "*Loot:* meat (tastes like pork), hide. Brain, eyes and mustache are **illegal** to carry.",
   "t": "*戦利品：* 肉（豚肉のような味）、皮。脳、目、ひげを持ち歩くのは**違法**。"
  },
+ "b0dd54108217": {
+  "en": "**Unstable Form.** When hit by a critical hit, splits into two Medium Muckmen (15 HP each).",
+  "t": "**不安定な形。** クリティカル・ヒットを受けると、中型のマックマン2体（各HP 15）に分裂する。"
+ },
  "b6e10ecc40fc": {
   "en": "**Razor Edges.** Crits deal +2d6 slashing.",
   "t": "**剃刀の刃。** クリティカルで+2d6の斬撃。"
+ },
+ "b6f3743b16c8": {
+  "en": "Medium · AC 13 · HP 95",
+  "t": "中型 · AC 13 · HP 95"
  },
  "b740e3c6582b": {
   "en": "**Costume Blind.** Ignores creatures in a convincing Sweet Sting costume.",
@@ -311,13 +367,13 @@
   "en": "**Hash fish.** About twice the size of the plain fish; they bite only at night, the same all year. Nobody buys them as food, but some markets buy one as a trophy, and a Cruro will barter for one at about half the plain fish's worth. Adventurers fish for the big ones.",
   "t": "**ハッシュの魚。** 普通の魚の約2倍の大きさで、夜にしか食いつかず、一年中同じ。食用に買う者はいないが、戦利品として1匹買う市場もあり、クルロは普通の魚の約半値で物々交換する。冒険者は大物を狙って釣る。"
  },
- "c00d5d4d7675": {
-  "en": "Crazed Muckman (CR 3) — Blood, Freeish",
-  "t": "クレイズド・マックマン（CR 3） — ブラッド、フリーイッシュ"
- },
  "c07e1ebb77de": {
   "en": "Nari Worm (CR 8, but peaceful) — Nari Caverns",
   "t": "ナリワーム（CR 8、ただし温厚） — ナリ・カヴァーンズ"
+ },
+ "c08d986efc37": {
+  "en": "Medium · AC 17 · HP 150",
+  "t": "中型 · AC 17 · HP 150"
  },
  "c1e745c10316": {
   "en": "**Hive Mind.** Can't be surprised while another Walking undead is within 60 ft.",
@@ -327,29 +383,17 @@
   "en": "**Burrow Cloak.** Invisible while underground; Saynas detect it.",
   "t": "**地中の隠れみの。** 地中にいる間は不可視。サイナには探知される。"
  },
- "c5b86c94cacf": {
-  "en": "Ported from the original Alpha campaign's `Beasts Stats.md`, with regions added and new entries. Light-weight blocks: fill in ability scores from a similar 5e monster of the same CR when you need them. \"Soul Energy\" damage reduces the target's **Soul Points** (SP); below 0 SP a creature gains exhaustion instead.",
-  "t": "元のアルファ版キャンペーンの`Beasts Stats.md`から移し、地域と新しい項目を加えたもの。軽量版のデータなので、能力値が必要なら同じCRの似た5版のモンスターから借りること。「魂のエネルギー」ダメージは目標の**ソウルポイント**（SP）を減らす。SPが0を下回ったクリーチャーは、代わりに消耗を得る。"
- },
- "c7c4f83ee762": {
-  "en": "AC 12 · HP 19 · climb 30 ft",
-  "t": "AC 12 · HP 19 · 登攀30フィート"
- },
- "c857f9631995": {
-  "en": "Shapeshifter (CR 4) — west of Blood",
-  "t": "シェイプシフター（CR 4） — ブラッドの西"
- },
  "c87cda76da9a": {
   "en": "In Freeish they're street lights and guards; groups of 6+ can set a village on fire.",
   "t": "フリーイッシュでは街灯や衛兵をしている。6体以上の集団は村に火をつけられる。"
  },
- "c99f5618e292": {
-  "en": "AC 15 · HP 110 · fly 120 ft",
-  "t": "AC 15 · HP 110 · 飛行120フィート"
- },
  "cd81979086b6": {
   "en": "**Friendly.** Never attacks first. Harming one is a Hifuna-exile crime.",
   "t": "**友好的。** 決して先に攻撃しない。傷つけるとヒフナ追放の罪になる。"
+ },
+ "cece6e8ee7ff": {
+  "en": "Small · AC 13 · HP 22",
+  "t": "小型 · AC 13 · HP 22"
  },
  "ceeea05e4432": {
   "en": "**Soul-Enhanced Screech (Recharge 5–6).** 3d10 thunder in 30 ft, DC 15 Con half.",
@@ -363,9 +407,17 @@
   "en": "**Soul Theft.** On a hit, the target loses 1 SP.",
   "t": "**魂盗み。** 命中すると、目標はSPを1失う。"
  },
+ "d33771dde7a3": {
+  "en": "Huge · AC 15 · HP 110 · fly 120 ft",
+  "t": "超大型 · AC 15 · HP 110 · 飛行120フィート"
+ },
  "d38df4e96638": {
   "en": "Wood People (CR 3) — Buhraies Plains, Tolerideme",
   "t": "ウッドピープル（CR 3） — ブライエス・プレーンズ、トレリデメ"
+ },
+ "d6b50068c845": {
+  "en": "Medium · AC 12 · HP 19 · climb 30 ft",
+  "t": "中型 · AC 12 · HP 19 · 登攀30フィート"
  },
  "daefd400836b": {
   "en": "**Fast Strike.** Reach 15 ft, +7 to hit, 2d6+4 slashing; two attacks.",
@@ -411,25 +463,13 @@
   "en": "**Halted Decomposition.** Immune to poison and disease.",
   "t": "**止まった腐敗。** 毒と病気に完全耐性。"
  },
- "e53eeec252bb": {
-  "en": "AC 12 · HP 30 · swim 50 ft",
-  "t": "AC 12 · HP 30 · 水泳50フィート"
- },
- "e66d39f47a58": {
-  "en": "AC 12 · HP 30 · swarm, fly 30 ft",
-  "t": "AC 12 · HP 30 · 群れ、飛行30フィート"
- },
- "e73cb5fbd9ef": {
-  "en": "AC 15 · HP 95 · fly 80 ft",
-  "t": "AC 15 · HP 95 · 飛行80フィート"
- },
  "e75f81fcdeab": {
   "en": "**Body Explosion.** When reduced to 0 HP, explodes: 4d6 fire in 15 ft, DC 13 Dex half. Leaves a crater.",
   "t": "**体の爆発。** HPが0になると爆発する：15フィート以内に4d6の火、DC 13の【敏捷力】セーヴで半減。クレーターが残る。"
  },
- "ea0e2fe7d5c0": {
-  "en": "AC 13 · HP 22 · Small",
-  "t": "AC 13 · HP 22 · 小型"
+ "ea799a3fe74c": {
+  "en": "Medium · AC 14 · HP 60",
+  "t": "中型 · AC 14 · HP 60"
  },
  "eee17dea3c40": {
   "en": "**Porter.** Carries as much as a mule over rough terrain without slowing the party.",
@@ -443,21 +483,9 @@
   "en": "*Loot:* jelly blob in a jar (1 aquamarine to scientists).",
   "t": "*戦利品：* 瓶詰めのゼリー状の塊（科学者にはアクアマリン1個）。"
  },
- "f3d74ca3e5d0": {
-  "en": "Apply to any fauna or beast mutated by Hifuna's radiation: **+2 CR-ish**. Most live in Hifuna, but the radiation has spread through the ecosystem, so a Hash variant can turn up anywhere, more rarely the farther from Hifuna (the Hash roll in [Events & Encounters](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
-  "t": "ヒフナの放射能で変異したあらゆる動物や魔獣に適用する:**CR +2 程度**。大半はヒフナに住むが、放射能は生態系に広がっているので、ハッシュの変種はどこにでも現れうる。ヒフナから遠いほどまれになる([イベントと遭遇](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)のハッシュのロール)。HP 2倍、攻撃ロールとダメージ・ロールに +2、【知力】半分、常に敵対的、たいてい繁殖できない。特殊能力は強化される(ダメージ +1d6、セーヴの DC +2)。肉は放射能を帯びている(食べると曝露1)。討伐の証:頭。"
- },
- "f3f4304cba13": {
-  "en": "AC 14 · HP 110 · burrow 30 ft",
-  "t": "AC 14 · HP 110 · 穴掘り30フィート"
- },
  "f86f49cbc4a2": {
   "en": "**Legends.** A handful of Hash creatures become legends, 150% to 200% the size of an adult: see the Hash roll for how to run one.",
   "t": "**伝説。** わずかなハッシュの生き物が伝説になり、大人の150%〜200%の大きさになる:扱い方はハッシュのロールを参照。"
- },
- "fc948a18033d": {
-  "en": "Flinga (CR 6) — the skies",
-  "t": "フリンガ（CR 6） — 空"
  },
  "fcec3010541f": {
   "en": "Walking Flesh (CR 4) — Bahyum, Buhraies Plains",
@@ -466,9 +494,5 @@
  "fd81cb413c78": {
   "en": "**Quake.** Each round it's angry, the cavern quakes (DC 13 Dex or 2d6 bludgeoning, prone).",
   "t": "**地震。** 怒っているラウンドごとに洞窟が揺れる（DC 13の【敏捷力】に失敗すると2d6の殴打、伏せ状態）。"
- },
- "fe699492048e": {
-  "en": "AC 18 · HP 200 · burrow 40 ft",
-  "t": "AC 18 · HP 200 · 穴掘り40フィート"
  }
 }

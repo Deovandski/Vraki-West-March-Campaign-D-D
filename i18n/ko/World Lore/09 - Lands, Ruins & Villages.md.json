@@ -3,6 +3,10 @@
   "en": "Lighthouses",
   "t": "등대"
  },
+ "0917d4d44ecb": {
+  "en": "**Woodland** — dense forest west of Sweetlake full of Trunk People that grow more aggressive the farther south-west you go, as if trained to keep humans out.",
+  "t": "**우드랜드** — 스위트레이크 서쪽의 울창한 숲. 트렁크 피플로 가득한데, 남서쪽으로 갈수록 더 공격적이 된다. 마치 인간을 막도록 훈련받은 것처럼."
+ },
  "0e02a4ec591b": {
   "en": "Adventure sites",
   "t": "모험 장소"
@@ -19,10 +23,6 @@
   "en": "**Endlessboil** — a forever-boiling lake on Endlessfog's mountain, made by the Buhraies to change the island's climate.",
   "t": "**엔들리스보일** — 엔들리스포그의 산에 있는 영원히 끓는 호수. 섬의 기후를 바꾸려고 부라이에스가 만들었다."
  },
- "273474790b6f": {
-  "en": "**Woodland** — dense forest west of Sweetlake full of Tree Trunks (Trunk People) that grow more aggressive the farther south-west you go, as if trained to keep humans out.",
-  "t": "**우드랜드** — 스위트레이크 서쪽의 울창한 숲. 트리 트렁크(트렁크 피플)로 가득한데, 남서쪽으로 갈수록 더 공격적이 된다. 마치 인간을 막도록 훈련받은 것처럼."
- },
  "301d35755c53": {
   "en": "**Aldemeri** — once the biggest livestock and farm region of the ancients; now ruined plains with bandits, Cruros and small farming villages.",
   "t": "**알데메리** — 한때 고대 종족 최대의 목축·농업 지역. 지금은 산적, 크루로, 작은 농촌이 있는 폐허가 된 평원."
@@ -34,6 +34,10 @@
  "3cb35e966e94": {
   "en": "**Nari Caverns** (under Blood) — home of the protected **Nari Worms**. Noise causes tremors. The **Deep Hole Chamber** is rumored to hold the Queen Nari Worm and chunks of every mineral.",
   "t": "**나리 동굴**(블러드 아래) — 보호받는 **나리 웜**의 보금자리. 소음이 진동을 일으킨다. **깊은 구멍의 방**에는 여왕 나리 웜과 온갖 광물 덩어리가 있다는 소문이 있다."
+ },
+ "5256fdafd57e": {
+  "en": "**Forway villages:** Lakeeye (south-east of Forway, near Likenia), Likenia (west of Northpoint; a lighthouse), Long Bridge (a very long bridge on the Forway road; elder Tomanius), **Rebula** (walled village deep in the forest; wood carver Nailah and elder Severino).\n**Freeish region:** Banhia (to-go food stalls on the Deltacross road), Fiera's Hut (an old lady's tradition of caring for every traveler; famous pies), Fork Point (river confluence), Jack Wood (earlier residents blocked roads with trees to rob wagons), Minala and New Freeish (flood every spring; houses on stilts), Old Village (very old, very inbred), Cliffbay, Cocona Island, Ganyrami Bay and Winga Beak (lighthouses), Bagarisa Hut, Magina Farm (don't ask).\n**By Sweetlake:** Byblood and Bysun, Sweetlake's two shore villages, the connecting points between the road and the lake's islands (Byblood toward Blood, where the road to Blood crosses the lake; Bysun on the other side, toward Sundeath; see Cities).\n**Gandew region:** Broken Tip (near Flatland; once a bandit nest flattened by adventurers. Its bandits weren't special or big, and worked Flatland, Sundeath and the roads into Forway, but adventurers still gloat about it).\n**Tolerideme region:** Bahyum village (castle mood tracker), Broken Redtree (north; walled with fost-stone-paralyzed Wood People), and fourteen vassal villages that act as extensions of the kingdom: Tobame, Tocame, Todame, Tofame, Togame, Tohame, Tojame, Tolame, Tomame, Toname, Topame, Torame, Tosame, Totame. Totame was the Fallen Tree's HQ until Forway took it over.\n**Sanbi region:** Fostwater (harbor water glows when salt and fresh water mix), Fastwater, Northpoint, Saltwater, Rich Island and Foggy Point (lighthouses), Fishing Tree, Dead Fish, Sanbi East (the Smith father and son are terrible at their job), Green Sea (chief Tupinamba, old and blunt: if he says it's shit, it is), Depoint (chief Manbola, chill old lady), Otherside (on the island across the bay), Sandwich (nobody knows why it's called that).",
+  "t": "**포웨이의 마을:** 레이크아이(포웨이 남동쪽, 리케니아 근처), 리케니아(노스포인트 서쪽. 등대가 있다), 롱 브리지(포웨이 길의 아주 긴 다리. 장로 토마니우스), **레불라**(숲 깊숙한 곳의 성벽 마을. 목각사 나일라와 장로 세베리노).\n**프리이시 지역:** 바니아(델타크로스 길의 포장 음식 노점), 피에라의 오두막(모든 여행자를 돌보는 한 할머니의 전통. 파이가 유명하다), 포크 포인트(강이 합류하는 곳), 잭 우드(예전 주민들이 나무로 길을 막고 수레를 털었다), 미날라와 뉴 프리이시(매년 봄 물에 잠긴다. 기둥 위의 집), 올드 빌리지(아주 오래되고 근친혼이 아주 많다), 클리프베이, 코코나섬, 가니라미만과 윙가 비크(등대), 바가리사 오두막, 마지나 농장(묻지 마라).\n**스위트레이크 곁:** 바이블러드와 바이선. 스위트레이크 물가의 두 마을로, 길과 호수의 섬을 잇는다(바이블러드는 블러드 쪽으로, 블러드로 가는 길이 여기서 호수를 건넌다. 바이선은 반대편, 선데스 쪽. 도시 참고).\n**간듀 지역:** 브로큰 팁(플랫랜드 근처. 한때 산적 소굴이었으나 모험가들이 쓸어버렸다. 그곳 산적은 특별하지도 크지도 않았고 플랫랜드, 선데스, 포웨이로 가는 길에서 활동했지만, 모험가들은 아직도 으스댄다).\n**톨레리데메 지역:** 바혐 마을(성의 기분 게시판), 브로큰 레드트리(북쪽. 포스트석으로 마비시킨 우드 피플로 담을 둘렀다), 그리고 왕국의 연장처럼 움직이는 열네 개의 속국 마을: 토바메, 토카메, 토다메, 토파메, 토가메, 토하메, 토자메, 톨라메, 토마메, 토나메, 토파메(Topame), 토라메, 토사메, 토타메. 토타메는 포웨이가 빼앗기 전까지 폴른 트리의 본부였다.\n**산비 지역:** 포스트워터(바닷물과 민물이 섞이면 항구의 물이 빛난다), 패스트워터, 노스포인트, 솔트워터, 리치섬과 포기 포인트(등대), 피싱 트리, 데드 피시, 산비 이스트(스미스 부자는 일을 끔찍하게 못한다), 그린 시(족장 투피남바. 늙고 직설적이다: 그가 똥이라고 하면 똥이다), 디포인트(족장 만볼라. 느긋한 할머니), 아더사이드(만 건너편 섬), 샌드위치(왜 그런 이름인지 아무도 모른다)."
  },
  "5ed08b267d5f": {
   "en": "Villages",
@@ -47,21 +51,17 @@
   "en": "**Lishin** — the old Lishies city under Forway: an ancient four-story building, an ancient plaza, fighting pits (some flooded, some still used \"the Lishin way\").",
   "t": "**리신** — 포웨이 아래에 있는 옛 리시에스 도시. 고대의 4층 건물, 고대 광장, 결투 구덩이(물에 잠긴 것도 있고 아직 ‘리신식’으로 쓰이는 것도 있다)."
  },
+ "7c90c0b81cdf": {
+  "en": "**Buhraies Plains** (the plateau north-east of Forway) — a 2 km-high cliff-plateau raised by the Buhraies; erosion doesn't touch it, soul energy does. Covered in pink-red **Wood People** forests. The **East Dip** collapsed long ago (how humans escaped); the **South Dip** road was blown up in 572 A.G. New roads were built into the cliff side near the old ones; the Forway to Bahyum road climbs it.",
+  "t": "**부라이에스 평원**(포웨이 북동쪽의 고원) — 부라이에스가 들어 올린 높이 2 km의 절벽 고원. 침식은 닿지 않지만 영혼 에너지는 닿는다. 분홍빛 붉은 **우드 피플** 숲으로 덮여 있다. **이스트 딥**은 오래전에 무너졌고(인간이 빠져나간 길이다), **사우스 딥** 길은 572 A.G.에 폭파되었다. 옛길 근처의 절벽에 새 길이 놓였고, 포웨이에서 바혐으로 가는 길이 그곳을 오른다."
+ },
  "82583182a1a4": {
   "en": "Roads",
   "t": "길"
  },
- "863f472b501a": {
-  "en": "**Fuhrair** — the largest Fuhraies city, empty and too cold to live in. Doorless snow houses linked by tunnels; Forway science stations hidden around. Valuables and dangers for those who climb.",
-  "t": "**푸레어** — 푸라이에스 최대의 도시로, 비어 있고 너무 추워서 살 수 없다. 문 없는 눈집들이 터널로 이어져 있고, 포웨이 과학 기지가 주변에 숨겨져 있다. 올라가는 사람에게는 귀중품과 위험이 기다린다."
- },
  "945bc115b0ea": {
   "en": "**Sweetlake Sweet Sting Nest** — an island of giant bee nests and huge flowers. Deadly unless you wear a Sweet Sting costume.",
   "t": "**스위트레이크 스위트 스팅 둥지** — 거대한 벌집과 커다란 꽃으로 이루어진 섬. 스위트 스팅 분장을 하지 않으면 죽는다."
- },
- "97c18b525106": {
-  "en": "**Buhraies Plains** (the plateau north-east of Forway) — a 2 km-high cliff-plateau raised by the Buhraies; erosion doesn't touch it, soul energy does. Covered in pink-red **Wood People** forests. The **East Dip** collapsed long ago (how humans escaped); the **South Dip** road was blown up in 572 A.G.",
-  "t": "**부라이에스 평원**(포웨이 북동쪽의 고원) — 부라이에스가 들어 올린 높이 2 km의 절벽 고원. 침식은 닿지 않지만 영혼 에너지는 닿는다. 분홍빛 붉은 **우드 피플** 숲으로 덮여 있다. **이스트 딥**은 오래전에 무너졌고(인간이 빠져나간 길이다), **사우스 딥** 길은 572 A.G.에 폭파되었다."
  },
  "9f9562bf7012": {
   "en": "The wild between the cities is where West March parties earn their balls.",
@@ -79,6 +79,10 @@
   "en": "Every coast is dotted with fost-stone lighthouses (pump salt water onto the stone and it glows). Keeping them is classic Pearl work — boring, and every so often dangerous.",
   "t": "모든 해안에 포스트석 등대가 점점이 서 있다(돌에 바닷물을 퍼 올리면 빛난다). 등대 관리는 펄의 전형적인 일이다 — 지루하고, 가끔 위험하다."
  },
+ "be613a2133cc": {
+  "en": "**Bahyum Castle** — the Buhraies' greatest research station, built to be an automated army factory. It never stopped working. A \"moody\" ruin full of undead (Walking Flesh, Walking Skin, Walking Flatheads); new rooms appear now and then, as if the castle were alive. The village of **Bahyum** next door posts a daily **\"Today's Castle Mood\"** tracker. When the mood maxes out, undead spill onto the plains and every adventurer is called. Favorite site for adventurers, bandits and researchers. Also called **Moody Castle**; its bandits are Wood People bandits (see Factions).",
+  "t": "**바혐 성** — 부라이에스 최대의 연구 기지로, 자동 군대 공장으로 지어졌다. 한 번도 멈춘 적이 없다. 언데드(워킹 플레시, 워킹 스킨, 워킹 플랫헤즈)로 가득한 ‘기분파’ 폐허로, 성이 살아 있는 것처럼 가끔 새 방이 생긴다. 옆의 **바혐** 마을은 매일 **‘오늘 성의 기분’** 게시판을 내건다. 기분이 최고치에 이르면 언데드가 평원으로 쏟아져 나오고 모든 모험가가 소집된다. 모험가, 산적, 연구자가 가장 좋아하는 장소. **변덕스러운 성**이라고도 하며, 이곳의 산적은 우드 피플 산적이다(파벌 참고)."
+ },
  "ca7e68d3c8ef": {
   "en": "**Hifuna** (row 1–2 across the north) — an irradiated wasteland made by Finaies meteors. Everything that lives there mutates into a bigger, nastier \"Hash\" version, and nothing there is safe to eat. The radiation also leeched into the ocean, mostly east of Hifuna, and spread through the ecosystem; with nobody controlling who goes in or out, Hash animals and plants turn up far from it, more rarely the farther away. **Walking Heart** stones grow here. Exile destination for the worst criminals.",
   "t": "**히푸나**(북쪽을 가로지르는 1–2행) — 피나이에스 운석이 만든, 방사능에 오염된 황무지. 그곳에 사는 모든 것은 더 크고 사나운 '해시'로 변이하고, 그곳에 안전하게 먹을 수 있는 것은 아무것도 없다. 방사능은 바다로도, 주로 히푸나 동쪽으로 스며들어 생태계 전체에 퍼졌다. 드나드는 것을 통제하는 사람도 없어서, 해시 동물과 식물은 히푸나에서 멀리 떨어진 곳에도 나타나며, 멀수록 드물다. **워킹 하트** 돌이 여기서 자란다. 최악의 범죄자들의 유배지."
@@ -91,13 +95,9 @@
   "en": "**Woods that swallow people** — somewhere in the south, a forest where travelers vanish overnight without a trace (DM's choice).",
   "t": "**사람을 삼키는 숲** — 남쪽 어딘가에 있는, 여행자가 하룻밤 새 흔적도 없이 사라지는 숲(DM이 정한다)."
  },
- "e2ee1d9eac94": {
-  "en": "**Around Forway (Freeish region):** Banhia (to-go food stalls on the Deltacross road), Fiera's Hut (an old lady's tradition of caring for every traveler; famous pies), Fork Point (river confluence), Jack Wood (earlier residents blocked roads with trees to rob wagons), Minala and New Freeish (flood every spring; houses on stilts), **Rebula** (walled village deep in the forest; wood carver Nailah and elder Severino), Old Village (very old, very inbred), Cliffbay, Cocona Island, Ganyrami Bay and Winga Beak (lighthouses), Lakeeye and Likenia (south-east of Forway), Bagarisa Hut, Magina Farm (don't ask).\n**Gandew region:** Broken Tip (near Flatland; once a bandit nest flattened by adventurers).\n**Tolerideme region:** Bahyum village (castle mood tracker), Broken Redtree (north; walled with fost-stone-paralyzed Wood People), and fourteen vassal villages that act as extensions of the kingdom: Tobame, Tocame, Todame, Tofame, Togame, Tohame, Tojame, Tolame, Tomame, Toname, Topame, Torame, Tosame, Totame.\n**Sanbi region:** Long Bridge (a very long bridge on the Forway road; elder Tomanius), Fostwater (harbor water glows when salt and fresh water mix), Fastwater, Northpoint, Saltwater, Likenia, Rich Island and Foggy Point (lighthouses), Fishing Tree, Dead Fish, Sanbi East (the Smith father and son are terrible at their job), Green Sea (chief Tupinamba, old and blunt: if he says it's shit, it is), Depoint (chief Manbola, chill old lady), Otherside (on the island across the bay), Sandwich (nobody knows why it's called that).",
-  "t": "**포웨이 주변(프리이시 지역):** 바니아(델타크로스 길의 포장 음식 노점), 피에라의 오두막(모든 여행자를 돌보는 한 할머니의 전통. 파이가 유명하다), 포크 포인트(강이 합류하는 곳), 잭 우드(예전 주민들이 나무로 길을 막고 수레를 털었다), 미날라와 뉴 프리이시(매년 봄 물에 잠긴다. 기둥 위의 집), **레불라**(숲 깊숙한 곳의 성벽 마을. 목각사 나일라와 장로 세베리노), 올드 빌리지(아주 오래되고 근친혼이 아주 많다), 클리프베이, 코코나섬, 가니라미만과 윙가 비크(등대), 레이크아이와 리케니아(포웨이 남동쪽), 바가리사 오두막, 마지나 농장(묻지 마라).\n**간듀 지역:** 브로큰 팁(플랫랜드 근처. 한때 산적 소굴이었으나 모험가들이 쓸어버렸다).\n**톨레리데메 지역:** 바혐 마을(성의 기분 게시판), 브로큰 레드트리(북쪽. 포스트석으로 마비시킨 우드 피플로 담을 둘렀다), 그리고 왕국의 연장처럼 움직이는 열네 개의 속국 마을: 토바메, 토카메, 토다메, 토파메, 토가메, 토하메, 토자메, 톨라메, 토마메, 토나메, 토파메(Topame), 토라메, 토사메, 토타메.\n**산비 지역:** 롱 브리지(포웨이 길의 아주 긴 다리. 장로 토마니우스), 포스트워터(바닷물과 민물이 섞이면 항구의 물이 빛난다), 패스트워터, 노스포인트, 솔트워터, 리케니아, 리치섬과 포기 포인트(등대), 피싱 트리, 데드 피시, 산비 이스트(스미스 부자는 일을 끔찍하게 못한다), 그린 시(족장 투피남바. 늙고 직설적이다: 그가 똥이라고 하면 똥이다), 디포인트(족장 만볼라. 느긋한 할머니), 아더사이드(만 건너편 섬), 샌드위치(왜 그런 이름인지 아무도 모른다)."
- },
- "eddc2007fb1a": {
-  "en": "**Bahyum Castle** — the Buhraies' greatest research station, built to be an automated army factory. It never stopped working. A \"moody\" ruin full of undead (Walking Flesh, Walking Skin, Walking Flatheads); new rooms appear now and then, as if the castle were alive. The village of **Bahyum** next door posts a daily **\"Today's Castle Mood\"** tracker. When the mood maxes out, undead spill onto the plains and every adventurer is called. Favorite site for adventurers, bandits and researchers.",
-  "t": "**바혐 성** — 부라이에스 최대의 연구 기지로, 자동 군대 공장으로 지어졌다. 한 번도 멈춘 적이 없다. 언데드(워킹 플레시, 워킹 스킨, 워킹 플랫헤즈)로 가득한 ‘기분파’ 폐허로, 성이 살아 있는 것처럼 가끔 새 방이 생긴다. 옆의 **바혐** 마을은 매일 **‘오늘 성의 기분’** 게시판을 내건다. 기분이 최고치에 이르면 언데드가 평원으로 쏟아져 나오고 모든 모험가가 소집된다. 모험가, 산적, 연구자가 가장 좋아하는 장소."
+ "f033133bd5eb": {
+  "en": "**Fuhrair** — the largest Fuhraies city, basically abandoned and bitterly cold, though about 2,500 people still live there. Doorless snow houses linked by tunnels; Forway science stations hidden around. Valuables and dangers for those who climb. Its beasts keep to the cold, as if guarding something, and Hash develops more in this strange land.",
+  "t": "**푸레어** — 푸라이에스 최대의 도시로, 사실상 버려졌고 지독하게 춥지만, 아직도 약 2,500명이 산다. 문 없는 눈집들이 터널로 이어져 있고, 포웨이 과학 기지가 주변에 숨겨져 있다. 올라가는 사람에게는 귀중품과 위험이 기다린다. 이곳의 마수는 무언가를 지키듯 추위 속에 머물고, 이 기묘한 땅에서는 해시가 더 잘 자라난다."
  },
  "f0fa842243cd": {
   "en": "**Desert outposts** — the abandoned watchtowers dotting the desert between Gandew, Flatland and Sundeath.",

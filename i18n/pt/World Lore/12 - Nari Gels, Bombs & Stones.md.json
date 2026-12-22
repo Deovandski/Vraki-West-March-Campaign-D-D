@@ -11,6 +11,10 @@
   "en": "Fish gills, seawater",
   "t": "Guelras de peixe, água do mar"
  },
+ "085ab3f83b7a": {
+  "en": "**Lure Glow Gel**",
+  "t": "**Lure Glow Gel**"
+ },
  "08b5c760fa37": {
   "en": "See soul auras → feel like you're dying → tormented thoughts → hallucinations",
   "t": "Vê auras da alma → sente que está morrendo → pensamentos atormentados → alucinações"
@@ -30,10 +34,6 @@
  "0ac532d1da3c": {
   "en": "145–205 (black market)",
   "t": "145–205 (mercado negro)"
- },
- "0bc024fc1403": {
-  "en": "Malformed gills → breathe water while swimming (no air) → breathe water standing still → fish-person in swamp water",
-  "t": "Guelras malformadas → respira água enquanto nada (sem ar) → respira água parado → gente-peixe em água de pântano"
  },
  "0fd9b916a28f": {
   "en": "**Soul wood** — green, metallic-barked; stops soul energy leaking. Badges, rings, nari casings.",
@@ -215,6 +215,10 @@
   "en": "Revenge, anger, berserker rage",
   "t": "Vingança, raiva, fúria berserker"
  },
+ "537ffd9fe4b1": {
+  "en": "~24 (about 6 a Tier I dose)",
+  "t": "~24 (cerca de 6 por dose de Nível I)"
+ },
  "56d18c01dd7e": {
   "en": "Emotionless detachment",
   "t": "Desapego sem emoção"
@@ -246,6 +250,10 @@
  "5cb87ce06209": {
   "en": "Everything here comes from the shed shells of the **Nari Worms** living under Blood. Forway protects those worms fiercely.",
   "t": "Tudo aqui vem das cascas trocadas pelos **Nari Worms** que vivem sob Blood. Forway protege esses vermes com unhas e dentes."
+ },
+ "5d0f1bb5d439": {
+  "en": "Rubbed on a lure, it glows yellow through the night like a courting Hotasol, and at dusk and at night the fish that eat Hotasol (Fihi, Luchuka, Rusiara, Botoruka, Tarukapa) follow it → glowing hands, enough to tie a knot or read a chart → swallowed, belly and chest glow at night and can't be put out, drawing those fish and bigger hunters → the whole body glows for about a day, and every predator that hunts by sight finds you. *Invented by a fisherman, but nobody knows where: many stories, many fishermen, so many versions (how big it glows, the kind of light).*",
+  "t": "Esfregado numa isca artificial, brilha em amarelo a noite toda como um Hotasol fazendo a corte, e ao anoitecer e à noite os peixes que comem Hotasol (Fihi, Luchuka, Rusiara, Botoruka, Tarukapa) o seguem → mãos brilhantes, o bastante para dar um nó ou ler uma carta náutica → engolido, a barriga e o peito brilham à noite e não dá para apagar, atraindo esses peixes e caçadores maiores → o corpo inteiro brilha por cerca de um dia, e todo predador que caça pela visão acha você. *Inventado por um pescador, mas ninguém sabe onde: muitas histórias, muitos pescadores, logo muitas versões (o tamanho do brilho, o tipo de luz).*"
  },
  "62ff828dacd3": {
   "en": "Gift",
@@ -323,9 +331,17 @@
   "en": "Made with",
   "t": "Feito com"
  },
+ "8c58643097ef": {
+  "en": "Malformed gills → breathe water while swimming (no air) → breathe water perfectly, but keep swimming → breathe standing still, even in murky water",
+  "t": "Guelras malformadas → respira água enquanto nada (sem ar) → respira água perfeitamente, mas continue nadando → respira parado, até em água turva"
+ },
  "98888ac1b5b2": {
   "en": "**Sore Mind**",
   "t": "**Sore Mind**"
+ },
+ "99878ffda655": {
+  "en": "~32 (about 8 a Tier I dose)",
+  "t": "~32 (cerca de 8 por dose de Nível I)"
  },
  "9d6708f33e48": {
   "en": "Fist-sized black stones that grow in Hifuna's radiation, veined with color. Replace your heart with one and, if your mind merges with the stone, you wake **undead**: no pulse, no eating, drinking, breathing or sleeping, recharging only through emotion (or by stabbing nari stones into your chest). Your skin and eyes take the stone's color, and a flame of that color bursts from your chest in strong emotion. Revival usually stops working. The law treats you as soul dead.",
@@ -423,6 +439,10 @@
   "en": "**Red**",
   "t": "**Vermelho**"
  },
+ "c4e5eef1bde0": {
+  "en": "**Rakuja Gel**",
+  "t": "**Rakuja Gel**"
+ },
  "ca38faeb8b69": {
   "en": "**Winga Skin**",
   "t": "**Winga Skin**"
@@ -475,9 +495,17 @@
   "en": "**Water Breath**",
   "t": "**Water Breath**"
  },
+ "dab7d0fa2c4c": {
+  "en": "Rakuja vine sap (the vine's own antifreeze)",
+  "t": "Seiva do cipó de Rakuja (o anticongelante do próprio cipó)"
+ },
  "db04ece30a36": {
   "en": "Blood thinner → wounds won't close → bleed from eyes and ears → hemorrhage",
   "t": "Afina o sangue → feridas não fecham → sangra pelos olhos e ouvidos → hemorragia"
+ },
+ "dc68c7b00f56": {
+  "en": "Every kingdom and Forway has **Nari Gel shops**: a shop sells its gels at full price, and makes one for less when the customer brings its ingredient (Zanfuku eyes for a night-sight gel, Hotasol glow, a Rakuja vine for Rakuja Gel). Making a gel is the shop's craft, not a fisher's.",
+  "t": "Todo reino e Forway têm **lojas de gel de nari**: uma loja vende seus géis pelo preço cheio, e faz um por menos quando o cliente traz o ingrediente (olhos de Zanfuku para um gel de visão noturna, brilho de Hotasol, um cipó de Rakuja para o Rakuja Gel). Fazer gel é ofício da loja, não do pescador."
  },
  "dcaaa01b062a": {
   "en": "Focus and reflexes → fight-or-flight → body overclocks and tears → aneurysm, death. *Every adventurer's battle gel.*",
@@ -491,9 +519,17 @@
   "en": "Wozen eyes",
   "t": "Olhos de Wozen"
  },
+ "e24863ace52e": {
+  "en": "Hotasol glow",
+  "t": "Brilho de Hotasol"
+ },
  "e3b274c4e8cc": {
   "en": "Groggy → asleep → coma → death",
   "t": "Grogue → dormindo → coma → morte"
+ },
+ "e4bf38f6020b": {
+  "en": "Rubbed on gear, no frost or ice for about a day (hands smell of passion fruit) → nimble hands or feet in the snow, no frostbite (faintly yellow-green skin) → swallowed, swim in winter water for a while (yellow lips and nails) → no harm from the cold for about a day, even in ice water (passion-fruit yellow skin, sticky sweet sap for sweat). *Ice fishers at the foot of Gandew and Fuhrair invented it.*",
+  "t": "Esfregado no equipamento, sem geada nem gelo por cerca de um dia (as mãos cheiram a maracujá) → mãos ou pés ágeis na neve, sem queimadura de frio (pele levemente verde-amarelada) → engolido, dá para nadar um tempo na água do inverno (lábios e unhas amarelos) → o frio não faz mal por cerca de um dia, nem em água gelada (pele amarela de maracujá, seiva doce e grudenta no lugar do suor). *Pescadores do gelo ao pé de Gandew e Fuhrair o inventaram.*"
  },
  "e65f6190a694": {
   "en": "Steen, Cocona water",

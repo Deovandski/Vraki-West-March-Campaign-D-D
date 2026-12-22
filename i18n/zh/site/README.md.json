@@ -31,10 +31,6 @@
   "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
   "t": "`tools/fonts.py` — 用 TeX Gyre 原版生成 `site/fonts/` 里的小号 WOFF2 字体"
  },
- "1b09ad8d1b54": {
-  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. The Pages workflow's first step fetches that file and the lore site's world map (`world-map.html`, `layer-map.js`, `layer-map.css`) into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
-  "t": "`tools/world-map.js` —— `sync` 把世界观网站 `world-map.json`（道路圈的权威来源）里的圈数复制到 `Maps/README.md` 的路线表；`check` 只指出哪里不一致。Pages 工作流的第一步把那个文件和世界观网站的世界地图（`world-map.html`、`layer-map.js`、`layer-map.css`）取到 `data/`，然后运行 `sync`，所以整个网站都用世界观文件的圈数构建。它只警告，从不让构建失败。`data/` 不提交。本地网站："
- },
  "1c08d79c7d17": {
   "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
   "t": "**Google Search Console：** 仓库顶层的`google0c08003a2b869d98.html`向Google证明这个网站属于Deovandski。工作流会按文件名把它复制到网站上。千万不要删除或修改它：Google会不时重新检查，没有它网站就不再处于已验证状态。"
@@ -107,13 +103,13 @@
   "en": "It reads the same Markdown files you see in the repo, so there's nothing to keep in sync by hand: edit a rule, push, and the site shows the change.",
   "t": "它读取的就是你在仓库里看到的那些Markdown文件，所以不需要手动同步任何东西：改一条规则，推送，网站就会显示改动。"
  },
- "49893d838b29": {
-  "en": "Edit the `.md` file. The site and its tools read it directly. Keep the existing format (for example `## Name (CR 3) — Region` and `AC 14 · HP 80` in the stat blocks, numbered lists under each region in Events & Encounters) so the tools can read it.",
-  "t": "编辑`.md`文件。网站及其工具会直接读取它。请保持现有格式（例如数据卡中的`## Name (CR 3) — Region`和`AC 14 · HP 80`，以及Events & Encounters中每个地区下的编号列表），这样工具才能读取。"
- },
  "4b80f36e000f": {
   "en": "Do this",
   "t": "这样做"
+ },
+ "4c3cda6e289a": {
+  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `watch.js` (the lore site's Time Keeper from `data/`, placed on the pages that have a slot for it), `auto-link.js` (AutoLink: every #HusbandOutWorld on a page links to the series' site; a reusable component), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
+  "t": "`site/js/` —— `parse.js`（把 Markdown 读成数据）、`core.js`（骰子和保存）、`content.js`（页面列表和加载）、`app.js`（菜单、页面、搜索、骰子盘）、`tools.js`（计算器、冒险者卡片、道具）、`travel.js`（旅行计划）、`dm.js`（队伍、战役、魔兽图鉴、随机表）、`start.js`（玩家入门和 DM 入门）、`map.js`（旅行地图页：来自 `data/` 的世界观网站世界地图、路线长度和道路圈面板）、`watch.js`（世界观网站的泰姆基珀，来自 `data/`，放在留有位置的页面上）、`auto-link.js`（AutoLink：页面上的每个 #HusbandOutWorld 都链接到本系列的网站；一个可复用组件）、`map-viewer.js`（缩放平移地图查看器，一个可复用组件，有自己的 `site/css/map-viewer.css`）"
  },
  "4df7a2e30816": {
   "en": "Files",
@@ -135,10 +131,6 @@
   "en": "Running it on your computer",
   "t": "在你的电脑上运行"
  },
- "5e4d232c5f80": {
-  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
-  "t": "`site/js/` —— `parse.js`（把 Markdown 读成数据）、`core.js`（骰子和保存）、`content.js`（页面列表和加载）、`app.js`（菜单、页面、搜索、骰子盘）、`tools.js`（计算器、冒险者卡片、道具）、`travel.js`（旅行计划）、`dm.js`（队伍、战役、魔兽图鉴、随机表）、`start.js`（玩家入门和 DM 入门）、`map.js`（旅行地图页：来自 `data/` 的世界观网站世界地图、路线长度和道路圈面板）、`map-viewer.js`（缩放平移地图查看器，一个可复用组件，有自己的 `site/css/map-viewer.css`）"
- },
  "5f7b617d599b": {
   "en": "`index.html` — the page itself",
   "t": "`index.html`——页面本身"
@@ -146,6 +138,10 @@
  "60757df821f3": {
   "en": "**Not translated yet:** when the English changes, the new or changed text shows in English until the next translation batch. The site never waits for a translation.",
   "t": "**尚未翻译的内容：** 英文改动后，新增或改动的文字会以英文显示，直到下一批翻译完成。网站从不等待翻译。"
+ },
+ "62185d2ee6e2": {
+  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. It matches a road by its two ends and, where two roads join the same places, by the place one passes (`via`). The Pages workflow's first step fetches that file and the lore site's world map (`world-map.html`, `layer-map.js`, `layer-map.css`) into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
+  "t": "`tools/world-map.js` —— `sync` 把世界观网站 `world-map.json`（道路圈的权威来源）里的圈数复制到 `Maps/README.md` 的路线表；`check` 只指出哪里不一致。它用两端来匹配一条路，如果两条路连接同样的地方，就用其中一条经过的地方（`via`）来匹配。Pages 工作流的第一步把那个文件和世界观网站的世界地图（`world-map.html`、`layer-map.js`、`layer-map.css`）取到 `data/`，然后运行 `sync`，所以整个网站都用世界观文件的圈数构建。它只警告，从不让构建失败。`data/` 不提交。本地网站："
  },
  "63d7d38a3435": {
   "en": "**Search** across all the rules and lore. Player mode leaves DM pages out of the results.",
@@ -203,6 +199,10 @@
   "en": "The site's code and text are AI-assisted; see the [AI Disclosure](../AI-DISCLOSURE.md).",
   "t": "网站的代码和文字有AI辅助；见[AI使用说明](../AI-DISCLOSURE.md)。"
  },
+ "88b7bd9f157d": {
+  "en": "A road's circles change in the HusbandOutWorld repo's `content/world-map.json`, never here by hand. For a new road, add its row to the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table) and run `node tools/world-map.js sync`. When two roads join the same places, the one with a `via` in `world-map.json` names that place in its From cell: `Triangle (by Sandwich)`. The travel map page and the travel planner read the table directly and take the fewest circles to the place picked: players pick where they're going, never the road.",
+  "t": "道路的圈只在HusbandOutWorld仓库的`content/world-map.json`里修改，绝不在这里手动改。要加一条新路，就在`Maps/README.md`的**Route lengths**表里加上它的一行（From、To、Circles、On the map、Encounter table），然后运行`node tools/world-map.js sync`。当两条路连接同样的地方时，在`world-map.json`里有`via`的那条会在From格里写明那个地方：`Triangle (by Sandwich)`。旅行地图页和旅行计划直接读取这张表，并取到所选地点圈数最少的那条：玩家选的是目的地，绝不是道路。"
+ },
  "88f7fb74a3ca": {
   "en": "`site/build-llms.js` — writes `llms.txt`, `llms-full.txt` and `sitemap.xml` for AI tools and search engines (run by the publishing workflow)",
   "t": "`site/build-llms.js`——为AI工具和搜索引擎写出`llms.txt`、`llms-full.txt`和`sitemap.xml`（由发布工作流运行）"
@@ -258,6 +258,10 @@
  "b70a8ac2bc53": {
   "en": "**Party.** HP, temp HP, Soul Points, exhaustion, conditions, revival debt and death tracking, shared with the travel planner's fights.",
   "t": "**队伍。** HP、临时HP、灵魂点数、力竭、状态、复活债和死亡记录，与旅行计划中的战斗共享。"
+ },
+ "ba1cdcc07a20": {
+  "en": "Edit the `.md` file. The site and its tools read it directly. Keep the existing format (for example `## Name (CR 3) — Region` and `Large · AC 14 · HP 80` in the stat blocks, the 5e size first, numbered lists under each region in Events & Encounters) so the tools can read it.",
+  "t": "编辑`.md`文件。网站及其工具会直接读取它。请保持现有格式（例如数据卡中的`## Name (CR 3) — Region`和`Large · AC 14 · HP 80`，5e体型写在最前，以及Events & Encounters中每个地区下的编号列表），这样工具才能读取。"
  },
  "bd9e20382f78": {
   "en": "Its step summary also lists how big the deployed site is and what fills it (about 80 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB). The workflows use the Node 24 releases of GitHub's actions.",
@@ -350,10 +354,6 @@
  "ebe9a6c9e97e": {
   "en": "`site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn (GUST Font License, see `GUST-FONT-LICENSE.txt`): the unmodified originals in `source/`, and the small WOFF2 copies the site loads, cut down to the characters it uses and renamed \"VWM\" as the license asks (`MANIFEST-vwm.txt`, made by `tools/fonts.py`). The Vraki font and the art come from the `Handouts/source/assets` folder.",
   "t": "`site/fonts/`——TeX Gyre Schola和TeX Gyre Heros Cn（GUST Font License，见`GUST-FONT-LICENSE.txt`）：`source/` 里是未经修改的原版，网站加载的是精简过的 WOFF2 版本，只保留网站用到的字符，并按许可证的要求改名为“VWM”（`MANIFEST-vwm.txt`，由 `tools/fonts.py` 生成）。Vraki字体和美术来自`Handouts/source/assets`文件夹。"
- },
- "ee0d90b0fb86": {
-  "en": "Edit the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table). The travel map page and the travel planner read it directly.",
-  "t": "编辑`Maps/README.md`中的**Route lengths**表格（From、To、Circles、On the map、Encounter table）。旅行地图页面和旅行计划会直接读取它。"
  },
  "f164e463e3f4": {
   "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",

@@ -3,6 +3,10 @@
   "en": "Taxes",
   "t": "Impuestos"
  },
+ "017264cd974e": {
+  "en": "**Tolerideme region** (Tolerideme, Waterfall, Wingarest; it ends right at the cliff, so not Tastyleaf): Domar Carbey, Wood People goods, Wingas, booze.",
+  "t": "**Región de Tolerideme** (Tolerideme, Waterfall, Wingarest; acaba justo en el acantilado, así que Tastyleaf no): Domar Carbey, productos de Wood People, Wingas, alcohol."
+ },
  "041b46bb9c49": {
   "en": "base unit",
   "t": "unidad base"
@@ -27,10 +31,6 @@
   "en": "10 amethysts = 500 pearls",
   "t": "10 amethysts = 500 pearls"
  },
- "143bf5af4f46": {
-  "en": "**Sanbi region** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog): Sanbi fish, fish meal, fish oil, salt.",
-  "t": "**Región de Sanbi** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog): pescado de Sanbi, harina de pescado, aceite de pescado, sal."
- },
  "14968d11efb7": {
   "en": "Money, Prices & Economy",
   "t": "Dinero, precios y economía"
@@ -39,13 +39,13 @@
   "en": "Ice preserver (fridge): 1 amethyst (wood/clay) or 1 aquamarine (iron)",
   "t": "Conservador de hielo (nevera): 1 amethyst (madera/arcilla) o 1 aquamarine (hierro)"
  },
+ "1978800c25f3": {
+  "en": "Deltacross ferry: 2 per person, and 15 per wagon on a private wagon (a shared wagon's fare covers its crossing; Deovandski, 2026-12-22) · Waterfall elevator: 20 per person (double for Darfaries and the very fat, Sorefaries ride free), 1 per 3 kg cargo",
+  "t": "Ferri de Deltacross: 2 por persona, y 15 por carro en un carro privado (la tarifa de un carro compartido ya cubre su cruce; Deovandski, 2026-12-22) · Ascensor de Waterfall: 20 por persona (el doble para los Darfaries y los muy gordos; los Sorefaries suben gratis), 1 por cada 3 kg de carga"
+ },
  "1f80948eae1e": {
   "en": "**Tier IV (nobility):** custom gear, master-crafted household items, top hides, banned nari gels.",
   "t": "**Nivel IV (nobleza):** equipo a medida, artículos del hogar de maestro artesano, las mejores pieles, nari gels prohibidos."
- },
- "1f84a86b63f2": {
-  "en": "Deltacross ferry: 15 per wagon, 2 per person · Waterfall elevator: 20 per person (double for Darfaries and the very fat, Sorefaries ride free), 1 per 3 kg cargo",
-  "t": "Ferri de Deltacross: 15 por carro, 2 por persona · Ascensor de Waterfall: 20 por persona (el doble para los Darfaries y los muy gordos; los Sorefaries suben gratis), 1 por cada 3 kg de carga"
  },
  "202e6ad33591": {
   "en": "Ink: black 5, yellow 11, red 11, white (Cruro coral) 10, pink (Wood People sap) 15, blue (lapis) 28",
@@ -55,10 +55,6 @@
   "en": "Custom/good gear, a young tamed Egua, a tamed Big Winga, guarded travel, fancy hotels, fundamental school, some people's life savings",
   "t": "Equipo bueno o a medida, un Egua joven domado, un Big Winga domado, viajes con escolta, hoteles de lujo, escuela fundamental, los ahorros de toda una vida de algunos"
  },
- "287e7fee3a4f": {
-  "en": "Introduced by the Prosperity Treaty (Section 3). **Bartering between treaty citizens is illegal**; haggling is fine if the seller agrees (Toleridemians never agree). Coins are marble-sized gemstone **balls** (~2 cm) wrapped in golden metal filigree that protects the stone and stops counterfeits. Each kingdom mints under embassy oversight; Gandew mints Sapphires and Aquamarines, Flatland mines Amethysts.",
-  "t": "Introducidas por el Tratado de Prosperidad (Sección 3). **El trueque entre ciudadanos del tratado es ilegal**; regatear está bien si el vendedor acepta (los de Tolerideme nunca aceptan). Las monedas son **bolas** de piedra preciosa del tamaño de una canica (~2 cm) envueltas en una filigrana de metal dorado que protege la piedra e impide las falsificaciones. Cada reino acuña bajo supervisión de la embajada; Gandew acuña Sapphires y Aquamarines, Flatland extrae Amethysts."
- },
  "2a9913e65d85": {
   "en": "Trade regions",
   "t": "Regiones comerciales"
@@ -67,9 +63,9 @@
   "en": "50 pearls",
   "t": "50 pearls"
  },
- "3fcd6c660fee": {
-  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls)",
-  "t": "Correo winga a cualquier embajada: **1 pearl** (tamaño postal, peso máximo de 4 bolas pearl)"
+ "4143da8a7d88": {
+  "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, but interest is added daily: about 7% a day around Sanbi, more the farther you go. Deadlines are short, and the debt is paid to a shark in the region it was taken in.",
+  "t": "Los usureros son prestamistas particulares que hay allí donde haya un mercado (a menudo gente de facciones). Prestan más que Forway y no hacen preguntas, pero los intereses se suman a diario: alrededor del 7% al día cerca de Sanbi, más cuanto más lejos vayas. Los plazos son cortos, y la deuda se paga a un usurero de la región donde se contrajo."
  },
  "41defc8c87ed": {
   "en": "**Writing**",
@@ -107,9 +103,9 @@
   "en": "What it buys",
   "t": "Qué se compra"
  },
- "58600edcbf0b": {
-  "en": "**Tolerideme region** (Tolerideme, Waterfall, Tastyleaf, Wingarest): Domar Carbey, Wood People goods, Wingas, booze.",
-  "t": "**Región de Tolerideme** (Tolerideme, Waterfall, Tastyleaf, Wingarest): Domar Carbey, productos de Wood People, Wingas, alcohol."
+ "5881861724d4": {
+  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds). Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
+  "t": "Cualquier embajada te hace de banco. Forway paga más o menos medio por ciento al mes por las bolas que guardas en ella, sin comisión y sin límite (menos bolas encima para que te las roben los bandidos); el dinero que retiras está listo en esa embajada unos dos días después. Hay préstamos (los tipos varían para particulares y gremios). El **almacenaje** de la embajada entrega en cualquier otra embajada — lento, pero el sitio más seguro para guardar tus cosas."
  },
  "59436f85e4e6": {
   "en": "Tibou soap ~5 · Bagarisa-fur toothbrush ~12 · Toothpaste ~9 · Water pull-gate handle ~20",
@@ -179,6 +175,10 @@
   "en": "Nari bombs: 10–30 per ~100 g · Nari gels: 25–750 per ~200 g (see Nari Gels)",
   "t": "Bombas nari: 10–30 por ~100 g · Nari gels: 25–750 por ~200 g (ver Nari gels)"
  },
+ "a1664832d9a8": {
+  "en": "Introduced by the Prosperity Treaty (Section 3). **Bartering between treaty citizens is illegal**; haggling is fine if the seller agrees (Toleridemians never agree). Coins are marble-sized gemstone **balls** (~2 cm) wrapped in golden metal filigree that protects the stone and stops counterfeits. Forway mints every ball; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint, and Flatland mines Amethysts.",
+  "t": "Introducidas por el Tratado de Prosperidad (Sección 3). **El trueque entre ciudadanos del tratado es ilegal**; regatear está bien si el vendedor acepta (los de Tolerideme nunca aceptan). Las monedas son **bolas** de piedra preciosa del tamaño de una canica (~2 cm) envueltas en una filigrana de metal dorado que protege la piedra e impide las falsificaciones. Forway acuña todas las bolas; Gandew solo talla las bolas Sapphire y Aquamarine para la ceca de Forway, y Flatland extrae Amethysts."
+ },
  "a4ee28f018d4": {
   "en": "The farther goods travel, the more they cost. Goods are grouped by how much distance raises their price:",
   "t": "Cuanto más lejos viaja una mercancía, más cuesta. Las mercancías se agrupan según cuánto sube su precio con la distancia:"
@@ -187,9 +187,9 @@
   "en": "Guild registration: **1 sapphire**",
   "t": "Registro de un gremio: **1 sapphire**"
  },
- "b1b64468cfcc": {
-  "en": "Any embassy banks for you. Withdrawals and deposits take a few days while the embassy confirms with Forway. Loans are available (rates differ for individuals and guilds). Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
-  "t": "Cualquier embajada te hace de banco. Los reintegros y depósitos tardan unos días mientras la embajada lo confirma con Forway. Hay préstamos (con tipos distintos para particulares y gremios). El **almacén** de la embajada envía a cualquier otra embajada: es lento, pero es el sitio más seguro para guardar tus cosas."
+ "b9235bd6b8fc": {
+  "en": "**Sanbi region** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, Endlessboil, Sandwich, Cruro, Aldemeri): Sanbi fish, fish meal, fish oil, salt.",
+  "t": "**Región de Sanbi** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, Endlessboil, Sandwich, Cruro, Aldemeri): pescado de Sanbi, harina de pescado, aceite de pescado, sal."
  },
  "bc2a30d07242": {
   "en": "Worth",
@@ -230,6 +230,10 @@
  "e636d6e584c3": {
   "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath): flora and fauna.",
   "t": "**Región de Freeish** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath): flora y fauna."
+ },
+ "e99fbccadfb0": {
+  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies there in about half the days of the road",
+  "t": "Correo winga a cualquier embajada: **1 pearl** (tamaño postal, peso máximo de 4 bolas pearl); vuela hasta allí en más o menos la mitad de los días del camino"
  },
  "f0124f44434c": {
   "en": "Sanbi kingdom post: 1 pearl flat",

@@ -327,10 +327,6 @@
   "en": "Forway property (nari stones, embassy goods)",
   "t": "ملك لفورواي (أحجار ناري، بضائع السفارة)"
  },
- "8d7c315d40c4": {
-  "en": "A very drunk **Beer Balls** copycat",
-  "t": "مقلّد سكران جدًا لـ**البير بولز**"
- },
  "8dd63043aa5a": {
   "en": "Cargo value",
   "t": "قيمة الحمولة"
@@ -446,6 +442,10 @@
  "c1d1ff30f1bf": {
   "en": "**Payment:** roll a d6 — **1–4:** paid in balls at the hideout or a drop point · **5–6:** paid in goods from the cargo, which the party has to fence.",
   "t": "**الدفع:** ارمِ d6 — **1–4:** يُدفع بالكرات في المخبأ أو نقطة تسليم · **5–6:** يُدفع من بضائع الحمولة، وعلى الفريق تصريفها."
+ },
+ "c258c1977e96": {
+  "en": "A very drunk **Beer Balls** bandit",
+  "t": "قاطع طريق سكران جدًا من **البير بولز**"
  },
  "c294c708ee51": {
   "en": "Everyone wants it; the barrels are stamped (+1 Heat)",

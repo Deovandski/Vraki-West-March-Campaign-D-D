@@ -27,6 +27,10 @@
   "en": "[units.js](site/js/units.js), [units.css](site/css/units.css)",
   "t": "[units.js](site/js/units.js), [units.css](site/css/units.css)"
  },
+ "0999be7b0407": {
+  "en": "ShrugDeo *(from Deovandski-repo-template)*",
+  "t": "ShrugDeo *（来自Deovandski-repo-template）*"
+ },
  "0c5d399fed82": {
   "en": "**Vraki** is the common tongue of this world, the script it's written in, and the name of this campaign. It started before the novels: in 2017, Deovandski made a small Windows app that reversed, shifted and restructured English until it read like a new language. That project became the writing system of #HusbandOutWorld and the Vraki typeface used on the handouts here. Try the converter in your browser, download the typeface and read how it began at **[Vraki, the starter project](https://deovandski.github.io/vraki-windows/)**.",
   "t": "**弗拉基**是这个世界的通用语、书写它的文字，也是这个战役的名字。它比小说出现得还早：2017年，Deovandski做了一个小小的Windows应用，把英文反转、移位、重组，直到读起来像一门新语言。这个项目后来成了#HusbandOutWorld的书写系统，也成了这里的道具所用的Vraki字体。在 **[Vraki, the starter project](https://deovandski.github.io/vraki-windows/)** 可以在浏览器里试用转换器、下载字体并了解它的起源。"
@@ -43,6 +47,10 @@
   "en": "What is this?",
   "t": "这是什么？"
  },
+ "19937d6ca5f8": {
+  "en": "Time Keeper *(from HusbandOutWorld)*",
+  "t": "泰姆基珀 *（来自HusbandOutWorld）*"
+ },
  "1cd71ccc7384": {
   "en": "LayerMap *(from HusbandOutWorld)*",
   "t": "LayerMap *（来自 HusbandOutWorld）*"
@@ -55,9 +63,17 @@
   "en": "What is Vraki?",
   "t": "弗拉基是什么？"
  },
+ "21c6ce0547de": {
+  "en": "The 404 page and a wrong route inside the site (both from [site/js/lost.js](site/js/lost.js))",
+  "t": "404页面和网站内的错误路径（两者都来自[site/js/lost.js](site/js/lost.js)）"
+ },
  "224f2cccc328": {
   "en": "Printable props: quest board, wanted posters, Forway News, blood contract, badge cards, Winga mail, Castle Mood sign, revival debt certificate, shop price list, expedition reports and a player reference card",
   "t": "可打印的道具：委托板、通缉令、福威新闻、血契合同、身份牌卡片、温加邮件、城堡心情牌、复活债务证书、商店价目表、探险报告和玩家速查卡"
+ },
+ "225f3cd49665": {
+  "en": "[site/js/shrug-deo.js](site/js/shrug-deo.js), [site/css/shrug-deo.css](site/css/shrug-deo.css)",
+  "t": "[site/js/shrug-deo.js](site/js/shrug-deo.js)、[site/css/shrug-deo.css](site/css/shrug-deo.css)"
  },
  "25c0110d6a16": {
   "en": "Where do I start?",
@@ -115,6 +131,10 @@
   "en": "DM guide, travel by circles, character creation, soul energy rules, nari gels, revival debt, quest board, encounters, the bandits' \"Inside Job\" offer, dangerous places, factions, stat blocks, pre-gens, DM secrets",
   "t": "DM指南、按圈旅行、角色创建、灵魂能量规则、纳里凝胶、复活债、委托板、遭遇、强盗的“内应计划”提议、危险之地、派系、数据卡、预制角色、DM秘密"
  },
+ "4d654f0b4c21": {
+  "en": "Time, Calendar & Units; Campaign; Travel planner",
+  "t": "时间、历法与单位；战役；旅行计划"
+ },
  "4df7a2e30816": {
   "en": "Files",
   "t": "文件"
@@ -130,6 +150,10 @@
  "553e1288d5d7": {
   "en": "Vraki West March Campaign D&D",
   "t": "弗拉基西境 D&D战役"
+ },
+ "55784f469ab2": {
+  "en": "Every page (`<main>`)",
+  "t": "每个页面（`<main>`）"
  },
  "5595e0b4daa9": {
   "en": "Go for it! If you host a game, let us know! Love to see pics!",
@@ -158,6 +182,10 @@
  "65130f580db8": {
   "en": "Are you an artist, illustrator, etc?",
   "t": "你是艺术家、插画师等等？"
+ },
+ "681be19e7b17": {
+  "en": "Turns every mention of a word or name in part of the page into a link as the page is drawn, including text that scripts add later (a MutationObserver). Leaves links, buttons, code and form fields alone. Set up from data attributes (`data-auto-link`, `data-auto-link-href`, `-new-tab`, `-watch`, `-skip`); no stylesheet needed. Here it links every #HusbandOutWorld to www.husbandoutworld.com, in the reader's language, without touching the Markdown or its translations.",
+  "t": "在绘制页面时，把页面某一部分里每次出现的某个词或名字变成链接，包括脚本之后添加的文字（MutationObserver）。不碰链接、按钮、代码和表单栏位。用data属性设置（`data-auto-link`、`data-auto-link-href`、`-new-tab`、`-watch`、`-skip`）；不需要样式表。在这里，它把每个#HusbandOutWorld链接到读者所用语言的www.husbandoutworld.com，而不改动Markdown或其翻译。"
  },
  "6a00c4549f0b": {
   "en": "This repo is a West Marches style D&D 5e campaign set in the world of the #HusbandOutWorld series. The World Lore summary and the DM files reveal secrets of the world, including some from unreleased story notes.",
@@ -215,6 +243,10 @@
   "en": "[terminal-screen.js](site/js/terminal-screen.js), [terminal-screen.css](site/css/terminal-screen.css)",
   "t": "[terminal-screen.js](site/js/terminal-screen.js), [terminal-screen.css](site/css/terminal-screen.css)"
  },
+ "9110ed77fe17": {
+  "en": "Pixel Deo in his yellow robes and crown hat, shrugging: one inline SVG drawn from the same sprite as every pixel Deo (no image file), crisp at any size. He drops his arms and shrugs again every few seconds, and holds still with reduced motion. `VW.shrugDeo(label)`; theme with `--shrug-width`.",
+  "t": "像素德奥，穿着黄袍、戴着王冠帽，正在耸肩：一个内嵌SVG，用和所有像素德奥相同的精灵图绘制（没有图片文件），任何大小都清晰。他每隔几秒放下手臂再耸一次肩，在减少动态效果的设置下则保持不动。`VW.shrugDeo(label)`；主题用`--shrug-width`设置。"
+ },
  "950f7ced1047": {
   "en": "Settings (⚙) in the top bar; every page and tool; the translated handouts",
   "t": "顶栏中的设置（⚙）；每个页面和工具；翻译版讲义"
@@ -251,6 +283,10 @@
   "en": "Are you a D&D DM and want to run this campaign?",
   "t": "你是D&D的DM，想带这个战役？"
  },
+ "aab82d0d4b92": {
+  "en": "[time-keeper.js](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/js/time-keeper.js), [time-keeper.css](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/css/time-keeper.css) (in HusbandOutWorld)",
+  "t": "[time-keeper.js](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/js/time-keeper.js)、[time-keeper.css](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/css/time-keeper.css)（在HusbandOutWorld中）"
+ },
  "aabdd3471942": {
   "en": "Settings (⚙) in the top bar",
   "t": "顶栏中的设置（⚙）"
@@ -278,6 +314,10 @@
  "b67e6a202987": {
   "en": "[share-page.js](site/js/share-page.js), [share-page.css](site/css/share-page.css)",
   "t": "[share-page.js](site/js/share-page.js), [share-page.css](site/css/share-page.css)"
+ },
+ "bb17dcb1c282": {
+  "en": "[auto-link.js](site/js/auto-link.js)",
+  "t": "[auto-link.js](site/js/auto-link.js)"
  },
  "bbd935af3549": {
   "en": "The whole site (offline status in the save menu, handouts, travel map; the Install app button is InstallApp)",
@@ -327,6 +367,10 @@
   "en": "[site](site)",
   "t": "[site](site)"
  },
+ "e1be038fab1a": {
+  "en": "AutoLink",
+  "t": "AutoLink"
+ },
  "e254d556a300": {
   "en": "Every picture opens bigger when pressed (handouts, the reference card, pictures in pages), with its caption and its date when there is one; ‹ › between pictures. Keeps working as pages are drawn. Ported from Deovandski/Deovandski by way of HusbandOutWorld.",
   "t": "点击任何图片都会放大显示（道具、速查卡、页面中的图片），附带说明文字，有日期时也会显示日期；用 ‹ › 在图片间切换。页面重新绘制后依然有效。从 Deovandski/Deovandski 经由 HusbandOutWorld 移植而来。"
@@ -366,6 +410,10 @@
  "f4ac64dae85a": {
   "en": "What's AI-assisted here?",
   "t": "这里哪些部分有AI辅助？"
+ },
+ "f7218687bb36": {
+  "en": "The lore site's pocket watch that tells the time in half timehunks: pressing it opens the Time Keeper's dial with the half timehunk it is right now lit up (by the device's clock), and the list of all sixteen. **Not kept here:** the Pages workflow copies `time-keeper.js`, `time-keeper.css` and the finished watch (`time-keeper.html`, and `time-keeper.<lang>.html` for zh, ja, pt, es, ar and ko) from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo. [watch.js](site/js/watch.js) loads it once and moves it into the page's `data-watch-slot` (the component allows one per page, and this site swaps pages without reloading), turns the half timehunk names on the Time page into buttons (`data-time-keeper=\"Monnalow\"`), and gives the travel planner's shifts a button that lights theirs. Themed with the `--time-keeper-…` custom properties.",
+  "t": "世界观网站的怀表，以半 timehunk 报时：按下它会打开泰姆基珀的表盘，亮起此刻所在的半 timehunk（按设备的时钟），并列出全部十六个。**不保存在这里：** Pages工作流在每次部署时把`time-keeper.js`、`time-keeper.css`和做好的怀表（`time-keeper.html`，以及zh、ja、pt、es、ar和ko的`time-keeper.<lang>.html`）从www.husbandoutworld.com复制到`data/`。绝不要在这里编辑它们；有新需求就在HusbandOutWorld仓库里加新选项。[watch.js](site/js/watch.js)只加载它一次，并把它移到页面的`data-watch-slot`里（这个组件每页只允许一个，而本网站切换页面时不会重新加载），把时间页上的半 timehunk 名称变成按钮（`data-time-keeper=\"Monnalow\"`），并给旅行计划的每个时段加一个按钮，按下就亮起对应的部分。主题用`--time-keeper-…`自定义属性设置。"
  },
  "f8b3f111065d": {
   "en": "Want to reach out to the author? We’re open to a copyright/trademark transfer for an Omnibus vol or other publishing ideas, including a new version through a ghostwriter. Reach out on [LinkedIn](https://www.linkedin.com/in/deovandski/) or email [Deovandski@outlook.com](mailto:Deovandski@outlook.com) for more info!",

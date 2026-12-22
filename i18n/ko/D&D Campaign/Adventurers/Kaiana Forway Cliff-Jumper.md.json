@@ -1,8 +1,4 @@
 {
- "09227714f03f": {
-  "en": "**People:** Human · **Class:** Sorcerer (Soul-Energy origin) · **Background:** Investor-Guild Adventurer (Cliff-Jumpers) · **Alignment:** Chaotic Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3",
-  "t": "**종족:** 인간 · **클래스:** 소서러(영혼 에너지 기원) · **배경:** 투자 길드 모험가(클리프 점퍼스) · **성향:** 혼돈 중립 · **계급:** 펄\n**인터페이스:** 다르파리에스 · **소울 포인트:** 3"
- },
  "17b8a8419a92": {
   "en": "**Drunk Caster.** While drunk: spell damage +1, spell save DC −1.",
   "t": "**술 취한 시전자.** 취해 있는 동안: 주문 피해 +1, 주문 내성 DC −1."
@@ -54,6 +50,10 @@
  "c2b878ae3ed0": {
   "en": "**Quick-Witted White Caster.** +2 to initiative. \"QWWC\" is sewn on her uniform. Everyone calls her \"AWC with Double D\" instead.",
   "t": "**재치 있는 백색 시전자.** 우선권 +2. 제복에 ‘QWWC’라고 수놓여 있다. 그런데 다들 대신 ‘AWC with Double D’라고 부른다."
+ },
+ "ece3d49e81b2": {
+  "en": "**People:** Human · **Class:** Sorcerer (Soul-Energy origin) · **Background:** Investor-Guild Adventurer (Cliff-Jumpers) · **Alignment:** Chaotic Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3 · **Height:** 147 cm",
+  "t": "**종족:** 인간 · **클래스:** 소서러(영혼 에너지 기원) · **배경:** 투자 길드 모험가(클리프 점퍼스) · **성향:** 혼돈 중립 · **계급:** 펄\n**인터페이스:** 다르파리에스 · **소울 포인트:** 3 · **키:** 147 cm"
  },
  "f6d59ac6c2ab": {
   "en": "**White-Caster Burst (Recharge 6).** 2d6 radiant in a 10-ft radius.",

@@ -1,8 +1,4 @@
 {
- "16aa506d617f": {
-  "en": "**People:** Human · **Class:** Monk · **Background:** Tea-Drinkers Guild Fighter · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3",
-  "t": "**Pueblo:** humana · **Clase:** monje · **Trasfondo:** Luchadora del gremio Tea-Drinkers · **Alineamiento:** caótico bueno · **Rango:** Pearl\n**Interfaz:** Darfaries · **Soul Points:** 3"
- },
  "1b15ede6276a": {
   "en": "Monk Features",
   "t": "Rasgos de monje"
@@ -58,6 +54,10 @@
  "cdcf651cab1f": {
   "en": "**CQC Master.** Unarmed strikes deal 1d6 instead of 1d4.",
   "t": "**Maestra del cuerpo a cuerpo.** Los golpes sin armas hacen 1d6 en lugar de 1d4."
+ },
+ "d477bbc92959": {
+  "en": "**People:** Human · **Class:** Monk · **Background:** Tea-Drinkers Guild Fighter · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3 · **Height:** 163 cm",
+  "t": "**Pueblo:** humana · **Clase:** monje · **Trasfondo:** Luchadora del gremio Tea-Drinkers · **Alineamiento:** caótico bueno · **Rango:** Pearl\n**Interfaz:** Darfaries · **Soul Points:** 3 · **Altura:** 163 cm"
  },
  "da5fac24f004": {
   "en": "July Forway Tea-Drinkers — Level 3 Monk (CQC Specialist)",

@@ -11,10 +11,6 @@
   "en": "Takeo Forway Tea-Drinkers — Level 3 Rogue (Inquisitive)",
   "t": "다케오 포웨이 티 드링커스 — 3레벨 로그(탐문자)"
  },
- "119f0a1c469e": {
-  "en": "**People:** Human (looks Darfaries — tall, big tusks — but has no Darfaries veins) · **Class:** Rogue · **Background:** Guild Muscle (Tea-Drinkers) · **Alignment:** Lawful Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 4",
-  "t": "**종족:** 인간(키가 크고 엄니가 커서 다르파리에스처럼 보이지만, 다르파리에스 혈관이 없다) · **클래스:** 로그 · **배경:** 길드 해결사(티 드링커스) · **성향:** 질서 중립 · **계급:** 펄\n**인터페이스:** 다르파리에스 · **소울 포인트:** 4"
- },
  "24a0c5096373": {
   "en": "**Dark Side.** Lie to him and the politeness ends. When his Insight catches someone's lie, he has advantage on attacks and Intimidation checks against that creature until the end of the scene. Once he starts questioning someone, stopping takes a DC 12 Wisdom save.",
   "t": "**어두운 면.** 그에게 거짓말을 하면 예의는 끝이다. 그의 통찰이 누군가의 거짓말을 잡아내면, 그 장면이 끝날 때까지 그 크리처에 대한 공격과 위협 판정에 이점을 얻는다. 일단 누군가를 심문하기 시작하면, 멈추려면 DC 12 지혜 내성이 필요하다."
@@ -34,6 +30,10 @@
  "6c865c4df135": {
   "en": "Rogue Features",
   "t": "로그 특징"
+ },
+ "9c0b506db11d": {
+  "en": "**People:** Human (looks Darfaries — tall, big tusks — but has no Darfaries veins) · **Class:** Rogue · **Background:** Guild Muscle (Tea-Drinkers) · **Alignment:** Lawful Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 4 · **Height:** 244 cm",
+  "t": "**종족:** 인간(키가 크고 엄니가 커서 다르파리에스처럼 보이지만, 다르파리에스 혈관이 없다) · **클래스:** 로그 · **배경:** 길드 해결사(티 드링커스) · **성향:** 질서 중립 · **계급:** 펄\n**인터페이스:** 다르파리에스 · **소울 포인트:** 4 · **키:** 244 cm"
  },
  "a3c24e61756d": {
   "en": "Features & Traits",

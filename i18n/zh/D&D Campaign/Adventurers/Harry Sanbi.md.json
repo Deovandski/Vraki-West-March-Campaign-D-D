@@ -7,10 +7,6 @@
   "en": "**Heart Pulse (Recharge 6, or spend 1 SP).** 10-ft cone, 2d6 thunder, DC 11 Con save for half.",
   "t": "**心脏脉冲（充能6，或花费1 SP）。** 10尺锥形，2d6雷鸣，DC 11体质豁免成功则减半。"
  },
- "26776897960f": {
-  "en": "**People:** \"Pure\" human with a Bagarisa-touched soul · **Class:** Soul-Touched (homebrew Ranger/Monk hybrid) · **Background:** Isekai Stranger · **Alignment:** Neutral Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 3 (+1 extra on each long rest: Deep Soul)",
-  "t": "**种族：** 灵魂被巴加里萨触碰过的“纯种”人类 · **职业：** 触魂者（自制的游侠/武僧混合职业） · **背景：** 异世界来客 · **阵营：** 中立善良 · **级别：** 珀尔\n**界面：** 无（不能使用西吉尔戒指） · **灵魂点数：** 3（每次长休额外+1：深邃灵魂）"
- },
  "395995bc9ea2": {
   "en": "**Improvised Weapon.** +4 to hit, 1d8+2.",
   "t": "**临时武器。** 命中+4，1d8+2。"
@@ -66,5 +62,9 @@
  "cbff27fce4eb": {
   "en": "**Unarmed Strike.** +4 to hit, 1d6+2 bludgeoning.",
   "t": "**徒手打击。** 命中+4，1d6+2钝击。"
+ },
+ "fbeee95e1af8": {
+  "en": "**People:** \"Pure\" human with a Bagarisa-touched soul · **Class:** Soul-Touched (homebrew Ranger/Monk hybrid) · **Background:** Isekai Stranger · **Alignment:** Neutral Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 3 (+1 extra on each long rest: Deep Soul) · **Height:** 177 cm",
+  "t": "**种族：** 灵魂被巴加里萨触碰过的“纯种”人类 · **职业：** 触魂者（自制的游侠/武僧混合职业） · **背景：** 异世界来客 · **阵营：** 中立善良 · **级别：** 珀尔\n**界面：** 无（不能使用西吉尔戒指） · **灵魂点数：** 3（每次长休额外+1：深邃灵魂） · **身高：** 177厘米"
  }
 }

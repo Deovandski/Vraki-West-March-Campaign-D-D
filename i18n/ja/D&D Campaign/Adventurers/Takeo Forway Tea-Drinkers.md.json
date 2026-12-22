@@ -11,10 +11,6 @@
   "en": "Takeo Forway Tea-Drinkers — Level 3 Rogue (Inquisitive)",
   "t": "タケオ・フォーウェイ・ティー・ドリンカーズ — レベル3のローグ（インクィジティヴ）"
  },
- "119f0a1c469e": {
-  "en": "**People:** Human (looks Darfaries — tall, big tusks — but has no Darfaries veins) · **Class:** Rogue · **Background:** Guild Muscle (Tea-Drinkers) · **Alignment:** Lawful Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 4",
-  "t": "**種族：** 人間（背が高く牙も大きくダルファリエスに見えるが、ダルファリエスの血管はない） · **クラス：** ローグ · **背景：** ギルドの用心棒（ティー・ドリンカーズ） · **属性：** 秩序にして中立 · **階級：** パール\n**インターフェース：** ダルファリエス · **ソウルポイント：** 4"
- },
  "24a0c5096373": {
   "en": "**Dark Side.** Lie to him and the politeness ends. When his Insight catches someone's lie, he has advantage on attacks and Intimidation checks against that creature until the end of the scene. Once he starts questioning someone, stopping takes a DC 12 Wisdom save.",
   "t": "**闇の面。** 彼に嘘をつけば礼儀は終わりだ。彼の〈看破〉が誰かの嘘を見破ったら、その場面が終わるまで、そのクリーチャーへの攻撃と〈威圧〉判定に有利を得る。いったん誰かの尋問を始めたら、やめるにはDC 12の【判断力】セーヴが必要。"
@@ -34,6 +30,10 @@
  "6c865c4df135": {
   "en": "Rogue Features",
   "t": "ローグの特徴"
+ },
+ "9c0b506db11d": {
+  "en": "**People:** Human (looks Darfaries — tall, big tusks — but has no Darfaries veins) · **Class:** Rogue · **Background:** Guild Muscle (Tea-Drinkers) · **Alignment:** Lawful Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 4 · **Height:** 244 cm",
+  "t": "**種族：** 人間（背が高く牙も大きくダルファリエスに見えるが、ダルファリエスの血管はない） · **クラス：** ローグ · **背景：** ギルドの用心棒（ティー・ドリンカーズ） · **属性：** 秩序にして中立 · **階級：** パール\n**インターフェース：** ダルファリエス · **ソウルポイント：** 4 · **身長:** 244 cm"
  },
  "a3c24e61756d": {
   "en": "Features & Traits",

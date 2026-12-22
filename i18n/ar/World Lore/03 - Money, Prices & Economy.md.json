@@ -3,6 +3,10 @@
   "en": "Taxes",
   "t": "الضرائب"
  },
+ "017264cd974e": {
+  "en": "**Tolerideme region** (Tolerideme, Waterfall, Wingarest; it ends right at the cliff, so not Tastyleaf): Domar Carbey, Wood People goods, Wingas, booze.",
+  "t": "**منطقة توليريديمي** (توليريديمي، ووترفول، وينغاريست؛ وتنتهي عند الجرف تمامًا، فلا تشمل تيستي ليف): دومار كاربي، بضائع الوود بيبول، الوينغا، الخمور."
+ },
  "041b46bb9c49": {
   "en": "base unit",
   "t": "الوحدة الأساسية"
@@ -27,10 +31,6 @@
   "en": "10 amethysts = 500 pearls",
   "t": "10 أميثيست = 500 بيرل"
  },
- "143bf5af4f46": {
-  "en": "**Sanbi region** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog): Sanbi fish, fish meal, fish oil, salt.",
-  "t": "**منطقة سانبي** (سانبي، ووترفول، ترايانغل، تيستي ليف، إندلس فوغ): سمك سانبي، مسحوق السمك، زيت السمك، الملح."
- },
  "14968d11efb7": {
   "en": "Money, Prices & Economy",
   "t": "المال والأسعار والاقتصاد"
@@ -39,13 +39,13 @@
   "en": "Ice preserver (fridge): 1 amethyst (wood/clay) or 1 aquamarine (iron)",
   "t": "حافظة ثلج (ثلاجة): 1 أميثيست (خشب/طين) أو 1 أكوامارين (حديد)"
  },
+ "1978800c25f3": {
+  "en": "Deltacross ferry: 2 per person, and 15 per wagon on a private wagon (a shared wagon's fare covers its crossing; Deovandski, 2026-12-22) · Waterfall elevator: 20 per person (double for Darfaries and the very fat, Sorefaries ride free), 1 per 3 kg cargo",
+  "t": "عبّارة دلتاكروس: 2 لكل شخص، و15 لكل عربة على عربة خاصة (أجرة العربة المشتركة تشمل عبورها؛ Deovandski، 2026-12-22) · مصعد ووترفول: 20 لكل شخص (الضعف للدارفاريس والبدناء جدًا، والسوريفاريس مجانًا)، 1 لكل 3 كغ من الحمولة"
+ },
  "1f80948eae1e": {
   "en": "**Tier IV (nobility):** custom gear, master-crafted household items, top hides, banned nari gels.",
   "t": "**المستوى IV (للنبلاء):** العتاد المصنوع حسب الطلب، الأدوات المنزلية من صنع المعلمين، أفخر الجلود، جل ناري المحظور."
- },
- "1f84a86b63f2": {
-  "en": "Deltacross ferry: 15 per wagon, 2 per person · Waterfall elevator: 20 per person (double for Darfaries and the very fat, Sorefaries ride free), 1 per 3 kg cargo",
-  "t": "عبّارة دلتاكروس: 15 لكل عربة، 2 لكل شخص · مصعد ووترفول: 20 لكل شخص (الضعف للدارفاريس والبدناء جدًا، والسوريفاريس مجانًا)، 1 لكل 3 كغ من الحمولة"
  },
  "202e6ad33591": {
   "en": "Ink: black 5, yellow 11, red 11, white (Cruro coral) 10, pink (Wood People sap) 15, blue (lapis) 28",
@@ -55,10 +55,6 @@
   "en": "Custom/good gear, a young tamed Egua, a tamed Big Winga, guarded travel, fancy hotels, fundamental school, some people's life savings",
   "t": "عتاد جيد أو مصنوع حسب الطلب، إيغوا صغير مروّض، بيغ وينغا مروّض، سفر بحراسة، فنادق فاخرة، مدرسة أساسية، مدخرات العمر لبعض الناس"
  },
- "287e7fee3a4f": {
-  "en": "Introduced by the Prosperity Treaty (Section 3). **Bartering between treaty citizens is illegal**; haggling is fine if the seller agrees (Toleridemians never agree). Coins are marble-sized gemstone **balls** (~2 cm) wrapped in golden metal filigree that protects the stone and stops counterfeits. Each kingdom mints under embassy oversight; Gandew mints Sapphires and Aquamarines, Flatland mines Amethysts.",
-  "t": "أدخلتها معاهدة الازدهار (البند 3). **المقايضة بين مواطني المعاهدة غير قانونية**؛ والمساومة مقبولة إن وافق البائع (أهل توليريديمي لا يوافقون أبدًا). العملات **كرات** من الأحجار الكريمة بحجم البِلْية (~2 سم) ملفوفة بتخريم من معدن ذهبي يحمي الحجر ويمنع التزوير. تسكّ كل مملكة تحت إشراف السفارة؛ تسكّ غانديو السافاير والأكوامارين، وتستخرج فلاتلاند الأميثيست."
- },
  "2a9913e65d85": {
   "en": "Trade regions",
   "t": "مناطق التجارة"
@@ -67,9 +63,9 @@
   "en": "50 pearls",
   "t": "50 بيرل"
  },
- "3fcd6c660fee": {
-  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls)",
-  "t": "بريد الوينغا إلى أي سفارة: **1 بيرل** (بحجم بطاقة بريدية، وأقصى وزن 4 كرات بيرل)"
+ "4143da8a7d88": {
+  "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, but interest is added daily: about 7% a day around Sanbi, more the farther you go. Deadlines are short, and the debt is paid to a shark in the region it was taken in.",
+  "t": "المرابون مُقرضون خاصون يوجدون حيثما وُجد سوق (وكثيرًا ما يكونون من أهل الفصائل). يُقرضون أكثر من فورواي ولا يطرحون أسئلة، لكن الفائدة تُضاف كل يوم: نحو 7% في اليوم حول سانبي، وأكثر كلما ابتعدت. المهل قصيرة، ويُسدَّد الدين إلى مرابٍ في المنطقة التي أُخذ فيها."
  },
  "41defc8c87ed": {
   "en": "**Writing**",
@@ -107,9 +103,9 @@
   "en": "What it buys",
   "t": "ما تشتريه"
  },
- "58600edcbf0b": {
-  "en": "**Tolerideme region** (Tolerideme, Waterfall, Tastyleaf, Wingarest): Domar Carbey, Wood People goods, Wingas, booze.",
-  "t": "**منطقة توليريديمي** (توليريديمي، ووترفول، تيستي ليف، وينغاريست): دومار كاربي، بضائع الوود بيبول، الوينغا، الخمور."
+ "5881861724d4": {
+  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds). Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
+  "t": "أي سفارة تصلح مصرفًا لك. تدفع فورواي نحو نصف بالمئة شهريًا على الكرات المودعة لديها، بلا رسوم ولا حدّ (كرات أقل معك ليسرقها قطّاع الطرق)؛ والمال المسحوب يصير جاهزًا في تلك السفارة بعد نحو يومين. والقروض متاحة (تختلف النسب للأفراد والنقابات). و**التخزين** في السفارة يوصل إلى أي سفارة أخرى — بطيء، لكنه آمن مكان لحفظ أغراضك."
  },
  "59436f85e4e6": {
   "en": "Tibou soap ~5 · Bagarisa-fur toothbrush ~12 · Toothpaste ~9 · Water pull-gate handle ~20",
@@ -179,6 +175,10 @@
   "en": "Nari bombs: 10–30 per ~100 g · Nari gels: 25–750 per ~200 g (see Nari Gels)",
   "t": "قنابل ناري: 10–30 لكل ~100 غ · جل ناري: 25–750 لكل ~200 غ (انظر جل ناري)"
  },
+ "a1664832d9a8": {
+  "en": "Introduced by the Prosperity Treaty (Section 3). **Bartering between treaty citizens is illegal**; haggling is fine if the seller agrees (Toleridemians never agree). Coins are marble-sized gemstone **balls** (~2 cm) wrapped in golden metal filigree that protects the stone and stops counterfeits. Forway mints every ball; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint, and Flatland mines Amethysts.",
+  "t": "أدخلتها معاهدة الازدهار (البند 3). **المقايضة بين مواطني المعاهدة غير قانونية**؛ والمساومة مقبولة إن وافق البائع (أهل توليريديمي لا يوافقون أبدًا). العملات **كرات** من الأحجار الكريمة بحجم البِلْية (~2 سم) ملفوفة بتخريم من معدن ذهبي يحمي الحجر ويمنع التزوير. تسكّ فورواي كل الكرات؛ وغانديو تقطع فقط كرات السافاير والأكوامارين لدار سكّ فورواي، وتستخرج فلاتلاند الأميثيست."
+ },
  "a4ee28f018d4": {
   "en": "The farther goods travel, the more they cost. Goods are grouped by how much distance raises their price:",
   "t": "كلما سافرت البضائع أبعد، ارتفع ثمنها. تُجمَّع البضائع بحسب مقدار ما ترفعه المسافة من سعرها:"
@@ -187,9 +187,9 @@
   "en": "Guild registration: **1 sapphire**",
   "t": "تسجيل نقابة: **1 سافاير**"
  },
- "b1b64468cfcc": {
-  "en": "Any embassy banks for you. Withdrawals and deposits take a few days while the embassy confirms with Forway. Loans are available (rates differ for individuals and guilds). Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
-  "t": "أي سفارة تقوم بدور المصرف. يستغرق السحب والإيداع بضعة أيام ريثما تتأكد السفارة مع فورواي. القروض متاحة (بأسعار مختلفة للأفراد والنقابات). و**مخزن** السفارة يوصل إلى أي سفارة أخرى — بطيء، لكنه أكثر مكان آمن لحفظ أغراضك."
+ "b9235bd6b8fc": {
+  "en": "**Sanbi region** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, Endlessboil, Sandwich, Cruro, Aldemeri): Sanbi fish, fish meal, fish oil, salt.",
+  "t": "**منطقة سانبي** (سانبي، ووترفول، ترايانغل، تيستي ليف، إندلس فوغ، إندلس بويل، ساندويتش، كرورو، ألديميري): سمك سانبي، مسحوق السمك، زيت السمك، الملح."
  },
  "bc2a30d07242": {
   "en": "Worth",
@@ -230,6 +230,10 @@
  "e636d6e584c3": {
   "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath): flora and fauna.",
   "t": "**منطقة فريئيش** (فريئيش، بلاد، سويت ليك، دلتاكروس، ترايانغل، صنديث): النباتات والحيوانات."
+ },
+ "e99fbccadfb0": {
+  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies there in about half the days of the road",
+  "t": "بريد الوينغا إلى أي سفارة: **1 بيرل** (بحجم بطاقة بريدية، وأقصى وزن 4 كرات بيرل)؛ ويطير إلى هناك في نحو نصف أيام الطريق"
  },
  "f0124f44434c": {
   "en": "Sanbi kingdom post: 1 pearl flat",

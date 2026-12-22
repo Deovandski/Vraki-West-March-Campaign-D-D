@@ -15,6 +15,10 @@
   "en": "Copyright, trademark and font notices (November 2026)",
   "t": "저작권, 상표, 글꼴 표시(2026년 11월)"
  },
+ "06fa7e910ae4": {
+  "en": "**Game design by the AI:** the fishing check, DCs, bait and season rules, the d100 tables (worked out from the lore map's habitats), the Galokamp fight rule and the fishing jobs.",
+  "t": "**AI의 게임 디자인:** 낚시 판정, DC, 미끼와 계절 규칙, d100 표(세계관 지도의 서식지로 계산), 갈로캄프 싸움 규칙, 낚시 일감."
+ },
  "09656f9a6dee": {
   "en": "**The world is human-made.** The lore, the kingdoms, the characters, the names, the original Alpha D&D campaign and the Vraki font come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, **Mitsukiven** and **Feiourm**. All of it comes from the #HusbandOutWorld series: the originals in the main repo's [Legacy folder](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy) (the full docs in `Behind The Scenes`, and the old blog, now retired, in `Public`).",
   "t": "**세계는 사람이 만들었다.** 설정, 왕국, 캐릭터, 이름, 원래의 알파 D&D 캠페인, Vraki 글꼴은 Deovandski Skibinski Junior의 것이고, 일러스트는 시리즈의 아티스트 **Mitsukiven**과 **Feiourm**의 작품이다. 모두 #HusbandOutWorld 시리즈에서 왔다: 원본은 본 저장소의 [Legacy 폴더](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy)에 있다(전체 문서는 `Behind The Scenes`에, 지금은 닫은 옛 블로그는 `Public`에)."
@@ -31,6 +35,10 @@
   "en": "West Marches format (Ben Robbins' [original idea](https://arsludi.lamemage.com/?p=81)); the world (human).",
   "t": "웨스트 마치 형식(벤 로빈스의 [원래 아이디어](https://arsludi.lamemage.com/?p=81)). 세계(사람)."
  },
+ "1313a6bd911c": {
+  "en": "**Deovandski asked for it** (\"go ahead with the fishing stuff too. We could even do a Fishing based West March Campaign addition\"). Every fish, size, season, price, bait, water and Hash band comes from the main repo's World Lore (Fauna, its Food Chains, Natural and Crafted Resources, Sports, Games and Passtime) and the lore map's `water-regions.json` and `habitats.json` (human).",
+  "t": "**Deovandski의 요청**(“go ahead with the fishing stuff too. We could even do a Fishing based West March Campaign addition”). 모든 물고기, 크기, 계절, 값, 미끼, 수역, 해시 단계는 본 저장소의 세계관(동물과 그 먹이 사슬, 천연자원과 가공 자원, 스포츠·놀이·소일거리)과 세계관 지도의 `water-regions.json`, `habitats.json`에서 왔다(사람의 작업)."
+ },
  "14f45bb4e6d6": {
   "en": "Edited: replaced distance and Egua-speed math with circles, switched to normal initiative, added links.",
   "t": "편집했다: 거리와 에구아 속도 계산을 서클로 바꾸고, 일반 우선권으로 바꾸고, 링크를 더했다."
@@ -46,6 +54,10 @@
  "19dfdfab66e0": {
   "en": "Written by the AI (guards, bandits, Kozaku Forway, The Stinger and others).",
   "t": "AI가 썼다(경비병, 산적, 고자쿠 포웨이, 스팅어 등)."
+ },
+ "1df5a73f58f3": {
+  "en": "[11 Fishing](D&D%20Campaign/11%20-%20Fishing.md) (December 2026)",
+  "t": "[11 낚시](D&D%20Campaign/11%20-%20Fishing.md)(2026년 12월)"
  },
  "213392095475": {
   "en": "[AI-DISCLOSURE.md](AI-DISCLOSURE.md)",
@@ -91,9 +103,9 @@
   "en": "Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit) (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "IBM의 [AI Attribution Toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit)에 나오는 질문(어떤 AI를 썼는지, 무엇을 기여했는지, 사람이 얼마나 다듬었는지, 누가 책임지는지)을 본떴다:"
  },
- "416947c2a87c": {
-  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: [marked](https://github.com/markedjs/marked) (MIT License) and the TeX Gyre Schola and Heros Cn fonts (GUST Font License).",
-  "t": "이 저장소의 Markdown 파일을 있는 그대로 읽는다. 앱 아이콘은 포웨이 문장(사람의 그림)을 줄여 사이트의 초록색 위에 올린 것이고, 바로가기 아이콘은 여행 지도와 의뢰 게시판 배포물을 잘라 낸 것이다. Mitsukiven과 Feiourm의 그림과 Deovandski의 Vraki 글꼴은 Handouts 폴더에서 다시 썼다(사람). 제3자 파일, 수정 없음: [marked](https://github.com/markedjs/marked)(MIT 라이선스)와 TeX Gyre Schola, Heros Cn 글꼴(GUST Font License)."
+ "4229d8ee088c": {
+  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: [marked](https://github.com/markedjs/marked) (MIT License) and the TeX Gyre Schola and Heros Cn fonts (GUST Font License). The travel map's Interactive World Map and the Time Keeper pocket watch come from the HusbandOutWorld website as they are (copied at each deploy, not changed here); the Time Keeper's picture is the series' own (human art).",
+  "t": "이 저장소의 Markdown 파일을 있는 그대로 읽는다. 앱 아이콘은 포웨이 문장(사람의 그림)을 줄여 사이트의 초록색 위에 올린 것이고, 바로가기 아이콘은 여행 지도와 의뢰 게시판 배포물을 잘라 낸 것이다. Mitsukiven과 Feiourm의 그림과 Deovandski의 Vraki 글꼴은 Handouts 폴더에서 다시 썼다(사람). 제3자 파일, 수정 없음: [marked](https://github.com/markedjs/marked)(MIT 라이선스)와 TeX Gyre Schola, Heros Cn 글꼴(GUST Font License). 여행 지도의 인터랙티브 세계 지도와 타임 키퍼 회중시계는 HusbandOutWorld 웹사이트의 것을 그대로 쓴다(배포할 때마다 복사하며 여기서 바꾸지 않는다). 타임 키퍼의 그림은 시리즈 자체의 것이다(사람의 작품)."
  },
  "49f5a0fc8661": {
   "en": "Canon characters and factions (human).",
@@ -167,10 +179,6 @@
   "en": "[Maps](Maps)",
   "t": "[지도](Maps)"
  },
- "77f03a8afc97": {
-  "en": "**Designed and coded by the AI:** the layout and look, and all the code (Markdown pages, search, dice tray, calculators, the travel map viewer and route finder, the installable app and offline support, travel planner, fight and party trackers, campaign tracker, bestiary, random tables, saving and loading). The tools read stat blocks, encounter tables, quests and the Inside Job tables straight from the Markdown. For people entries without their own AC and HP, the site uses the 5e SRD block the entry names (Bandit, Veteran, Spy and so on). The site's own text (menus, help, labels) is AI-written.",
-  "t": "**AI가 설계하고 코딩했다:** 레이아웃과 겉모습, 그리고 모든 코드(Markdown 페이지, 검색, 주사위 쟁반, 계산기, 여행 지도 뷰어와 경로 찾기, 설치형 앱과 오프라인 지원, 여행 계획, 전투와 파티 기록, 캠페인 기록, 몬스터 도감, 무작위 표, 저장과 불러오기). 도구는 능력치, 조우 표, 의뢰, 내부자 작업 표를 Markdown에서 바로 읽는다. 자체 AC와 HP가 없는 사람 항목에는 그 항목이 가리키는 5판 SRD 능력치(Bandit, Veteran, Spy 등)를 쓴다. 사이트 자체의 글(메뉴, 도움말, 라벨)은 AI가 썼다."
- },
  "7c53bfccd360": {
   "en": "All facts come from the main repo's World Lore and the blog, both now in its [Legacy folder](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy) (human).",
   "t": "모든 사실은 본 저장소의 세계 설정과 블로그에서 왔으며, 둘 다 지금은 그 [Legacy 폴더](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy)에 있다(사람)."
@@ -230,6 +238,10 @@
  "a81a8ec185f9": {
   "en": "**Eight original pre-gens by Deovandski:** Harry, Magi, Fernan, Hiromi, July, Kaiana, Morika, Posaqui.",
   "t": "**Deovandski의 원래 사전 제작 캐릭터 8명:** 해리, 마기, 페르난, 히로미, 줄라이, 카이아나, 모리카, 포사키."
+ },
+ "ab7b3fda8b97": {
+  "en": "**Designed and coded by the AI:** the layout and look, and all the code (Markdown pages, search, dice tray, calculators, the travel map viewer and route finder, the code that places the lore site's world map and Time Keeper on these pages, the installable app and offline support, travel planner, fight and party trackers, campaign tracker, bestiary, random tables, saving and loading). The tools read stat blocks, encounter tables, quests and the Inside Job tables straight from the Markdown. For people entries without their own AC and HP, the site uses the 5e SRD block the entry names (Bandit, Veteran, Spy and so on). The site's own text (menus, help, labels) is AI-written.",
+  "t": "**AI가 설계하고 코딩했다:** 레이아웃과 겉모습, 그리고 모든 코드(Markdown 페이지, 검색, 주사위 쟁반, 계산기, 여행 지도 뷰어와 경로 찾기, 세계관 사이트의 세계 지도와 타임 키퍼를 이 페이지들에 놓는 코드, 설치형 앱과 오프라인 지원, 여행 계획, 전투와 파티 기록, 캠페인 기록, 몬스터 도감, 무작위 표, 저장과 불러오기). 도구는 능력치, 조우 표, 의뢰, 내부자 작업 표를 Markdown에서 바로 읽는다. 자체 AC와 HP가 없는 사람 항목에는 그 항목이 가리키는 5판 SRD 능력치(Bandit, Veteran, Spy 등)를 쓴다. 사이트 자체의 글(메뉴, 도움말, 라벨)은 AI가 썼다."
  },
  "b2317f09f20d": {
   "en": "Compiled and summarized them.",

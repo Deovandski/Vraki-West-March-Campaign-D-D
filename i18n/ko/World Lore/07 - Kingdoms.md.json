@@ -1,8 +1,4 @@
 {
- "067317ddd229": {
-  "en": "**Religion.** They pray to the sea every day (\"our soul is tied to the sea\") and honor the legend of the **True Sanbi King**, a giant fish that made a pact with one fishing family.",
-  "t": "**신앙.** 매일 바다에 기도하며(‘우리 영혼은 바다에 묶여 있다’), 한 어부 가문과 계약을 맺은 거대한 물고기 **진정한 산비 왕**의 전설을 섬긴다."
- },
  "06826de8a4d5": {
   "en": "**Threats.** Cruros if they grow too many; the True Sanbi King fish if the pact breaks.",
   "t": "**위협.** 너무 많아진 크루로. 계약이 깨졌을 때의 진정한 산비 왕 물고기."
@@ -19,6 +15,10 @@
   "en": "*Darfaries-only kingdom of duels and cave homes. ~43,000 people.*",
   "t": "*결투와 동굴 집의, 다르파리에스만의 왕국. 인구 약 43,000명.*"
  },
+ "21b3787170e5": {
+  "en": "**Economy.** Wooly milk, wool and jerky, Rakuja, minerals, blacksmithing, **cutting Sapphire and Aquamarine balls for Forway's mint**.",
+  "t": "**경제.** 울리 젖, 털, 육포, 라쿠자, 광물, 대장일, **포웨이 조폐소를 위한 사파이어 볼과 아쿠아마린 볼 깎기**."
+ },
  "2445952d1345": {
   "en": "**Post.** Kingdom courier for 1 pearl flat, white envelopes, no Wingas (slow).",
   "t": "**우편.** 왕국 배달은 일률 1 펄, 하얀 봉투, 윙가는 쓰지 않는다(느리다)."
@@ -26,10 +26,6 @@
  "24c1def5d32a": {
   "en": "**Guards.** Flexible fighters with knives, big bows (often with nari-gel-poisoned arrows), nari gels and nari bombs. \"Everything is a weapon.\"",
   "t": "**경비병.** 칼, 큰 활(화살에 나리 젤 독을 바르는 경우가 많다), 나리 젤, 나리 폭탄을 쓰는 유연한 전사. ‘모든 것이 무기다.’"
- },
- "288763f33af4": {
-  "en": "**Religion.** The ancient Darfaries who cleansed the mountain; spirits get lost in the desert without proper rites.",
-  "t": "**신앙.** 산을 정화한 고대 다르파리에스. 제대로 된 의식이 없으면 영혼이 사막에서 길을 잃는다."
  },
  "298bd0955c80": {
   "en": "Tolerideme (Toleridemian) — atop the Buhraies Plains",
@@ -71,6 +67,10 @@
   "en": "*Loose federation of forest villages. ~70,000 people across the villages.*",
   "t": "*숲속 마을들의 느슨한 연합. 마을 전체 인구 약 70,000명.*"
  },
+ "5c70b8a19265": {
+  "en": "**Villages.** Governor State, Carbeyland (two \"originals\": both keep the name, fight over which one is really Carbeyland, and neither side will bend the knee), Farplace, Treetop, The Mill, Big Gyut, Sweet Siguash, Peaceful Life, Endland, Crossroads, Lishies Eater (oldest).",
+  "t": "**마을.** 총독령, 카베이랜드(‘원조’ 둘: 둘 다 이름을 지키며 어느 쪽이 진짜 카베이랜드인지를 두고 싸우고, 어느 쪽도 무릎을 꿇지 않는다), 파플레이스, 트리톱, 더 밀, 빅 귯, 스위트 시구아시, 피스풀 라이프, 엔드랜드, 크로스로즈, 리시에스 이터(가장 오래됨)."
+ },
  "5e4c4b4133bc": {
   "en": "**Courtroom Scientist** — security, investigations, the guards.",
   "t": "**궁정 과학자** — 치안, 수사, 경비병."
@@ -82,6 +82,10 @@
  "689c7d57f37c": {
   "en": "**Government.** Two kings: the **Farm King** (\"Dirt King\"; carries an heirloom wooden shovel; currently **Alford Dirt-Lover**) and the **Alcohol King** (\"Booze King\"; carries an heirloom corkscrew; currently **Jimmie Whoop-Ass**), checked by a Forway-appointed courtroom scientist. A new king is chosen at an elite castle party.",
   "t": "**정치.** 왕이 둘이다. **농장의 왕**(‘흙의 왕’. 대대로 내려온 나무 삽을 들고 다닌다. 현재 **알퍼드 더트 러버**)과 **술의 왕**(‘주정뱅이 왕’. 대대로 내려온 코르크 따개를 들고 다닌다. 현재 **지미 후프 애스**)이며, 포웨이가 임명한 궁정 과학자가 견제한다. 새 왕은 성에서 열리는 상류층 잔치에서 뽑는다."
+ },
+ "6ac55c20277c": {
+  "en": "**Places.** Sanbi Castle (three floors plus three five-story towers in a row along the castle's south side: west (also called Southwest) = Soul Energy department and labs, south (the middle tower) = royal quarters, east (also called Southeast) = guest rooms and a playroom; only one gate, by the **Sanbi Fish Fountain**), the Dockyard, the **Old Wharf** (burials), Ungady's factory (deep-blue nari bombs), Main Street Market, the Fish Drier and Fish Oil factories, **The Dead Wozen** tavern, Miirin's Cookery (tapas and killer desserts), **Broken Beak Hotel** (adventurers from Tastyleaf), the **Shaved Bagarisa** tavern, the Fish Gut Triage suburbs. Two-to-three-story buildings with white lime interiors.",
+  "t": "**명소.** 산비 성(3층 건물에 성 남쪽을 따라 나란히 선 5층 탑 셋: 서쪽(남서쪽 탑이라고도 한다) =영혼 에너지 부서와 연구실, 남쪽(가운데 탑) = 왕족 거처, 동쪽(남동쪽 탑이라고도 한다) =객실과 놀이방. 문은 **산비 물고기 분수** 옆에 하나뿐), 조선소, **오래된 부두**(장례), 언갠디의 공장(짙은 파란색 나리 폭탄), 메인 스트리트 시장, 건어물 공장과 어유 공장, 선술집 **데드 워젠**, 미린의 요리점(타파스와 끝내주는 디저트), **브로큰 비크 호텔**(테이스티리프에서 온 모험가들), 선술집 **털 깎은 바가리사**, 피시 거트 트리아지 변두리. 내부를 흰 석회로 칠한 2–3층 건물들."
  },
  "715b6d841035": {
   "en": "Sanbi (Sanbian) — on the east coast",
@@ -119,9 +123,9 @@
   "en": "**Food.** Wooly cheeses (Gyut, Rakuja, artisan), Wooly sauce, Lollish-Floaters (~9), fried or stewed \"Gandew Roundies\" (Wooly testicles, 45–50), potted Wooly, Hard Mud, Milk String (frozen milk ribbons made with ice spells).",
   "t": "**음식.** 울리 치즈(귯, 라쿠자, 수제), 울리 소스, 롤리시 플로터(약 9), 튀기거나 조린 ‘간듀 라운디스’(울리의 고환, 45–50), 울리 단지 찜, 하드 머드, 우유 실(얼음 주문으로 만드는 얼린 우유 리본)."
  },
- "91ba43740098": {
-  "en": "**Economy.** Wooly milk, wool and jerky, Rakuja, minerals, blacksmithing, **minting Sapphires and Aquamarines**.",
-  "t": "**경제.** 울리 젖, 털, 육포, 라쿠자, 광물, 대장일, **사파이어와 아쿠아마린 주조**."
+ "937abacf5eed": {
+  "en": "**Customs.** They pray to the sea every day (\"our soul is tied to the sea\") and honor the legend of the **True Sanbi King**, a giant fish that made a pact with one fishing family.",
+  "t": "**풍습.** 매일 바다에 기도하며(‘우리 영혼은 바다에 묶여 있다’), 한 어부 가문과 계약을 맺은 거대한 물고기 **진정한 산비 왕**의 전설을 섬긴다."
  },
  "96dfedbb69d2": {
   "en": "**Burial.** *Soul Send Away*: a collar of sea-floor stones, a weight, and into the sea from the Old Wharf: \"A person lives from the sea, and so shall the sea live from the body.\"",
@@ -139,10 +143,6 @@
   "en": "**Economy.** Domar Carbey, beer, ales and spirits, fost stones, Wood People goods, Wingas.",
   "t": "**경제.** 도마르 카베이, 맥주, 에일과 증류주, 포스트 스톤, 우드 피플 물품, 윙가."
  },
- "a65465cde023": {
-  "en": "**Government.** The king is whoever wins the **King Fest** (every Asa) by killing the old king and ripping out both his tusks. The loser's daughter must be given in marriage; sons can't challenge their father; there is no queen-regnant. The king is also the courtroom scientist unless he appoints one. Currently **King Nooru** and **Queen Satomi**.",
-  "t": "**정치.** 왕은 **킹 페스트**(매년 아사)에서 옛 왕을 죽이고 엄니 두 개를 모두 뽑은 자다. 진 자의 딸은 시집보내야 하고, 아들은 아버지에게 도전할 수 없으며, 여왕이 통치하는 일은 없다. 왕은 따로 임명하지 않는 한 궁정 과학자도 겸한다. 현재 **누루 왕**과 **사토미 여왕**."
- },
  "ae9b4a0bc219": {
   "en": "**Law.** Set by each village; some follow Forway Law, some change it every election.",
   "t": "**법.** 마을마다 정한다. 포웨이 법을 따르는 곳도 있고, 선거 때마다 바꾸는 곳도 있다."
@@ -154,10 +154,6 @@
  "b2005d596bdd": {
   "en": "**Guilds.** Gyut Farming, Greenbread Farming, Two Hearts (adventurers).",
   "t": "**길드.** 귯 파밍, 그린브레드 파밍, 투 하츠(모험가)."
- },
- "b92530749048": {
-  "en": "**Places.** Sanbi Castle (three floors plus three five-story towers: west = Soul Energy department and labs, south = royal quarters, east = guest rooms and a playroom; only one gate, by the **Sanbi Fish Fountain**), the Dockyard, the **Old Wharf** (burials), Ungandy's factory (deep-blue nari bombs), Main Street Market, the Fish Drier and Fish Oil factories, **The Dead Wozen** tavern, Miirin's Cookery (tapas and killer desserts), **Broken Beak Hotel** (adventurers from Tastyleaf), the **Shaved Bagarisa** tavern, the Fish Gut Triage suburbs. Two-to-three-story buildings with white lime interiors.",
-  "t": "**명소.** 산비 성(3층 건물에 5층 탑 셋: 서쪽 = 영혼 에너지 부서와 연구실, 남쪽 = 왕족 거처, 동쪽 = 객실과 놀이방. 문은 **산비 물고기 분수** 옆에 하나뿐), 조선소, **오래된 부두**(장례), 언갠디의 공장(짙은 파란색 나리 폭탄), 메인 스트리트 시장, 건어물 공장과 어유 공장, 선술집 **데드 워젠**, 미린의 요리점(타파스와 끝내주는 디저트), **브로큰 비크 호텔**(테이스티리프에서 온 모험가들), 선술집 **털 깎은 바가리사**, 피시 거트 트리아지 변두리. 내부를 흰 석회로 칠한 2–3층 건물들."
  },
  "bb7b92dc0f86": {
   "en": "Gandew (Gandewian) — a lone 6 km mountain in the western desert",
@@ -207,10 +203,6 @@
   "en": "Kingdoms",
   "t": "왕국"
  },
- "e2d056e6cb21": {
-  "en": "**Villages.** Governor State, Carbeyland (two \"originals\"), Farplace, Treetop, The Mill, Big Gyut, Sweet Siguash, Peaceful Life, Endland, Crossroads, Lishies Eater (oldest).",
-  "t": "**마을.** 총독령, 카베이랜드(‘원조’ 둘), 파플레이스, 트리톱, 더 밀, 빅 귯, 스위트 시구아시, 피스풀 라이프, 엔드랜드, 크로스로즈, 리시에스 이터(가장 오래됨)."
- },
  "e30eb250ee78": {
   "en": "**Food.** Fried Fish Balls (5 pearls/stick of 10), Sanbi Beer (with fish oil; supposedly an aphrodisiac; ~6/L), Bread Beer (~3/L), Hard Mud snack.",
   "t": "**음식.** 생선 볼 튀김(10개 꼬치 하나에 5 펄), 산비 맥주(어유가 들어감. 최음 효과가 있다고 한다. 1L에 약 6), 빵 맥주(1L에 약 3), 간식 하드 머드."
@@ -231,9 +223,17 @@
   "en": "**Local quests.** Ganyrami bounty hunting, nari stone transport.",
   "t": "**지역 의뢰.** 가니라미 현상금 사냥, 나리석 운반."
  },
+ "ea7fdde790a5": {
+  "en": "**Government.** The king is whoever wins the **King Fest** (every Asa) by ripping out both of the old king's tusks (killing him is allowed, not required). The loser's daughter must be given in marriage; sons can't challenge their father; there is no queen-regnant. The king is also the courtroom scientist unless he appoints one. Currently **King Nooru** and **Queen Satomi**.",
+  "t": "**정치.** 왕은 **킹 페스트**(매년 아사)에서 옛 왕의 엄니 두 개를 모두 뽑은 자다(죽이는 것은 허용되지만 꼭 그래야 하는 건 아니다). 진 자의 딸은 시집보내야 하고, 아들은 아버지에게 도전할 수 없으며, 여왕이 통치하는 일은 없다. 왕은 따로 임명하지 않는 한 궁정 과학자도 겸한다. 현재 **누루 왕**과 **사토미 여왕**."
+ },
  "ebd09be54071": {
   "en": "**Local quests.** Crocus control, Cruro reconnaissance, Aldemeri bounties, Newland exploration, sea patrol.",
   "t": "**지역 의뢰.** 크로커스 관리, 크루로 정찰, 알데메리 현상금, 뉴랜드 탐험, 해상 순찰."
+ },
+ "f4f65befb079": {
+  "en": "**Customs.** The ancient Darfaries who cleansed the mountain; spirits get lost in the desert without proper rites.",
+  "t": "**풍습.** 산을 정화한 고대 다르파리에스. 제대로 된 의식이 없으면 영혼이 사막에서 길을 잃는다."
  },
  "f83597bfe915": {
   "en": "**Law.** Forway Law, but punishment is **starvation**.",

@@ -7,6 +7,10 @@
   "en": "**Mood track (1–6).** At the start of each in-world day, roll a d6: on a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day they spend there.",
   "t": "**기분 단계(1–6).** 세계 속 하루가 시작될 때마다 d6을 굴린다: 1이면 기분이 1 내려가고, 6이면 1 오른다. 성 안에서 싸우는 일행이 있으면 그곳에서 보낸 하루마다 1 오른다."
  },
+ "0ba60257ad48": {
+  "en": "Its beasts keep to the cold, as if guarding something. Leftover experiments and the lack of people make it a strange land where Hash develops more.",
+  "t": "이곳의 마수는 무언가를 지키듯 추위 속에 머문다. 남은 실험과 드문 인적 때문에 해시가 더 잘 자라나는 기묘한 땅이 되었다."
+ },
  "0c814187591b": {
   "en": "Nari Caverns (under Blood)",
   "t": "나리 동굴(블러드 아래)"
@@ -63,6 +67,10 @@
   "en": "**Gandew law:** any dispute can become a duel. Refuse and you lose face — and in Gandew, face matters.",
   "t": "**간듀 법:** 어떤 다툼이든 결투가 될 수 있다. 거절하면 체면을 잃는다 — 그리고 간듀에서는 체면이 중요하다."
  },
+ "47a449631da4": {
+  "en": "Basically abandoned, but about 2,500 people still live there.",
+  "t": "사실상 버려졌지만 아직도 약 2,500명이 산다."
+ },
  "488aff06b94b": {
   "en": "**Noise:** every loud action (combat, explosions, shouting) — roll a d6; on a 1 the worms stir and the cavern **quakes** (DC 13 Dex save or 2d6 bludgeoning and knocked prone).",
   "t": "**소음:** 시끄러운 행동(전투, 폭발, 고함)마다 d6을 굴린다. 1이면 벌레들이 꿈틀거리고 동굴이 **흔들린다**(DC 13 민첩 내성에 실패하면 2d6 타격을 받고 넘어진다)."
@@ -78,6 +86,10 @@
  "585cdf11ff4a": {
   "en": "Grumpy",
   "t": "심술"
+ },
+ "5bfd035cdadf": {
+  "en": "The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **\"Today's Castle Mood\"** every morning.",
+  "t": "성(**변덕스러운 성**이라고도 한다)은 살아 있고, 변덕스럽고, 아직도 부라이에스의 실험을 돌리고 있다. 주변에서 활동하는 산적은 우드 피플 산적이다. 바혐 마을은 매일 아침 **‘오늘 성의 기분’** 을 내건다."
  },
  "5f63c7cf5839": {
   "en": "Walking Flesh hunt intruders; traps arm",
@@ -119,10 +131,6 @@
   "en": "**Walking Heart stones** grow here. A character who implants one (via a scientist willing to do it) becomes undead: no eating/breathing/sleep, recovers SP only through strong emotion or stabbing nari stones into the chest, takes the stone's color powers (+2 to one ability, −2 to another, per the color table in the World Lore) and its emotional flaw. **Can't be revived.** Forway treats them as soul dead and wanted.",
   "t": "**워킹 하트 돌**은 이곳에서 자란다. (기꺼이 해 주는 과학자를 통해) 그것을 심은 캐릭터는 언데드가 된다: 먹지도 숨 쉬지도 자지도 않고, SP는 강한 감정이나 나리석을 가슴에 찔러 넣는 것으로만 회복하며, 돌 색깔의 힘(World Lore의 색 표에 따라 한 능력치 +2, 다른 능력치 −2)과 감정적 결함을 얻는다. **되살릴 수 없다.** 포웨이는 그들을 영혼이 죽은 수배자로 취급한다."
  },
- "90ca8855e6ca": {
-  "en": "The castle is alive, moody, and still running Buhraies experiments. Bahyum village posts **\"Today's Castle Mood\"** every morning.",
-  "t": "성은 살아 있고, 변덕스럽고, 아직도 부라이에스의 실험을 돌리고 있다. 바혐 마을은 매일 아침 **‘오늘 성의 기분’** 을 내건다."
- },
  "90d4906e4123": {
   "en": "**Lukewarm Lake:** Fihi big enough to drag a person under (use Fihi stats ×2 HP, swallow on a crit).",
   "t": "**미지근한 호수:** 사람을 물속으로 끌고 갈 만큼 큰 피히(피히 수치에 HP ×2, 치명타면 삼킨다)."
@@ -150,6 +158,10 @@
  "9cec11d2ea5a": {
   "en": "**Harming a Nari Worm or its eggs** is a crime punishable by exile to Hifuna. The Nari Extraction Coordination Office in Blood investigates every death.",
   "t": "**나리 웜이나 그 알을 해치는 것**은 히푸나 유배로 처벌받는 범죄다. 블러드의 나리 채취 조정국이 모든 죽음을 조사한다."
+ },
+ "a68db4d6a1f1": {
+  "en": "On the website's [travel map](../Maps/README.md), tick the **Danger types** layer in the map's Layers list to see where bandits or nature are the danger along each road, and how often Hash shows (its bands, 1 Most to 5 Rarest); a road circle's notes show its danger too.",
+  "t": "웹사이트의 [여행 지도](../Maps/README.md)에서 지도의 레이어 목록에 있는 **위험 유형** 레이어를 체크하면, 길마다 산적과 자연 중 무엇이 위험한지, 해시가 얼마나 자주 나타나는지(1 가장 많음부터 5 가장 드묾까지의 단계) 볼 수 있다. 도로 서클의 설명에도 위험이 나온다."
  },
  "b1ec4d793ba7": {
   "en": "Without a Sweet Sting costume (Blood and Sweetlake tailors, 2 amethysts), every hour near the nest: 1d4 Sweet Sting workers attack.",

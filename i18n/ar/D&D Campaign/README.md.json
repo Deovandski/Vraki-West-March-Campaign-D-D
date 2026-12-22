@@ -111,6 +111,10 @@
   "en": "The wagon escort is now **one quest type** (Cargo Protection) among many; the four daily **shifts** are kept.",
   "t": "مرافقة العربة صارت الآن **نوعًا واحدًا من المهام** (حماية البضائع) بين أنواع كثيرة؛ واحتُفظ بـ**النوبات** الأربع في اليوم."
  },
+ "8d11c540d8c1": {
+  "en": "[Fishing](11%20-%20Fishing.md)",
+  "t": "[صيد السمك](11%20-%20Fishing.md)"
+ },
  "8ea9379ca099": {
   "en": "Bahyum's Castle Mood, Hifuna exposure, desert, caverns, swamps",
   "t": "مزاج قلعة باهيوم، والتعرّض في هيفونا، والصحراء، والكهوف، والمستنقعات"
@@ -190,6 +194,10 @@
  "db66b7db2fe2": {
   "en": "[Adventurers](Adventurers)",
   "t": "[المغامرون](Adventurers)"
+ },
+ "dbcde3074fb4": {
+  "en": "Optional: fishing checks, bait, the fish of every water, Hash fish, keeping fish, fishing jobs",
+  "t": "اختياري: اختبارات صيد السمك، والطُّعم، وأسماك كل ماء، وأسماك الهاش، واقتناء الأسماك، وأعمال الصيد"
  },
  "dd623f4fc593": {
   "en": "[Death, Revival & Debt](05%20-%20Death,%20Revival%20&%20Debt.md)",

@@ -15,9 +15,17 @@
   "en": "Flawless complexion (adv. on one Persuasion)",
   "t": "完璧な肌（〈説得〉判定1回に有利）"
  },
+ "063d14ed00b7": {
+  "en": "**Rubbed on.** Rakuja Gel and Lure Glow Gel work rubbed on gear or skin at Tiers I and II. A rubbed dose lasts about a day, whatever the grade; swallowed (Tiers III and IV), they follow the rules above. The lore prices them per dose: Rakuja Gel ~8 pearls and Lure Glow Gel ~6 pearls for a Tier I dose, so a jar (four doses) is 32 and 24.",
+  "t": "**塗って使う。** ラクジャ・ジェルとルアー・グロウ・ジェルは、ティアIとIIでは装備や肌に塗って使う。塗った1回分は、挽き方にかかわらず約1日もつ。飲み込む場合（ティアIIIとIV）は上のルールに従う。世界観の値段は1回分ごと：ティアIの1回分がラクジャ・ジェル ~8パール、ルアー・グロウ・ジェル ~6パールなので、1瓶（4回分）は32と24。"
+ },
  "076a428ce1ca": {
   "en": "Signal smoke bomb (red/cyan/green/yellow)",
   "t": "合図の煙幕弾（赤／シアン／緑／黄）"
+ },
+ "085ab3f83b7a": {
+  "en": "**Lure Glow Gel**",
+  "t": "**ルアー・グロウ・ジェル**"
  },
  "0db483b96ea9": {
   "en": "Darkvision 120 ft; you see green as gray (DM describes everything as neon)",
@@ -131,6 +139,10 @@
   "en": "Small horns (1d4 gore), deep voice, resistance to cold",
   "t": "小さな角（突き1d4）、低い声、冷気への抵抗"
  },
+ "26dfc3d80946": {
+  "en": "Rubbed on the hands: they shed dim light 5 ft through the night (tie a knot, bait a hook or read a chart without a lamp); faintly yellow by day",
+  "t": "手に塗る：一晩中5フィートの薄暗い光を放つ（明かりなしで糸を結び、針に餌を付け、海図を読める）。昼はうっすら黄色い"
+ },
  "26f38bb185ba": {
   "en": "**Mind Enabler** (banned)",
   "t": "**マインド・イネーブラー**（禁止）"
@@ -186,10 +198,6 @@
  "303a191a167f": {
   "en": "Wounds won't close: 1d6 bleed each turn until healed",
   "t": "傷がふさがらない：治療されるまで毎ターン1d6の出血"
- },
- "3066d2140b2d": {
-  "en": "Breathe in swamps and murky water; scaly; can't breathe air",
-  "t": "沼や濁った水の中で呼吸できる。うろこができる。空気は吸えない"
  },
  "320b59e8d691": {
   "en": "Gels are **Tier III goods** for distance pricing; banned gels are black-market only (double or triple price and a Forway Law problem if caught).",
@@ -279,6 +287,10 @@
   "en": "**Time Slower**",
   "t": "**タイム・スロウワー**"
  },
+ "444f58b51bd0": {
+  "en": "Rubbed on a lure: it glows yellow through the night, and at dusk and at night it counts as bait for the fish that eat Hotasol ([Fishing](11%20-%20Fishing.md#bait))",
+  "t": "ルアーに塗る：一晩中黄色く光り、夕暮れと夜にはホタソルを食べる魚の餌として扱う（[釣り](11%20-%20Fishing.md#bait)）"
+ },
  "466883c9e516": {
   "en": "Nari gels at the table",
   "t": "卓上でのナリジェル"
@@ -339,6 +351,10 @@
   "en": "Gear and materials",
   "t": "装備と素材"
  },
+ "5ca687987bb3": {
+  "en": "Breathe water standing still, even swamp and murky water; scaly; can't breathe air",
+  "t": "止まったままでも水で呼吸できる。沼や濁った水でも可。うろこができる。空気は吸えない"
+ },
  "5d8a468a52fd": {
   "en": "Ends Tier ≤III; heal 3d4",
   "t": "ティアIII以下を終わらせる。3d4回復"
@@ -374,6 +390,10 @@
  "652ed7ab4428": {
   "en": "Natural AC 14 + Dex",
   "t": "外皮AC 14＋【敏捷力】"
+ },
+ "65b21d7b043c": {
+  "en": "Swallowed: you can swim in frigid water for up to 1 hour without its Constitution saves; lips and nails turn yellow",
+  "t": "飲み込む：凍てつく水の中を、そのための【耐久力】セーヴなしで最大1時間泳げる。唇と爪が黄色くなる"
  },
  "66c762d797d5": {
   "en": "Hooves (+10 ft speed), tail, overheating",
@@ -495,6 +515,10 @@
   "en": "Walk on water (Medium)",
   "t": "水の上を歩ける（中型）"
  },
+ "89bb2d594c1d": {
+  "en": "Rubbed on hands or feet: no numbness or frostbite; advantage on saves against extreme cold, and cold never gives disadvantage on checks with those hands; the skin there turns faintly yellow-green",
+  "t": "手か足に塗る：かじかみも凍傷もない。極寒に対するセーヴに有利、その手で行う判定が寒さで不利になることはない。塗った肌がうっすら黄緑になる"
+ },
  "8a6cd49e8d37": {
   "en": "Breathe underwater ~20 minutes; mute; can't breathe air",
   "t": "水中で~20分呼吸できる。話せない。空気は吸えない"
@@ -543,6 +567,10 @@
   "en": "Fly 60 ft; you can't speak Vraki",
   "t": "飛行 60フィート。ヴラキ語を話せない"
  },
+ "94db92c2729a": {
+  "en": "Breathe water freely while you keep swimming, swim speed = speed (not air)",
+  "t": "泳ぎ続けているあいだ水で自由に呼吸でき、水泳速度＝移動速度（空気は不可）"
+ },
  "955b3b84b060": {
   "en": "Tier I",
   "t": "ティアI"
@@ -550,10 +578,6 @@
  "95c9ac590ccb": {
   "en": "1 amethyst",
   "t": "1アメジスト"
- },
- "9836e1a5abfb": {
-  "en": "Breathe water freely, swim speed = speed (not air)",
-  "t": "水で自由に呼吸でき、水泳速度＝移動速度（空気は不可）"
  },
  "98888ac1b5b2": {
   "en": "**Sore Mind**",
@@ -647,6 +671,10 @@
   "en": "Bright light 20 ft",
   "t": "20フィートの明るい光"
  },
+ "b8adc0f2cfc7": {
+  "en": "Swallowed: at dusk and at night your belly and chest shed dim light 10 ft, even underwater, and it can't be put out: no hiding in the dark, and while you're in the water you count as that bait",
+  "t": "飲み込む：夕暮れと夜に腹と胸が10フィートの薄暗い光を放つ。水中でも光り、消せない：闇に隠れることはできず、水の中にいるあいだは自分がその餌として扱われる"
+ },
  "b9d9cae46915": {
   "en": "**Ending early:** a **Nari Refresher** of equal or higher tier ends all gel effects on you.",
   "t": "**早めに終わらせる：** 同じかそれ以上のティアの**ナリ・リフレッシャー**は、あなたにかかっているジェルの効果をすべて終わらせる。"
@@ -679,6 +707,10 @@
   "en": "Rare; fire-tusked guard pig",
   "t": "珍しい。炎の牙を持つ番豚"
  },
+ "c4e5eef1bde0": {
+  "en": "**Rakuja Gel**",
+  "t": "**ラクジャ・ジェル**"
+ },
  "c7452be4b9c9": {
   "en": "Lunar mapping (this year)",
   "t": "月の地図（今年のもの）"
@@ -694,6 +726,10 @@
  "c8731830d000": {
   "en": "Coma",
   "t": "昏睡"
+ },
+ "c8e0968aae83": {
+  "en": "Rubbed on gear (a reel, a line, a lock): no frost or ice forms on it for about a day, and cold weather never hampers checks made with it. Your hands smell of passion fruit",
+  "t": "装備（リール、釣り糸、錠前）に塗る：約1日は霜も氷も付かず、それを使う判定が寒さで不利になることはない。手がパッションフルーツの匂いになる"
  },
  "ca38faeb8b69": {
   "en": "**Winga Skin**",
@@ -726,6 +762,10 @@
  "d2ce8b1191e2": {
   "en": "**Pain:** Tier III and IV gels hurt as your body reshapes. Coarse grade: take 2d6 (Tier III) or 4d6 (Tier IV) psychic damage and you're poisoned until the end of your next turn. Fine grade: no damage.",
   "t": "**痛み：** ティアIIIとIVのジェルは体が作り変わるあいだ痛む。粗いもの：2d6（ティアIII）か4d6（ティアIV）の精神ダメージを受け、次のターンの終わりまで毒状態になる。細かいもの：ダメージなし。"
+ },
+ "d37938ac4927": {
+  "en": "About a day: you shed bright light 15 ft and dim light 15 ft more; nothing that hunts by sight at night misses you (no Stealth by sight in darkness, and near water the DM rolls night encounters twice and uses the worse)",
+  "t": "約1日：15フィートの明るい光と、さらに15フィートの薄暗い光を放つ。夜に目で狩るものは君を見逃さない（暗闇で視覚に対する〈隠密〉は不可、水辺ではDMが夜の遭遇を2回振って悪いほうを使う）"
  },
  "d40fc2232f3f": {
   "en": "+1 to sight Perception",
@@ -787,6 +827,10 @@
   "en": "Fost stone (loose)",
   "t": "フォストストーン（ばら）"
  },
+ "e3fc50f8d13e": {
+  "en": "About a day: immune to extreme cold and frigid water, resistance to cold damage; passion-fruit yellow skin and sticky, sweet sap for sweat",
+  "t": "約1日：極寒と凍てつく水に完全耐性、冷気ダメージに抵抗。肌はパッションフルーツの黄色になり、汗の代わりに甘くべたつく樹液が出る"
+ },
  "e5e04044d891": {
   "en": "DC 15 Con or drop to 0 HP",
   "t": "DC 15の【耐久力】に失敗するとHPが0になる"
@@ -822,6 +866,10 @@
  "ee3d1e97779b": {
   "en": "Ends Tier I gel effects; heal 1d4",
   "t": "ティアIのジェル効果を終わらせる。1d4回復"
+ },
+ "ee5c4e4a0b23": {
+  "en": "**Nari Gel shops.** Every kingdom (Freeish, Gandew, Sanbi and Tolerideme) and Forway has Nari Gel shops. A shop sells its gels at full price, and makes one for less when you bring its ingredient (a Rakuja vine for Rakuja Gel, Hotasol glow for Lure Glow Gel, Zanfuku eyes for a night-sight gel): take a quarter off, or the DM's price. Making a gel is the shop's craft, not a fisher's.",
+  "t": "**ナリジェルの店。** すべての王国（フリーイッシュ、ガンデュー、サンビ、トレリデメ）とフォーウェイにナリジェルの店がある。店はジェルを定価で売り、材料を持ち込めば安く作ってくれる（ラクジャ・ジェルならラクジャのつる、ルアー・グロウ・ジェルならホタソルの光、夜目のジェルならザンフクの目）：4分の1引き、またはDMの決めた値段。ジェル作りは店の仕事で、漁師の仕事ではない。"
  },
  "f0e43fbf33e4": {
   "en": "Big Winga (egg or adult)",

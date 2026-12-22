@@ -19,6 +19,10 @@
   "en": "**Miscasts:** missing or sloppy logograms make the spell fall back on whatever you're thinking. That can explode in your hand — or turn you into a chicken-like Fanchaki.",
   "t": "**失敗：** 表語文字が欠けていたり雑だったりすると、呪文はあなたが考えていることで穴を埋めようとする。手の中で爆発することもあれば — ニワトリのようなファンチャキに変わってしまうこともある。"
  },
+ "2d46b06d4851": {
+  "en": "Recharged by **emotions** and **eating** (eating something alive absorbs some of its soul energy). How much comes back a day depends on the race and the person: **humans recharge 3 to 40 a day**, more or less with the strength of their emotions and their own ability. Each race also has a top tier its body can hold (humans and Wozefaries IX, X only with nari stones; Darfaries X; Sorefaries VIII).",
+  "t": "**感情**と**食事**で回復する（生きているものを食べると、その魂のエネルギーの一部を吸収する）。1日に戻る量は種族と人による：**人間は1日に3〜40回復し**、感情の強さと本人の能力で増減する。種族ごとに体が耐えられる最高のティアもある（人間とウォゼファリエスはIX、Xはナリストーンがあるときだけ。ダルファリエスはX、ソレファリエスはVIII）。"
+ },
  "4962021bae4d": {
   "en": "**World/Object VERB** changes density, attracts or repels, \"un-rusts\" things, or turns them to dust.",
   "t": "**ワールド／オブジェクト＋ヴァーブ**は密度を変え、引き寄せたり退けたりし、物の「さびを落とし」、あるいは塵に変える。"
@@ -83,9 +87,9 @@
   "en": "**Common spells:**",
   "t": "**よく使われる呪文：**"
  },
- "b54bcd11081b": {
-  "en": "SE comes in **tiers** (I, II, III… X and up). Each tier needs double the energy of the one before it: **1 nari stone for Tier I, 2 for Tier II, 4 for Tier III, 8 for Tier IV…**",
-  "t": "SEには**ティア**がある（I、II、III…X以上）。各ティアには前のティアの倍のエネルギーが要る。**ティアIはナリストーン1個、ティアIIは2個、ティアIIIは4個、ティアIVは8個…**"
+ "bc7705808c79": {
+  "en": "SE comes in **tiers** (I, II, III… X and up). Each tier needs double the energy of the one before it: **1 nari stone for Tier I, 2 for Tier II, 4 for Tier III, 8 for Tier IV…** Nobody reaches Tier X on their own soul energy; nari stones can push past it, at ruinous cost and risk.",
+  "t": "SEには**ティア**がある（I、II、III…X以上）。各ティアには前のティアの倍のエネルギーが要る。**ティアIはナリストーン1個、ティアIIは2個、ティアIIIは4個、ティアIVは8個…** 自分の魂のエネルギーだけでティアXに届く者はいない。ナリストーンならその先へ行けるが、代償も危険も破滅的だ。"
  },
  "bf7af2224bd6": {
   "en": "The five rings hold **2, 8, 18, 32 and 50** tiers of energy. Nobody has officially cast at the fourth or fifth ring.",
@@ -98,10 +102,6 @@
  "c321d9232818": {
   "en": "Walking Heart (banned)",
   "t": "ウォーキングハート（禁止）"
- },
- "c401fbb82c9f": {
-  "en": "Recharged by **emotions** and **eating** (eating something alive absorbs some of its soul energy). On average you recover about **one nari stone's worth a day**.",
-  "t": "**感情**と**食事**で回復する（生きたものを食べると、その魂のエネルギーの一部を吸収する）。平均して**一日にナリストーン1個分**ほど回復する。"
  },
  "c448bb3b1c77": {
   "en": "Buhraies interface (blood-born)",

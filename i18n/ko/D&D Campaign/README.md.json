@@ -111,6 +111,10 @@
   "en": "The wagon escort is now **one quest type** (Cargo Protection) among many; the four daily **shifts** are kept.",
   "t": "수레 호위는 이제 여러 가지 중 **의뢰 한 종류**(화물 보호)다. 하루 네 개의 **시간대**는 그대로 두었다."
  },
+ "8d11c540d8c1": {
+  "en": "[Fishing](11%20-%20Fishing.md)",
+  "t": "[낚시](11%20-%20Fishing.md)"
+ },
  "8ea9379ca099": {
   "en": "Bahyum's Castle Mood, Hifuna exposure, desert, caverns, swamps",
   "t": "바혐 성의 기분, 히푸나 노출, 사막, 동굴, 늪"
@@ -190,6 +194,10 @@
  "db66b7db2fe2": {
   "en": "[Adventurers](Adventurers)",
   "t": "[모험가](Adventurers)"
+ },
+ "dbcde3074fb4": {
+  "en": "Optional: fishing checks, bait, the fish of every water, Hash fish, keeping fish, fishing jobs",
+  "t": "선택: 낚시 판정, 미끼, 모든 수역의 물고기, 해시 물고기, 물고기 기르기, 낚시 일감"
  },
  "dd623f4fc593": {
   "en": "[Death, Revival & Debt](05%20-%20Death,%20Revival%20&%20Debt.md)",

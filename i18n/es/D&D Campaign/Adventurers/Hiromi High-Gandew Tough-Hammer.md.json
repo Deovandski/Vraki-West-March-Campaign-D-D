@@ -35,10 +35,6 @@
   "en": "Features & Traits",
   "t": "Rasgos y atributos"
  },
- "aa79d07c4c28": {
-  "en": "**People:** Darfaries · **Class:** Fighter (Champion) · **Background:** Royal Runaway (First Prince of Gandew) · **Alignment:** Chaotic Good · **Rank:** Pearl (he never bothered to get promoted)\n**Interface:** Darfaries · **Soul Points:** 5",
-  "t": "**Pueblo:** Darfaries · **Clase:** guerrero (Campeón) · **Trasfondo:** Fugitivo real (primer príncipe de Gandew) · **Alineamiento:** caótico bueno · **Rango:** Pearl (nunca se molestó en ascender)\n**Interfaz:** Darfaries · **Soul Points:** 5"
- },
  "b1ea7f1858f2": {
   "en": "Actions",
   "t": "Acciones"
@@ -58,6 +54,10 @@
  "cf078d270fbf": {
   "en": "**Skills:** Athletics +5, Intimidation +4, Performance +4, Survival +2\n**Equipment:** Maul (his mother forged it), chitin scale armor, a quaich bowl, three bottles of something strong, picture book of the sea, badge (High-Gandew).\n**Hook:** Engaged to a Sanbi princess he beat in a bar brawl. Neither of them wants the crown.",
   "t": "**Habilidades:** Atletismo +5, Intimidación +4, Interpretación +4, Supervivencia +2\n**Equipo:** mazo (lo forjó su madre), armadura de escamas de quitina, un cuenco quaich, tres botellas de algo fuerte, libro ilustrado del mar, insignia (High-Gandew).\n**Gancho:** Prometido con una princesa de Sanbi a la que ganó en una pelea de bar. Ninguno de los dos quiere la corona."
+ },
+ "d32d07f3e74a": {
+  "en": "**People:** Darfaries · **Class:** Fighter (Champion) · **Background:** Royal Runaway (First Prince of Gandew) · **Alignment:** Chaotic Good · **Rank:** Pearl (he never bothered to get promoted)\n**Interface:** Darfaries · **Soul Points:** 5 · **Height:** 232 cm",
+  "t": "**Pueblo:** Darfaries · **Clase:** guerrero (Campeón) · **Trasfondo:** Fugitivo real (primer príncipe de Gandew) · **Alineamiento:** caótico bueno · **Rango:** Pearl (nunca se molestó en ascender)\n**Interfaz:** Darfaries · **Soul Points:** 5 · **Altura:** 232 cm"
  },
  "d962e3e67d18": {
   "en": "**Darfaries.** Powerful Build, Tusks (1d6+3 piercing), Darfaries Veins (senses spells and weather within 30 ft), Soften the Fall (30 ft), Neutralizing Saliva (1/long rest).",

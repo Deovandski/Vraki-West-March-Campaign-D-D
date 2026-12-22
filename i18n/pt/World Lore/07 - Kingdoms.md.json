@@ -1,8 +1,4 @@
 {
- "067317ddd229": {
-  "en": "**Religion.** They pray to the sea every day (\"our soul is tied to the sea\") and honor the legend of the **True Sanbi King**, a giant fish that made a pact with one fishing family.",
-  "t": "**Religião.** Rezam ao mar todo dia (“nossa alma está presa ao mar”) e honram a lenda do **True Sanbi King**, um peixe gigante que fez um pacto com uma família de pescadores."
- },
  "06826de8a4d5": {
   "en": "**Threats.** Cruros if they grow too many; the True Sanbi King fish if the pact breaks.",
   "t": "**Ameaças.** Os Cruros, se ficarem numerosos demais; o peixe True Sanbi King, se o pacto for quebrado."
@@ -19,6 +15,10 @@
   "en": "*Darfaries-only kingdom of duels and cave homes. ~43,000 people.*",
   "t": "*Reino só de Darfaries, de duelos e casas em cavernas. ~43.000 pessoas.*"
  },
+ "21b3787170e5": {
+  "en": "**Economy.** Wooly milk, wool and jerky, Rakuja, minerals, blacksmithing, **cutting Sapphire and Aquamarine balls for Forway's mint**.",
+  "t": "**Economia.** Leite, lã e charque de Wooly, Rakuja, minérios, ferraria, **lapidação de bolas Sapphire e Aquamarine para a casa da moeda de Forway**."
+ },
  "2445952d1345": {
   "en": "**Post.** Kingdom courier for 1 pearl flat, white envelopes, no Wingas (slow).",
   "t": "**Correio.** Mensageiro do reino por 1 pearl fixo, envelopes brancos, sem Wingas (lento)."
@@ -26,10 +26,6 @@
  "24c1def5d32a": {
   "en": "**Guards.** Flexible fighters with knives, big bows (often with nari-gel-poisoned arrows), nari gels and nari bombs. \"Everything is a weapon.\"",
   "t": "**Guardas.** Lutadores versáteis com facas, arcos grandes (muitas vezes com flechas envenenadas com nari gel), nari gels e bombas nari. “Tudo é arma.”"
- },
- "288763f33af4": {
-  "en": "**Religion.** The ancient Darfaries who cleansed the mountain; spirits get lost in the desert without proper rites.",
-  "t": "**Religião.** Os antigos Darfaries que limparam a montanha; os espíritos se perdem no deserto sem os ritos certos."
  },
  "298bd0955c80": {
   "en": "Tolerideme (Toleridemian) — atop the Buhraies Plains",
@@ -71,6 +67,10 @@
   "en": "*Loose federation of forest villages. ~70,000 people across the villages.*",
   "t": "*Federação frouxa de aldeias da floresta. ~70.000 pessoas somando as aldeias.*"
  },
+ "5c70b8a19265": {
+  "en": "**Villages.** Governor State, Carbeyland (two \"originals\": both keep the name, fight over which one is really Carbeyland, and neither side will bend the knee), Farplace, Treetop, The Mill, Big Gyut, Sweet Siguash, Peaceful Life, Endland, Crossroads, Lishies Eater (oldest).",
+  "t": "**Aldeias.** Estado do Governador, Carbeyland (duas «originais»: as duas mantêm o nome, brigam para decidir qual é a verdadeira Carbeyland, e nenhum lado dobra o joelho), Farplace, Treetop, The Mill, Big Gyut, Sweet Siguash, Peaceful Life, Endland, Crossroads, Lishies Eater (a mais antiga)."
+ },
  "5e4c4b4133bc": {
   "en": "**Courtroom Scientist** — security, investigations, the guards.",
   "t": "**Cientista da corte** — segurança, investigações, os guardas."
@@ -82,6 +82,10 @@
  "689c7d57f37c": {
   "en": "**Government.** Two kings: the **Farm King** (\"Dirt King\"; carries an heirloom wooden shovel; currently **Alford Dirt-Lover**) and the **Alcohol King** (\"Booze King\"; carries an heirloom corkscrew; currently **Jimmie Whoop-Ass**), checked by a Forway-appointed courtroom scientist. A new king is chosen at an elite castle party.",
   "t": "**Governo.** Dois reis: o **Rei da Fazenda** (“Dirt King”; leva uma pá de madeira herdada; atualmente **Alford Dirt-Lover**) e o **Rei do Álcool** (“Booze King”; leva um saca-rolhas herdado; atualmente **Jimmie Whoop-Ass**), fiscalizados por um cientista da corte nomeado por Forway. O novo rei é escolhido numa festa de elite no castelo."
+ },
+ "6ac55c20277c": {
+  "en": "**Places.** Sanbi Castle (three floors plus three five-story towers in a row along the castle's south side: west (also called Southwest) = Soul Energy department and labs, south (the middle tower) = royal quarters, east (also called Southeast) = guest rooms and a playroom; only one gate, by the **Sanbi Fish Fountain**), the Dockyard, the **Old Wharf** (burials), Ungady's factory (deep-blue nari bombs), Main Street Market, the Fish Drier and Fish Oil factories, **The Dead Wozen** tavern, Miirin's Cookery (tapas and killer desserts), **Broken Beak Hotel** (adventurers from Tastyleaf), the **Shaved Bagarisa** tavern, the Fish Gut Triage suburbs. Two-to-three-story buildings with white lime interiors.",
+  "t": "**Lugares.** O Castelo de Sanbi (três andares mais três torres de cinco andares enfileiradas no lado sul do castelo: oeste (também chamada de sudoeste) = departamento e laboratórios de energia da alma, sul (a torre do meio) = aposentos reais, leste (também chamada de sudeste) = quartos de hóspedes e uma sala de brinquedos; só um portão, junto à **Fonte do Peixe de Sanbi**), o estaleiro, o **Old Wharf** (enterros), a fábrica de Ungady (bombas nari azul-escuras), o Mercado da Main Street, as fábricas de peixe seco e de óleo de peixe, a taverna **The Dead Wozen**, a Cozinha da Miirin (petiscos e sobremesas de matar), o **Broken Beak Hotel** (aventureiros de Tastyleaf), a taverna **Shaved Bagarisa**, os subúrbios de Fish Gut Triage. Prédios de dois ou três andares com interiores caiados."
  },
  "715b6d841035": {
   "en": "Sanbi (Sanbian) — on the east coast",
@@ -119,9 +123,9 @@
   "en": "**Food.** Wooly cheeses (Gyut, Rakuja, artisan), Wooly sauce, Lollish-Floaters (~9), fried or stewed \"Gandew Roundies\" (Wooly testicles, 45–50), potted Wooly, Hard Mud, Milk String (frozen milk ribbons made with ice spells).",
   "t": "**Comida.** Queijos de Wooly (Gyut, Rakuja, artesanais), molho de Wooly, Lollish-Floaters (~9), “Gandew Roundies” fritas ou ensopadas (testículos de Wooly, 45–50), Wooly em conserva, Hard Mud, Milk String (fitas de leite congelado feitas com magias de gelo)."
  },
- "91ba43740098": {
-  "en": "**Economy.** Wooly milk, wool and jerky, Rakuja, minerals, blacksmithing, **minting Sapphires and Aquamarines**.",
-  "t": "**Economia.** Leite, lã e charque de Wooly, Rakuja, minérios, ferraria, **cunhagem de Sapphires e Aquamarines**."
+ "937abacf5eed": {
+  "en": "**Customs.** They pray to the sea every day (\"our soul is tied to the sea\") and honor the legend of the **True Sanbi King**, a giant fish that made a pact with one fishing family.",
+  "t": "**Costumes.** Rezam ao mar todo dia (“nossa alma está presa ao mar”) e honram a lenda do **True Sanbi King**, um peixe gigante que fez um pacto com uma família de pescadores."
  },
  "96dfedbb69d2": {
   "en": "**Burial.** *Soul Send Away*: a collar of sea-floor stones, a weight, and into the sea from the Old Wharf: \"A person lives from the sea, and so shall the sea live from the body.\"",
@@ -139,10 +143,6 @@
   "en": "**Economy.** Domar Carbey, beer, ales and spirits, fost stones, Wood People goods, Wingas.",
   "t": "**Economia.** Domar Carbey, cerveja, ales e destilados, fost stones, produtos de Wood People, Wingas."
  },
- "a65465cde023": {
-  "en": "**Government.** The king is whoever wins the **King Fest** (every Asa) by killing the old king and ripping out both his tusks. The loser's daughter must be given in marriage; sons can't challenge their father; there is no queen-regnant. The king is also the courtroom scientist unless he appoints one. Currently **King Nooru** and **Queen Satomi**.",
-  "t": "**Governo.** O rei é quem vence o **King Fest** (todo Asa) matando o rei velho e arrancando as duas presas dele. A filha do perdedor deve ser dada em casamento; os filhos não podem desafiar o pai; não existe rainha reinante. O rei também é o cientista da corte, a menos que nomeie um. Atualmente, o **rei Nooru** e a **rainha Satomi**."
- },
  "ae9b4a0bc219": {
   "en": "**Law.** Set by each village; some follow Forway Law, some change it every election.",
   "t": "**Lei.** Definida por cada aldeia; algumas seguem a Lei de Forway, outras mudam a cada eleição."
@@ -154,10 +154,6 @@
  "b2005d596bdd": {
   "en": "**Guilds.** Gyut Farming, Greenbread Farming, Two Hearts (adventurers).",
   "t": "**Guildas.** Gyut Farming, Greenbread Farming, Two Hearts (aventureiros)."
- },
- "b92530749048": {
-  "en": "**Places.** Sanbi Castle (three floors plus three five-story towers: west = Soul Energy department and labs, south = royal quarters, east = guest rooms and a playroom; only one gate, by the **Sanbi Fish Fountain**), the Dockyard, the **Old Wharf** (burials), Ungandy's factory (deep-blue nari bombs), Main Street Market, the Fish Drier and Fish Oil factories, **The Dead Wozen** tavern, Miirin's Cookery (tapas and killer desserts), **Broken Beak Hotel** (adventurers from Tastyleaf), the **Shaved Bagarisa** tavern, the Fish Gut Triage suburbs. Two-to-three-story buildings with white lime interiors.",
-  "t": "**Lugares.** O Castelo de Sanbi (três andares mais três torres de cinco andares: oeste = departamento e laboratórios de energia da alma, sul = aposentos reais, leste = quartos de hóspedes e uma sala de brinquedos; só um portão, junto à **Fonte do Peixe de Sanbi**), o estaleiro, o **Old Wharf** (enterros), a fábrica de Ungandy (bombas nari azul-escuras), o Mercado da Main Street, as fábricas de peixe seco e de óleo de peixe, a taverna **The Dead Wozen**, a Cozinha da Miirin (petiscos e sobremesas de matar), o **Broken Beak Hotel** (aventureiros de Tastyleaf), a taverna **Shaved Bagarisa**, os subúrbios de Fish Gut Triage. Prédios de dois ou três andares com interiores caiados."
  },
  "bb7b92dc0f86": {
   "en": "Gandew (Gandewian) — a lone 6 km mountain in the western desert",
@@ -207,10 +203,6 @@
   "en": "Kingdoms",
   "t": "Reinos"
  },
- "e2d056e6cb21": {
-  "en": "**Villages.** Governor State, Carbeyland (two \"originals\"), Farplace, Treetop, The Mill, Big Gyut, Sweet Siguash, Peaceful Life, Endland, Crossroads, Lishies Eater (oldest).",
-  "t": "**Aldeias.** Estado do Governador, Carbeyland (duas «originais»), Farplace, Treetop, The Mill, Big Gyut, Sweet Siguash, Peaceful Life, Endland, Crossroads, Lishies Eater (a mais antiga)."
- },
  "e30eb250ee78": {
   "en": "**Food.** Fried Fish Balls (5 pearls/stick of 10), Sanbi Beer (with fish oil; supposedly an aphrodisiac; ~6/L), Bread Beer (~3/L), Hard Mud snack.",
   "t": "**Comida.** Bolinhos de peixe fritos (5 pearls/espeto com 10), Sanbi Beer (com óleo de peixe; dizem que é afrodisíaca; ~6/L), cerveja de pão (~3/L), o petisco Hard Mud."
@@ -231,9 +223,17 @@
   "en": "**Local quests.** Ganyrami bounty hunting, nari stone transport.",
   "t": "**Missões locais.** Caça de recompensas em Ganyrami, transporte de pedra de nari."
  },
+ "ea7fdde790a5": {
+  "en": "**Government.** The king is whoever wins the **King Fest** (every Asa) by ripping out both of the old king's tusks (killing him is allowed, not required). The loser's daughter must be given in marriage; sons can't challenge their father; there is no queen-regnant. The king is also the courtroom scientist unless he appoints one. Currently **King Nooru** and **Queen Satomi**.",
+  "t": "**Governo.** O rei é quem vence o **King Fest** (todo Asa) arrancando as duas presas do rei velho (matá-lo é permitido, não obrigatório). A filha do perdedor deve ser dada em casamento; os filhos não podem desafiar o pai; não existe rainha reinante. O rei também é o cientista da corte, a menos que nomeie um. Atualmente, o **rei Nooru** e a **rainha Satomi**."
+ },
  "ebd09be54071": {
   "en": "**Local quests.** Crocus control, Cruro reconnaissance, Aldemeri bounties, Newland exploration, sea patrol.",
   "t": "**Missões locais.** Controle de Crocus, reconhecimento de Cruros, recompensas por Aldemeri, exploração de Newland, patrulha marítima."
+ },
+ "f4f65befb079": {
+  "en": "**Customs.** The ancient Darfaries who cleansed the mountain; spirits get lost in the desert without proper rites.",
+  "t": "**Costumes.** Os antigos Darfaries que limparam a montanha; os espíritos se perdem no deserto sem os ritos certos."
  },
  "f83597bfe915": {
   "en": "**Law.** Forway Law, but punishment is **starvation**.",

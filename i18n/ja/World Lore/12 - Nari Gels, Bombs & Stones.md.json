@@ -11,6 +11,10 @@
   "en": "Fish gills, seawater",
   "t": "魚のえら、海水"
  },
+ "085ab3f83b7a": {
+  "en": "**Lure Glow Gel**",
+  "t": "**ルアー・グロウ・ジェル**"
+ },
  "08b5c760fa37": {
   "en": "See soul auras → feel like you're dying → tormented thoughts → hallucinations",
   "t": "魂のオーラが見える → 死にかけているように感じる → 苦しい考え → 幻覚"
@@ -30,10 +34,6 @@
  "0ac532d1da3c": {
   "en": "145–205 (black market)",
   "t": "145–205（闇市場）"
- },
- "0bc024fc1403": {
-  "en": "Malformed gills → breathe water while swimming (no air) → breathe water standing still → fish-person in swamp water",
-  "t": "いびつなえら → 泳いでいるあいだ水で呼吸できる（空気なし） → 止まっていても水で呼吸できる → 沼の水の中の魚人間"
  },
  "0fd9b916a28f": {
   "en": "**Soul wood** — green, metallic-barked; stops soul energy leaking. Badges, rings, nari casings.",
@@ -215,6 +215,10 @@
   "en": "Revenge, anger, berserker rage",
   "t": "復讐、怒り、狂戦士の激怒"
  },
+ "537ffd9fe4b1": {
+  "en": "~24 (about 6 a Tier I dose)",
+  "t": "~24（ティアIの1回分で約6）"
+ },
  "56d18c01dd7e": {
   "en": "Emotionless detachment",
   "t": "感情のない無関心"
@@ -246,6 +250,10 @@
  "5cb87ce06209": {
   "en": "Everything here comes from the shed shells of the **Nari Worms** living under Blood. Forway protects those worms fiercely.",
   "t": "ここにあるものはすべて、ブラッドの地下に住む**ナリワーム**が脱ぎ捨てた殻から作られる。フォーウェイはこの虫を厳重に守っている。"
+ },
+ "5d0f1bb5d439": {
+  "en": "Rubbed on a lure, it glows yellow through the night like a courting Hotasol, and at dusk and at night the fish that eat Hotasol (Fihi, Luchuka, Rusiara, Botoruka, Tarukapa) follow it → glowing hands, enough to tie a knot or read a chart → swallowed, belly and chest glow at night and can't be put out, drawing those fish and bigger hunters → the whole body glows for about a day, and every predator that hunts by sight finds you. *Invented by a fisherman, but nobody knows where: many stories, many fishermen, so many versions (how big it glows, the kind of light).*",
+  "t": "ルアーに塗ると、求愛するホタソルのように一晩中黄色く光り、夕暮れと夜にホタソルを食べる魚（フィヒ、ルチュカ、ルシアラ、ボトルカ、タルカパ）がついてくる → 手が光り、糸を結んだり海図を読んだりできる → 飲み込むと夜に腹と胸が光って消せず、その魚やもっと大きな狩人を引き寄せる → 全身が約1日光り、目で狩る捕食者すべてに見つかる。*漁師が発明したが、どこでなのかは誰も知らない：話が多く、漁師も多いので、種類も多い（光の強さ、光の種類）。*"
  },
  "62ff828dacd3": {
   "en": "Gift",
@@ -323,9 +331,17 @@
   "en": "Made with",
   "t": "材料"
  },
+ "8c58643097ef": {
+  "en": "Malformed gills → breathe water while swimming (no air) → breathe water perfectly, but keep swimming → breathe standing still, even in murky water",
+  "t": "いびつなえら → 泳いでいるあいだ水で呼吸できる（空気なし） → 水で完璧に呼吸できるが、泳ぎ続けること → 止まったままでも、濁った水でも呼吸できる"
+ },
  "98888ac1b5b2": {
   "en": "**Sore Mind**",
   "t": "**ソア・マインド**"
+ },
+ "99878ffda655": {
+  "en": "~32 (about 8 a Tier I dose)",
+  "t": "~32（ティアIの1回分で約8）"
  },
  "9d6708f33e48": {
   "en": "Fist-sized black stones that grow in Hifuna's radiation, veined with color. Replace your heart with one and, if your mind merges with the stone, you wake **undead**: no pulse, no eating, drinking, breathing or sleeping, recharging only through emotion (or by stabbing nari stones into your chest). Your skin and eyes take the stone's color, and a flame of that color bursts from your chest in strong emotion. Revival usually stops working. The law treats you as soul dead.",
@@ -423,6 +439,10 @@
   "en": "**Red**",
   "t": "**赤**"
  },
+ "c4e5eef1bde0": {
+  "en": "**Rakuja Gel**",
+  "t": "**ラクジャ・ジェル**"
+ },
  "ca38faeb8b69": {
   "en": "**Winga Skin**",
   "t": "**ウィンガ・スキン**"
@@ -475,9 +495,17 @@
   "en": "**Water Breath**",
   "t": "**ウォーター・ブレス**"
  },
+ "dab7d0fa2c4c": {
+  "en": "Rakuja vine sap (the vine's own antifreeze)",
+  "t": "ラクジャのつるの樹液（つる自身の不凍液）"
+ },
  "db04ece30a36": {
   "en": "Blood thinner → wounds won't close → bleed from eyes and ears → hemorrhage",
   "t": "血がさらさらになる → 傷がふさがらない → 目と耳から出血 → 大出血"
+ },
+ "dc68c7b00f56": {
+  "en": "Every kingdom and Forway has **Nari Gel shops**: a shop sells its gels at full price, and makes one for less when the customer brings its ingredient (Zanfuku eyes for a night-sight gel, Hotasol glow, a Rakuja vine for Rakuja Gel). Making a gel is the shop's craft, not a fisher's.",
+  "t": "すべての王国とフォーウェイに**ナリジェルの店**がある：店はジェルを定価で売り、客が材料を持ち込めば安く作ってくれる（夜目のジェルならザンフクの目、ホタソルの光、ラクジャ・ジェルならラクジャのつる）。ジェル作りは店の仕事で、漁師の仕事ではない。"
  },
  "dcaaa01b062a": {
   "en": "Focus and reflexes → fight-or-flight → body overclocks and tears → aneurysm, death. *Every adventurer's battle gel.*",
@@ -491,9 +519,17 @@
   "en": "Wozen eyes",
   "t": "ウォゼンの目"
  },
+ "e24863ace52e": {
+  "en": "Hotasol glow",
+  "t": "ホタソルの光"
+ },
  "e3b274c4e8cc": {
   "en": "Groggy → asleep → coma → death",
   "t": "ぼんやり → 眠る → 昏睡 → 死"
+ },
+ "e4bf38f6020b": {
+  "en": "Rubbed on gear, no frost or ice for about a day (hands smell of passion fruit) → nimble hands or feet in the snow, no frostbite (faintly yellow-green skin) → swallowed, swim in winter water for a while (yellow lips and nails) → no harm from the cold for about a day, even in ice water (passion-fruit yellow skin, sticky sweet sap for sweat). *Ice fishers at the foot of Gandew and Fuhrair invented it.*",
+  "t": "装備に塗ると、約1日霜も氷も付かない（手がパッションフルーツの匂いになる） → 雪の中でも手足がよく動き、凍傷にならない（肌がうっすら黄緑） → 飲み込むと、冬の水の中をしばらく泳げる（唇と爪が黄色い） → 約1日、氷水の中でも寒さの害を受けない（肌はパッションフルーツの黄色、汗の代わりに甘くべたつく樹液）。*ガンデューとフライアのふもとの氷上の釣り人が発明した。*"
  },
  "e65f6190a694": {
   "en": "Steen, Cocona water",

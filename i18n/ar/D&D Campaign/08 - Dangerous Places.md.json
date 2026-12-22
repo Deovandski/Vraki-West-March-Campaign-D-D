@@ -7,6 +7,10 @@
   "en": "**Mood track (1–6).** At the start of each in-world day, roll a d6: on a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day they spend there.",
   "t": "**مؤشر المزاج (1–6).** في بداية كل يوم من أيام العالم، ارمِ d6: عند 1 ينخفض المزاج 1؛ وعند 6 يرتفع 1. والفرق التي تقاتل في الداخل ترفعه 1 عن كل يوم تقضيه هناك."
  },
+ "0ba60257ad48": {
+  "en": "Its beasts keep to the cold, as if guarding something. Leftover experiments and the lack of people make it a strange land where Hash develops more.",
+  "t": "تلزم وحوشها البرد كأنها تحرس شيئًا. وبقايا التجارب وقلة الناس تجعلها أرضًا غريبة يتطور فيها الهاش أكثر."
+ },
  "0c814187591b": {
   "en": "Nari Caverns (under Blood)",
   "t": "كهوف ناري (تحت بلاد)"
@@ -63,6 +67,10 @@
   "en": "**Gandew law:** any dispute can become a duel. Refuse and you lose face — and in Gandew, face matters.",
   "t": "**قانون غانديو:** أي نزاع قد يصير مبارزة. ارفض فتفقد ماء وجهك — وفي غانديو، ماء الوجه مهم."
  },
+ "47a449631da4": {
+  "en": "Basically abandoned, but about 2,500 people still live there.",
+  "t": "شبه مهجورة، لكن نحو 2,500 شخص ما زالوا يعيشون هناك."
+ },
  "488aff06b94b": {
   "en": "**Noise:** every loud action (combat, explosions, shouting) — roll a d6; on a 1 the worms stir and the cavern **quakes** (DC 13 Dex save or 2d6 bludgeoning and knocked prone).",
   "t": "**الضجيج:** كل فعل صاخب (قتال، انفجارات، صراخ) — ارمِ d6؛ عند 1 تتحرك الديدان و**يهتز** الكهف (رمية إنقاذ براعة DC 13 وإلا 2d6 راض والسقوط منبطحًا)."
@@ -78,6 +86,10 @@
  "585cdf11ff4a": {
   "en": "Grumpy",
   "t": "متجهّم"
+ },
+ "5bfd035cdadf": {
+  "en": "The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **\"Today's Castle Mood\"** every morning.",
+  "t": "القلعة (وتسمى أيضًا **القلعة المتقلبة المزاج**) حيّة، متقلبة المزاج، وما زالت تُجري تجارب البورايس. وقطّاع الطرق الذين يعملون حولها من قطّاع طرق الوود بيبول. وتنشر قرية باهيوم **«مزاج القلعة اليوم»** كل صباح."
  },
  "5f63c7cf5839": {
   "en": "Walking Flesh hunt intruders; traps arm",
@@ -119,10 +131,6 @@
   "en": "**Walking Heart stones** grow here. A character who implants one (via a scientist willing to do it) becomes undead: no eating/breathing/sleep, recovers SP only through strong emotion or stabbing nari stones into the chest, takes the stone's color powers (+2 to one ability, −2 to another, per the color table in the World Lore) and its emotional flaw. **Can't be revived.** Forway treats them as soul dead and wanted.",
   "t": "تنمو **أحجار ووكينغ هارت** هنا. والشخصية التي تزرع واحدًا (عبر عالم مستعد لفعل ذلك) تصبح من الموتى الأحياء: لا أكل ولا تنفس ولا نوم، ولا تستعيد SP إلا بالمشاعر القوية أو بغرس أحجار ناري في الصدر، وتكتسب قوى لون الحجر (+2 لقدرة، −2 لأخرى، بحسب جدول الألوان في World Lore) وعيبه العاطفي. **لا يمكن إحياؤها.** وتعاملها فورواي على أنها ميتة الروح ومطلوبة."
  },
- "90ca8855e6ca": {
-  "en": "The castle is alive, moody, and still running Buhraies experiments. Bahyum village posts **\"Today's Castle Mood\"** every morning.",
-  "t": "القلعة حيّة، متقلبة المزاج، وما زالت تُجري تجارب البورايس. وتنشر قرية باهيوم **«مزاج القلعة اليوم»** كل صباح."
- },
  "90d4906e4123": {
   "en": "**Lukewarm Lake:** Fihi big enough to drag a person under (use Fihi stats ×2 HP, swallow on a crit).",
   "t": "**البحيرة الفاترة:** فيهي كبيرة بما يكفي لجرّ شخص إلى الأعماق (استخدم إحصاءات الفيهي مع ×2 HP، وتبتلع عند الضربة الحرجة)."
@@ -150,6 +158,10 @@
  "9cec11d2ea5a": {
   "en": "**Harming a Nari Worm or its eggs** is a crime punishable by exile to Hifuna. The Nari Extraction Coordination Office in Blood investigates every death.",
   "t": "**إيذاء ناري وورم أو بيضه** جريمة عقوبتها النفي إلى هيفونا. ويحقق مكتب تنسيق استخراج الناري في بلاد في كل حالة موت."
+ },
+ "a68db4d6a1f1": {
+  "en": "On the website's [travel map](../Maps/README.md), tick the **Danger types** layer in the map's Layers list to see where bandits or nature are the danger along each road, and how often Hash shows (its bands, 1 Most to 5 Rarest); a road circle's notes show its danger too.",
+  "t": "على [خريطة السفر](../Maps/README.md) في الموقع، فعّل طبقة **أنواع الخطر** في قائمة طبقات الخريطة لترى أين يكون قطّاع الطرق أو الطبيعة هما الخطر على طول كل طريق، وكم يظهر الهاش (مراتبه، من 1 الأكثر إلى 5 الأندر)؛ وملاحظات دائرة الطريق تُظهر خطرها أيضًا."
  },
  "b1ec4d793ba7": {
   "en": "Without a Sweet Sting costume (Blood and Sweetlake tailors, 2 amethysts), every hour near the nest: 1d4 Sweet Sting workers attack.",

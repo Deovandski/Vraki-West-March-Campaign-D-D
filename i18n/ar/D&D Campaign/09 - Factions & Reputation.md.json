@@ -91,6 +91,10 @@
   "en": "Resort access, Sorefaries companions at a discount",
   "t": "الدخول إلى المنتجعات، ورفاق من السوريفاريس بخصم"
  },
+ "44a75b537d8d": {
+  "en": "**PPs** (formerly Pussy Power)",
+  "t": "**PPs** (بوسي باور سابقًا)"
+ },
  "453ad71216b8": {
   "en": "Forway Law defenders",
   "t": "المدافعون عن قانون فورواي"
@@ -187,6 +191,10 @@
   "en": "Forway inspectors",
   "t": "مفتشو فورواي"
  },
+ "873ec84c1f79": {
+  "en": "The website's [travel map](../Maps/README.md) has a **Factions** layer: tick it in the map's Layers list to see which faction holds each area, which helps when a party's route crosses someone's turf.",
+  "t": "في [خريطة السفر](../Maps/README.md) على الموقع طبقة **الفصائل**: فعّلها في قائمة طبقات الخريطة لترى أي فصيل يسيطر على كل منطقة، وهذا يفيد حين يعبر طريق الفريق أرض أحدهم."
+ },
  "8a57754cde6e": {
   "en": "**Freeish villages**",
   "t": "**قرى فريئيش**"
@@ -207,10 +215,6 @@
   "en": "Safe passage on the Forway–Sanbi road",
   "t": "مرور آمن على طريق فورواي–سانبي"
  },
- "a3113cdad5dc": {
-  "en": "**Hidden Sorenos**",
-  "t": "**هيدن سورينوس**"
- },
  "a4e3d5c17989": {
   "en": "Profit without bodies",
   "t": "الربح بلا جثث"
@@ -218,10 +222,6 @@
  "ad96f2a7bbd7": {
   "en": "**Forway (embassies)**",
   "t": "**فورواي (السفارات)**"
- },
- "ae7ae3c72fcb": {
-  "en": "**Pussy Power**",
-  "t": "**بوسي باور**"
  },
  "b0a1e8267185": {
   "en": "Gaining and losing",
@@ -242,6 +242,10 @@
  "bd1e2f7d0881": {
   "en": "Village guides, hunting grounds, a free guild if you marry in",
   "t": "أدلّاء من القرية، وأراضي صيد، ونقابة مجانية إن تزوجت من أهلها"
+ },
+ "bd9023900a82": {
+  "en": "**Hidden Soreno**",
+  "t": "**هيدن سورينو**"
  },
  "c0a514b7f2fb": {
   "en": "Unknown",

@@ -7,13 +7,13 @@
   "en": "Questions: open an [issue](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/issues).",
   "t": "질문은 [이슈](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/issues)를 열어 주세요."
  },
+ "30832edf8296": {
+  "en": "`vraki-west-march:map`: the travel map's Layers list: which layers are on, their order and how see-through they are. Reset in the list clears it.",
+  "t": "`vraki-west-march:map`: 여행 지도의 레이어 목록. 어떤 레이어가 켜져 있는지, 그 순서와 투명도예요. 목록의 ‘초기화’를 누르면 지워져요."
+ },
  "30e70172e175": {
   "en": "Privacy",
   "t": "개인정보"
- },
- "38e2f7a94c94": {
-  "en": "The website at https://deovandski.github.io/Vraki-West-March-Campaign-D-D/ has no cookies, no analytics, no ads and no accounts. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) sees your IP address when it sends you a page. One picture on the Maps page comes straight from GitHub too (the original world map in the HusbandOutWorld repository). The travel map page shows the Interactive World Map from the #HusbandOutWorld website: the map itself is copied onto this site, but its pictures load from www.husbandoutworld.com, so that site (also on GitHub Pages) sees your IP address when you open the travel map; its links to the World Lore go there too. Only its pictures load from there: no script or cookie from that site runs on this one.",
-  "t": "https://deovandski.github.io/Vraki-West-March-Campaign-D-D/ 웹사이트에는 쿠키도, 분석도, 광고도, 계정도 없어요. 모든 것이 브라우저 안에서 돌아가고, 입력한 내용은 어디에도 보내지지 않아요. 사이트는 GitHub Pages에서 호스팅되므로 페이지를 보낼 때 [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)가 당신의 IP 주소를 봐요. 지도 페이지의 그림 한 장도 GitHub에서 바로 와요(HusbandOutWorld 저장소의 원본 세계 지도). 여행 지도 페이지에는 #HusbandOutWorld 웹사이트의 인터랙티브 세계 지도가 나와요. 지도 자체는 이 사이트에 복사되어 있지만 그 그림은 www.husbandoutworld.com에서 불러오므로, 여행 지도를 열면 그 사이트(역시 GitHub Pages)가 당신의 IP 주소를 봐요. 세계관으로 가는 링크도 그쪽으로 가요. 그곳에서 불러오는 것은 그림뿐이고, 그 사이트의 스크립트나 쿠키는 이 사이트에서 돌아가지 않아요."
  },
  "5d46612b9306": {
   "en": "**What your browser keeps.** The site saves these in your browser's local storage, so they're there next time. They never leave your device; clearing the site's data removes them, and the save menu can download them as a file.",
@@ -30,6 +30,10 @@
  "9bffa3f165d6": {
   "en": "**Offline copies.** So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the site's pages, scripts, styles and fonts, and of the pictures you look at, in your browser's Cache Storage (the travel map's world map included, once you've opened it). Nothing from other websites is saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
   "t": "**오프라인 사본.** 연결이 없어도 사이트(설치했다면 앱도)가 열리도록, 서비스 워커가 사이트의 페이지, 스크립트, 스타일, 글꼴과 당신이 본 그림의 사본을 브라우저의 Cache Storage에 저장해요(여행 지도의 세계 지도도, 한 번 열면 저장돼요). 다른 웹사이트의 것은 저장하지 않아요. 사본은 당신의 기기에 남고 어디에도 보내지지 않아요. 사이트 데이터를 지우면 삭제돼요."
+ },
+ "b6fa8d2877e4": {
+  "en": "The website at https://deovandski.github.io/Vraki-West-March-Campaign-D-D/ has no cookies, no analytics, no ads and no accounts. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) sees your IP address when it sends you a page. One picture on the Maps page comes straight from GitHub too (the original world map in the HusbandOutWorld repository). The travel map page shows the Interactive World Map from the #HusbandOutWorld website: the map itself is copied onto this site, but its pictures load from www.husbandoutworld.com, so that site (also on GitHub Pages) sees your IP address when you open the travel map; its links to the World Lore go there too. Only its pictures load from there: no script or cookie from that site runs on this one. The travel planner on the travel map page comes from there the same way: copied onto this site, it reads nothing from your device, saves nothing and sends nothing. The same goes for the Time Keeper (the pocket watch on the Time, Campaign and travel planner pages): copied onto this site, with its picture and its two links loading from www.husbandoutworld.com. It reads your device's clock to light the time right now, and saves and sends nothing.",
+  "t": "https://deovandski.github.io/Vraki-West-March-Campaign-D-D/ 웹사이트에는 쿠키도, 분석도, 광고도, 계정도 없어요. 모든 것이 브라우저 안에서 돌아가고, 입력한 내용은 어디에도 보내지지 않아요. 사이트는 GitHub Pages에서 호스팅되므로 페이지를 보낼 때 [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)가 당신의 IP 주소를 봐요. 지도 페이지의 그림 한 장도 GitHub에서 바로 와요(HusbandOutWorld 저장소의 원본 세계 지도). 여행 지도 페이지에는 #HusbandOutWorld 웹사이트의 인터랙티브 세계 지도가 나와요. 지도 자체는 이 사이트에 복사되어 있지만 그 그림은 www.husbandoutworld.com에서 불러오므로, 여행 지도를 열면 그 사이트(역시 GitHub Pages)가 당신의 IP 주소를 봐요. 세계관으로 가는 링크도 그쪽으로 가요. 그곳에서 불러오는 것은 그림뿐이고, 그 사이트의 스크립트나 쿠키는 이 사이트에서 돌아가지 않아요. 여행 지도 페이지의 여행 계획도 같은 방식으로 거기서 와요. 이 사이트에 복사되어 있고, 기기에서 아무것도 읽지 않으며, 아무것도 저장하거나 보내지 않아요. 타임 키퍼(시간, 캠페인, 여행 계획 페이지의 회중시계)도 마찬가지예요. 이 사이트에 복사되어 있고, 그림과 링크 두 개는 www.husbandoutworld.com에서 불러와요. 지금 시각에 불을 켜려고 기기의 시계를 읽지만, 아무것도 저장하거나 보내지 않아요."
  },
  "da768e5a7605": {
   "en": "**Translations.** The website is also offered in Chinese, Japanese, Portuguese, Spanish, Arabic and Korean. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top; nothing is sent to a translation service while you read.",

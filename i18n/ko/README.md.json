@@ -27,6 +27,10 @@
   "en": "[units.js](site/js/units.js), [units.css](site/css/units.css)",
   "t": "[units.js](site/js/units.js), [units.css](site/css/units.css)"
  },
+ "0999be7b0407": {
+  "en": "ShrugDeo *(from Deovandski-repo-template)*",
+  "t": "ShrugDeo *(Deovandski-repo-template에서)*"
+ },
  "0c5d399fed82": {
   "en": "**Vraki** is the common tongue of this world, the script it's written in, and the name of this campaign. It started before the novels: in 2017, Deovandski made a small Windows app that reversed, shifted and restructured English until it read like a new language. That project became the writing system of #HusbandOutWorld and the Vraki typeface used on the handouts here. Try the converter in your browser, download the typeface and read how it began at **[Vraki, the starter project](https://deovandski.github.io/vraki-windows/)**.",
   "t": "**브라키**는 이 세계의 공용어이자, 그것을 쓰는 문자이자, 이 캠페인의 이름이다. 시작은 소설보다 앞선다: 2017년, Deovandski는 영어를 뒤집고, 밀고, 재구성해서 새로운 언어처럼 읽히게 만드는 작은 윈도우 앱을 만들었다. 그 프로젝트가 #HusbandOutWorld의 문자 체계가 되었고, 여기 배포물에 쓰인 Vraki 글꼴이 되었다. 브라우저에서 변환기를 써 보고, 글꼴을 내려받고, 어떻게 시작됐는지 **[Vraki, the starter project](https://deovandski.github.io/vraki-windows/)** 에서 읽어 보라."
@@ -43,6 +47,10 @@
   "en": "What is this?",
   "t": "이게 뭔가요?"
  },
+ "19937d6ca5f8": {
+  "en": "Time Keeper *(from HusbandOutWorld)*",
+  "t": "타임 키퍼 *(HusbandOutWorld에서)*"
+ },
  "1cd71ccc7384": {
   "en": "LayerMap *(from HusbandOutWorld)*",
   "t": "LayerMap *(HusbandOutWorld에서)*"
@@ -55,9 +63,17 @@
   "en": "What is Vraki?",
   "t": "브라키란?"
  },
+ "21c6ce0547de": {
+  "en": "The 404 page and a wrong route inside the site (both from [site/js/lost.js](site/js/lost.js))",
+  "t": "404 페이지와 사이트 안의 잘못된 경로(둘 다 [site/js/lost.js](site/js/lost.js)에서)"
+ },
  "224f2cccc328": {
   "en": "Printable props: quest board, wanted posters, Forway News, blood contract, badge cards, Winga mail, Castle Mood sign, revival debt certificate, shop price list, expedition reports and a player reference card",
   "t": "인쇄할 수 있는 소품: 의뢰 게시판, 수배 전단, 포웨이 뉴스, 피의 계약서, 신분패 카드, 윙가 우편, 성의 기분 팻말, 부활 빚 증서, 상점 가격표, 원정 보고서, 플레이어 참고 카드"
+ },
+ "225f3cd49665": {
+  "en": "[site/js/shrug-deo.js](site/js/shrug-deo.js), [site/css/shrug-deo.css](site/css/shrug-deo.css)",
+  "t": "[site/js/shrug-deo.js](site/js/shrug-deo.js), [site/css/shrug-deo.css](site/css/shrug-deo.css)"
  },
  "25c0110d6a16": {
   "en": "Where do I start?",
@@ -115,6 +131,10 @@
   "en": "DM guide, travel by circles, character creation, soul energy rules, nari gels, revival debt, quest board, encounters, the bandits' \"Inside Job\" offer, dangerous places, factions, stat blocks, pre-gens, DM secrets",
   "t": "DM 안내서, 서클로 여행하기, 캐릭터 만들기, 영혼 에너지 규칙, 나리 젤, 부활 빚, 의뢰 게시판, 조우, 산적의 ‘내부자 작업’ 제안, 위험한 장소, 파벌, 능력치, 사전 제작 캐릭터, DM의 비밀"
  },
+ "4d654f0b4c21": {
+  "en": "Time, Calendar & Units; Campaign; Travel planner",
+  "t": "시간, 달력과 단위; 캠페인; 여행 계획"
+ },
  "4df7a2e30816": {
   "en": "Files",
   "t": "파일"
@@ -130,6 +150,10 @@
  "553e1288d5d7": {
   "en": "Vraki West March Campaign D&D",
   "t": "브라키 웨스트 마치 D&D 캠페인"
+ },
+ "55784f469ab2": {
+  "en": "Every page (`<main>`)",
+  "t": "모든 페이지(`<main>`)"
  },
  "5595e0b4daa9": {
   "en": "Go for it! If you host a game, let us know! Love to see pics!",
@@ -158,6 +182,10 @@
  "65130f580db8": {
   "en": "Are you an artist, illustrator, etc?",
   "t": "아티스트, 일러스트레이터 등이신가요?"
+ },
+ "681be19e7b17": {
+  "en": "Turns every mention of a word or name in part of the page into a link as the page is drawn, including text that scripts add later (a MutationObserver). Leaves links, buttons, code and form fields alone. Set up from data attributes (`data-auto-link`, `data-auto-link-href`, `-new-tab`, `-watch`, `-skip`); no stylesheet needed. Here it links every #HusbandOutWorld to www.husbandoutworld.com, in the reader's language, without touching the Markdown or its translations.",
+  "t": "페이지가 그려질 때 페이지의 한 부분에 나오는 단어나 이름을 모두 링크로 바꾼다. 스크립트가 나중에 더하는 글도 포함한다(MutationObserver). 링크, 버튼, 코드, 입력란은 건드리지 않는다. data 속성으로 설정하며(`data-auto-link`, `data-auto-link-href`, `-new-tab`, `-watch`, `-skip`) 스타일시트는 필요 없다. 여기서는 Markdown이나 번역을 건드리지 않고 모든 #HusbandOutWorld를 읽는 사람의 언어로 된 www.husbandoutworld.com에 연결한다."
  },
  "6a00c4549f0b": {
   "en": "This repo is a West Marches style D&D 5e campaign set in the world of the #HusbandOutWorld series. The World Lore summary and the DM files reveal secrets of the world, including some from unreleased story notes.",
@@ -215,6 +243,10 @@
   "en": "[terminal-screen.js](site/js/terminal-screen.js), [terminal-screen.css](site/css/terminal-screen.css)",
   "t": "[terminal-screen.js](site/js/terminal-screen.js), [terminal-screen.css](site/css/terminal-screen.css)"
  },
+ "9110ed77fe17": {
+  "en": "Pixel Deo in his yellow robes and crown hat, shrugging: one inline SVG drawn from the same sprite as every pixel Deo (no image file), crisp at any size. He drops his arms and shrugs again every few seconds, and holds still with reduced motion. `VW.shrugDeo(label)`; theme with `--shrug-width`.",
+  "t": "노란 로브와 왕관 모자 차림으로 어깨를 으쓱하는 픽셀 데오. 모든 픽셀 데오와 같은 스프라이트로 그린 인라인 SVG 하나로(이미지 파일 없음), 어떤 크기에서도 선명하다. 몇 초마다 팔을 내렸다가 다시 으쓱하고, 움직임 줄이기 설정에서는 가만히 있다. `VW.shrugDeo(label)`. 테마는 `--shrug-width`로 정한다."
+ },
  "950f7ced1047": {
   "en": "Settings (⚙) in the top bar; every page and tool; the translated handouts",
   "t": "위쪽 막대의 설정(⚙), 모든 페이지와 도구, 번역된 배포 자료"
@@ -251,6 +283,10 @@
   "en": "Are you a D&D DM and want to run this campaign?",
   "t": "D&D DM인데 이 캠페인을 돌려 보고 싶나요?"
  },
+ "aab82d0d4b92": {
+  "en": "[time-keeper.js](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/js/time-keeper.js), [time-keeper.css](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/css/time-keeper.css) (in HusbandOutWorld)",
+  "t": "[time-keeper.js](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/js/time-keeper.js), [time-keeper.css](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/css/time-keeper.css)(HusbandOutWorld에 있음)"
+ },
  "aabdd3471942": {
   "en": "Settings (⚙) in the top bar",
   "t": "위쪽 막대의 설정(⚙)"
@@ -278,6 +314,10 @@
  "b67e6a202987": {
   "en": "[share-page.js](site/js/share-page.js), [share-page.css](site/css/share-page.css)",
   "t": "[share-page.js](site/js/share-page.js), [share-page.css](site/css/share-page.css)"
+ },
+ "bb17dcb1c282": {
+  "en": "[auto-link.js](site/js/auto-link.js)",
+  "t": "[auto-link.js](site/js/auto-link.js)"
  },
  "bbd935af3549": {
   "en": "The whole site (offline status in the save menu, handouts, travel map; the Install app button is InstallApp)",
@@ -327,6 +367,10 @@
   "en": "[site](site)",
   "t": "[site](site)"
  },
+ "e1be038fab1a": {
+  "en": "AutoLink",
+  "t": "AutoLink"
+ },
  "e254d556a300": {
   "en": "Every picture opens bigger when pressed (handouts, the reference card, pictures in pages), with its caption and its date when there is one; ‹ › between pictures. Keeps working as pages are drawn. Ported from Deovandski/Deovandski by way of HusbandOutWorld.",
   "t": "어떤 그림이든 누르면 크게 열린다(배포물, 참고 카드, 페이지 속 그림). 설명과, 알 수 있으면 날짜도 보여 주며 ‹ ›로 그림을 넘긴다. 페이지가 다시 그려져도 계속 작동한다. Deovandski/Deovandski에서 HusbandOutWorld를 거쳐 옮겨 왔다."
@@ -366,6 +410,10 @@
  "f4ac64dae85a": {
   "en": "What's AI-assisted here?",
   "t": "여기서 AI가 도운 부분은?"
+ },
+ "f7218687bb36": {
+  "en": "The lore site's pocket watch that tells the time in half timehunks: pressing it opens the Time Keeper's dial with the half timehunk it is right now lit up (by the device's clock), and the list of all sixteen. **Not kept here:** the Pages workflow copies `time-keeper.js`, `time-keeper.css` and the finished watch (`time-keeper.html`, and `time-keeper.<lang>.html` for zh, ja, pt, es, ar and ko) from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo. [watch.js](site/js/watch.js) loads it once and moves it into the page's `data-watch-slot` (the component allows one per page, and this site swaps pages without reloading), turns the half timehunk names on the Time page into buttons (`data-time-keeper=\"Monnalow\"`), and gives the travel planner's shifts a button that lights theirs. Themed with the `--time-keeper-…` custom properties.",
+  "t": "반 timehunk 단위로 시각을 알려 주는 세계관 사이트의 회중시계. 누르면 타임 키퍼의 문자판이 열리고 지금의 반 timehunk(기기의 시계 기준)에 불이 들어오며, 열여섯 개 전체의 목록이 나온다. **여기에 보관하지 않는다:** Pages 워크플로가 배포할 때마다 `time-keeper.js`, `time-keeper.css`, 완성된 시계(`time-keeper.html`과 zh, ja, pt, es, ar, ko용 `time-keeper.<lang>.html`)를 www.husbandoutworld.com에서 `data/`로 복사한다. 여기서는 절대 고치지 마라. 새로 필요한 것은 HusbandOutWorld 저장소의 새 옵션으로 만든다. [watch.js](site/js/watch.js)가 한 번만 불러와 페이지의 `data-watch-slot`으로 옮기고(컴포넌트는 페이지당 하나만 허용하고, 이 사이트는 새로 고침 없이 페이지를 바꾼다), 시간 페이지의 반 timehunk 이름을 버튼으로 바꾸고(`data-time-keeper=\"Monnalow\"`), 여행 계획의 시간대마다 해당 부분에 불을 켜는 버튼을 붙인다. 테마는 `--time-keeper-…` 사용자 지정 속성으로 정한다."
  },
  "f8b3f111065d": {
   "en": "Want to reach out to the author? We’re open to a copyright/trademark transfer for an Omnibus vol or other publishing ideas, including a new version through a ghostwriter. Reach out on [LinkedIn](https://www.linkedin.com/in/deovandski/) or email [Deovandski@outlook.com](mailto:Deovandski@outlook.com) for more info!",

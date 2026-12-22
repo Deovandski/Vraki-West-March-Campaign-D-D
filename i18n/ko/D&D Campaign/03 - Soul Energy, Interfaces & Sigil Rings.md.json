@@ -327,6 +327,10 @@
   "en": "*enlarge/reduce*",
   "t": "*확대/축소*"
  },
+ "b40b36b848bc": {
+  "en": "Finish a long rest: regain **SP equal to your proficiency bonus + 1** (3 at level 1, up to 7), never above your maximum. In the lore, humans recharge 3 to 40 a day, and adventurers recharge more as they train their soul's capacity and how fast it refills.",
+  "t": "긴 휴식을 마친다: **숙련 보너스 + 1만큼의 SP**를 회복한다(1레벨에 3, 최대 7). 최대치는 절대 넘지 않는다. 세계관에서 인간은 하루에 3~40을 회복하고, 모험가는 영혼의 용량과 채워지는 속도를 단련할수록 더 많이 회복한다."
+ },
  "b92193c54fea": {
   "en": "**Action** (or the spell's casting time, if longer). Clench, \"eat\" the energy, release.",
   "t": "**행동**(주문의 시전 시간이 더 길면 그 시간). 쥐고, 에너지를 ‘먹고’, 놓는다."
@@ -378,10 +382,6 @@
  "ec3805b10a3c": {
   "en": "1 aquamarine",
   "t": "1 아쿠아마린"
- },
- "ed68cb4d720a": {
-  "en": "Finish a long rest: regain **1 SP** (about a nari stone's worth a day, as in the lore).",
-  "t": "긴 휴식을 마친다: **1 SP**를 회복한다(설정처럼 하루에 나리석 하나 분량쯤)."
  },
  "edb9652f8c34": {
   "en": "*ray of frost*",

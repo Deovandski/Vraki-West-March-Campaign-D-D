@@ -31,6 +31,10 @@
   "en": "Making an Adventurer",
   "t": "冒険者の作り方"
  },
+ "13efc89c964e": {
+  "en": "**Tall Darfaries** (if you chose Large). You take up a 10-ft square and have to squeeze through spaces narrower than that (as in 5e), and you can't ride a Medium or Large mount. Your reach and your weapons' damage stay as a Medium creature's.",
+  "t": "**背の高いダルファリエス**（大型を選んだ場合）。10フィート四方のマスを占め、それより狭い場所は体を押し込んで通る（5版と同じ）。中型や大型の乗騎には乗れない。間合いと武器のダメージは中型クリーチャーのまま。"
+ },
  "158dd47ad88f": {
   "en": "Companions instead of pets",
   "t": "ペットではなく仲間"
@@ -138,10 +142,6 @@
  "50df7a6f2daf": {
   "en": "1 **Amethyst** (50 pearls)",
   "t": "1**アメジスト**（50パール）"
- },
- "5243ee017081": {
-  "en": "**Size** Medium (2–2.5 m tall). **Speed** 30 ft.",
-  "t": "**サイズ** 中型（身長2–2.5 m）。**移動速度** 30フィート。"
  },
  "5443e491030b": {
   "en": "Amethyst",
@@ -322,6 +322,10 @@
  "ca57581358e7": {
   "en": "**Sterile & Short-lived.** Flavor only: Sorefaries grow senile in their thirties.",
   "t": "**不妊で短命。** 設定のみ：ソレファリエスは30代でぼけ始める。"
+ },
+ "cbe79768f8cd": {
+  "en": "**Size** Medium or Large. Adults stand about 2.2 to 3.4 m tall, some nearly twice as tall as a human. Up to about 2.4 m (like Hiromi, 232 cm) you're Medium; taller, you can choose Large. **Speed** 30 ft.",
+  "t": "**サイズ** 中型または大型。大人の身長はおよそ2.2〜3.4 mで、人間の2倍近い者もいる。約2.4 mまで（ヒロミの232 cmなど）は中型、それより高ければ大型を選べる。**移動速度** 30フィート。"
  },
  "cdd56a55cf48": {
   "en": "7. Ranks and levels",

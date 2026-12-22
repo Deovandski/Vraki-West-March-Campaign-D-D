@@ -1,8 +1,4 @@
 {
- "04c03cca5d8d": {
-  "en": "**People:** Human · **Class:** Barbarian (Path of the Beast-lite) · **Background:** Unknown Wanderer · **Alignment:** Chaotic Neutral · **Rank:** Pearl (on paper)\n**Interface:** Darfaries · **Soul Points:** 5",
-  "t": "**종족:** 인간 · **클래스:** 바바리안(간이 야수의 길) · **배경:** 정체불명의 방랑자 · **성향:** 혼돈 중립 · **계급:** 펄(서류상)\n**인터페이스:** 다르파리에스 · **소울 포인트:** 5"
- },
  "2a6d0cfb4e1f": {
   "en": "**Gore Charge (raging).** +5 to hit, 2d6+3 piercing.",
   "t": "**뿔 돌진(격노 중).** 명중 +5, 2d6+3 관통."
@@ -14,6 +10,10 @@
  "4e861c45e27e": {
   "en": "**Blood-Soaked Wanderer.** Advantage on Intimidation while covered in gore.",
   "t": "**피에 젖은 방랑자.** 피와 내장을 뒤집어쓰고 있는 동안 위협에 이점."
+ },
+ "52631504b7c4": {
+  "en": "**People:** Human · **Class:** Barbarian (Path of the Beast-lite) · **Background:** Unknown Wanderer · **Alignment:** Chaotic Neutral · **Rank:** Pearl (on paper)\n**Interface:** Darfaries · **Soul Points:** 5 · **Height:** 183 cm",
+  "t": "**종족:** 인간 · **클래스:** 바바리안(간이 야수의 길) · **배경:** 정체불명의 방랑자 · **성향:** 혼돈 중립 · **계급:** 펄(서류상)\n**인터페이스:** 다르파리에스 · **소울 포인트:** 5 · **키:** 183 cm"
  },
  "56431754db05": {
   "en": "**Dual Persona.** *Armor on:* bold, loud, reckless (The Stinger). *Armor off:* mute, meticulous, polite to the point of sounding robotic.",

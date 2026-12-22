@@ -19,6 +19,10 @@
   "en": "**Miscasts:** missing or sloppy logograms make the spell fall back on whatever you're thinking. That can explode in your hand — or turn you into a chicken-like Fanchaki.",
   "t": "**Falhas:** logogramas faltando ou malfeitos fazem a magia recorrer ao que você estiver pensando. Isso pode explodir na sua mão — ou te transformar num Fanchaki com cara de galinha."
  },
+ "2d46b06d4851": {
+  "en": "Recharged by **emotions** and **eating** (eating something alive absorbs some of its soul energy). How much comes back a day depends on the race and the person: **humans recharge 3 to 40 a day**, more or less with the strength of their emotions and their own ability. Each race also has a top tier its body can hold (humans and Wozefaries IX, X only with nari stones; Darfaries X; Sorefaries VIII).",
+  "t": "Recarregada por **emoções** e por **comer** (comer algo vivo absorve parte da energia da alma dele). Quanto volta por dia depende da raça e da pessoa: **os humanos recarregam de 3 a 40 por dia**, mais ou menos conforme a força das emoções e a própria capacidade. Cada raça também tem um nível máximo que o corpo aguenta (humanos e Wozefaries IX, X só com pedras de nari; Darfaries X; Sorefaries VIII)."
+ },
  "4962021bae4d": {
   "en": "**World/Object VERB** changes density, attracts or repels, \"un-rusts\" things, or turns them to dust.",
   "t": "**World/Object + VERBO** muda a densidade, atrai ou repele, «desenferruja» coisas ou as transforma em pó."
@@ -83,9 +87,9 @@
   "en": "**Common spells:**",
   "t": "**Magias comuns:**"
  },
- "b54bcd11081b": {
-  "en": "SE comes in **tiers** (I, II, III… X and up). Each tier needs double the energy of the one before it: **1 nari stone for Tier I, 2 for Tier II, 4 for Tier III, 8 for Tier IV…**",
-  "t": "A SE vem em **níveis** (I, II, III… X e acima). Cada nível precisa do dobro da energia do anterior: **1 pedra de nari para o Nível I, 2 para o Nível II, 4 para o Nível III, 8 para o Nível IV…**"
+ "bc7705808c79": {
+  "en": "SE comes in **tiers** (I, II, III… X and up). Each tier needs double the energy of the one before it: **1 nari stone for Tier I, 2 for Tier II, 4 for Tier III, 8 for Tier IV…** Nobody reaches Tier X on their own soul energy; nari stones can push past it, at ruinous cost and risk.",
+  "t": "A SE vem em **níveis** (I, II, III… X e acima). Cada nível precisa do dobro da energia do anterior: **1 pedra de nari para o Nível I, 2 para o Nível II, 4 para o Nível III, 8 para o Nível IV…** Ninguém chega ao Nível X com a própria energia da alma; pedras de nari podem levar além disso, a um custo e um risco ruinosos."
  },
  "bf7af2224bd6": {
   "en": "The five rings hold **2, 8, 18, 32 and 50** tiers of energy. Nobody has officially cast at the fourth or fifth ring.",
@@ -98,10 +102,6 @@
  "c321d9232818": {
   "en": "Walking Heart (banned)",
   "t": "Walking Heart (proibido)"
- },
- "c401fbb82c9f": {
-  "en": "Recharged by **emotions** and **eating** (eating something alive absorbs some of its soul energy). On average you recover about **one nari stone's worth a day**.",
-  "t": "Recarrega com **emoções** e **comendo** (comer algo vivo absorve parte da energia da alma dele). Em média, você recupera o equivalente a **uma pedra de nari por dia**."
  },
  "c448bb3b1c77": {
   "en": "Buhraies interface (blood-born)",

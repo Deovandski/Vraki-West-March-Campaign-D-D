@@ -19,9 +19,17 @@
   "en": "Long rest for everyone",
   "t": "全员长休"
  },
+ "00a740eb8c1a": {
+  "en": "Nature",
+  "t": "自然"
+ },
  "00c6ba91ea2f": {
   "en": "What the party sees",
   "t": "队伍看到的"
+ },
+ "00e4668e275b": {
+  "en": "Each day has four shifts. Roll the event die on Graveyard and Night: {a}. An encounter comes on 1 up to the circle's danger level (1 Low, 2 Watch out, 3 High, from the map), a sign on the next number.",
+  "t": "每天有四个时段。在深夜和夜晚掷事件骰：{a}。掷出1到该圈的危险等级（来自地图：1 低，2 注意，3 高）就是遭遇，下一个数字是迹象。"
  },
  "02a8fbdc764c": {
   "en": "Remove this adventurer?",
@@ -67,6 +75,10 @@
   "en": "Conditions",
   "t": "状态"
  },
+ "05ca9d245db4": {
+  "en": "Days and cost",
+  "t": "天数与花费"
+ },
  "05e1a9a214ec": {
   "en": "Party",
   "t": "队伍"
@@ -90,6 +102,10 @@
  "08600f7c7ba5": {
   "en": "{from} to {to}",
   "t": "{from}到{to}"
+ },
+ "086ad0049519": {
+  "en": "(by {place})",
+  "t": "（经{place}）"
  },
  "08914b4b45ed": {
   "en": "Learn what's different from normal 5e",
@@ -122,6 +138,10 @@
  "099b65fac375": {
   "en": "Kaiana",
   "t": "凯阿娜"
+ },
+ "0a5e54ffd7f1": {
+  "en": "Character voices (Sound-Alike)",
+  "t": "角色声音（Sound-Alike）"
  },
  "0a681e5d9fd3": {
   "en": "Start the guide over",
@@ -231,6 +251,10 @@
   "en": "After the session, help fill in the expedition report so the next party knows what's out there.",
   "t": "跑团结束后，帮忙填写远征报告，让下一支队伍知道外面有什么。"
  },
+ "14a7315ed04b": {
+  "en": "Fishing",
+  "t": "钓鱼"
+ },
  "156c70d374bd": {
   "en": "Not saving: this browser blocks storage. Download a save file to keep your work.",
   "t": "未保存：这个浏览器阻止了存储。请下载保存文件以保留你的进度。"
@@ -278,10 +302,6 @@
  "1acece3e1c58": {
   "en": "Reset round",
   "t": "重置本轮"
- },
- "1b5a8f5e5d65": {
-  "en": "Long rest: HP restored, +1 SP, −1 exhaustion.",
-  "t": "长休：HP全满，SP +1，力竭 −1。"
  },
  "1b7393a4e0bd": {
   "en": "Circles on this route, in order: {list}",
@@ -350,6 +370,10 @@
  "21e529f348a8": {
   "en": "Rules used: <a href=\"{money}\">money</a>, <a href=\"{travel}\">travel by circles</a>, <a href=\"{quests}\">quest board</a>, <a href=\"{death}\">death, revival &amp; debt</a>, <a href=\"{soul}\">soul energy</a>.",
   "t": "使用的规则：<a href=\"{money}\">金钱</a>、<a href=\"{travel}\">按圈旅行</a>、<a href=\"{quests}\">委托板</a>、<a href=\"{death}\">死亡、复活与债务</a>、<a href=\"{soul}\">灵魂能量</a>。"
+ },
+ "224823677dc4": {
+  "en": "{n}, passage about {pearls} pearls for {people} people, one way",
+  "t": "{n}，{people}人的单程船费约{pearls}珀尔"
  },
  "229180c589d5": {
   "en": "−3 hunted · −2 hostile · −1 distrusted · 0 unknown · +1 friendly · +2 trusted · +3 family. One step per session at most.",
@@ -471,10 +495,6 @@
   "en": "Skip to the travel planner",
   "t": "直接去旅行计划"
  },
- "2a6e789e0a34": {
-  "en": "<b>Event roll:</b> d6 per shift that rolls. {enc} = encounter (d12 on the region table), {sign} = a sign of one (d12), the rest = quiet.",
-  "t": "<b>事件检定：</b>每个需要掷骰的时段掷d6。{enc} = 遭遇（在地区表上掷d12），{sign} = 遭遇的迹象（d12），其余 = 安静。"
- },
  "2afe12c726e6": {
   "en": "Creature",
   "t": "生物"
@@ -495,6 +515,10 @@
   "en": "Standard",
   "t": "标准"
  },
+ "2cc8e161aa88": {
+  "en": "High",
+  "t": "高"
+ },
  "2d6f2ef30ed8": {
   "en": "Reward",
   "t": "报酬"
@@ -514,6 +538,10 @@
  "2e68613791e6": {
   "en": "Party size",
   "t": "队伍人数"
+ },
+ "2ea0f9e51f6d": {
+  "en": "Hash band {n} {band}",
+  "t": "哈什等级 {n} {band}"
  },
  "2f055cedfd68": {
   "en": "Vraki West March home",
@@ -566,6 +594,10 @@
  "3201cb08ca3a": {
   "en": "Circles can override this below, for trips that cross regions.",
   "t": "跨越多个地区的旅程，可以在下面为每个圈单独修改。"
+ },
+ "325709225d45": {
+  "en": "Dangerous trip: one more encounter number on every circle",
+  "t": "危险的旅程：每个圈的遭遇数字多一个"
  },
  "325dcd29c3a4": {
   "en": "Down (dying)",
@@ -711,6 +743,10 @@
   "en": "My West March",
   "t": "我的西境"
  },
+ "3c4302189c1f": {
+  "en": "Dangerous trip: one more encounter number on every circle (slow country, night, loud or smelly party, valuable cargo)",
+  "t": "危险的旅程：每个圈的遭遇数字多一个（慢速地区、夜晚、吵闹或发臭的队伍、贵重货物）"
+ },
  "3c45285e41c1": {
   "en": "Open the dice tray",
   "t": "打开骰盘"
@@ -718,6 +754,10 @@
  "3c46db3d64a0": {
   "en": "Travel without math",
   "t": "不用算数的旅行"
+ },
+ "3c6104f86050": {
+  "en": "A circle is a stage of the road (a stop or a leg), not a fixed distance: that's why you pick its days.",
+  "t": "一个圈是路上的一段（一个停靠点或一程），不是固定的距离：所以要由你来选它算几天。"
  },
  "3d24c308ae06": {
   "en": "Pick a people: mixed-blood human, Darfaries, Wozefaries, Cruro and more. There are no elves or dwarves.",
@@ -807,6 +847,10 @@
   "en": "Length",
   "t": "长度"
  },
+ "470e9f63b371": {
+  "en": "Long rest: HP restored, SP back (proficiency bonus + 1), −1 exhaustion.",
+  "t": "长休：HP全满，恢复SP（熟练加值 + 1），力竭 −1。"
+ },
  "47af4a13e32b": {
   "en": "Six steps from never heard of it to sitting at the table with an adventurer. Each one takes a few minutes; open the links when you need the details.",
   "t": "从没听说过，到带着冒险者坐上桌，只要六步。每一步几分钟；需要细节时再打开链接。"
@@ -814,6 +858,10 @@
  "484e1850fd63": {
   "en": "Roll the daily change (d6)",
   "t": "掷每日变化（d6）"
+ },
+ "48784c341c87": {
+  "en": "On the water: boats fit Fast. Passage is about {pearls} pearls a person on a merchant boat.",
+  "t": "在水上：船适合“快速”。商船的船费约为每人{pearls}珀尔。"
  },
  "488e7618ba06": {
   "en": "{n} results for “{q}”",
@@ -979,9 +1027,17 @@
   "en": "Track your character between and during sessions: HP, Soul Points, exhaustion, balls and revival debt. It saves in this browser as you type.",
   "t": "在跑团之间和跑团期间记录你的角色：HP、灵魂点数、力竭、球和复活债。输入时就会保存在这个浏览器里。"
  },
+ "53384ab8b976": {
+  "en": "Proficiency bonus <b>+{pb}</b>, so maximum Soul Points are <b>{max}</b>. Regain {back} SP per long rest (proficiency bonus + 1).",
+  "t": "熟练加值<b>+{pb}</b>，所以灵魂点数上限是<b>{max}</b>。每次长休恢复{back}点SP（熟练加值 + 1）。"
+ },
  "535d9023a85d": {
   "en": "You’re using the installed app.",
   "t": "你正在使用已安装的应用。"
+ },
+ "536e40e8cded": {
+  "en": "Rarest",
+  "t": "最少见"
  },
  "53d83bde3793": {
   "en": "Dice",
@@ -1042,6 +1098,10 @@
  "56f22adee6bf": {
   "en": "Where",
   "t": "出没地"
+ },
+ "573be00ab196": {
+  "en": "Low (no map levels)",
+  "t": "低（地图上没有等级）"
  },
  "5756406ba97c": {
   "en": "Cargo:",
@@ -1171,6 +1231,10 @@
   "en": "How far is it?",
   "t": "有多远？"
  },
+ "5e5b93f1cec8": {
+  "en": "From the map",
+  "t": "来自地图"
+ },
  "5fc3f2710731": {
   "en": "Add a faction or guild",
   "t": "添加派系或公会"
@@ -1203,10 +1267,6 @@
   "en": "Printable trip sheet",
   "t": "可打印的旅程单"
  },
- "61af8fd1a904": {
-  "en": "Proficiency bonus <b>+{pb}</b>, so maximum Soul Points are <b>{max}</b>. Regain 1 SP per long rest.",
-  "t": "熟练加值<b>+{pb}</b>，所以灵魂点数上限是<b>{max}</b>。每次长休恢复1点SP。"
- },
  "624c727b5e79": {
   "en": "Revival debt",
   "t": "复活债"
@@ -1214,6 +1274,14 @@
  "62a18fa04152": {
   "en": "Marks are saved in this browser, with your trips (and in the save file).",
   "t": "标记保存在这个浏览器里，和你的旅程放在一起（也会存进存档文件）。"
+ },
+ "62e3f6441767": {
+  "en": "<b>{n}</b> by boat, passage about {pearls} pearls for {people} people",
+  "t": "乘船<b>{n}</b>，{people}人的船费约{pearls}珀尔"
+ },
+ "634220418eb5": {
+  "en": "Danger level for this circle",
+  "t": "这个圈的危险等级"
  },
  "6415212afd5e": {
   "en": "Add to the fight",
@@ -1343,10 +1411,6 @@
   "en": "poisoned, frightened…",
   "t": "中毒、恐慌…"
  },
- "6deec64815af": {
-  "en": "Dangerous trip: encounters on 1–2 (slow country, night, loud or smelly party, valuable cargo)",
-  "t": "危险旅程：掷出1–2即遭遇（难行的地形、夜间、吵闹或有臭味的队伍、贵重货物）"
- },
  "6e06a9af5127": {
   "en": "Vraki West March · Trip sheet",
   "t": "Vraki West March · 旅程单"
@@ -1451,6 +1515,10 @@
   "en": "Damage taken",
   "t": "受到的伤害"
  },
+ "766a2b41f2b3": {
+  "en": "Places to sleep",
+  "t": "住宿"
+ },
  "76be22c2e761": {
   "en": "Page not found",
   "t": "找不到页面"
@@ -1522,6 +1590,10 @@
  "7c3240bef1f4": {
   "en": "Campaign",
   "t": "战役"
+ },
+ "7cb8eafbfd67": {
+  "en": "From the <a href=\"{url}\">Interactive World Map</a>: the World Lore’s fares, ways to travel and nights on the road (Economy › Travel). It counts a circle as one day; the DM’s pace knob turns that into 2 or 3. Proposed numbers wait on the author.",
+  "t": "来自<a href=\"{url}\">互动世界地图</a>：世界观里的车船费、旅行方式和路上的住宿（经济 › 旅行）。它把一个圈算作一天；DM的速度旋钮可以把它变成2天或3天。提议中的数字还在等作者决定。"
  },
  "7ce66824a857": {
   "en": "Hash",
@@ -1606,10 +1678,6 @@
  "82d787e2df53": {
   "en": "Patrol roll (d6 &lt; Heat)",
   "t": "巡逻检定（d6 &lt; 热度）"
- },
- "82e1bab03f64": {
-  "en": "Each day has four shifts. Roll the event die on Graveyard and Night: {a}, 1 is an encounter, 2 a sign of one.",
-  "t": "每天分四个时段。在深夜和夜晚掷事件骰：{a}，1是遭遇，2是遭遇的迹象。"
  },
  "82f74dd93c31": {
   "en": "The party ({n})",
@@ -1707,6 +1775,10 @@
   "en": "Class",
   "t": "职业"
  },
+ "89b032835558": {
+  "en": "Rare",
+  "t": "少见"
+ },
  "89c2a7e50b97": {
   "en": "goods from the cargo",
   "t": "用货物里的东西支付"
@@ -1763,13 +1835,13 @@
   "en": "Replace the creatures here with the ones from this entry?",
   "t": "用这个条目里的生物替换这里的生物？"
  },
- "8db9e96a339b": {
-  "en": "The map is the <a href=\"{url}\">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, water and economic regions (in English for now). Press a place for its notes.",
-  "t": "这张地图就是 #HusbandOutWorld 网站上的<a href=\"{url}\">互动世界地图</a>，上面有地点、村庄、地标、水域和经济区（目前只有英文）。点一个地点就能看它的说明。"
- },
  "8dd63043aa5a": {
   "en": "Cargo value",
   "t": "货物价值"
+ },
+ "8df2df1acb2d": {
+  "en": "Type something and hear it in a #HusbandOutWorld character's voice (opens the HusbandOutWorld Sound-Alike site)",
+  "t": "输入一段文字，用#HusbandOutWorld角色的声音听它（会打开HusbandOutWorld Sound-Alike网站）"
  },
  "8e7f360ed765": {
   "en": "{what} costs <b>{cost} or SP</b>. With {have} between stones and SP, {can}.",
@@ -1795,6 +1867,10 @@
   "en": "New trip",
   "t": "新旅程"
  },
+ "90d831b409fe": {
+  "en": "Sometimes",
+  "t": "有时"
+ },
  "91329920c016": {
   "en": "The travel map has circles drawn along its routes. Count the circles to where you're going. Each circle is 1, 2 or 3 days, and the DM picks which.",
   "t": "旅行地图的路线上画着圈。数一数到目的地有几个圈。每个圈是1、2或3天，由DM决定。"
@@ -1810,6 +1886,14 @@
  "91aecfc722fd": {
   "en": "Handouts",
   "t": "道具"
+ },
+ "91ea31641c2a": {
+  "en": "Bandits",
+  "t": "强盗"
+ },
+ "9284be5ac4ed": {
+  "en": "By boat",
+  "t": "乘船"
  },
  "928dc2f662a4": {
   "en": "Your work saves in this browser. Use the save button at the top to download a file for another device.",
@@ -1842,6 +1926,10 @@
  "9416e843348e": {
   "en": "No one in the party yet. Add the adventurers who showed up tonight, or start from the pre-made ones.",
   "t": "队伍里还没有人。添加今晚到场的冒险者，或从预设冒险者开始。"
+ },
+ "9417712792ba": {
+  "en": "Danger",
+  "t": "危险"
  },
  "947a0a39c960": {
   "en": "Read the DM guide",
@@ -1894,6 +1982,10 @@
  "97fc9445a06c": {
   "en": "Go-between, cut, cargo and payment. Roll the secret Deal roll in the travel planner when the party accepts.",
   "t": "中间人、分成、货物和报酬。队伍接受时，请在旅行计划里进行秘密的交易检定。"
+ },
+ "9889bc694c6c": {
+  "en": "The #HusbandOutWorld series' website",
+  "t": "#HusbandOutWorld系列的网站"
  },
  "993700571014": {
   "en": "Nari gels & gear",
@@ -2031,6 +2123,10 @@
   "en": "Label, like Long Bridge",
   "t": "标签，例如 朗布里奇"
  },
+ "a4af28c2205e": {
+  "en": "Circle {n}, {days}, by boat",
+  "t": "第{n}圈，{days}，乘船"
+ },
  "a4d30719f6bc": {
   "en": "Until it's paid, half of every quest reward goes to Forway. Die again while you owe and you're drafted into the Forway Guard.",
   "t": "在还清之前，每份委托报酬的一半归福威。欠债时再死一次，你就会被征入福威卫队。"
@@ -2143,6 +2239,10 @@
   "en": "{n} foe",
   "t": "{n}个敌人"
  },
+ "ab202be47533": {
+  "en": "{type} {n} {level}",
+  "t": "{type} {n} {level}"
+ },
  "ab403ed4eaa4": {
   "en": "Their cut (d6)",
   "t": "他们的分成（d6）"
@@ -2243,6 +2343,14 @@
   "en": "Mark or unmark a circle by pressing it on the map",
   "t": "在地图上点一个圈来标记或取消标记"
  },
+ "b49f1bc91afe": {
+  "en": "<b>Event roll:</b> d6 per shift that rolls. An encounter (d12 on the region table) on 1 up to the circle's danger level (1 Low, 2 Watch out, 3 High){plus}, a sign of one (d12) on the next number, the rest = quiet.",
+  "t": "<b>事件掷骰：</b>每个要掷骰的时段掷d6。掷出1到该圈的危险等级（1 低，2 注意，3 高）{plus}为遭遇（在地区表上掷d12），下一个数字为遭遇的迹象（d12），其余 = 平静。"
+ },
+ "b4a31893219c": {
+  "en": "Pixel Deo in his yellow robes and crown hat, shrugging",
+  "t": "像素德奥，穿着黄袍、戴着王冠帽，正在耸肩"
+ },
  "b4c85155890f": {
   "en": "Save the sharp map for offline zooming (2 MB)",
   "t": "保存清晰地图以便离线缩放（2 MB）"
@@ -2282,6 +2390,10 @@
  "b7b621ec595b": {
   "en": "you can cast it",
   "t": "可以施放"
+ },
+ "b81e3d7a1d6b": {
+  "en": "Most",
+  "t": "最多"
  },
  "b822d5b7e9c5": {
   "en": "Share this page",
@@ -2363,6 +2475,10 @@
   "en": "Set up",
   "t": "准备"
  },
+ "bed662ce9fc5": {
+  "en": "Watch out",
+  "t": "注意"
+ },
  "bf51489db17c": {
   "en": "A handful of rules change how the game feels. Skim them now; the DM will remind you at the table.",
   "t": "有几条规则会改变游戏的感觉。现在快速看一遍；跑团时DM会提醒你。"
@@ -2370,6 +2486,10 @@
  "bfd74d26bc53": {
   "en": "{n} amethysts",
   "t": "{n} 阿米西斯特"
+ },
+ "c02a3c15959f": {
+  "en": "Long rest: HP restored, SP back (proficiency bonus + 1), −1 exhaustion for everyone still standing.",
+  "t": "长休：所有还站着的人恢复全部HP，恢复SP（熟练加值 + 1），力竭 −1。"
  },
  "c04646b67a94": {
   "en": "Travel & events",
@@ -2435,6 +2555,10 @@
   "en": "First day of the trip",
   "t": "旅程第一天"
  },
+ "c333de0acc47": {
+  "en": "Map{n}: {levels}",
+  "t": "地图{n}：{levels}"
+ },
  "c348746f0425": {
   "en": "{n} days",
   "t": "{n} 天"
@@ -2446,6 +2570,10 @@
  "c38ae85a7237": {
   "en": "Couldn't load this page",
   "t": "无法加载此页面"
+ },
+ "c390055b0adc": {
+  "en": "The map is the <a href=\"{url}\">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, regions (forests, highlands, lowlands, open land, swamps, water and economic), where creatures and plants live, factions, danger types and the lands past its edge (in English for now). Pick layers in the Layers list beside the map (on a phone, the Layers tab at the bottom of the screen), and press a place or a road circle for its notes.",
+  "t": "这张地图是#HusbandOutWorld网站的<a href=\"{url}\">互动世界地图</a>，上面有地点、村庄、地标、区域（森林、高地、低地、开阔地、沼泽、水域和经济区）、生物和植物的栖息地、派系、危险类型，以及地图边缘之外的土地（目前是英文）。在地图旁边的图层列表里选择图层（在手机上是屏幕底部的“图层”标签），点一个地点或一个道路圈就能看到它的说明。"
  },
  "c4c39aa5c54b": {
   "en": "Trip",
@@ -2567,6 +2695,10 @@
   "en": "Learn travel and events",
   "t": "学习旅行与事件"
  },
+ "cab2d4e705c9": {
+  "en": "Encounter on {enc}, sign on {sign}.",
+  "t": "掷出{enc}为遭遇，掷出{sign}为迹象。"
+ },
  "cabf599ee3ef": {
   "en": "If the quest fails",
   "t": "如果委托失败"
@@ -2631,6 +2763,10 @@
   "en": "Get ready to play",
   "t": "准备开玩"
  },
+ "d0de6d8e19be": {
+  "en": "{first} to {last}",
+  "t": "{first}到{last}"
+ },
  "d0fb3b18f08e": {
   "en": "Circles from the map",
   "t": "按地图计算圈数"
@@ -2694,6 +2830,10 @@
  "d746ce464925": {
   "en": "Travel and quest deadline",
   "t": "旅行与委托期限"
+ },
+ "d7f40010a78e": {
+  "en": "Days a circle (the DM’s pace)",
+  "t": "每个圈几天（DM的速度）"
  },
  "d8564c5ee89f": {
   "en": "Load a save file",
@@ -2762,6 +2902,10 @@
  "de262c99bfb6": {
   "en": "Mark as not done",
   "t": "标为未完成"
+ },
+ "de272e6d5e15": {
+  "en": "{shift} on the Time Keeper",
+  "t": "在泰姆基珀上看{shift}"
  },
  "de61280dff44": {
   "en": "Rumors",
@@ -2939,10 +3083,6 @@
   "en": "Player 101",
   "t": "玩家入门"
  },
- "ed0c9ac14f52": {
-  "en": "Long rest: HP restored, +1 SP, −1 exhaustion for everyone still standing.",
-  "t": "长休：所有还站着的人恢复全部HP，SP +1，力竭 −1。"
- },
  "ed4a38fe9259": {
   "en": "DM",
   "t": "DM"
@@ -2975,6 +3115,10 @@
   "en": "nothing",
   "t": "无"
  },
+ "f15bf9cfbba9": {
+  "en": "Often",
+  "t": "经常"
+ },
  "f1989158ed20": {
   "en": "Count a purse",
   "t": "清点钱袋"
@@ -2990,6 +3134,14 @@
  "f20c7a381028": {
   "en": "App",
   "t": "应用"
+ },
+ "f21e0482a573": {
+  "en": ", plus one for a dangerous trip",
+  "t": "，危险的旅程再加一个"
+ },
+ "f226267b5670": {
+  "en": "The travel planner, with the days and the cost of a trip, comes from the #HusbandOutWorld site and couldn’t load here. The circle counts above still work.",
+  "t": "能算出行程天数和花费的旅行计划来自#HusbandOutWorld网站，在这里没能加载。上面的圈数仍然可用。"
  },
  "f2be7a7f42df": {
   "en": "Pick an entry…",
@@ -3119,6 +3271,10 @@
   "en": "Reputation with {name}",
   "t": "与{name}的声望"
  },
+ "fd4ba423ff31": {
+  "en": "Low",
+  "t": "低"
+ },
  "fd6d73ae6d1e": {
   "en": "Table entry",
   "t": "表中条目"
@@ -3150,9 +3306,5 @@
  "ff951936ea78": {
   "en": "Quest board",
   "t": "委托板"
- },
- "ffa2caa57460": {
-  "en": "Dangerous trip: encounters on 1–2",
-  "t": "危险旅程：掷出1–2即遭遇"
  }
 }

@@ -11,10 +11,6 @@
   "en": "Takeo Forway Tea-Drinkers — Level 3 Rogue (Inquisitive)",
   "t": "تاكيو فورواي تي درينكرز — محتال من المستوى 3 (المستقصي)"
  },
- "119f0a1c469e": {
-  "en": "**People:** Human (looks Darfaries — tall, big tusks — but has no Darfaries veins) · **Class:** Rogue · **Background:** Guild Muscle (Tea-Drinkers) · **Alignment:** Lawful Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 4",
-  "t": "**الشعب:** بشري (يبدو دارفاريس — طويل، بأنياب كبيرة — لكن بلا عروق دارفاريس) · **الفئة:** محتال · **الخلفية:** عضلات النقابة (تي درينكرز) · **التوجه:** منضبط محايد · **الرتبة:** بيرل\n**الواجهة:** دارفاريس · **نقاط الروح:** 4"
- },
  "24a0c5096373": {
   "en": "**Dark Side.** Lie to him and the politeness ends. When his Insight catches someone's lie, he has advantage on attacks and Intimidation checks against that creature until the end of the scene. Once he starts questioning someone, stopping takes a DC 12 Wisdom save.",
   "t": "**الجانب المظلم.** اكذب عليه وينتهي التهذيب. حين تكشف بصيرته كذبة أحد، تكون له أفضلية على الهجمات واختبارات الترهيب ضد ذلك المخلوق حتى نهاية المشهد. وما إن يبدأ استجواب أحد، فالتوقف يحتاج إنقاذ حكمة DC 12."
@@ -34,6 +30,10 @@
  "6c865c4df135": {
   "en": "Rogue Features",
   "t": "سمات المحتال"
+ },
+ "9c0b506db11d": {
+  "en": "**People:** Human (looks Darfaries — tall, big tusks — but has no Darfaries veins) · **Class:** Rogue · **Background:** Guild Muscle (Tea-Drinkers) · **Alignment:** Lawful Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 4 · **Height:** 244 cm",
+  "t": "**الشعب:** بشري (يبدو دارفاريس — طويل، بأنياب كبيرة — لكن بلا عروق دارفاريس) · **الفئة:** محتال · **الخلفية:** عضلات النقابة (تي درينكرز) · **التوجه:** منضبط محايد · **الرتبة:** بيرل\n**الواجهة:** دارفاريس · **نقاط الروح:** 4 · **الطول:** 244 سم"
  },
  "a3c24e61756d": {
   "en": "Features & Traits",

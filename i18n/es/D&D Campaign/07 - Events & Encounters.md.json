@@ -1,4 +1,16 @@
 {
+ "000ecf387f86": {
+  "en": "Bagarisa tracks and scorched bark: a herd (2d4 Bagarisa) beds down nearby",
+  "t": "Huellas de Bagarisa y corteza chamuscada: una manada (2d4 Bagarisa) duerme cerca"
+ },
+ "008340698936": {
+  "en": "A Forway guard boat checks badges on the river to Fork Point",
+  "t": "Un barco de la guardia de Forway comprueba insignias en el río a Fork Point"
+ },
+ "011ac5a354c4": {
+  "en": "Delta & Sanbi Forests (the wooded roads from Forway to Sanbi, Long Bridge and Deltacross)",
+  "t": "Bosques del Delta y de Sanbi (los caminos arbolados de Forway a Sanbi, Long Bridge y Deltacross)"
+ },
  "02051a54e480": {
   "en": "**Push on**, thinking it's a trap. Nothing is gained or lost.",
   "t": "**Seguir adelante**, pensando que es una trampa. No se gana ni se pierde nada."
@@ -11,17 +23,29 @@
   "en": "**Spotting a trap:** before anyone searches, one character can make a **DC 14** Wisdom (Survival) or Intelligence (Investigation) check. On a success the DM tells them whether the camp is real or a trap. Saynas, Wozefaries and Darfaries veins grant advantage where it makes sense.",
   "t": "**Descubrir la trampa:** antes de que nadie registre, un personaje puede hacer una prueba de Sabiduría (Supervivencia) o Inteligencia (Investigación) **DC 14**. Si tiene éxito, el DM le dice si el campamento es real o una trampa. Los linajes Saynas, Wozefaries y Darfaries dan ventaja cuando tenga sentido."
  },
- "04c03bf816a4": {
-  "en": "A Koalin in the grass (everyone feels dread)",
-  "t": "Un Koalin en la hierba (todo el mundo siente pavor)"
+ "02e713f624ab": {
+  "en": "Hifuna Lakes (around Hifuna) and Badwater (the ocean east of Hifuna)",
+  "t": "Hifuna Lakes (alrededor de Hifuna) y Badwater (el océano al este de Hifuna)"
  },
  "05c50fc377f3": {
   "en": "Hifuna People grove (1d2)",
   "t": "Bosquecillo de Hifuna People (1d2)"
  },
+ "063df2b49a67": {
+  "en": "01–15 (the swamps are band 2; the coast, band 4)",
+  "t": "01–15 (los pantanos son franja 2; la costa, franja 4)"
+ },
+ "066222e71d0b": {
+  "en": "A Koalin at the forest's edge (everyone feels dread)",
+  "t": "Un Koalin en la linde del bosque (todo el mundo siente pavor)"
+ },
  "086d874806e7": {
   "en": "A Freeish Blood-group hunting party tests whether you're \"worth a damn\"",
   "t": "Una partida de caza del Grupo de la Sangre de Freeish pone a prueba si valéis «una mierda»"
+ },
+ "09060c6ccc95": {
+  "en": "Delta & Sanbi Forests",
+  "t": "Bosques del Delta y de Sanbi"
  },
  "094d424d94e9": {
   "en": "Ptaina stuns fish (and your helmsman)",
@@ -35,6 +59,14 @@
   "en": "Eerie silence — no event, but everyone feels watched from the north",
   "t": "Silencio inquietante — no hay evento, pero todos se sienten observados desde el norte"
  },
+ "0bf2f938ec74": {
+  "en": "Sand Sea guild hunters with nets and an empty cage, on their way into the desert",
+  "t": "Cazadores del gremio Sand Sea con redes y una jaula vacía, de camino al desierto"
+ },
+ "0c94d4153ea2": {
+  "en": "A Fihi near the shore of the Tolerideme lakes",
+  "t": "Un Fihi cerca de la orilla de los lagos de Tolerideme"
+ },
  "0f1e4ac23dec": {
   "en": "The Fost stones in the water are also why the Tolerideme Sea, Sanbi Bay and Aldemeri Reach sit lower than their distance from Hifuna alone would put them.",
   "t": "Las piedras Fost del agua también explican que el Tolerideme Sea, la Sanbi Bay y el Aldemeri Reach estén en una franja más baja de lo que les correspondería solo por su distancia a Hifuna."
@@ -47,10 +79,6 @@
   "en": "Black Sapphire symbol scratched on a rock",
   "t": "El símbolo de Black Sapphire arañado en una roca"
  },
- "12aafe67a085": {
-  "en": "**When:** in a region whose table has bandits (Forway Plains & Roads, Buhraies Plains, Sanbi Coast & Swamps), when the event roll comes up a sign or omen, roll a d6. On a **1**, the sign is this camp. It's rare on purpose: about once in every 36 event rolls there. The DM can also place it after a bandit row on the region table, as what the bandits left behind.",
-  "t": "**Cuándo:** en una región cuya tabla tiene bandidos (Llanuras y caminos de Forway, Llanuras de Buhraies, Costa y pantanos de Sanbi), cuando la tirada de evento sale señal o presagio, tira un d6. Con un **1**, la señal es este campamento. Es raro a propósito: más o menos una vez cada 36 tiradas de evento allí. El DM también puede ponerlo después de una fila de bandidos en la tabla de la región, como lo que dejaron atrás."
- },
  "13cfb6aae192": {
   "en": "Abandoned watchtower with a dead adventurer and a half-full water skin",
   "t": "Una atalaya abandonada con un aventurero muerto y un odre medio lleno"
@@ -59,33 +87,57 @@
   "en": "Hash band",
   "t": "Franja Hash"
  },
- "16234851d29f": {
-  "en": "Use the region the party is crossing. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.",
-  "t": "Usa la región que el grupo está cruzando. Los bloques de estadísticas están en [Bloques de estadísticas](Stat%20Blocks). Ajusta los números al grupo."
+ "1553a141cbc7": {
+  "en": "The type that's highest tells the DM what kind of trouble fits: bandits, or the land and weather itself. Increase the range by one more (up to 1–4, for everything together) in Slow-pace regions, at night, or if the party is loud, smelly (Bagarisa musk!) or carrying something valuable. Off the drawn routes, the DM picks the level. The DM's travel planner reads each circle's levels from the map and rolls with them.",
+  "t": "El tipo más alto le dice al DM qué clase de problema encaja: bandidos, o la propia tierra y el clima. Aumenta el rango en uno más (hasta 1–4, contándolo todo) en regiones de ritmo Lento, de noche, o si el grupo es ruidoso, apesta (¡almizcle de Bagarisa!) o lleva algo valioso. Fuera de las rutas dibujadas, el DM elige el nivel. El planificador de viajes del DM lee los niveles de cada círculo en el mapa y tira con ellos."
+ },
+ "15aa5ee9766b": {
+  "en": "**Event roll (d6):** **1** = encounter (roll on the region table) · **2** = sign or omen (tracks, smoke, a rumor, a corpse — something that hints at the region table) · **3–6** = nothing (describe the scenery or food).",
+  "t": "**Tirada de evento (d6):** **1** = encuentro (tira en la tabla de la región) · **2** = señal o presagio (huellas, humo, un rumor, un cadáver — algo que insinúe la tabla de la región) · **3–6** = nada (describe el paisaje o la comida)."
  },
  "1716e8d46d5c": {
   "en": "**1–3, real leftovers:** 2d6 × 10 pearls, 1d4 days of rations, and one piece of gear of the DM's choice. On a **1–2** on another d6, a tamed young Egua is tied behind the cart. The party can keep it (one is worth about an aquamarine, 500 pearls); a brand on its flank might lead to the merchant it was stolen from, who would pay a reward to have it back.",
   "t": "**1–3, restos de verdad:** 2d6 × 10 pearls, 1d4 días de raciones y una pieza de equipo a elección del DM. Con un **1–2** en otro d6, un Egua joven y domado está atado detrás del carro. El grupo puede quedárselo (uno vale más o menos una aquamarine, 500 pearls); una marca a fuego en el costado podría llevar al mercader al que se lo robaron, que pagaría una recompensa por recuperarlo."
  },
- "1732c1d7b13f": {
-  "en": "Hifuna & the Far North has no roll: its own table already brings Hash creatures.",
-  "t": "Hifuna y el lejano norte no tienen tirada: su propia tabla ya trae criaturas Hash."
+ "17a41bf5c15a": {
+  "en": "Rakuja vines at the foot of a cliff: tangy fruit, and a juice that gets you drunk",
+  "t": "Lianas de Rakuja al pie de un acantilado: fruta ácida, y un zumo que emborracha"
+ },
+ "17a9ed2c5d2b": {
+  "en": "The Plains",
+  "t": "Las Llanuras"
+ },
+ "1a90921d58d4": {
+  "en": "Purplebread on the spiky bushes by the road: food for 1d4 days; rub it in sand to kill the smell",
+  "t": "Purplebread en los arbustos espinosos junto al camino: comida para 1d4 días; frótalo en la arena para quitarle el olor"
+ },
+ "1aa29912e42a": {
+  "en": "A Monica Swarm on something big that died by the road (1 Monica Swarm) — beautiful from afar, gruesome up close; don't stand in it",
+  "t": "Un Monica Swarm sobre algo grande que murió junto al camino (1 Monica Swarm) — precioso de lejos, horripilante de cerca; no te metas en medio"
+ },
+ "1ae0ad62d934": {
+  "en": "Beer Balls bandits in the Aldemeri ruins (escorting cargo? one of them comes to camp with a proposal: [The Inside Job](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md))",
+  "t": "Bandidos de los Beer Balls en las ruinas de Aldemeri (¿escoltáis carga? uno de ellos viene al campamento con una propuesta: [El Trabajo Interno](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md))"
  },
  "1bf5868659d3": {
   "en": "A Walking Heart stone glinting in the rubble",
   "t": "Una piedra Walking Heart brilla entre los escombros"
  },
+ "1cc5b38a80db": {
+  "en": "**Hash widens it.** Close to Hifuna, mutated beasts make the roads busier: on a circle in **Hash band 1 (Most)**, increase the range by two; in **band 2 (Often)**, by one; bands 3 to 5 change nothing. It counts even when the DM picks the level.",
+  "t": "**El Hash lo amplía.** Cerca de Hifuna, las bestias mutadas hacen los caminos más movidos: en un círculo de **franja Hash 1 (Más)**, aumenta el rango en dos; en la **franja 2 (A menudo)**, en uno; las franjas 3 a 5 no cambian nada. Cuenta incluso cuando el DM elige el nivel."
+ },
  "1d94fa5e7b51": {
   "en": "On any wagon or cargo escort, a go-between may offer the party a cut for helping the bandits rob the wagon they're guarding. Roll a d6 at departure (offer on a **1**), or swap it in for a night encounter, once per escort. Full rules: [The Inside Job](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md).",
   "t": "En cualquier escolta de carro o de carga, un intermediario puede ofrecer al grupo una parte por ayudar a los bandidos a robar el carro que protegen. Tira un d6 al salir (la oferta llega con un **1**), o cámbialo por un encuentro nocturno, una vez por escolta. Reglas completas: [El Trabajo Interno](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md)."
  },
+ "1dbf9d7151bc": {
+  "en": "01–10 (on other waters, use their band below)",
+  "t": "01–10 (en otras aguas, usa su franja, abajo)"
+ },
  "1e45d3804d15": {
   "en": "A stray Egua that loves whoever feeds it",
   "t": "Un Egua perdido que adora a quien le dé de comer"
- },
- "1f6e45cce440": {
-  "en": "Sanbi Coast & Swamps (Sanbi, Long Bridge, Aldemeri, Cruro, Tastyleaf)",
-  "t": "Costa y pantanos de Sanbi (Sanbi, Long Bridge, Aldemeri, Cruro, Tastyleaf)"
  },
  "1feab6f19005": {
   "en": "**Search it.** Roll a d6 for what the camp really is (the DM rolls it when the camp appears, in secret):",
@@ -102,6 +154,14 @@
  "22b0f27c7a28": {
   "en": "Blue Wozens \"donation\" checkpoint (1 boss + 1d4+2 bandits) — they'd rather take your balls than your life (escorting cargo? they may make an offer instead: [The Inside Job](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md))",
   "t": "Control de «donaciones» de los Blue Wozens (1 jefe + 1d4+2 bandidos) — prefieren llevarse tus bolas antes que tu vida (¿escoltáis carga? puede que te hagan una oferta: [El Trabajo Interno](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md))"
+ },
+ "22ff2b8e1cc1": {
+  "en": "Buzeta and Gosutam trees in fruit: food for 1d4 days (open a Gosutam wrong and it turns bitter)",
+  "t": "Árboles de Buzeta y Gosutam con fruta: comida para 1d4 días (si abres mal un Gosutam, se vuelve amargo)"
+ },
+ "23f165017552": {
+  "en": "A feral Brunto raids the packs at night (1)",
+  "t": "Un Brunto salvaje saquea los fardos de noche (1)"
  },
  "249fc620635b": {
   "en": "Old Fuhrair gamblers with a \"foolproof\" claim map",
@@ -123,13 +183,13 @@
   "en": "Region tables (d12)",
   "t": "Tablas por región (d12)"
  },
- "27dcdf3d3fee": {
-  "en": "A Fihi-infested reef",
-  "t": "Un arrecife infestado de Fihi"
- },
  "28c99cfa5041": {
   "en": "5, Rarest",
   "t": "5, Rarísimo"
+ },
+ "2c39666a1b54": {
+  "en": "Roll on the road's own table instead",
+  "t": "Tira en la tabla del propio camino en vez de esta"
  },
  "2c647e1774d8": {
   "en": "Brunto stowaway (Endlessfog)",
@@ -139,6 +199,10 @@
   "en": "Crazed Muckman wandering, ignoring you unless provoked",
   "t": "Un Crazed Muckman deambula, ignorándoos salvo que lo provoquéis"
  },
+ "2ced1600a207": {
+  "en": "Blue Wozens on the bank wave the boat in for a \"donation\" (1 boss + 1d4+2 bandits)",
+  "t": "Unos Blue Wozens en la orilla hacen señas al barco para que pare a dejar un «donativo» (1 jefe + 1d4+2 bandidos)"
+ },
  "2f2be1bda092": {
   "en": "Fatupari launches out of a tree",
   "t": "Un Fatupari salta desde un árbol"
@@ -146,6 +210,10 @@
  "2f4d08c5f643": {
   "en": "A Fanchaki swarm stampedes through camp",
   "t": "Un enjambre de Fanchakis atraviesa el campamento en estampida"
+ },
+ "305fc1a40b06": {
+  "en": "Tyr in the damp: brush it and DC 13 Con save or paralyzed for 1 minute",
+  "t": "Tyr en la humedad: rózalo y salvación de Con DC 13 o paralizado durante 1 minuto"
  },
  "307cd2673845": {
   "en": "Events & Encounters",
@@ -175,6 +243,10 @@
   "en": "Crocus pair invisible in the reeds (2)",
   "t": "Una pareja de Crocuses invisibles entre los juncos (2)"
  },
+ "39c5dc34955a": {
+  "en": "Lolish roots under the sand: dug up, they make a warm drink for the cold desert night",
+  "t": "Raíces de Lolish bajo la arena: desenterradas, dan una bebida caliente para la fría noche del desierto"
+ },
  "3b1ae16b7cbc": {
   "en": "Smugglers with banned gels",
   "t": "Contrabandistas con geles prohibidos"
@@ -187,10 +259,6 @@
   "en": "A Wozefaries baby glides down from the Goodbye Cliff (if near Gandew)",
   "t": "Un bebé wozefaries baja planeando desde el Goodbye Cliff (si estáis cerca de Gandew)"
  },
- "3edff9ca9ae2": {
-  "en": "Aldemeri bandits in the ruins (escorting cargo? one of them comes to camp with a proposal: [The Inside Job](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md))",
-  "t": "Bandidos de Aldemeri en las ruinas (¿escoltáis carga? uno de ellos viene al campamento con una propuesta: [El Trabajo Interno](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md))"
- },
  "3ee29ff54486": {
   "en": "A giant Sanbi fish rises and stares at the oldest person aboard",
   "t": "Un pez Sanbi gigante sale a la superficie y mira fijamente a la persona más vieja a bordo"
@@ -199,13 +267,29 @@
   "en": "Gandew guard alone on patrol, helmet locked; silent",
   "t": "Un guardia de Gandew patrullando solo, con el casco cerrado; en silencio"
  },
+ "40c919607d2a": {
+  "en": "Freeish Forests (Freeish, Blood, Deltacross, Ganyrami, Midridge, Sweetlake and the Nari Mountains)",
+  "t": "Bosques de Freeish (Freeish, Blood, Deltacross, Ganyrami, Midridge, Sweetlake y las montañas Nari)"
+ },
+ "40f7726b05a0": {
+  "en": "Fog on the pass: Survival DC 13 or +1 day",
+  "t": "Niebla en el paso: Supervivencia DC 13 o +1 día"
+ },
  "420c4ce05c9c": {
   "en": "Sanbi guards fishing off duty; offer to share",
   "t": "Guardias de Sanbi pescando fuera de servicio; ofrecen compartir"
  },
+ "423228128d50": {
+  "en": "Lakes & Rivers",
+  "t": "Lagos y ríos"
+ },
  "42ac971f5d83": {
   "en": "Tolerideme Sea (the lakes on the plateau), the Forkwaters (the rivers west and south of Forway), Newland Crossing (the open ocean east)",
   "t": "Tolerideme Sea (los lagos de la meseta), las Forkwaters (los ríos al oeste y al sur de Forway), Newland Crossing (el océano abierto al este)"
+ },
+ "4307ec5cc167": {
+  "en": "Culuim (1d4) in the shallows (the Freeish lakes and Sweetlake)",
+  "t": "Culuim (1d4) en los bajíos (los lagos de Freeish y Sweetlake)"
  },
  "442f7a4b8526": {
   "en": "Ganyrami squatters offer a \"contract\" — no badges involved",
@@ -214,6 +298,10 @@
  "46a846908c1d": {
   "en": "3, Sometimes",
   "t": "3, A veces"
+ },
+ "46e36393adea": {
+  "en": "Gandew Desert",
+  "t": "Desierto de Gandew"
  },
  "490d89e868ae": {
   "en": "Special event: A bandit camp left behind",
@@ -231,6 +319,10 @@
   "en": "Sandstorm: lost for a day unless DC 15 Survival",
   "t": "Tormenta de arena: perdidos un día salvo Supervivencia DC 15"
  },
+ "4b849daf9c4f": {
+  "en": "Lansha herd (2d4)",
+  "t": "Manada de Lanshas (2d4)"
+ },
  "4ea1b0bf7f16": {
   "en": "Night Wozens (1d3) stalk the camp",
   "t": "Wozens nocturnos (1d3) acechan el campamento"
@@ -238,6 +330,10 @@
  "4fa889e9c34f": {
   "en": "Toleridemian patrol in a big lazy pack; they won't negotiate",
   "t": "Una patrulla toleridemiana en un grupo grande y perezoso; no negocian"
+ },
+ "521bf0b1c001": {
+  "en": "Fuhrair Mountains (Fuhrair, Old Fuhrair, the pass to Flatland, and the mountains down toward Freeish)",
+  "t": "Montañas de Fuhrair (Fuhrair, Old Fuhrair, el paso a Flatland, y las montañas que bajan hacia Freeish)"
  },
  "545d8f98b8c7": {
   "en": "Newland driftwood carved with giant-sloth claw marks",
@@ -251,21 +347,49 @@
   "en": "Cruro tribal hunters (1d4+1); smart ones draw first, dumb ones bite first",
   "t": "Cazadores tribales cruros (1d4+1); los listos desenvainan primero, los tontos muerden primero"
  },
- "5520ba833739": {
-  "en": "Lansha herd (1d3)",
-  "t": "Manada de Lanshas (1d3)"
+ "598f4cbb1ef5": {
+  "en": "A ring of Panita mushrooms: extremely toxic (Forway uses it to punish, so it's legal to carry)",
+  "t": "Un corro de setas Panita: tremendamente tóxicas (Forway las usa para castigar, así que es legal llevarlas)"
+ },
+ "5acef55c4487": {
+  "en": "PPs members interrogating a frightened man",
+  "t": "Miembros de las PPs interrogando a un hombre asustado"
  },
  "5bb2a0ccd2d5": {
   "en": "A broken merchant wagon; the merchant swears it was \"an accident\" (ambush 50%)",
   "t": "Un carro mercante averiado; el mercader jura que fue «un accidente» (emboscada al 50 %)"
  },
- "5fd86e8c3566": {
-  "en": "Hifuna & the Far North",
-  "t": "Hifuna y el lejano norte"
+ "5ceb5268a519": {
+  "en": "Travelers on a passing boat: swap gossip (roll a rumor)",
+  "t": "Viajeros en un barco que pasa: intercambiad chismes (tira un rumor)"
+ },
+ "5d4f91989c9a": {
+  "en": "Hash Wooly (template) — Fuhrair has Hash troubles of its own, not Hifuna's",
+  "t": "Wooly Hash (plantilla) — Fuhrair tiene sus propios problemas con el Hash, no los de Hifuna"
+ },
+ "606c78c71289": {
+  "en": "A patch of Lakata: a key gel ingredient, and dangerous to the heart if eaten",
+  "t": "Una mata de Lakata: ingrediente clave de los geles, y peligrosa para el corazón si se come"
+ },
+ "6100cd4dab97": {
+  "en": "Woodland",
+  "t": "Woodland"
+ },
+ "610d31219c7f": {
+  "en": "A Darfaries coming down the pass says to get the umbrellas out (\"if a Darfaries tells you to buy an umbrella, buy one\"): the weather turns in 1 shift",
+  "t": "Un Darfaries que baja por el paso dice que saquéis los paraguas («si un Darfaries te dice que compres un paraguas, cómpralo»): el tiempo cambia en 1 turno"
  },
  "620dcdf4f2d4": {
   "en": "Zico with his journal (he's lost, and happy to see you)",
   "t": "Zico con su diario (se ha perdido y se alegra de veros)"
+ },
+ "62170f630f62": {
+  "en": "A wild desert Yabuca: tough shell, sour taste, but tons of water inside (a day's water for one, if someone cracks it)",
+  "t": "Una Yabuca silvestre del desierto: cáscara dura, sabor agrio, pero toneladas de agua dentro (el agua de un día para uno, si alguien la abre)"
+ },
+ "632ac3c874d1": {
+  "en": "Hifuna has no roll: its own table already brings Hash creatures.",
+  "t": "Hifuna no tiene tirada: su propia tabla ya trae criaturas Hash."
  },
  "63c12ce39c40": {
   "en": "Hifuna's radiation leeched into the ocean, mostly east of Hifuna, and spread through the ecosystem over time; and nothing controls who goes in or out of Hifuna. So any fauna or beast, fish included, can turn up as its **Hash** variant anywhere, more rarely the farther from Hifuna. Plants too.",
@@ -275,13 +399,21 @@
   "en": "On a long trip by land, the party comes across a camp that bandits left in a hurry: a cold fire, a cart with a broken wheel, packs scattered in the grass. Sometimes a tamed Egua is still tied behind the cart. It could be loot left behind, or bait.",
   "t": "En un viaje largo por tierra, el grupo da con un campamento que unos bandidos dejaron a toda prisa: una hoguera fría, un carro con una rueda rota, fardos tirados por la hierba. A veces un Egua domado sigue atado detrás del carro. Puede ser un botín abandonado, o un cebo."
  },
+ "65a4a40f7bca": {
+  "en": "Cruro Swamps & Sanbi Coast",
+  "t": "Pantanos de Cruro y costa de Sanbi"
+ },
+ "65eef095381a": {
+  "en": "Lakes & Rivers (by boat: up the Forkwaters from Deltacross, Fost Run by Waterfall, and the lakes)",
+  "t": "Lagos y ríos (en barco: subiendo las Forkwaters desde Deltacross, Fost Run junto a Waterfall, y los lagos)"
+ },
+ "666e518fa908": {
+  "en": "Sand blows in off the desert, weaker than out in the open: lost for half a day unless DC 12 Survival",
+  "t": "Entra arena desde el desierto, más floja que en campo abierto: perdidos medio día salvo Supervivencia DC 12"
+ },
  "685addd5cfe7": {
   "en": "1, Most",
   "t": "1, Más"
- },
- "693417767245": {
-  "en": "**Event roll (d6):** **1** = encounter (roll on the region table) · **2** = sign or omen (tracks, smoke, a rumor, a corpse — something that hints at the region table) · **3–6** = nothing (describe the scenery or food).\nIncrease the chance (1–2 = encounter) in Slow-pace regions, at night, or if the party is loud, smelly (Bagarisa musk!) or carrying something valuable.",
-  "t": "**Tirada de evento (d6):** **1** = encuentro (tira en la tabla de la región) · **2** = señal o presagio (huellas, humo, un rumor, un cadáver — algo que insinúe la tabla de la región) · **3–6** = nada (describe el paisaje o la comida).\nAumenta la probabilidad (1–2 = encuentro) en regiones de ritmo Lento, de noche, o si el grupo es ruidoso, apesta (¡almizcle de Bagarisa!) o lleva algo valioso."
  },
  "694bd1f2f8d5": {
   "en": "A vassal village walled with paralyzed Wood People asks for help",
@@ -299,6 +431,14 @@
   "en": "**Morning** and **Afternoon** shifts: roll if you want (or skip them).",
   "t": "Turnos de **Mañana** y **Tarde**: tira si quieres (o sáltatelos)."
  },
+ "7134e27c3400": {
+  "en": "A Soreno colony in an old mine shaft; their squeaks carry far (someone may be listening)",
+  "t": "Una colonia de Sorenos en un viejo pozo de mina; sus chillidos llegan lejos (puede que alguien esté escuchando)"
+ },
+ "72e77bbcfc12": {
+  "en": "Highest level on the circle",
+  "t": "Nivel más alto del círculo"
+ },
  "7933e1c26464": {
   "en": "Sanbi fishers in trouble",
   "t": "Pescadores de Sanbi en apuros"
@@ -307,17 +447,21 @@
   "en": "A Sundeath patrol looking for someone guilty (that could be you)",
   "t": "Una patrulla de Sundeath busca a algún culpable (podrías ser tú)"
  },
+ "7b7b7bd173d6": {
+  "en": "Woodland (the south-west forests past Sweetlake, off the map's edge)",
+  "t": "Woodland (los bosques del suroeste más allá de Sweetlake, fuera del borde del mapa)"
+ },
  "7c92c3c4192b": {
   "en": "**A legend:** when a roll comes up Hash, roll a d20. On a **1**, the creature is one of the handful of Hash creatures that became legends: 150% to 200% the size of an adult, with a name and a story. Apply the template, then give it maximum HP, +2 AC and one Legendary Resistance (once a day, turn a failed save into a success). Every embassy nearby has a bounty out on it.",
   "t": "**Una leyenda:** cuando una tirada sale Hash, tira un d20. Con un **1**, la criatura es una del puñado de criaturas Hash que se volvieron leyenda: entre el 150 % y el 200 % del tamaño de un adulto, con nombre e historia. Aplica la plantilla y luego dale HP máximos, +2 a la AC y una Resistencia Legendaria (una vez al día, convierte una salvación fallida en un éxito). Todas las embajadas cercanas ofrecen una recompensa por ella."
  },
- "7d2b5916d0f3": {
-  "en": "Forway Plains & Roads (around Forway, Long Bridge and the main roads)",
-  "t": "Llanuras y caminos de Forway (alrededor de Forway, Long Bridge y los caminos principales)"
- },
  "7dd5936127c5": {
   "en": "Hash on a d100",
   "t": "Hash en un d100"
+ },
+ "7de191418e34": {
+  "en": "1 Low",
+  "t": "1 Bajo"
  },
  "7f1af2ce78c5": {
   "en": "**Hash plants:** when the party hunts or forages in one of these regions, roll the same d100. On a hit, some of what they gathered is Hash: bigger, lopsided, an odd color, a rotten metallic smell. A DC 12 Wisdom (Survival) or Intelligence (Nature) check spots it. Hash plants are unfit to eat, like Hash meat: eating them gives 1 **Exposure** (see [Dangerous Places](08%20-%20Dangerous%20Places.md)).",
@@ -327,13 +471,33 @@
   "en": "**6, the camp is rigged:** a snare or a hidden pit under the packs. The searcher makes a **DC 13 Dexterity saving throw** or falls 10 feet (1d6 bludgeoning) or is caught (restrained; DC 13 Strength to break free). The noise brings the bandits back on a 1–3 on a d6.",
   "t": "**6, el campamento tiene trampa:** un lazo o un foso escondido bajo los fardos. Quien registra hace una **tirada de salvación de Destreza DC 13** o cae 10 pies (1d6 contundente) o queda atrapado (apresado; Fuerza DC 13 para soltarse). El ruido trae de vuelta a los bandidos con un 1–3 en un d6."
  },
- "82b003aa5aed": {
-  "en": "Lukewarm Lake Fihi near the shore",
-  "t": "Fihi del Lago Templado cerca de la orilla"
+ "81046ce55741": {
+  "en": "Yuytas with plump rears: a good harvest this year (one screams like a dying human when stepped on)",
+  "t": "Yuytas de trasero rollizo: buena cosecha este año (uno grita como un humano moribundo cuando lo pisan)"
+ },
+ "8371b772f144": {
+  "en": "Sea & Islands (Triangle, Endlessfog, Cocona Island, Sandwich and the sea lanes)",
+  "t": "Mar e islas (Triangle, Endlessfog, Cocona Island, Sandwich y las rutas marítimas)"
  },
  "8497d6a258ed": {
   "en": "Teefyro wandering down from Hifuna (near Tastyleaf)",
   "t": "Un Teefyro baja desde Hifuna (cerca de Tastyleaf)"
+ },
+ "85da84cf934c": {
+  "en": "Emerenthy glowing by the road at night: a free torch, and its stalks eat like celery",
+  "t": "Emerenthy brillando junto al camino de noche: una antorcha gratis, y sus tallos se comen como el apio"
+ },
+ "86eb394c9163": {
+  "en": "The boat runs aground: DC 13 Strength (Athletics) to free it, or lose a shift",
+  "t": "El barco encalla: Fuerza (Atletismo) DC 13 para liberarlo, o perdéis un turno"
+ },
+ "86f74f31a302": {
+  "en": "Barina frogs in a coastal pond — toxic gas",
+  "t": "Ranas Barina en un estanque costero — gas tóxico"
+ },
+ "87351d7bcb41": {
+  "en": "Fuhrair Mountains",
+  "t": "Montañas de Fuhrair"
  },
  "87b00c3952f5": {
   "en": "Bahyum's mood rises 1 (see Dangerous Places)",
@@ -347,13 +511,13 @@
   "en": "Triangle patrol boat insists everyone bathroom-syncs",
   "t": "Una patrulla de Triangle insiste en que todo el mundo sincronice el baño"
  },
+ "8eb3c5edd04e": {
+  "en": "**When:** in a region whose table has bandits (The Plains, Delta & Sanbi Forests, Buhraies Plains, Cruro Swamps & Sanbi Coast), when the event roll comes up a sign or omen, roll a d6. On a **1**, the sign is this camp. It's rare on purpose: about once in every 36 event rolls there. The DM can also place it after a bandit row on the region table, as what the bandits left behind.",
+  "t": "**Cuándo:** en una región cuya tabla tiene bandidos (Las Llanuras, Bosques del Delta y de Sanbi, Llanuras de Buhraies, Pantanos de Cruro y costa de Sanbi), cuando la tirada de evento sale señal o presagio, tira un d6. Con un **1**, la señal es este campamento. Es raro a propósito: más o menos una vez cada 36 tiradas de evento allí. El DM también puede ponerlo después de una fila de bandidos en la tabla de la región, como lo que dejaron atrás."
+ },
  "8f0b0216d31e": {
   "en": "Flinga circling low — and something small and wooden riding it",
   "t": "Un Flinga vuela en círculos bajos — y algo pequeño y de madera lo monta"
- },
- "91b72d1fc441": {
-  "en": "Wooly herd up in the cold heights",
-  "t": "Una manada de Woolies arriba, en las alturas frías"
  },
  "92c6bc2c8b51": {
   "en": "Sweet Sting workers (near Sweetlake): don't swat",
@@ -363,13 +527,13 @@
   "en": "Teefyro pack (1d3)",
   "t": "Manada de Teefyros (1d3)"
  },
- "930d3b1a6f69": {
-  "en": "Pussy Power members interrogating a frightened man",
-  "t": "Miembros de Pussy Power interrogando a un hombre asustado"
- },
  "932a3527f08c": {
   "en": "A ruined Forway science station",
   "t": "Una estación científica de Forway en ruinas"
+ },
+ "9452ae088c1f": {
+  "en": "2 Watch out",
+  "t": "2 Atención"
  },
  "953e3ab50a70": {
   "en": "Pink Winga flock — beautiful, territorial",
@@ -378,6 +542,10 @@
  "961f1be63301": {
   "en": "During Graveyard, characters on watch roll Wisdom (Perception) when an encounter comes. Sleepers wake up at the start of round 2 (or round 1 if a watcher shouts). Saynas, Wozefaries and Darfaries veins help: grant advantage where it makes sense.",
   "t": "Durante la Madrugada, los personajes de guardia tiran Sabiduría (Percepción) cuando llega un encuentro. Los que duermen se despiertan al principio del asalto 2 (o del asalto 1 si alguien de guardia grita). Los Saynas, los wozefaries y las venas darfaries ayudan: da ventaja cuando tenga sentido."
+ },
+ "9642b97b0b16": {
+  "en": "01–05 (band 2 around Fuhrair and its pass to Flatland: Fuhrair has its own Hash, not Hifuna's)",
+  "t": "01–05 (franja 2 alrededor de Fuhrair y su paso a Flatland: Fuhrair tiene su propio Hash, no el de Hifuna)"
  },
  "966bf9a474fa": {
   "en": "Cinika swarm flees east — storm in 1 shift",
@@ -391,9 +559,13 @@
   "en": "Half-Cruro recruiters negotiating with a frightened Cruro",
   "t": "Reclutadores de Half-Cruro negociando con un cruro asustado"
  },
- "a0e636580696": {
-  "en": "**4–5, the bandits come back:** they were only gone to fetch help. Use that region's bandit row (Blue Wozens, Wood People bandits or Aldemeri bandits), arriving while the party is busy with the packs. If anyone kept watch, a DC 13 Wisdom (Perception) check hears them coming.",
-  "t": "**4–5, los bandidos vuelven:** solo habían ido a buscar ayuda. Usa la fila de bandidos de esa región (Blue Wozens, bandidos Wood People o bandidos de Aldemeri), que llegan mientras el grupo está ocupado con los fardos. Si alguien hacía guardia, una prueba de Sabiduría (Percepción) DC 13 los oye llegar."
+ "9a286af2af41": {
+  "en": "Fost stones glinting on the bed of Fost Run: the reason no Hash fish swim here",
+  "t": "Piedras Fost centelleando en el lecho de Fost Run: la razón de que aquí no nade ningún pez Hash"
+ },
+ "a02fc7fd512f": {
+  "en": "**4–5, the bandits come back:** they were only gone to fetch help. Use that region's bandit row (Blue Wozens, Beer Balls or Wood People bandits), arriving while the party is busy with the packs. If anyone kept watch, a DC 13 Wisdom (Perception) check hears them coming.",
+  "t": "**4–5, los bandidos vuelven:** solo habían ido a buscar ayuda. Usa la fila de bandidos de esa región (Blue Wozens, Beer Balls o bandidos Wood People), que llegan mientras el grupo está ocupado con los fardos. Si alguien hacía guardia, una prueba de Sabiduría (Percepción) DC 13 los oye llegar."
  },
  "a0ee6168f2e2": {
   "en": "A Hash creature of the DM's choice",
@@ -407,41 +579,73 @@
   "en": "Darfaries \"dungeon party\" crawling out of a tunnel, drunk and challenging anyone",
   "t": "Una «fiesta de mazmorra» darfaries saliendo a rastras de un túnel, borrachos y desafiando a cualquiera"
  },
+ "a37cc44ab2bd": {
+  "en": "The Desert's Edge",
+  "t": "El Borde del Desierto"
+ },
+ "a5df34d5955c": {
+  "en": "Fishers on the bank trade news for a share of the catch",
+  "t": "Unos pescadores en la orilla cambian noticias por una parte de la captura"
+ },
+ "a81b4c220625": {
+  "en": "Thin, cold air up high: without warm gear, DC 12 Con save or 1 level of exhaustion until you come down",
+  "t": "Aire frío y escaso allá arriba: sin ropa de abrigo, salvación de Con DC 12 o 1 nivel de cansancio hasta que bajéis"
+ },
  "a86a7a74a0a0": {
   "en": "Flinga overhead (an omen in winter)",
   "t": "Un Flinga en lo alto (un presagio en invierno)"
  },
- "a9f603c6f080": {
-  "en": "Trunk People light up the trees — curious, then protective if you damage a soul tree",
-  "t": "La Trunk People ilumina los árboles — curiosa, y protectora si dañas un árbol del alma"
+ "a91bf976efa5": {
+  "en": "Rockfall on the pass (DC 13 Dex save or 2d10 bludgeoning)",
+  "t": "Desprendimiento de rocas en el paso (salvación de Des DC 13 o 2d10 contundente)"
  },
- "aaf0a405d448": {
-  "en": "**The Hash roll:** when an encounter brings fauna or beasts (not people), roll a d100 once for the group. On the region's number or lower, they're Hash: use the [Hash template](Stat%20Blocks/Beasts.md). The travel planner rolls it for you.",
-  "t": "**La tirada Hash:** cuando un encuentro trae fauna o bestias (no personas), tira un d100 una vez para el grupo. Con el número de la región o menos, son Hash: usa la [plantilla Hash](Stat%20Blocks/Beasts.md). El planificador de viajes la tira por ti."
+ "a96c40496236": {
+  "en": "Beer Balls bandits on the Deltacross trails (1 boss + 1d4+1 bandits)",
+  "t": "Bandidos de los Beer Balls en los senderos de Deltacross (1 jefe + 1d4+1 bandidos)"
+ },
+ "abe70fc7d93b": {
+  "en": "Ptaina in the Shared Delta scrambling every compass",
+  "t": "Un Ptaina en el Shared Delta descontrolando todas las brújulas"
  },
  "ac3baf674787": {
   "en": "Fake green signal smoke ahead (bandit trap)",
   "t": "Humo de señal verde falso más adelante (trampa de bandidos)"
  },
+ "ae75ec76db78": {
+  "en": "A Freeish Blood-group hunting party (on the roads out of Sundeath toward Blood) tests whether you're \"worth a damn\"",
+  "t": "Una partida de caza del Grupo de la Sangre de Freeish (en los caminos de Sundeath hacia Blood) pone a prueba si valéis «una mierda»"
+ },
  "b26d39e00d8c": {
   "en": "Elevator queue at Waterfall: Sanbians first, Toleridemians wait",
   "t": "Cola en los ascensores de Waterfall: primero los sanbianos, los toleridemianos esperan"
+ },
+ "b389900ed488": {
+  "en": "**The Hash roll:** when an encounter brings fauna or beasts (not people), roll a d100 once for the group. On the number for the ground the party is on, or lower, they're Hash: use the [Hash template](Stat%20Blocks/Beasts.md). The travel planner rolls it for you.",
+  "t": "**La tirada Hash:** cuando un encuentro trae fauna o bestias (no personas), tira un d100 una vez para el grupo. Con el número del terreno en el que está el grupo, o menos, son Hash: usa la [plantilla Hash](Stat%20Blocks/Beasts.md). El planificador de viajes la tira por ti."
+ },
+ "b3ba7134b1ca": {
+  "en": "Gandew Desert (Gandew and the open desert between Flatland, Gandew and Sundeath: the golden circles on the travel map)",
+  "t": "Desierto de Gandew (Gandew y el desierto abierto entre Flatland, Gandew y Sundeath: los círculos dorados del mapa de viaje)"
  },
  "b416b6a42e5c": {
   "en": "Special event: The Inside Job",
   "t": "Evento especial: El Trabajo Interno"
  },
- "b5dd9f694f0c": {
-  "en": "Barina frogs in a pond — toxic gas",
-  "t": "Ranas Barina en un estanque — gas tóxico"
- },
- "b7eceba842aa": {
-  "en": "Desert (Gandew, Flatland, Sundeath, Old Fuhrair)",
-  "t": "Desierto (Gandew, Flatland, Sundeath, Old Fuhrair)"
+ "b4a650aa2828": {
+  "en": "Sweet Sting workers skimming the water (on Sweetlake): don't swat",
+  "t": "Obreras de Sweet Sting rozando el agua (en Sweetlake): no las espantes a manotazos"
  },
  "b811b9280caa": {
   "en": "Hash Wozen pack",
   "t": "Manada de Wozens Hash"
+ },
+ "b93a5795437c": {
+  "en": "Nothing",
+  "t": "Nada"
+ },
+ "badee1b7219b": {
+  "en": "Sanbi guards (1d4+2) check badges on the road into Sanbi",
+  "t": "Guardias de Sanbi (1d4+2) comprueban insignias en el camino de entrada a Sanbi"
  },
  "bb7318a26955": {
   "en": "**The players choose:**",
@@ -459,6 +663,10 @@
   "en": "Sand Worm ambush (DC 15 Perception, or a Sayna, to notice)",
   "t": "Emboscada de Sand Worm (Percepción DC 15, o un Sayna, para notarla)"
  },
+ "c04fb64bc828": {
+  "en": "Cruro Swamps & Sanbi Coast (Sanbi, Aldemeri, Cruro, Tastyleaf, and the swamps between them)",
+  "t": "Pantanos de Cruro y costa de Sanbi (Sanbi, Aldemeri, Cruro, Tastyleaf, y los pantanos entre ellos)"
+ },
  "c29e095b486e": {
   "en": "A drunk Toleridemian toastmaster insists you toast for hours",
   "t": "Un maestro de brindis toleridemiano borracho insiste en que brindéis durante horas"
@@ -471,9 +679,25 @@
   "en": "Use normal **initiative**. (The Alpha campaign's \"turns based on AC\" is retired.)",
   "t": "Usa la **iniciativa** normal. (El «turno según la AC» de la campaña Alpha queda retirado.)"
  },
+ "c9d619c73392": {
+  "en": "Culuim (1d4) in a pond by the road: cheap Freeish street food, if you cook them right",
+  "t": "Culuim (1d4) en un estanque junto al camino: comida callejera barata de Freeish, si los cocináis bien"
+ },
+ "cbcd0d4f9c33": {
+  "en": "Wooly herd up in the cold heights; a dying one's scream carries for kilometers",
+  "t": "Manada de Wooly en las frías alturas; el grito de uno moribundo se oye a kilómetros"
+ },
+ "cc13dbde4044": {
+  "en": "The Desert's Edge (the transitional zone where the Gandew desert meets the grass and the trees: the yellow circles out of Flatland and Sundeath, and the road from Sundeath to Midridge)",
+  "t": "El Borde del Desierto (la zona de transición donde el desierto de Gandew se encuentra con la hierba y los árboles: los círculos amarillos que salen de Flatland y Sundeath, y el camino de Sundeath a Midridge)"
+ },
  "cc2cac26af1b": {
   "en": "Sand Sea guild hunters with nets and an empty cage",
   "t": "Cazadores del gremio Sand Sea con redes y una jaula vacía"
+ },
+ "cc35549c1aca": {
+  "en": "Trunk People light up the trees — curious, then protective if you damage their trees",
+  "t": "La Trunk People ilumina los árboles — curiosa, y protectora si dañas sus árboles"
  },
  "ccdca60dbea8": {
   "en": "Black Magina sleepers — drugged travelers asleep in a clearing",
@@ -483,17 +707,37 @@
   "en": "Forway guard patrol (1d4+2 guards) asks for badges; superiority complex included",
   "t": "Una patrulla de guardias de Forway (1d4+2 guardias) pide las insignias; complejo de superioridad incluido"
  },
+ "d2c86225b227": {
+  "en": "A Forway courier Winga rests on a branch, a letter on its leg; killing it is a crime",
+  "t": "Un Winga mensajero de Forway descansa en una rama, con una carta en la pata; matarlo es delito"
+ },
  "d31f012a863a": {
   "en": "Walking Flesh (1) standing perfectly still in a field",
   "t": "Un Walking Flesh (1) completamente quieto en un campo"
  },
- "d5fb40184df9": {
-  "en": "Buhraies Plains (Tolerideme, Bahyum, Wingarest, Waterfall)",
-  "t": "Llanuras de Buhraies (Tolerideme, Bahyum, Wingarest, Waterfall)"
+ "d517e31f6555": {
+  "en": "Buhraies Plains (Tolerideme, Bahyum, Wingarest, Waterfall and the Tolerideme Sea, up on the plateau)",
+  "t": "Llanuras de Buhraies (Tolerideme, Bahyum, Wingarest, Waterfall y el Tolerideme Sea, en lo alto de la meseta)"
  },
- "d904aa4c8e24": {
-  "en": "Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater (around Endlessfog), the Shared Delta, the Midridge Ponds, Boiling Lake",
-  "t": "Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater (alrededor de Endlessfog), el Shared Delta, los Midridge Ponds, el Boiling Lake"
+ "d54bdca0a20e": {
+  "en": "**Danger sets the range.** Every road circle on the [travel map](../Maps/README.md) has two danger levels from the lore, for **bandits** and **nature**: 1 Low, 2 Watch out, 3 High, and a **Hash band**, 1 Most to 5 Rarest (tick the Danger types layer to see them, or press a circle). The circle's highest level sets the encounter range:",
+  "t": "**El peligro fija el rango.** Cada círculo del camino del [mapa de viaje](../Maps/README.md) tiene dos niveles de peligro del lore, para **bandidos** y **naturaleza**: 1 Bajo, 2 Atención, 3 Alto, y una **franja Hash**, de 1 Más a 5 Rarísimo (marca la capa Tipos de peligro para verlos, o pulsa un círculo). El nivel más alto del círculo fija el rango de encuentro:"
+ },
+ "d5fdbd3c44d0": {
+  "en": "A pair of rocks where there were none yesterday, and a sweet-smelling steam drawing the fish in: a Gufajira's open jaws. Row away (DC 13 Wisdom (Survival) to know it in time, or the boat drifts in)",
+  "t": "Un par de rocas donde ayer no había ninguna, y un vapor de olor dulce que atrae a los peces: las fauces abiertas de una Gufajira. Remad lejos (Sabiduría (Supervivencia) DC 13 para darse cuenta a tiempo, o el barco se va adentrando)"
+ },
+ "d80dcd68c7d5": {
+  "en": "Purplebread at the desert's edge (near Midridge or the oasis): food for 1d4 days; rub it in sand to kill the smell",
+  "t": "Purplebread en el borde del desierto (cerca de Midridge o del oasis): comida para 1d4 días; frótalo en la arena para quitarle el olor"
+ },
+ "da247cf9aa40": {
+  "en": "A Piraspa school: if anyone in the water is bleeding, the whole school knows (DC 13 Dex save or 2d6 piercing)",
+  "t": "Un banco de Piraspa: si alguien en el agua sangra, todo el banco lo sabe (salvación de Des DC 13 o 2d6 perforante)"
+ },
+ "da2d4720c775": {
+  "en": "**On the water** (a lake, a river, a swamp or the sea, fish included), use the water's **Hash band** instead of the land region's number. The bands are the series' own, from Regions › Water on the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/):",
+  "t": "**En el agua** (un lago, un río, un pantano o el mar, peces incluidos), usa la **franja Hash** del agua en lugar del número de la región de tierra. Las franjas son de la propia serie, de Regiones › Agua en el [Mapa interactivo del mundo](https://www.husbandoutworld.com/lore/map/) de la web de lore:"
  },
  "da9c664a5866": {
   "en": "Saynas playing — \"Pohw-pohhhww!\" (one might adopt the party)",
@@ -511,13 +755,17 @@
   "en": "**Long trips:** roll **once per circle** instead of per shift. The DM's knob again.",
   "t": "**Viajes largos:** tira **una vez por círculo** en lugar de por turno. Otra vez el ajuste del DM."
  },
- "e1e6b051488a": {
-  "en": "Hifuna Lakes (around Hifuna), Badwater (the ocean east of Hifuna), and the north end of Lukewarm Lake",
-  "t": "Hifuna Lakes (alrededor de Hifuna), Badwater (el océano al este de Hifuna) y el extremo norte del Lukewarm Lake"
+ "e140c9659564": {
+  "en": "Use the region the party is crossing. On a circle of the **desert's edge** (the yellow circles out of Flatland and Sundeath, and the road from Sundeath to Midridge, round the golden open desert on the travel map), use The Desert's Edge, whatever the road's own table. On the water it's the same: a deep blue circle (the sea) uses Sea & Islands, a teal circle (a lake or a river) uses Lakes & Rivers, and a deep green circle (the Cruro swamps) uses Cruro Swamps & Sanbi Coast, whatever the road's own table. The travel planner does this for you. The tables follow the lore's own regions (the Regions layer of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/), and its Water regions), and each lists only creatures that live there, from its **Fauna, Flora and Beasts** layer. The bandit rows follow the **Factions** layer. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.",
+  "t": "Usa la región que está cruzando el grupo. En un círculo del **borde del desierto** (los círculos amarillos que salen de Flatland y Sundeath, y el camino de Sundeath a Midridge, alrededor del desierto abierto dorado del mapa de viaje), usa El Borde del Desierto, sea cual sea la tabla del propio camino. En el agua es igual: un círculo azul oscuro (el mar) usa Mar e islas, un círculo verde azulado (un lago o un río) usa Lagos y ríos, y un círculo verde oscuro (los Cruro Swamps) usa Pantanos de Cruro y costa de Sanbi, sea cual sea la tabla del propio camino. El planificador de viajes lo hace por ti. Las tablas siguen las regiones del propio lore (la capa Regiones del [Mapa interactivo del mundo](https://www.husbandoutworld.com/lore/map/) de la web de lore, y sus regiones de agua), y cada una enumera solo criaturas que viven allí, de su capa **Fauna, Flora y Bestias**. Las filas de bandidos siguen la capa **Facciones**. Los bloques están en [Bloques de estadísticas](Stat%20Blocks). Ajusta los números al grupo."
  },
- "e53acedaf719": {
-  "en": "**On the water** (a lake, a river, a swamp or the sea, fish included), use the water's **Hash band** instead of the land region's number. The bands are the series' own, from the Water regions layer of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/):",
-  "t": "**En el agua** (un lago, un río, un pantano o el mar, peces incluidos), usa la **franja Hash** del agua en lugar del número de la región de tierra. Las franjas son de la propia serie, de la capa de regiones de agua del [Mapa interactivo del mundo](https://www.husbandoutworld.com/lore/map/) de la web de lore:"
+ "e1cfbf6c6b76": {
+  "en": "A Winga flock overhead; they remember faces",
+  "t": "Una bandada de Wingas en lo alto; recuerdan las caras"
+ },
+ "e25e0397ba2b": {
+  "en": "A giant Fihi nudges the boat (on Lukewarm Lake)",
+  "t": "Un Fihi gigante empuja el barco con el morro (en Lukewarm Lake)"
  },
  "e572bdfb2b55": {
   "en": "Walking Skin swarm drifting from Bahyum (2d4)",
@@ -531,13 +779,29 @@
   "en": "Shapeshifter mimicking a lost traveler's voice",
   "t": "Un cambiaformas imita la voz de un viajero perdido"
  },
+ "e95ea1fd5d36": {
+  "en": "3 High",
+  "t": "3 Alto"
+ },
+ "eb2a031ca4a6": {
+  "en": "A Nari Worm surfaces near the Nari Mountains — harming it or its eggs can get you exiled to Hifuna",
+  "t": "Un Nari Worm sale a la superficie cerca de las montañas Nari — hacerle daño a él o a sus huevos puede costarte el exilio a Hifuna"
+ },
+ "ecbbaf52b7e7": {
+  "en": "**On a road circle, use the circle's own Hash band.** Every road circle has one on the lore map (Danger types › Hash), land or water, and the band sets the number with the band table below. The travel planner does this for you. The numbers by region are for ground off the drawn routes, or when you roll by hand: each is the band that covers most of that region's land on the map.",
+  "t": "**En un círculo del camino, usa la franja Hash del propio círculo.** Cada círculo del camino tiene una en el mapa de lore (Tipos de peligro › Hash), en tierra o en agua, y la franja fija el número con la tabla de franjas de abajo. El planificador de viajes lo hace por ti. Los números por región son para el terreno fuera de las rutas dibujadas, o para cuando tiras a mano: cada uno es la franja que cubre la mayor parte de la tierra de esa región en el mapa."
+ },
+ "ee21ebde1971": {
+  "en": "Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater (around Endlessfog), the Shared Delta, the Midridge Ponds (the ponds toward Sundeath), the Flatland Lakes (the ponds in Flatland's oasis), Boiling Lake",
+  "t": "Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater (alrededor de Endlessfog), el Shared Delta, los Midridge Ponds (los estanques hacia Sundeath), los Flatland Lakes (los estanques del oasis de Flatland), el Boiling Lake"
+ },
+ "ee966cb8a983": {
+  "en": "01–15 (band 2 by Lukewarm Lake; nearer Forway and Sanbi it's band 3 to 5)",
+  "t": "01–15 (franja 2 junto a Lukewarm Lake; más cerca de Forway y Sanbi es franja 3 a 5)"
+ },
  "f02de34439ca": {
   "en": "White Roundies swim alongside (winter) — trade food for treasure",
   "t": "White Roundies nadan al lado (invierno) — cambia comida por tesoros"
- },
- "f04a52ed4e61": {
-  "en": "Freeish Forests (Freeish, Deltacross, Blood, Sweetlake, Ganyrami)",
-  "t": "Bosques de Freeish (Freeish, Deltacross, Blood, Sweetlake, Ganyrami)"
  },
  "f3e7fb35341b": {
   "en": "2, Often",
@@ -547,6 +811,10 @@
   "en": "Wood People grove wanders across the path (1d4)",
   "t": "Un bosquecillo de Wood People cruza el camino (1d4)"
  },
+ "f716ae6da528": {
+  "en": "Hifuna (Hifuna, and the Cruro Forests and Lukewarm Lake on the way up)",
+  "t": "Hifuna (Hifuna, y los bosques de Cruro y Lukewarm Lake en el camino de subida)"
+ },
  "f8b201f5b11a": {
   "en": "Hash Bagarisa (template)",
   "t": "Bagarisa Hash (plantilla)"
@@ -555,8 +823,16 @@
   "en": "4, Rare",
   "t": "4, Raro"
  },
- "fdf99c0a2bc3": {
-  "en": "Sea & Islands (Triangle, Endlessfog, coastal boats)",
-  "t": "Mar e islas (Triangle, Endlessfog, barcos costeros)"
+ "fb84e49e0901": {
+  "en": "The Plains (Forway, Fork Point, and the open plains north to Flatland and the foot of Tolerideme's cliffs)",
+  "t": "Las Llanuras (Forway, Fork Point, y las llanuras abiertas al norte hasta Flatland y el pie de los acantilados de Tolerideme)"
+ },
+ "fc2f2c26118d": {
+  "en": "Barina frogs in the reeds — toxic gas",
+  "t": "Ranas Barina entre los juncos — gas tóxico"
+ },
+ "ffee22f962c9": {
+  "en": "Blue Wozens \"donation\" checkpoint (1 boss + 1d4+2 bandits) — this is their ground (escorting cargo? they may make an offer instead: [The Inside Job](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md))",
+  "t": "Control de «donaciones» de los Blue Wozens (1 jefe + 1d4+2 bandidos) — este es su terreno (¿escoltáis carga? puede que te hagan una oferta: [El Trabajo Interno](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md))"
  }
 }

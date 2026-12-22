@@ -1,8 +1,4 @@
 {
- "04c03cca5d8d": {
-  "en": "**People:** Human · **Class:** Barbarian (Path of the Beast-lite) · **Background:** Unknown Wanderer · **Alignment:** Chaotic Neutral · **Rank:** Pearl (on paper)\n**Interface:** Darfaries · **Soul Points:** 5",
-  "t": "**Pueblo:** humano · **Clase:** bárbaro (Senda de la Bestia ligera) · **Trasfondo:** Vagabundo desconocido · **Alineamiento:** caótico neutral · **Rango:** Pearl (sobre el papel)\n**Interfaz:** Darfaries · **Soul Points:** 5"
- },
  "2a6d0cfb4e1f": {
   "en": "**Gore Charge (raging).** +5 to hit, 2d6+3 piercing.",
   "t": "**Embestida con cuernos (en furia).** +5 para impactar, 2d6+3 perforante."
@@ -14,6 +10,10 @@
  "4e861c45e27e": {
   "en": "**Blood-Soaked Wanderer.** Advantage on Intimidation while covered in gore.",
   "t": "**Vagabundo empapado en sangre.** Ventaja en Intimidación mientras está cubierto de vísceras."
+ },
+ "52631504b7c4": {
+  "en": "**People:** Human · **Class:** Barbarian (Path of the Beast-lite) · **Background:** Unknown Wanderer · **Alignment:** Chaotic Neutral · **Rank:** Pearl (on paper)\n**Interface:** Darfaries · **Soul Points:** 5 · **Height:** 183 cm",
+  "t": "**Pueblo:** humano · **Clase:** bárbaro (Senda de la Bestia ligera) · **Trasfondo:** Vagabundo desconocido · **Alineamiento:** caótico neutral · **Rango:** Pearl (sobre el papel)\n**Interfaz:** Darfaries · **Soul Points:** 5 · **Altura:** 183 cm"
  },
  "56431754db05": {
   "en": "**Dual Persona.** *Armor on:* bold, loud, reckless (The Stinger). *Armor off:* mute, meticulous, polite to the point of sounding robotic.",

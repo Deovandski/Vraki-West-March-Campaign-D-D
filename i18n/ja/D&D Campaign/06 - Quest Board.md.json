@@ -47,6 +47,10 @@
   "en": "**Cargo: Nari Gels to Waterfall** — Fragile, expensive, and someone wants them. 6 amethysts.",
   "t": "**積み荷：ウォーターフォールへのナリジェル** — 壊れやすく、高価で、狙っている者がいる。6アメジスト。"
  },
+ "17111bf588cd": {
+  "en": "**PPs Problem** — PPs vigilantes beat a man half to death. He might have deserved it. Investigate. 3 aquamarines.",
+  "t": "**PPs問題** — PPsの自警団員が男を半殺しにした。自業自得だったのかもしれない。調査せよ。3アクアマリン。"
+ },
  "19f126e731b5": {
   "en": "Quest types by rank",
   "t": "階級別の依頼の種類"
@@ -83,6 +87,10 @@
   "en": "**The Forest That Eats People** — Travelers keep vanishing overnight in a southern forest. 6 aquamarines.",
   "t": "**人を食う森** — 南の森で、旅人が一夜のうちに次々と消えている。6アクアマリン。"
  },
+ "320aa269dad3": {
+  "en": "**Bandit Traps on the Delta** — Set traps on the trails around Deltacross where Beer Balls bandits rob travelers. 4 amethysts.",
+  "t": "**デルタの盗賊用の罠** — ビアボールズの盗賊が旅人を襲うデルタクロス周辺の小道に罠を仕掛ける。4アメジスト。"
+ },
  "32759c5067f7": {
   "en": "**Lighthouse Duty** — Cliffbay's keeper broke a leg; keep the fost stone wet for a week. Something keeps knocking on the door at night. 40 pearls.",
   "t": "**灯台当番** — クリフベイの灯台守が脚を折った。1週間フォストストーンを濡らしておくこと。毎晩、何かが扉をたたく。40パール。"
@@ -90,10 +98,6 @@
  "38e9a2f48365": {
   "en": "Every embassy's Floor 1 has a **quest board**. Quests are contracts: sign with your blood, agree to the **deadline**, and the embassy will send a search party if you don't come back. The captain announces new quests every evening at **Monnalow**.",
   "t": "どの大使館も1階に**依頼掲示板**がある。依頼は契約だ：血で署名し、**期限**に同意する。戻らなければ大使館が捜索隊を送る。隊長は毎晩**モナロウ**に新しい依頼を告げる。"
- },
- "3a2bca99734c": {
-  "en": "**Pussy Power Problem** — Pussy Power vigilantes beat a man half to death. He might have deserved it. Investigate. 3 aquamarines.",
-  "t": "**プッシーパワー問題** — プッシーパワーの自警団員が男を半殺しにした。自業自得だったのかもしれない。調査せよ。3アクアマリン。"
  },
  "3adaf1aecd21": {
   "en": "**Road Crew Escort** — Watch road maintainers clearing the Long Bridge road; Wozens hunt there at night. 50 pearls.",
@@ -114,10 +118,6 @@
  "4474716fd65a": {
   "en": "Add loot: Bagarisa meat and hides, Wood People vines and wood, chitin, rare nari gel ingredients (Koalin parts are illegal!), bandit stashes (surrender them to Forway for investigation… or don't).",
   "t": "戦利品も加えよう：バガリサの肉と皮、ウッドピープルのつると木材、キチン、ナリジェルの珍しい材料（コアリンの部位は違法！）、盗賊の隠し財産（捜査のためフォーウェイに引き渡す…か、渡さないか）。"
- },
- "4a3239eb6639": {
-  "en": "**Lansha Herd** — A Lansha herd is trampling Cruro-border farms. 5 amethysts.",
-  "t": "**ランシャの群れ** — ランシャの群れがクルロとの境の農場を踏み荒らしている。5アメジスト。"
  },
  "50150b6c8f89": {
   "en": "**Hifuna Control** — Something Hash crawled down from Hifuna near Tastyleaf. 5 aquamarines.",
@@ -187,10 +187,6 @@
   "en": "**Kidnapped Courtroom Apprentice** — Ransom note, no badge, a trail into Ganyrami. 7 aquamarines.",
   "t": "**さらわれた宮廷の弟子** — 身代金の要求、身分証なし、ガニラミへ続く足跡。7アクアマリン。"
  },
- "82f30e86b10c": {
-  "en": "**Koalin Problem** — Farmers in the eastern grasslands are losing their minds. Do NOT harvest the brains. 8 amethysts.",
-  "t": "**コアリン問題** — 東の草原の農夫たちが正気を失いつつある。脳を採るのは絶対に禁止。8アメジスト。"
- },
  "82f6c08644d7": {
   "en": "**Red Winga Runaway** — A choker-wearing girl begs for protection. Red Winga has a contract. So does Forway. 4 aquamarines (or nothing, depending on whose side you take).",
   "t": "**レッドウィンガからの逃亡者** — チョーカーを着けた少女が保護を懇願している。レッドウィンガには契約がある。フォーウェイにもある。4アクアマリン（どちらにつくかによっては何もなし）。"
@@ -198,6 +194,10 @@
  "84be65baf404": {
   "en": "**Blue Wozens Den** — Find and raid the Blue Wozens' hidden den between Forway and Sanbi. 6 aquamarines.",
   "t": "**ブルーウォゼンズの根城** — フォーウェイとサンビのあいだに隠されたブルーウォゼンズの根城を見つけて襲撃する。6アクアマリン。"
+ },
+ "84fb6f2b4e7d": {
+  "en": "**Koalin Problem** — Farmers by the Sanbi forests are losing their minds. Do NOT harvest the brains. 8 amethysts.",
+  "t": "**コアリン問題** — サンビの森のそばの農夫たちが正気を失いつつある。脳を採るのは絶対に禁止。8アメジスト。"
  },
  "85c565555c57": {
   "en": "**Winga Wrangle** — A courier Winga escaped. Don't kill it (that's a crime). 1 amethyst.",
@@ -230,10 +230,6 @@
  "9a5b47656d13": {
   "en": "**Archeologist Escort: Fuhrair** — Guard a historian climbing to the snow houses. 5 aquamarines.",
   "t": "**考古学者の護衛：フライア** — 雪の家々へ登る歴史家を守る。5アクアマリン。"
- },
- "9a63316724d4": {
-  "en": "**Pearl:** Soul Energy Assist, Fauna Hunting, Construction Assistance, Lighthouse Assistance, Area Surveillance (around cities), Message Spreader, Road Maintenance, Soreno pest control.",
-  "t": "**パール：** 魂のエネルギーの補助、動物狩り、建設の手伝い、灯台の手伝い、地域の見回り（都市周辺）、触れ回り、道の整備、ソレノの駆除。"
  },
  "9a7a2f37207b": {
   "en": "**Aquamarine:** Bandit Extermination, Personal Protection, Adventurer Hunter/Rescuer (search parties), Archeologist Assistance, Bahyum control, Hifuna control, Black Magina shutdown.",
@@ -278,10 +274,6 @@
  "ac1bbc8eec8d": {
   "en": "Big",
   "t": "大仕事"
- },
- "b011d4e0f3c1": {
-  "en": "**Bandit Traps on the Delta** — Set traps on the trails around Deltacross where Beer Balls copycats rob travelers. 4 amethysts.",
-  "t": "**デルタの盗賊用の罠** — ビアボールズの模倣犯が旅人を襲うデルタクロス周辺の小道に罠を仕掛ける。4アメジスト。"
  },
  "b157f3eef49e": {
   "en": "**Failure:** fail a quest or miss the deadline without a good reason and you owe a penalty equal to **10% of the reward**. Lose a borrowed badge on a Missing Person quest and you owe **10× the reward**.",
@@ -363,6 +355,10 @@
   "en": "20–60 pearls",
   "t": "20–60パール"
  },
+ "dc2d8012adde": {
+  "en": "**Lansha Herd** — A Lansha herd is stripping the crops and trees of Cruro-border farms. 5 amethysts.",
+  "t": "**ランシャの群れ** — ランシャの群れがクルロとの境の農場の作物と木を食い尽くしている。5アメジスト。"
+ },
  "dc4441201127": {
   "en": "6–10 amethysts",
   "t": "6–10アメジスト"
@@ -374,6 +370,10 @@
  "e05439939503": {
   "en": "**Fihi Fishing** — Lukewarm Lake's Fihi ate a fisher. Get the fisher's badge back. 6 amethysts.",
   "t": "**フィヒ釣り** — ぬるま湖のフィヒが漁師を食べた。漁師の身分証を取り戻すこと。6アメジスト。"
+ },
+ "e06f5f9baa94": {
+  "en": "**Pearl:** Soul Energy Assist, Fauna Hunting, Construction Assistance, Lighthouse Assistance, Area Surveillance (around cities), Message Spreader, Road Maintenance, Soreno pest control, fishing jobs ([Fishing](11%20-%20Fishing.md#fishing-jobs)).",
+  "t": "**パール：** 魂のエネルギーの補助、動物狩り、建設の手伝い、灯台の手伝い、地域の見回り（都市周辺）、触れ回り、道の整備、ソレノの駆除、釣りの仕事（[釣り](11%20-%20Fishing.md#fishing-jobs)）。"
  },
  "e2c025692149": {
   "en": "3–5 sapphires",

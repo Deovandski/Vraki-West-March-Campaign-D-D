@@ -1,7 +1,19 @@
 {
+ "02148b707223": {
+  "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage** (or **fish**: [Fishing](11%20-%20Fishing.md)), **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
+  "t": "في كل نوبة تختار كل شخصية شيئًا واحدًا: **السفر**، أو **الحراسة**، أو **الراحة**، أو **الصيد/الجمع** (أو **صيد السمك**: [صيد السمك](11%20-%20Fishing.md))، أو **الاستطلاع** (مع رفيق مثل ساينا أو وينغا أو سوريفاريس)، أو **الإصلاح**، أو **التحضير** (جل ناري، خواتم سيجيل، فخاخ)، أو **المخالطة** (في البلدة أو مع قوافل أخرى: مقايضة، غزل، قمار، ثرثرة، سرقة). ويُفترض أن السفر يجري نهارًا؛ وعدد الدوائر يغطيه أصلًا."
+ },
  "16c2ba8e971a": {
   "en": "Getting lost",
   "t": "الضياع"
+ },
+ "1f1db0a1729e": {
+  "en": "**The travel planner** on the [travel map](../Maps) adds up a trip from anywhere to anywhere: the fares by the way you travel, the escort, the road inns, Egua upkeep and food, with the DM's pace knob for the days. It comes from the lore site, so its numbers are the lore's; the ones the author hasn't ruled yet say *Proposed*.",
+  "t": "**مخطط السفر** على [خريطة السفر](../Maps) يجمع حساب رحلة من أي مكان إلى أي مكان: الأجور بحسب طريقة سفرك، والحراسة، ونُزل الطريق، والعناية بالـإيغوا، والطعام، مع مقبض إيقاع مدير اللعبة للأيام. وهو يأتي من موقع عالم القصة، فأرقامه أرقام عالم القصة؛ وما لم يقرره المؤلف بعد مكتوب عليه *مقترح*."
+ },
+ "21a77f6ff135": {
+  "en": "Fares and the travel planner",
+  "t": "أجور السفر ومخطط السفر"
  },
  "25066a3e5d92": {
   "en": "Good roads, riding Eguas, traveling light, boats on open sea, or the DM wants to get to the action",
@@ -31,6 +43,10 @@
   "en": "**Food:** 1 ration per person per day (~2–5 pearls in town). Hunting/foraging for a shift: DC 12 Wisdom (Survival) feeds 1d4 people for a day (DC 15 in Slow-pace country). Some of it may be Hash and unfit to eat: see [Hash plants](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna).",
   "t": "**الطعام:** حصة واحدة لكل شخص في اليوم (~2–5 بيرل في البلدة). الصيد/الجمع لنوبة: اختبار حكمة (النجاة) DC 12 يُطعم 1d4 أشخاص ليوم (DC 15 في أرض ذات إيقاع بطيء). قد يكون بعضه هاش وغير صالح للأكل: انظر [نباتات الهاش](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)."
  },
+ "4056fb9e6efe": {
+  "en": "**Walking** is free, but slower, and more trouble finds you on the way. A **Private Wagon** comes with an escort. An Egua travels on boats with people, and keeping one costs about a pearl a day.",
+  "t": "**المشي** مجاني، لكنه أبطأ، وتلقاك متاعب أكثر في الطريق. و**العربة الخاصة** تأتي مع حراسة. والـإيغوا تسافر على القوارب مع الناس، والعناية بواحدة تكلّف نحو بيرل في اليوم."
+ },
  "430fead4b0dc": {
   "en": "Decide who keeps watch (if anyone). The DM rolls for events.",
   "t": "قرروا من يقف للحراسة (إن وقف أحد). ويرمي مدير اللعبة للأحداث."
@@ -46,6 +62,10 @@
  "4ca775823b63": {
   "en": "6am–12pm",
   "t": "6 صباحًا–12 ظهرًا"
+ },
+ "524dc6363470": {
+  "en": "A night at an inn is a **long rest** with no Graveyard event roll; the town's own trouble (a thief, a brawl, a quest-giver at the door) is the DM's call.",
+  "t": "الليلة في نُزل **استراحة طويلة** بلا رمية حدث لآخر الليل؛ أما متاعب البلدة نفسها (لص، أو شجار، أو صاحب مهمة على الباب) فيقررها مدير اللعبة."
  },
  "58fb35dccbbb": {
   "en": "The party can push one step faster than the DM's knob (Slow → Standard, Standard → Fast) for a circle. Everyone makes a DC 12 Constitution save at the end of that circle or gains a level of exhaustion. Eguas pushed too hard get cranky (and kick).",
@@ -63,10 +83,6 @@
   "en": "Time",
   "t": "الوقت"
  },
- "6454736e2bcb": {
-  "en": "**Winga mail** flies much faster than people: about **one day for every three circles**.",
-  "t": "**بريد الوينغا** يطير أسرع من الناس بكثير: نحو **يوم لكل ثلاث دوائر**."
- },
  "64d246f50000": {
   "en": "Pace",
   "t": "الإيقاع"
@@ -75,6 +91,10 @@
   "en": "2. Set the pace knob",
   "t": "2. اضبط مقبض الإيقاع"
  },
+ "66b0d3358a31": {
+  "en": "Pearl tier: share a room, keep your valuables close. Sapphire tier: the staff remember your name, and so do the people who matter.",
+  "t": "درجة بيرل: شارك الغرفة وأبقِ نفائسك قريبة. درجة سافاير: يتذكر العاملون اسمك، ويتذكره كذلك من يهمّ أمرهم."
+ },
  "6e6497e68381": {
   "en": "**Afternoon**",
   "t": "**بعد الظهر**"
@@ -82,14 +102,6 @@
  "73b24b45ee6c": {
   "en": "**Night**",
   "t": "**الليل**"
- },
- "7b937334d4d2": {
-  "en": "**Boats** along the coast or between islands are usually a good fit for **Fast**. Passage costs about 5 pearls per person per circle on a merchant boat.",
-  "t": "**القوارب** على طول الساحل أو بين الجزر تناسبها عادةً **السريعة**. وتكلّف الرحلة نحو 5 بيرل للشخص لكل دائرة على قارب تجاري."
- },
- "7ccbb0cf31bb": {
-  "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage**, **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
-  "t": "في كل نوبة تختار كل شخصية شيئًا واحدًا: **السفر**، أو **الحراسة**، أو **الراحة**، أو **الصيد/الجمع**، أو **الاستطلاع** (مع رفيق مثل ساينا أو وينغا أو سوريفاريس)، أو **الإصلاح**، أو **التحضير** (جل ناري، خواتم سيجيل، فخاخ)، أو **المخالطة** (في البلدة أو مع قوافل أخرى: مقايضة، غزل، قمار، ثرثرة، سرقة). ويُفترض أن السفر يجري نهارًا؛ وعدد الدوائر يغطيه أصلًا."
  },
  "7e29a7491056": {
   "en": "Each day has four **shifts**, kept from the Alpha campaign:",
@@ -115,6 +127,18 @@
   "en": "**Water:** only matters in the desert and on the plateau's dry stretches (see Dangerous Places).",
   "t": "**الماء:** لا يهم إلا في الصحراء وفي المقاطع الجافة من الهضبة (انظر الأماكن الخطرة)."
  },
+ "884ace45ba83": {
+  "en": "Sleeping at an inn",
+  "t": "النوم في نُزل"
+ },
+ "8913678de0c5": {
+  "en": "A **road inn** on the party's road lets them stop for the night there instead of camping. The DM decides which circle it sits on.",
+  "t": "**نُزل الطريق** على درب الفريق يتيح لهم التوقف لقضاء الليلة فيه بدل التخييم. ومدير اللعبة يقرر على أي دائرة يقع."
+ },
+ "930308295e52": {
+  "en": "The World Lore prices travel by the circle (Economy › Travel, on the #HusbandOutWorld site):",
+  "t": "يسعّر عالم القصة السفر بالدائرة (الاقتصاد › السفر، على موقع #HusbandOutWorld):"
+ },
  "9a9437371218": {
   "en": "Supplies",
   "t": "المؤن"
@@ -134,6 +158,10 @@
  "ae4c35ed5caa": {
   "en": "3. Play out the days (or skip them)",
   "t": "3. العب الأيام (أو تخطَّها)"
+ },
+ "b0d94fe0e86e": {
+  "en": "**For the DM: a circle is a stage.** In the #HusbandOutWorld lore a road circle is a stop or a stage of the journey, not a fixed distance (Lore Consistency #262). Measured on the map, circles run from about 100 to 240 km apart, so don't turn circles into kilometers or back. That's what the pace knob is for: a stage can be one day for riders on a good road, or two or three for a heavy wagon or rough country. Where the lore does give a speed: a merchant's wagon makes about 65 km a day; riders who change to fresh Eguas at relays, or take a river boat for part of the way, go much farther; and a Winga flies about 130 km a day.",
+  "t": "**لمدير اللعبة: الدائرة مرحلة.** في عالم قصة #HusbandOutWorld، دائرة الطريق محطة أو مرحلة من الرحلة، لا مسافة ثابتة (Lore Consistency #262). وبالقياس على الخريطة تتباعد الدوائر نحو 100 إلى 240 كم، فلا تحوّل الدوائر إلى كيلومترات ولا العكس. لهذا وُجد مقبض الإيقاع: قد تكون المرحلة يومًا واحدًا لفرسان على طريق جيد، أو يومين أو ثلاثة لعربة ثقيلة أو أرض وعرة. وحيث يعطي عالم القصة سرعة: عربة التاجر تقطع نحو 65 كم في اليوم؛ والفرسان الذين يبدّلون إلى إيغوا مرتاحة في المحطات، أو يركبون قاربًا نهريًا جزءًا من الطريق، يقطعون أكثر من ذلك بكثير؛ والـوينغا يطير نحو 130 كم في اليوم."
  },
  "b26f56e2fa18": {
   "en": "Players choose actions. The DM may roll for events.",
@@ -155,6 +183,10 @@
   "en": "The **Deltacross ferry** and the **Waterfall elevators** don't add time; they cost balls (see World Lore: Money).",
   "t": "**عبّارة دلتاكروس** و**مصاعد ووترفول** لا تضيف وقتًا؛ لكنها تكلّف كرات (انظر World Lore: المال)."
  },
+ "bdcc6717b59f": {
+  "en": "**A seat on the Shared Wagon** (the kingdom's public wagon, with stops along the road; the **Shared Boat** on the water) costs **3 pearls a circle per person on the main roads** between the kingdoms and **5 everywhere else**, by land or by boat.",
+  "t": "**مقعد في العربة المشتركة** (عربة المملكة العامة، بمحطات على طول الطريق؛ و**القارب المشترك** على الماء) يكلّف **3 بيرل لكل دائرة للشخص على الطرق الرئيسية** بين الممالك و**5 في كل مكان آخر**، برًا أو بالقارب."
+ },
  "be2326901242": {
   "en": "Travel by Circles",
   "t": "السفر بالدوائر"
@@ -166,6 +198,10 @@
  "c62c3d9454a5": {
   "en": "12am–6am",
   "t": "12 ليلًا–6 صباحًا"
+ },
+ "c869fef6290b": {
+  "en": "**Winga mail** flies faster than people: it arrives in about **half the days the trip would take by road** (the lore's ruling; a Winga flies about 130 km a day).",
+  "t": "**بريد الوينغا** يطير أسرع من الناس: يصل في نحو **نصف الأيام التي تستغرقها الرحلة برًا** (قرار عالم القصة؛ الـوينغا يطير نحو 130 كم في اليوم)."
  },
  "d0d49d2915d8": {
   "en": "**Days = circles × the DM's pace (1, 2 or 3).** Forway to Sanbi, 6 circles: 6 days Fast, 12 Standard, 18 Slow.",
@@ -187,6 +223,10 @@
   "en": "**Slow**",
   "t": "**بطيئة**"
  },
+ "eb15dfb2197b": {
+  "en": "Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **5 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person.",
+  "t": "في كل بلدة أماكن للنوم بأربع درجات، وعلى الطرق الرئيسية نُزل طريق: انظر [أماكن للنوم](../World%20Lore/18%20-%20Places%20to%20Sleep.md). تكلّف الليلة نحو **5 بيرل** (درجة بيرل)، أو **1 أميثيست**، أو **1 أكوامارين**، أو **1 سافاير** للشخص."
+ },
  "f4e589953c66": {
   "en": "1. Count circles",
   "t": "1. عُدّ الدوائر"
@@ -198,6 +238,10 @@
  "fb216e9e20ca": {
   "en": "**Each circle represents 1, 2 or 3 days of travel. The DM chooses**, trip by trip, to make the journey shorter or longer:",
   "t": "**كل دائرة تمثل يومًا أو يومين أو ثلاثة أيام من السفر. ويختار مدير اللعبة**، رحلةً برحلة، ليجعل الطريق أقصر أو أطول:"
+ },
+ "ff454c375381": {
+  "en": "**Boats** along the coast, between islands, across the lakes and up the rivers are usually a good fit for **Fast**. Passage is the World Lore's fare by the circle (below): 3 pearls a circle per person on the main roads between the kingdoms, 5 everywhere else. Every waterway is **deep blue** on the map: the DM's travel planner marks those circles as boat legs, starts them at Fast and adds up the passage.",
+  "t": "**القوارب** على طول الساحل، وبين الجزر، وعبر البحيرات، وصعودًا في الأنهار تناسبها عادةً **السريعة**. والأجرة هي أجرة عالم القصة بالدائرة (أدناه): 3 بيرل لكل دائرة للشخص على الطرق الرئيسية بين الممالك، و5 في كل مكان آخر. كل مجرى مائي **أزرق داكن** على الخريطة: مخطط السفر لدى مدير اللعبة يعلّم تلك الدوائر مقاطع بالقارب، ويبدؤها على السريعة، ويجمع الأجرة."
  },
  "ffe392d8b0a9": {
   "en": "The knob is a **storytelling tool**, not physics. The DM can set it once for the whole trip or change it per leg when the terrain changes (Fast along a road, Slow once the party heads into the swamp).",

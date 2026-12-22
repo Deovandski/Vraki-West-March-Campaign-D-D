@@ -7,6 +7,10 @@
   "en": "**Archer's Pride.** +1 damage with bows.",
   "t": "**궁수의 자부심.** 활 피해 +1."
  },
+ "49b26fd9fb7e": {
+  "en": "**People:** \"Pure\" human · **Class:** Fighter · **Background:** Sapphire Hero (young) · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 4 (+1 extra on each long rest: Deep Soul) · **Height:** 181 cm",
+  "t": "**종족:** ‘순수한’ 인간 · **클래스:** 파이터 · **배경:** 사파이어 영웅(젊은 시절) · **성향:** 혼돈 선 · **계급:** 펄\n**인터페이스:** 없음(시질 링을 쓸 수 없다) · **소울 포인트:** 4(긴 휴식마다 추가 +1: 깊은 영혼) · **키:** 181 cm"
+ },
  "7f49b0e07f7c": {
   "en": "**Shortsword.** +6 to hit, 1d6+4 slashing.",
   "t": "**소검.** 명중 +6, 1d6+4 참격."
@@ -18,10 +22,6 @@
  "a8ba00cb4e90": {
   "en": "**Canon note:** in the lore, Fernan is a famous Sapphire who \"died in Hifuna\". Play him as his **young self** in a flashback/one-shot, as a look-alike, or with your table's blessing to bend canon. The West March doesn't follow the novels, so it's your call.",
   "t": "**원작 관련 메모:** 설정에서 페르난은 ‘히푸나에서 죽은’ 유명한 사파이어다. 회상이나 단편 시나리오에서 **젊은 시절의 그**로 플레이하거나, 닮은 사람으로 하거나, 테이블의 허락을 받아 원작을 비틀어라. 웨스트 마치는 소설을 따르지 않으니 당신이 정하면 된다."
- },
- "ac6e8077bfba": {
-  "en": "**People:** \"Pure\" human · **Class:** Fighter · **Background:** Sapphire Hero (young) · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 4 (+1 extra on each long rest: Deep Soul)",
-  "t": "**종족:** ‘순수한’ 인간 · **클래스:** 파이터 · **배경:** 사파이어 영웅(젊은 시절) · **성향:** 혼돈 선 · **계급:** 펄\n**인터페이스:** 없음(시질 링을 쓸 수 없다) · **소울 포인트:** 4(긴 휴식마다 추가 +1: 깊은 영혼)"
  },
  "b1ea7f1858f2": {
   "en": "Actions",

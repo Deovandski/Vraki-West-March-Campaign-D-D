@@ -7,6 +7,10 @@
   "en": "**Mood track (1–6).** At the start of each in-world day, roll a d6: on a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day they spend there.",
   "t": "**Medidor de humor (1–6).** No início de cada dia no mundo, role um d6: num 1 o humor cai 1; num 6 sobe 1. Grupos lutando lá dentro o aumentam em 1 a cada dia que passam ali."
  },
+ "0ba60257ad48": {
+  "en": "Its beasts keep to the cold, as if guarding something. Leftover experiments and the lack of people make it a strange land where Hash develops more.",
+  "t": "Suas feras ficam no frio, como se guardassem algo. Os restos de experimentos e a falta de gente fazem dela uma terra estranha onde o Hash se desenvolve mais."
+ },
  "0c814187591b": {
   "en": "Nari Caverns (under Blood)",
   "t": "Cavernas de Nari (sob Blood)"
@@ -63,6 +67,10 @@
   "en": "**Gandew law:** any dispute can become a duel. Refuse and you lose face — and in Gandew, face matters.",
   "t": "**Lei de Gandew:** qualquer disputa pode virar um duelo. Recuse e você perde o prestígio — e em Gandew o prestígio importa."
  },
+ "47a449631da4": {
+  "en": "Basically abandoned, but about 2,500 people still live there.",
+  "t": "Praticamente abandonada, mas cerca de 2.500 pessoas ainda moram lá."
+ },
  "488aff06b94b": {
   "en": "**Noise:** every loud action (combat, explosions, shouting) — roll a d6; on a 1 the worms stir and the cavern **quakes** (DC 13 Dex save or 2d6 bludgeoning and knocked prone).",
   "t": "**Barulho:** a cada ação barulhenta (combate, explosões, gritos), role um d6; num 1 os vermes se agitam e a caverna **treme** (teste de resistência de Des DC 13 ou 2d6 de concussão e caído)."
@@ -78,6 +86,10 @@
  "585cdf11ff4a": {
   "en": "Grumpy",
   "t": "Rabugento"
+ },
+ "5bfd035cdadf": {
+  "en": "The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **\"Today's Castle Mood\"** every morning.",
+  "t": "O castelo (também chamado de **Castelo Temperamental**) está vivo, é temperamental e continua rodando experimentos buhraies. Os bandidos que agem em volta dele são bandidos Wood People. A aldeia de Bahyum publica **«O Humor do Castelo Hoje»** toda manhã."
  },
  "5f63c7cf5839": {
   "en": "Walking Flesh hunt intruders; traps arm",
@@ -119,10 +131,6 @@
   "en": "**Walking Heart stones** grow here. A character who implants one (via a scientist willing to do it) becomes undead: no eating/breathing/sleep, recovers SP only through strong emotion or stabbing nari stones into the chest, takes the stone's color powers (+2 to one ability, −2 to another, per the color table in the World Lore) and its emotional flaw. **Can't be revived.** Forway treats them as soul dead and wanted.",
   "t": "As **pedras Walking Heart** crescem aqui. Um personagem que implanta uma (com um cientista disposto a fazer isso) vira morto-vivo: não come, não respira nem dorme, recupera SP só com emoções fortes ou cravando pedras de nari no peito, ganha os poderes da cor da pedra (+2 num atributo, −2 em outro, conforme a tabela de cores do World Lore) e o defeito emocional dela. **Não pode ser reanimado.** Forway o trata como morto da alma e procurado."
  },
- "90ca8855e6ca": {
-  "en": "The castle is alive, moody, and still running Buhraies experiments. Bahyum village posts **\"Today's Castle Mood\"** every morning.",
-  "t": "O castelo está vivo, é temperamental e continua rodando experimentos buhraies. A aldeia de Bahyum publica **«O Humor do Castelo Hoje»** toda manhã."
- },
  "90d4906e4123": {
   "en": "**Lukewarm Lake:** Fihi big enough to drag a person under (use Fihi stats ×2 HP, swallow on a crit).",
   "t": "**Lago Morno:** Fihi grandes o bastante para arrastar uma pessoa para o fundo (use as estatísticas de Fihi com HP ×2; engole num crítico)."
@@ -150,6 +158,10 @@
  "9cec11d2ea5a": {
   "en": "**Harming a Nari Worm or its eggs** is a crime punishable by exile to Hifuna. The Nari Extraction Coordination Office in Blood investigates every death.",
   "t": "**Ferir um Nari Worm ou seus ovos** é crime punido com exílio em Hifuna. O Escritório de Coordenação da Extração de Nari, em Blood, investiga cada morte."
+ },
+ "a68db4d6a1f1": {
+  "en": "On the website's [travel map](../Maps/README.md), tick the **Danger types** layer in the map's Layers list to see where bandits or nature are the danger along each road, and how often Hash shows (its bands, 1 Most to 5 Rarest); a road circle's notes show its danger too.",
+  "t": "No [mapa de viagem](../Maps/README.md) do site, marque a camada **Tipos de perigo** na lista de camadas do mapa para ver onde o perigo de cada estrada são os bandidos ou a natureza, e com que frequência o Hash aparece (suas faixas, de 1 Mais a 5 Mais raro); as notas de um círculo da estrada mostram o perigo dele também."
  },
  "b1ec4d793ba7": {
   "en": "Without a Sweet Sting costume (Blood and Sweetlake tailors, 2 amethysts), every hour near the nest: 1d4 Sweet Sting workers attack.",

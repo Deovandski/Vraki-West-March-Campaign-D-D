@@ -15,10 +15,6 @@
   "en": "**Free movement** between kingdoms and cities. **Adventuring is a Forway job**, organized through embassies as a decentralized army. *Sub-section 3:* adventurers may **not** punish anyone unless a Forway guard or kingdom representative authorizes it.",
   "t": "王国与城市之间**自由通行**。**冒险是福威的工作**，通过大使馆组织成一支分散的军队。*第3款：* 冒险者**不得**惩罚任何人，除非得到福威卫兵或王国代表的授权。"
  },
- "10d783a373eb": {
-  "en": "Every evening at **Monnalow**, the local captain shouts the Forway news in the public square. Weekly printouts (*Forway News*, *Forway and You*) come out on Forrday/Freeday — mostly read in Forway and Tolerideme.",
-  "t": "每天傍晚**蒙纳洛**时，当地队长会在广场上高声宣读福威的新闻。每周的印刷品（《福威新闻》《福威与你》）在福日或弗里日出版——主要在福威和托勒里德梅有人读。"
- },
  "13936f87d08c": {
   "en": "**Sundeath:** **guilty until proven innocent**; public trials and executions.",
   "t": "**桑德斯：** **未经证实无罪前，推定有罪**；公开审判和处决。"
@@ -87,10 +83,6 @@
   "en": "Blood samples are flown to Forway's **central soul repository**, so a badge can't be duplicated and a mangled corpse can still be identified.",
   "t": "血样会空运到福威的**中央灵魂库**，所以身份牌无法复制，血肉模糊的尸体也能辨认身份。"
  },
- "72ca19940638": {
-  "en": "**Emergency** (1 sapphire): invasion-level. Never used. Requires housing, feeding and arming 100 adventurers within 3 days.",
-  "t": "**紧急**（1萨菲尔）：入侵级别。从未用过。要求在3天内为100名冒险者提供住处、食物和武器。"
- },
  "760cd861ca65": {
   "en": "The Prosperity Treaty (680 A.G.)",
   "t": "繁荣条约（680 A.G.）"
@@ -110,6 +102,10 @@
  "92b46dc8ed8b": {
   "en": "Anyone can pay to post:",
   "t": "任何人都可以付费发布："
+ },
+ "950b716fc671": {
+  "en": "**Emergency** (1 sapphire): invasion-level, or any payer's hostage or kingdom-scale case. Nobody has paid for one since Forway was established. Requires housing, feeding and arming 100 adventurers within 3 days.",
+  "t": "**紧急**（1萨菲尔）：入侵级别，或任何付款人的人质案或王国规模的案件。自福威建立以来还没有人付过这个钱。需要在3天内为100名冒险者提供住处、食物和武器。"
  },
  "a2831a44a51b": {
   "en": "Cost: **1 amethyst**. Plenty of poor folk never get one — and without one you can't use embassy services.",
@@ -154,6 +150,10 @@
  "bb1da969f521": {
   "en": "**Red** = help · **Cyan** = conquered/complete · **Green** = safe/go ahead · **Yellow** = retreat. Misuse is punished. Bandits fake them to set traps.",
   "t": "**红** = 求救 · **青** = 已攻克/已完成 · **绿** = 安全/前进 · **黄** = 撤退。滥用会受罚。强盗会伪造信号设下陷阱。"
+ },
+ "c22cedab9136": {
+  "en": "Every evening at **Monnalow**, the local captain shouts the Forway news in the public square. Weekly printouts (*Forway News*, *Forway and You*) are posted outside every embassy's door on Forrday — mostly read in Forway and Tolerideme.",
+  "t": "每天傍晚**蒙纳洛**时，当地队长会在广场上高声宣读福威的新闻。每周的印刷品（《福威新闻》《福威与你》）在福日贴在每座大使馆的门外——主要在福威和托勒里德梅有人读。"
  },
  "c2a95b39cb9e": {
   "en": "Written by **Freeish Paulin**'s rebellion and three courtroom scientists — **Asa the Powerful** (Gandew), **Adrian from North Tolerideme** (Tolerideme) and **Bijura Moacir** (Sanbi) — after they overthrew their own kings to end the Greed Period. Based on Sanbi law.",

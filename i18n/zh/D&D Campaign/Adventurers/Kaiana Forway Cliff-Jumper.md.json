@@ -1,8 +1,4 @@
 {
- "09227714f03f": {
-  "en": "**People:** Human · **Class:** Sorcerer (Soul-Energy origin) · **Background:** Investor-Guild Adventurer (Cliff-Jumpers) · **Alignment:** Chaotic Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3",
-  "t": "**种族：** 人类 · **职业：** 术士（灵魂能量起源） · **背景：** 投资公会冒险者（克利夫贾珀斯） · **阵营：** 混乱中立 · **级别：** 珀尔\n**界面：** 达尔法里斯 · **灵魂点数：** 3"
- },
  "17b8a8419a92": {
   "en": "**Drunk Caster.** While drunk: spell damage +1, spell save DC −1.",
   "t": "**醉酒施法者。** 喝醉时：法术伤害+1，法术豁免DC −1。"
@@ -54,6 +50,10 @@
  "c2b878ae3ed0": {
   "en": "**Quick-Witted White Caster.** +2 to initiative. \"QWWC\" is sewn on her uniform. Everyone calls her \"AWC with Double D\" instead.",
   "t": "**机敏的白色施法者。** 先攻+2。她的制服上缝着“QWWC”。可大家都管她叫“AWC with Double D”。"
+ },
+ "ece3d49e81b2": {
+  "en": "**People:** Human · **Class:** Sorcerer (Soul-Energy origin) · **Background:** Investor-Guild Adventurer (Cliff-Jumpers) · **Alignment:** Chaotic Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3 · **Height:** 147 cm",
+  "t": "**种族：** 人类 · **职业：** 术士（灵魂能量起源） · **背景：** 投资公会冒险者（克利夫贾珀斯） · **阵营：** 混乱中立 · **级别：** 珀尔\n**界面：** 达尔法里斯 · **灵魂点数：** 3 · **身高：** 147厘米"
  },
  "f6d59ac6c2ab": {
   "en": "**White-Caster Burst (Recharge 6).** 2d6 radiant in a 10-ft radius.",

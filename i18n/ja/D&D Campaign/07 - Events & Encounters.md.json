@@ -1,4 +1,16 @@
 {
+ "000ecf387f86": {
+  "en": "Bagarisa tracks and scorched bark: a herd (2d4 Bagarisa) beds down nearby",
+  "t": "バガリサの足跡と焦げた樹皮：群れ（バガリサ2d4）が近くで寝ている"
+ },
+ "008340698936": {
+  "en": "A Forway guard boat checks badges on the river to Fork Point",
+  "t": "フォーク・ポイントへの川で、フォーウェイの衛兵の船が身分証を調べている"
+ },
+ "011ac5a354c4": {
+  "en": "Delta & Sanbi Forests (the wooded roads from Forway to Sanbi, Long Bridge and Deltacross)",
+  "t": "デルタとサンビの森（フォーウェイからサンビ、ロング・ブリッジ、デルタクロスへの森の道）"
+ },
  "02051a54e480": {
   "en": "**Push on**, thinking it's a trap. Nothing is gained or lost.",
   "t": "**先へ進む**、罠だと考えて。得るものも失うものもない。"
@@ -11,17 +23,29 @@
   "en": "**Spotting a trap:** before anyone searches, one character can make a **DC 14** Wisdom (Survival) or Intelligence (Investigation) check. On a success the DM tells them whether the camp is real or a trap. Saynas, Wozefaries and Darfaries veins grant advantage where it makes sense.",
   "t": "**罠を見抜く:** 誰かが調べる前に、1人のキャラクターが **DC 14** の【判断力】〈生存〉か【知力】〈捜査〉の判定をしてよい。成功すれば、DM は野営地が本物か罠かを教える。サイナ、ウォゼファリエス、ダルファリエスの血筋は、理にかなう場面で有利を得る。"
  },
- "04c03bf816a4": {
-  "en": "A Koalin in the grass (everyone feels dread)",
-  "t": "草むらにコアリン（全員が恐怖を感じる）"
+ "02e713f624ab": {
+  "en": "Hifuna Lakes (around Hifuna) and Badwater (the ocean east of Hifuna)",
+  "t": "ヒフナ湖群（ヒフナの周り）とバッドウォーター（ヒフナの東の大洋）"
  },
  "05c50fc377f3": {
   "en": "Hifuna People grove (1d2)",
   "t": "ヒフナピープルの木立（1d2）"
  },
+ "063df2b49a67": {
+  "en": "01–15 (the swamps are band 2; the coast, band 4)",
+  "t": "01–15（沼はバンド2、海岸はバンド4）"
+ },
+ "066222e71d0b": {
+  "en": "A Koalin at the forest's edge (everyone feels dread)",
+  "t": "森の端にコアリン（全員が恐怖を感じる）"
+ },
  "086d874806e7": {
   "en": "A Freeish Blood-group hunting party tests whether you're \"worth a damn\"",
   "t": "フリーイッシュの血のグループの狩猟隊が、君たちが「使える」かどうか試してくる"
+ },
+ "09060c6ccc95": {
+  "en": "Delta & Sanbi Forests",
+  "t": "デルタとサンビの森"
  },
  "094d424d94e9": {
   "en": "Ptaina stuns fish (and your helmsman)",
@@ -35,6 +59,14 @@
   "en": "Eerie silence — no event, but everyone feels watched from the north",
   "t": "不気味な静けさ — イベントはないが、全員が北から見られている気がする"
  },
+ "0bf2f938ec74": {
+  "en": "Sand Sea guild hunters with nets and an empty cage, on their way into the desert",
+  "t": "網と空の檻を持って砂漠へ向かうサンドシーギルドの狩人"
+ },
+ "0c94d4153ea2": {
+  "en": "A Fihi near the shore of the Tolerideme lakes",
+  "t": "トレリデメの湖の岸の近くにフィヒ"
+ },
  "0f1e4ac23dec": {
   "en": "The Fost stones in the water are also why the Tolerideme Sea, Sanbi Bay and Aldemeri Reach sit lower than their distance from Hifuna alone would put them.",
   "t": "水中のフォストストーンは、トレリデメ海、サンビ湾、アルデメリ海域が、ヒフナからの距離だけで考えるより低いバンドにある理由でもある。"
@@ -47,10 +79,6 @@
   "en": "Black Sapphire symbol scratched on a rock",
   "t": "岩に刻まれたブラックサファイアの印"
  },
- "12aafe67a085": {
-  "en": "**When:** in a region whose table has bandits (Forway Plains & Roads, Buhraies Plains, Sanbi Coast & Swamps), when the event roll comes up a sign or omen, roll a d6. On a **1**, the sign is this camp. It's rare on purpose: about once in every 36 event rolls there. The DM can also place it after a bandit row on the region table, as what the bandits left behind.",
-  "t": "**いつ:** 遭遇表に盗賊がいる地域(フォーウェイの平原と街道、ブライエス・プレーンズ、サンビの海岸と沼)で、イベントのロールが兆しや前触れになったら d6 を振る。**1** なら、その兆しはこの野営地だ。わざとまれにしてある:その地域でのイベントのロール約36回に1回。DM は地域の表の盗賊の行のあとに、盗賊が残していったものとして置いてもよい。"
- },
  "13cfb6aae192": {
   "en": "Abandoned watchtower with a dead adventurer and a half-full water skin",
   "t": "死んだ冒険者と半分残った水袋がある、打ち捨てられた見張り塔"
@@ -59,33 +87,57 @@
   "en": "Hash band",
   "t": "ハッシュバンド"
  },
- "16234851d29f": {
-  "en": "Use the region the party is crossing. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.",
-  "t": "一行が通っている地域の表を使う。データは[データ](Stat%20Blocks)にある。数は一行に合わせて調整すること。"
+ "1553a141cbc7": {
+  "en": "The type that's highest tells the DM what kind of trouble fits: bandits, or the land and weather itself. Increase the range by one more (up to 1–4, for everything together) in Slow-pace regions, at night, or if the party is loud, smelly (Bagarisa musk!) or carrying something valuable. Off the drawn routes, the DM picks the level. The DM's travel planner reads each circle's levels from the map and rolls with them.",
+  "t": "いちばん高い種類を見れば、DMはどんな厄介ごとが合うかわかる：盗賊か、土地と天気そのものか。遅いペースの地域、夜、または一行がうるさい、臭い（バガリサのじゃこう！）、何か価値あるものを運んでいる場合は、範囲をさらに1広げる（すべて合わせて1–4まで）。描かれた道の外では、DMが危険度を選ぶ。DMの旅のプランナーは、サークルごとの危険度を地図から読んでロールする。"
+ },
+ "15aa5ee9766b": {
+  "en": "**Event roll (d6):** **1** = encounter (roll on the region table) · **2** = sign or omen (tracks, smoke, a rumor, a corpse — something that hints at the region table) · **3–6** = nothing (describe the scenery or food).",
+  "t": "**イベント・ロール（d6）：** **1** ＝ 遭遇（地域の表でロール） · **2** ＝ 兆しや前触れ（足跡、煙、噂、死体 — 地域の表をほのめかす何か） · **3–6** ＝ 何もなし（景色や食事を描写する）。"
  },
  "1716e8d46d5c": {
   "en": "**1–3, real leftovers:** 2d6 × 10 pearls, 1d4 days of rations, and one piece of gear of the DM's choice. On a **1–2** on another d6, a tamed young Egua is tied behind the cart. The party can keep it (one is worth about an aquamarine, 500 pearls); a brand on its flank might lead to the merchant it was stolen from, who would pay a reward to have it back.",
   "t": "**1〜3、本物の置き去り:** 2d6 × 10 パール、1d4日分の食料、そして DM が選ぶ装備1つ。もう1回 d6 を振って **1〜2** なら、飼い慣らされた若いエグアが荷車の後ろにつながれている。一行はそれを手元に置ける(1頭でだいたいアクアマリン1枚、500パールの価値)。脇腹の焼き印をたどれば、盗まれた先の商人に行き着くかもしれず、その商人は返してもらえれば謝礼を払うだろう。"
  },
- "1732c1d7b13f": {
-  "en": "Hifuna & the Far North has no roll: its own table already brings Hash creatures.",
-  "t": "ヒフナと遥かな北にはロールがない:その地域の表にすでにハッシュの生き物が出てくる。"
+ "17a41bf5c15a": {
+  "en": "Rakuja vines at the foot of a cliff: tangy fruit, and a juice that gets you drunk",
+  "t": "崖のふもとにラクジャのつる：酸っぱい実と、飲むと酔う汁"
+ },
+ "17a9ed2c5d2b": {
+  "en": "The Plains",
+  "t": "平原"
+ },
+ "1a90921d58d4": {
+  "en": "Purplebread on the spiky bushes by the road: food for 1d4 days; rub it in sand to kill the smell",
+  "t": "道端のとげの茂みにパープルブレッド：1d4日分の食料。砂にこすりつけると臭みが消える"
+ },
+ "1aa29912e42a": {
+  "en": "A Monica Swarm on something big that died by the road (1 Monica Swarm) — beautiful from afar, gruesome up close; don't stand in it",
+  "t": "道端で死んだ何か大きなものにモニカ・スウォームが群がっている（モニカ・スウォーム1） — 遠くからは美しく、近くではおぞましい。中に立ってはいけない"
+ },
+ "1ae0ad62d934": {
+  "en": "Beer Balls bandits in the Aldemeri ruins (escorting cargo? one of them comes to camp with a proposal: [The Inside Job](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md))",
+  "t": "アルデメリの遺跡にいるビアボールズの盗賊（積み荷の護衛中？ 一人が話を持って野営地にやってくる：[内部の手引き](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md)）"
  },
  "1bf5868659d3": {
   "en": "A Walking Heart stone glinting in the rubble",
   "t": "がれきの中で光るウォーキングハートの石"
  },
+ "1cc5b38a80db": {
+  "en": "**Hash widens it.** Close to Hifuna, mutated beasts make the roads busier: on a circle in **Hash band 1 (Most)**, increase the range by two; in **band 2 (Often)**, by one; bands 3 to 5 change nothing. It counts even when the DM picks the level.",
+  "t": "**ハッシュが範囲を広げる。** ヒフナの近くでは変異した魔獣が道を騒がせる：**ハッシュバンド1（最多）** のサークルでは範囲を2広げ、**バンド2（多い）** では1広げる。バンド3〜5では変わらない。DMが危険度を選ぶ場合にも数える。"
+ },
  "1d94fa5e7b51": {
   "en": "On any wagon or cargo escort, a go-between may offer the party a cut for helping the bandits rob the wagon they're guarding. Roll a d6 at departure (offer on a **1**), or swap it in for a night encounter, once per escort. Full rules: [The Inside Job](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md).",
   "t": "荷馬車や積み荷の護衛中、仲介役が一行に、守っている荷馬車を盗賊が襲う手助けをすれば分け前をやると持ちかけてくることがある。出発時にd6を振る（**1**で申し出）か、夜の遭遇の代わりにする。護衛1回につき1回まで。ルールの全文：[内部の手引き](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md)。"
  },
+ "1dbf9d7151bc": {
+  "en": "01–10 (on other waters, use their band below)",
+  "t": "01–10（ほかの水域では、下のバンドを使う）"
+ },
  "1e45d3804d15": {
   "en": "A stray Egua that loves whoever feeds it",
   "t": "餌をくれる人なら誰にでもなつく迷いエグア"
- },
- "1f6e45cce440": {
-  "en": "Sanbi Coast & Swamps (Sanbi, Long Bridge, Aldemeri, Cruro, Tastyleaf)",
-  "t": "サンビの海岸と沼（サンビ、ロング・ブリッジ、アルデメリ、クルロ、テイスティリーフ）"
  },
  "1feab6f19005": {
   "en": "**Search it.** Roll a d6 for what the camp really is (the DM rolls it when the camp appears, in secret):",
@@ -102,6 +154,14 @@
  "22b0f27c7a28": {
   "en": "Blue Wozens \"donation\" checkpoint (1 boss + 1d4+2 bandits) — they'd rather take your balls than your life (escorting cargo? they may make an offer instead: [The Inside Job](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md))",
   "t": "ブルーウォゼンズの「寄付」の検問（頭目1＋盗賊1d4+2） — 命より君のボールが欲しい連中だ（積み荷の護衛中？ 代わりに話を持ちかけてくるかもしれない：[内部の手引き](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md)）"
+ },
+ "22ff2b8e1cc1": {
+  "en": "Buzeta and Gosutam trees in fruit: food for 1d4 days (open a Gosutam wrong and it turns bitter)",
+  "t": "実を付けたブゼタとゴスタムの木：1d4日分の食料（ゴスタムは開け方を間違えると苦くなる）"
+ },
+ "23f165017552": {
+  "en": "A feral Brunto raids the packs at night (1)",
+  "t": "野生のブルントが夜に荷物を荒らす（1）"
  },
  "249fc620635b": {
   "en": "Old Fuhrair gamblers with a \"foolproof\" claim map",
@@ -123,13 +183,13 @@
   "en": "Region tables (d12)",
   "t": "地域の表（d12）"
  },
- "27dcdf3d3fee": {
-  "en": "A Fihi-infested reef",
-  "t": "フィヒがはびこる岩礁"
- },
  "28c99cfa5041": {
   "en": "5, Rarest",
   "t": "5、最もまれ"
+ },
+ "2c39666a1b54": {
+  "en": "Roll on the road's own table instead",
+  "t": "代わりに、その道自身の表でロールする"
  },
  "2c647e1774d8": {
   "en": "Brunto stowaway (Endlessfog)",
@@ -139,6 +199,10 @@
   "en": "Crazed Muckman wandering, ignoring you unless provoked",
   "t": "クレイズド・マックマンがうろついている。挑発しない限り無視する"
  },
+ "2ced1600a207": {
+  "en": "Blue Wozens on the bank wave the boat in for a \"donation\" (1 boss + 1d4+2 bandits)",
+  "t": "岸のブルーウォゼンズが「寄付」を求めて船を手招きする（頭目1＋盗賊1d4+2）"
+ },
  "2f2be1bda092": {
   "en": "Fatupari launches out of a tree",
   "t": "ファトゥパリが木から飛びかかってくる"
@@ -146,6 +210,10 @@
  "2f4d08c5f643": {
   "en": "A Fanchaki swarm stampedes through camp",
   "t": "ファンチャキの群れが野営地を駆け抜ける"
+ },
+ "305fc1a40b06": {
+  "en": "Tyr in the damp: brush it and DC 13 Con save or paralyzed for 1 minute",
+  "t": "湿気の中にティル：触れると、DC 13の【耐久力】セーヴに失敗すると1分間麻痺"
  },
  "307cd2673845": {
   "en": "Events & Encounters",
@@ -175,6 +243,10 @@
   "en": "Crocus pair invisible in the reeds (2)",
   "t": "葦の中に姿を消したクロッカスの二頭組（2）"
  },
+ "39c5dc34955a": {
+  "en": "Lolish roots under the sand: dug up, they make a warm drink for the cold desert night",
+  "t": "砂の下にロリッシュの根：掘り出せば、寒い砂漠の夜の温かい飲み物になる"
+ },
  "3b1ae16b7cbc": {
   "en": "Smugglers with banned gels",
   "t": "禁止ジェルを持った密輸人"
@@ -187,10 +259,6 @@
   "en": "A Wozefaries baby glides down from the Goodbye Cliff (if near Gandew)",
   "t": "ウォゼファリエスの赤ん坊がグッバイ・クリフから滑空してくる（ガンデューの近くなら）"
  },
- "3edff9ca9ae2": {
-  "en": "Aldemeri bandits in the ruins (escorting cargo? one of them comes to camp with a proposal: [The Inside Job](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md))",
-  "t": "遺跡にいるアルデメリの盗賊（積み荷の護衛中？ 一人が話を持って野営地にやってくる：[内部の手引き](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md)）"
- },
  "3ee29ff54486": {
   "en": "A giant Sanbi fish rises and stares at the oldest person aboard",
   "t": "巨大なサンビの魚が浮かび上がり、船上でいちばん年長の者をじっと見つめる"
@@ -199,13 +267,29 @@
   "en": "Gandew guard alone on patrol, helmet locked; silent",
   "t": "兜を固定し、一人で巡回するガンデューの衛兵。無言"
  },
+ "40c919607d2a": {
+  "en": "Freeish Forests (Freeish, Blood, Deltacross, Ganyrami, Midridge, Sweetlake and the Nari Mountains)",
+  "t": "フリーイッシュの森（フリーイッシュ、ブラッド、デルタクロス、ガニラミ、ミッドリッジ、スイートレイク、ナリ山脈）"
+ },
+ "40f7726b05a0": {
+  "en": "Fog on the pass: Survival DC 13 or +1 day",
+  "t": "峠の霧：DC 13の〈生存〉に失敗すると+1日"
+ },
  "420c4ce05c9c": {
   "en": "Sanbi guards fishing off duty; offer to share",
   "t": "非番で釣りをしているサンビの衛兵。分けてくれると言う"
  },
+ "423228128d50": {
+  "en": "Lakes & Rivers",
+  "t": "湖と川"
+ },
  "42ac971f5d83": {
   "en": "Tolerideme Sea (the lakes on the plateau), the Forkwaters (the rivers west and south of Forway), Newland Crossing (the open ocean east)",
   "t": "トレリデメ海(台地の上の湖)、フォークウォーターズ(フォーウェイの西と南の川)、ニューランド航路(東の外洋)"
+ },
+ "4307ec5cc167": {
+  "en": "Culuim (1d4) in the shallows (the Freeish lakes and Sweetlake)",
+  "t": "浅瀬にクルイム（1d4）（フリーイッシュの湖とスイートレイク）"
  },
  "442f7a4b8526": {
   "en": "Ganyrami squatters offer a \"contract\" — no badges involved",
@@ -214,6 +298,10 @@
  "46a846908c1d": {
   "en": "3, Sometimes",
   "t": "3、ときどき"
+ },
+ "46e36393adea": {
+  "en": "Gandew Desert",
+  "t": "ガンデュー砂漠"
  },
  "490d89e868ae": {
   "en": "Special event: A bandit camp left behind",
@@ -231,6 +319,10 @@
   "en": "Sandstorm: lost for a day unless DC 15 Survival",
   "t": "砂嵐：DC 15の〈生存〉に成功しなければ1日迷う"
  },
+ "4b849daf9c4f": {
+  "en": "Lansha herd (2d4)",
+  "t": "ランシャの群れ（2d4）"
+ },
  "4ea1b0bf7f16": {
   "en": "Night Wozens (1d3) stalk the camp",
   "t": "夜のウォゼン（1d3）が野営地をうかがう"
@@ -238,6 +330,10 @@
  "4fa889e9c34f": {
   "en": "Toleridemian patrol in a big lazy pack; they won't negotiate",
   "t": "大人数でのんびり動くトレリデメの巡回隊。交渉には応じない"
+ },
+ "521bf0b1c001": {
+  "en": "Fuhrair Mountains (Fuhrair, Old Fuhrair, the pass to Flatland, and the mountains down toward Freeish)",
+  "t": "フライア山脈（フライア、オールド・フライア、フラットランドへの峠、そしてフリーイッシュのほうへ下る山々）"
  },
  "545d8f98b8c7": {
   "en": "Newland driftwood carved with giant-sloth claw marks",
@@ -251,21 +347,49 @@
   "en": "Cruro tribal hunters (1d4+1); smart ones draw first, dumb ones bite first",
   "t": "クルロの部族の狩人（1d4+1）。賢いのは先に武器を抜き、愚かなのは先に噛みつく"
  },
- "5520ba833739": {
-  "en": "Lansha herd (1d3)",
-  "t": "ランシャの群れ（1d3）"
+ "598f4cbb1ef5": {
+  "en": "A ring of Panita mushrooms: extremely toxic (Forway uses it to punish, so it's legal to carry)",
+  "t": "パニータのキノコの輪：猛毒（フォーウェイが刑罰に使うので、持ち歩くのは合法）"
+ },
+ "5acef55c4487": {
+  "en": "PPs members interrogating a frightened man",
+  "t": "おびえる男を尋問するPPsの構成員"
  },
  "5bb2a0ccd2d5": {
   "en": "A broken merchant wagon; the merchant swears it was \"an accident\" (ambush 50%)",
   "t": "壊れた商人の荷馬車。商人は「事故だった」と言い張る（50%で待ち伏せ）"
  },
- "5fd86e8c3566": {
-  "en": "Hifuna & the Far North",
-  "t": "ヒフナと遥かな北"
+ "5ceb5268a519": {
+  "en": "Travelers on a passing boat: swap gossip (roll a rumor)",
+  "t": "すれ違う船の旅人：噂話を交換する（噂をロール）"
+ },
+ "5d4f91989c9a": {
+  "en": "Hash Wooly (template) — Fuhrair has Hash troubles of its own, not Hifuna's",
+  "t": "ハッシュのウーリー（テンプレート） — フライアにはヒフナのものではない独自のハッシュの問題がある"
+ },
+ "606c78c71289": {
+  "en": "A patch of Lakata: a key gel ingredient, and dangerous to the heart if eaten",
+  "t": "ラカタの茂み：ジェルの大事な材料で、食べると心臓に危険"
+ },
+ "6100cd4dab97": {
+  "en": "Woodland",
+  "t": "ウッドランド"
+ },
+ "610d31219c7f": {
+  "en": "A Darfaries coming down the pass says to get the umbrellas out (\"if a Darfaries tells you to buy an umbrella, buy one\"): the weather turns in 1 shift",
+  "t": "峠を下りてきたダルファリエスが傘を出せと言う（「ダルファリエスに傘を買えと言われたら、買え」）：1シフトで天気が変わる"
  },
  "620dcdf4f2d4": {
   "en": "Zico with his journal (he's lost, and happy to see you)",
   "t": "日誌を持ったジコ（迷子で、君たちに会えて大喜び）"
+ },
+ "62170f630f62": {
+  "en": "A wild desert Yabuca: tough shell, sour taste, but tons of water inside (a day's water for one, if someone cracks it)",
+  "t": "野生の砂漠のヤブカ：殻は硬く味は酸っぱいが、中には水がたっぷり（誰かが割れば、1人1日分の水）"
+ },
+ "632ac3c874d1": {
+  "en": "Hifuna has no roll: its own table already brings Hash creatures.",
+  "t": "ヒフナにはロールがない:その地域の表にすでにハッシュの生き物が出てくる。"
  },
  "63c12ce39c40": {
   "en": "Hifuna's radiation leeched into the ocean, mostly east of Hifuna, and spread through the ecosystem over time; and nothing controls who goes in or out of Hifuna. So any fauna or beast, fish included, can turn up as its **Hash** variant anywhere, more rarely the farther from Hifuna. Plants too.",
@@ -275,13 +399,21 @@
   "en": "On a long trip by land, the party comes across a camp that bandits left in a hurry: a cold fire, a cart with a broken wheel, packs scattered in the grass. Sometimes a tamed Egua is still tied behind the cart. It could be loot left behind, or bait.",
   "t": "陸路の長旅で、一行は盗賊が慌てて捨てていった野営地に出くわす。冷えた焚き火、車輪の壊れた荷車、草むらに散らばった荷物。荷車の後ろに、飼い慣らされたエグアがまだつながれていることもある。置き去りの戦利品かもしれないし、罠かもしれない。"
  },
+ "65a4a40f7bca": {
+  "en": "Cruro Swamps & Sanbi Coast",
+  "t": "クルロ沼沢地とサンビの海岸"
+ },
+ "65eef095381a": {
+  "en": "Lakes & Rivers (by boat: up the Forkwaters from Deltacross, Fost Run by Waterfall, and the lakes)",
+  "t": "湖と川（船で：デルタクロスからフォークウォーターズを上り、ウォーターフォールのそばのフォスト川、そして湖）"
+ },
+ "666e518fa908": {
+  "en": "Sand blows in off the desert, weaker than out in the open: lost for half a day unless DC 12 Survival",
+  "t": "砂漠から砂が吹き込む。開けた場所よりは弱い：DC 12の〈生存〉に失敗すると半日道に迷う"
+ },
  "685addd5cfe7": {
   "en": "1, Most",
   "t": "1、最多"
- },
- "693417767245": {
-  "en": "**Event roll (d6):** **1** = encounter (roll on the region table) · **2** = sign or omen (tracks, smoke, a rumor, a corpse — something that hints at the region table) · **3–6** = nothing (describe the scenery or food).\nIncrease the chance (1–2 = encounter) in Slow-pace regions, at night, or if the party is loud, smelly (Bagarisa musk!) or carrying something valuable.",
-  "t": "**イベント・ロール（d6）：** **1** ＝ 遭遇（地域の表でロール） · **2** ＝ 兆しや前触れ（足跡、煙、噂、死体 — 地域の表をほのめかす何か） · **3–6** ＝ 何もなし（景色や食事を描写する）。\n遅いペースの地域、夜、または一行がうるさい、臭い（バガリサのじゃこう！）、何か価値あるものを運んでいる場合は、確率を上げる（1–2 ＝ 遭遇）。"
  },
  "694bd1f2f8d5": {
   "en": "A vassal village walled with paralyzed Wood People asks for help",
@@ -299,6 +431,14 @@
   "en": "**Morning** and **Afternoon** shifts: roll if you want (or skip them).",
   "t": "**朝**と**午後**の時間帯：ロールしたければする（飛ばしてもよい）。"
  },
+ "7134e27c3400": {
+  "en": "A Soreno colony in an old mine shaft; their squeaks carry far (someone may be listening)",
+  "t": "古い鉱山の縦穴にソレノの群れ。鳴き声は遠くまで届く（誰かが聞いているかもしれない）"
+ },
+ "72e77bbcfc12": {
+  "en": "Highest level on the circle",
+  "t": "サークルのいちばん高い危険度"
+ },
  "7933e1c26464": {
   "en": "Sanbi fishers in trouble",
   "t": "困っているサンビの漁師"
@@ -307,17 +447,21 @@
   "en": "A Sundeath patrol looking for someone guilty (that could be you)",
   "t": "誰か有罪の者を探しているサンデスの巡回隊（君かもしれない）"
  },
+ "7b7b7bd173d6": {
+  "en": "Woodland (the south-west forests past Sweetlake, off the map's edge)",
+  "t": "ウッドランド（スイートレイクの先、地図の端の外にある南西の森）"
+ },
  "7c92c3c4192b": {
   "en": "**A legend:** when a roll comes up Hash, roll a d20. On a **1**, the creature is one of the handful of Hash creatures that became legends: 150% to 200% the size of an adult, with a name and a story. Apply the template, then give it maximum HP, +2 AC and one Legendary Resistance (once a day, turn a failed save into a success). Every embassy nearby has a bounty out on it.",
   "t": "**伝説:** ロールでハッシュになったら d20 を振る。**1** なら、その生き物は伝説になったわずかなハッシュの1体だ:大人の150%〜200%の大きさで、名前と物語を持つ。テンプレートを適用し、さらに最大 HP、AC +2、そして伝説的抵抗1回(1日1回、失敗したセーヴを成功にする)を与える。近くのどの大使館もその首に賞金をかけている。"
  },
- "7d2b5916d0f3": {
-  "en": "Forway Plains & Roads (around Forway, Long Bridge and the main roads)",
-  "t": "フォーウェイの平原と街道（フォーウェイ、ロング・ブリッジ、主要街道の周辺）"
- },
  "7dd5936127c5": {
   "en": "Hash on a d100",
   "t": "d100 でハッシュになる目"
+ },
+ "7de191418e34": {
+  "en": "1 Low",
+  "t": "1 低"
  },
  "7f1af2ce78c5": {
   "en": "**Hash plants:** when the party hunts or forages in one of these regions, roll the same d100. On a hit, some of what they gathered is Hash: bigger, lopsided, an odd color, a rotten metallic smell. A DC 12 Wisdom (Survival) or Intelligence (Nature) check spots it. Hash plants are unfit to eat, like Hash meat: eating them gives 1 **Exposure** (see [Dangerous Places](08%20-%20Dangerous%20Places.md)).",
@@ -327,13 +471,33 @@
   "en": "**6, the camp is rigged:** a snare or a hidden pit under the packs. The searcher makes a **DC 13 Dexterity saving throw** or falls 10 feet (1d6 bludgeoning) or is caught (restrained; DC 13 Strength to break free). The noise brings the bandits back on a 1–3 on a d6.",
   "t": "**6、野営地は罠:** 荷物の下にくくり罠か隠し穴。調べた者は **DC 13 の【敏捷力】セーヴィング・スロー** をし、失敗すれば10フィート落ちる(1d6 殴打)か捕まる(拘束状態。抜け出すには DC 13 の【筋力】)。その物音で、d6 が 1〜3 なら盗賊が戻ってくる。"
  },
- "82b003aa5aed": {
-  "en": "Lukewarm Lake Fihi near the shore",
-  "t": "岸の近くにぬるま湖のフィヒ"
+ "81046ce55741": {
+  "en": "Yuytas with plump rears: a good harvest this year (one screams like a dying human when stepped on)",
+  "t": "お尻の丸々としたユイタたち：今年は豊作だ（1匹は踏まれると死にかけの人間のような悲鳴を上げる）"
+ },
+ "8371b772f144": {
+  "en": "Sea & Islands (Triangle, Endlessfog, Cocona Island, Sandwich and the sea lanes)",
+  "t": "海と島々（トライアングル、エンドレスフォグ、ココナ島、サンドイッチと航路）"
  },
  "8497d6a258ed": {
   "en": "Teefyro wandering down from Hifuna (near Tastyleaf)",
   "t": "ヒフナから下りてきたティーフィロ（テイスティリーフ近く）"
+ },
+ "85da84cf934c": {
+  "en": "Emerenthy glowing by the road at night: a free torch, and its stalks eat like celery",
+  "t": "夜の道端で光るエメレンシー：ただのたいまつで、茎はセロリのように食べられる"
+ },
+ "86eb394c9163": {
+  "en": "The boat runs aground: DC 13 Strength (Athletics) to free it, or lose a shift",
+  "t": "船が座礁する：DC 13の【筋力】〈運動〉で抜け出す。失敗すると1シフト失う"
+ },
+ "86f74f31a302": {
+  "en": "Barina frogs in a coastal pond — toxic gas",
+  "t": "海岸の池のバリナガエル — 毒ガス"
+ },
+ "87351d7bcb41": {
+  "en": "Fuhrair Mountains",
+  "t": "フライア山脈"
  },
  "87b00c3952f5": {
   "en": "Bahyum's mood rises 1 (see Dangerous Places)",
@@ -347,13 +511,13 @@
   "en": "Triangle patrol boat insists everyone bathroom-syncs",
   "t": "トライアングルの巡視船が、全員トイレの時間をそろえろと言い張る"
  },
+ "8eb3c5edd04e": {
+  "en": "**When:** in a region whose table has bandits (The Plains, Delta & Sanbi Forests, Buhraies Plains, Cruro Swamps & Sanbi Coast), when the event roll comes up a sign or omen, roll a d6. On a **1**, the sign is this camp. It's rare on purpose: about once in every 36 event rolls there. The DM can also place it after a bandit row on the region table, as what the bandits left behind.",
+  "t": "**いつ:** 遭遇表に盗賊がいる地域(平原、デルタとサンビの森、ブライエス・プレーンズ、クルロ沼沢地とサンビの海岸)で、イベントのロールが兆しや前触れになったら d6 を振る。**1** なら、その兆しはこの野営地だ。わざとまれにしてある:その地域でのイベントのロール約36回に1回。DM は地域の表の盗賊の行のあとに、盗賊が残していったものとして置いてもよい。"
+ },
  "8f0b0216d31e": {
   "en": "Flinga circling low — and something small and wooden riding it",
   "t": "低く旋回するフリンガ — そして、それに乗った小さな木の何か"
- },
- "91b72d1fc441": {
-  "en": "Wooly herd up in the cold heights",
-  "t": "寒い高地にいるウーリーの群れ"
  },
  "92c6bc2c8b51": {
   "en": "Sweet Sting workers (near Sweetlake): don't swat",
@@ -363,13 +527,13 @@
   "en": "Teefyro pack (1d3)",
   "t": "ティーフィロの群れ（1d3）"
  },
- "930d3b1a6f69": {
-  "en": "Pussy Power members interrogating a frightened man",
-  "t": "おびえる男を尋問するプッシーパワーの構成員"
- },
  "932a3527f08c": {
   "en": "A ruined Forway science station",
   "t": "廃墟になったフォーウェイの科学観測所"
+ },
+ "9452ae088c1f": {
+  "en": "2 Watch out",
+  "t": "2 要注意"
  },
  "953e3ab50a70": {
   "en": "Pink Winga flock — beautiful, territorial",
@@ -378,6 +542,10 @@
  "961f1be63301": {
   "en": "During Graveyard, characters on watch roll Wisdom (Perception) when an encounter comes. Sleepers wake up at the start of round 2 (or round 1 if a watcher shouts). Saynas, Wozefaries and Darfaries veins help: grant advantage where it makes sense.",
   "t": "深夜のあいだ、遭遇が起きたら見張りのキャラクターは【判断力】〈知覚〉判定を行う。眠っている者は第2ラウンドの開始時に目を覚ます（見張りが叫べば第1ラウンド）。サイナ、ウォゼファリエス、ダルファリエスの血管は役に立つ：理にかなう場面では有利を与えよう。"
+ },
+ "9642b97b0b16": {
+  "en": "01–05 (band 2 around Fuhrair and its pass to Flatland: Fuhrair has its own Hash, not Hifuna's)",
+  "t": "01–05（フライアの周りとフラットランドへの峠はバンド2：フライアにはヒフナのものではない独自のハッシュがいる）"
  },
  "966bf9a474fa": {
   "en": "Cinika swarm flees east — storm in 1 shift",
@@ -391,9 +559,13 @@
   "en": "Half-Cruro recruiters negotiating with a frightened Cruro",
   "t": "おびえるクルロと交渉するハーフ・クルロの勧誘員"
  },
- "a0e636580696": {
-  "en": "**4–5, the bandits come back:** they were only gone to fetch help. Use that region's bandit row (Blue Wozens, Wood People bandits or Aldemeri bandits), arriving while the party is busy with the packs. If anyone kept watch, a DC 13 Wisdom (Perception) check hears them coming.",
-  "t": "**4〜5、盗賊が戻ってくる:** 仲間を呼びに行っていただけだった。その地域の盗賊の行(ブルーウォゼンズ、ウッドピープルの盗賊、アルデメリの盗賊)を使い、一行が荷物に気を取られている間に到着する。見張りを立てていたなら、DC 13 の【判断力】〈知覚〉判定で近づく音が聞こえる。"
+ "9a286af2af41": {
+  "en": "Fost stones glinting on the bed of Fost Run: the reason no Hash fish swim here",
+  "t": "フォスト川の川底できらめくフォストストーン：ここにハッシュの魚がいない理由だ"
+ },
+ "a02fc7fd512f": {
+  "en": "**4–5, the bandits come back:** they were only gone to fetch help. Use that region's bandit row (Blue Wozens, Beer Balls or Wood People bandits), arriving while the party is busy with the packs. If anyone kept watch, a DC 13 Wisdom (Perception) check hears them coming.",
+  "t": "**4〜5、盗賊が戻ってくる:** 仲間を呼びに行っていただけだった。その地域の盗賊の行(ブルーウォゼンズ、ビアボールズ、ウッドピープルの盗賊)を使い、一行が荷物に気を取られている間に到着する。見張りを立てていたなら、DC 13 の【判断力】〈知覚〉判定で近づく音が聞こえる。"
  },
  "a0ee6168f2e2": {
   "en": "A Hash creature of the DM's choice",
@@ -407,41 +579,73 @@
   "en": "Darfaries \"dungeon party\" crawling out of a tunnel, drunk and challenging anyone",
   "t": "トンネルから這い出してきた、酔っぱらって誰彼かまわず挑むダルファリエスの「ダンジョン・パーティー」"
  },
+ "a37cc44ab2bd": {
+  "en": "The Desert's Edge",
+  "t": "砂漠の端"
+ },
+ "a5df34d5955c": {
+  "en": "Fishers on the bank trade news for a share of the catch",
+  "t": "岸の釣り人が、獲物の分け前と引き換えに情報をくれる"
+ },
+ "a81b4c220625": {
+  "en": "Thin, cold air up high: without warm gear, DC 12 Con save or 1 level of exhaustion until you come down",
+  "t": "高所の薄く冷たい空気：防寒具がなければ、DC 12の【耐久力】セーヴに失敗すると下りるまで消耗1レベル"
+ },
  "a86a7a74a0a0": {
   "en": "Flinga overhead (an omen in winter)",
   "t": "頭上にフリンガ（冬なら凶兆）"
  },
- "a9f603c6f080": {
-  "en": "Trunk People light up the trees — curious, then protective if you damage a soul tree",
-  "t": "トランクピープルが木々を照らす — 好奇心旺盛だが、ソウルツリーを傷つけると守りに入る"
+ "a91bf976efa5": {
+  "en": "Rockfall on the pass (DC 13 Dex save or 2d10 bludgeoning)",
+  "t": "峠で落石（DC 13の【敏捷力】セーヴに失敗すると2d10の殴打）"
  },
- "aaf0a405d448": {
-  "en": "**The Hash roll:** when an encounter brings fauna or beasts (not people), roll a d100 once for the group. On the region's number or lower, they're Hash: use the [Hash template](Stat%20Blocks/Beasts.md). The travel planner rolls it for you.",
-  "t": "**ハッシュのロール:** 遭遇で動物や魔獣が出たら(人は除く)、その群れについて d100 を1回振る。地域の数値以下なら、それらはハッシュだ:[ハッシュのテンプレート](Stat%20Blocks/Beasts.md)を使う。旅のプランナーは自動で振ってくれる。"
+ "a96c40496236": {
+  "en": "Beer Balls bandits on the Deltacross trails (1 boss + 1d4+1 bandits)",
+  "t": "デルタクロスの小道にビアボールズの盗賊（頭目1＋盗賊1d4+1）"
+ },
+ "abe70fc7d93b": {
+  "en": "Ptaina in the Shared Delta scrambling every compass",
+  "t": "シェアード・デルタで羅針盤をすべて狂わせるプタイナ"
  },
  "ac3baf674787": {
   "en": "Fake green signal smoke ahead (bandit trap)",
   "t": "前方に偽の緑の合図の煙（盗賊の罠）"
  },
+ "ae75ec76db78": {
+  "en": "A Freeish Blood-group hunting party (on the roads out of Sundeath toward Blood) tests whether you're \"worth a damn\"",
+  "t": "フリーイッシュの血のグループの狩猟隊（サンデスからブラッドへの道で）が、君たちが「使える」かどうか試してくる"
+ },
  "b26d39e00d8c": {
   "en": "Elevator queue at Waterfall: Sanbians first, Toleridemians wait",
   "t": "ウォーターフォールの昇降機の行列：サンビ人が先、トレリデメ人は後回し"
+ },
+ "b389900ed488": {
+  "en": "**The Hash roll:** when an encounter brings fauna or beasts (not people), roll a d100 once for the group. On the number for the ground the party is on, or lower, they're Hash: use the [Hash template](Stat%20Blocks/Beasts.md). The travel planner rolls it for you.",
+  "t": "**ハッシュのロール:** 遭遇で動物や魔獣が出たら(人は除く)、その群れについて d100 を1回振る。一行がいる土地の数値以下なら、それらはハッシュだ:[ハッシュのテンプレート](Stat%20Blocks/Beasts.md)を使う。旅のプランナーは自動で振ってくれる。"
+ },
+ "b3ba7134b1ca": {
+  "en": "Gandew Desert (Gandew and the open desert between Flatland, Gandew and Sundeath: the golden circles on the travel map)",
+  "t": "ガンデュー砂漠（ガンデューと、フラットランド、ガンデュー、サンデスのあいだの開けた砂漠：旅の地図の金色のサークル）"
  },
  "b416b6a42e5c": {
   "en": "Special event: The Inside Job",
   "t": "特別イベント：内部の手引き"
  },
- "b5dd9f694f0c": {
-  "en": "Barina frogs in a pond — toxic gas",
-  "t": "池のバリナガエル — 毒ガス"
- },
- "b7eceba842aa": {
-  "en": "Desert (Gandew, Flatland, Sundeath, Old Fuhrair)",
-  "t": "砂漠（ガンデュー、フラットランド、サンデス、オールド・フライア）"
+ "b4a650aa2828": {
+  "en": "Sweet Sting workers skimming the water (on Sweetlake): don't swat",
+  "t": "水面をかすめるスイートスティングの働き蜂（スイートレイクで）：はたいてはいけない"
  },
  "b811b9280caa": {
   "en": "Hash Wozen pack",
   "t": "ハッシュのウォゼンの群れ"
+ },
+ "b93a5795437c": {
+  "en": "Nothing",
+  "t": "何もなし"
+ },
+ "badee1b7219b": {
+  "en": "Sanbi guards (1d4+2) check badges on the road into Sanbi",
+  "t": "サンビの衛兵（1d4+2）が、サンビに入る道で身分証を調べている"
  },
  "bb7318a26955": {
   "en": "**The players choose:**",
@@ -459,6 +663,10 @@
   "en": "Sand Worm ambush (DC 15 Perception, or a Sayna, to notice)",
   "t": "サンドワームの待ち伏せ（気づくにはDC 15の〈知覚〉かサイナが必要）"
  },
+ "c04fb64bc828": {
+  "en": "Cruro Swamps & Sanbi Coast (Sanbi, Aldemeri, Cruro, Tastyleaf, and the swamps between them)",
+  "t": "クルロ沼沢地とサンビの海岸（サンビ、アルデメリ、クルロ、テイスティリーフとそのあいだの沼）"
+ },
  "c29e095b486e": {
   "en": "A drunk Toleridemian toastmaster insists you toast for hours",
   "t": "酔ったトレリデメの乾杯役が、何時間も乾杯しろと言い張る"
@@ -471,9 +679,25 @@
   "en": "Use normal **initiative**. (The Alpha campaign's \"turns based on AC\" is retired.)",
   "t": "通常の**イニシアチブ**を使う。（アルファ版キャンペーンの「ACによる手番」は廃止。）"
  },
+ "c9d619c73392": {
+  "en": "Culuim (1d4) in a pond by the road: cheap Freeish street food, if you cook them right",
+  "t": "道端の池にクルイム（1d4）：うまく料理すれば、フリーイッシュの安い屋台料理"
+ },
+ "cbcd0d4f9c33": {
+  "en": "Wooly herd up in the cold heights; a dying one's scream carries for kilometers",
+  "t": "寒い高地にウーリーの群れ。死にかけの1頭の叫びは何キロメートルも先まで届く"
+ },
+ "cc13dbde4044": {
+  "en": "The Desert's Edge (the transitional zone where the Gandew desert meets the grass and the trees: the yellow circles out of Flatland and Sundeath, and the road from Sundeath to Midridge)",
+  "t": "砂漠の端（ガンデュー砂漠が草と木々に出会う移行帯：フラットランドとサンデスから出る黄色いサークルと、サンデスからミッドリッジへの道）"
+ },
  "cc2cac26af1b": {
   "en": "Sand Sea guild hunters with nets and an empty cage",
   "t": "網と空の檻を持ったサンドシーギルドの狩人"
+ },
+ "cc35549c1aca": {
+  "en": "Trunk People light up the trees — curious, then protective if you damage their trees",
+  "t": "トランクピープルが木々を照らす — 好奇心旺盛だが、彼らの木を傷つけると守りに入る"
  },
  "ccdca60dbea8": {
   "en": "Black Magina sleepers — drugged travelers asleep in a clearing",
@@ -483,17 +707,37 @@
   "en": "Forway guard patrol (1d4+2 guards) asks for badges; superiority complex included",
   "t": "フォーウェイの衛兵の巡回（1d4+2人）が身分証を求める。優越感つき"
  },
+ "d2c86225b227": {
+  "en": "A Forway courier Winga rests on a branch, a letter on its leg; killing it is a crime",
+  "t": "フォーウェイの伝書ウィンガが、足に手紙を付けて枝で休んでいる。殺すのは犯罪だ"
+ },
  "d31f012a863a": {
   "en": "Walking Flesh (1) standing perfectly still in a field",
   "t": "畑の中で微動だにしないウォーキング・フレッシュ（1）"
  },
- "d5fb40184df9": {
-  "en": "Buhraies Plains (Tolerideme, Bahyum, Wingarest, Waterfall)",
-  "t": "ブライエス・プレーンズ（トレリデメ、バヒュム、ウィンガレスト、ウォーターフォール）"
+ "d517e31f6555": {
+  "en": "Buhraies Plains (Tolerideme, Bahyum, Wingarest, Waterfall and the Tolerideme Sea, up on the plateau)",
+  "t": "ブライエス・プレーンズ（台地の上のトレリデメ、バヒュム、ウィンガレスト、ウォーターフォール、トレリデメ海）"
  },
- "d904aa4c8e24": {
-  "en": "Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater (around Endlessfog), the Shared Delta, the Midridge Ponds, Boiling Lake",
-  "t": "サンビ湾、アルデメリ海域、ミッドウォーター、デルタマウス、アザーサイド海峡、フォグウォーター(エンドレスフォグの周り)、シェアード・デルタ、ミッドリッジ池沼、ボイリング湖"
+ "d54bdca0a20e": {
+  "en": "**Danger sets the range.** Every road circle on the [travel map](../Maps/README.md) has two danger levels from the lore, for **bandits** and **nature**: 1 Low, 2 Watch out, 3 High, and a **Hash band**, 1 Most to 5 Rarest (tick the Danger types layer to see them, or press a circle). The circle's highest level sets the encounter range:",
+  "t": "**危険度で範囲が決まる。** [旅の地図](../Maps/README.md)の道のサークルにはすべて、世界観による**盗賊**と**自然**の二つの危険度（1 低、2 要注意、3 高）と、1 最多から5 最もまれまでの**ハッシュバンド**がある（「危険の種類」のレイヤーをチェックするか、サークルを押すと見られる）。サークルのいちばん高い危険度で遭遇の範囲が決まる："
+ },
+ "d5fdbd3c44d0": {
+  "en": "A pair of rocks where there were none yesterday, and a sweet-smelling steam drawing the fish in: a Gufajira's open jaws. Row away (DC 13 Wisdom (Survival) to know it in time, or the boat drifts in)",
+  "t": "昨日はなかった二つの岩と、魚を引き寄せる甘い匂いの湯気：グファジラの開いた口だ。漕いで離れろ（気づくのが間に合うにはDC 13の【判断力】〈生存〉、失敗すると船が流され込む）"
+ },
+ "d80dcd68c7d5": {
+  "en": "Purplebread at the desert's edge (near Midridge or the oasis): food for 1d4 days; rub it in sand to kill the smell",
+  "t": "砂漠の端（ミッドリッジかオアシスの近く）のパープルブレッド：1d4日分の食料。砂にこすりつけると臭みが消える"
+ },
+ "da247cf9aa40": {
+  "en": "A Piraspa school: if anyone in the water is bleeding, the whole school knows (DC 13 Dex save or 2d6 piercing)",
+  "t": "ピラスパの群れ：水の中の誰かが血を流せば、群れ全体が気づく（DC 13の【敏捷力】セーヴに失敗すると2d6の刺突）"
+ },
+ "da2d4720c775": {
+  "en": "**On the water** (a lake, a river, a swamp or the sea, fish included), use the water's **Hash band** instead of the land region's number. The bands are the series' own, from Regions › Water on the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/):",
+  "t": "**水の上では**(湖、川、沼、海。魚を含む)、陸の地域の数値の代わりに、その水域の**ハッシュバンド**を使う。バンドはシリーズ自身のもので、世界観サイトの[インタラクティブ世界地図](https://www.husbandoutworld.com/lore/map/)の「地域 › 水」にある:"
  },
  "da9c664a5866": {
   "en": "Saynas playing — \"Pohw-pohhhww!\" (one might adopt the party)",
@@ -511,13 +755,17 @@
   "en": "**Long trips:** roll **once per circle** instead of per shift. The DM's knob again.",
   "t": "**長旅：** 時間帯ごとではなく**1サークルにつき1回**ロールする。ここでもDMのつまみだ。"
  },
- "e1e6b051488a": {
-  "en": "Hifuna Lakes (around Hifuna), Badwater (the ocean east of Hifuna), and the north end of Lukewarm Lake",
-  "t": "ヒフナ湖群(ヒフナの周り)、バッドウォーター(ヒフナの東の海)、ルークウォーム湖の北端"
+ "e140c9659564": {
+  "en": "Use the region the party is crossing. On a circle of the **desert's edge** (the yellow circles out of Flatland and Sundeath, and the road from Sundeath to Midridge, round the golden open desert on the travel map), use The Desert's Edge, whatever the road's own table. On the water it's the same: a deep blue circle (the sea) uses Sea & Islands, a teal circle (a lake or a river) uses Lakes & Rivers, and a deep green circle (the Cruro swamps) uses Cruro Swamps & Sanbi Coast, whatever the road's own table. The travel planner does this for you. The tables follow the lore's own regions (the Regions layer of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/), and its Water regions), and each lists only creatures that live there, from its **Fauna, Flora and Beasts** layer. The bandit rows follow the **Factions** layer. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.",
+  "t": "一行が横切っている地域の表を使う。**砂漠の端**のサークル（旅の地図で金色の開けた砂漠を囲む、フラットランドとサンデスから出る黄色いサークルと、サンデスからミッドリッジへの道）では、道自身の表にかかわらず「砂漠の端」を使う。水の上も同じ：濃い青のサークル（海）は「海と島々」、青緑のサークル（湖や川）は「湖と川」、深緑のサークル（クルロ沼沢地）は「クルロ沼沢地とサンビの海岸」を、道自身の表にかかわらず使う。旅のプランナーは自動でやってくれる。表は世界観自身の地域（世界観サイトの[インタラクティブ世界地図](https://www.husbandoutworld.com/lore/map/)の「地域」のレイヤーとその水域）に沿っていて、載っているのは**動物・植物・魔獣**のレイヤーでそこにすむ生き物だけ。盗賊の行は**派閥**のレイヤーに従う。データは[データ](Stat%20Blocks)にある。数は一行に合わせて調整する。"
  },
- "e53acedaf719": {
-  "en": "**On the water** (a lake, a river, a swamp or the sea, fish included), use the water's **Hash band** instead of the land region's number. The bands are the series' own, from the Water regions layer of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/):",
-  "t": "**水の上では**(湖、川、沼、海。魚を含む)、陸の地域の数値の代わりに、その水域の**ハッシュバンド**を使う。バンドはシリーズ自身のもので、世界観サイトの[インタラクティブ世界地図](https://www.husbandoutworld.com/lore/map/)の水域レイヤーにある:"
+ "e1cfbf6c6b76": {
+  "en": "A Winga flock overhead; they remember faces",
+  "t": "頭上にウィンガの群れ。彼らは顔を覚える"
+ },
+ "e25e0397ba2b": {
+  "en": "A giant Fihi nudges the boat (on Lukewarm Lake)",
+  "t": "巨大なフィヒが船を小突く（ルークウォーム湖で）"
  },
  "e572bdfb2b55": {
   "en": "Walking Skin swarm drifting from Bahyum (2d4)",
@@ -531,13 +779,29 @@
   "en": "Shapeshifter mimicking a lost traveler's voice",
   "t": "迷った旅人の声をまねるシェイプシフター"
  },
+ "e95ea1fd5d36": {
+  "en": "3 High",
+  "t": "3 高"
+ },
+ "eb2a031ca4a6": {
+  "en": "A Nari Worm surfaces near the Nari Mountains — harming it or its eggs can get you exiled to Hifuna",
+  "t": "ナリ山脈の近くにナリワームが現れる — 本体や卵を傷つければヒフナへ追放されかねない"
+ },
+ "ecbbaf52b7e7": {
+  "en": "**On a road circle, use the circle's own Hash band.** Every road circle has one on the lore map (Danger types › Hash), land or water, and the band sets the number with the band table below. The travel planner does this for you. The numbers by region are for ground off the drawn routes, or when you roll by hand: each is the band that covers most of that region's land on the map.",
+  "t": "**道のサークルでは、そのサークル自身のハッシュバンドを使う。** 世界観地図では、陸でも水の上でも道のサークルすべてにバンドがあり（危険の種類 › ハッシュ）、下のバンドの表で数値が決まる。旅のプランナーは自動でやってくれる。地域ごとの数値は、描かれた道の外や、手で振るときのためのもの：地図でその地域の土地の大半を占めるバンドを使っている。"
+ },
+ "ee21ebde1971": {
+  "en": "Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater (around Endlessfog), the Shared Delta, the Midridge Ponds (the ponds toward Sundeath), the Flatland Lakes (the ponds in Flatland's oasis), Boiling Lake",
+  "t": "サンビ湾、アルデメリ海域、ミッドウォーター、デルタマウス、アザーサイド海峡、フォグウォーター(エンドレスフォグの周り)、シェアード・デルタ、ミッドリッジ池沼（サンデス寄りの池）、フラットランド湖群（フラットランドのオアシスの池）、ボイリング湖"
+ },
+ "ee966cb8a983": {
+  "en": "01–15 (band 2 by Lukewarm Lake; nearer Forway and Sanbi it's band 3 to 5)",
+  "t": "01–15（ルークウォーム湖のそばはバンド2、フォーウェイとサンビに近いほうはバンド3〜5）"
+ },
  "f02de34439ca": {
   "en": "White Roundies swim alongside (winter) — trade food for treasure",
   "t": "ホワイトラウンディーズが並んで泳ぐ（冬） — 食べ物と宝を交換する"
- },
- "f04a52ed4e61": {
-  "en": "Freeish Forests (Freeish, Deltacross, Blood, Sweetlake, Ganyrami)",
-  "t": "フリーイッシュの森（フリーイッシュ、デルタクロス、ブラッド、スイートレイク、ガニラミ）"
  },
  "f3e7fb35341b": {
   "en": "2, Often",
@@ -547,6 +811,10 @@
   "en": "Wood People grove wanders across the path (1d4)",
   "t": "ウッドピープルの木立が道を横切る（1d4）"
  },
+ "f716ae6da528": {
+  "en": "Hifuna (Hifuna, and the Cruro Forests and Lukewarm Lake on the way up)",
+  "t": "ヒフナ（ヒフナと、そこへ向かう途中のクルロの森とルークウォーム湖）"
+ },
  "f8b201f5b11a": {
   "en": "Hash Bagarisa (template)",
   "t": "ハッシュのバガリサ（テンプレート）"
@@ -555,8 +823,16 @@
   "en": "4, Rare",
   "t": "4、まれ"
  },
- "fdf99c0a2bc3": {
-  "en": "Sea & Islands (Triangle, Endlessfog, coastal boats)",
-  "t": "海と島々（トライアングル、エンドレスフォグ、沿岸の船）"
+ "fb84e49e0901": {
+  "en": "The Plains (Forway, Fork Point, and the open plains north to Flatland and the foot of Tolerideme's cliffs)",
+  "t": "平原（フォーウェイ、フォーク・ポイント、そして北はフラットランドと、トレリデメの崖のふもとまで続く開けた平原）"
+ },
+ "fc2f2c26118d": {
+  "en": "Barina frogs in the reeds — toxic gas",
+  "t": "葦の中のバリナガエル — 毒ガス"
+ },
+ "ffee22f962c9": {
+  "en": "Blue Wozens \"donation\" checkpoint (1 boss + 1d4+2 bandits) — this is their ground (escorting cargo? they may make an offer instead: [The Inside Job](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md))",
+  "t": "ブルーウォゼンズの「寄付」の検問（頭目1＋盗賊1d4+2） — ここは彼らの縄張りだ（積み荷の護衛中？ 代わりに話を持ちかけてくるかもしれない：[内部の手引き](10%20-%20The%20Inside%20Job%20%28Bandit%20Offer%29.md)）"
  }
 }

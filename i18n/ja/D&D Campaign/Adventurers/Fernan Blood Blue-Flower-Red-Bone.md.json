@@ -7,6 +7,10 @@
   "en": "**Archer's Pride.** +1 damage with bows.",
   "t": "**射手の誇り。** 弓のダメージ+1。"
  },
+ "49b26fd9fb7e": {
+  "en": "**People:** \"Pure\" human · **Class:** Fighter · **Background:** Sapphire Hero (young) · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 4 (+1 extra on each long rest: Deep Soul) · **Height:** 181 cm",
+  "t": "**種族：** 「純粋な」人間 · **クラス：** ファイター · **背景：** サファイアの英雄（若き日） · **属性：** 混沌にして善 · **階級：** パール\n**インターフェース：** なし（シジルリングを使えない） · **ソウルポイント：** 4（大休憩ごとに追加で+1：深い魂） · **身長:** 181 cm"
+ },
  "7f49b0e07f7c": {
   "en": "**Shortsword.** +6 to hit, 1d6+4 slashing.",
   "t": "**ショートソード。** 命中+6、1d6+4の斬撃。"
@@ -18,10 +22,6 @@
  "a8ba00cb4e90": {
   "en": "**Canon note:** in the lore, Fernan is a famous Sapphire who \"died in Hifuna\". Play him as his **young self** in a flashback/one-shot, as a look-alike, or with your table's blessing to bend canon. The West March doesn't follow the novels, so it's your call.",
   "t": "**原作についての注意：** 設定では、フェルナンは「ヒフナで死んだ」有名なサファイアだ。回想や単発シナリオで**若き日の彼**として遊ぶか、そっくりさんとして遊ぶか、卓の了承を得て原作を曲げること。ウェストマーチは小説をなぞらないので、決めるのはあなただ。"
- },
- "ac6e8077bfba": {
-  "en": "**People:** \"Pure\" human · **Class:** Fighter · **Background:** Sapphire Hero (young) · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 4 (+1 extra on each long rest: Deep Soul)",
-  "t": "**種族：** 「純粋な」人間 · **クラス：** ファイター · **背景：** サファイアの英雄（若き日） · **属性：** 混沌にして善 · **階級：** パール\n**インターフェース：** なし（シジルリングを使えない） · **ソウルポイント：** 4（大休憩ごとに追加で+1：深い魂）"
  },
  "b1ea7f1858f2": {
   "en": "Actions",

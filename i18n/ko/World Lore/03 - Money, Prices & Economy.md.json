@@ -3,6 +3,10 @@
   "en": "Taxes",
   "t": "세금"
  },
+ "017264cd974e": {
+  "en": "**Tolerideme region** (Tolerideme, Waterfall, Wingarest; it ends right at the cliff, so not Tastyleaf): Domar Carbey, Wood People goods, Wingas, booze.",
+  "t": "**톨레리데메 지역**(톨레리데메, 워터폴, 윙가레스트. 딱 절벽에서 끝나므로 테이스티리프는 아니다): 도마르 카베이, 우드 피플 물품, 윙가, 술."
+ },
  "041b46bb9c49": {
   "en": "base unit",
   "t": "기본 단위"
@@ -27,10 +31,6 @@
   "en": "10 amethysts = 500 pearls",
   "t": "10 애머시스트 = 500 펄"
  },
- "143bf5af4f46": {
-  "en": "**Sanbi region** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog): Sanbi fish, fish meal, fish oil, salt.",
-  "t": "**산비 지역**(산비, 워터폴, 트라이앵글, 테이스티리프, 엔들리스포그): 산비 생선, 어분, 어유, 소금."
- },
  "14968d11efb7": {
   "en": "Money, Prices & Economy",
   "t": "돈, 물가, 경제"
@@ -39,13 +39,13 @@
   "en": "Ice preserver (fridge): 1 amethyst (wood/clay) or 1 aquamarine (iron)",
   "t": "얼음 보관함(냉장고): 1 애머시스트(나무/점토) 또는 1 아쿠아마린(쇠)"
  },
+ "1978800c25f3": {
+  "en": "Deltacross ferry: 2 per person, and 15 per wagon on a private wagon (a shared wagon's fare covers its crossing; Deovandski, 2026-12-22) · Waterfall elevator: 20 per person (double for Darfaries and the very fat, Sorefaries ride free), 1 per 3 kg cargo",
+  "t": "델타크로스 나룻배: 1인당 2, 전용 마차는 마차당 15(합승 마차 운임에는 건너는 값이 들어 있다. Deovandski, 2026-12-22) · 워터폴 승강기: 1인당 20(다르파리에스와 아주 뚱뚱한 사람은 두 배, 소레파리에스는 무료), 짐 3kg당 1"
+ },
  "1f80948eae1e": {
   "en": "**Tier IV (nobility):** custom gear, master-crafted household items, top hides, banned nari gels.",
   "t": "**IV등급(귀족용):** 맞춤 장비, 장인이 만든 살림살이, 최고급 가죽, 금지된 나리 젤."
- },
- "1f84a86b63f2": {
-  "en": "Deltacross ferry: 15 per wagon, 2 per person · Waterfall elevator: 20 per person (double for Darfaries and the very fat, Sorefaries ride free), 1 per 3 kg cargo",
-  "t": "델타크로스 나룻배: 마차당 15, 1인당 2 · 워터폴 승강기: 1인당 20(다르파리에스와 아주 뚱뚱한 사람은 두 배, 소레파리에스는 무료), 짐 3kg당 1"
  },
  "202e6ad33591": {
   "en": "Ink: black 5, yellow 11, red 11, white (Cruro coral) 10, pink (Wood People sap) 15, blue (lapis) 28",
@@ -55,10 +55,6 @@
   "en": "Custom/good gear, a young tamed Egua, a tamed Big Winga, guarded travel, fancy hotels, fundamental school, some people's life savings",
   "t": "맞춤 또는 좋은 장비, 길들인 어린 에구아, 길들인 빅 윙가, 호위가 붙은 여행, 고급 호텔, 기초 학교, 어떤 사람에게는 평생 모은 돈"
  },
- "287e7fee3a4f": {
-  "en": "Introduced by the Prosperity Treaty (Section 3). **Bartering between treaty citizens is illegal**; haggling is fine if the seller agrees (Toleridemians never agree). Coins are marble-sized gemstone **balls** (~2 cm) wrapped in golden metal filigree that protects the stone and stops counterfeits. Each kingdom mints under embassy oversight; Gandew mints Sapphires and Aquamarines, Flatland mines Amethysts.",
-  "t": "번영 조약(제3조)으로 도입되었다. **조약 시민 사이의 물물교환은 불법**이다. 파는 사람이 동의하면 흥정은 괜찮다(톨레리데메 사람은 절대 동의하지 않는다). 동전은 구슬만 한(약 2cm) 보석 **볼**로, 돌을 보호하고 위조를 막는 금빛 금속 세공으로 감싸여 있다. 각 왕국이 대사관의 감독 아래 주조한다. 간듀는 사파이어와 아쿠아마린을 주조하고, 플랫랜드는 애머시스트를 캔다."
- },
  "2a9913e65d85": {
   "en": "Trade regions",
   "t": "교역 지역"
@@ -67,9 +63,9 @@
   "en": "50 pearls",
   "t": "50 펄"
  },
- "3fcd6c660fee": {
-  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls)",
-  "t": "어느 대사관으로든 윙가 우편: **1 펄**(엽서 크기, 최대 무게는 펄 볼 4개)"
+ "4143da8a7d88": {
+  "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, but interest is added daily: about 7% a day around Sanbi, more the farther you go. Deadlines are short, and the debt is paid to a shark in the region it was taken in.",
+  "t": "고리대금업자는 시장이 있는 곳이면 어디든 있는 개인 대부업자다(파벌 사람인 경우가 많다). 포웨이보다 더 많이 빌려주고 아무것도 묻지 않지만, 이자가 매일 붙는다: 산비 근처에서는 하루 약 7%, 멀어질수록 더 높다. 기한은 짧고, 빚은 빌린 지역의 업자에게 갚는다."
  },
  "41defc8c87ed": {
   "en": "**Writing**",
@@ -107,9 +103,9 @@
   "en": "What it buys",
   "t": "살 수 있는 것"
  },
- "58600edcbf0b": {
-  "en": "**Tolerideme region** (Tolerideme, Waterfall, Tastyleaf, Wingarest): Domar Carbey, Wood People goods, Wingas, booze.",
-  "t": "**톨레리데메 지역**(톨레리데메, 워터폴, 테이스티리프, 윙가레스트): 도마르 카베이, 우드 피플 물품, 윙가, 술."
+ "5881861724d4": {
+  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds). Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
+  "t": "어느 대사관이든 은행 노릇을 해 준다. 포웨이는 맡긴 볼에 한 달에 0.5% 정도를 쳐주고, 수수료도 한도도 없다(산적이 훔칠 볼을 덜 지니게 된다). 찾은 돈은 약 이틀 뒤 그 대사관에서 받을 수 있다. 대출도 된다(이율은 개인과 길드가 다르다). 대사관 **보관소**는 다른 어느 대사관으로든 배달해 준다 — 느리지만, 물건을 두기에 가장 안전한 곳이다."
  },
  "59436f85e4e6": {
   "en": "Tibou soap ~5 · Bagarisa-fur toothbrush ~12 · Toothpaste ~9 · Water pull-gate handle ~20",
@@ -179,6 +175,10 @@
   "en": "Nari bombs: 10–30 per ~100 g · Nari gels: 25–750 per ~200 g (see Nari Gels)",
   "t": "나리 폭탄: 약 100g당 10–30 · 나리 젤: 약 200g당 25–750(나리 젤 항목 참고)"
  },
+ "a1664832d9a8": {
+  "en": "Introduced by the Prosperity Treaty (Section 3). **Bartering between treaty citizens is illegal**; haggling is fine if the seller agrees (Toleridemians never agree). Coins are marble-sized gemstone **balls** (~2 cm) wrapped in golden metal filigree that protects the stone and stops counterfeits. Forway mints every ball; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint, and Flatland mines Amethysts.",
+  "t": "번영 조약(제3조)으로 도입되었다. **조약 시민 사이의 물물교환은 불법**이다. 파는 사람이 동의하면 흥정은 괜찮다(톨레리데메 사람은 절대 동의하지 않는다). 동전은 구슬만 한(약 2cm) 보석 **볼**로, 돌을 보호하고 위조를 막는 금빛 금속 세공으로 감싸여 있다. 모든 볼은 포웨이가 주조한다. 간듀는 포웨이 조폐소를 위해 사파이어 볼과 아쿠아마린 볼을 깎기만 하고, 플랫랜드는 애머시스트를 캔다."
+ },
  "a4ee28f018d4": {
   "en": "The farther goods travel, the more they cost. Goods are grouped by how much distance raises their price:",
   "t": "물건은 멀리 갈수록 비싸진다. 거리가 값을 얼마나 올리느냐에 따라 물건을 나눈다:"
@@ -187,9 +187,9 @@
   "en": "Guild registration: **1 sapphire**",
   "t": "길드 등록: **1 사파이어**"
  },
- "b1b64468cfcc": {
-  "en": "Any embassy banks for you. Withdrawals and deposits take a few days while the embassy confirms with Forway. Loans are available (rates differ for individuals and guilds). Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
-  "t": "어느 대사관이든 은행 업무를 봐 준다. 인출과 예금은 대사관이 포웨이에 확인하는 동안 며칠이 걸린다. 대출도 된다(개인과 길드는 금리가 다르다). 대사관 **보관소**는 다른 어느 대사관으로든 배달해 준다. 느리지만 물건을 맡기기에 가장 안전한 곳이다."
+ "b9235bd6b8fc": {
+  "en": "**Sanbi region** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, Endlessboil, Sandwich, Cruro, Aldemeri): Sanbi fish, fish meal, fish oil, salt.",
+  "t": "**산비 지역**(산비, 워터폴, 트라이앵글, 테이스티리프, 엔들리스포그, 엔들리스보일, 샌드위치, 크루로, 알데메리): 산비 생선, 어분, 어유, 소금."
  },
  "bc2a30d07242": {
   "en": "Worth",
@@ -230,6 +230,10 @@
  "e636d6e584c3": {
   "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath): flora and fauna.",
   "t": "**프리이시 지역**(프리이시, 블러드, 스위트레이크, 델타크로스, 트라이앵글, 선데스): 동식물."
+ },
+ "e99fbccadfb0": {
+  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies there in about half the days of the road",
+  "t": "어느 대사관으로든 윙가 우편: **1 펄**(엽서 크기, 최대 무게는 펄 볼 4개). 길로 갈 때 걸리는 날의 약 절반 만에 날아간다"
  },
  "f0124f44434c": {
   "en": "Sanbi kingdom post: 1 pearl flat",

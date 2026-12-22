@@ -1,8 +1,4 @@
 {
- "09227714f03f": {
-  "en": "**People:** Human · **Class:** Sorcerer (Soul-Energy origin) · **Background:** Investor-Guild Adventurer (Cliff-Jumpers) · **Alignment:** Chaotic Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3",
-  "t": "**الشعب:** بشرية · **الفئة:** مشعوذة (أصل طاقة الروح) · **الخلفية:** مغامرة في نقابة مستثمرين (كليف جمبرز) · **التوجه:** فوضوي محايد · **الرتبة:** بيرل\n**الواجهة:** دارفاريس · **نقاط الروح:** 3"
- },
  "17b8a8419a92": {
   "en": "**Drunk Caster.** While drunk: spell damage +1, spell save DC −1.",
   "t": "**الملقية السكرى.** وهي سكرى: ضرر التعاويذ +1، وDC إنقاذ التعاويذ −1."
@@ -54,6 +50,10 @@
  "c2b878ae3ed0": {
   "en": "**Quick-Witted White Caster.** +2 to initiative. \"QWWC\" is sewn on her uniform. Everyone calls her \"AWC with Double D\" instead.",
   "t": "**الملقية البيضاء سريعة البديهة.** +2 للمبادرة. «QWWC» مخيط على زيّها. لكن الجميع ينادونها «AWC with Double D» بدلًا من ذلك."
+ },
+ "ece3d49e81b2": {
+  "en": "**People:** Human · **Class:** Sorcerer (Soul-Energy origin) · **Background:** Investor-Guild Adventurer (Cliff-Jumpers) · **Alignment:** Chaotic Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3 · **Height:** 147 cm",
+  "t": "**الشعب:** بشرية · **الفئة:** مشعوذة (أصل طاقة الروح) · **الخلفية:** مغامرة في نقابة مستثمرين (كليف جمبرز) · **التوجه:** فوضوي محايد · **الرتبة:** بيرل\n**الواجهة:** دارفاريس · **نقاط الروح:** 3 · **الطول:** 147 سم"
  },
  "f6d59ac6c2ab": {
   "en": "**White-Caster Burst (Recharge 6).** 2d6 radiant in a 10-ft radius.",

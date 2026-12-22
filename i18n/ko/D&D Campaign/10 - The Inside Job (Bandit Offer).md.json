@@ -327,10 +327,6 @@
   "en": "Forway property (nari stones, embassy goods)",
   "t": "포웨이 재산(나리석, 대사관 물품)"
  },
- "8d7c315d40c4": {
-  "en": "A very drunk **Beer Balls** copycat",
-  "t": "잔뜩 취한 **비어 볼스** 흉내쟁이"
- },
  "8dd63043aa5a": {
   "en": "Cargo value",
   "t": "화물 가치"
@@ -446,6 +442,10 @@
  "c1d1ff30f1bf": {
   "en": "**Payment:** roll a d6 — **1–4:** paid in balls at the hideout or a drop point · **5–6:** paid in goods from the cargo, which the party has to fence.",
   "t": "**지급:** d6을 굴린다 — **1–4:** 은신처나 전달 장소에서 볼로 지급 · **5–6:** 화물의 물건으로 지급, 일행이 장물로 처분해야 한다."
+ },
+ "c258c1977e96": {
+  "en": "A very drunk **Beer Balls** bandit",
+  "t": "잔뜩 취한 **비어 볼스** 산적"
  },
  "c294c708ee51": {
   "en": "Everyone wants it; the barrels are stamped (+1 Heat)",

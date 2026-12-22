@@ -119,6 +119,10 @@
   "en": "\"Old Kick in the Ass\"",
   "t": "‘올드 킥 인 디 애스’"
  },
+ "5a8a4b648797": {
+  "en": "In the Triangle Hall before both guilds",
+  "t": "트라이앵글 홀에서 두 길드 앞에서"
+ },
  "5d5e64460e0c": {
   "en": "Daily Life, Food & Festivals",
   "t": "일상, 음식, 축제"
@@ -154,6 +158,10 @@
  "7728dc17a25b": {
   "en": "Ganyrami",
   "t": "가니라미"
+ },
+ "78c0d875f545": {
+  "en": "**Taverns are second homes.** Restaurants exist, but most people still eat at their favorite tavern, and some Forway taverns are members-only. Adventurers love **tavern-hopping**.",
+  "t": "**선술집은 제2의 집이다.** 식당도 있지만 대부분은 여전히 단골 선술집에서 먹고, 포웨이에는 회원제 선술집도 있다. 모험가들은 **선술집 순례**를 좋아한다."
  },
  "7a12a6bbeaca": {
   "en": "No marriage; co-parent by law",
@@ -267,10 +275,6 @@
   "en": "In the desert where they \"landed\"",
   "t": "‘착지’했던 사막에"
  },
- "bb735a39f152": {
-  "en": "**Taverns are second homes.** Dedicated restaurants are a strange idea; everyone has a favorite tavern, and some Forway taverns are members-only. Adventurers love **tavern-hopping**.",
-  "t": "**선술집은 제2의 집이다.** 음식만 파는 식당은 이상한 발상이다. 누구에게나 단골 선술집이 있고, 포웨이에는 회원제 선술집도 있다. 모험가들은 **선술집 순례**를 좋아한다."
- },
  "bd628b405118": {
   "en": "Bagarisa Nose with Cheese · Bloody Blood Sausage · black mead",
   "t": "치즈를 곁들인 바가리사 코 · 피범벅 블러드 소시지 · 검은 벌꿀술"
@@ -326,10 +330,6 @@
  "d4015d7b9712": {
   "en": "Dish / drink",
   "t": "요리 / 음료"
- },
- "d78748f192f6": {
-  "en": "In the cathedral before both guilds",
-  "t": "대성당에서 두 길드 앞에서"
  },
  "dcdea293d916": {
   "en": "**Stealball** — draw a square, put equal amethysts (or better) in the middle, and flick pearls to knock them out (poor kids use pearls and pebbles).",

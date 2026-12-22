@@ -47,6 +47,10 @@
   "en": "**Cargo: Nari Gels to Waterfall** — Fragile, expensive, and someone wants them. 6 amethysts.",
   "t": "**화물: 워터폴행 나리 젤** — 깨지기 쉽고, 비싸고, 노리는 자가 있다. 6 애머시스트."
  },
+ "17111bf588cd": {
+  "en": "**PPs Problem** — PPs vigilantes beat a man half to death. He might have deserved it. Investigate. 3 aquamarines.",
+  "t": "**PPs 문제** — PPs 자경단원들이 한 남자를 반쯤 죽여 놓았다. 그럴 만했을지도 모른다. 조사하라. 3 아쿠아마린."
+ },
  "19f126e731b5": {
   "en": "Quest types by rank",
   "t": "계급별 의뢰 종류"
@@ -83,6 +87,10 @@
   "en": "**The Forest That Eats People** — Travelers keep vanishing overnight in a southern forest. 6 aquamarines.",
   "t": "**사람을 먹는 숲** — 남쪽 숲에서 여행자가 하룻밤 새 계속 사라진다. 6 아쿠아마린."
  },
+ "320aa269dad3": {
+  "en": "**Bandit Traps on the Delta** — Set traps on the trails around Deltacross where Beer Balls bandits rob travelers. 4 amethysts.",
+  "t": "**델타의 산적 덫** — 비어 볼스 산적들이 여행자를 터는 델타크로스 주변 오솔길에 덫을 놓아라. 4 애머시스트."
+ },
  "32759c5067f7": {
   "en": "**Lighthouse Duty** — Cliffbay's keeper broke a leg; keep the fost stone wet for a week. Something keeps knocking on the door at night. 40 pearls.",
   "t": "**등대 당번** — 클리프베이 등대지기가 다리가 부러졌다. 일주일 동안 포스트석이 젖어 있게 하라. 밤마다 무언가가 문을 두드린다. 40 펄."
@@ -90,10 +98,6 @@
  "38e9a2f48365": {
   "en": "Every embassy's Floor 1 has a **quest board**. Quests are contracts: sign with your blood, agree to the **deadline**, and the embassy will send a search party if you don't come back. The captain announces new quests every evening at **Monnalow**.",
   "t": "모든 대사관 1층에는 **의뢰 게시판**이 있다. 의뢰는 계약이다: 피로 서명하고 **기한**에 동의하면, 돌아오지 않을 경우 대사관이 수색대를 보낸다. 대장은 매일 저녁 **몬나로**에 새 의뢰를 발표한다."
- },
- "3a2bca99734c": {
-  "en": "**Pussy Power Problem** — Pussy Power vigilantes beat a man half to death. He might have deserved it. Investigate. 3 aquamarines.",
-  "t": "**푸시 파워 문제** — 푸시 파워 자경단원들이 한 남자를 반쯤 죽여 놓았다. 그럴 만했을지도 모른다. 조사하라. 3 아쿠아마린."
  },
  "3adaf1aecd21": {
   "en": "**Road Crew Escort** — Watch road maintainers clearing the Long Bridge road; Wozens hunt there at night. 50 pearls.",
@@ -114,10 +118,6 @@
  "4474716fd65a": {
   "en": "Add loot: Bagarisa meat and hides, Wood People vines and wood, chitin, rare nari gel ingredients (Koalin parts are illegal!), bandit stashes (surrender them to Forway for investigation… or don't).",
   "t": "전리품도 더하라: 바가리사 고기와 가죽, 우드 피플 덩굴과 목재, 키틴, 희귀한 나리 젤 재료(코알린 부위는 불법이다!), 산적의 은닉물(조사를 위해 포웨이에 넘기거나… 말거나)."
- },
- "4a3239eb6639": {
-  "en": "**Lansha Herd** — A Lansha herd is trampling Cruro-border farms. 5 amethysts.",
-  "t": "**란샤 무리** — 란샤 무리가 크루로 경계 지대의 농장을 짓밟고 있다. 5 애머시스트."
  },
  "50150b6c8f89": {
   "en": "**Hifuna Control** — Something Hash crawled down from Hifuna near Tastyleaf. 5 aquamarines.",
@@ -187,10 +187,6 @@
   "en": "**Kidnapped Courtroom Apprentice** — Ransom note, no badge, a trail into Ganyrami. 7 aquamarines.",
   "t": "**납치된 궁정 견습생** — 몸값 쪽지, 신분패 없음, 가니라미로 이어지는 흔적. 7 아쿠아마린."
  },
- "82f30e86b10c": {
-  "en": "**Koalin Problem** — Farmers in the eastern grasslands are losing their minds. Do NOT harvest the brains. 8 amethysts.",
-  "t": "**코알린 문제** — 동쪽 초원의 농부들이 미쳐 가고 있다. 뇌를 채취하지 **마라**. 8 애머시스트."
- },
  "82f6c08644d7": {
   "en": "**Red Winga Runaway** — A choker-wearing girl begs for protection. Red Winga has a contract. So does Forway. 4 aquamarines (or nothing, depending on whose side you take).",
   "t": "**레드 윙가 도망자** — 초커를 찬 소녀가 보호를 애원한다. 레드 윙가에게는 계약이 있다. 포웨이에도 있다. 4 아쿠아마린(어느 편에 서느냐에 따라 한 푼도 없을 수도)."
@@ -198,6 +194,10 @@
  "84be65baf404": {
   "en": "**Blue Wozens Den** — Find and raid the Blue Wozens' hidden den between Forway and Sanbi. 6 aquamarines.",
   "t": "**블루 워젠스 소굴** — 포웨이와 산비 사이에 숨겨진 블루 워젠스 소굴을 찾아 급습하라. 6 아쿠아마린."
+ },
+ "84fb6f2b4e7d": {
+  "en": "**Koalin Problem** — Farmers by the Sanbi forests are losing their minds. Do NOT harvest the brains. 8 amethysts.",
+  "t": "**코알린 문제** — 산비 숲 옆의 농부들이 미쳐 가고 있다. 뇌를 채취하지 **마라**. 8 애머시스트."
  },
  "85c565555c57": {
   "en": "**Winga Wrangle** — A courier Winga escaped. Don't kill it (that's a crime). 1 amethyst.",
@@ -230,10 +230,6 @@
  "9a5b47656d13": {
   "en": "**Archeologist Escort: Fuhrair** — Guard a historian climbing to the snow houses. 5 aquamarines.",
   "t": "**고고학자 호위: 푸레어** — 눈집으로 올라가는 역사가를 지켜라. 5 아쿠아마린."
- },
- "9a63316724d4": {
-  "en": "**Pearl:** Soul Energy Assist, Fauna Hunting, Construction Assistance, Lighthouse Assistance, Area Surveillance (around cities), Message Spreader, Road Maintenance, Soreno pest control.",
-  "t": "**펄:** 영혼 에너지 보조, 동물 사냥, 건설 보조, 등대 보조, 지역 감시(도시 주변), 소식 전하기, 도로 정비, 소레노 해충 퇴치."
  },
  "9a7a2f37207b": {
   "en": "**Aquamarine:** Bandit Extermination, Personal Protection, Adventurer Hunter/Rescuer (search parties), Archeologist Assistance, Bahyum control, Hifuna control, Black Magina shutdown.",
@@ -278,10 +274,6 @@
  "ac1bbc8eec8d": {
   "en": "Big",
   "t": "큰일"
- },
- "b011d4e0f3c1": {
-  "en": "**Bandit Traps on the Delta** — Set traps on the trails around Deltacross where Beer Balls copycats rob travelers. 4 amethysts.",
-  "t": "**델타의 산적 덫** — 비어 볼스 흉내쟁이들이 여행자를 터는 델타크로스 주변 오솔길에 덫을 놓아라. 4 애머시스트."
  },
  "b157f3eef49e": {
   "en": "**Failure:** fail a quest or miss the deadline without a good reason and you owe a penalty equal to **10% of the reward**. Lose a borrowed badge on a Missing Person quest and you owe **10× the reward**.",
@@ -363,6 +355,10 @@
   "en": "20–60 pearls",
   "t": "20–60 펄"
  },
+ "dc2d8012adde": {
+  "en": "**Lansha Herd** — A Lansha herd is stripping the crops and trees of Cruro-border farms. 5 amethysts.",
+  "t": "**란샤 무리** — 란샤 무리가 크루로 경계 지대의 농장의 작물과 나무를 남김없이 뜯어먹고 있다. 5 애머시스트."
+ },
  "dc4441201127": {
   "en": "6–10 amethysts",
   "t": "6–10 애머시스트"
@@ -374,6 +370,10 @@
  "e05439939503": {
   "en": "**Fihi Fishing** — Lukewarm Lake's Fihi ate a fisher. Get the fisher's badge back. 6 amethysts.",
   "t": "**피히 낚시** — 미지근한 호수의 피히가 어부를 잡아먹었다. 어부의 신분패를 되찾아라. 6 애머시스트."
+ },
+ "e06f5f9baa94": {
+  "en": "**Pearl:** Soul Energy Assist, Fauna Hunting, Construction Assistance, Lighthouse Assistance, Area Surveillance (around cities), Message Spreader, Road Maintenance, Soreno pest control, fishing jobs ([Fishing](11%20-%20Fishing.md#fishing-jobs)).",
+  "t": "**펄:** 영혼 에너지 보조, 동물 사냥, 건설 보조, 등대 보조, 지역 감시(도시 주변), 소식 전하기, 도로 정비, 소레노 해충 퇴치, 낚시 일감([낚시](11%20-%20Fishing.md#fishing-jobs))."
  },
  "e2c025692149": {
   "en": "3–5 sapphires",

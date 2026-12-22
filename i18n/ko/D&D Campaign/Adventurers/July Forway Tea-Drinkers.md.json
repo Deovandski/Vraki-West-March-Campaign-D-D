@@ -1,8 +1,4 @@
 {
- "16aa506d617f": {
-  "en": "**People:** Human · **Class:** Monk · **Background:** Tea-Drinkers Guild Fighter · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3",
-  "t": "**종족:** 인간 · **클래스:** 몽크 · **배경:** 티 드링커스 길드 투사 · **성향:** 혼돈 선 · **계급:** 펄\n**인터페이스:** 다르파리에스 · **소울 포인트:** 3"
- },
  "1b15ede6276a": {
   "en": "Monk Features",
   "t": "몽크 특징"
@@ -58,6 +54,10 @@
  "cdcf651cab1f": {
   "en": "**CQC Master.** Unarmed strikes deal 1d6 instead of 1d4.",
   "t": "**근접 격투의 달인.** 맨손 공격이 1d4 대신 1d6 피해를 준다."
+ },
+ "d477bbc92959": {
+  "en": "**People:** Human · **Class:** Monk · **Background:** Tea-Drinkers Guild Fighter · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3 · **Height:** 163 cm",
+  "t": "**종족:** 인간 · **클래스:** 몽크 · **배경:** 티 드링커스 길드 투사 · **성향:** 혼돈 선 · **계급:** 펄\n**인터페이스:** 다르파리에스 · **소울 포인트:** 3 · **키:** 163 cm"
  },
  "da5fac24f004": {
   "en": "July Forway Tea-Drinkers — Level 3 Monk (CQC Specialist)",

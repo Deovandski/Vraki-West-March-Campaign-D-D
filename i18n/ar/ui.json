@@ -19,9 +19,17 @@
   "en": "Long rest for everyone",
   "t": "استراحة طويلة للجميع"
  },
+ "00a740eb8c1a": {
+  "en": "Nature",
+  "t": "الطبيعة"
+ },
  "00c6ba91ea2f": {
   "en": "What the party sees",
   "t": "ما تراه المجموعة"
+ },
+ "00e4668e275b": {
+  "en": "Each day has four shifts. Roll the event die on Graveyard and Night: {a}. An encounter comes on 1 up to the circle's danger level (1 Low, 2 Watch out, 3 High, from the map), a sign on the next number.",
+  "t": "لكل يوم أربع ورديات. ارمِ نرد الحدث في آخر الليل والليل: {a}. تأتي مواجهة على 1 وحتى مستوى خطر الدائرة (1 منخفض، 2 احذر، 3 مرتفع، من الخريطة)، وعلامة على الرقم التالي."
  },
  "02a8fbdc764c": {
   "en": "Remove this adventurer?",
@@ -67,6 +75,10 @@
   "en": "Conditions",
   "t": "الحالات"
  },
+ "05ca9d245db4": {
+  "en": "Days and cost",
+  "t": "الأيام والتكلفة"
+ },
  "05e1a9a214ec": {
   "en": "Party",
   "t": "المجموعة"
@@ -90,6 +102,10 @@
  "08600f7c7ba5": {
   "en": "{from} to {to}",
   "t": "من {from} إلى {to}"
+ },
+ "086ad0049519": {
+  "en": "(by {place})",
+  "t": "(عبر {place})"
  },
  "08914b4b45ed": {
   "en": "Learn what's different from normal 5e",
@@ -122,6 +138,10 @@
  "099b65fac375": {
   "en": "Kaiana",
   "t": "كايانا"
+ },
+ "0a5e54ffd7f1": {
+  "en": "Character voices (Sound-Alike)",
+  "t": "أصوات الشخصيات (ساوند ألايك)"
  },
  "0a681e5d9fd3": {
   "en": "Start the guide over",
@@ -231,6 +251,10 @@
   "en": "After the session, help fill in the expedition report so the next party knows what's out there.",
   "t": "بعد الجلسة، ساعد في ملء تقرير البعثة حتى يعرف الفريق التالي ما ينتظره في الخارج."
  },
+ "14a7315ed04b": {
+  "en": "Fishing",
+  "t": "صيد السمك"
+ },
  "156c70d374bd": {
   "en": "Not saving: this browser blocks storage. Download a save file to keep your work.",
   "t": "لا يُحفظ شيء: هذا المتصفح يمنع التخزين. نزّل ملف حفظ حتى لا يضيع عملك."
@@ -278,10 +302,6 @@
  "1acece3e1c58": {
   "en": "Reset round",
   "t": "أعد الجولة"
- },
- "1b5a8f5e5d65": {
-  "en": "Long rest: HP restored, +1 SP, −1 exhaustion.",
-  "t": "استراحة طويلة: استعادة كل HP، و+1 SP، و−1 إنهاك."
  },
  "1b7393a4e0bd": {
   "en": "Circles on this route, in order: {list}",
@@ -350,6 +370,10 @@
  "21e529f348a8": {
   "en": "Rules used: <a href=\"{money}\">money</a>, <a href=\"{travel}\">travel by circles</a>, <a href=\"{quests}\">quest board</a>, <a href=\"{death}\">death, revival &amp; debt</a>, <a href=\"{soul}\">soul energy</a>.",
   "t": "القواعد المستخدمة: <a href=\"{money}\">المال</a>، <a href=\"{travel}\">السفر بالدوائر</a>، <a href=\"{quests}\">لوحة المهام</a>، <a href=\"{death}\">الموت والإحياء والدين</a>، <a href=\"{soul}\">طاقة الروح</a>."
+ },
+ "224823677dc4": {
+  "en": "{n}, passage about {pearls} pearls for {people} people, one way",
+  "t": "{n}، الأجرة نحو {pearls} بيرل لعدد {people} من الأشخاص، ذهابًا فقط"
  },
  "229180c589d5": {
   "en": "−3 hunted · −2 hostile · −1 distrusted · 0 unknown · +1 friendly · +2 trusted · +3 family. One step per session at most.",
@@ -471,10 +495,6 @@
   "en": "Skip to the travel planner",
   "t": "انتقل إلى مخطط السفر"
  },
- "2a6e789e0a34": {
-  "en": "<b>Event roll:</b> d6 per shift that rolls. {enc} = encounter (d12 on the region table), {sign} = a sign of one (d12), the rest = quiet.",
-  "t": "<b>رمية الحدث:</b> d6 لكل وردية تُرمى. {enc} = مواجهة (d12 على جدول المنطقة)، {sign} = علامة على مواجهة (d12)، والباقي = هادئ."
- },
  "2afe12c726e6": {
   "en": "Creature",
   "t": "المخلوق"
@@ -495,6 +515,10 @@
   "en": "Standard",
   "t": "عادية"
  },
+ "2cc8e161aa88": {
+  "en": "High",
+  "t": "مرتفع"
+ },
  "2d6f2ef30ed8": {
   "en": "Reward",
   "t": "المكافأة"
@@ -514,6 +538,10 @@
  "2e68613791e6": {
   "en": "Party size",
   "t": "حجم المجموعة"
+ },
+ "2ea0f9e51f6d": {
+  "en": "Hash band {n} {band}",
+  "t": "مرتبة الهاش {n} {band}"
  },
  "2f055cedfd68": {
   "en": "Vraki West March home",
@@ -566,6 +594,10 @@
  "3201cb08ca3a": {
   "en": "Circles can override this below, for trips that cross regions.",
   "t": "يمكن للدوائر تغيير ذلك أدناه، للرحلات التي تعبر مناطق."
+ },
+ "325709225d45": {
+  "en": "Dangerous trip: one more encounter number on every circle",
+  "t": "رحلة خطرة: رقم مواجهة إضافي على كل دائرة"
  },
  "325dcd29c3a4": {
   "en": "Down (dying)",
@@ -711,6 +743,10 @@
   "en": "My West March",
   "t": "ويست مارش الخاصة بي"
  },
+ "3c4302189c1f": {
+  "en": "Dangerous trip: one more encounter number on every circle (slow country, night, loud or smelly party, valuable cargo)",
+  "t": "رحلة خطرة: رقم مواجهة إضافي على كل دائرة (أرض بطيئة، ليل، مجموعة صاخبة أو كريهة الرائحة، حمولة ثمينة)"
+ },
  "3c45285e41c1": {
   "en": "Open the dice tray",
   "t": "افتح صينية النرد"
@@ -718,6 +754,10 @@
  "3c46db3d64a0": {
   "en": "Travel without math",
   "t": "سفر بلا حسابات"
+ },
+ "3c6104f86050": {
+  "en": "A circle is a stage of the road (a stop or a leg), not a fixed distance: that's why you pick its days.",
+  "t": "الدائرة مرحلة من الطريق (محطة أو مقطع)، لا مسافة ثابتة: لهذا تختار أنت أيامها."
  },
  "3d24c308ae06": {
   "en": "Pick a people: mixed-blood human, Darfaries, Wozefaries, Cruro and more. There are no elves or dwarves.",
@@ -807,6 +847,10 @@
   "en": "Length",
   "t": "الطول"
  },
+ "470e9f63b371": {
+  "en": "Long rest: HP restored, SP back (proficiency bonus + 1), −1 exhaustion.",
+  "t": "استراحة طويلة: استعادة كل HP، وعودة SP (مكافأة الإتقان + 1)، و−1 إنهاك."
+ },
  "47af4a13e32b": {
   "en": "Six steps from never heard of it to sitting at the table with an adventurer. Each one takes a few minutes; open the links when you need the details.",
   "t": "ست خطوات من «لم أسمع به قط» إلى الجلوس على الطاولة مع مغامر. كل خطوة تستغرق بضع دقائق؛ افتح الروابط حين تحتاج إلى التفاصيل."
@@ -814,6 +858,10 @@
  "484e1850fd63": {
   "en": "Roll the daily change (d6)",
   "t": "ارمِ التغيّر اليومي (d6)"
+ },
+ "48784c341c87": {
+  "en": "On the water: boats fit Fast. Passage is about {pearls} pearls a person on a merchant boat.",
+  "t": "على الماء: القوارب تناسبها السريعة. الأجرة نحو {pearls} بيرل للشخص على قارب تجاري."
  },
  "488e7618ba06": {
   "en": "{n} results for “{q}”",
@@ -979,9 +1027,17 @@
   "en": "Track your character between and during sessions: HP, Soul Points, exhaustion, balls and revival debt. It saves in this browser as you type.",
   "t": "تابع شخصيتك بين الجلسات وأثناءها: نقاط HP ونقاط الروح والإنهاك والكرات ودين الإحياء. يُحفظ في هذا المتصفح أثناء الكتابة."
  },
+ "53384ab8b976": {
+  "en": "Proficiency bonus <b>+{pb}</b>, so maximum Soul Points are <b>{max}</b>. Regain {back} SP per long rest (proficiency bonus + 1).",
+  "t": "مكافأة الإتقان <b>+{pb}</b>، لذا الحد الأقصى لنقاط الروح <b>{max}</b>. تستعيد {back} SP في كل استراحة طويلة (مكافأة الإتقان + 1)."
+ },
  "535d9023a85d": {
   "en": "You’re using the installed app.",
   "t": "أنت تستخدم التطبيق المثبَّت."
+ },
+ "536e40e8cded": {
+  "en": "Rarest",
+  "t": "الأندر"
  },
  "53d83bde3793": {
   "en": "Dice",
@@ -1042,6 +1098,10 @@
  "56f22adee6bf": {
   "en": "Where",
   "t": "المكان"
+ },
+ "573be00ab196": {
+  "en": "Low (no map levels)",
+  "t": "منخفض (لا مستويات على الخريطة)"
  },
  "5756406ba97c": {
   "en": "Cargo:",
@@ -1171,6 +1231,10 @@
   "en": "How far is it?",
   "t": "كم يبعد؟"
  },
+ "5e5b93f1cec8": {
+  "en": "From the map",
+  "t": "من الخريطة"
+ },
  "5fc3f2710731": {
   "en": "Add a faction or guild",
   "t": "أضف فصيلًا أو نقابة"
@@ -1203,10 +1267,6 @@
   "en": "Printable trip sheet",
   "t": "ورقة رحلة قابلة للطباعة"
  },
- "61af8fd1a904": {
-  "en": "Proficiency bonus <b>+{pb}</b>, so maximum Soul Points are <b>{max}</b>. Regain 1 SP per long rest.",
-  "t": "مكافأة الإتقان <b>+{pb}</b>، لذا الحد الأقصى لنقاط الروح <b>{max}</b>. تستعيد 1 SP في كل استراحة طويلة."
- },
  "624c727b5e79": {
   "en": "Revival debt",
   "t": "دين الإحياء"
@@ -1214,6 +1274,14 @@
  "62a18fa04152": {
   "en": "Marks are saved in this browser, with your trips (and in the save file).",
   "t": "تُحفظ العلامات في هذا المتصفح مع رحلاتك (وفي ملف الحفظ أيضًا)."
+ },
+ "62e3f6441767": {
+  "en": "<b>{n}</b> by boat, passage about {pearls} pearls for {people} people",
+  "t": "<b>{n}</b> بالقارب، الأجرة نحو {pearls} بيرل لعدد {people} من الأشخاص"
+ },
+ "634220418eb5": {
+  "en": "Danger level for this circle",
+  "t": "مستوى خطر هذه الدائرة"
  },
  "6415212afd5e": {
   "en": "Add to the fight",
@@ -1343,10 +1411,6 @@
   "en": "poisoned, frightened…",
   "t": "مسموم، خائف…"
  },
- "6deec64815af": {
-  "en": "Dangerous trip: encounters on 1–2 (slow country, night, loud or smelly party, valuable cargo)",
-  "t": "رحلة خطرة: مواجهات على 1–2 (أرض بطيئة، ليل، مجموعة صاخبة أو كريهة الرائحة، حمولة ثمينة)"
- },
  "6e06a9af5127": {
   "en": "Vraki West March · Trip sheet",
   "t": "Vraki West March · ورقة الرحلة"
@@ -1451,6 +1515,10 @@
   "en": "Damage taken",
   "t": "الضرر المتلقى"
  },
+ "766a2b41f2b3": {
+  "en": "Places to sleep",
+  "t": "أماكن للنوم"
+ },
  "76be22c2e761": {
   "en": "Page not found",
   "t": "الصفحة غير موجودة"
@@ -1522,6 +1590,10 @@
  "7c3240bef1f4": {
   "en": "Campaign",
   "t": "الحملة"
+ },
+ "7cb8eafbfd67": {
+  "en": "From the <a href=\"{url}\">Interactive World Map</a>: the World Lore’s fares, ways to travel and nights on the road (Economy › Travel). It counts a circle as one day; the DM’s pace knob turns that into 2 or 3. Proposed numbers wait on the author.",
+  "t": "من <a href=\"{url}\">خريطة العالم التفاعلية</a>: أجور السفر وطرقه وليالي الطريق في عالم القصة (الاقتصاد › السفر). تحسب الدائرة يومًا واحدًا؛ ومقبض إيقاع مدير اللعبة يجعلها 2 أو 3. والأرقام المقترحة تنتظر المؤلف."
  },
  "7ce66824a857": {
   "en": "Hash",
@@ -1606,10 +1678,6 @@
  "82d787e2df53": {
   "en": "Patrol roll (d6 &lt; Heat)",
   "t": "رمية الدورية (d6 &lt; درجة الملاحقة)"
- },
- "82e1bab03f64": {
-  "en": "Each day has four shifts. Roll the event die on Graveyard and Night: {a}, 1 is an encounter, 2 a sign of one.",
-  "t": "لكل يوم أربع ورديات. ارمِ نرد الحدث في وردية آخر الليل والليل: {a}؛ 1 مواجهة، و2 علامة على مواجهة."
  },
  "82f74dd93c31": {
   "en": "The party ({n})",
@@ -1707,6 +1775,10 @@
   "en": "Class",
   "t": "الفئة"
  },
+ "89b032835558": {
+  "en": "Rare",
+  "t": "نادرًا"
+ },
  "89c2a7e50b97": {
   "en": "goods from the cargo",
   "t": "بضائع من الحمولة"
@@ -1763,13 +1835,13 @@
   "en": "Replace the creatures here with the ones from this entry?",
   "t": "استبدال المخلوقات هنا بمخلوقات هذا المدخل؟"
  },
- "8db9e96a339b": {
-  "en": "The map is the <a href=\"{url}\">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, water and economic regions (in English for now). Press a place for its notes.",
-  "t": "هذه الخريطة هي <a href=\"{url}\">خريطة العالم التفاعلية</a> من موقع #HusbandOutWorld، بأماكنها وقراها ومعالمها ومناطقها المائية والاقتصادية (بالإنجليزية حاليًا). اضغط على مكان لترى ملاحظاته."
- },
  "8dd63043aa5a": {
   "en": "Cargo value",
   "t": "قيمة الحمولة"
+ },
+ "8df2df1acb2d": {
+  "en": "Type something and hear it in a #HusbandOutWorld character's voice (opens the HusbandOutWorld Sound-Alike site)",
+  "t": "اكتب شيئًا واسمعه بصوت إحدى شخصيات #HusbandOutWorld (يفتح موقع HusbandOutWorld ساوند ألايك)"
  },
  "8e7f360ed765": {
   "en": "{what} costs <b>{cost} or SP</b>. With {have} between stones and SP, {can}.",
@@ -1795,6 +1867,10 @@
   "en": "New trip",
   "t": "رحلة جديدة"
  },
+ "90d831b409fe": {
+  "en": "Sometimes",
+  "t": "أحيانًا"
+ },
  "91329920c016": {
   "en": "The travel map has circles drawn along its routes. Count the circles to where you're going. Each circle is 1, 2 or 3 days, and the DM picks which.",
   "t": "على خريطة السفر دوائر مرسومة على طول الطرق. عُدّ الدوائر حتى وجهتك. كل دائرة تساوي 1 أو 2 أو 3 أيام، ومدير اللعبة يختار."
@@ -1810,6 +1886,14 @@
  "91aecfc722fd": {
   "en": "Handouts",
   "t": "المطبوعات"
+ },
+ "91ea31641c2a": {
+  "en": "Bandits",
+  "t": "قطّاع الطرق"
+ },
+ "9284be5ac4ed": {
+  "en": "By boat",
+  "t": "بالقارب"
  },
  "928dc2f662a4": {
   "en": "Your work saves in this browser. Use the save button at the top to download a file for another device.",
@@ -1842,6 +1926,10 @@
  "9416e843348e": {
   "en": "No one in the party yet. Add the adventurers who showed up tonight, or start from the pre-made ones.",
   "t": "لا أحد في المجموعة بعد. أضف المغامرين الذين حضروا الليلة، أو ابدأ بالجاهزين."
+ },
+ "9417712792ba": {
+  "en": "Danger",
+  "t": "الخطر"
  },
  "947a0a39c960": {
   "en": "Read the DM guide",
@@ -1894,6 +1982,10 @@
  "97fc9445a06c": {
   "en": "Go-between, cut, cargo and payment. Roll the secret Deal roll in the travel planner when the party accepts.",
   "t": "الوسيط والحصة والحمولة والدفع. ارمِ رمية الصفقة السرية في مخطط السفر حين تقبل المجموعة."
+ },
+ "9889bc694c6c": {
+  "en": "The #HusbandOutWorld series' website",
+  "t": "موقع سلسلة #HusbandOutWorld"
  },
  "993700571014": {
   "en": "Nari gels & gear",
@@ -2031,6 +2123,10 @@
   "en": "Label, like Long Bridge",
   "t": "تسمية، مثل لونغ بريدج"
  },
+ "a4af28c2205e": {
+  "en": "Circle {n}, {days}, by boat",
+  "t": "الدائرة {n}، {days}، بالقارب"
+ },
  "a4d30719f6bc": {
   "en": "Until it's paid, half of every quest reward goes to Forway. Die again while you owe and you're drafted into the Forway Guard.",
   "t": "حتى يُسدَّد، يذهب نصف كل مكافأة مهمة إلى فورواي. مُت مرة أخرى وأنت مدين فتُجنَّد في حرس فورواي."
@@ -2143,6 +2239,10 @@
   "en": "{n} foe",
   "t": "{n} عدو"
  },
+ "ab202be47533": {
+  "en": "{type} {n} {level}",
+  "t": "{type} {n} {level}"
+ },
  "ab403ed4eaa4": {
   "en": "Their cut (d6)",
   "t": "حصتهم (d6)"
@@ -2243,6 +2343,14 @@
   "en": "Mark or unmark a circle by pressing it on the map",
   "t": "علِّم دائرة أو ألغِ تعليمها بالضغط عليها في الخريطة"
  },
+ "b49f1bc91afe": {
+  "en": "<b>Event roll:</b> d6 per shift that rolls. An encounter (d12 on the region table) on 1 up to the circle's danger level (1 Low, 2 Watch out, 3 High){plus}, a sign of one (d12) on the next number, the rest = quiet.",
+  "t": "<b>رمية الحدث:</b> d6 لكل وردية تُرمى. مواجهة (d12 على جدول المنطقة) على 1 وحتى مستوى خطر الدائرة (1 منخفض، 2 احذر، 3 مرتفع){plus}، وعلامة على مواجهة (d12) على الرقم التالي، والباقي = هدوء."
+ },
+ "b4a31893219c": {
+  "en": "Pixel Deo in his yellow robes and crown hat, shrugging",
+  "t": "ديو بالبكسل بردائه الأصفر وقبعته التاجية، يهز كتفيه"
+ },
  "b4c85155890f": {
   "en": "Save the sharp map for offline zooming (2 MB)",
   "t": "احفظ الخريطة الواضحة للتكبير دون اتصال (2 MB)"
@@ -2282,6 +2390,10 @@
  "b7b621ec595b": {
   "en": "you can cast it",
   "t": "يمكنك إلقاؤها"
+ },
+ "b81e3d7a1d6b": {
+  "en": "Most",
+  "t": "الأكثر"
  },
  "b822d5b7e9c5": {
   "en": "Share this page",
@@ -2363,6 +2475,10 @@
   "en": "Set up",
   "t": "التجهيز"
  },
+ "bed662ce9fc5": {
+  "en": "Watch out",
+  "t": "احذر"
+ },
  "bf51489db17c": {
   "en": "A handful of rules change how the game feels. Skim them now; the DM will remind you at the table.",
   "t": "قليل من القواعد يغيّر طابع اللعبة. ألقِ عليها نظرة سريعة الآن؛ وسيذكّرك مدير اللعبة بها على الطاولة."
@@ -2370,6 +2486,10 @@
  "bfd74d26bc53": {
   "en": "{n} amethysts",
   "t": "{n} أميثيست"
+ },
+ "c02a3c15959f": {
+  "en": "Long rest: HP restored, SP back (proficiency bonus + 1), −1 exhaustion for everyone still standing.",
+  "t": "استراحة طويلة: استعادة كل نقاط HP، وعودة SP (مكافأة الإتقان + 1)، و−1 إنهاك لكل من لا يزال واقفًا."
  },
  "c04646b67a94": {
   "en": "Travel & events",
@@ -2435,6 +2555,10 @@
   "en": "First day of the trip",
   "t": "اليوم الأول من الرحلة"
  },
+ "c333de0acc47": {
+  "en": "Map{n}: {levels}",
+  "t": "الخريطة{n}: {levels}"
+ },
  "c348746f0425": {
   "en": "{n} days",
   "t": "{n} أيام"
@@ -2446,6 +2570,10 @@
  "c38ae85a7237": {
   "en": "Couldn't load this page",
   "t": "تعذّر تحميل هذه الصفحة"
+ },
+ "c390055b0adc": {
+  "en": "The map is the <a href=\"{url}\">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, regions (forests, highlands, lowlands, open land, swamps, water and economic), where creatures and plants live, factions, danger types and the lands past its edge (in English for now). Pick layers in the Layers list beside the map (on a phone, the Layers tab at the bottom of the screen), and press a place or a road circle for its notes.",
+  "t": "هذه الخريطة هي <a href=\"{url}\">خريطة العالم التفاعلية</a> من موقع #HusbandOutWorld، بأماكنها وقراها ومعالمها ومناطقها (الغابات، والمرتفعات، والأراضي المنخفضة، والأراضي المفتوحة، والمستنقعات، والماء، والاقتصادية)، وأين تعيش المخلوقات والنباتات، والفصائل، وأنواع الخطر، والأراضي الواقعة وراء حافتها (بالإنجليزية حاليًا). اختر الطبقات من قائمة الطبقات بجانب الخريطة (على الهاتف، تبويب «الطبقات» أسفل الشاشة)، واضغط على مكان أو دائرة طريق لترى ملاحظاتها."
  },
  "c4c39aa5c54b": {
   "en": "Trip",
@@ -2567,6 +2695,10 @@
   "en": "Learn travel and events",
   "t": "تعلّم السفر والأحداث"
  },
+ "cab2d4e705c9": {
+  "en": "Encounter on {enc}, sign on {sign}.",
+  "t": "مواجهة على {enc}، وعلامة على {sign}."
+ },
  "cabf599ee3ef": {
   "en": "If the quest fails",
   "t": "إن فشلت المهمة"
@@ -2631,6 +2763,10 @@
   "en": "Get ready to play",
   "t": "استعد للعب"
  },
+ "d0de6d8e19be": {
+  "en": "{first} to {last}",
+  "t": "{first} إلى {last}"
+ },
  "d0fb3b18f08e": {
   "en": "Circles from the map",
   "t": "الدوائر من الخريطة"
@@ -2694,6 +2830,10 @@
  "d746ce464925": {
   "en": "Travel and quest deadline",
   "t": "السفر ومهلة المهمة"
+ },
+ "d7f40010a78e": {
+  "en": "Days a circle (the DM’s pace)",
+  "t": "أيام لكل دائرة (إيقاع مدير اللعبة)"
  },
  "d8564c5ee89f": {
   "en": "Load a save file",
@@ -2762,6 +2902,10 @@
  "de262c99bfb6": {
   "en": "Mark as not done",
   "t": "علِّمها كغير منجزة"
+ },
+ "de272e6d5e15": {
+  "en": "{shift} on the Time Keeper",
+  "t": "{shift} على تايم كيبر"
  },
  "de61280dff44": {
   "en": "Rumors",
@@ -2939,10 +3083,6 @@
   "en": "Player 101",
   "t": "دليل اللاعب"
  },
- "ed0c9ac14f52": {
-  "en": "Long rest: HP restored, +1 SP, −1 exhaustion for everyone still standing.",
-  "t": "استراحة طويلة: استعادة كل نقاط HP، و+1 SP، و−1 إنهاك لكل من لا يزال واقفًا."
- },
  "ed4a38fe9259": {
   "en": "DM",
   "t": "مدير اللعبة"
@@ -2975,6 +3115,10 @@
   "en": "nothing",
   "t": "لا شيء"
  },
+ "f15bf9cfbba9": {
+  "en": "Often",
+  "t": "كثيرًا"
+ },
  "f1989158ed20": {
   "en": "Count a purse",
   "t": "عُدّ صرّة"
@@ -2990,6 +3134,14 @@
  "f20c7a381028": {
   "en": "App",
   "t": "التطبيق"
+ },
+ "f21e0482a573": {
+  "en": ", plus one for a dangerous trip",
+  "t": "، مع رقم إضافي للرحلة الخطرة"
+ },
+ "f226267b5670": {
+  "en": "The travel planner, with the days and the cost of a trip, comes from the #HusbandOutWorld site and couldn’t load here. The circle counts above still work.",
+  "t": "مخطط السفر، بأيام الرحلة وتكلفتها، يأتي من موقع #HusbandOutWorld ولم يمكن تحميله هنا. أعداد الدوائر أعلاه ما زالت تعمل."
  },
  "f2be7a7f42df": {
   "en": "Pick an entry…",
@@ -3119,6 +3271,10 @@
   "en": "Reputation with {name}",
   "t": "السمعة لدى {name}"
  },
+ "fd4ba423ff31": {
+  "en": "Low",
+  "t": "منخفض"
+ },
  "fd6d73ae6d1e": {
   "en": "Table entry",
   "t": "مدخل الجدول"
@@ -3150,9 +3306,5 @@
  "ff951936ea78": {
   "en": "Quest board",
   "t": "لوحة المهام"
- },
- "ffa2caa57460": {
-  "en": "Dangerous trip: encounters on 1–2",
-  "t": "رحلة خطرة: مواجهات على 1–2"
  }
 }

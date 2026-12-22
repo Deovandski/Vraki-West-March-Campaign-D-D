@@ -19,6 +19,10 @@
   "en": "**Miscasts:** missing or sloppy logograms make the spell fall back on whatever you're thinking. That can explode in your hand — or turn you into a chicken-like Fanchaki.",
   "t": "**시전 실패:** 표어 문자가 빠졌거나 엉성하면 주문이 당신이 생각하고 있는 것으로 빈자리를 메운다. 손안에서 터질 수도 있고 — 닭처럼 생긴 판차키로 변해 버릴 수도 있다."
  },
+ "2d46b06d4851": {
+  "en": "Recharged by **emotions** and **eating** (eating something alive absorbs some of its soul energy). How much comes back a day depends on the race and the person: **humans recharge 3 to 40 a day**, more or less with the strength of their emotions and their own ability. Each race also has a top tier its body can hold (humans and Wozefaries IX, X only with nari stones; Darfaries X; Sorefaries VIII).",
+  "t": "**감정**과 **먹기**로 회복된다(살아 있는 것을 먹으면 그 영혼 에너지의 일부를 흡수한다). 하루에 얼마나 돌아오는지는 종족과 사람에 따라 다르다: **인간은 하루에 3~40을 회복하며**, 감정의 세기와 본인의 능력에 따라 늘거나 준다. 종족마다 몸이 견딜 수 있는 최고 등급도 있다(인간과 워제파리에스는 IX, X는 나리석이 있을 때만. 다르파리에스는 X, 소레파리에스는 VIII)."
+ },
  "4962021bae4d": {
   "en": "**World/Object VERB** changes density, attracts or repels, \"un-rusts\" things, or turns them to dust.",
   "t": "**월드/오브젝트 + 버브**는 밀도를 바꾸고, 끌어당기거나 밀어내고, 물건의 ‘녹을 벗기거나’ 먼지로 만든다."
@@ -83,9 +87,9 @@
   "en": "**Common spells:**",
   "t": "**자주 쓰는 주문:**"
  },
- "b54bcd11081b": {
-  "en": "SE comes in **tiers** (I, II, III… X and up). Each tier needs double the energy of the one before it: **1 nari stone for Tier I, 2 for Tier II, 4 for Tier III, 8 for Tier IV…**",
-  "t": "SE에는 **등급**이 있다(I, II, III… X 이상). 각 등급에는 앞 등급의 두 배 에너지가 필요하다. **I등급은 나리석 1개, II등급은 2개, III등급은 4개, IV등급은 8개…**"
+ "bc7705808c79": {
+  "en": "SE comes in **tiers** (I, II, III… X and up). Each tier needs double the energy of the one before it: **1 nari stone for Tier I, 2 for Tier II, 4 for Tier III, 8 for Tier IV…** Nobody reaches Tier X on their own soul energy; nari stones can push past it, at ruinous cost and risk.",
+  "t": "SE에는 **등급**이 있다(I, II, III… X 이상). 각 등급에는 앞 등급의 두 배 에너지가 필요하다. **I등급은 나리석 1개, II등급은 2개, III등급은 4개, IV등급은 8개…** 자기 영혼 에너지만으로 X등급에 이르는 사람은 없다. 나리석으로 그 너머까지 갈 수 있지만, 대가와 위험이 파멸적이다."
  },
  "bf7af2224bd6": {
   "en": "The five rings hold **2, 8, 18, 32 and 50** tiers of energy. Nobody has officially cast at the fourth or fifth ring.",
@@ -98,10 +102,6 @@
  "c321d9232818": {
   "en": "Walking Heart (banned)",
   "t": "워킹 하트(금지)"
- },
- "c401fbb82c9f": {
-  "en": "Recharged by **emotions** and **eating** (eating something alive absorbs some of its soul energy). On average you recover about **one nari stone's worth a day**.",
-  "t": "**감정**과 **먹기**로 충전된다(살아 있는 것을 먹으면 그 영혼 에너지 일부를 흡수한다). 평균적으로 **하루에 나리석 하나 분량**을 회복한다."
  },
  "c448bb3b1c77": {
   "en": "Buhraies interface (blood-born)",

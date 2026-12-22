@@ -1,8 +1,4 @@
 {
- "16aa506d617f": {
-  "en": "**People:** Human · **Class:** Monk · **Background:** Tea-Drinkers Guild Fighter · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3",
-  "t": "**種族：** 人間 · **クラス：** モンク · **背景：** ティー・ドリンカーズのギルドの戦士 · **属性：** 混沌にして善 · **階級：** パール\n**インターフェース：** ダルファリエス · **ソウルポイント：** 3"
- },
  "1b15ede6276a": {
   "en": "Monk Features",
   "t": "モンクの特徴"
@@ -58,6 +54,10 @@
  "cdcf651cab1f": {
   "en": "**CQC Master.** Unarmed strikes deal 1d6 instead of 1d4.",
   "t": "**近接格闘の達人。** 素手打撃のダメージが1d4ではなく1d6。"
+ },
+ "d477bbc92959": {
+  "en": "**People:** Human · **Class:** Monk · **Background:** Tea-Drinkers Guild Fighter · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3 · **Height:** 163 cm",
+  "t": "**種族：** 人間 · **クラス：** モンク · **背景：** ティー・ドリンカーズのギルドの戦士 · **属性：** 混沌にして善 · **階級：** パール\n**インターフェース：** ダルファリエス · **ソウルポイント：** 3 · **身長:** 163 cm"
  },
  "da5fac24f004": {
   "en": "July Forway Tea-Drinkers — Level 3 Monk (CQC Specialist)",

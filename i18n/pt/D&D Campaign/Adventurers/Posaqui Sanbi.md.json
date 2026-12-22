@@ -1,4 +1,8 @@
 {
+ "263c579432e4": {
+  "en": "**People:** Human · **Class:** Bard (College of Glamour) · **Background:** Information Broker · **Alignment:** Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3 · **Height:** 144 cm",
+  "t": "**Povo:** humano · **Classe:** bardo (Colégio do Glamour) · **Antecedente:** Corretor de informações · **Tendência:** Neutro · **Patente:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3 · **Altura:** 144 cm"
+ },
  "2d0b80e867ac": {
   "en": "**Glamour Burst (Recharge 6).** 2d6 psychic, DC 14 Wis save for half.",
   "t": "**Explosão de Glamour (Recarga 6).** 2d6 psíquico, teste de resistência de Sab DC 14 reduz à metade."
@@ -26,10 +30,6 @@
  "69429d3734d0": {
   "en": "**Cutting Words.** Reaction: subtract 1d6 from an enemy's roll.",
   "t": "**Palavras Cortantes.** Reação: subtrai 1d6 da rolagem de um inimigo."
- },
- "978b82033db2": {
-  "en": "**People:** Human · **Class:** Bard (College of Glamour) · **Background:** Information Broker · **Alignment:** Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3",
-  "t": "**Povo:** humano · **Classe:** bardo (Colégio do Glamour) · **Antecedente:** Corretor de informações · **Tendência:** Neutro · **Patente:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3"
  },
  "983381fa02c8": {
   "en": "**Skills:** Deception +8, Performance +8, Persuasion +8, Insight +2\n**Equipment:** Sparkling rapier, makeup kit, blue accessories, forged documents, a mirror, badge.\n**Hook:** Avoids fights, loves blue, hates fat Toleridemians, and always knows a little too much.",
