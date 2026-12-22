@@ -100,12 +100,15 @@
   }
 
   // The Hash roll from Events & Encounters (issue #42): one d100 per encounter that brings fauna or beasts;
-  // on the region's number or lower they're Hash, and then a d20 of 1 is a legend (the DM runs it from the rules).
-  function rollHash(data, r, ev) {
+  // on the number or lower they're Hash, and then a d20 of 1 is a legend (the DM runs it from the rules).
+  // The number is the road circle's own Hash band from the lore map, through the band table (issue #86), or the
+  // region's when the circle has no band. A region with no number (Hifuna, whose table has Hash rows) never rolls.
+  function rollHash(data, r, ev, circle) {
     const wild = ev.combatants.filter((k) => !k.hash && data.byId[k.ref] && /^(Beast|Fauna)$/.test(data.byId[k.ref].kind));
     if (!wild.length || !r.hash) return;
+    const n = (circle && circle.hash && (data.hashBands || {})[circle.hash]) || r.hash;
     const d = dice.die(100);
-    const hit = d <= r.hash;
+    const hit = d <= n;
     const legend = hit && dice.die(20) === 1;
     ev.hashRoll = "d100 " + String(d).padStart(2, "0") + (hit ? " (" + (legend ? __("Hash legend") : __("Hash")) + ")" : "");
     if (!hit) return;
@@ -113,7 +116,7 @@
     ev.text += " " + (legend ? __("They look wrong: bigger, patchy, lopsided. Hash. One of them is huge, a legend.") : __("They look wrong: bigger, patchy, lopsided. Hash."));
   }
 
-  function entryEvent(data, regionId, entryIdx, type) {
+  function entryEvent(data, regionId, entryIdx, type, circle) {
     const r = regionById(data, regionId);
     const text = r.entries[entryIdx] || "";
     const plain = VW.parse.stripMd((r.entriesL || r.entries)[entryIdx] || text);
@@ -128,7 +131,7 @@
         ev.text = __("Rolled twice: (1) {a} (2) {b}", { a: a[0], b: a[1] });
         ev.combatants = picks.flatMap((i) => makeCombatants(data, r.entries[i]));
       } else ev.combatants = makeCombatants(data, text);
-      rollHash(data, r, ev);
+      rollHash(data, r, ev, circle);
       if (ev.hashRoll) ev.roll = ev.hashRoll;
     } else if (type === "omen") {
       ev.text = __("Something hints at this: {what} (tracks, smoke, a rumor, a corpse).", { what: plain });
@@ -145,7 +148,7 @@
   function rollEvent(data, t, regionId, circle) {
     const d6 = dice.die(6);
     const enc = encRange(t, circle);
-    if (d6 <= enc) { const d12 = dice.die(12); const ev = entryEvent(data, regionId, d12 - 1, "encounter"); ev.roll = "d6 " + d6 + ", d12 " + d12 + (ev.hashRoll ? ", " + ev.hashRoll : ""); return ev; }
+    if (d6 <= enc) { const d12 = dice.die(12); const ev = entryEvent(data, regionId, d12 - 1, "encounter", circle); ev.roll = "d6 " + d6 + ", d12 " + d12 + (ev.hashRoll ? ", " + ev.hashRoll : ""); return ev; }
     if (d6 === enc + 1) { const d12 = dice.die(12); const ev = entryEvent(data, regionId, d12 - 1, "omen"); ev.roll = "d6 " + d6 + ", d12 " + d12; return ev; }
     return { type: "quiet", title: __("Quiet"), text: __("Nothing happens. Describe the scenery, or the food."), notes: "", combatants: [], roll: "d6 " + d6, resolved: false };
   }
@@ -815,7 +818,7 @@
         const rid = (ev && ev.region) || regionOf(t, loc.circle);
         const n = dice.die(12);
         const keep = ev ? ev.notes : "";
-        const fresh = entryEvent(data, rid, n - 1, ev && ev.type === "omen" ? "omen" : "encounter");
+        const fresh = entryEvent(data, rid, n - 1, ev && ev.type === "omen" ? "omen" : "encounter", loc && loc.circle);
         t.events[t.sel] = Object.assign(fresh, { notes: keep, roll: "d12 " + n + (fresh.hashRoll ? ", " + fresh.hashRoll : "") });
         return save();
       }
@@ -884,7 +887,7 @@
         const fresh = entryEvent(data, rid, +el.value, ev.type === "omen" ? "omen" : "encounter");
         Object.assign(ev, { region: rid, entry: +el.value, title: fresh.title, text: fresh.text });
       } else {
-        t.events[t.sel] = Object.assign(entryEvent(data, rid, +el.value, ev.type === "omen" ? "omen" : "encounter"), { notes: keep });
+        t.events[t.sel] = Object.assign(entryEvent(data, rid, +el.value, ev.type === "omen" ? "omen" : "encounter", loc && loc.circle), { notes: keep });
       }
       store.save(); app.rerender();
     }
