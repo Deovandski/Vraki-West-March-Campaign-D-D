@@ -48,7 +48,7 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 | Old Fuhrair | Freeish | 13 | white | Fuhrair Mountains |
 | Sundeath | SweetLake | 7 | yellow, orange, then deep blue across SweetLake | Freeish Forests |
 | Sundeath | Blood | 10 | yellow, then orange | Freeish Forests |
-| SweetLake | Blood | 8 | deep blue across SweetLake, then orange | Freeish Forests |
+| SweetLake | Blood | 5 | deep blue across SweetLake, then orange | Freeish Forests |
 | Blood | Freeish | 4 | orange | Freeish Forests |
 | Freeish | Deltacross | 5 | orange, then deep blue into Deltacross | Freeish Forests |
 | Freeish | Ganyrami | 3 | orange | Freeish Forests |
