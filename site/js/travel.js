@@ -724,7 +724,7 @@
     t.circles = VW.routes.toCircles(data, res, pace);
     const list = t.circles;
     VW.routes.world().then((w) => {   // the lore map's danger levels for each circle (issue #76); none offline or without the file
-      if (t.circles !== list || !VW.routes.attachDanger(w, res, list)) return;
+      if (t.circles !== list || !VW.routes.attachDanger(w, res, list, data)) return;
       list.forEach((c) => { if (c.boat) c.pace = 1; });   // boats fit Fast (Travel by Circles); the DM can change it
       store.save(); app.rerender();
     });

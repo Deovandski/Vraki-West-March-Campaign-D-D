@@ -38,7 +38,7 @@ Pearls are harvested by Cruros in Sanbi's swamps; the gems are mined ~1 km deep 
 - News/quest postings: 1 pearl (general), 1 amethyst (local warning/quest), 1 aquamarine (kingdom alert), 1 sapphire (emergency)
 - Guild registration: **1 sapphire**
 - Fundamental school: ~1 aquamarine · Specialized school (4 years, Forway): 5 sapphires
-- Deltacross ferry: 15 per wagon, 2 per person · Waterfall elevator: 20 per person (double for Darfaries and the very fat, Sorefaries ride free), 1 per 3 kg cargo
+- Deltacross ferry: 2 per person, and 15 per wagon on a private wagon (a shared wagon's fare covers its crossing; Deovandski, 2026-12-22) · Waterfall elevator: 20 per person (double for Darfaries and the very fat, Sorefaries ride free), 1 per 3 kg cargo
 - Nari bombs: 10–30 per ~100 g · Nari gels: 25–750 per ~200 g (see Nari Gels)
 - Lunar mapping: 20
 

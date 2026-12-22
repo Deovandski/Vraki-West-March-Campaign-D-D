@@ -60,6 +60,7 @@ Hifuna's radiation leeched into the ocean, mostly east of Hifuna, and spread thr
 | Delta & Sanbi Forests | 01–05 |
 | Fuhrair Mountains | 01–05 (band 2 around Fuhrair and its pass to Flatland: Fuhrair has its own Hash, not Hifuna's) |
 | Gandew Desert | 01–05 |
+| The Desert's Edge | 01–05 |
 | Sea & Islands | 01–05 (most of the sea is band 4; on other waters, use their band below) |
 | Freeish Forests | 01 |
 | Woodland | 01 |
@@ -82,7 +83,7 @@ The Fost stones in the water are also why the Tolerideme Sea, Sanbi Bay and Alde
 - **Hash plants:** when the party hunts or forages in one of these regions, roll the same d100. On a hit, some of what they gathered is Hash: bigger, lopsided, an odd color, a rotten metallic smell. A DC 12 Wisdom (Survival) or Intelligence (Nature) check spots it. Hash plants are unfit to eat, like Hash meat: eating them gives 1 **Exposure** (see [Dangerous Places](08%20-%20Dangerous%20Places.md)).
 
 ## Region tables (d12)
-Use the region the party is crossing. The tables follow the lore's own regions (the Regions layer of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/), and its Water regions), and each lists only creatures that live there, from its **Fauna, Flora and Beasts** layer. The bandit rows follow the **Factions** layer. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.
+Use the region the party is crossing. On a circle of the **desert's edge** (the yellow circles out of Flatland and Sundeath, and the road from Sundeath to Midridge, round the golden open desert on the travel map), use The Desert's Edge, whatever the road's own table; the travel planner does this for you. The tables follow the lore's own regions (the Regions layer of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/), and its Water regions), and each lists only creatures that live there, from its **Fauna, Flora and Beasts** layer. The bandit rows follow the **Factions** layer. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.
 
 ### The Plains (Forway, Fork Point, and the open plains north to Flatland and the foot of Tolerideme's cliffs)
 1. A Bagarisa herd blocks the road (2d4 Bagarisa) — great dinner, bad musk
@@ -154,7 +155,7 @@ Use the region the party is crossing. The tables follow the lore's own regions (
 11. Black Sapphire symbol scratched on a rock
 12. Roll twice
 
-### Gandew Desert (Gandew, Flatland, Sundeath, and the desert's edge at Midridge and Flatland's Oasis)
+### Gandew Desert (Gandew and the open desert between Flatland, Gandew and Sundeath: the golden circles on the travel map)
 1. Sand Worm ambush (DC 15 Perception, or a Sayna, to notice)
 2. Legunia flock bolts — the desert is getting worse (hump shrinks)
 3. Gandew guard alone on patrol, helmet locked; silent
@@ -167,6 +168,20 @@ Use the region the party is crossing. The tables follow the lore's own regions (
 10. A wild desert Yabuca: tough shell, sour taste, but tons of water inside (a day's water for one, if someone cracks it)
 11. Purplebread at the desert's edge (near Midridge or the oasis): food for 1d4 days; rub it in sand to kill the smell
 12. A Sundeath patrol looking for someone guilty (that could be you)
+
+### The Desert's Edge (the transitional zone where the Gandew desert meets the grass and the trees: the yellow circles out of Flatland and Sundeath, and the road from Sundeath to Midridge)
+1. Legunia flock bolts — the desert is getting worse (hump shrinks)
+2. Sand Sea guild hunters with nets and an empty cage, on their way into the desert
+3. A wild desert Yabuca: tough shell, sour taste, but tons of water inside (a day's water for one, if someone cracks it)
+4. Purplebread on the spiky bushes by the road: food for 1d4 days; rub it in sand to kill the smell
+5. A Sundeath patrol looking for someone guilty (that could be you)
+6. Sand blows in off the desert, weaker than out in the open: lost for half a day unless DC 12 Survival
+7. Lolish roots under the sand: dug up, they make a warm drink for the cold desert night
+8. Abandoned watchtower with a dead adventurer and a half-full water skin
+9. Travelers going the other way: swap gossip (roll a rumor)
+10. A stray Egua that loves whoever feeds it
+11. A Freeish Blood-group hunting party (on the roads out of Sundeath toward Blood) tests whether you're "worth a damn"
+12. Roll on the road's own table instead
 
 ### Fuhrair Mountains (Fuhrair, Old Fuhrair, the pass to Flatland, and the mountains down toward Freeish)
 1. Wooly herd up in the cold heights; a dying one's scream carries for kilometers
