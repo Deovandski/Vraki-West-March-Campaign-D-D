@@ -1,6 +1,6 @@
 # Magi Blood Blue-Flower-Red-Bone — Level 3 Ranger
 **People:** Human (strong Wozefaries blood) · **Class:** Ranger · **Background:** Guild Debtor · **Alignment:** Lawful Neutral · **Rank:** Pearl
-**Interface:** Darfaries · **Soul Points:** 3
+**Interface:** Darfaries · **Soul Points:** 3 · **Height:** 170 cm
 
 **AC** 14 · **HP** 26 · **Speed** 30 ft
 **STR** 10 · **DEX** 16 · **CON** 12 · **INT** 14 · **WIS** 15 · **CHA** 11

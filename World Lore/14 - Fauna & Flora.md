@@ -10,7 +10,7 @@ Any fauna, fish included, and any plant can mutate into a **Hash** variant (see 
 - **Culuim** — worms that ate a pond's worth of dumped Walking Hearts near Freeish; they flip between heart "modes". Cheap, earthy Freeish street food.
 - **Egua** — hippo-headed heavy horse; the pack animal of the kingdoms. Walks on water, shrugs off mud, resizes its legs, and ejects its intestines at predators. Loved, petted, given human burials; only old ones get eaten. Tamed adult ~1 sapphire; tamed foal ~1 aquamarine (carries lighter loads; adventurers walk alongside).
 - **Legunia** — desert flamingo-like bird; leaps high, sprints, flees at once. Its fat is a delicacy; its hump tells you how survivable the desert is right now.
-- **Lansha** — elephant-hippo of the Cruro swamps; timid alone, territorial in herds. Pushes things down with gravity, oils itself slick, has sour glands. Tastes like lamb; Cruros love it.
+- **Lansha** — a small elephant-hippo (about 40 to 50 cm) of the Cruro lands; timid alone, territorial in herds. Pushes things down with gravity, oils itself slick, has sour glands. Tastes like lamb; Cruros love it.
 - **Monika** — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.
 - **Winga / Pink Winga** — macaw-like birds that eat Gyut berries. Couriers who remember faces and places; sweet meat; their hardened beaks and claws become **Winga dust**. Tamed ~1 amethyst. Killing a Forway courier Winga is a crime. Pink (Tolerideme) Wingas camouflage well.
 - **Wooly** — cow-sheep for altitudes of 4–6 km (they suffocate lower). Gandew's milk, wool and cheese; fed Gyut, their milk tastes like caramel. Their death scream carries for kilometers.
@@ -34,6 +34,7 @@ Any fauna, fish included, and any plant can mutate into a **Hash** variant (see 
 ## Flora
 - **Basi** — Freeish berry crushed into a thick, earthy, bittersweet pulp. Cheap and filling.
 - **Black Sapphire** (black wood) — endangered tree that kills life around it; the best soul energy container.
+- **Buzeta** — the mango of the southern forests (the Freeish Forests and Woodland): a fruit of about 9 cm and 150 g, 80% of it edible. A tree takes about ten months to give a harvest, so none of it goes to waste: it's dried for food stocks, road snacks and baking, pressed into juice, or fermented into **Buzeta Hard Juice**.
 - **Cadioca** — cassava-like root, poisonous raw; soaked, dried and fried. Farmed in Freeish.
 - **Carbey** — the staple grass; sets the base value of a pearl; Egua fodder.
 - **Cocona** — invasive Buhraies fruit with unpredictable water and flavor; gel base.

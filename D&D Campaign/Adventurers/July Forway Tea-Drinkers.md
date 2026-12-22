@@ -1,6 +1,6 @@
 # July Forway Tea-Drinkers — Level 3 Monk (CQC Specialist)
 **People:** Human · **Class:** Monk · **Background:** Tea-Drinkers Guild Fighter · **Alignment:** Chaotic Good · **Rank:** Pearl
-**Interface:** Darfaries · **Soul Points:** 3
+**Interface:** Darfaries · **Soul Points:** 3 · **Height:** 163 cm
 
 **AC** 15 · **HP** 27 · **Speed** 40 ft
 **STR** 12 · **DEX** 16 · **CON** 12 · **INT** 11 · **WIS** 14 · **CHA** 16

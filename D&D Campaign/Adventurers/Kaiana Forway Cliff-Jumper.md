@@ -1,6 +1,6 @@
 # Kaiana Forway Cliff-Jumper — Level 3 Sorcerer (Soul-Caster)
 **People:** Human · **Class:** Sorcerer (Soul-Energy origin) · **Background:** Investor-Guild Adventurer (Cliff-Jumpers) · **Alignment:** Chaotic Neutral · **Rank:** Pearl
-**Interface:** Darfaries · **Soul Points:** 3
+**Interface:** Darfaries · **Soul Points:** 3 · **Height:** 147 cm
 
 **AC** 13 · **HP** 20 · **Speed** 30 ft
 **STR** 10 · **DEX** 14 · **CON** 12 · **INT** 12 · **WIS** 11 · **CHA** 17
