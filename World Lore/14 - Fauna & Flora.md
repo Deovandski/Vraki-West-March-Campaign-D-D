@@ -11,7 +11,7 @@ Any fauna, fish included, and any plant can mutate into a **Hash** variant (see 
 - **Egua** — hippo-headed heavy horse; the pack animal of the kingdoms. Walks on water, shrugs off mud, resizes its legs, and ejects its intestines at predators. Loved, petted, given human burials; only old ones get eaten. Tamed adult ~1 sapphire; tamed foal ~1 aquamarine (carries lighter loads; adventurers walk alongside).
 - **Legunia** — desert flamingo-like bird that also ranges toward Forway and down to Sweetlake, and onto the open plains; leaps high, sprints, flees at once. Its fat is a delicacy; its hump tells you how survivable the desert is right now.
 - **Lansha** — a small elephant-hippo (about 40 to 50 cm) of the Cruro swamps; timid alone, territorial in herds. Pushes things down with gravity, oils itself slick, has sour glands. Tastes like lamb; Cruros love it.
-- **Monika** — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.
+- **Monica** (or **Monika**, the scientific spelling) — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.
 - **Winga / Pink Winga** — macaw-like birds that eat Gyut berries. Couriers who remember faces and places; sweet meat; their hardened beaks and claws become **Winga dust**. Tamed ~1 amethyst. Killing a Forway courier Winga is a crime. Wingas live in the forests (Delta, Sanbi, Triangle, Cruro, Endless) and spread into Woodland, the Freeish Forests and the plains; most of all on Wingarest. Pink Wingas live only on the plateau (the Buhraies Plains) and camouflage well.
 - **Wooly** — cow-sheep of Gandew and the Fuhrair Mountains, for altitudes of 4–6 km (they suffocate lower). Gandew's milk, wool and cheese; fed Gyut, their milk tastes like caramel. Their death scream carries for kilometers.
 
@@ -36,14 +36,14 @@ Any fauna, fish included, and any plant can mutate into a **Hash** variant (see 
 - **Black Sapphire** (black wood) — endangered tree that kills life around it; the best soul energy container.
 - **Buzeta** — the mango of the southern forests (the Freeish Forests and Woodland): a fruit of about 9 cm and 150 g, 80% of it edible. A tree takes about ten months to give a harvest, so none of it goes to waste: it's dried for food stocks, road snacks and baking, pressed into juice, or fermented into **Buzeta Hard Juice**.
 - **Cadioca** — cassava-like root, poisonous raw; soaked, dried and fried. Farmed in Freeish.
-- **Carbey** — the staple grass; sets the base value of a pearl; Egua fodder.
+- **Carbey** — the staple grass; Egua fodder.
 - **Cocona** — invasive Buhraies fruit with unpredictable water and flavor; gel base.
 - **Domar Carbey** — purple Tolerideme grain with a cheesy-citrus taste; the heart of their economy.
 - **Emerenthy** — glows at night (makeshift torch); stalks eaten like celery.
 - **Girdol** — lemony gut tea and gel ingredient.
 - **Gosutam** — vanilla fruit with a tough shell; open it wrong and it turns bitter.
 - **Greenbread** — huge fruit on tall trees. A falling one can turn you into jelly. Cacao-like seeds; its core binds bone wood.
-- **Gyut** — cherry-cranberry berry; picking it sets wages; sweetens livestock.
+- **Gyut** — cherry-cranberry berry; the pearl's anchor (1 pearl a kg), and picking it sets wages; sweetens livestock.
 - **Lakata** — grape that's dangerous to the heart; key gel ingredient.
 - **Lehuj** — hangover and toxin cure; a heavy dose kills.
 - **Lolish** — ginger root buried in the desert, closer to its edges (Midridge, Flatland's Oasis); warm desert-night drinks (Gandew).

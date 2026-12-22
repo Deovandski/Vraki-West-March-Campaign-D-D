@@ -44,7 +44,7 @@ Event rolls are in [Events & Encounters](07%20-%20Events%20&%20Encounters.md). T
 - **Water:** only matters in the desert and on the plateau's dry stretches (see Dangerous Places).
 
 ## Sleeping at an inn
-Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **5 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person.
+Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **10 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person; at a road inn, the better tiers cost one and a half times that.
 - A night at an inn is a **long rest** with no Graveyard event roll; the town's own trouble (a thief, a brawl, a quest-giver at the door) is the DM's call.
 - A **road inn** on the party's road lets them stop for the night there instead of camping. The DM decides which circle it sits on.
 - Pearl tier: share a room, keep your valuables close. Sapphire tier: the staff remember your name, and so do the people who matter.

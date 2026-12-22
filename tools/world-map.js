@@ -44,7 +44,7 @@ const ci = process.env.GITHUB_ACTIONS === "true";
 const found = [];
 const say = (msg) => { found.push(msg); console.log(ci ? `::warning title=World map vs route table::${msg}` : "  - " + msg); };
 
-// world-map.json names places by id ("sweetlake"); the table by name ("SweetLake").
+// world-map.json names places by id ("sweetlake"); the table by name ("Sweetlake").
 const key = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
 // A road is its two ends (either way round) and the place it goes by, if two roads join the same places.
 const pair = (a, b, via) => [key(a), key(b)].sort().join("|") + "|" + key(via);

@@ -11,7 +11,7 @@ Famous (and infamous) people of the 1040s, as the public knows them. They're her
 - **Francisco Forway Tea-Drinkers** (857) — Darfaries who lost his family in a Gandew dungeon party, hit bottom, and found a family in the Tea-Drinkers guild. Father of **Takeo** (969), a curt, quiet giant (human, though he looks Darfaries). He's polite up to a point, but he has a dark side: he "questions" suspects with a finger-clipping tool.
 - **July Forway Tea-Drinkers** (1013) — the guild's youngest and best close-quarters fighter; inseparable from her Sayna **Mugi**. Don't pry into her past, and never feed her a nari gel.
 - **Kaiana Forway Cliff-Jumper** (1014) — calls herself the "Quick-Witted White Caster" (QWWC is sewn on her uniform); everyone else calls her the "Angry White Caster with Double D". Loud, drunk, punctual, reliable; parties tend to disband around her.
-- **Maicon Crossroads Black-Dove** (1011) — frequents every illegal establishment and holds blackmail on everyone. Ruffle him and the dirt flies all the way to Newland.
+- **Maicon Forway Black-Dove** (1011) — frequents every illegal establishment and holds blackmail on everyone. Ruffle him and the dirt flies all the way to Newland.
 - **Kozaku Forway** (931) — legendary boss of the Blue Wozens; not seen in ages.
 
 ## Sanbi
@@ -20,7 +20,7 @@ Famous (and infamous) people of the 1040s, as the public knows them. They're her
 - **The princesses** — **Yacamim** (1015), the "Manly Princess", an adventurer engaged to Gandew's prince Hiromi after a tavern brawl; her identical twin **Maiara** (1015), even more brazen, star of Sanbi's Homeegg team; **Eori** (1021), the feminine one, gifted with soul energy and nari gels, wants to be a courtroom scientist; **Nina** (1032), tiny bundle of energy.
 - **Eiri Sanbi Royal** (1017) — playful, lewd King-Maid and accountant-chef; daughter of the former King-Maid **Coema Half-Cruro** (987), who hunted tax evaders with Cruro help and sailed off to Newland.
 - **Sora Sanbi Blue-Glass** (1025) — shy Wozefaries maid with a genius for finances; her parents run a soap shop.
-- **Kiko Sanbi Half-Cruro** (1018) — Cruro entrepreneur who founded the Half-Cruro guild. His assistant **Zico** (1023) walks Sanbi every day scribbling in a journal to chat; "you haven't been to Sanbi until you've said hi to Zico".
+- **Kiko Sanbi Half-Cruro** (995) — Cruro entrepreneur who founded the Half-Cruro guild. His assistant **Zico** (1000) walks Sanbi every day scribbling in a journal to chat; "you haven't been to Sanbi until you've said hi to Zico".
 - **Huneo Sanbi Royal** (Sandour) (1016) — tiny, righteous Wozefaries captain of the guard from a rich Forway family who wants Sanbi to be "proper". Bribery rumors.
 - **Lofinghy Sanbi Forway Aquamarine-General** (993) — Forway general and captain of the Sanbi embassy; close to the royals.
 - **Kibe Sanbi Royal** (989) — orphan apprentice of the late courtroom scientist **Gabiro**; gets things "technically done"; terrible public speaker.

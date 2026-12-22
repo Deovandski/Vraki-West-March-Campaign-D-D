@@ -301,11 +301,14 @@
 
   const tp = (t) => "trips." + store.state.trips.indexOf(t);
 
-  // Boat legs (issue #82): circles drawn deep blue (the sea), teal (a lake or a river) or deep green (the Cruro swamps) on the lore map. Passage is about 5 pearls a person per circle
-  // on a merchant boat (Travel by Circles), one way.
+  // Boat legs (issue #82): circles drawn deep blue (the sea), teal (a lake or a river) or deep green (the Cruro swamps) on the lore map. Passage is the World
+  // Lore's fare by the circle (Travel by Circles), one way: 3 pearls a person on the main roads between the kingdoms, 5
+  // everywhere else. The circle carries its own (c.fare, set from the map); 5 for a trip saved before it did.
   const BOAT_PEARLS = 5;
+  const boatFare = (c) => num(c.fare, BOAT_PEARLS);
+  const boatPearls = (t) => t.circles.reduce((n, c) => n + (c.boat ? boatFare(c) : 0), 0) * partySize();
   const boatCircles = (t) => t.circles.filter((c) => c.boat).length;
-  const boatSum = (t) => { const b = boatCircles(t); return b ? " · " + __("<b>{n}</b> by boat, passage about {pearls} pearls for {people} people", { n: __.n(b, "{n} circle", "{n} circles"), pearls: b * BOAT_PEARLS * partySize(), people: partySize() }) : ""; };
+  const boatSum = (t) => { const b = boatCircles(t); return b ? " · " + __("<b>{n}</b> by boat, passage about {pearls} pearls for {people} people", { n: __.n(b, "{n} circle", "{n} circles"), pearls: boatPearls(t), people: partySize() }) : ""; };
 
   // The circle's danger (issue #76): the lore map's levels when the trip came from the map (bandits and nature since
   // HusbandOutWorld #435; a trip saved before keeps its bandits, beasts and nature), its Hash band, the DM's pick, and
@@ -354,7 +357,7 @@
         <label class="inline">${__("Region")} <select data-bind="${tp(t)}.circles.${ci}.region" data-rerender>${regionOptions(data, c.region, __("Same as trip ({region})", { region: rl.label || rl.name }))}</select></label>
         <input class="c-label" data-bind="${tp(t)}.circles.${ci}.label" value="${esc(c.label || "")}" placeholder="${__("Label, like Long Bridge")}" aria-label="${__("Label for this circle")}">
       </div>
-      ${c.boat ? `<p class="cd-boat small"><span class="boat-tag">${__("By boat")}</span> ${__("On the water: boats fit Fast. Passage is about {pearls} pearls a person on a merchant boat.", { pearls: BOAT_PEARLS })}</p>` : ""}
+      ${c.boat ? `<p class="cd-boat small"><span class="boat-tag">${__("By boat")}</span> ${__("On the water: boats fit Fast. Passage is about {pearls} pearls a person on a merchant boat.", { pearls: boatFare(c) })}</p>` : ""}
       ${dangerLine(t, c, ci)}
       <p class="muted small">${r.places ? __("Encounters here use the {region} table ({places}).", { region: esc(r.label || r.name), places: esc(r.placesL || r.places) }) : __("Encounters here use the {region} table.", { region: esc(r.label || r.name) })}</p>
       ${rows}
@@ -676,7 +679,7 @@
             <div><dt>${__("Length")}</dt><dd>${__("{circles}, {days} one way", { circles: __.n(t.circles.length, "{n} circle", "{n} circles"), days: nDays(total) })}</dd></div>
             <div><dt>${__("Deadline")}</dt><dd>${__("{days} if they come back the same way", { days: nDays(deadline) })}</dd></div>
             <div><dt>${__("Rations")}</dt><dd>${__("{n} for {people} people, there and back", { n: round * partySize(), people: partySize() })}</dd></div>
-            ${boatCircles(t) ? `<div><dt>${__("By boat")}</dt><dd>${__("{n}, passage about {pearls} pearls for {people} people, one way", { n: __.n(boatCircles(t), "{n} circle", "{n} circles"), pearls: boatCircles(t) * BOAT_PEARLS * partySize(), people: partySize() })}</dd></div>` : ""}
+            ${boatCircles(t) ? `<div><dt>${__("By boat")}</dt><dd>${__("{n}, passage about {pearls} pearls for {people} people, one way", { n: __.n(boatCircles(t), "{n} circle", "{n} circles"), pearls: boatPearls(t), people: partySize() })}</dd></div>` : ""}
             <div><dt>${__("Region")}</dt><dd>${esc(regionById(data, t.region).label || regionById(data, t.region).name)}</dd></div>
             <div><dt>${__("Events")}</dt><dd>${t.mode === "circle" ? __("One roll per circle") : t.rollDay ? __("Every Graveyard and Night shift, plus Morning and Afternoon") : __("Every Graveyard and Night shift")}</dd></div>
           </dl>
@@ -723,8 +726,8 @@
     const pace = t.circles.length && t.circles.every((c) => +c.pace === +t.circles[0].pace) ? +t.circles[0].pace : 2;
     t.circles = VW.routes.toCircles(data, res, pace);
     const list = t.circles;
-    VW.routes.world().then((w) => {   // the lore map's danger levels for each circle (issue #76); none offline or without the file
-      if (t.circles !== list || !VW.routes.attachDanger(w, res, list, data)) return;
+    Promise.all([VW.routes.world(), VW.routes.fares()]).then(([w, fare]) => {   // the lore map's danger levels for each circle (issue #76); none offline or without the file
+      if (t.circles !== list || !VW.routes.attachDanger(w, res, list, data, fare)) return;
       list.forEach((c) => { if (c.boat) c.pace = 1; });   // boats fit Fast (Travel by Circles); the DM can change it
       store.save(); app.rerender();
     });

@@ -10,9 +10,9 @@ Four kingdoms signed the Prosperity Treaty. Each keeps its own laws and customs 
 **Government.** Power is split among four **power players** who meet every Freeday; any three can expel the fourth:
 - **King** — foreign affairs and trade (King **Itagiba**, approachable, loves a party).
 - **Queen** — local and social affairs, education, urban planning (Queen **Neferteri**, ambitious schemer).
-- **Courtroom Scientist** — security, investigations, the guards.
+- **Courtroom Scientist** — security, investigations, the guards. By Sanbi law, only an apprentice can replace one.
 - **King-Maid** — economy, bookkeeping, the castle maids. Frugality is law.
-Royals have **blue strands of hair**. All royals belong to the **Sanbi Royal** guild.
+The oldest child is heir by default, but the monarchy can pass over the heir. Royals have **blue strands of hair**. All royals belong to the **Sanbi Royal** guild.
 
 **People.** Live-in-the-present, physically affectionate, direct, frugal, a bit sloppy but street-smart. Few festivals because every weekend is a party. Strangers may offer you a couch if you overdrink. Names are unique, Brazilian-Indigenous or Indian-sounding, and **can be changed freely** (the royals subsidize badge remakes). Gesture for "you're done for": flat hands clapping three times like a Sanbi fish mouth.
 
@@ -47,13 +47,13 @@ Royals have **blue strands of hair**. All royals belong to the **Sanbi Royal** g
 
 **Government.** Two kings: the **Farm King** ("Dirt King"; carries an heirloom wooden shovel; currently **Alford Dirt-Lover**) and the **Alcohol King** ("Booze King"; carries an heirloom corkscrew; currently **Jimmie Whoop-Ass**), checked by a Forway-appointed courtroom scientist. A new king is chosen at an elite castle party.
 
-**People.** They revere the **Three Smart Ladies** (Evedyn, Everyn and Evelyn), who raised the kingdom from nothing with soul energy farming and fish-meal-plus-poop fertilizer. Being fat is a status symbol; hats show profession and wealth. Honest, blunt, loud, **never haggle** (the stated price is the fair price), do exactly what the contract says, **punctual to the minute**, and use soul energy instead of muscle whenever possible. Communal toilets (it's all fertilizer). Hours-long toasting rituals where a toastmaster raises glasses with magic. **No marriage**: adults do as they please (orgies aren't rare), but parents must raise any child together by law. Names are English and always have an **even number of letters**, usually 4 or 6.
+**People.** They revere the **Three Smart Ladies** (Evedyn, Everyn and Evelyn), who raised the kingdom in the 750s to 810s A.G. (adventurers had founded it centuries before) with soul energy farming and fish-meal-plus-poop fertilizer. Being fat is a status symbol; hats show profession and wealth. Honest, blunt, loud, **never haggle** (the stated price is the fair price), do exactly what the contract says, **punctual to the minute**, and use soul energy instead of muscle whenever possible. Communal toilets (it's all fertilizer). Hours-long toasting rituals where a toastmaster raises glasses with magic. **No marriage**: adults do as they please (orgies aren't rare), but parents must raise any child together by law. Names are English and always have an **even number of letters**, usually 4 or 6.
 
 **Law.** Forway Law, but punishment is **starvation**.
 
 **Guards.** The most relaxed guards around — but in big packs, with gauntlets and slow, heavy elemental spells that break your will. Nari gels in a pinch.
 
-**Places.** The Castle, the Smart Ladies statue, the Voluptuous Sex House, the Alcohol School, the Redtree Processing Center (Wood People goods), the Alcohol District. Uniform ~5-story buildings made of Wood People wood. Fourteen vassal villages (Tobame, Tocame, Todame… Totame) and Broken Redtree, walled with fost-stone-paralyzed Wood People.
+**Places.** The Castle, the Smart Ladies statue, the Courtesan House, the Alcohol School, the Redtree Processing Center (Wood People goods), the Alcohol District. Uniform ~5-story buildings made of Wood People wood. Fourteen vassal villages (Tobame, Tocame, Todame… Totame) and Broken Redtree, walled with fost-stone-paralyzed Wood People.
 
 **Food.** Domar Carbey in everything, fermented and long-storage eggs, Purply Smart Lambic Beer, Hearty Cocona Stew. Free school meals.
 

@@ -8,7 +8,8 @@
 ## Sports
 - **Homeegg** — Forway's big sport. Two teams of five flying on nari gels; four attackers per side fight in the middle and have five chances to carry the ball to a "nest" atop the opponent's pole. Sanbi's team, led by Princess Maiara, keeps winning the finals.
 - **Fast Fish** (Waterfall to Sanbi; no flight or gravity magic) · **Fast Bird** (Forway; some gels allowed) · **Fish Catch Fish** (fish while swimming; Sanbi)
-- **Gandew Duels** (no soul energy) vs. **Forway Duels** (soul energy and gels encouraged; held in theaters and arenas)
+- **Gandew Duels** (nothing hidden: any soul energy or gel in effect is revealed and agreed on first, and most formal duels agree to none) vs. **Forway Duels** (soul energy and gels encouraged; held in theaters and arenas)
+- **Keeping fish** — live fish at home, just to look at: a barrel of water at first, then a glass tank or a pond for those who can afford one.
 - **Egua Race** and **Dueling Egua Race** (any weapon, enhanced eguas and riders), Forway
 - **Soul Energy Art** shows · drinking and food contests (Tolerideme's are famous)
 
