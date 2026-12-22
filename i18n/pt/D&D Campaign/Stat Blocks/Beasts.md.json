@@ -1,4 +1,8 @@
 {
+ "060529def457": {
+  "en": "Large · AC 13 · HP 75",
+  "t": "Grande · AC 13 · HP 75"
+ },
  "06fbfa3a380b": {
   "en": "**Vine Strike (Fast Strike).** Reach 15 ft, +6 to hit, 2d8+4 piercing.",
   "t": "**Chicotada de Cipó (Golpe Rápido).** Alcance 15 pés, +6 para acertar, 2d8+4 perfurante."
@@ -23,6 +27,10 @@
   "en": "**Pincher Copy.** Reaction: a spectral pincer duplicate gives +2 AC for 1 round.",
   "t": "**Cópia de Pinça.** Reação: uma duplicata espectral da pinça dá +2 AC por 1 rodada."
  },
+ "12e22a9d1b18": {
+  "en": "Tiny in its own shape · AC 12 · HP 70 · amorphous",
+  "t": "Miúdo na própria forma · AC 12 · HP 70 · amorfo"
+ },
  "15391761242c": {
   "en": "**Flathead Slam.** +8 to hit, 2d10+5 bludgeoning.",
   "t": "**Pancada de Cabeça Chata.** +8 para acertar, 2d10+5 concussão."
@@ -30,6 +38,10 @@
  "1634036a1168": {
   "en": "**Acid Spray (Recharge 5–6).** 15-ft cone, 4d10 acid, DC 14 Dex half.",
   "t": "**Jato de Ácido (Recarga 5–6).** Cone de 15 pés, 4d10 ácido, teste de resistência de Des DC 14 reduz à metade."
+ },
+ "195dc03443e3": {
+  "en": "Large · AC 15 · HP 95 · fly 80 ft",
+  "t": "Grande · AC 15 · HP 95 · voo 80 pés"
  },
  "1c77143cc852": {
   "en": "**Climb Away.** When damaged, it flies straight up out of reach.",
@@ -50,6 +62,10 @@
  "1f4f1e6dafaf": {
   "en": "**Four Flame Arms.** Two attacks, +4 to hit, 1d6 fire.",
   "t": "**Quatro Braços de Chama.** Dois ataques, +4 para acertar, 1d6 fogo."
+ },
+ "2406ef65b7b4": {
+  "en": "Shapeshifter (CR 4) — Woodland",
+  "t": "Shapeshifter (CR 4) — Woodland"
  },
  "250dd710b6a0": {
   "en": "**Deaf, Talks in Light.** Can't hear; communicates with colors.",
@@ -83,9 +99,9 @@
   "en": "Sand Worm (CR 5) — Desert",
   "t": "Sand Worm (CR 5) — deserto"
  },
- "360b6cd2627d": {
-  "en": "AC 14 · HP 80 · speed 20 ft",
-  "t": "AC 14 · HP 80 · deslocamento 20 pés"
+ "3070a5ed283f": {
+  "en": "Large · AC 14 · HP 110 · burrow 30 ft",
+  "t": "Grande · AC 14 · HP 110 · escavação 30 pés"
  },
  "36c4981670c3": {
   "en": "Big Winga (CR 4) — Wingarest, rare",
@@ -99,9 +115,17 @@
   "en": "**Spike Launch.** Ranged 60 ft, +7 to hit, 2d8 piercing.",
   "t": "**Disparo de Espinhos.** À distância 60 pés, +7 para acertar, 2d8 perfurante."
  },
- "40a6e8cd1dc7": {
-  "en": "**Storm Warning.** A blue wall of them means a storm within the day.",
-  "t": "**Aviso de Tempestade.** Uma parede azul delas significa tempestade dentro do dia."
+ "4251c6ba39df": {
+  "en": "**Mimic.** Assumes the form, size and voice of a Medium or smaller creature it has touched (DC 15 Insight to spot something off).",
+  "t": "**Imitar.** Assume a forma, o tamanho e a voz de uma criatura Média ou menor que tenha tocado (Intuição DC 15 para notar algo estranho)."
+ },
+ "434d576a689e": {
+  "en": "Medium · AC 14 · HP 55 · fly 40 ft",
+  "t": "Médio · AC 14 · HP 55 · voo 40 pés"
+ },
+ "4393defd6fe6": {
+  "en": "Medium swarm of Tiny Monicas · AC 12 · HP 30 · fly 30 ft",
+  "t": "Enxame Médio de Monicas Miúdas · AC 12 · HP 30 · voo 30 pés"
  },
  "4544553d9954": {
   "en": "**Harden Body.** Bonus action: +2 AC until its next turn.",
@@ -131,21 +155,29 @@
   "en": "**Mind Crush (if cornered).** DC 13 Wis save or 3d6 psychic; weak-minded NPCs may flee or worse.",
   "t": "**Esmagamento Mental (se encurralado).** Teste de resistência de Sab DC 13 ou 3d6 psíquico; PdMs de mente fraca podem fugir, ou pior."
  },
+ "4e407a6c6b3c": {
+  "en": "Crazed Muckman (CR 3) — Woodland, also the Freeish Forests",
+  "t": "Crazed Muckman (CR 3) — Woodland, também as florestas de Freeish"
+ },
  "57c4a973fb92": {
   "en": "**Exploding Branches (1/day).** Thrown 60 ft: 4d8 fire in a 10-ft radius, DC 15 Dex half.",
   "t": "**Galhos Explosivos (1/dia).** Arremessados a 60 pés: 4d8 fogo num raio de 10 pés, teste de resistência de Des DC 15 reduz à metade."
  },
- "5c354f34e13b": {
-  "en": "**Mimic.** Assumes the form and voice of a Medium or smaller creature it has touched (DC 15 Insight to spot something off).",
-  "t": "**Imitar.** Assume a forma e a voz de uma criatura Média ou menor que tenha tocado (Intuição DC 15 para notar algo estranho)."
+ "587aac3aae90": {
+  "en": "Huge · AC 16 · HP 150",
+  "t": "Enorme · AC 16 · HP 150"
  },
- "6021235d3a4d": {
-  "en": "Sucker Lady (CR 3) — forests near towns, Hifuna",
-  "t": "Sucker Lady (CR 3) — florestas perto de cidades, Hifuna"
+ "5bec0f5a5c82": {
+  "en": "Small · AC 12 · HP 40",
+  "t": "Pequeno · AC 12 · HP 40"
  },
  "60e1df60d7ac": {
   "en": "**Mindless Rampage.** Must attack the nearest creature.",
   "t": "**Fúria Sem Mente.** Precisa atacar a criatura mais próxima."
+ },
+ "619e394c66c9": {
+  "en": "Sucker Lady (CR 3) — towns and roads west of Blood into Freeish, at night",
+  "t": "Sucker Lady (CR 3) — cidades e estradas a oeste de Blood até Freeish, à noite"
  },
  "67193f1a6f2e": {
   "en": "*Loot:* chitin (worth 2 aquamarines from an adult), gamey meat.",
@@ -195,37 +227,53 @@
   "en": "Teefyro (CR 4) — Hifuna, near Tastyleaf",
   "t": "Teefyro (CR 4) — Hifuna, perto de Tastyleaf"
  },
+ "745850c6ef17": {
+  "en": "Large · AC 12 · HP 60 · swim 50 ft",
+  "t": "Grande · AC 12 · HP 60 · natação 50 pés"
+ },
  "75bc37723843": {
   "en": "**Fost Fear.** Won't approach a lit fost lamp (DC 14 Wis save to try). Distractible by \"something finger-shaped\".",
   "t": "**Medo do Fost.** Não se aproxima de uma lâmpada de fost acesa (teste de resistência de Sab DC 14 para tentar). Distrai-se com «algo em formato de dedo»."
  },
- "7a71057ea560": {
-  "en": "AC 12 · HP 70 · amorphous",
-  "t": "AC 12 · HP 70 · amorfo"
+ "7a91893893a5": {
+  "en": "Koalin (CR 1) — Sanbi and Cruro Forests, also the lowlands",
+  "t": "Koalin (CR 1) — florestas de Sanbi e de Cruro, também as terras baixas"
+ },
+ "7eb6eba961ef": {
+  "en": "Ported from the original Alpha campaign's `Beasts Stats.md`, with regions added and new entries. Light-weight blocks: fill in ability scores from a similar 5e monster of the same CR when you need them. Each AC line opens with the creature's 5e size, read from its picture in the lore by 5e's usual bands (see [Fauna](Fauna.md)); some pictures show a younger adult, so a big one can be a size larger. \"Soul Energy\" damage reduces the target's **Soul Points** (SP); below 0 SP a creature gains exhaustion instead.",
+  "t": "Trazidas do `Beasts Stats.md` da campanha Alpha original, com regiões acrescentadas e entradas novas. Fichas leves: se precisar dos valores de habilidade, pegue de um monstro de 5e parecido do mesmo CR. Cada linha de AC abre com o tamanho de 5e da criatura, tirado da imagem dela no lore pelas faixas usuais de 5e (veja [Fauna](Fauna.md)); algumas imagens mostram um adulto mais jovem, então um grande pode ser um tamanho acima. Dano de «energia da alma» reduz os **Soul Points** (SP) do alvo; abaixo de 0 SP, a criatura ganha exaustão em vez disso."
  },
  "7efc593bbe9c": {
   "en": "Not aggressive unless provoked or hungry.",
   "t": "Não é agressivo, a menos que provocado ou com fome."
  },
- "7f7aa2983a19": {
-  "en": "AC 14 · HP 55 · fly 40 ft",
-  "t": "AC 14 · HP 55 · voo 40 pés"
- },
  "811c0662fc82": {
   "en": "**Bounties.** Hash creatures damage the ecology, so every Forway embassy posts Hash bounties every day, paid on proof, to keep the land and sea safe for hunters and fishers. Pay it like a Beast Hunt of the creature's rank ([Quest Board](../06%20-%20Quest%20Board.md)).",
   "t": "**Recompensas.** Criaturas Hash prejudicam o ecossistema, então toda embaixada de Forway publica recompensas por Hash todo dia, pagas mediante prova, para manter a terra e o mar seguros para caçadores e pescadores. Pague como uma Caça de Fera do posto da criatura ([Quadro de missões](../06%20-%20Quest%20Board.md))."
  },
- "837377295439": {
-  "en": "**Unstable Form.** When hit by a critical hit, splits into two smaller Muckmen (15 HP each).",
-  "t": "**Forma Instável.** Quando sofre um acerto crítico, divide-se em dois Muckmen menores (15 HP cada)."
+ "81a2b8a2bf0b": {
+  "en": "Flinga (CR 6) — from Hifuna, seen everywhere, never lands",
+  "t": "Flinga (CR 6) — de Hifuna, vista em toda parte, nunca pousa"
+ },
+ "837ec0ef4ef2": {
+  "en": "Apply to any fauna or beast mutated by Hifuna's radiation: **+2 CR-ish**. Most live in Hifuna, but the radiation has spread through the ecosystem, so a Hash variant can turn up anywhere, more rarely the farther from Hifuna (the Hash roll in [Events & Encounters](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). Bigger: usually one size larger than the plain creature (Hash fish are about twice the plain size). Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
+  "t": "Aplique a qualquer fauna ou fera mutada pela radiação de Hifuna: **+2 de CR, mais ou menos**. A maioria vive em Hifuna, mas a radiação se espalhou pelo ecossistema, então uma variante Hash pode aparecer em qualquer lugar, mais raramente quanto mais longe de Hifuna (a rolagem Hash em [Eventos e encontros](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). Maior: geralmente um tamanho acima da criatura comum (peixes Hash têm cerca do dobro do tamanho comum). HP em dobro; +2 nas jogadas de ataque e de dano; Inteligência pela metade; sempre hostil; geralmente estéril. As habilidades especiais ficam mais fortes (+1d6 de dano, +2 nas DC de resistência). A carne é irradiada (comer = 1 de Exposição). Prova da morte: a cabeça."
  },
  "8f3ed2abadb4": {
   "en": "**Slow Regeneration.** Regains 5 HP per round unless it took fire or radiant damage.",
   "t": "**Regeneração Lenta.** Recupera 5 HP por rodada, a menos que tenha sofrido dano de fogo ou radiante."
  },
+ "902e2b6e8a00": {
+  "en": "Large · AC 13 · HP 65",
+  "t": "Grande · AC 13 · HP 65"
+ },
  "91b6185202f3": {
   "en": "**Decompose Strike.** +5 to hit, 1d8+3 necrotic.",
   "t": "**Golpe da Decomposição.** +5 para acertar, 1d8+3 necrótico."
+ },
+ "933a60d06644": {
+  "en": "Huge · AC 14 · HP 105 · speed 20 ft",
+  "t": "Enorme · AC 14 · HP 105 · deslocamento 20 pés"
  },
  "941f559e188b": {
   "en": "**Fost Weakness.** A fost stone jammed into its crown (attack vs AC 14, or automatic while it's grappled or prone) **paralyzes** it until removed. It's drawn to fost stones within 60 ft.",
@@ -271,13 +319,13 @@
   "en": "**Enlarge (1/day).** Doubles size: reach +5 ft, damage +1d6.",
   "t": "**Aumentar (1/dia).** Dobra de tamanho: alcance +5 pés, dano +1d6."
  },
- "a86fb529a5c8": {
-  "en": "Koalin (CR 1) — eastern grasslands",
-  "t": "Koalin (CR 1) — campos do leste"
- },
  "a8762cbb2e02": {
   "en": "Hifuna People (CR 6) — Hifuna",
   "t": "Hifuna People (CR 6) — Hifuna"
+ },
+ "a9c2a46cf710": {
+  "en": "Huge · AC 18 · HP 200 · burrow 40 ft",
+  "t": "Enorme · AC 18 · HP 200 · escavação 40 pés"
  },
  "ab1a46b7fbb5": {
   "en": "**Soul Leaves.** Senses soul energy within 60 ft. Fost stone paralysis works, but the attack is against AC 16.",
@@ -299,9 +347,17 @@
   "en": "*Loot:* meat (tastes like pork), hide. Brain, eyes and mustache are **illegal** to carry.",
   "t": "*Saque:* carne (gosto de porco), couro. Carregar o cérebro, os olhos e o bigode é **ilegal**."
  },
+ "b0dd54108217": {
+  "en": "**Unstable Form.** When hit by a critical hit, splits into two Medium Muckmen (15 HP each).",
+  "t": "**Forma Instável.** Quando sofre um acerto crítico, divide-se em dois Muckmen Médios (15 HP cada)."
+ },
  "b6e10ecc40fc": {
   "en": "**Razor Edges.** Crits deal +2d6 slashing.",
   "t": "**Bordas Afiadas.** Críticos causam +2d6 cortante."
+ },
+ "b6f3743b16c8": {
+  "en": "Medium · AC 13 · HP 95",
+  "t": "Médio · AC 13 · HP 95"
  },
  "b740e3c6582b": {
   "en": "**Costume Blind.** Ignores creatures in a convincing Sweet Sting costume.",
@@ -311,13 +367,13 @@
   "en": "**Hash fish.** About twice the size of the plain fish; they bite only at night, the same all year. Nobody buys them as food, but some markets buy one as a trophy, and a Cruro will barter for one at about half the plain fish's worth. Adventurers fish for the big ones.",
   "t": "**Peixes Hash.** Cerca do dobro do tamanho do peixe normal; só mordem a isca à noite, igual o ano todo. Ninguém compra para comer, mas alguns mercados compram um como troféu, e um Cruro troca por um a cerca da metade do valor do peixe normal. Aventureiros pescam os grandes."
  },
- "c00d5d4d7675": {
-  "en": "Crazed Muckman (CR 3) — Blood, Freeish",
-  "t": "Crazed Muckman (CR 3) — Blood, Freeish"
- },
  "c07e1ebb77de": {
   "en": "Nari Worm (CR 8, but peaceful) — Nari Caverns",
   "t": "Nari Worm (CR 8, mas pacífico) — Cavernas de Nari"
+ },
+ "c08d986efc37": {
+  "en": "Medium · AC 17 · HP 150",
+  "t": "Médio · AC 17 · HP 150"
  },
  "c1e745c10316": {
   "en": "**Hive Mind.** Can't be surprised while another Walking undead is within 60 ft.",
@@ -327,29 +383,17 @@
   "en": "**Burrow Cloak.** Invisible while underground; Saynas detect it.",
   "t": "**Manto Subterrâneo.** Invisível enquanto está debaixo da terra; as Saynas o detectam."
  },
- "c5b86c94cacf": {
-  "en": "Ported from the original Alpha campaign's `Beasts Stats.md`, with regions added and new entries. Light-weight blocks: fill in ability scores from a similar 5e monster of the same CR when you need them. \"Soul Energy\" damage reduces the target's **Soul Points** (SP); below 0 SP a creature gains exhaustion instead.",
-  "t": "Trazidas do `Beasts Stats.md` da campanha Alpha original, com regiões acrescentadas e entradas novas. Fichas leves: se precisar dos valores de habilidade, pegue de um monstro de 5e parecido do mesmo CR. Dano de «energia da alma» reduz os **Soul Points** (SP) do alvo; abaixo de 0 SP, a criatura ganha exaustão em vez disso."
- },
- "c7c4f83ee762": {
-  "en": "AC 12 · HP 19 · climb 30 ft",
-  "t": "AC 12 · HP 19 · escalada 30 pés"
- },
- "c857f9631995": {
-  "en": "Shapeshifter (CR 4) — west of Blood",
-  "t": "Shapeshifter (CR 4) — a oeste de Blood"
- },
  "c87cda76da9a": {
   "en": "In Freeish they're street lights and guards; groups of 6+ can set a village on fire.",
   "t": "Em Freeish eles são postes de luz e guardas; grupos de 6+ conseguem pôr fogo numa aldeia."
  },
- "c99f5618e292": {
-  "en": "AC 15 · HP 110 · fly 120 ft",
-  "t": "AC 15 · HP 110 · voo 120 pés"
- },
  "cd81979086b6": {
   "en": "**Friendly.** Never attacks first. Harming one is a Hifuna-exile crime.",
   "t": "**Amigável.** Nunca ataca primeiro. Ferir um é crime punido com exílio em Hifuna."
+ },
+ "cece6e8ee7ff": {
+  "en": "Small · AC 13 · HP 22",
+  "t": "Pequeno · AC 13 · HP 22"
  },
  "ceeea05e4432": {
   "en": "**Soul-Enhanced Screech (Recharge 5–6).** 3d10 thunder in 30 ft, DC 15 Con half.",
@@ -363,9 +407,17 @@
   "en": "**Soul Theft.** On a hit, the target loses 1 SP.",
   "t": "**Roubo de Alma.** Ao acertar, o alvo perde 1 SP."
  },
+ "d33771dde7a3": {
+  "en": "Huge · AC 15 · HP 110 · fly 120 ft",
+  "t": "Enorme · AC 15 · HP 110 · voo 120 pés"
+ },
  "d38df4e96638": {
   "en": "Wood People (CR 3) — Buhraies Plains, Tolerideme",
   "t": "Wood People (CR 3) — Buhraies Plains, Tolerideme"
+ },
+ "d6b50068c845": {
+  "en": "Medium · AC 12 · HP 19 · climb 30 ft",
+  "t": "Médio · AC 12 · HP 19 · escalada 30 pés"
  },
  "daefd400836b": {
   "en": "**Fast Strike.** Reach 15 ft, +7 to hit, 2d6+4 slashing; two attacks.",
@@ -411,25 +463,13 @@
   "en": "**Halted Decomposition.** Immune to poison and disease.",
   "t": "**Decomposição Interrompida.** Imune a veneno e doenças."
  },
- "e53eeec252bb": {
-  "en": "AC 12 · HP 30 · swim 50 ft",
-  "t": "AC 12 · HP 30 · natação 50 pés"
- },
- "e66d39f47a58": {
-  "en": "AC 12 · HP 30 · swarm, fly 30 ft",
-  "t": "AC 12 · HP 30 · enxame, voo 30 pés"
- },
- "e73cb5fbd9ef": {
-  "en": "AC 15 · HP 95 · fly 80 ft",
-  "t": "AC 15 · HP 95 · voo 80 pés"
- },
  "e75f81fcdeab": {
   "en": "**Body Explosion.** When reduced to 0 HP, explodes: 4d6 fire in 15 ft, DC 13 Dex half. Leaves a crater.",
   "t": "**Explosão Corporal.** Quando cai a 0 HP, explode: 4d6 fogo em 15 pés, teste de resistência de Des DC 13 reduz à metade. Deixa uma cratera."
  },
- "ea0e2fe7d5c0": {
-  "en": "AC 13 · HP 22 · Small",
-  "t": "AC 13 · HP 22 · Pequeno"
+ "ea799a3fe74c": {
+  "en": "Medium · AC 14 · HP 60",
+  "t": "Médio · AC 14 · HP 60"
  },
  "eee17dea3c40": {
   "en": "**Porter.** Carries as much as a mule over rough terrain without slowing the party.",
@@ -443,21 +483,9 @@
   "en": "*Loot:* jelly blob in a jar (1 aquamarine to scientists).",
   "t": "*Saque:* uma bolha gelatinosa num pote (1 aquamarine para cientistas)."
  },
- "f3d74ca3e5d0": {
-  "en": "Apply to any fauna or beast mutated by Hifuna's radiation: **+2 CR-ish**. Most live in Hifuna, but the radiation has spread through the ecosystem, so a Hash variant can turn up anywhere, more rarely the farther from Hifuna (the Hash roll in [Events & Encounters](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
-  "t": "Aplique a qualquer fauna ou fera mutada pela radiação de Hifuna: **+2 de CR, mais ou menos**. A maioria vive em Hifuna, mas a radiação se espalhou pelo ecossistema, então uma variante Hash pode aparecer em qualquer lugar, mais raramente quanto mais longe de Hifuna (a rolagem Hash em [Eventos e encontros](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). HP em dobro; +2 nas jogadas de ataque e de dano; Inteligência pela metade; sempre hostil; geralmente estéril. As habilidades especiais ficam mais fortes (+1d6 de dano, +2 nas DC de resistência). A carne é irradiada (comer = 1 de Exposição). Prova da morte: a cabeça."
- },
- "f3f4304cba13": {
-  "en": "AC 14 · HP 110 · burrow 30 ft",
-  "t": "AC 14 · HP 110 · escavação 30 pés"
- },
  "f86f49cbc4a2": {
   "en": "**Legends.** A handful of Hash creatures become legends, 150% to 200% the size of an adult: see the Hash roll for how to run one.",
   "t": "**Lendas.** Um punhado de criaturas Hash vira lenda, de 150% a 200% do tamanho de um adulto: veja a rolagem Hash para saber como conduzir uma."
- },
- "fc948a18033d": {
-  "en": "Flinga (CR 6) — the skies",
-  "t": "Flinga (CR 6) — os céus"
  },
  "fcec3010541f": {
   "en": "Walking Flesh (CR 4) — Bahyum, Buhraies Plains",
@@ -466,9 +494,5 @@
  "fd81cb413c78": {
   "en": "**Quake.** Each round it's angry, the cavern quakes (DC 13 Dex or 2d6 bludgeoning, prone).",
   "t": "**Tremor.** A cada rodada em que está irritado, a caverna treme (Des DC 13 ou 2d6 concussão, caído)."
- },
- "fe699492048e": {
-  "en": "AC 18 · HP 200 · burrow 40 ft",
-  "t": "AC 18 · HP 200 · escavação 40 pés"
  }
 }

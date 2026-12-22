@@ -1,4 +1,8 @@
 {
+ "060529def457": {
+  "en": "Large · AC 13 · HP 75",
+  "t": "大型 · AC 13 · HP 75"
+ },
  "06fbfa3a380b": {
   "en": "**Vine Strike (Fast Strike).** Reach 15 ft, +6 to hit, 2d8+4 piercing.",
   "t": "**藤鞭（快速打击）。** 触及15尺，命中+6，2d8+4穿刺。"
@@ -23,6 +27,10 @@
   "en": "**Pincher Copy.** Reaction: a spectral pincer duplicate gives +2 AC for 1 round.",
   "t": "**钳子分身。** 反应：一个幽灵般的钳子分身在1轮内提供AC +2。"
  },
+ "12e22a9d1b18": {
+  "en": "Tiny in its own shape · AC 12 · HP 70 · amorphous",
+  "t": "本来的形态为微型 · AC 12 · HP 70 · 无定形"
+ },
  "15391761242c": {
   "en": "**Flathead Slam.** +8 to hit, 2d10+5 bludgeoning.",
   "t": "**扁头猛击。** 命中+8，2d10+5钝击。"
@@ -30,6 +38,10 @@
  "1634036a1168": {
   "en": "**Acid Spray (Recharge 5–6).** 15-ft cone, 4d10 acid, DC 14 Dex half.",
   "t": "**酸液喷射（充能5–6）。** 15尺锥形，4d10强酸，DC 14敏捷豁免成功则减半。"
+ },
+ "195dc03443e3": {
+  "en": "Large · AC 15 · HP 95 · fly 80 ft",
+  "t": "大型 · AC 15 · HP 95 · 飞行80尺"
  },
  "1c77143cc852": {
   "en": "**Climb Away.** When damaged, it flies straight up out of reach.",
@@ -50,6 +62,10 @@
  "1f4f1e6dafaf": {
   "en": "**Four Flame Arms.** Two attacks, +4 to hit, 1d6 fire.",
   "t": "**四条火焰手臂。** 两次攻击，命中+4，1d6火焰。"
+ },
+ "2406ef65b7b4": {
+  "en": "Shapeshifter (CR 4) — Woodland",
+  "t": "变形者（CR 4）——伍德兰"
  },
  "250dd710b6a0": {
   "en": "**Deaf, Talks in Light.** Can't hear; communicates with colors.",
@@ -83,9 +99,9 @@
   "en": "Sand Worm (CR 5) — Desert",
   "t": "桑德沃姆（CR 5）——沙漠"
  },
- "360b6cd2627d": {
-  "en": "AC 14 · HP 80 · speed 20 ft",
-  "t": "AC 14 · HP 80 · 速度20尺"
+ "3070a5ed283f": {
+  "en": "Large · AC 14 · HP 110 · burrow 30 ft",
+  "t": "大型 · AC 14 · HP 110 · 掘穴30尺"
  },
  "36c4981670c3": {
   "en": "Big Winga (CR 4) — Wingarest, rare",
@@ -99,9 +115,17 @@
   "en": "**Spike Launch.** Ranged 60 ft, +7 to hit, 2d8 piercing.",
   "t": "**尖刺发射。** 远程60尺，命中+7，2d8穿刺。"
  },
- "40a6e8cd1dc7": {
-  "en": "**Storm Warning.** A blue wall of them means a storm within the day.",
-  "t": "**风暴预警。** 一堵蓝色的莫妮卡墙意味着当天就会有风暴。"
+ "4251c6ba39df": {
+  "en": "**Mimic.** Assumes the form, size and voice of a Medium or smaller creature it has touched (DC 15 Insight to spot something off).",
+  "t": "**拟态。** 变成它碰过的中型或更小生物的样子、体型和声音（洞悉DC 15才能看出不对劲）。"
+ },
+ "434d576a689e": {
+  "en": "Medium · AC 14 · HP 55 · fly 40 ft",
+  "t": "中型 · AC 14 · HP 55 · 飞行40尺"
+ },
+ "4393defd6fe6": {
+  "en": "Medium swarm of Tiny Monicas · AC 12 · HP 30 · fly 30 ft",
+  "t": "由微型莫妮卡组成的中型集群 · AC 12 · HP 30 · 飞行30尺"
  },
  "4544553d9954": {
   "en": "**Harden Body.** Bonus action: +2 AC until its next turn.",
@@ -131,21 +155,29 @@
   "en": "**Mind Crush (if cornered).** DC 13 Wis save or 3d6 psychic; weak-minded NPCs may flee or worse.",
   "t": "**心灵碾压（被逼入绝境时）。** DC 13感知豁免，失败则受到3d6心灵伤害；意志薄弱的NPC可能逃跑，或者更糟。"
  },
+ "4e407a6c6b3c": {
+  "en": "Crazed Muckman (CR 3) — Woodland, also the Freeish Forests",
+  "t": "克雷兹德·马克曼（CR 3）——伍德兰，弗里伊什森林也有"
+ },
  "57c4a973fb92": {
   "en": "**Exploding Branches (1/day).** Thrown 60 ft: 4d8 fire in a 10-ft radius, DC 15 Dex half.",
   "t": "**爆炸树枝（1/日）。** 投掷60尺：10尺半径内4d8火焰，DC 15敏捷豁免成功则减半。"
  },
- "5c354f34e13b": {
-  "en": "**Mimic.** Assumes the form and voice of a Medium or smaller creature it has touched (DC 15 Insight to spot something off).",
-  "t": "**拟态。** 变成它碰过的中型或更小生物的样子和声音（洞悉DC 15才能看出不对劲）。"
+ "587aac3aae90": {
+  "en": "Huge · AC 16 · HP 150",
+  "t": "巨型 · AC 16 · HP 150"
  },
- "6021235d3a4d": {
-  "en": "Sucker Lady (CR 3) — forests near towns, Hifuna",
-  "t": "萨克莱迪（CR 3）——城镇附近的森林、希富纳"
+ "5bec0f5a5c82": {
+  "en": "Small · AC 12 · HP 40",
+  "t": "小型 · AC 12 · HP 40"
  },
  "60e1df60d7ac": {
   "en": "**Mindless Rampage.** Must attack the nearest creature.",
   "t": "**无心狂暴。** 必须攻击最近的生物。"
+ },
+ "619e394c66c9": {
+  "en": "Sucker Lady (CR 3) — towns and roads west of Blood into Freeish, at night",
+  "t": "萨克莱迪（CR 3）——布拉德以西到弗里伊什的城镇和道路，夜里"
  },
  "67193f1a6f2e": {
   "en": "*Loot:* chitin (worth 2 aquamarines from an adult), gamey meat.",
@@ -195,37 +227,53 @@
   "en": "Teefyro (CR 4) — Hifuna, near Tastyleaf",
   "t": "蒂菲罗（CR 4）——希富纳，泰斯蒂利夫附近"
  },
+ "745850c6ef17": {
+  "en": "Large · AC 12 · HP 60 · swim 50 ft",
+  "t": "大型 · AC 12 · HP 60 · 游泳50尺"
+ },
  "75bc37723843": {
   "en": "**Fost Fear.** Won't approach a lit fost lamp (DC 14 Wis save to try). Distractible by \"something finger-shaped\".",
   "t": "**害怕福斯特。** 不会靠近点亮的福斯特灯（想靠近需要DC 14感知豁免）。“某个手指形状的东西”能分散它的注意力。"
  },
- "7a71057ea560": {
-  "en": "AC 12 · HP 70 · amorphous",
-  "t": "AC 12 · HP 70 · 无定形"
+ "7a91893893a5": {
+  "en": "Koalin (CR 1) — Sanbi and Cruro Forests, also the lowlands",
+  "t": "科阿林（CR 1）——桑比森林和克鲁罗森林，低地也有"
+ },
+ "7eb6eba961ef": {
+  "en": "Ported from the original Alpha campaign's `Beasts Stats.md`, with regions added and new entries. Light-weight blocks: fill in ability scores from a similar 5e monster of the same CR when you need them. Each AC line opens with the creature's 5e size, read from its picture in the lore by 5e's usual bands (see [Fauna](Fauna.md)); some pictures show a younger adult, so a big one can be a size larger. \"Soul Energy\" damage reduces the target's **Soul Points** (SP); below 0 SP a creature gains exhaustion instead.",
+  "t": "移植自原版阿尔法战役的`Beasts Stats.md`，加上了地区和新条目。这是轻量版数据卡：需要属性值时，从同CR的相似5e怪物那里借用。每行AC都以该生物的5e体型开头，按5e的通常划分从它在世界观里的图片读出（见[动物](Fauna.md)）；有些图片画的是较年轻的成体，所以大的个体可能再大一级。“灵魂能量”伤害会减少目标的**灵魂点数**（SP）；SP低于0时，生物改为获得力竭。"
  },
  "7efc593bbe9c": {
   "en": "Not aggressive unless provoked or hungry.",
   "t": "除非被激怒或饿了，否则没有攻击性。"
  },
- "7f7aa2983a19": {
-  "en": "AC 14 · HP 55 · fly 40 ft",
-  "t": "AC 14 · HP 55 · 飞行40尺"
- },
  "811c0662fc82": {
   "en": "**Bounties.** Hash creatures damage the ecology, so every Forway embassy posts Hash bounties every day, paid on proof, to keep the land and sea safe for hunters and fishers. Pay it like a Beast Hunt of the creature's rank ([Quest Board](../06%20-%20Quest%20Board.md)).",
   "t": "**悬赏。** 哈什生物会破坏生态，所以福威的每个大使馆每天都发布哈什悬赏，凭证明支付，为猎人和渔夫保住陆地和海洋的安全。按该生物等级的狩猎魔兽委托支付（[委托板](../06%20-%20Quest%20Board.md)）。"
  },
- "837377295439": {
-  "en": "**Unstable Form.** When hit by a critical hit, splits into two smaller Muckmen (15 HP each).",
-  "t": "**不稳定形态。** 被重击命中时，分裂成两个较小的马克曼（各15 HP）。"
+ "81a2b8a2bf0b": {
+  "en": "Flinga (CR 6) — from Hifuna, seen everywhere, never lands",
+  "t": "弗林加（CR 6）——来自希富纳，到处都能见到，从不落地"
+ },
+ "837ec0ef4ef2": {
+  "en": "Apply to any fauna or beast mutated by Hifuna's radiation: **+2 CR-ish**. Most live in Hifuna, but the radiation has spread through the ecosystem, so a Hash variant can turn up anywhere, more rarely the farther from Hifuna (the Hash roll in [Events & Encounters](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). Bigger: usually one size larger than the plain creature (Hash fish are about twice the plain size). Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
+  "t": "套用在任何被希富纳辐射变异的动物或魔兽上：**CR 约+2**。大多数住在希富纳，但辐射已经扩散到整个生态系统，所以哈什变种可能出现在任何地方，离希富纳越远越少见（见[事件与遭遇](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)里的哈什掷骰）。更大：通常比原本的生物大一级体型（哈什鱼约为普通尺寸的两倍）。HP 翻倍；攻击检定和伤害检定 +2；智力减半；永远敌对；通常不育。特殊能力更强（伤害 +1d6，豁免 DC +2）。肉带有辐射（吃了 = 1点暴露）。击杀证明：头。"
  },
  "8f3ed2abadb4": {
   "en": "**Slow Regeneration.** Regains 5 HP per round unless it took fire or radiant damage.",
   "t": "**缓慢再生。** 除非受到火焰或光耀伤害，否则每轮恢复5点HP。"
  },
+ "902e2b6e8a00": {
+  "en": "Large · AC 13 · HP 65",
+  "t": "大型 · AC 13 · HP 65"
+ },
  "91b6185202f3": {
   "en": "**Decompose Strike.** +5 to hit, 1d8+3 necrotic.",
   "t": "**腐朽打击。** 命中+5，1d8+3黯蚀。"
+ },
+ "933a60d06644": {
+  "en": "Huge · AC 14 · HP 105 · speed 20 ft",
+  "t": "巨型 · AC 14 · HP 105 · 速度20尺"
  },
  "941f559e188b": {
   "en": "**Fost Weakness.** A fost stone jammed into its crown (attack vs AC 14, or automatic while it's grappled or prone) **paralyzes** it until removed. It's drawn to fost stones within 60 ft.",
@@ -271,13 +319,13 @@
   "en": "**Enlarge (1/day).** Doubles size: reach +5 ft, damage +1d6.",
   "t": "**变大（1/日）。** 体型翻倍：触及+5尺，伤害+1d6。"
  },
- "a86fb529a5c8": {
-  "en": "Koalin (CR 1) — eastern grasslands",
-  "t": "科阿林（CR 1）——东部草原"
- },
  "a8762cbb2e02": {
   "en": "Hifuna People (CR 6) — Hifuna",
   "t": "希富纳皮普尔（CR 6）——希富纳"
+ },
+ "a9c2a46cf710": {
+  "en": "Huge · AC 18 · HP 200 · burrow 40 ft",
+  "t": "巨型 · AC 18 · HP 200 · 掘穴40尺"
  },
  "ab1a46b7fbb5": {
   "en": "**Soul Leaves.** Senses soul energy within 60 ft. Fost stone paralysis works, but the attack is against AC 16.",
@@ -299,9 +347,17 @@
   "en": "*Loot:* meat (tastes like pork), hide. Brain, eyes and mustache are **illegal** to carry.",
   "t": "*战利品：* 肉（吃起来像猪肉）、皮。携带它的脑、眼睛和胡须是**违法的**。"
  },
+ "b0dd54108217": {
+  "en": "**Unstable Form.** When hit by a critical hit, splits into two Medium Muckmen (15 HP each).",
+  "t": "**不稳定形态。** 被重击命中时，分裂成两个中型的马克曼（各15 HP）。"
+ },
  "b6e10ecc40fc": {
   "en": "**Razor Edges.** Crits deal +2d6 slashing.",
   "t": "**锋利边缘。** 重击额外造成2d6挥砍。"
+ },
+ "b6f3743b16c8": {
+  "en": "Medium · AC 13 · HP 95",
+  "t": "中型 · AC 13 · HP 95"
  },
  "b740e3c6582b": {
   "en": "**Costume Blind.** Ignores creatures in a convincing Sweet Sting costume.",
@@ -311,13 +367,13 @@
   "en": "**Hash fish.** About twice the size of the plain fish; they bite only at night, the same all year. Nobody buys them as food, but some markets buy one as a trophy, and a Cruro will barter for one at about half the plain fish's worth. Adventurers fish for the big ones.",
   "t": "**哈什鱼。** 大约是普通鱼的两倍大；只在夜里咬钩，一年四季都一样。没人买来吃，但有些市场会买一条当战利品，克鲁罗会以普通鱼大约一半的价值换一条。冒险者专门钓大的。"
  },
- "c00d5d4d7675": {
-  "en": "Crazed Muckman (CR 3) — Blood, Freeish",
-  "t": "克雷兹德·马克曼（CR 3）——布拉德、弗里伊什"
- },
  "c07e1ebb77de": {
   "en": "Nari Worm (CR 8, but peaceful) — Nari Caverns",
   "t": "纳里虫（CR 8，但很温和）——纳里洞窟"
+ },
+ "c08d986efc37": {
+  "en": "Medium · AC 17 · HP 150",
+  "t": "中型 · AC 17 · HP 150"
  },
  "c1e745c10316": {
   "en": "**Hive Mind.** Can't be surprised while another Walking undead is within 60 ft.",
@@ -327,29 +383,17 @@
   "en": "**Burrow Cloak.** Invisible while underground; Saynas detect it.",
   "t": "**地下隐身。** 在地下时隐形；赛纳能察觉到它。"
  },
- "c5b86c94cacf": {
-  "en": "Ported from the original Alpha campaign's `Beasts Stats.md`, with regions added and new entries. Light-weight blocks: fill in ability scores from a similar 5e monster of the same CR when you need them. \"Soul Energy\" damage reduces the target's **Soul Points** (SP); below 0 SP a creature gains exhaustion instead.",
-  "t": "移植自原版阿尔法战役的`Beasts Stats.md`，加上了地区和新条目。这是轻量版数据卡：需要属性值时，从同CR的相似5e怪物那里借用。“灵魂能量”伤害会减少目标的**灵魂点数**（SP）；SP低于0时，生物改为获得力竭。"
- },
- "c7c4f83ee762": {
-  "en": "AC 12 · HP 19 · climb 30 ft",
-  "t": "AC 12 · HP 19 · 攀爬30尺"
- },
- "c857f9631995": {
-  "en": "Shapeshifter (CR 4) — west of Blood",
-  "t": "变形者（CR 4）——布拉德以西"
- },
  "c87cda76da9a": {
   "en": "In Freeish they're street lights and guards; groups of 6+ can set a village on fire.",
   "t": "在弗里伊什，它们是路灯和卫兵；6个以上成群就能把一个村子点着。"
  },
- "c99f5618e292": {
-  "en": "AC 15 · HP 110 · fly 120 ft",
-  "t": "AC 15 · HP 110 · 飞行120尺"
- },
  "cd81979086b6": {
   "en": "**Friendly.** Never attacks first. Harming one is a Hifuna-exile crime.",
   "t": "**友善。** 从不先攻击。伤害它是要被流放到希富纳的罪行。"
+ },
+ "cece6e8ee7ff": {
+  "en": "Small · AC 13 · HP 22",
+  "t": "小型 · AC 13 · HP 22"
  },
  "ceeea05e4432": {
   "en": "**Soul-Enhanced Screech (Recharge 5–6).** 3d10 thunder in 30 ft, DC 15 Con half.",
@@ -363,9 +407,17 @@
   "en": "**Soul Theft.** On a hit, the target loses 1 SP.",
   "t": "**灵魂窃取。** 命中时，目标失去1 SP。"
  },
+ "d33771dde7a3": {
+  "en": "Huge · AC 15 · HP 110 · fly 120 ft",
+  "t": "巨型 · AC 15 · HP 110 · 飞行120尺"
+ },
  "d38df4e96638": {
   "en": "Wood People (CR 3) — Buhraies Plains, Tolerideme",
   "t": "伍德皮普尔（CR 3）——布莱斯平原、托勒里德梅"
+ },
+ "d6b50068c845": {
+  "en": "Medium · AC 12 · HP 19 · climb 30 ft",
+  "t": "中型 · AC 12 · HP 19 · 攀爬30尺"
  },
  "daefd400836b": {
   "en": "**Fast Strike.** Reach 15 ft, +7 to hit, 2d6+4 slashing; two attacks.",
@@ -411,25 +463,13 @@
   "en": "**Halted Decomposition.** Immune to poison and disease.",
   "t": "**腐败停滞。** 对毒素和疾病免疫。"
  },
- "e53eeec252bb": {
-  "en": "AC 12 · HP 30 · swim 50 ft",
-  "t": "AC 12 · HP 30 · 游泳50尺"
- },
- "e66d39f47a58": {
-  "en": "AC 12 · HP 30 · swarm, fly 30 ft",
-  "t": "AC 12 · HP 30 · 集群，飞行30尺"
- },
- "e73cb5fbd9ef": {
-  "en": "AC 15 · HP 95 · fly 80 ft",
-  "t": "AC 15 · HP 95 · 飞行80尺"
- },
  "e75f81fcdeab": {
   "en": "**Body Explosion.** When reduced to 0 HP, explodes: 4d6 fire in 15 ft, DC 13 Dex half. Leaves a crater.",
   "t": "**身体爆炸。** HP降到0时爆炸：15尺内4d6火焰，DC 13敏捷豁免成功则减半。留下一个弹坑。"
  },
- "ea0e2fe7d5c0": {
-  "en": "AC 13 · HP 22 · Small",
-  "t": "AC 13 · HP 22 · 小型"
+ "ea799a3fe74c": {
+  "en": "Medium · AC 14 · HP 60",
+  "t": "中型 · AC 14 · HP 60"
  },
  "eee17dea3c40": {
   "en": "**Porter.** Carries as much as a mule over rough terrain without slowing the party.",
@@ -443,21 +483,9 @@
   "en": "*Loot:* jelly blob in a jar (1 aquamarine to scientists).",
   "t": "*战利品：* 装在罐子里的一团果冻（卖给科学家值1个阿夸马林）。"
  },
- "f3d74ca3e5d0": {
-  "en": "Apply to any fauna or beast mutated by Hifuna's radiation: **+2 CR-ish**. Most live in Hifuna, but the radiation has spread through the ecosystem, so a Hash variant can turn up anywhere, more rarely the farther from Hifuna (the Hash roll in [Events & Encounters](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
-  "t": "套用在任何被希富纳辐射变异的动物或魔兽上：**CR 约+2**。大多数住在希富纳，但辐射已经扩散到整个生态系统，所以哈什变种可能出现在任何地方，离希富纳越远越少见（见[事件与遭遇](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)里的哈什掷骰）。HP 翻倍；攻击检定和伤害检定 +2；智力减半；永远敌对；通常不育。特殊能力更强（伤害 +1d6，豁免 DC +2）。肉带有辐射（吃了 = 1点暴露）。击杀证明：头。"
- },
- "f3f4304cba13": {
-  "en": "AC 14 · HP 110 · burrow 30 ft",
-  "t": "AC 14 · HP 110 · 掘穴30尺"
- },
  "f86f49cbc4a2": {
   "en": "**Legends.** A handful of Hash creatures become legends, 150% to 200% the size of an adult: see the Hash roll for how to run one.",
   "t": "**传说。** 少数哈什生物会成为传说，是成年体的150%到200%大：怎么运用见哈什掷骰。"
- },
- "fc948a18033d": {
-  "en": "Flinga (CR 6) — the skies",
-  "t": "弗林加（CR 6）——天空"
  },
  "fcec3010541f": {
   "en": "Walking Flesh (CR 4) — Bahyum, Buhraies Plains",
@@ -466,9 +494,5 @@
  "fd81cb413c78": {
   "en": "**Quake.** Each round it's angry, the cavern quakes (DC 13 Dex or 2d6 bludgeoning, prone).",
   "t": "**地震。** 它发怒的每一轮，洞窟都会震动（DC 13敏捷，失败则2d6钝击并倒地）。"
- },
- "fe699492048e": {
-  "en": "AC 18 · HP 200 · burrow 40 ft",
-  "t": "AC 18 · HP 200 · 掘穴40尺"
  }
 }

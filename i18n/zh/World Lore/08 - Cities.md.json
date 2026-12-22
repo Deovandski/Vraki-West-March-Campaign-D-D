@@ -27,10 +27,6 @@
   "en": "Sundeath",
   "t": "桑德斯"
  },
- "25de77ed3db8": {
-  "en": "*~11,000. The western frontier.* Base for exploring the unknown west. No embassy, so people settle things themselves. Lives off **black honey** and **black mead** from the giant Sweet Sting hive on the lake's island. A snake-oil seller peddles \"Sweetlake Bottled Water\" (\"FII\", 30 pearls/L). **Black Gold Trading** is growing fast. Guild: Bloody Honey.",
-  "t": "*约11,000人。西部边疆。* 探索未知西方的基地。这里没有大使馆，所以人们自己解决问题。靠湖心岛上巨型斯威特斯廷蜂巢产的**黑蜜**和**黑蜜酒**为生。一个卖假药的兜售“斯威特莱克瓶装水”（“FII”，30珀尔/升）。**黑金贸易**发展得很快。公会：血蜜。"
- },
  "2bb0553095a2": {
   "en": "*~3,000. A remote town around a 104 m tree whose leaves make anything delicious.* The tree glows in the rain and keeps Hifuna beasts away; harming it brings Forway's wrath. Four \"Ground\" guilds fight over the leaves that fall on their side (Picking Festival every fall, using wind spells). Free school if you sign to stay forever. Major criminals are sent to fight beasts. The docks are the only sane way in. **WhiteLeaf Hotel/Tavern** has dancers wearing only white leaves. A statue of the Sapphire hero **Fernan** stands here. Local quests: Newland exploration, Crocus extermination, Cruro reconnaissance, Hifuna checks.",
   "t": "*约3,000人。一座围绕着104米高大树的偏远小镇，树叶能让任何东西变得美味。* 这棵树在雨中发光，能让希富纳的魔兽远离；伤害它会招来福威的怒火。四个“地面”公会争夺落在自己那边的叶子（每年秋天的拾叶节，用风系法术）。只要签约永远留下，上学就免费。重罪犯被派去和魔兽战斗。码头是唯一靠谱的进入方式。**白叶旅馆／酒馆**有只穿白色树叶的舞者。萨菲尔英雄**费尔南**的雕像立在这里。本地委托：探索纽兰、消灭克罗卡斯、侦察克鲁罗、巡查希富纳。"
@@ -230,6 +226,10 @@
  "d78b2bd6735c": {
   "en": "*~17,000. A warm, foggy island where humans and Bruntos live together.* It rains every day. Bruntos taught humans to farm **Lonllows** by planting fish under the branches; four harvest guilds keep them coming all year. Cold to strangers, violent to anyone who harms Bruntos. **House of Bruntos**: bond with one and take it home (adventurers can too, for free). A 20 m wooden Brunto statue. Lonllow Breadcake (~9). Long & Yellow Sanbi Celebration (Adrian), Lonllow Cuisine contest (Paulin). Burials: naked, in the fields. **Endlessboil**, a boiling lake atop the island's mountain, makes the fog.",
   "t": "*约17,000人。一座温暖多雾的岛，人类和布伦托斯在这里共同生活。* 每天都下雨。布伦托斯教会人类在树枝下种鱼来培育**朗洛**；四个收获公会让它们全年结果。对陌生人冷淡，对任何伤害布伦托斯的人则毫不留情。**布伦托斯之家**：和一只结下羁绊，把它带回家（冒险者也可以，免费）。一座20米高的木制布伦托雕像。朗洛面包蛋糕（约9）。长黄桑比庆典（阿德里安月）、朗洛美食大赛（保林月）。葬礼：赤身埋在田里。岛上山顶的沸腾湖**恩德莱斯博伊尔**制造了雾气。"
+ },
+ "dd444b9233dd": {
+  "en": "*~11,000. The western frontier.* Base for exploring the unknown west. The town is split between the island in the middle of the lake and the shore by the road, with lots of boats going back and forth (the lake is too big for bridges). The shore side is two villages, if you can call them that: **Byblood** and **Bysun**, the connecting points between the road and the islands, a sparser part of the city, maybe a district of Sweetlake. Byblood's name came as another point of connection between the islands and Blood, and it still is one: it has its own boat crossing to the islands, and the road to Blood crosses the lake there. Bysun, on the other side, is no different; it's named for being closer to Sundeath. It follows Forway Law, and its embassy is the same as those built everywhere, made for a city expected to grow a lot, but it's very short-staffed, so people still settle things themselves: guards rarely come by. Lives off **black honey** and **black mead** from the giant Sweet Sting hive on the lake's island. A snake-oil seller peddles \"Sweetlake Bottled Water\" (\"FII\", 30 pearls/L). **Black Gold Trading** is growing fast. Guild: Bloody Honey.",
+  "t": "*约11,000人。西部边疆。* 探索未知西方的基地。城镇分在湖心岛和路边的岸上两处，来往的船很多（湖太大，架不了桥）。岸上那边是两个村子，如果能这么叫的话：**拜布拉德**和**拜桑**，它们是道路与岛屿之间的连接点，是城市里人烟较稀的部分，也许算斯威特莱克的一个区。拜布拉德的名字来自它是岛屿与布拉德之间的另一个连接点，如今依然如此：它有自己通往岛屿的渡船，去布拉德的路也在那里过湖。另一边的拜桑也一样；它因为离桑德斯更近而得名。这里遵守福威法，大使馆和各地建的都一样，是按预计会大幅发展的城市建造的，但人手严重不足，所以人们还是自己解决问题：卫兵很少过来。靠湖心岛上巨型斯威特斯廷蜂巢产的**黑蜜**和**黑蜜酒**为生。一个卖假药的兜售“斯威特莱克瓶装水”（“FII”，30珀尔/升）。**黑金贸易**发展得很快。公会：血蜜。"
  },
  "e2b8cbce33d2": {
   "en": "**Food:** Wooly filet mignon wrapped in smoked Bagarisa bacon, with fried Cadioca and Domar barley — 1 amethyst, the classic first course in fancy taverns.",

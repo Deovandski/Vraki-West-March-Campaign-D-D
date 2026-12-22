@@ -15,10 +15,6 @@
   "en": "**Free movement** between kingdoms and cities. **Adventuring is a Forway job**, organized through embassies as a decentralized army. *Sub-section 3:* adventurers may **not** punish anyone unless a Forway guard or kingdom representative authorizes it.",
   "t": "왕국과 도시 사이 **이동은 자유**다. **모험은 포웨이의 일**이며, 대사관을 통해 분산된 군대처럼 조직된다. *제3항:* 모험가는 포웨이 경비병이나 왕국 대표가 허가하지 않는 한 누구도 처벌해서는 **안 된다**."
  },
- "10d783a373eb": {
-  "en": "Every evening at **Monnalow**, the local captain shouts the Forway news in the public square. Weekly printouts (*Forway News*, *Forway and You*) come out on Forrday/Freeday — mostly read in Forway and Tolerideme.",
-  "t": "매일 저녁 **몬나로**에 그 지역 대장이 광장에서 포웨이 뉴스를 외친다. 주간 인쇄물(*포웨이 뉴스*, *포웨이와 당신*)은 포데이나 프리데이에 나오며, 주로 포웨이와 톨레리데메에서 읽힌다."
- },
  "13936f87d08c": {
   "en": "**Sundeath:** **guilty until proven innocent**; public trials and executions.",
   "t": "**선데스:** **무죄가 입증되기 전까지는 유죄.** 공개 재판과 공개 처형."
@@ -87,10 +83,6 @@
   "en": "Blood samples are flown to Forway's **central soul repository**, so a badge can't be duplicated and a mangled corpse can still be identified.",
   "t": "혈액 시료는 포웨이의 **중앙 영혼 보관소**로 날아가므로, 신분패는 복제할 수 없고 엉망이 된 시신도 신원을 확인할 수 있다."
  },
- "72ca19940638": {
-  "en": "**Emergency** (1 sapphire): invasion-level. Never used. Requires housing, feeding and arming 100 adventurers within 3 days.",
-  "t": "**긴급**(1 사파이어): 침공 수준. 한 번도 쓰인 적이 없다. 3일 안에 모험가 100명의 숙소, 식사, 무장을 마련해야 한다."
- },
  "760cd861ca65": {
   "en": "The Prosperity Treaty (680 A.G.)",
   "t": "번영 조약(680 A.G.)"
@@ -110,6 +102,10 @@
  "92b46dc8ed8b": {
   "en": "Anyone can pay to post:",
   "t": "누구나 돈을 내고 게시할 수 있다:"
+ },
+ "950b716fc671": {
+  "en": "**Emergency** (1 sapphire): invasion-level, or any payer's hostage or kingdom-scale case. Nobody has paid for one since Forway was established. Requires housing, feeding and arming 100 adventurers within 3 days.",
+  "t": "**긴급**(1 사파이어): 침공 수준, 또는 돈을 내는 누구든 그의 인질 사건이나 왕국 규모의 사건. 포웨이가 세워진 뒤로 돈을 낸 사람은 아무도 없다. 3일 안에 모험가 100명을 재우고 먹이고 무장시켜야 한다."
  },
  "a2831a44a51b": {
   "en": "Cost: **1 amethyst**. Plenty of poor folk never get one — and without one you can't use embassy services.",
@@ -154,6 +150,10 @@
  "bb1da969f521": {
   "en": "**Red** = help · **Cyan** = conquered/complete · **Green** = safe/go ahead · **Yellow** = retreat. Misuse is punished. Bandits fake them to set traps.",
   "t": "**빨강** = 도움 · **청록** = 점령/완료 · **초록** = 안전/전진 · **노랑** = 후퇴. 잘못 쓰면 처벌받는다. 도적은 함정을 놓으려고 가짜 신호를 피운다."
+ },
+ "c22cedab9136": {
+  "en": "Every evening at **Monnalow**, the local captain shouts the Forway news in the public square. Weekly printouts (*Forway News*, *Forway and You*) are posted outside every embassy's door on Forrday — mostly read in Forway and Tolerideme.",
+  "t": "매일 저녁 **몬나로**에 그 지역 대장이 광장에서 포웨이 뉴스를 외친다. 주간 인쇄물(*포웨이 뉴스*, *포웨이와 당신*)은 포데이에 모든 대사관 문밖에 붙으며, 주로 포웨이와 톨레리데메에서 읽힌다."
  },
  "c2a95b39cb9e": {
   "en": "Written by **Freeish Paulin**'s rebellion and three courtroom scientists — **Asa the Powerful** (Gandew), **Adrian from North Tolerideme** (Tolerideme) and **Bijura Moacir** (Sanbi) — after they overthrew their own kings to end the Greed Period. Based on Sanbi law.",

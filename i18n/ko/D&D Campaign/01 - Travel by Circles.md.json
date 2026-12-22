@@ -1,7 +1,19 @@
 {
+ "02148b707223": {
+  "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage** (or **fish**: [Fishing](11%20-%20Fishing.md)), **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
+  "t": "시간대마다 각 캐릭터는 한 가지를 고른다: **이동**, **보초**, **휴식**, **사냥/채집**(또는 **낚시**: [낚시](11%20-%20Fishing.md)), **정찰**(사이나, 윙가, 소레파리에스 같은 동료와 함께), **수리**, **준비**(나리 젤, 시질 링, 덫), 또는 **교류**(마을에서, 혹은 다른 대상과: 물물교환, 수작 걸기, 도박, 뒷말, 도둑질). 이동은 낮에 한다고 보고, 서클 수에 이미 들어가 있다."
+ },
  "16c2ba8e971a": {
   "en": "Getting lost",
   "t": "길을 잃음"
+ },
+ "1f1db0a1729e": {
+  "en": "**The travel planner** on the [travel map](../Maps) adds up a trip from anywhere to anywhere: the fares by the way you travel, the escort, the road inns, Egua upkeep and food, with the DM's pace knob for the days. It comes from the lore site, so its numbers are the lore's; the ones the author hasn't ruled yet say *Proposed*.",
+  "t": "[여행 지도](../Maps)의 **여행 계획**은 어디서든 어디로든 가는 여행의 합계를 내 준다: 여행 방법별 운임, 호위, 길가 여관, 에구아 돌봄 비용과 식비, 그리고 일수는 DM의 속도 조절로 정한다. 세계관 사이트에서 온 것이라 숫자도 세계관의 것이고, 작가가 아직 정하지 않은 것에는 *제안 중*이라고 적혀 있다."
+ },
+ "21a77f6ff135": {
+  "en": "Fares and the travel planner",
+  "t": "운임과 여행 계획"
  },
  "25066a3e5d92": {
   "en": "Good roads, riding Eguas, traveling light, boats on open sea, or the DM wants to get to the action",
@@ -31,6 +43,10 @@
   "en": "**Food:** 1 ration per person per day (~2–5 pearls in town). Hunting/foraging for a shift: DC 12 Wisdom (Survival) feeds 1d4 people for a day (DC 15 in Slow-pace country). Some of it may be Hash and unfit to eat: see [Hash plants](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna).",
   "t": "**식량:** 1인당 하루 식량 1개(마을에서 약 2–5 펄). 한 시간대 동안 사냥/채집: DC 12 지혜(생존) 판정으로 1d4명을 하루 먹일 수 있다(느린 속도 지역에서는 DC 15). 그중 일부는 해시라 먹을 수 없을 수도 있다: [해시 식물](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna) 참고."
  },
+ "4056fb9e6efe": {
+  "en": "**Walking** is free, but slower, and more trouble finds you on the way. A **Private Wagon** comes with an escort. An Egua travels on boats with people, and keeping one costs about a pearl a day.",
+  "t": "**걷기**는 공짜지만 더 느리고, 가는 길에 말썽도 더 많이 만난다. **전용 마차**에는 호위가 딸려 온다. 에구아는 사람과 함께 배를 탈 수 있고, 한 마리를 돌보는 데 하루에 약 1 펄이 든다."
+ },
  "430fead4b0dc": {
   "en": "Decide who keeps watch (if anyone). The DM rolls for events.",
   "t": "누가 보초를 설지 정한다(선다면). DM이 이벤트를 굴린다."
@@ -46,6 +62,10 @@
  "4ca775823b63": {
   "en": "6am–12pm",
   "t": "6시–12시"
+ },
+ "524dc6363470": {
+  "en": "A night at an inn is a **long rest** with no Graveyard event roll; the town's own trouble (a thief, a brawl, a quest-giver at the door) is the DM's call.",
+  "t": "여관에서의 하룻밤은 심야 이벤트 굴림이 없는 **긴 휴식**이다. 마을 자체의 말썽(도둑, 싸움, 문 앞의 의뢰인)은 DM이 정한다."
  },
  "58fb35dccbbb": {
   "en": "The party can push one step faster than the DM's knob (Slow → Standard, Standard → Fast) for a circle. Everyone makes a DC 12 Constitution save at the end of that circle or gains a level of exhaustion. Eguas pushed too hard get cranky (and kick).",
@@ -63,10 +83,6 @@
   "en": "Time",
   "t": "시각"
  },
- "6454736e2bcb": {
-  "en": "**Winga mail** flies much faster than people: about **one day for every three circles**.",
-  "t": "**윙가 우편**은 사람보다 훨씬 빨리 난다: 대략 **세 서클에 하루**."
- },
  "64d246f50000": {
   "en": "Pace",
   "t": "속도"
@@ -75,6 +91,10 @@
   "en": "2. Set the pace knob",
   "t": "2. 속도 조절 다이얼 맞추기"
  },
+ "66b0d3358a31": {
+  "en": "Pearl tier: share a room, keep your valuables close. Sapphire tier: the staff remember your name, and so do the people who matter.",
+  "t": "펄 등급: 방을 같이 쓰니 귀중품은 가까이 둬라. 사파이어 등급: 직원들이 네 이름을 기억하고, 중요한 사람들도 기억한다."
+ },
  "6e6497e68381": {
   "en": "**Afternoon**",
   "t": "**오후**"
@@ -82,14 +102,6 @@
  "73b24b45ee6c": {
   "en": "**Night**",
   "t": "**밤**"
- },
- "7b937334d4d2": {
-  "en": "**Boats** along the coast or between islands are usually a good fit for **Fast**. Passage costs about 5 pearls per person per circle on a merchant boat.",
-  "t": "해안을 따라가거나 섬과 섬 사이를 오가는 **배**는 대개 **빠름**에 잘 맞는다. 상선 뱃삯은 서클당 1인 약 5 펄이다."
- },
- "7ccbb0cf31bb": {
-  "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage**, **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
-  "t": "시간대마다 각 캐릭터는 한 가지를 고른다: **이동**, **보초**, **휴식**, **사냥/채집**, **정찰**(사이나, 윙가, 소레파리에스 같은 동료와 함께), **수리**, **준비**(나리 젤, 시질 링, 덫), 또는 **교류**(마을에서, 혹은 다른 대상과: 물물교환, 수작 걸기, 도박, 뒷말, 도둑질). 이동은 낮에 한다고 보고, 서클 수에 이미 들어가 있다."
  },
  "7e29a7491056": {
   "en": "Each day has four **shifts**, kept from the Alpha campaign:",
@@ -115,6 +127,18 @@
   "en": "**Water:** only matters in the desert and on the plateau's dry stretches (see Dangerous Places).",
   "t": "**물:** 사막과 고원의 메마른 구간에서만 문제가 된다(‘위험한 장소’ 참고)."
  },
+ "884ace45ba83": {
+  "en": "Sleeping at an inn",
+  "t": "여관에서 자기"
+ },
+ "8913678de0c5": {
+  "en": "A **road inn** on the party's road lets them stop for the night there instead of camping. The DM decides which circle it sits on.",
+  "t": "일행이 가는 길에 **길가 여관**이 있으면 야영 대신 그곳에서 밤을 보낼 수 있다. 어느 서클에 있는지는 DM이 정한다."
+ },
+ "930308295e52": {
+  "en": "The World Lore prices travel by the circle (Economy › Travel, on the #HusbandOutWorld site):",
+  "t": "세계관은 여행 값을 서클 단위로 매긴다(경제 › 여행, #HusbandOutWorld 사이트):"
+ },
  "9a9437371218": {
   "en": "Supplies",
   "t": "보급품"
@@ -134,6 +158,10 @@
  "ae4c35ed5caa": {
   "en": "3. Play out the days (or skip them)",
   "t": "3. 하루하루를 플레이하기(또는 건너뛰기)"
+ },
+ "b0d94fe0e86e": {
+  "en": "**For the DM: a circle is a stage.** In the #HusbandOutWorld lore a road circle is a stop or a stage of the journey, not a fixed distance (Lore Consistency #262). Measured on the map, circles run from about 100 to 240 km apart, so don't turn circles into kilometers or back. That's what the pace knob is for: a stage can be one day for riders on a good road, or two or three for a heavy wagon or rough country. Where the lore does give a speed: a merchant's wagon makes about 65 km a day; riders who change to fresh Eguas at relays, or take a river boat for part of the way, go much farther; and a Winga flies about 130 km a day.",
+  "t": "**DM에게: 서클은 한 구간이다.** #HusbandOutWorld 세계관에서 도로 서클은 여정의 들르는 곳이나 한 구간이지 정해진 거리가 아니다(Lore Consistency #262). 지도에서 재 보면 서클 사이는 약 100~240 km이므로, 서클을 킬로미터로 바꾸거나 거꾸로 바꾸지 마라. 속도 조절이 그래서 있다: 한 구간은 좋은 길을 달리는 기수에게는 하루, 무거운 수레나 험한 땅에서는 이틀이나 사흘이 될 수 있다. 세계관이 속도를 밝힌 경우: 상인의 수레는 하루에 약 65 km를 간다. 역참에서 새 에구아로 갈아타거나 도중에 강배를 타는 기수는 훨씬 멀리 간다. 윙가는 하루에 약 130 km를 난다."
  },
  "b26f56e2fa18": {
   "en": "Players choose actions. The DM may roll for events.",
@@ -155,6 +183,10 @@
   "en": "The **Deltacross ferry** and the **Waterfall elevators** don't add time; they cost balls (see World Lore: Money).",
   "t": "**델타크로스 나룻배**와 **워터폴 승강기**는 시간을 더하지 않는다. 대신 볼이 든다(World Lore: 돈 참고)."
  },
+ "bdcc6717b59f": {
+  "en": "**A seat on the Shared Wagon** (the kingdom's public wagon, with stops along the road; the **Shared Boat** on the water) costs **3 pearls a circle per person on the main roads** between the kingdoms and **5 everywhere else**, by land or by boat.",
+  "t": "**합승 마차의 자리**(길을 따라 정차하는 왕국의 공공 마차. 물 위에서는 **합승 배**)는 왕국 사이의 **주요 도로에서 1인당 서클마다 3 펄**, **그 밖의 모든 곳에서 5 펄**이며, 땅길이든 뱃길이든 같다."
+ },
  "be2326901242": {
   "en": "Travel by Circles",
   "t": "서클로 여행하기"
@@ -166,6 +198,10 @@
  "c62c3d9454a5": {
   "en": "12am–6am",
   "t": "0시–6시"
+ },
+ "c869fef6290b": {
+  "en": "**Winga mail** flies faster than people: it arrives in about **half the days the trip would take by road** (the lore's ruling; a Winga flies about 130 km a day).",
+  "t": "**윙가 우편**은 사람보다 빠르다: **길로 갈 때 걸리는 날의 약 절반** 만에 도착한다(세계관의 결정. 윙가는 하루에 약 130 km를 난다)."
  },
  "d0d49d2915d8": {
   "en": "**Days = circles × the DM's pace (1, 2 or 3).** Forway to Sanbi, 6 circles: 6 days Fast, 12 Standard, 18 Slow.",
@@ -187,6 +223,10 @@
   "en": "**Slow**",
   "t": "**느림**"
  },
+ "eb15dfb2197b": {
+  "en": "Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **5 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person.",
+  "t": "모든 마을에는 네 등급의 묵을 곳이 있고, 주요 도로에는 길가 여관이 있다: [묵을 곳](../World%20Lore/18%20-%20Places%20to%20Sleep.md) 참고. 하룻밤 값은 1인당 약 **5 펄**(펄 등급), **1 애머시스트**, **1 아쿠아마린**, 또는 **1 사파이어**다."
+ },
  "f4e589953c66": {
   "en": "1. Count circles",
   "t": "1. 서클 세기"
@@ -198,6 +238,10 @@
  "fb216e9e20ca": {
   "en": "**Each circle represents 1, 2 or 3 days of travel. The DM chooses**, trip by trip, to make the journey shorter or longer:",
   "t": "**서클 하나는 여행 1일, 2일, 또는 3일이다. 어느 쪽으로 할지는 DM이** 여행마다 골라, 여정을 짧게도 길게도 만든다."
+ },
+ "ff454c375381": {
+  "en": "**Boats** along the coast, between islands, across the lakes and up the rivers are usually a good fit for **Fast**. Passage is the World Lore's fare by the circle (below): 3 pearls a circle per person on the main roads between the kingdoms, 5 everywhere else. Every waterway is **deep blue** on the map: the DM's travel planner marks those circles as boat legs, starts them at Fast and adds up the passage.",
+  "t": "해안을 따라가거나, 섬 사이를 오가거나, 호수를 건너거나, 강을 거슬러 오르는 **배**는 대개 **빠름**에 잘 맞는다. 뱃삯은 세계관의 서클당 운임이다(아래): 왕국 사이의 주요 도로에서는 1인당 서클마다 3 펄, 그 밖의 모든 곳에서는 5 펄. 지도의 물길은 모두 **짙은 파랑**이다: DM의 여행 계획은 그 서클들을 배 구간으로 표시하고, 빠름으로 시작하며, 뱃삯을 합산한다."
  },
  "ffe392d8b0a9": {
   "en": "The knob is a **storytelling tool**, not physics. The DM can set it once for the whole trip or change it per leg when the terrain changes (Fast along a road, Slow once the party heads into the swamp).",

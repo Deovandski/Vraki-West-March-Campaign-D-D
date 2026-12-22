@@ -1,4 +1,8 @@
 {
+ "263c579432e4": {
+  "en": "**People:** Human · **Class:** Bard (College of Glamour) · **Background:** Information Broker · **Alignment:** Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3 · **Height:** 144 cm",
+  "t": "**種族：** 人間 · **クラス：** バード（グラマー大学） · **背景：** 情報屋 · **属性：** 真なる中立 · **階級：** パール\n**インターフェース：** ダルファリエス · **ソウルポイント：** 3 · **身長:** 144 cm"
+ },
  "2d0b80e867ac": {
   "en": "**Glamour Burst (Recharge 6).** 2d6 psychic, DC 14 Wis save for half.",
   "t": "**グラマーの炸裂（再チャージ6）。** 2d6の精神、DC 14の【判断力】セーヴで半減。"
@@ -26,10 +30,6 @@
  "69429d3734d0": {
   "en": "**Cutting Words.** Reaction: subtract 1d6 from an enemy's roll.",
   "t": "**切り裂く言葉。** リアクション：敵のロールから1d6を引く。"
- },
- "978b82033db2": {
-  "en": "**People:** Human · **Class:** Bard (College of Glamour) · **Background:** Information Broker · **Alignment:** Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3",
-  "t": "**種族：** 人間 · **クラス：** バード（グラマー大学） · **背景：** 情報屋 · **属性：** 真なる中立 · **階級：** パール\n**インターフェース：** ダルファリエス · **ソウルポイント：** 3"
  },
  "983381fa02c8": {
   "en": "**Skills:** Deception +8, Performance +8, Persuasion +8, Insight +2\n**Equipment:** Sparkling rapier, makeup kit, blue accessories, forged documents, a mirror, badge.\n**Hook:** Avoids fights, loves blue, hates fat Toleridemians, and always knows a little too much.",

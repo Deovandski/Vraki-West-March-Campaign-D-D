@@ -35,10 +35,6 @@
   "en": "Features & Traits",
   "t": "특징과 특성"
  },
- "aa79d07c4c28": {
-  "en": "**People:** Darfaries · **Class:** Fighter (Champion) · **Background:** Royal Runaway (First Prince of Gandew) · **Alignment:** Chaotic Good · **Rank:** Pearl (he never bothered to get promoted)\n**Interface:** Darfaries · **Soul Points:** 5",
-  "t": "**종족:** 다르파리에스 · **클래스:** 파이터(투사) · **배경:** 왕실 가출인(간듀의 제1왕자) · **성향:** 혼돈 선 · **계급:** 펄(승급할 생각이 아예 없었다)\n**인터페이스:** 다르파리에스 · **소울 포인트:** 5"
- },
  "b1ea7f1858f2": {
   "en": "Actions",
   "t": "행동"
@@ -58,6 +54,10 @@
  "cf078d270fbf": {
   "en": "**Skills:** Athletics +5, Intimidation +4, Performance +4, Survival +2\n**Equipment:** Maul (his mother forged it), chitin scale armor, a quaich bowl, three bottles of something strong, picture book of the sea, badge (High-Gandew).\n**Hook:** Engaged to a Sanbi princess he beat in a bar brawl. Neither of them wants the crown.",
   "t": "**기술:** 운동 +5, 위협 +4, 공연 +4, 생존 +2\n**장비:** 대형 망치(어머니가 벼렸다), 키틴 비늘 갑옷, 퀘이크 잔, 독한 무언가가 든 병 세 개, 바다 그림책, 신분패(하이 간듀).\n**떡밥:** 술집 싸움에서 이긴 산비 공주와 약혼했다. 둘 다 왕관은 원하지 않는다."
+ },
+ "d32d07f3e74a": {
+  "en": "**People:** Darfaries · **Class:** Fighter (Champion) · **Background:** Royal Runaway (First Prince of Gandew) · **Alignment:** Chaotic Good · **Rank:** Pearl (he never bothered to get promoted)\n**Interface:** Darfaries · **Soul Points:** 5 · **Height:** 232 cm",
+  "t": "**종족:** 다르파리에스 · **클래스:** 파이터(투사) · **배경:** 왕실 가출인(간듀의 제1왕자) · **성향:** 혼돈 선 · **계급:** 펄(승급할 생각이 아예 없었다)\n**인터페이스:** 다르파리에스 · **소울 포인트:** 5 · **키:** 232 cm"
  },
  "d962e3e67d18": {
   "en": "**Darfaries.** Powerful Build, Tusks (1d6+3 piercing), Darfaries Veins (senses spells and weather within 30 ft), Soften the Fall (30 ft), Neutralizing Saliva (1/long rest).",

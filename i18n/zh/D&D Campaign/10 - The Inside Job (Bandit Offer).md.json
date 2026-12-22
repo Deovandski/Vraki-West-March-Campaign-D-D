@@ -327,10 +327,6 @@
   "en": "Forway property (nari stones, embassy goods)",
   "t": "福威的财产（纳里石、大使馆物资）"
  },
- "8d7c315d40c4": {
-  "en": "A very drunk **Beer Balls** copycat",
-  "t": "一个喝得烂醉的**比尔博尔斯**模仿者"
- },
  "8dd63043aa5a": {
   "en": "Cargo value",
   "t": "货物价值"
@@ -446,6 +442,10 @@
  "c1d1ff30f1bf": {
   "en": "**Payment:** roll a d6 — **1–4:** paid in balls at the hideout or a drop point · **5–6:** paid in goods from the cargo, which the party has to fence.",
   "t": "**付款：** 掷一个d6——**1–4：** 在藏身处或交货点用球支付 · **5–6：** 用货物抵付，队伍得自己去销赃。"
+ },
+ "c258c1977e96": {
+  "en": "A very drunk **Beer Balls** bandit",
+  "t": "一个喝得烂醉的**比尔博尔斯**强盗"
  },
  "c294c708ee51": {
   "en": "Everyone wants it; the barrels are stamped (+1 Heat)",

@@ -27,6 +27,10 @@
   "en": "Finaies + Buhraies",
   "t": "피나이에스 + 부라이에스"
  },
+ "1d5e97c78eac": {
+  "en": "**Giant tusked humanoids** born from Lishies and Buhraies interbreeding. Tall and muscular (both sexes): adults stand about 2.2 to 3.4 m, some nearly twice as tall as a human. A wide range of hair and eye colors (women lighter, men darker). About **1.5× human intelligence** and longer-lived. Most live in **Gandew** under its rigid laws; those who left young tend to be easygoing. They pick fights fast, especially drunk.",
+  "t": "리시에스와 부라이에스의 교배로 태어난 **엄니가 있는 거인 인간형 종족**. 남녀 모두 키가 크고 근육질이다: 성인의 키는 약 2.2~3.4 m이고, 인간의 거의 두 배인 이도 있다. 머리와 눈 색이 다양하다(여자는 밝고 남자는 어둡다). 지능은 **인간의 약 1.5배**이고 수명도 더 길다. 대부분 엄격한 법이 있는 **간듀**에 산다. 어려서 떠난 이들은 느긋한 편이다. 금세 싸움을 건다. 특히 술에 취하면."
+ },
  "219123b29c6d": {
   "en": "Scholars sort creatures three ways: **Races** (as smart as humans or smarter), **Beasts** (somewhat intelligent or very dangerous) and **Fauna** (animals). Several creatures sit on the line and start bar fights among scientists.",
   "t": "학자들은 생물을 세 가지로 나눈다: **종족**(인간만큼 또는 그보다 똑똑함), **마수**(어느 정도 지능이 있거나 매우 위험함), **동물**(짐승). 경계에 걸친 생물도 있어서 과학자들 사이에 술집 싸움을 일으킨다."
@@ -107,10 +111,6 @@
   "en": "Darfaries",
   "t": "다르파리에스"
  },
- "9c9536dfbe61": {
-  "en": "The most numerous people. The ancient Buhraies created or altered them from **Bruntos** (a chimp-like species) as blood cattle, playthings, research subjects, or soldiers — nobody agrees which. Humans escaped, multiplied, and wiped out the ancient races. ~9-month pregnancy, 1–5 babies.\nAlmost every human by 1000 A.G. has a little Darfaries or Wozefaries blood, which lets them use the **Darfaries interface** (sigil rings). Rarely, a \"pure\" human can't use it at all. Some show floppy ears or bigger lower teeth.",
-  "t": "가장 수가 많은 종족. 고대 부라이에스가 침팬지 비슷한 종 **브룬토스**로부터 피의 가축, 장난감, 연구 대상, 병사 가운데 하나로 만들거나 개조했다 — 어느 쪽인지는 아무도 합의하지 못한다. 인간은 탈출해 불어났고 고대 종족을 쓸어 버렸다. 임신 기간 약 9개월, 1–5명의 아기.\n1000 A.G.쯤에는 거의 모든 인간에게 다르파리에스나 워제파리에스의 피가 조금씩 섞여 있어서 **다르파리에스 인터페이스**(시질 링)를 쓸 수 있다. 드물게 ‘순수한’ 인간은 전혀 쓰지 못한다. 귀가 처지거나 아랫니가 큰 사람도 있다."
- },
  "a88dcb989554": {
   "en": "**Finaies** — the primordial race, tree-born and all-female, from which every non-human race descends. Weak alone, strong together; they can share or drain soul energy from anything. Survivors live **north of Hifuna** and, rumor says, watch the south for entertainment. Speak Old Vraki.",
   "t": "**피나이에스** — 나무에서 태어난 여성만의 원초 종족으로, 인간이 아닌 모든 종족의 조상이다. 혼자서는 약하지만 함께하면 강하다. 무엇에게서든 영혼 에너지를 나누거나 빨아들일 수 있다. 살아남은 이들은 **히푸나 북쪽**에 살며, 소문으로는 재미 삼아 남쪽을 지켜본다고 한다. 고대 브라키어를 쓴다."
@@ -118,6 +118,10 @@
  "a942b8d210fa": {
   "en": "Mixed blood",
   "t": "혼혈"
+ },
+ "b12a0ae1c614": {
+  "en": "The most numerous people. The ancient Buhraies created or altered them from **Bruntos** (a chimp-like species) as blood cattle, playthings, research subjects, or soldiers — nobody agrees which. Humans escaped, multiplied, and wiped out the ancient races. ~9-month pregnancy, 1–5 babies.\nAlmost every human by 1000 A.G. has a little Darfaries or Wozefaries blood, which lets them use the **Darfaries interface** (sigil rings). Rarely, a \"pure\" human can't use it at all. Humans have the Darfaries nerves inside (enough to cast) but no visible veins; Arm Light gel makes them show. Some show floppy ears or bigger lower teeth.",
+  "t": "가장 수가 많은 종족. 고대 부라이에스가 침팬지 비슷한 종 **브룬토스**로부터 피의 가축, 장난감, 연구 대상, 병사 가운데 하나로 만들거나 개조했다 — 어느 쪽인지는 아무도 합의하지 못한다. 인간은 탈출해 불어났고 고대 종족을 쓸어 버렸다. 임신 기간 약 9개월, 1–5명의 아기.\n1000 A.G.쯤에는 거의 모든 인간에게 다르파리에스나 워제파리에스의 피가 조금씩 섞여 있어서 **다르파리에스 인터페이스**(시질 링)를 쓸 수 있다. 드물게 ‘순수한’ 인간은 전혀 쓰지 못한다. 인간은 몸속에 다르파리에스의 신경이 있지만(주문을 쓰기에 충분하다) 겉으로 보이는 핏줄은 없다. 암 라이트 젤을 쓰면 드러난다. 귀가 처지거나 아랫니가 큰 사람도 있다."
  },
  "b4b624dd516c": {
   "en": "**Lishies** — meat-eating brutes with no interface, little sense of pain, tribal cannibals. Extinct since Ganyrami fell (maybe some in the far south-west woods).",
@@ -146,10 +150,6 @@
  "e2b7994ea6c7": {
   "en": "**Buhraies** — vampire-like masters of the soul who drank blood and marrow, reshaped the land, and created Wood People, Big Wingas, Fanchakis, Bruntos and humans. They could shape-shift and move souls between bodies. Driven out by humans; maybe hiding far west of Sundeath or in the southern forests.",
   "t": "**부라이에스** — 피와 골수를 마시고 땅을 바꿔 놓은 흡혈귀 같은 영혼의 주인. 우드 피플, 빅 윙가, 판차키, 브룬토스, 그리고 인간을 만들었다. 모습을 바꾸고 몸과 몸 사이로 영혼을 옮길 수 있었다. 인간에게 쫓겨났으며, 선데스 훨씬 서쪽이나 남쪽 숲에 숨어 있을지도 모른다."
- },
- "e661a3feccd1": {
-  "en": "**Giant tusked humanoids** born from Lishies and Buhraies interbreeding. Tall and muscular (both sexes), with a wide range of hair and eye colors (women lighter, men darker). About **1.5× human intelligence** and longer-lived. Most live in **Gandew** under its rigid laws; those who left young tend to be easygoing. They pick fights fast, especially drunk.",
-  "t": "리시에스와 부라이에스의 교배로 태어난 **엄니가 있는 거인 인간형 종족**. 남녀 모두 키가 크고 근육질이며, 머리와 눈 색이 다양하다(여자는 밝고 남자는 어둡다). 지능은 **인간의 약 1.5배**이고 수명도 더 길다. 대부분 엄격한 법이 있는 **간듀**에 산다. 어려서 떠난 이들은 느긋한 편이다. 금세 싸움을 건다. 특히 술에 취하면."
  },
  "e76aab4034d3": {
   "en": "Ancient races (NPCs, legends, or deep secrets)",

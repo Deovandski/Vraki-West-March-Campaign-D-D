@@ -31,10 +31,6 @@
   "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
   "t": "`tools/fonts.py` — crea las fuentes WOFF2 pequeñas de `site/fonts/` a partir de los originales de TeX Gyre"
  },
- "1b09ad8d1b54": {
-  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. The Pages workflow's first step fetches that file and the lore site's world map (`world-map.html`, `layer-map.js`, `layer-map.css`) into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
-  "t": "`tools/world-map.js` — `sync` copia los recuentos de círculos del `world-map.json` de la web de lore (la fuente de verdad de los círculos de los caminos) a la tabla de rutas de `Maps/README.md`; `check` solo dice dónde no coinciden. El primer paso del workflow de Pages trae ese archivo y el mapa del mundo de la web de lore (`world-map.html`, `layer-map.js`, `layer-map.css`) a `data/` y luego ejecuta `sync`, así que toda la web se construye con los recuentos del archivo de lore. Avisa y nunca falla. `data/` no se sube al repositorio. Para la web local:"
- },
  "1c08d79c7d17": {
   "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
   "t": "**Google Search Console:** `google0c08003a2b869d98.html`, en la raíz del repositorio, demuestra a Google que la web es de Deovandski. El flujo de trabajo lo copia a la web por su nombre. No lo borres ni lo cambies nunca: Google lo vuelve a comprobar de vez en cuando, y sin él la web deja de estar verificada."
@@ -107,13 +103,13 @@
   "en": "It reads the same Markdown files you see in the repo, so there's nothing to keep in sync by hand: edit a rule, push, and the site shows the change.",
   "t": "Lee los mismos archivos Markdown que ves en el repositorio, así que no hay nada que sincronizar a mano: edita una regla, haz push y la web muestra el cambio."
  },
- "49893d838b29": {
-  "en": "Edit the `.md` file. The site and its tools read it directly. Keep the existing format (for example `## Name (CR 3) — Region` and `AC 14 · HP 80` in the stat blocks, numbered lists under each region in Events & Encounters) so the tools can read it.",
-  "t": "Edita el archivo `.md`. La web y sus herramientas lo leen directamente. Mantén el formato existente (por ejemplo `## Name (CR 3) — Region` y `AC 14 · HP 80` en los bloques de estadísticas, listas numeradas bajo cada región en Events & Encounters) para que las herramientas puedan leerlo."
- },
  "4b80f36e000f": {
   "en": "Do this",
   "t": "Haz esto"
+ },
+ "4c3cda6e289a": {
+  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `watch.js` (the lore site's Time Keeper from `data/`, placed on the pages that have a slot for it), `auto-link.js` (AutoLink: every #HusbandOutWorld on a page links to the series' site; a reusable component), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
+  "t": "`site/js/` — `parse.js` (lee el Markdown como datos), `core.js` (dados y guardado), `content.js` (lista de páginas y carga), `app.js` (menús, páginas, búsqueda, bandeja de dados), `tools.js` (calculadoras, fichas de aventurero, handouts), `travel.js` (planificador de viajes), `dm.js` (grupo, campaña, bestiario, tablas aleatorias), `start.js` (Jugador 101 y DM 101), `map.js` (página del mapa de viaje: el mapa del mundo de la web de lore en `data/`, las longitudes de las rutas y el panel de los círculos de los caminos), `watch.js` (el Time Keeper de la web de lore, de `data/`, colocado en las páginas que tienen un hueco para él), `auto-link.js` (AutoLink: cada #HusbandOutWorld de una página enlaza a la web de la serie; un componente reutilizable), `map-viewer.js` (el visor de mapa con zoom y desplazamiento, un componente reutilizable con su propio `site/css/map-viewer.css`)"
  },
  "4df7a2e30816": {
   "en": "Files",
@@ -135,10 +131,6 @@
   "en": "Running it on your computer",
   "t": "Ejecutarla en tu ordenador"
  },
- "5e4d232c5f80": {
-  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
-  "t": "`site/js/` — `parse.js` (lee el Markdown como datos), `core.js` (dados y guardado), `content.js` (lista de páginas y carga), `app.js` (menús, páginas, búsqueda, bandeja de dados), `tools.js` (calculadoras, fichas de aventurero, handouts), `travel.js` (planificador de viajes), `dm.js` (grupo, campaña, bestiario, tablas aleatorias), `start.js` (Jugador 101 y DM 101), `map.js` (página del mapa de viaje: el mapa del mundo de la web de lore en `data/`, las longitudes de las rutas y el panel de los círculos de los caminos), `map-viewer.js` (el visor de mapa con zoom y desplazamiento, un componente reutilizable con su propio `site/css/map-viewer.css`)"
- },
  "5f7b617d599b": {
   "en": "`index.html` — the page itself",
   "t": "`index.html` — la página en sí"
@@ -146,6 +138,10 @@
  "60757df821f3": {
   "en": "**Not translated yet:** when the English changes, the new or changed text shows in English until the next translation batch. The site never waits for a translation.",
   "t": "**Aún sin traducir:** cuando cambia el inglés, el texto nuevo o cambiado se muestra en inglés hasta la siguiente tanda de traducción. La web nunca espera a una traducción."
+ },
+ "62185d2ee6e2": {
+  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. It matches a road by its two ends and, where two roads join the same places, by the place one passes (`via`). The Pages workflow's first step fetches that file and the lore site's world map (`world-map.html`, `layer-map.js`, `layer-map.css`) into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
+  "t": "`tools/world-map.js` — `sync` copia los recuentos de círculos del `world-map.json` de la web de lore (la fuente de verdad de los círculos de los caminos) a la tabla de rutas de `Maps/README.md`; `check` solo dice dónde no coinciden. Identifica un camino por sus dos extremos y, donde dos caminos unen los mismos sitios, por el sitio por el que pasa uno (`via`). El primer paso del workflow de Pages trae ese archivo y el mapa del mundo de la web de lore (`world-map.html`, `layer-map.js`, `layer-map.css`) a `data/` y luego ejecuta `sync`, así que toda la web se construye con los recuentos del archivo de lore. Avisa y nunca falla. `data/` no se sube al repositorio. Para la web local:"
  },
  "63d7d38a3435": {
   "en": "**Search** across all the rules and lore. Player mode leaves DM pages out of the results.",
@@ -203,6 +199,10 @@
   "en": "The site's code and text are AI-assisted; see the [AI Disclosure](../AI-DISCLOSURE.md).",
   "t": "El código y el texto de la web tienen ayuda de IA; consulta la [declaración sobre IA](../AI-DISCLOSURE.md)."
  },
+ "88b7bd9f157d": {
+  "en": "A road's circles change in the HusbandOutWorld repo's `content/world-map.json`, never here by hand. For a new road, add its row to the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table) and run `node tools/world-map.js sync`. When two roads join the same places, the one with a `via` in `world-map.json` names that place in its From cell: `Triangle (by Sandwich)`. The travel map page and the travel planner read the table directly and take the fewest circles to the place picked: players pick where they're going, never the road.",
+  "t": "Los círculos de un camino cambian en `content/world-map.json` del repositorio HusbandOutWorld, nunca aquí a mano. Para un camino nuevo, añade su fila a la tabla **Route lengths** de `Maps/README.md` (From, To, Circles, On the map, Encounter table) y ejecuta `node tools/world-map.js sync`. Cuando dos caminos unen los mismos sitios, el que tiene un `via` en `world-map.json` nombra ese sitio en su celda From: `Triangle (by Sandwich)`. La página del mapa de viaje y el planificador de viajes leen la tabla directamente y toman el que tiene menos círculos hasta el sitio elegido: los jugadores eligen adónde van, nunca el camino."
+ },
  "88f7fb74a3ca": {
   "en": "`site/build-llms.js` — writes `llms.txt`, `llms-full.txt` and `sitemap.xml` for AI tools and search engines (run by the publishing workflow)",
   "t": "`site/build-llms.js` — escribe `llms.txt`, `llms-full.txt` y `sitemap.xml` para herramientas de IA y buscadores (lo ejecuta el flujo de publicación)"
@@ -258,6 +258,10 @@
  "b70a8ac2bc53": {
   "en": "**Party.** HP, temp HP, Soul Points, exhaustion, conditions, revival debt and death tracking, shared with the travel planner's fights.",
   "t": "**Grupo.** HP, HP temporales, Soul Points, cansancio, estados, deuda de resurrección y seguimiento de la muerte, compartidos con los combates del planificador de viajes."
+ },
+ "ba1cdcc07a20": {
+  "en": "Edit the `.md` file. The site and its tools read it directly. Keep the existing format (for example `## Name (CR 3) — Region` and `Large · AC 14 · HP 80` in the stat blocks, the 5e size first, numbered lists under each region in Events & Encounters) so the tools can read it.",
+  "t": "Edita el archivo `.md`. La web y sus herramientas lo leen directamente. Mantén el formato existente (por ejemplo `## Name (CR 3) — Region` y `Large · AC 14 · HP 80` en los bloques de estadísticas, con el tamaño de 5e primero, listas numeradas bajo cada región en Events & Encounters) para que las herramientas puedan leerlo."
  },
  "bd9e20382f78": {
   "en": "Its step summary also lists how big the deployed site is and what fills it (about 80 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB). The workflows use the Node 24 releases of GitHub's actions.",
@@ -350,10 +354,6 @@
  "ebe9a6c9e97e": {
   "en": "`site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn (GUST Font License, see `GUST-FONT-LICENSE.txt`): the unmodified originals in `source/`, and the small WOFF2 copies the site loads, cut down to the characters it uses and renamed \"VWM\" as the license asks (`MANIFEST-vwm.txt`, made by `tools/fonts.py`). The Vraki font and the art come from the `Handouts/source/assets` folder.",
   "t": "`site/fonts/` — TeX Gyre Schola y TeX Gyre Heros Cn (GUST Font License, ver `GUST-FONT-LICENSE.txt`): los originales sin modificar en `source/`, y las copias WOFF2 pequeñas que carga la web, recortadas a los caracteres que usa y renombradas \"VWM\" como pide la licencia (`MANIFEST-vwm.txt`, creadas por `tools/fonts.py`). La fuente Vraki y el arte vienen de la carpeta `Handouts/source/assets`."
- },
- "ee0d90b0fb86": {
-  "en": "Edit the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table). The travel map page and the travel planner read it directly.",
-  "t": "Edita la tabla **Route lengths** de `Maps/README.md` (From, To, Circles, On the map, Encounter table). La página del mapa de viaje y el planificador de viajes la leen directamente."
  },
  "f164e463e3f4": {
   "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",

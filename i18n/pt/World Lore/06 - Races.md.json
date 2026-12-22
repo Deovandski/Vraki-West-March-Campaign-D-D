@@ -27,6 +27,10 @@
   "en": "Finaies + Buhraies",
   "t": "Finaies + Buhraies"
  },
+ "1d5e97c78eac": {
+  "en": "**Giant tusked humanoids** born from Lishies and Buhraies interbreeding. Tall and muscular (both sexes): adults stand about 2.2 to 3.4 m, some nearly twice as tall as a human. A wide range of hair and eye colors (women lighter, men darker). About **1.5× human intelligence** and longer-lived. Most live in **Gandew** under its rigid laws; those who left young tend to be easygoing. They pick fights fast, especially drunk.",
+  "t": "**Humanoides gigantes com presas**, nascidos do cruzamento entre Lishies e Buhraies. Altos e musculosos (os dois sexos): os adultos têm cerca de 2,2 a 3,4 m, alguns quase o dobro da altura de um humano. Grande variedade de cores de cabelo e olhos (mulheres mais claras, homens mais escuros). Cerca de **1,5× a inteligência humana** e vivem mais. A maioria mora em **Gandew**, sob suas leis rígidas; os que saíram jovens costumam ser tranquilos. Arrumam briga rápido, principalmente bêbados."
+ },
  "219123b29c6d": {
   "en": "Scholars sort creatures three ways: **Races** (as smart as humans or smarter), **Beasts** (somewhat intelligent or very dangerous) and **Fauna** (animals). Several creatures sit on the line and start bar fights among scientists.",
   "t": "Os estudiosos classificam as criaturas de três formas: **Raças** (tão espertas quanto os humanos ou mais), **Bestas** (um tanto inteligentes ou muito perigosas) e **Fauna** (animais). Várias criaturas ficam na fronteira e causam brigas de bar entre cientistas."
@@ -107,10 +111,6 @@
   "en": "Darfaries",
   "t": "Darfaries"
  },
- "9c9536dfbe61": {
-  "en": "The most numerous people. The ancient Buhraies created or altered them from **Bruntos** (a chimp-like species) as blood cattle, playthings, research subjects, or soldiers — nobody agrees which. Humans escaped, multiplied, and wiped out the ancient races. ~9-month pregnancy, 1–5 babies.\nAlmost every human by 1000 A.G. has a little Darfaries or Wozefaries blood, which lets them use the **Darfaries interface** (sigil rings). Rarely, a \"pure\" human can't use it at all. Some show floppy ears or bigger lower teeth.",
-  "t": "O povo mais numeroso. Os antigos Buhraies os criaram ou alteraram a partir dos **Bruntos** (uma espécie parecida com chimpanzé) como gado de sangue, brinquedos, cobaias ou soldados — ninguém concorda qual. Os humanos fugiram, se multiplicaram e exterminaram as raças antigas. Gravidez de ~9 meses, 1–5 bebês.\nPor volta de 1000 A.G., quase todo humano tem um pouco de sangue Darfaries ou Wozefaries, o que permite usar a **interface Darfaries** (anéis de sigilo). Raramente, um humano “puro” não consegue usá-la. Alguns têm orelhas caídas ou dentes de baixo maiores."
- },
  "a88dcb989554": {
   "en": "**Finaies** — the primordial race, tree-born and all-female, from which every non-human race descends. Weak alone, strong together; they can share or drain soul energy from anything. Survivors live **north of Hifuna** and, rumor says, watch the south for entertainment. Speak Old Vraki.",
   "t": "**Finaies** — a raça primordial, nascida das árvores e só feminina, da qual descendem todas as raças não humanas. Fracas sozinhas, fortes juntas; conseguem compartilhar ou drenar energia da alma de qualquer coisa. As sobreviventes vivem **ao norte de Hifuna** e, dizem, observam o sul para se divertir. Falam vraki antigo."
@@ -118,6 +118,10 @@
  "a942b8d210fa": {
   "en": "Mixed blood",
   "t": "Sangue misto"
+ },
+ "b12a0ae1c614": {
+  "en": "The most numerous people. The ancient Buhraies created or altered them from **Bruntos** (a chimp-like species) as blood cattle, playthings, research subjects, or soldiers — nobody agrees which. Humans escaped, multiplied, and wiped out the ancient races. ~9-month pregnancy, 1–5 babies.\nAlmost every human by 1000 A.G. has a little Darfaries or Wozefaries blood, which lets them use the **Darfaries interface** (sigil rings). Rarely, a \"pure\" human can't use it at all. Humans have the Darfaries nerves inside (enough to cast) but no visible veins; Arm Light gel makes them show. Some show floppy ears or bigger lower teeth.",
+  "t": "O povo mais numeroso. Os antigos Buhraies os criaram ou alteraram a partir dos **Bruntos** (uma espécie parecida com chimpanzé) como gado de sangue, brinquedos, cobaias ou soldados — ninguém concorda qual. Os humanos fugiram, se multiplicaram e exterminaram as raças antigas. Gravidez de ~9 meses, 1–5 bebês.\nPor volta de 1000 A.G., quase todo humano tem um pouco de sangue Darfaries ou Wozefaries, o que permite usar a **interface Darfaries** (anéis de sigilo). Raramente, um humano “puro” não consegue usá-la. Os humanos têm os nervos darfaries por dentro (o bastante para conjurar), mas sem veias visíveis; o gel Arm Light as faz aparecer. Alguns têm orelhas caídas ou dentes de baixo maiores."
  },
  "b4b624dd516c": {
   "en": "**Lishies** — meat-eating brutes with no interface, little sense of pain, tribal cannibals. Extinct since Ganyrami fell (maybe some in the far south-west woods).",
@@ -146,10 +150,6 @@
  "e2b7994ea6c7": {
   "en": "**Buhraies** — vampire-like masters of the soul who drank blood and marrow, reshaped the land, and created Wood People, Big Wingas, Fanchakis, Bruntos and humans. They could shape-shift and move souls between bodies. Driven out by humans; maybe hiding far west of Sundeath or in the southern forests.",
   "t": "**Buhraies** — mestres da alma parecidos com vampiros, que bebiam sangue e medula, remodelaram a terra e criaram os Wood People, os Big Wingas, os Fanchakis, os Bruntos e os humanos. Podiam mudar de forma e mover almas entre corpos. Expulsos pelos humanos; talvez escondidos bem a oeste de Sundeath ou nas florestas do sul."
- },
- "e661a3feccd1": {
-  "en": "**Giant tusked humanoids** born from Lishies and Buhraies interbreeding. Tall and muscular (both sexes), with a wide range of hair and eye colors (women lighter, men darker). About **1.5× human intelligence** and longer-lived. Most live in **Gandew** under its rigid laws; those who left young tend to be easygoing. They pick fights fast, especially drunk.",
-  "t": "**Humanoides gigantes com presas**, nascidos do cruzamento entre Lishies e Buhraies. Altos e musculosos (os dois sexos), com grande variedade de cores de cabelo e olhos (mulheres mais claras, homens mais escuros). Cerca de **1,5× a inteligência humana** e vivem mais. A maioria mora em **Gandew**, sob suas leis rígidas; os que saíram jovens costumam ser tranquilos. Arrumam briga rápido, principalmente bêbados."
  },
  "e76aab4034d3": {
   "en": "Ancient races (NPCs, legends, or deep secrets)",

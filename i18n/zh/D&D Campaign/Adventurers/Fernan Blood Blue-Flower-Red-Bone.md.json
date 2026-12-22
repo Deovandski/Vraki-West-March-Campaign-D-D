@@ -7,6 +7,10 @@
   "en": "**Archer's Pride.** +1 damage with bows.",
   "t": "**弓手的骄傲。** 用弓造成的伤害+1。"
  },
+ "49b26fd9fb7e": {
+  "en": "**People:** \"Pure\" human · **Class:** Fighter · **Background:** Sapphire Hero (young) · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 4 (+1 extra on each long rest: Deep Soul) · **Height:** 181 cm",
+  "t": "**种族：** “纯种”人类 · **职业：** 战士 · **背景：** 萨菲尔英雄（年轻时） · **阵营：** 混乱善良 · **级别：** 珀尔\n**界面：** 无（不能使用西吉尔戒指） · **灵魂点数：** 4（每次长休额外+1：深邃灵魂） · **身高：** 181厘米"
+ },
  "7f49b0e07f7c": {
   "en": "**Shortsword.** +6 to hit, 1d6+4 slashing.",
   "t": "**短剑。** 命中+6，1d6+4挥砍。"
@@ -18,10 +22,6 @@
  "a8ba00cb4e90": {
   "en": "**Canon note:** in the lore, Fernan is a famous Sapphire who \"died in Hifuna\". Play him as his **young self** in a flashback/one-shot, as a look-alike, or with your table's blessing to bend canon. The West March doesn't follow the novels, so it's your call.",
   "t": "**关于原作的说明：** 在设定中，费尔南是一位“死在希富纳”的著名萨菲尔。可以在闪回或单次冒险中扮演**年轻时的他**，也可以扮演一个长得像他的人，或者在你们这桌同意的前提下改动原作。西境不沿用小说，所以由你决定。"
- },
- "ac6e8077bfba": {
-  "en": "**People:** \"Pure\" human · **Class:** Fighter · **Background:** Sapphire Hero (young) · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 4 (+1 extra on each long rest: Deep Soul)",
-  "t": "**种族：** “纯种”人类 · **职业：** 战士 · **背景：** 萨菲尔英雄（年轻时） · **阵营：** 混乱善良 · **级别：** 珀尔\n**界面：** 无（不能使用西吉尔戒指） · **灵魂点数：** 4（每次长休额外+1：深邃灵魂）"
  },
  "b1ea7f1858f2": {
   "en": "Actions",

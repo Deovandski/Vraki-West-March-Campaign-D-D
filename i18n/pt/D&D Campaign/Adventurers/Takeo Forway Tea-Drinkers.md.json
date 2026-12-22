@@ -11,10 +11,6 @@
   "en": "Takeo Forway Tea-Drinkers — Level 3 Rogue (Inquisitive)",
   "t": "Takeo Forway Tea-Drinkers — Ladino de nível 3 (Inquisitivo)"
  },
- "119f0a1c469e": {
-  "en": "**People:** Human (looks Darfaries — tall, big tusks — but has no Darfaries veins) · **Class:** Rogue · **Background:** Guild Muscle (Tea-Drinkers) · **Alignment:** Lawful Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 4",
-  "t": "**Povo:** humano (parece darfaries — alto, presas grandes — mas não tem veias darfaries) · **Classe:** ladino · **Antecedente:** Capanga da guilda (Tea-Drinkers) · **Tendência:** Leal e Neutro · **Patente:** Pearl\n**Interface:** Darfaries · **Soul Points:** 4"
- },
  "24a0c5096373": {
   "en": "**Dark Side.** Lie to him and the politeness ends. When his Insight catches someone's lie, he has advantage on attacks and Intimidation checks against that creature until the end of the scene. Once he starts questioning someone, stopping takes a DC 12 Wisdom save.",
   "t": "**Lado Sombrio.** Minta para ele e a educação acaba. Quando a Intuição dele pega a mentira de alguém, ele tem vantagem nos ataques e nos testes de Intimidação contra essa criatura até o fim da cena. Depois que começa a interrogar alguém, parar exige um teste de resistência de Sabedoria DC 12."
@@ -34,6 +30,10 @@
  "6c865c4df135": {
   "en": "Rogue Features",
   "t": "Características de ladino"
+ },
+ "9c0b506db11d": {
+  "en": "**People:** Human (looks Darfaries — tall, big tusks — but has no Darfaries veins) · **Class:** Rogue · **Background:** Guild Muscle (Tea-Drinkers) · **Alignment:** Lawful Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 4 · **Height:** 244 cm",
+  "t": "**Povo:** humano (parece darfaries — alto, presas grandes — mas não tem veias darfaries) · **Classe:** ladino · **Antecedente:** Capanga da guilda (Tea-Drinkers) · **Tendência:** Leal e Neutro · **Patente:** Pearl\n**Interface:** Darfaries · **Soul Points:** 4 · **Altura:** 244 cm"
  },
  "a3c24e61756d": {
   "en": "Features & Traits",

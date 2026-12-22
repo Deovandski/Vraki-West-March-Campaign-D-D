@@ -27,6 +27,10 @@
   "en": "Finaies + Buhraies",
   "t": "フィナイエス+ブライエス"
  },
+ "1d5e97c78eac": {
+  "en": "**Giant tusked humanoids** born from Lishies and Buhraies interbreeding. Tall and muscular (both sexes): adults stand about 2.2 to 3.4 m, some nearly twice as tall as a human. A wide range of hair and eye colors (women lighter, men darker). About **1.5× human intelligence** and longer-lived. Most live in **Gandew** under its rigid laws; those who left young tend to be easygoing. They pick fights fast, especially drunk.",
+  "t": "リシエスとブライエスの交配から生まれた**牙のある巨人の人型種族**。男女とも背が高く筋骨たくましい：大人の身長はおよそ2.2〜3.4 mで、人間の2倍近い者もいる。髪と目の色はさまざま(女性は明るく、男性は暗め)。知能は**人間の約1.5倍**で、寿命も長い。ほとんどは厳格な法の**ガンデュー**に住む。若いうちに出ていった者はのんびりしがちだ。すぐ喧嘩を売る。特に酔っているときは。"
+ },
  "219123b29c6d": {
   "en": "Scholars sort creatures three ways: **Races** (as smart as humans or smarter), **Beasts** (somewhat intelligent or very dangerous) and **Fauna** (animals). Several creatures sit on the line and start bar fights among scientists.",
   "t": "学者は生き物を三つに分ける:**種族**(人間と同じかそれ以上に賢い)、**魔獣**(ある程度賢いか、とても危険)、**動物**(けもの)。境目にいる生き物もいて、科学者どうしの酒場の喧嘩の種になっている。"
@@ -107,10 +111,6 @@
   "en": "Darfaries",
   "t": "ダルファリエス"
  },
- "9c9536dfbe61": {
-  "en": "The most numerous people. The ancient Buhraies created or altered them from **Bruntos** (a chimp-like species) as blood cattle, playthings, research subjects, or soldiers — nobody agrees which. Humans escaped, multiplied, and wiped out the ancient races. ~9-month pregnancy, 1–5 babies.\nAlmost every human by 1000 A.G. has a little Darfaries or Wozefaries blood, which lets them use the **Darfaries interface** (sigil rings). Rarely, a \"pure\" human can't use it at all. Some show floppy ears or bigger lower teeth.",
-  "t": "最も数の多い種族。古代ブライエスが、チンパンジーに似た種**ブルントス**から、血の家畜、おもちゃ、研究対象、兵士のいずれかとして作った、あるいは作り変えた――どれなのかは誰にも意見が一致しない。人間は逃げ出し、増え、古代種族を滅ぼした。妊娠期間は約9か月、1〜5人の赤ん坊。\n1000 A.G.までには、ほぼすべての人間にダルファリエスかウォゼファリエスの血が少しずつ流れており、そのおかげで**ダルファリエスのインターフェース**(シジルリング)が使える。まれに、まったく使えない「純粋な」人間もいる。耳が垂れていたり、下の歯が大きかったりする人もいる。"
- },
  "a88dcb989554": {
   "en": "**Finaies** — the primordial race, tree-born and all-female, from which every non-human race descends. Weak alone, strong together; they can share or drain soul energy from anything. Survivors live **north of Hifuna** and, rumor says, watch the south for entertainment. Speak Old Vraki.",
   "t": "**フィナイエス**――木から生まれた女性だけの原初の種族で、人間以外のすべての種族の祖先。一人では弱いが、集まれば強い。あらゆるものと魂のエネルギーを分け合ったり、吸い取ったりできる。生き残りは**ヒフナの北**に住み、噂では娯楽として南を眺めているという。古ヴラキ語を話す。"
@@ -118,6 +118,10 @@
  "a942b8d210fa": {
   "en": "Mixed blood",
   "t": "混血"
+ },
+ "b12a0ae1c614": {
+  "en": "The most numerous people. The ancient Buhraies created or altered them from **Bruntos** (a chimp-like species) as blood cattle, playthings, research subjects, or soldiers — nobody agrees which. Humans escaped, multiplied, and wiped out the ancient races. ~9-month pregnancy, 1–5 babies.\nAlmost every human by 1000 A.G. has a little Darfaries or Wozefaries blood, which lets them use the **Darfaries interface** (sigil rings). Rarely, a \"pure\" human can't use it at all. Humans have the Darfaries nerves inside (enough to cast) but no visible veins; Arm Light gel makes them show. Some show floppy ears or bigger lower teeth.",
+  "t": "最も数の多い種族。古代ブライエスが、チンパンジーに似た種**ブルントス**から、血の家畜、おもちゃ、研究対象、兵士のいずれかとして作った、あるいは作り変えた――どれなのかは誰にも意見が一致しない。人間は逃げ出し、増え、古代種族を滅ぼした。妊娠期間は約9か月、1〜5人の赤ん坊。\n1000 A.G.までには、ほぼすべての人間にダルファリエスかウォゼファリエスの血が少しずつ流れており、そのおかげで**ダルファリエスのインターフェース**(シジルリング)が使える。まれに、まったく使えない「純粋な」人間もいる。人間は体内にダルファリエスの神経を持つ（呪文を使うには十分）が、筋は目に見えない。アーム・ライトのジェルを使うと浮き出る。耳が垂れていたり、下の歯が大きかったりする人もいる。"
  },
  "b4b624dd516c": {
   "en": "**Lishies** — meat-eating brutes with no interface, little sense of pain, tribal cannibals. Extinct since Ganyrami fell (maybe some in the far south-west woods).",
@@ -146,10 +150,6 @@
  "e2b7994ea6c7": {
   "en": "**Buhraies** — vampire-like masters of the soul who drank blood and marrow, reshaped the land, and created Wood People, Big Wingas, Fanchakis, Bruntos and humans. They could shape-shift and move souls between bodies. Driven out by humans; maybe hiding far west of Sundeath or in the southern forests.",
   "t": "**ブライエス**――吸血鬼のような魂の支配者。血と骨髄を飲み、大地を作り変え、ウッドピープル、ビッグウィンガ、ファンチャキ、ブルントス、そして人間を作った。姿を変え、体から体へ魂を移すことができた。人間に追い払われ、サンデスのはるか西か南の森に隠れているのかもしれない。"
- },
- "e661a3feccd1": {
-  "en": "**Giant tusked humanoids** born from Lishies and Buhraies interbreeding. Tall and muscular (both sexes), with a wide range of hair and eye colors (women lighter, men darker). About **1.5× human intelligence** and longer-lived. Most live in **Gandew** under its rigid laws; those who left young tend to be easygoing. They pick fights fast, especially drunk.",
-  "t": "リシエスとブライエスの交配から生まれた**牙のある巨人の人型種族**。男女とも背が高く筋骨たくましく、髪と目の色はさまざま(女性は明るく、男性は暗め)。知能は**人間の約1.5倍**で、寿命も長い。ほとんどは厳格な法の**ガンデュー**に住む。若いうちに出ていった者はのんびりしがちだ。すぐ喧嘩を売る。特に酔っているときは。"
  },
  "e76aab4034d3": {
   "en": "Ancient races (NPCs, legends, or deep secrets)",

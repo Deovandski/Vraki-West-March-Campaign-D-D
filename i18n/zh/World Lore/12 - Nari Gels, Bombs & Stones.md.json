@@ -11,6 +11,10 @@
   "en": "Fish gills, seawater",
   "t": "鱼鳃、海水"
  },
+ "085ab3f83b7a": {
+  "en": "**Lure Glow Gel**",
+  "t": "**卢尔格洛凝胶**"
+ },
  "08b5c760fa37": {
   "en": "See soul auras → feel like you're dying → tormented thoughts → hallucinations",
   "t": "看见灵魂光环 → 感觉自己快死了 → 思绪备受折磨 → 幻觉"
@@ -30,10 +34,6 @@
  "0ac532d1da3c": {
   "en": "145–205 (black market)",
   "t": "145–205（黑市）"
- },
- "0bc024fc1403": {
-  "en": "Malformed gills → breathe water while swimming (no air) → breathe water standing still → fish-person in swamp water",
-  "t": "畸形的鳃 → 游泳时能在水中呼吸（没有空气）→ 静止时也能在水中呼吸 → 沼泽水中的鱼人"
  },
  "0fd9b916a28f": {
   "en": "**Soul wood** — green, metallic-barked; stops soul energy leaking. Badges, rings, nari casings.",
@@ -215,6 +215,10 @@
   "en": "Revenge, anger, berserker rage",
   "t": "复仇、愤怒、狂战士之怒"
  },
+ "537ffd9fe4b1": {
+  "en": "~24 (about 6 a Tier I dose)",
+  "t": "约24（第I级一剂约6）"
+ },
  "56d18c01dd7e": {
   "en": "Emotionless detachment",
   "t": "毫无情感的冷漠"
@@ -246,6 +250,10 @@
  "5cb87ce06209": {
   "en": "Everything here comes from the shed shells of the **Nari Worms** living under Blood. Forway protects those worms fiercely.",
   "t": "这里的一切都来自住在布拉德地下的**纳里沃姆**蜕下的壳。福威极力保护这些虫子。"
+ },
+ "5d0f1bb5d439": {
+  "en": "Rubbed on a lure, it glows yellow through the night like a courting Hotasol, and at dusk and at night the fish that eat Hotasol (Fihi, Luchuka, Rusiara, Botoruka, Tarukapa) follow it → glowing hands, enough to tie a knot or read a chart → swallowed, belly and chest glow at night and can't be put out, drawing those fish and bigger hunters → the whole body glows for about a day, and every predator that hunts by sight finds you. *Invented by a fisherman, but nobody knows where: many stories, many fishermen, so many versions (how big it glows, the kind of light).*",
+  "t": "涂在假饵上，整夜像求偶的霍塔索尔一样发出黄光，在黄昏和夜里，吃霍塔索尔的鱼（菲希、卢丘卡、鲁西亚拉、博托鲁卡、塔鲁卡帕）会跟着它 → 双手发光，足够打结或看海图 → 吞服，腹部和胸口在夜里发光且无法熄灭，会引来那些鱼和更大的猎手 → 全身发光约一天，所有靠视觉捕猎的掠食者都会找到你。*由一位渔夫发明，但没人知道在哪里：故事很多，渔夫很多，所以版本也很多（发光多强、是哪种光）。*"
  },
  "62ff828dacd3": {
   "en": "Gift",
@@ -323,9 +331,17 @@
   "en": "Made with",
   "t": "原料"
  },
+ "8c58643097ef": {
+  "en": "Malformed gills → breathe water while swimming (no air) → breathe water perfectly, but keep swimming → breathe standing still, even in murky water",
+  "t": "畸形的鳃 → 游泳时能在水中呼吸（没有空气）→ 能在水中完美呼吸，但要一直游动 → 静止时也能呼吸，连浑水也行"
+ },
  "98888ac1b5b2": {
   "en": "**Sore Mind**",
   "t": "**索尔迈恩德**"
+ },
+ "99878ffda655": {
+  "en": "~32 (about 8 a Tier I dose)",
+  "t": "约32（第I级一剂约8）"
  },
  "9d6708f33e48": {
   "en": "Fist-sized black stones that grow in Hifuna's radiation, veined with color. Replace your heart with one and, if your mind merges with the stone, you wake **undead**: no pulse, no eating, drinking, breathing or sleeping, recharging only through emotion (or by stabbing nari stones into your chest). Your skin and eyes take the stone's color, and a flame of that color bursts from your chest in strong emotion. Revival usually stops working. The law treats you as soul dead.",
@@ -423,6 +439,10 @@
   "en": "**Red**",
   "t": "**红**"
  },
+ "c4e5eef1bde0": {
+  "en": "**Rakuja Gel**",
+  "t": "**拉库贾凝胶**"
+ },
  "ca38faeb8b69": {
   "en": "**Winga Skin**",
   "t": "**温加斯金**"
@@ -475,9 +495,17 @@
   "en": "**Water Breath**",
   "t": "**沃特布雷斯**"
  },
+ "dab7d0fa2c4c": {
+  "en": "Rakuja vine sap (the vine's own antifreeze)",
+  "t": "拉库贾藤的汁液（藤自身的防冻液）"
+ },
  "db04ece30a36": {
   "en": "Blood thinner → wounds won't close → bleed from eyes and ears → hemorrhage",
   "t": "稀释血液 → 伤口无法愈合 → 眼睛和耳朵出血 → 大出血"
+ },
+ "dc68c7b00f56": {
+  "en": "Every kingdom and Forway has **Nari Gel shops**: a shop sells its gels at full price, and makes one for less when the customer brings its ingredient (Zanfuku eyes for a night-sight gel, Hotasol glow, a Rakuja vine for Rakuja Gel). Making a gel is the shop's craft, not a fisher's.",
+  "t": "每个王国和福威都有**纳里凝胶店**：店里按全价出售凝胶，如果顾客带来原料（做夜视凝胶的赞福库眼睛、霍塔索尔光浆、做拉库贾凝胶的拉库贾藤），就能更便宜地替他做一份。制作凝胶是店家的手艺，不是渔夫的。"
  },
  "dcaaa01b062a": {
   "en": "Focus and reflexes → fight-or-flight → body overclocks and tears → aneurysm, death. *Every adventurer's battle gel.*",
@@ -491,9 +519,17 @@
   "en": "Wozen eyes",
   "t": "沃增的眼睛"
  },
+ "e24863ace52e": {
+  "en": "Hotasol glow",
+  "t": "霍塔索尔光浆"
+ },
  "e3b274c4e8cc": {
   "en": "Groggy → asleep → coma → death",
   "t": "昏昏沉沉 → 睡着 → 昏迷 → 死亡"
+ },
+ "e4bf38f6020b": {
+  "en": "Rubbed on gear, no frost or ice for about a day (hands smell of passion fruit) → nimble hands or feet in the snow, no frostbite (faintly yellow-green skin) → swallowed, swim in winter water for a while (yellow lips and nails) → no harm from the cold for about a day, even in ice water (passion-fruit yellow skin, sticky sweet sap for sweat). *Ice fishers at the foot of Gandew and Fuhrair invented it.*",
+  "t": "涂在装备上，约一天不结霜不结冰（手有百香果的气味）→ 在雪中手脚灵活，不会冻伤（皮肤微微泛黄绿色）→ 吞服，能在冬天的水里游一阵子（嘴唇和指甲发黄）→ 约一天不受寒冷伤害，连冰水也不怕（皮肤变成百香果黄，流出的汗是又黏又甜的汁液）。*由甘杜和弗莱尔山脚下的冰钓者发明。*"
  },
  "e65f6190a694": {
   "en": "Steen, Cocona water",

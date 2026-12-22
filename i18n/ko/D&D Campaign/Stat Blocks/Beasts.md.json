@@ -1,4 +1,8 @@
 {
+ "060529def457": {
+  "en": "Large · AC 13 · HP 75",
+  "t": "대형 · AC 13 · HP 75"
+ },
  "06fbfa3a380b": {
   "en": "**Vine Strike (Fast Strike).** Reach 15 ft, +6 to hit, 2d8+4 piercing.",
   "t": "**덩굴 채찍(빠른 일격).** 간격 15피트, 명중 +6, 2d8+4 관통."
@@ -23,6 +27,10 @@
   "en": "**Pincher Copy.** Reaction: a spectral pincer duplicate gives +2 AC for 1 round.",
   "t": "**집게 분신.** 반응행동: 유령 같은 집게 분신이 1라운드 동안 AC +2를 준다."
  },
+ "12e22a9d1b18": {
+  "en": "Tiny in its own shape · AC 12 · HP 70 · amorphous",
+  "t": "본모습은 초소형 · AC 12 · HP 70 · 무정형"
+ },
  "15391761242c": {
   "en": "**Flathead Slam.** +8 to hit, 2d10+5 bludgeoning.",
   "t": "**납작머리 내려치기.** 명중 +8, 2d10+5 타격."
@@ -30,6 +38,10 @@
  "1634036a1168": {
   "en": "**Acid Spray (Recharge 5–6).** 15-ft cone, 4d10 acid, DC 14 Dex half.",
   "t": "**산 분사(재충전 5–6).** 15피트 원뿔, 4d10 산성, DC 14 민첩 내성 성공 시 절반."
+ },
+ "195dc03443e3": {
+  "en": "Large · AC 15 · HP 95 · fly 80 ft",
+  "t": "대형 · AC 15 · HP 95 · 비행 80피트"
  },
  "1c77143cc852": {
   "en": "**Climb Away.** When damaged, it flies straight up out of reach.",
@@ -50,6 +62,10 @@
  "1f4f1e6dafaf": {
   "en": "**Four Flame Arms.** Two attacks, +4 to hit, 1d6 fire.",
   "t": "**불꽃 팔 넷.** 공격 2회, 명중 +4, 1d6 화염."
+ },
+ "2406ef65b7b4": {
+  "en": "Shapeshifter (CR 4) — Woodland",
+  "t": "변신자(CR 4) — 우드랜드"
  },
  "250dd710b6a0": {
   "en": "**Deaf, Talks in Light.** Can't hear; communicates with colors.",
@@ -83,9 +99,9 @@
   "en": "Sand Worm (CR 5) — Desert",
   "t": "샌드 웜(CR 5) — 사막"
  },
- "360b6cd2627d": {
-  "en": "AC 14 · HP 80 · speed 20 ft",
-  "t": "AC 14 · HP 80 · 이동속도 20피트"
+ "3070a5ed283f": {
+  "en": "Large · AC 14 · HP 110 · burrow 30 ft",
+  "t": "대형 · AC 14 · HP 110 · 굴착 30피트"
  },
  "36c4981670c3": {
   "en": "Big Winga (CR 4) — Wingarest, rare",
@@ -99,9 +115,17 @@
   "en": "**Spike Launch.** Ranged 60 ft, +7 to hit, 2d8 piercing.",
   "t": "**가시 발사.** 원거리 60피트, 명중 +7, 2d8 관통."
  },
- "40a6e8cd1dc7": {
-  "en": "**Storm Warning.** A blue wall of them means a storm within the day.",
-  "t": "**폭풍 경보.** 파란 벽처럼 몰려오면 그날 안에 폭풍이 온다는 뜻이다."
+ "4251c6ba39df": {
+  "en": "**Mimic.** Assumes the form, size and voice of a Medium or smaller creature it has touched (DC 15 Insight to spot something off).",
+  "t": "**흉내.** 만진 적 있는 중형 이하 크리처의 모습과 크기와 목소리를 취한다(뭔가 이상하다는 걸 알아채려면 통찰 DC 15)."
+ },
+ "434d576a689e": {
+  "en": "Medium · AC 14 · HP 55 · fly 40 ft",
+  "t": "중형 · AC 14 · HP 55 · 비행 40피트"
+ },
+ "4393defd6fe6": {
+  "en": "Medium swarm of Tiny Monicas · AC 12 · HP 30 · fly 30 ft",
+  "t": "초소형 모니카로 이루어진 중형 떼 · AC 12 · HP 30 · 비행 30피트"
  },
  "4544553d9954": {
   "en": "**Harden Body.** Bonus action: +2 AC until its next turn.",
@@ -131,21 +155,29 @@
   "en": "**Mind Crush (if cornered).** DC 13 Wis save or 3d6 psychic; weak-minded NPCs may flee or worse.",
   "t": "**정신 분쇄(궁지에 몰리면).** DC 13 지혜 내성에 실패하면 3d6 정신. 마음이 약한 NPC는 달아나거나, 더 나쁜 일을 겪는다."
  },
+ "4e407a6c6b3c": {
+  "en": "Crazed Muckman (CR 3) — Woodland, also the Freeish Forests",
+  "t": "크레이즈드 머크맨(CR 3) — 우드랜드, 프리이시 숲에도"
+ },
  "57c4a973fb92": {
   "en": "**Exploding Branches (1/day).** Thrown 60 ft: 4d8 fire in a 10-ft radius, DC 15 Dex half.",
   "t": "**폭발하는 가지(1/일).** 60피트 던진다: 반경 10피트에 4d8 화염, DC 15 민첩 내성 성공 시 절반."
  },
- "5c354f34e13b": {
-  "en": "**Mimic.** Assumes the form and voice of a Medium or smaller creature it has touched (DC 15 Insight to spot something off).",
-  "t": "**흉내.** 만진 적 있는 중형 이하 크리처의 모습과 목소리를 취한다(뭔가 이상하다는 걸 알아채려면 통찰 DC 15)."
+ "587aac3aae90": {
+  "en": "Huge · AC 16 · HP 150",
+  "t": "거대형 · AC 16 · HP 150"
  },
- "6021235d3a4d": {
-  "en": "Sucker Lady (CR 3) — forests near towns, Hifuna",
-  "t": "서커 레이디(CR 3) — 마을 근처 숲, 히푸나"
+ "5bec0f5a5c82": {
+  "en": "Small · AC 12 · HP 40",
+  "t": "소형 · AC 12 · HP 40"
  },
  "60e1df60d7ac": {
   "en": "**Mindless Rampage.** Must attack the nearest creature.",
   "t": "**생각 없는 난동.** 가장 가까운 크리처를 공격해야 한다."
+ },
+ "619e394c66c9": {
+  "en": "Sucker Lady (CR 3) — towns and roads west of Blood into Freeish, at night",
+  "t": "서커 레이디(CR 3) — 블러드 서쪽에서 프리이시까지의 마을과 길, 밤"
  },
  "67193f1a6f2e": {
   "en": "*Loot:* chitin (worth 2 aquamarines from an adult), gamey meat.",
@@ -195,37 +227,53 @@
   "en": "Teefyro (CR 4) — Hifuna, near Tastyleaf",
   "t": "티피로(CR 4) — 히푸나, 테이스티리프 근처"
  },
+ "745850c6ef17": {
+  "en": "Large · AC 12 · HP 60 · swim 50 ft",
+  "t": "대형 · AC 12 · HP 60 · 수영 50피트"
+ },
  "75bc37723843": {
   "en": "**Fost Fear.** Won't approach a lit fost lamp (DC 14 Wis save to try). Distractible by \"something finger-shaped\".",
   "t": "**포스트 공포증.** 불 켜진 포스트 램프에는 다가가지 않는다(시도하려면 DC 14 지혜 내성). ‘손가락 모양의 무언가’로 주의를 돌릴 수 있다."
  },
- "7a71057ea560": {
-  "en": "AC 12 · HP 70 · amorphous",
-  "t": "AC 12 · HP 70 · 무정형"
+ "7a91893893a5": {
+  "en": "Koalin (CR 1) — Sanbi and Cruro Forests, also the lowlands",
+  "t": "코알린(CR 1) — 산비 숲과 크루로 숲, 저지대에도"
+ },
+ "7eb6eba961ef": {
+  "en": "Ported from the original Alpha campaign's `Beasts Stats.md`, with regions added and new entries. Light-weight blocks: fill in ability scores from a similar 5e monster of the same CR when you need them. Each AC line opens with the creature's 5e size, read from its picture in the lore by 5e's usual bands (see [Fauna](Fauna.md)); some pictures show a younger adult, so a big one can be a size larger. \"Soul Energy\" damage reduces the target's **Soul Points** (SP); below 0 SP a creature gains exhaustion instead.",
+  "t": "원래 알파 캠페인의 `Beasts Stats.md`에서 옮겨 오면서 지역과 새 항목을 더했다. 가벼운 능력치라서, 능력치 점수가 필요하면 같은 CR의 비슷한 5판 몬스터에서 가져오면 된다. AC 줄은 모두 크리처의 5판 크기로 시작하는데, 세계관에 있는 그림을 5판의 일반적인 구분으로 읽은 것이다([동물](Fauna.md) 참고). 어린 성체를 그린 그림도 있어서 큰 개체는 한 단계 더 클 수 있다. ‘영혼 에너지’ 피해는 목표의 **소울 포인트**(SP)를 줄인다. SP가 0 아래로 떨어진 크리처는 대신 탈진을 얻는다."
  },
  "7efc593bbe9c": {
   "en": "Not aggressive unless provoked or hungry.",
   "t": "도발당하거나 배고프지 않으면 공격적이지 않다."
  },
- "7f7aa2983a19": {
-  "en": "AC 14 · HP 55 · fly 40 ft",
-  "t": "AC 14 · HP 55 · 비행 40피트"
- },
  "811c0662fc82": {
   "en": "**Bounties.** Hash creatures damage the ecology, so every Forway embassy posts Hash bounties every day, paid on proof, to keep the land and sea safe for hunters and fishers. Pay it like a Beast Hunt of the creature's rank ([Quest Board](../06%20-%20Quest%20Board.md)).",
   "t": "**현상금.** 해시 생물은 생태계를 해치기 때문에, 포웨이의 모든 대사관이 매일 해시 현상금을 걸고 증거를 받으면 지급해, 사냥꾼과 어부를 위해 땅과 바다를 안전하게 지킨다. 그 생물 등급의 마수 사냥처럼 지급한다([의뢰 게시판](../06%20-%20Quest%20Board.md))."
  },
- "837377295439": {
-  "en": "**Unstable Form.** When hit by a critical hit, splits into two smaller Muckmen (15 HP each).",
-  "t": "**불안정한 형태.** 치명타를 맞으면 작은 머크맨 둘(각 HP 15)로 갈라진다."
+ "81a2b8a2bf0b": {
+  "en": "Flinga (CR 6) — from Hifuna, seen everywhere, never lands",
+  "t": "플링가(CR 6) — 히푸나에서 왔고, 어디서나 보이며, 절대 내려앉지 않는다"
+ },
+ "837ec0ef4ef2": {
+  "en": "Apply to any fauna or beast mutated by Hifuna's radiation: **+2 CR-ish**. Most live in Hifuna, but the radiation has spread through the ecosystem, so a Hash variant can turn up anywhere, more rarely the farther from Hifuna (the Hash roll in [Events & Encounters](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). Bigger: usually one size larger than the plain creature (Hash fish are about twice the plain size). Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
+  "t": "히푸나의 방사능으로 변이한 모든 동물이나 마수에 적용한다: **CR 약 +2**. 대부분 히푸나에 살지만, 방사능이 생태계 전체에 퍼졌기 때문에 해시 변종은 어디서든 나타날 수 있으며, 히푸나에서 멀수록 드물다([이벤트와 조우](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)의 해시 굴림). 더 크다: 대개 원래 생물보다 한 단계 큰 크기(해시 물고기는 보통 크기의 약 두 배). HP 두 배; 명중 굴림과 피해 굴림 +2; 지능 절반; 항상 적대적; 대개 번식 불가. 특수 능력이 더 강하다(피해 +1d6, 내성 DC +2). 고기는 방사능을 띤다(먹으면 = 노출 1). 처치 증거: 머리."
  },
  "8f3ed2abadb4": {
   "en": "**Slow Regeneration.** Regains 5 HP per round unless it took fire or radiant damage.",
   "t": "**느린 재생.** 화염이나 광휘 피해를 받지 않았다면 라운드마다 HP 5를 회복한다."
  },
+ "902e2b6e8a00": {
+  "en": "Large · AC 13 · HP 65",
+  "t": "대형 · AC 13 · HP 65"
+ },
  "91b6185202f3": {
   "en": "**Decompose Strike.** +5 to hit, 1d8+3 necrotic.",
   "t": "**부패의 일격.** 명중 +5, 1d8+3 사령."
+ },
+ "933a60d06644": {
+  "en": "Huge · AC 14 · HP 105 · speed 20 ft",
+  "t": "거대형 · AC 14 · HP 105 · 이동속도 20피트"
  },
  "941f559e188b": {
   "en": "**Fost Weakness.** A fost stone jammed into its crown (attack vs AC 14, or automatic while it's grappled or prone) **paralyzes** it until removed. It's drawn to fost stones within 60 ft.",
@@ -271,13 +319,13 @@
   "en": "**Enlarge (1/day).** Doubles size: reach +5 ft, damage +1d6.",
   "t": "**거대화(1/일).** 크기가 두 배가 된다: 간격 +5피트, 피해 +1d6."
  },
- "a86fb529a5c8": {
-  "en": "Koalin (CR 1) — eastern grasslands",
-  "t": "코알린(CR 1) — 동쪽 초원"
- },
  "a8762cbb2e02": {
   "en": "Hifuna People (CR 6) — Hifuna",
   "t": "히푸나 피플(CR 6) — 히푸나"
+ },
+ "a9c2a46cf710": {
+  "en": "Huge · AC 18 · HP 200 · burrow 40 ft",
+  "t": "거대형 · AC 18 · HP 200 · 굴착 40피트"
  },
  "ab1a46b7fbb5": {
   "en": "**Soul Leaves.** Senses soul energy within 60 ft. Fost stone paralysis works, but the attack is against AC 16.",
@@ -299,9 +347,17 @@
   "en": "*Loot:* meat (tastes like pork), hide. Brain, eyes and mustache are **illegal** to carry.",
   "t": "*전리품:* 고기(돼지고기 맛), 가죽. 뇌, 눈, 수염을 지니고 다니는 것은 **불법**이다."
  },
+ "b0dd54108217": {
+  "en": "**Unstable Form.** When hit by a critical hit, splits into two Medium Muckmen (15 HP each).",
+  "t": "**불안정한 형태.** 치명타를 맞으면 중형 머크맨 둘(각 HP 15)로 갈라진다."
+ },
  "b6e10ecc40fc": {
   "en": "**Razor Edges.** Crits deal +2d6 slashing.",
   "t": "**면도날 가장자리.** 치명타 시 +2d6 참격."
+ },
+ "b6f3743b16c8": {
+  "en": "Medium · AC 13 · HP 95",
+  "t": "중형 · AC 13 · HP 95"
  },
  "b740e3c6582b": {
   "en": "**Costume Blind.** Ignores creatures in a convincing Sweet Sting costume.",
@@ -311,13 +367,13 @@
   "en": "**Hash fish.** About twice the size of the plain fish; they bite only at night, the same all year. Nobody buys them as food, but some markets buy one as a trophy, and a Cruro will barter for one at about half the plain fish's worth. Adventurers fish for the big ones.",
   "t": "**해시 물고기.** 보통 물고기의 약 두 배 크기로, 밤에만 물며, 일 년 내내 같다. 먹으려고 사는 사람은 없지만, 일부 시장은 전리품으로 한 마리를 사고, 크루로는 보통 물고기 가치의 약 절반에 물물교환해 준다. 모험가들은 큰 놈을 노리고 낚시한다."
  },
- "c00d5d4d7675": {
-  "en": "Crazed Muckman (CR 3) — Blood, Freeish",
-  "t": "크레이즈드 머크맨(CR 3) — 블러드, 프리이시"
- },
  "c07e1ebb77de": {
   "en": "Nari Worm (CR 8, but peaceful) — Nari Caverns",
   "t": "나리 웜(CR 8, 하지만 온순하다) — 나리 동굴"
+ },
+ "c08d986efc37": {
+  "en": "Medium · AC 17 · HP 150",
+  "t": "중형 · AC 17 · HP 150"
  },
  "c1e745c10316": {
   "en": "**Hive Mind.** Can't be surprised while another Walking undead is within 60 ft.",
@@ -327,29 +383,17 @@
   "en": "**Burrow Cloak.** Invisible while underground; Saynas detect it.",
   "t": "**땅속 은신.** 땅속에 있는 동안 투명. 사이나는 감지한다."
  },
- "c5b86c94cacf": {
-  "en": "Ported from the original Alpha campaign's `Beasts Stats.md`, with regions added and new entries. Light-weight blocks: fill in ability scores from a similar 5e monster of the same CR when you need them. \"Soul Energy\" damage reduces the target's **Soul Points** (SP); below 0 SP a creature gains exhaustion instead.",
-  "t": "원래 알파 캠페인의 `Beasts Stats.md`에서 옮겨 오면서 지역과 새 항목을 더했다. 가벼운 능력치라서, 능력치 점수가 필요하면 같은 CR의 비슷한 5판 몬스터에서 가져오면 된다. ‘영혼 에너지’ 피해는 목표의 **소울 포인트**(SP)를 줄인다. SP가 0 아래로 떨어진 크리처는 대신 탈진을 얻는다."
- },
- "c7c4f83ee762": {
-  "en": "AC 12 · HP 19 · climb 30 ft",
-  "t": "AC 12 · HP 19 · 등반 30피트"
- },
- "c857f9631995": {
-  "en": "Shapeshifter (CR 4) — west of Blood",
-  "t": "변신자(CR 4) — 블러드 서쪽"
- },
  "c87cda76da9a": {
   "en": "In Freeish they're street lights and guards; groups of 6+ can set a village on fire.",
   "t": "프리이시에서는 가로등과 경비병 노릇을 한다. 6체 이상 무리는 마을 하나에 불을 지를 수 있다."
  },
- "c99f5618e292": {
-  "en": "AC 15 · HP 110 · fly 120 ft",
-  "t": "AC 15 · HP 110 · 비행 120피트"
- },
  "cd81979086b6": {
   "en": "**Friendly.** Never attacks first. Harming one is a Hifuna-exile crime.",
   "t": "**우호적.** 절대 먼저 공격하지 않는다. 해치면 히푸나 추방에 해당하는 범죄다."
+ },
+ "cece6e8ee7ff": {
+  "en": "Small · AC 13 · HP 22",
+  "t": "소형 · AC 13 · HP 22"
  },
  "ceeea05e4432": {
   "en": "**Soul-Enhanced Screech (Recharge 5–6).** 3d10 thunder in 30 ft, DC 15 Con half.",
@@ -363,9 +407,17 @@
   "en": "**Soul Theft.** On a hit, the target loses 1 SP.",
   "t": "**영혼 도둑질.** 명중하면 목표는 SP 1을 잃는다."
  },
+ "d33771dde7a3": {
+  "en": "Huge · AC 15 · HP 110 · fly 120 ft",
+  "t": "거대형 · AC 15 · HP 110 · 비행 120피트"
+ },
  "d38df4e96638": {
   "en": "Wood People (CR 3) — Buhraies Plains, Tolerideme",
   "t": "우드 피플(CR 3) — 부라이에스 평원, 톨레리데메"
+ },
+ "d6b50068c845": {
+  "en": "Medium · AC 12 · HP 19 · climb 30 ft",
+  "t": "중형 · AC 12 · HP 19 · 등반 30피트"
  },
  "daefd400836b": {
   "en": "**Fast Strike.** Reach 15 ft, +7 to hit, 2d6+4 slashing; two attacks.",
@@ -411,25 +463,13 @@
   "en": "**Halted Decomposition.** Immune to poison and disease.",
   "t": "**멈춘 부패.** 독과 질병에 면역."
  },
- "e53eeec252bb": {
-  "en": "AC 12 · HP 30 · swim 50 ft",
-  "t": "AC 12 · HP 30 · 수영 50피트"
- },
- "e66d39f47a58": {
-  "en": "AC 12 · HP 30 · swarm, fly 30 ft",
-  "t": "AC 12 · HP 30 · 떼, 비행 30피트"
- },
- "e73cb5fbd9ef": {
-  "en": "AC 15 · HP 95 · fly 80 ft",
-  "t": "AC 15 · HP 95 · 비행 80피트"
- },
  "e75f81fcdeab": {
   "en": "**Body Explosion.** When reduced to 0 HP, explodes: 4d6 fire in 15 ft, DC 13 Dex half. Leaves a crater.",
   "t": "**몸 폭발.** HP가 0이 되면 폭발한다: 15피트 안에 4d6 화염, DC 13 민첩 내성 성공 시 절반. 구덩이가 남는다."
  },
- "ea0e2fe7d5c0": {
-  "en": "AC 13 · HP 22 · Small",
-  "t": "AC 13 · HP 22 · 소형"
+ "ea799a3fe74c": {
+  "en": "Medium · AC 14 · HP 60",
+  "t": "중형 · AC 14 · HP 60"
  },
  "eee17dea3c40": {
   "en": "**Porter.** Carries as much as a mule over rough terrain without slowing the party.",
@@ -443,21 +483,9 @@
   "en": "*Loot:* jelly blob in a jar (1 aquamarine to scientists).",
   "t": "*전리품:* 병에 담긴 젤리 덩어리(과학자에게 아쿠아마린 1개)."
  },
- "f3d74ca3e5d0": {
-  "en": "Apply to any fauna or beast mutated by Hifuna's radiation: **+2 CR-ish**. Most live in Hifuna, but the radiation has spread through the ecosystem, so a Hash variant can turn up anywhere, more rarely the farther from Hifuna (the Hash roll in [Events & Encounters](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)). Double HP; +2 to attack and damage rolls; Intelligence halved; always hostile; usually sterile. Its special abilities are stronger (+1d6 damage, +2 save DCs). Meat is irradiated (eating it = 1 Exposure). Proof of kill: the head.",
-  "t": "히푸나의 방사능으로 변이한 모든 동물이나 마수에 적용한다: **CR 약 +2**. 대부분 히푸나에 살지만, 방사능이 생태계 전체에 퍼졌기 때문에 해시 변종은 어디서든 나타날 수 있으며, 히푸나에서 멀수록 드물다([이벤트와 조우](../07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)의 해시 굴림). HP 두 배; 명중 굴림과 피해 굴림 +2; 지능 절반; 항상 적대적; 대개 번식 불가. 특수 능력이 더 강하다(피해 +1d6, 내성 DC +2). 고기는 방사능을 띤다(먹으면 = 노출 1). 처치 증거: 머리."
- },
- "f3f4304cba13": {
-  "en": "AC 14 · HP 110 · burrow 30 ft",
-  "t": "AC 14 · HP 110 · 굴착 30피트"
- },
  "f86f49cbc4a2": {
   "en": "**Legends.** A handful of Hash creatures become legends, 150% to 200% the size of an adult: see the Hash roll for how to run one.",
   "t": "**전설.** 소수의 해시 생물이 전설이 되며, 성체의 150%에서 200% 크기다: 다루는 법은 해시 굴림을 참고."
- },
- "fc948a18033d": {
-  "en": "Flinga (CR 6) — the skies",
-  "t": "플링가(CR 6) — 하늘"
  },
  "fcec3010541f": {
   "en": "Walking Flesh (CR 4) — Bahyum, Buhraies Plains",
@@ -466,9 +494,5 @@
  "fd81cb413c78": {
   "en": "**Quake.** Each round it's angry, the cavern quakes (DC 13 Dex or 2d6 bludgeoning, prone).",
   "t": "**지진.** 화가 나 있는 라운드마다 동굴이 흔들린다(DC 13 민첩에 실패하면 2d6 타격, 넘어짐)."
- },
- "fe699492048e": {
-  "en": "AC 18 · HP 200 · burrow 40 ft",
-  "t": "AC 18 · HP 200 · 굴착 40피트"
  }
 }

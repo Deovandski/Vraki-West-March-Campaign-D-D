@@ -1,4 +1,12 @@
 {
+ "00d6d8e611bf": {
+  "en": "The Cruro Swamps",
+  "t": "مستنقعات كرورو"
+ },
+ "02b38dad4323": {
+  "en": "**Fatupari (CR 2)** — Large · AC 13 · HP 40\nLaunch: moves 40 ft in a line; its next attack deals +1d6. Air Buoyancy: hovers for 1 round. Webbing Shield: while its pink webbing is intact, resistance to spell damage (attack the webbing, AC 13, 10 HP, to tear it). Bite: +5, 1d8+3, grappled.",
+  "t": "**فاتوباري (CR 2)** — كبير · AC 13 · HP 40\nالانطلاق: يتحرك 40 قدمًا في خط؛ وهجومه التالي يُحدث +1d6. الطفو في الهواء: يحوم جولة واحدة. درع الأغشية: ما دامت أغشيته الوردية سليمة، يقاوم ضرر التعاويذ (هاجم الأغشية، AC 13، 10 HP، لتمزيقها). العضّة: +5، 1d8+3، ممسوك."
+ },
  "03f651e52ad8": {
   "en": "Culuim",
   "t": "كولويم"
@@ -7,29 +15,29 @@
   "en": "Pack animal; hoof/leg hair for Water Walk",
   "t": "حيوان حمل؛ وشعر الحافر والساق لجل ووتر ووك"
  },
+ "091d3405b53d": {
+  "en": "**Wooly (CR 1)** — Large · AC 12 · HP 50\nReverberate Voice: DC 12 Con save or deafened. Light Burst: bright light 30 ft for 1 minute. Mountain Stance: advantage against being pushed. Its death scream carries for kilometers (attracts predators).",
+  "t": "**وولي (CR 1)** — كبير · AC 12 · HP 50\nالصوت المتردد: إنقاذ بنية DC 12 أو أصمّ. دفقة الضوء: ضوء ساطع 30 قدمًا لمدة دقيقة. وقفة الجبل: أفضلية ضد الدفع. وصرخة موته تُسمع على بعد كيلومترات (تجذب المفترسين)."
+ },
  "0958099a49b1": {
   "en": "Lungs and glands for gels",
   "t": "رئات وغدد لصنع الجل"
- },
- "0a4720d6b6b4": {
-  "en": "**Legunia (CR 2)** — AC 12 · HP 20 · speed 60 ft\nHigh Jump: 30 ft vertical. Super Speed: Dash as a bonus action. Desert Sense: senses dangerous desert conditions within 1 mile (its hump shrinks).",
-  "t": "**ليغونيا (CR 2)** — AC 12 · HP 20 · السرعة 60 قدمًا\nالقفزة العالية: 30 قدمًا عموديًا. السرعة الفائقة: الاندفاع كفعل إضافي. حاسّة الصحراء: تستشعر أحوال الصحراء الخطرة ضمن ميل واحد (ينكمش سنامها)."
- },
- "0b57ac7af420": {
-  "en": "Sanbi–Tastyleaf swamps",
-  "t": "مستنقعات سانبي–تيستي ليف"
  },
  "0c111d8bdf54": {
   "en": "Sanbi's whole economy",
   "t": "اقتصاد سانبي كله"
  },
- "0ee4640ddadc": {
-  "en": "Lower plains",
-  "t": "السهول المنخفضة"
+ "0d62d8a2101d": {
+  "en": "Deltamouth and the Shared Delta, also the open sea",
+  "t": "دلتاماوث ودلتا شيرد، والبحر المفتوح أيضًا"
  },
- "12babf3aa1e2": {
-  "en": "**Yuyta (CR ½)** — AC 11 · HP 12\nHop Strike: +3, 1d4+1. Harvest Sense: detects crop quality within 100 ft. Wall Sight: whiskers sense objects through 1 ft of wall or dirt. Group Scatter: when one is damaged, all Yuytas within 20 ft move 10 ft away. Screams like a dying human.",
-  "t": "**يويتا (CR ½)** — AC 11 · HP 12\nضربة القفز: +3، 1d4+1. حاسّة المحصول: تكتشف جودة المحاصيل ضمن 100 قدم. الرؤية عبر الجدار: تستشعر الشوارب الأشياء عبر قدم واحدة من الجدار أو التراب. تفرّق الجماعة: حين تتضرر واحدة، تبتعد كل اليويتا ضمن 20 قدمًا مسافة 10 أقدام. وتصرخ كإنسان يحتضر."
+ "158f6a5f63c4": {
+  "en": "**Legunia (CR 2)** — Small · AC 12 · HP 20 · speed 60 ft\nHigh Jump: 30 ft vertical. Super Speed: Dash as a bonus action. Desert Sense: senses dangerous desert conditions within 1 mile (its hump shrinks).",
+  "t": "**ليغونيا (CR 2)** — صغير · AC 12 · HP 20 · السرعة 60 قدمًا\nالقفزة العالية: 30 قدمًا عموديًا. السرعة الفائقة: الاندفاع كفعل إضافي. حاسّة الصحراء: تستشعر أحوال الصحراء الخطرة ضمن ميل واحد (ينكمش سنامها)."
+ },
+ "169b3c866aa4": {
+  "en": "**Winga / Pink Winga (CR 1)** — Tiny (Pink Winga Small) · AC 13 · HP 30 · fly 60 ft\nLife Sense: detects living creatures within 60 ft. Air Shield (Recharge 5–6): +2 AC for 1 round. Shriek: DC 12 Con save or deafened 1 round. Diamond Beak: +4, 1d6+2 piercing (ignores resistance). Pink Wingas have advantage on Stealth. Killing a Forway courier Winga is a crime.",
+  "t": "**وينغا / بينك وينغا (CR 1)** — ضئيل (بينك وينغا صغير) · AC 13 · HP 30 · الطيران 60 قدمًا\nحاسّة الحياة: تكتشف المخلوقات الحية ضمن 60 قدمًا. درع الهواء (إعادة شحن 5–6): +2 AC لجولة واحدة. الصرخة الحادة: إنقاذ بنية DC 12 أو أصمّ جولة واحدة. المنقار الماسي: +4، 1d6+2 خارق (يتجاهل المقاومة). ولطيور البينك وينغا أفضلية على التخفي. وقتل وينغا بريد تابعة لفورواي جريمة."
  },
  "17450cb9b504": {
   "en": "Barina",
@@ -39,25 +47,33 @@
   "en": "Oil, meat",
   "t": "الزيت، اللحم"
  },
+ "1b6ba45b656b": {
+  "en": "**Egua (CR 1)** — Large · AC 13 · HP 60 · speed 40 ft\nWater Walk: walks on water. Dirt Repel: ignores difficult terrain from mud or sand. Leg Morph: bonus action, +10 ft speed or +2 AC. Intestine Ejection (Recharge 5–6): 10-ft fear aura for 1 round (DC 12 Wis). Kick: +5, 2d6+3 bludgeoning. Friendly; hurting one makes it violent.",
+  "t": "**إيغوا (CR 1)** — كبير · AC 13 · HP 60 · السرعة 40 قدمًا\nالمشي على الماء: تمشي على الماء. صدّ التراب: تتجاهل الأرض الوعرة من الطين أو الرمل. تحوير الساقين: فعل إضافي، +10 أقدام للسرعة أو +2 AC. قذف الأمعاء (إعادة شحن 5–6): هالة خوف 10 أقدام لجولة واحدة (حكمة DC 12). الرفسة: +5، 2d6+3 راض. ودودة؛ وإيذاؤها يجعلها عنيفة."
+ },
  "1f45bdead95e": {
   "en": "Bagarisa",
   "t": "باغاريسا"
  },
- "2aabd47d1d42": {
-  "en": "**Wooly (CR 1)** — AC 12 · HP 50\nReverberate Voice: DC 12 Con save or deafened. Light Burst: bright light 30 ft for 1 minute. Mountain Stance: advantage against being pushed. Its death scream carries for kilometers (attracts predators).",
-  "t": "**وولي (CR 1)** — AC 12 · HP 50\nالصوت المتردد: إنقاذ بنية DC 12 أو أصمّ. دفقة الضوء: ضوء ساطع 30 قدمًا لمدة دقيقة. وقفة الجبل: أفضلية ضد الدفع. وصرخة موته تُسمع على بعد كيلومترات (تجذب المفترسين)."
+ "21256bd7e027": {
+  "en": "**Sizes.** Each stat line opens with the creature's 5e size, read from the size its picture in the lore shows (the Harry Height Ruler) by 5e's usual bands: Tiny under 0.6 m (2 ft), Small to 1.2 m (4 ft), Medium to 2.4 m (8 ft), Large to 4.8 m (16 ft), Huge to 9.6 m (32 ft), Gargantuan beyond. A fish or a worm goes by its length. Sizes vary, and some pictures show a younger adult, so a big one can be a size larger (the lore's own note on its pictures).",
+  "t": "**الأحجام.** يبدأ كل سطر إحصاءات بحجم المخلوق في 5e، مقروءًا من الحجم الذي تُظهره صورته في عالم القصة (مسطرة طول هاري) وفق نطاقات 5e المعتادة: ضئيل دون 0.6 م (2 قدم)، وصغير حتى 1.2 م (4 أقدام)، ومتوسط حتى 2.4 م (8 أقدام)، وكبير حتى 4.8 م (16 قدمًا)، وضخم حتى 9.6 م (32 قدمًا)، وهائل فوق ذلك. والسمكة أو الدودة تُقاس بطولها. تتفاوت الأحجام، وبعض الصور تُظهر بالغًا أصغر سنًا، فقد يكون الكبير منها أكبر بحجم واحد (ملاحظة عالم القصة نفسه على صوره)."
+ },
+ "281d1eba8ed7": {
+  "en": "**Monika (CR 0)** — Tiny · AC 11 · HP 5 · fly 30 ft\nSoul Sense: detects soul energy sources. Scent Vision: sees smells. Corpse Finder: advantage on Perception to find corpses (prefers high-SE bodies — dead adventurers).",
+  "t": "**مونيكا (CR 0)** — ضئيل · AC 11 · HP 5 · الطيران 30 قدمًا\nحاسّة الروح: تكتشف مصادر طاقة الروح. رؤية الروائح: ترى الروائح. باحثة الجثث: أفضلية على الإدراك لإيجاد الجثث (تفضّل الأجساد العالية الـSE — المغامرين الموتى)."
+ },
+ "2af3c83071ed": {
+  "en": "The Cruro Swamps (Sanbi to Tastyleaf)",
+  "t": "مستنقعات كرورو (من سانبي إلى تيستي ليف)"
  },
  "2afe12c726e6": {
   "en": "Creature",
   "t": "المخلوق"
  },
- "2f3c0820e993": {
-  "en": "Lakes, Buhraies region",
-  "t": "البحيرات، إقليم بورايس"
- },
- "3246b1a14f34": {
-  "en": "**Culuim (CR 1)** — AC 12 · HP 10\nHeart Flip: switches Walking Heart modes (+2 to one ability, −2 to another, DM's choice). Blood Surge: +2 AC for 1 round. Contaminated Flesh: creatures that bite it make a DC 12 Con save or are poisoned.",
-  "t": "**كولويم (CR 1)** — AC 12 · HP 10\nقلب القلب: يبدّل أوضاع الووكينغ هارت لديه (+2 لقدرة، −2 لأخرى، باختيار مدير اللعبة). فورة الدم: +2 AC لجولة واحدة. لحم ملوّث: المخلوقات التي تعضّه ترمي إنقاذ بنية DC 12 أو تصبح مسمومة."
+ "3182ff241dc3": {
+  "en": "**Barina (CR 2)** — Tiny · AC 13 · HP 18 · swim 30 ft\nToxic Tail Burst (Recharge 5–6): 2d8 poison in a 10-ft radius. Cloak: invisible while submerged. Gas Diffusal: 15-ft poison cloud for 1 round. Back Spikes: creatures that grapple it take 1d4 piercing.",
+  "t": "**بارينا (CR 2)** — ضئيل · AC 13 · HP 18 · السباحة 30 قدمًا\nانفجار الذيل السام (إعادة شحن 5–6): 2d8 سم في نصف قطر 10 أقدام. التمويه: غير مرئية ما دامت مغمورة. انتشار الغاز: سحابة سامة 15 قدمًا لجولة واحدة. أشواك الظهر: المخلوقات التي تمسكها تتلقى 1d4 خارق."
  },
  "33916d61ede4": {
   "en": "Wozen",
@@ -71,9 +87,9 @@
   "en": "Gel ingredient (Body Paralysis)",
   "t": "مكوّن جل (بودي باراليسيس)"
  },
- "377dac41a368": {
-  "en": "**Sanbi (CR 1)** — AC 12 · HP 25 · swim 50 ft\nSonic Pulse: DC 12 Con save or migraine (disadvantage on attacks for 1 minute). Fake Prey: sheds lip/tail decoys; attackers have disadvantage. Tail Stretch: extends its tail 10 ft to avoid melee. Landing one: DC 15 Strength (Athletics), or two successes out of three for a weaker fisher.",
-  "t": "**سانبي (CR 1)** — AC 12 · HP 25 · السباحة 50 قدمًا\nالنبضة الصوتية: إنقاذ بنية DC 12 أو صداع نصفي (عيب على الهجمات لمدة دقيقة). الفريسة الزائفة: يُسقط طُعومًا من شفته وذيله؛ وعلى المهاجمين عيب. مدّ الذيل: يمدّ ذيله 10 أقدام لتجنّب الالتحام. اصطياد واحد: قوة (الرياضة) DC 15، أو نجاحان من ثلاثة لصياد أضعف."
+ "39f7d5ad830d": {
+  "en": "Where each one lives comes from the lore: tick **Fauna, Flora and Beasts** in the Layers list of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/) (also the [travel map](../../Maps/README.md)) to see it, and press a name to light up its home. \"Also\" means it's found there too, fewer and only sometimes.",
+  "t": "أين يعيش كل منها يأتي من عالم القصة: فعّل **الحيوانات والنباتات والوحوش** في قائمة طبقات [خريطة العالم التفاعلية](https://www.husbandoutworld.com/lore/map/) على موقع عالم القصة (وهي أيضًا [خريطة السفر](../../Maps/README.md)) لتراه، واضغط على اسم ليضيء موطنه. و«أيضًا» تعني أنه يوجد هناك كذلك، لكن أقل وأحيانًا فقط."
  },
  "3ac5020ad018": {
   "en": "Monika",
@@ -83,10 +99,6 @@
   "en": "Whiskers for gels; harvest omens",
   "t": "الشوارب لصنع الجل؛ نُذُر المحصول"
  },
- "3ebee29f59e3": {
-  "en": "**Egua (CR 1)** — AC 13 · HP 60 · speed 40 ft\nWater Walk: walks on water. Dirt Repel: ignores difficult terrain from mud or sand. Leg Morph: bonus action, +10 ft speed or +2 AC. Intestine Ejection (Recharge 5–6): 10-ft fear aura for 1 round (DC 12 Wis). Kick: +5, 2d6+3 bludgeoning. Friendly; hurting one makes it violent.",
-  "t": "**إيغوا (CR 1)** — AC 13 · HP 60 · السرعة 40 قدمًا\nالمشي على الماء: تمشي على الماء. صدّ التراب: تتجاهل الأرض الوعرة من الطين أو الرمل. تحوير الساقين: فعل إضافي، +10 أقدام للسرعة أو +2 AC. قذف الأمعاء (إعادة شحن 5–6): هالة خوف 10 أقدام لجولة واحدة (حكمة DC 12). الرفسة: +5، 2d6+3 راض. ودودة؛ وإيذاؤها يجعلها عنيفة."
- },
  "3efd42e6b77a": {
   "en": "The most-eaten meat; hide",
   "t": "اللحم الأكثر أكلًا؛ الجلد"
@@ -95,49 +107,49 @@
   "en": "Soreno",
   "t": "سورينو"
  },
- "4c14bcb5102c": {
-  "en": "Everywhere (pest)",
-  "t": "في كل مكان (آفة)"
+ "422f049d01af": {
+  "en": "**Fanchaki (CR 1)** — Tiny · AC 12 · HP 20\nRapid Breed: once per day, 1d4 chicks appear (no actions). Peck Flurry: two attacks, +4, 1d4+2. Panic Dash: when frightened, moves 40 ft without provoking. Fake Body: the first attack against it each round has disadvantage.",
+  "t": "**فانتشاكي (CR 1)** — ضئيل · AC 12 · HP 20\nالتكاثر السريع: مرة في اليوم، تظهر 1d4 فراخ (بلا أفعال). وابل النقر: هجومان، +4، 1d4+2. اندفاعة الذعر: حين تكون خائفة، تتحرك 40 قدمًا دون أن تستثير هجمات. الجسد الزائف: أول هجوم ضدها في كل جولة عليه عيب."
  },
- "4c934310abd0": {
-  "en": "Ponds",
-  "t": "البرك"
+ "457c23dc1b83": {
+  "en": "Lukewarm Lake, also the plateau and the Hifuna Lakes",
+  "t": "بحيرة لوكوورم، والهضبة وبحيرات هيفونا أيضًا"
  },
- "4e9adf407e18": {
-  "en": "**Monika (CR 0)** — AC 11 · HP 5 · fly 30 ft\nSoul Sense: detects soul energy sources. Scent Vision: sees smells. Corpse Finder: advantage on Perception to find corpses (prefers high-SE bodies — dead adventurers).",
-  "t": "**مونيكا (CR 0)** — AC 11 · HP 5 · الطيران 30 قدمًا\nحاسّة الروح: تكتشف مصادر طاقة الروح. رؤية الروائح: ترى الروائح. باحثة الجثث: أفضلية على الإدراك لإيجاد الجثث (تفضّل الأجساد العالية الـSE — المغامرين الموتى)."
+ "48e17fb64e56": {
+  "en": "**Cinika (CR 0)** — Tiny · AC 11 · HP 5 · fly 30 ft\nParalyzing Dust: DC 10 Con save or paralyzed 1 round. Weather Sense: detects pressure, humidity and temperature changes. Swarm Instinct: advantage on attacks while adjacent to another Cinika. Favors licking Wozefaries and Sorefaries sweat.",
+  "t": "**سينيكا (CR 0)** — ضئيل · AC 11 · HP 5 · الطيران 30 قدمًا\nالغبار المشلّ: إنقاذ بنية DC 10 أو مشلول جولة واحدة. حاسّة الطقس: تكتشف تغيّر الضغط والرطوبة والحرارة. غريزة السرب: أفضلية على الهجمات ما دامت مجاورة لسينيكا أخرى. تحب لعق عرق الووزيفاريس والسوريفاريس."
  },
- "5413e8c52dea": {
-  "en": "Coastal and Freeish forests",
-  "t": "الغابات الساحلية وغابات فريئيش"
+ "4aa95da07a13": {
+  "en": "**Soreno (CR 1)** — Tiny · AC 12 · HP 18\nMimicry: imitates sounds perfectly. Blink Dash: bonus action, move 5 ft without provoking. Cloak: advantage on Stealth (heat and sight). Pest Swarm: advantage on attacks while adjacent to another Soreno. Long-Distance Squeak: a trained one relays a message up to 1 mile.",
+  "t": "**سورينو (CR 1)** — ضئيل · AC 12 · HP 18\nالمحاكاة: يقلّد الأصوات تقليدًا تامًا. الوثبة الخاطفة: فعل إضافي، يتحرك 5 أقدام دون أن يستثير هجمات. التمويه: أفضلية على التخفي (الحرارة والبصر). سرب الآفة: أفضلية على الهجمات ما دام مجاورًا لسورينو آخر. الصرير البعيد: السورينو المدرَّب ينقل رسالة حتى ميل واحد."
  },
  "542851db27ce": {
   "en": "Crocus",
   "t": "كروكوس"
  },
+ "548ad255d0a2": {
+  "en": "The Freeish Forests and Woodland, also the plains and the other forests (night)",
+  "t": "غابات فريئيش ووودلاند، والسهول والغابات الأخرى أيضًا (ليلًا)"
+ },
+ "564db84de746": {
+  "en": "**Sanbi (CR 1)** — Small · AC 12 · HP 25 · swim 50 ft\nSonic Pulse: DC 12 Con save or migraine (disadvantage on attacks for 1 minute). Fake Prey: sheds lip/tail decoys; attackers have disadvantage. Tail Stretch: extends its tail 10 ft to avoid melee. Landing one: DC 15 Strength (Athletics), or two successes out of three for a weaker fisher.",
+  "t": "**سانبي (CR 1)** — صغير · AC 12 · HP 25 · السباحة 50 قدمًا\nالنبضة الصوتية: إنقاذ بنية DC 12 أو صداع نصفي (عيب على الهجمات لمدة دقيقة). الفريسة الزائفة: يُسقط طُعومًا من شفته وذيله؛ وعلى المهاجمين عيب. مدّ الذيل: يمدّ ذيله 10 أقدام لتجنّب الالتحام. اصطياد واحد: قوة (الرياضة) DC 15، أو نجاحان من ثلاثة لصياد أضعف."
+ },
  "58bdca850469": {
   "en": "Pelt; eyes and nose for gels",
   "t": "الفراء؛ والعينان والأنف لصنع الجل"
  },
- "598dd6e8478c": {
-  "en": "**Cinika (CR 0)** — AC 11 · HP 5 · fly 30 ft\nParalyzing Dust: DC 10 Con save or paralyzed 1 round. Weather Sense: detects pressure, humidity and temperature changes. Swarm Instinct: advantage on attacks while adjacent to another Cinika. Favors licking Wozefaries and Sorefaries sweat.",
-  "t": "**سينيكا (CR 0)** — AC 11 · HP 5 · الطيران 30 قدمًا\nالغبار المشلّ: إنقاذ بنية DC 10 أو مشلول جولة واحدة. حاسّة الطقس: تكتشف تغيّر الضغط والرطوبة والحرارة. غريزة السرب: أفضلية على الهجمات ما دامت مجاورة لسينيكا أخرى. تحب لعق عرق الووزيفاريس والسوريفاريس."
+ "5c3f8c65a308": {
+  "en": "The Sanbi Forests, also the Cruro Forests",
+  "t": "غابات سانبي، وغابات كرورو أيضًا"
  },
- "5b9458beab47": {
-  "en": "Sanbi region forests",
-  "t": "غابات إقليم سانبي"
+ "5c7585269ef0": {
+  "en": "Gandew and the Fuhrair Mountains (4–6 km up)",
+  "t": "غانديو وجبال فورير (على ارتفاع 4–6 كم)"
  },
- "5c29abdd548d": {
-  "en": "Seas near deltas",
-  "t": "البحار قرب الدلتا"
- },
- "5c2cc9d06eb0": {
-  "en": "Everywhere (tamed), Forway plains (wild)",
-  "t": "في كل مكان (مستأنسة)، سهول فورواي (برّية)"
- },
- "5e82236c3c93": {
-  "en": "East sea",
-  "t": "البحر الشرقي"
+ "6100cd4dab97": {
+  "en": "Woodland",
+  "t": "وودلاند"
  },
  "63abb27b59b1": {
   "en": "Ptaina",
@@ -147,53 +159,57 @@
   "en": "Loot / use",
   "t": "الغنيمة / الاستخدام"
  },
- "6a8dcffc282b": {
-  "en": "Deep southern forests",
-  "t": "الغابات الجنوبية العميقة"
- },
- "6b66b910e840": {
-  "en": "**Lansha (CR 3)** — AC 14 · HP 85\nGravity Down: DC 14 Str save or knocked prone. Oil Up: attackers have disadvantage for 1 round. Sour Gland Burst (Recharge 5–6): 2d10 acid in a 10-ft cone. Timid alone, territorial in herds.",
-  "t": "**لانشا (CR 3)** — AC 14 · HP 85\nغرافيتي داون: إنقاذ قوة DC 14 أو يسقط منبطحًا. التزيّت: على المهاجمين عيب لجولة واحدة. انفجار الغدة الحامضة (إعادة شحن 5–6): 2d10 حمض في مخروط 10 أقدام. خجولة وحدها، تدافع عن أرضها في القطعان."
- },
  "6ec6c99d0d18": {
   "en": "Waterproof hide and webbing",
   "t": "جلد وأغشية مقاومة للماء"
  },
- "70b58218c896": {
-  "en": "Lower regions",
-  "t": "المناطق المنخفضة"
- },
- "74f8aea1714b": {
-  "en": "**Bagarisa (CR 2)** — AC 14 · HP 40\n**Two Hearts:** the first time it drops to 0 HP it drops to 1 HP instead, unless the hit was a critical (you hit both hearts). Flaming Tusks: +5, 2d6+3 fire. Fireball Gust (Recharge 5–6): 3d10 fire in a 15-ft cone, DC 13 Dex half. Blood Heal: regains 5 HP when it deals fire damage. Musk: smells like shrimp brine; anyone who butchers one smells of it (Wozens track the smell).",
-  "t": "**باغاريسا (CR 2)** — AC 14 · HP 40\n**تو هارتس:** في أول مرة يهبط فيها إلى 0 HP يبقى بـ1 HP بدلًا من ذلك، ما لم تكن الضربة حرجة (أصبتَ القلبين). الأنياب المشتعلة: +5، 2d6+3 نار. عصفة كرة النار (إعادة شحن 5–6): 3d10 نار في مخروط 15 قدمًا، إنقاذ براعة DC 13 للنصف. شفاء الدم: يستعيد 5 HP حين يُحدث ضرر نار. المسك: رائحته كماء الروبيان المالح؛ ومن يذبح واحدًا يحمل رائحته (والووزن يتعقبون الرائحة)."
- },
- "768443a5a6ed": {
-  "en": "**Winga / Pink Winga (CR 1)** — AC 13 · HP 30 · fly 60 ft\nLife Sense: detects living creatures within 60 ft. Air Shield (Recharge 5–6): +2 AC for 1 round. Shriek: DC 12 Con save or deafened 1 round. Diamond Beak: +4, 1d6+2 piercing (ignores resistance). Pink Wingas have advantage on Stealth. Killing a Forway courier Winga is a crime.",
-  "t": "**وينغا / بينك وينغا (CR 1)** — AC 13 · HP 30 · الطيران 60 قدمًا\nحاسّة الحياة: تكتشف المخلوقات الحية ضمن 60 قدمًا. درع الهواء (إعادة شحن 5–6): +2 AC لجولة واحدة. الصرخة الحادة: إنقاذ بنية DC 12 أو أصمّ جولة واحدة. المنقار الماسي: +4، 1d6+2 خارق (يتجاهل المقاومة). ولطيور البينك وينغا أفضلية على التخفي. وقتل وينغا بريد تابعة لفورواي جريمة."
- },
- "78fd92a64010": {
-  "en": "**Fihi (CR 3)** — AC 14 · HP 55 · swim 40 ft\nElemental Absorb: reduces elemental damage by 1d6. Elemental Release (Recharge 5–6): 3d10 of the last element it absorbed (lightning if none) in a 15-ft cone. Shock Skin: melee attackers take 1d6 lightning. *Lake giants:* double HP; swallow a Medium creature on a crit.",
-  "t": "**فيهي (CR 3)** — AC 14 · HP 55 · السباحة 40 قدمًا\nامتصاص العناصر: ينقص الضرر العنصري بمقدار 1d6. إطلاق العناصر (إعادة شحن 5–6): 3d10 من آخر عنصر امتصه (برق إن لم يمتص شيئًا) في مخروط 15 قدمًا. الجلد الصاعق: المهاجمون عن قرب يتلقون 1d6 برق. *عمالقة البحيرة:* ضِعف HP؛ ويبتلعون مخلوقًا متوسط الحجم عند الضربة الحرجة."
+ "705254e3ca56": {
+  "en": "**Crocus (CR 2)** — Large · AC 14 · HP 45 · swim 30 ft\nSpike Burst (Recharge 5–6): 2d6 piercing in a 10-ft radius. Harden Skin: +2 AC for 1 round. Light Bend: invisible while motionless (can stay still for hours). Bite: +5, 2d6+3 piercing, grappled.",
+  "t": "**كروكوس (CR 2)** — كبير · AC 14 · HP 45 · السباحة 30 قدمًا\nانفجار الأشواك (إعادة شحن 5–6): 2d6 خارق في نصف قطر 10 أقدام. تصليب الجلد: +2 AC لجولة واحدة. ثني الضوء: غير مرئي ما دام ساكنًا (يستطيع البقاء ساكنًا ساعات). العضّة: +5، 2d6+3 خارق، ممسوك."
  },
  "795f3a60ea66": {
   "en": "Courier, sweet meat, Winga dust",
   "t": "بريد، لحم حلو، غبار الوينغا"
  },
+ "7cab838c1130": {
+  "en": "The plains",
+  "t": "السهول"
+ },
+ "7e1ca6059525": {
+  "en": "**Lansha (CR ½)** — Small · AC 13 · HP 16\nGravity Down: DC 11 Str save or knocked prone. Oil Up: attackers have disadvantage for 1 round. Sour Gland Burst (Recharge 5–6): 2d6 acid in a 10-ft cone (DC 11 Dex half). Timid alone, territorial in herds: a herd is 2d4.",
+  "t": "**لانشا (CR ½)** — صغير · AC 13 · HP 16\nغرافيتي داون: إنقاذ قوة DC 11 أو يسقط منبطحًا. التزيّت: على المهاجمين عيب لجولة واحدة. انفجار الغدة الحامضة (إعادة شحن 5–6): 2d6 حمض في مخروط 10 أقدام (براعة DC 11 للنصف). خجولة وحدها، تدافع عن أرضها في القطعان: القطيع 2d4."
+ },
+ "7e88d2c2c9d1": {
+  "en": "**Fihi (CR 3)** — Medium · AC 14 · HP 55 · swim 40 ft\nElemental Absorb: reduces elemental damage by 1d6. Elemental Release (Recharge 5–6): 3d10 of the last element it absorbed (lightning if none) in a 15-ft cone. Shock Skin: melee attackers take 1d6 lightning. *Lake giants:* Large; double HP; swallow a Medium creature on a crit.",
+  "t": "**فيهي (CR 3)** — متوسط · AC 14 · HP 55 · السباحة 40 قدمًا\nامتصاص العناصر: ينقص الضرر العنصري بمقدار 1d6. إطلاق العناصر (إعادة شحن 5–6): 3d10 من آخر عنصر امتصه (برق إن لم يمتص شيئًا) في مخروط 15 قدمًا. الجلد الصاعق: المهاجمون عن قرب يتلقون 1d6 برق. *عمالقة البحيرة:* كبيرة؛ ضِعف HP؛ ويبتلعون مخلوقًا متوسط الحجم عند الضربة الحرجة."
+ },
+ "7ef1b783f0e6": {
+  "en": "**Ptaina (CR 2)** — Tiny · AC 13 · HP 35 · swim 40 ft\nUltrasonic Burst (Recharge 5–6): 3d8 thunder underwater, 1d8 on land, 20-ft radius. Compass Distortion: creatures within 20 ft have disadvantage on Survival. Head Glow: creatures within 5 ft make a DC 12 Wis save or frightened 1 round.",
+  "t": "**بتاينا (CR 2)** — ضئيل · AC 13 · HP 35 · السباحة 40 قدمًا\nالانفجار فوق الصوتي (إعادة شحن 5–6): 3d8 رعد تحت الماء، و1d8 على اليابسة، نصف قطر 20 قدمًا. تشويش البوصلة: المخلوقات ضمن 20 قدمًا عليها عيب في النجاة. وهج الرأس: المخلوقات ضمن 5 أقدام ترمي إنقاذ حكمة DC 12 أو تصبح خائفة جولة واحدة."
+ },
  "82f7a277fa11": {
   "en": "Sayna",
   "t": "ساينا"
  },
- "876a3abdbc14": {
-  "en": "Cruro lands",
-  "t": "أراضي الكرورو"
+ "866943579564": {
+  "en": "Winga: the Delta, Sanbi, Triangle and Cruro Forests and the Endless Forest, also Woodland, the Freeish Forests and the plains. Pink Winga: the plateau (Buhraies Plains) only. Most of all on Wingarest",
+  "t": "وينغا: غابات الدلتا وسانبي وترايانغل وكرورو وإندلس فورست، وأيضًا وودلاند وغابات فريئيش والسهول. بينك وينغا: الهضبة (سهول بورايس) فقط. وأكثرها على الإطلاق في وينغاريست"
  },
  "88c0b5c816a5": {
   "en": "Sanbi",
   "t": "سانبي"
  },
+ "934a58daaf42": {
+  "en": "The desert, also its fringe toward Forway and down to Sweetlake, and the plains",
+  "t": "الصحراء، وأطرافها أيضًا نحو فورواي ونزولًا إلى سويت ليك، والسهول"
+ },
  "94999c5b1b38": {
   "en": "Cinika",
   "t": "سينيكا"
+ },
+ "9590e3623c1f": {
+  "en": "The plains, also all four kingdoms (pest)",
+  "t": "السهول، والممالك الأربع كلها أيضًا (آفة)"
  },
  "969f9e69b408": {
   "en": "Winga / Pink Winga",
@@ -203,9 +219,17 @@
   "en": "Oil, gills (gels); giant man-eaters in Lukewarm Lake",
   "t": "الزيت، الخياشيم (جل)؛ وعمالقة آكلة للبشر في بحيرة لوكوورم"
  },
+ "97dc2f9e428e": {
+  "en": "**Yuyta (CR ½)** — Tiny · AC 11 · HP 12\nHop Strike: +3, 1d4+1. Harvest Sense: detects crop quality within 100 ft. Wall Sight: whiskers sense objects through 1 ft of wall or dirt. Group Scatter: when one is damaged, all Yuytas within 20 ft move 10 ft away. Screams like a dying human.",
+  "t": "**يويتا (CR ½)** — ضئيل · AC 11 · HP 12\nضربة القفز: +3، 1d4+1. حاسّة المحصول: تكتشف جودة المحاصيل ضمن 100 قدم. الرؤية عبر الجدار: تستشعر الشوارب الأشياء عبر قدم واحدة من الجدار أو التراب. تفرّق الجماعة: حين تتضرر واحدة، تبتعد كل اليويتا ضمن 20 قدمًا مسافة 10 أقدام. وتصرخ كإنسان يحتضر."
+ },
  "9d2007e89d3a": {
   "en": "Street food, gels",
   "t": "طعام الشارع، جل"
+ },
+ "9eb252c82bcd": {
+  "en": "**Sayna (CR 1)** — Tiny · AC 13 · HP 28\nDistant Hearing: hears up to 1 mile. Cloak Detection: detects invisible creatures and burrowing Sand Worms within 20 ft. Blood Shield (self-defense): gains 5 temporary HP when hit. Goofy: needs training to use skills on command. \"Pohw-pohhhww!\"",
+  "t": "**ساينا (CR 1)** — ضئيل · AC 13 · HP 28\nالسمع البعيد: تسمع حتى ميل واحد. كشف التمويه: تكتشف المخلوقات غير المرئية والساند وورم الحافرة ضمن 20 قدمًا. درع الدم (دفاع عن النفس): تكسب 5 نقاط حياة مؤقتة حين تُصاب. خرقاء: تحتاج تدريبًا لتستخدم مهاراتها عند الأمر. «بوه-بوووه!»"
  },
  "9faf8b37b459": {
   "en": "Egua",
@@ -215,25 +239,21 @@
   "en": "Lamb-like meat, sour glands",
   "t": "لحم يشبه لحم الحمل، غدد حامضة"
  },
+ "9fb996d13c7e": {
+  "en": "The lowlands outside the desert",
+  "t": "الأراضي المنخفضة خارج الصحراء"
+ },
+ "a0928a338e27": {
+  "en": "Sanbi Bay, Aldemeri Reach, Eastreach, Fogwater and Stormwater",
+  "t": "خليج سانبي ومياه ألديميري وإيست ريتش وفوغ ووتر وستورم ووتر"
+ },
  "a2b90decb4b9": {
   "en": "Milk, wool, cheese",
   "t": "الحليب، الصوف، الجبن"
  },
- "a73331b513d1": {
-  "en": "Lower plains (spring)",
-  "t": "السهول المنخفضة (الربيع)"
- },
- "abd19f1a5717": {
-  "en": "Gandew, high mountains (4–6 km)",
-  "t": "غانديو، الجبال العالية (4–6 كم)"
- },
- "af8b4adcaa37": {
-  "en": "Desert",
-  "t": "الصحراء"
- },
- "b091c566a1fa": {
-  "en": "**Ptaina (CR 2)** — AC 13 · HP 35 · swim 40 ft\nUltrasonic Burst (Recharge 5–6): 3d8 thunder underwater, 1d8 on land, 20-ft radius. Compass Distortion: creatures within 20 ft have disadvantage on Survival. Head Glow: creatures within 5 ft make a DC 12 Wis save or frightened 1 round.",
-  "t": "**بتاينا (CR 2)** — AC 13 · HP 35 · السباحة 40 قدمًا\nالانفجار فوق الصوتي (إعادة شحن 5–6): 3d8 رعد تحت الماء، و1d8 على اليابسة، نصف قطر 20 قدمًا. تشويش البوصلة: المخلوقات ضمن 20 قدمًا عليها عيب في النجاة. وهج الرأس: المخلوقات ضمن 5 أقدام ترمي إنقاذ حكمة DC 12 أو تصبح خائفة جولة واحدة."
+ "ae079f598802": {
+  "en": "The Delta, Sanbi, Triangle and Cruro Forests and the Endless Forest, also the Freeish Forests",
+  "t": "غابات الدلتا وسانبي وترايانغل وكرورو وإندلس فورست، وغابات فريئيش أيضًا"
  },
  "b308dd33053e": {
   "en": "Trained message carriers",
@@ -259,17 +279,13 @@
   "en": "Hide, eggs",
   "t": "الجلد، البيض"
  },
- "be64e774f412": {
-  "en": "Freeish ponds",
-  "t": "برك فريئيش"
+ "c1cbcec2e006": {
+  "en": "The plains (wild); tamed in the four kingdoms outside the desert",
+  "t": "السهول (برية)؛ ومروّضة في الممالك الأربع خارج الصحراء"
  },
- "c0ed01470ecf": {
-  "en": "**Barina (CR 2)** — AC 13 · HP 18 · swim 30 ft\nToxic Tail Burst (Recharge 5–6): 2d8 poison in a 10-ft radius. Cloak: invisible while submerged. Gas Diffusal: 15-ft poison cloud for 1 round. Back Spikes: creatures that grapple it take 1d4 piercing.",
-  "t": "**بارينا (CR 2)** — AC 13 · HP 18 · السباحة 30 قدمًا\nانفجار الذيل السام (إعادة شحن 5–6): 2d8 سم في نصف قطر 10 أقدام. التمويه: غير مرئية ما دامت مغمورة. انتشار الغاز: سحابة سامة 15 قدمًا لجولة واحدة. أشواك الظهر: المخلوقات التي تمسكها تتلقى 1d4 خارق."
- },
- "c3b52ee2defc": {
-  "en": "**Wozen (CR 2)** — AC 14 · HP 40 · speed 40 ft\nSuper Smell: advantage on tracking. Sound Bounce: makes no sound while moving. Light Bounce: +2 Stealth in dim light. Super Jump: 20-ft leaps. Jaw Clench: +5, 2d6+3 piercing, grappled (escape DC 13). Nocturnal; loves Bagarisa — and humans.",
-  "t": "**ووزن (CR 2)** — AC 14 · HP 40 · السرعة 40 قدمًا\nالشمّ الفائق: أفضلية على التعقّب. ارتداد الصوت: لا يُصدر صوتًا وهو يتحرك. ارتداد الضوء: +2 على التخفي في الضوء الخافت. القفزة الفائقة: قفزات 20 قدمًا. إطباق الفك: +5، 2d6+3 خارق، ممسوك (الإفلات DC 13). ليلي؛ يحب الباغاريسا — والبشر."
+ "c2febc36b1c4": {
+  "en": "The Freeish Lakes, Sweetlake, the Flatland Lakes and the coast",
+  "t": "بحيرات فريئيش وسويت ليك وبحيرات فلاتلاند والساحل"
  },
  "c6038d931572": {
   "en": "Fauna Stat Blocks",
@@ -279,25 +295,25 @@
   "en": "Fihi",
   "t": "فيهي"
  },
- "d503cbdf73eb": {
-  "en": "**Fatupari (CR 2)** — AC 13 · HP 40\nLaunch: moves 40 ft in a line; its next attack deals +1d6. Air Buoyancy: hovers for 1 round. Webbing Shield: while its pink webbing is intact, resistance to spell damage (attack the webbing, AC 13, 10 HP, to tear it). Bite: +5, 1d8+3, grappled.",
-  "t": "**فاتوباري (CR 2)** — AC 13 · HP 40\nالانطلاق: يتحرك 40 قدمًا في خط؛ وهجومه التالي يُحدث +1d6. الطفو في الهواء: يحوم جولة واحدة. درع الأغشية: ما دامت أغشيته الوردية سليمة، يقاوم ضرر التعاويذ (هاجم الأغشية، AC 13، 10 HP، لتمزيقها). العضّة: +5، 1d8+3، ممسوك."
- },
- "d9a99e857561": {
-  "en": "**Sayna (CR 1)** — AC 13 · HP 28\nDistant Hearing: hears up to 1 mile. Cloak Detection: detects invisible creatures and burrowing Sand Worms within 20 ft. Blood Shield (self-defense): gains 5 temporary HP when hit. Goofy: needs training to use skills on command. \"Pohw-pohhhww!\"",
-  "t": "**ساينا (CR 1)** — AC 13 · HP 28\nالسمع البعيد: تسمع حتى ميل واحد. كشف التمويه: تكتشف المخلوقات غير المرئية والساند وورم الحافرة ضمن 20 قدمًا. درع الدم (دفاع عن النفس): تكسب 5 نقاط حياة مؤقتة حين تُصاب. خرقاء: تحتاج تدريبًا لتستخدم مهاراتها عند الأمر. «بوه-بوووه!»"
+ "dd51b7b0ab9a": {
+  "en": "The plains (spring)",
+  "t": "السهول (الربيع)"
  },
  "e1c413b69494": {
   "en": "Fat (delicacy), eggs",
   "t": "الشحم (طعام فاخر)، البيض"
  },
- "e2445ed3450b": {
-  "en": "**Fanchaki (CR 1)** — AC 12 · HP 20\nRapid Breed: once per day, 1d4 chicks appear (no actions). Peck Flurry: two attacks, +4, 1d4+2. Panic Dash: when frightened, moves 40 ft without provoking. Fake Body: the first attack against it each round has disadvantage.",
-  "t": "**فانتشاكي (CR 1)** — AC 12 · HP 20\nالتكاثر السريع: مرة في اليوم، تظهر 1d4 فراخ (بلا أفعال). وابل النقر: هجومان، +4، 1d4+2. اندفاعة الذعر: حين تكون خائفة، تتحرك 40 قدمًا دون أن تستثير هجمات. الجسد الزائف: أول هجوم ضدها في كل جولة عليه عيب."
- },
  "e2b1f159112a": {
   "en": "Lansha",
   "t": "لانشا"
+ },
+ "e349633c4749": {
+  "en": "The Freeish Lakes and Sweetlake",
+  "t": "بحيرات فريئيش وسويت ليك"
+ },
+ "e4be58461c93": {
+  "en": "The Gandew desert",
+  "t": "صحراء غانديو"
  },
  "e608896a9021": {
   "en": "Wooly",
@@ -307,25 +323,21 @@
   "en": "Fanchaki",
   "t": "فانتشاكي"
  },
- "ef5e4a257734": {
-  "en": "Lower plains, Buhraies Plains, Wingarest",
-  "t": "السهول المنخفضة، سهول بورايس، وينغاريست"
+ "ed468ea8e741": {
+  "en": "**Bagarisa (CR 2)** — Small · AC 14 · HP 40\n**Two Hearts:** the first time it drops to 0 HP it drops to 1 HP instead, unless the hit was a critical (you hit both hearts). Flaming Tusks: +5, 2d6+3 fire. Fireball Gust (Recharge 5–6): 3d10 fire in a 15-ft cone, DC 13 Dex half. Blood Heal: regains 5 HP when it deals fire damage. Musk (glands at the base of its dark red mane): shrimp brine while it's alive, wet dog once it's dead; anyone who butchers one smells of wet dog (Wozens track the smell).",
+  "t": "**باغاريسا (CR 2)** — صغير · AC 14 · HP 40\n**تو هارتس:** في أول مرة يهبط فيها إلى 0 HP يبقى بـ1 HP بدلًا من ذلك، ما لم تكن الضربة حرجة (أصبتَ القلبين). الأنياب المشتعلة: +5، 2d6+3 نار. عصفة كرة النار (إعادة شحن 5–6): 3d10 نار في مخروط 15 قدمًا، إنقاذ براعة DC 13 للنصف. شفاء الدم: يستعيد 5 HP حين يُحدث ضرر نار. المسك (غدد عند قاعدة عُرفه الأحمر الداكن): ماء روبيان مالح ما دام حيًّا، وكلب مبلل متى مات؛ ومن يذبح واحدًا تفوح منه رائحة كلب مبلل (والووزن يتعقبون الرائحة)."
  },
- "f20e50e0ec7d": {
-  "en": "**Crocus (CR 2)** — AC 14 · HP 45 · swim 30 ft\nSpike Burst (Recharge 5–6): 2d6 piercing in a 10-ft radius. Harden Skin: +2 AC for 1 round. Light Bend: invisible while motionless (can stay still for hours). Bite: +5, 2d6+3 piercing, grappled.",
-  "t": "**كروكوس (CR 2)** — AC 14 · HP 45 · السباحة 30 قدمًا\nانفجار الأشواك (إعادة شحن 5–6): 2d6 خارق في نصف قطر 10 أقدام. تصليب الجلد: +2 AC لجولة واحدة. ثني الضوء: غير مرئي ما دام ساكنًا (يستطيع البقاء ساكنًا ساعات). العضّة: +5، 2d6+3 خارق، ممسوك."
+ "eef2b848901f": {
+  "en": "**Culuim (CR 1)** — Tiny · AC 12 · HP 10\nHeart Flip: switches Walking Heart modes (+2 to one ability, −2 to another, DM's choice). Blood Surge: +2 AC for 1 round. Contaminated Flesh: creatures that bite it make a DC 12 Con save or are poisoned.",
+  "t": "**كولويم (CR 1)** — ضئيل · AC 12 · HP 10\nقلب القلب: يبدّل أوضاع الووكينغ هارت لديه (+2 لقدرة، −2 لأخرى، باختيار مدير اللعبة). فورة الدم: +2 AC لجولة واحدة. لحم ملوّث: المخلوقات التي تعضّه ترمي إنقاذ بنية DC 12 أو تصبح مسمومة."
  },
- "f3561faab8af": {
-  "en": "Freeish, Blood, Forway plains (night)",
-  "t": "فريئيش، بلاد، سهول فورواي (ليلًا)"
+ "f6475be99449": {
+  "en": "**Wozen (CR 2)** — Medium · AC 14 · HP 40 · speed 40 ft\nSuper Smell: advantage on tracking. Sound Bounce: makes no sound while moving. Light Bounce: +2 Stealth in dim light. Super Jump: 20-ft leaps. Jaw Clench: +5, 2d6+3 piercing, grappled (escape DC 13). Nocturnal; loves Bagarisa — and humans.",
+  "t": "**ووزن (CR 2)** — متوسط · AC 14 · HP 40 · السرعة 40 قدمًا\nالشمّ الفائق: أفضلية على التعقّب. ارتداد الصوت: لا يُصدر صوتًا وهو يتحرك. ارتداد الضوء: +2 على التخفي في الضوء الخافت. القفزة الفائقة: قفزات 20 قدمًا. إطباق الفك: +5، 2d6+3 خارق، ممسوك (الإفلات DC 13). ليلي؛ يحب الباغاريسا — والبشر."
  },
  "f85f95f9ad7d": {
   "en": "Companion; sacred in Sundeath",
   "t": "رفيقة؛ مقدّسة في صنديث"
- },
- "f8a4085c3a36": {
-  "en": "**Soreno (CR 1)** — AC 12 · HP 18\nMimicry: imitates sounds perfectly. Blink Dash: bonus action, move 5 ft without provoking. Cloak: advantage on Stealth (heat and sight). Pest Swarm: advantage on attacks while adjacent to another Soreno. Long-Distance Squeak: a trained one relays a message up to 1 mile.",
-  "t": "**سورينو (CR 1)** — AC 12 · HP 18\nالمحاكاة: يقلّد الأصوات تقليدًا تامًا. الوثبة الخاطفة: فعل إضافي، يتحرك 5 أقدام دون أن يستثير هجمات. التمويه: أفضلية على التخفي (الحرارة والبصر). سرب الآفة: أفضلية على الهجمات ما دام مجاورًا لسورينو آخر. الصرير البعيد: السورينو المدرَّب ينقل رسالة حتى ميل واحد."
  },
  "fb9f25b63568": {
   "en": "Yuyta",

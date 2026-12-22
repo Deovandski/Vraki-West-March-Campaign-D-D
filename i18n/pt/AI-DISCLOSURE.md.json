@@ -15,6 +15,10 @@
   "en": "Copyright, trademark and font notices (November 2026)",
   "t": "Avisos de direitos autorais, marcas e fontes (novembro de 2026)"
  },
+ "06fa7e910ae4": {
+  "en": "**Game design by the AI:** the fishing check, DCs, bait and season rules, the d100 tables (worked out from the lore map's habitats), the Galokamp fight rule and the fishing jobs.",
+  "t": "**Design de jogo pela IA:** o teste de pesca, as DCs, as regras de isca e de estação, as tabelas de d100 (calculadas a partir dos habitats do mapa de lore), a regra da luta de Galokamp e os trabalhos de pesca."
+ },
  "09656f9a6dee": {
   "en": "**The world is human-made.** The lore, the kingdoms, the characters, the names, the original Alpha D&D campaign and the Vraki font come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, **Mitsukiven** and **Feiourm**. All of it comes from the #HusbandOutWorld series: the originals in the main repo's [Legacy folder](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy) (the full docs in `Behind The Scenes`, and the old blog, now retired, in `Public`).",
   "t": "**O mundo é obra humana.** A ambientação, os reinos, os personagens, os nomes, a campanha Alpha de D&D original e a fonte Vraki são de Deovandski Skibinski Junior, e as ilustrações são dos artistas da série, **Mitsukiven** e **Feiourm**. Tudo vem da série #HusbandOutWorld: os originais ficam na [pasta Legacy](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy) do repositório principal (os documentos completos em `Behind The Scenes`, e o antigo blog, já aposentado, em `Public`)."
@@ -31,6 +35,10 @@
   "en": "West Marches format (Ben Robbins' [original idea](https://arsludi.lamemage.com/?p=81)); the world (human).",
   "t": "O formato West Marches (a [ideia original](https://arsludi.lamemage.com/?p=81) de Ben Robbins); o mundo (humano)."
  },
+ "1313a6bd911c": {
+  "en": "**Deovandski asked for it** (\"go ahead with the fishing stuff too. We could even do a Fishing based West March Campaign addition\"). Every fish, size, season, price, bait, water and Hash band comes from the main repo's World Lore (Fauna, its Food Chains, Natural and Crafted Resources, Sports, Games and Passtime) and the lore map's `water-regions.json` and `habitats.json` (human).",
+  "t": "**Deovandski pediu** (“go ahead with the fishing stuff too. We could even do a Fishing based West March Campaign addition”). Cada peixe, tamanho, estação, preço, isca, água e faixa Hash vem do World Lore do repositório principal (Fauna, suas cadeias alimentares, Recursos naturais e fabricados, Esportes, jogos e passatempos) e dos arquivos `water-regions.json` e `habitats.json` do mapa de lore (humano)."
+ },
  "14f45bb4e6d6": {
   "en": "Edited: replaced distance and Egua-speed math with circles, switched to normal initiative, added links.",
   "t": "Editada: trocou as contas de distância e de velocidade de Egua por círculos, passou para a iniciativa normal e acrescentou links."
@@ -46,6 +54,10 @@
  "19dfdfab66e0": {
   "en": "Written by the AI (guards, bandits, Kozaku Forway, The Stinger and others).",
   "t": "Escrito pela IA (guardas, bandidos, Kozaku Forway, The Stinger e outros)."
+ },
+ "1df5a73f58f3": {
+  "en": "[11 Fishing](D&D%20Campaign/11%20-%20Fishing.md) (December 2026)",
+  "t": "[11 Pesca](D&D%20Campaign/11%20-%20Fishing.md) (dezembro de 2026)"
  },
  "213392095475": {
   "en": "[AI-DISCLOSURE.md](AI-DISCLOSURE.md)",
@@ -91,9 +103,9 @@
   "en": "Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit) (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "Baseada nas perguntas do [AI Attribution Toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit) da IBM (qual IA foi usada, o que ela contribuiu, quanto os humanos a moldaram e quem responde):"
  },
- "416947c2a87c": {
-  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: [marked](https://github.com/markedjs/marked) (MIT License) and the TeX Gyre Schola and Heros Cn fonts (GUST Font License).",
-  "t": "Lê os arquivos Markdown deste repositório como estão. Os ícones do aplicativo são o emblema de Forway (arte humana), redimensionado e posto sobre o verde do site; os ícones de atalho são recortes do mapa de viagem e do material do quadro de missões. Arte de Mitsukiven e Feiourm e a fonte Vraki de Deovandski, reaproveitadas da pasta Handouts (humano). Arquivos de terceiros, sem modificações: [marked](https://github.com/markedjs/marked) (licença MIT) e as fontes TeX Gyre Schola e Heros Cn (GUST Font License)."
+ "4229d8ee088c": {
+  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: [marked](https://github.com/markedjs/marked) (MIT License) and the TeX Gyre Schola and Heros Cn fonts (GUST Font License). The travel map's Interactive World Map and the Time Keeper pocket watch come from the HusbandOutWorld website as they are (copied at each deploy, not changed here); the Time Keeper's picture is the series' own (human art).",
+  "t": "Lê os arquivos Markdown deste repositório como estão. Os ícones do aplicativo são o emblema de Forway (arte humana), redimensionado e posto sobre o verde do site; os ícones de atalho são recortes do mapa de viagem e do material do quadro de missões. Arte de Mitsukiven e Feiourm e a fonte Vraki de Deovandski, reaproveitadas da pasta Handouts (humano). Arquivos de terceiros, sem modificações: [marked](https://github.com/markedjs/marked) (licença MIT) e as fontes TeX Gyre Schola e Heros Cn (GUST Font License). O Mapa-múndi interativo do mapa de viagem e o relógio de bolso Time Keeper vêm do site HusbandOutWorld como são (copiados a cada deploy, sem mudanças aqui); a imagem do Time Keeper é da própria série (arte humana)."
  },
  "49f5a0fc8661": {
   "en": "Canon characters and factions (human).",
@@ -167,10 +179,6 @@
   "en": "[Maps](Maps)",
   "t": "[Mapas](Maps)"
  },
- "77f03a8afc97": {
-  "en": "**Designed and coded by the AI:** the layout and look, and all the code (Markdown pages, search, dice tray, calculators, the travel map viewer and route finder, the installable app and offline support, travel planner, fight and party trackers, campaign tracker, bestiary, random tables, saving and loading). The tools read stat blocks, encounter tables, quests and the Inside Job tables straight from the Markdown. For people entries without their own AC and HP, the site uses the 5e SRD block the entry names (Bandit, Veteran, Spy and so on). The site's own text (menus, help, labels) is AI-written.",
-  "t": "**Criado e programado pela IA:** o layout e o visual, e todo o código (páginas em Markdown, busca, bandeja de dados, calculadoras, o visualizador do mapa de viagem e o localizador de rotas, o aplicativo instalável e o uso offline, o planejador de viagens, o acompanhamento de lutas e do grupo, o acompanhamento da campanha, o bestiário, as tabelas aleatórias, salvar e carregar). As ferramentas leem as fichas de estatísticas, as tabelas de encontros, as missões e as tabelas do Trabalho Interno direto do Markdown. Para as entradas de pessoas sem AC e HP próprios, o site usa a ficha do SRD de 5e que a entrada cita (Bandit, Veteran, Spy e assim por diante). O texto do próprio site (menus, ajuda, rótulos) foi escrito pela IA."
- },
  "7c53bfccd360": {
   "en": "All facts come from the main repo's World Lore and the blog, both now in its [Legacy folder](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy) (human).",
   "t": "Todos os fatos vêm da ambientação e do blog do repositório principal, ambos agora na [pasta Legacy](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy) dele (humano)."
@@ -230,6 +238,10 @@
  "a81a8ec185f9": {
   "en": "**Eight original pre-gens by Deovandski:** Harry, Magi, Fernan, Hiromi, July, Kaiana, Morika, Posaqui.",
   "t": "**Oito pré-gerados originais de Deovandski:** Harry, Magi, Fernan, Hiromi, July, Kaiana, Morika, Posaqui."
+ },
+ "ab7b3fda8b97": {
+  "en": "**Designed and coded by the AI:** the layout and look, and all the code (Markdown pages, search, dice tray, calculators, the travel map viewer and route finder, the code that places the lore site's world map and Time Keeper on these pages, the installable app and offline support, travel planner, fight and party trackers, campaign tracker, bestiary, random tables, saving and loading). The tools read stat blocks, encounter tables, quests and the Inside Job tables straight from the Markdown. For people entries without their own AC and HP, the site uses the 5e SRD block the entry names (Bandit, Veteran, Spy and so on). The site's own text (menus, help, labels) is AI-written.",
+  "t": "**Criado e programado pela IA:** o layout e o visual, e todo o código (páginas em Markdown, busca, bandeja de dados, calculadoras, o visualizador do mapa de viagem e o localizador de rotas, o código que põe o mapa-múndi e o Time Keeper do site de lore nestas páginas, o aplicativo instalável e o uso offline, o planejador de viagens, o acompanhamento de lutas e do grupo, o acompanhamento da campanha, o bestiário, as tabelas aleatórias, salvar e carregar). As ferramentas leem as fichas de estatísticas, as tabelas de encontros, as missões e as tabelas do Trabalho Interno direto do Markdown. Para as entradas de pessoas sem AC e HP próprios, o site usa a ficha do SRD de 5e que a entrada cita (Bandit, Veteran, Spy e assim por diante). O texto do próprio site (menus, ajuda, rótulos) foi escrito pela IA."
  },
  "b2317f09f20d": {
   "en": "Compiled and summarized them.",

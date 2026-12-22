@@ -119,6 +119,10 @@
   "en": "\"Old Kick in the Ass\"",
   "t": "「オールド・キック・イン・ザ・アス」"
  },
+ "5a8a4b648797": {
+  "en": "In the Triangle Hall before both guilds",
+  "t": "トライアングル・ホールで、両方のギルドの前で"
+ },
  "5d5e64460e0c": {
   "en": "Daily Life, Food & Festivals",
   "t": "日々の暮らし・食べ物・祭り"
@@ -154,6 +158,10 @@
  "7728dc17a25b": {
   "en": "Ganyrami",
   "t": "ガニラミ"
+ },
+ "78c0d875f545": {
+  "en": "**Taverns are second homes.** Restaurants exist, but most people still eat at their favorite tavern, and some Forway taverns are members-only. Adventurers love **tavern-hopping**.",
+  "t": "**酒場は第二の家。** レストランもあるが、ほとんどの人は今もお気に入りの酒場で食べ、フォーウェイには会員制の酒場もある。冒険者は**酒場のはしご**が大好きだ。"
  },
  "7a12a6bbeaca": {
   "en": "No marriage; co-parent by law",
@@ -267,10 +275,6 @@
   "en": "In the desert where they \"landed\"",
   "t": "「着地」した砂漠に"
  },
- "bb735a39f152": {
-  "en": "**Taverns are second homes.** Dedicated restaurants are a strange idea; everyone has a favorite tavern, and some Forway taverns are members-only. Adventurers love **tavern-hopping**.",
-  "t": "**酒場は第二の家。** 料理だけを出す店というのは奇妙な発想で、誰にでもお気に入りの酒場があり、フォーウェイには会員制の酒場もある。冒険者は**酒場のはしご**が大好きだ。"
- },
  "bd628b405118": {
   "en": "Bagarisa Nose with Cheese · Bloody Blood Sausage · black mead",
   "t": "バガリサの鼻のチーズ添え · 血まみれブラッドソーセージ · 黒い蜂蜜酒"
@@ -326,10 +330,6 @@
  "d4015d7b9712": {
   "en": "Dish / drink",
   "t": "料理／飲み物"
- },
- "d78748f192f6": {
-  "en": "In the cathedral before both guilds",
-  "t": "大聖堂で、両方のギルドの前で"
  },
  "dcdea293d916": {
   "en": "**Stealball** — draw a square, put equal amethysts (or better) in the middle, and flick pearls to knock them out (poor kids use pearls and pebbles).",

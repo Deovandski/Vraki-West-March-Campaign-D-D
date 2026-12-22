@@ -19,6 +19,10 @@
   "en": "**Miscasts:** missing or sloppy logograms make the spell fall back on whatever you're thinking. That can explode in your hand — or turn you into a chicken-like Fanchaki.",
   "t": "**الإلقاء الخاطئ:** إن نقص رمز أو رُسم بإهمال، تعود التعويذة إلى أي شيء تفكر فيه. وقد تنفجر في يدك — أو تحوّلك إلى فانتشاكي يشبه الدجاجة."
  },
+ "2d46b06d4851": {
+  "en": "Recharged by **emotions** and **eating** (eating something alive absorbs some of its soul energy). How much comes back a day depends on the race and the person: **humans recharge 3 to 40 a day**, more or less with the strength of their emotions and their own ability. Each race also has a top tier its body can hold (humans and Wozefaries IX, X only with nari stones; Darfaries X; Sorefaries VIII).",
+  "t": "تتجدد بـ**المشاعر** و**الأكل** (أكل شيء حي يمتص بعض طاقة روحه). ومقدار ما يعود في اليوم يتوقف على العِرق والشخص: **يستعيد البشر من 3 إلى 40 في اليوم**، يزيد أو ينقص بقوة مشاعرهم وقدرتهم الخاصة. ولكل عِرق أيضًا مستوى أعلى يتحمله جسده (البشر والـووزيفاريس حتى IX، وX بأحجار ناري فقط؛ والـدارفاريس حتى X؛ والـسوريفاريس حتى VIII)."
+ },
  "4962021bae4d": {
   "en": "**World/Object VERB** changes density, attracts or repels, \"un-rusts\" things, or turns them to dust.",
   "t": "**وورلد/أوبجكت + فعل** تغيّر الكثافة، أو تجذب أو تصدّ، أو «تزيل الصدأ» عن الأشياء، أو تحوّلها إلى غبار."
@@ -83,9 +87,9 @@
   "en": "**Common spells:**",
   "t": "**تعويذات شائعة:**"
  },
- "b54bcd11081b": {
-  "en": "SE comes in **tiers** (I, II, III… X and up). Each tier needs double the energy of the one before it: **1 nari stone for Tier I, 2 for Tier II, 4 for Tier III, 8 for Tier IV…**",
-  "t": "تأتي طاقة الروح في **مستويات** (I، II، III… X وما فوق). كل مستوى يحتاج ضعف طاقة المستوى الذي قبله: **حجر ناري واحد للمستوى I، و2 للمستوى II، و4 للمستوى III، و8 للمستوى IV…**"
+ "bc7705808c79": {
+  "en": "SE comes in **tiers** (I, II, III… X and up). Each tier needs double the energy of the one before it: **1 nari stone for Tier I, 2 for Tier II, 4 for Tier III, 8 for Tier IV…** Nobody reaches Tier X on their own soul energy; nari stones can push past it, at ruinous cost and risk.",
+  "t": "تأتي طاقة الروح في **مستويات** (I، II، III… X وما فوق). كل مستوى يحتاج ضعف طاقة المستوى الذي قبله: **حجر ناري واحد للمستوى I، و2 للمستوى II، و4 للمستوى III، و8 للمستوى IV…** لا يبلغ أحد المستوى X بطاقة روحه وحدها؛ ويمكن لأحجار ناري أن تتجاوزه، بثمن وخطر مدمّرين."
  },
  "bf7af2224bd6": {
   "en": "The five rings hold **2, 8, 18, 32 and 50** tiers of energy. Nobody has officially cast at the fourth or fifth ring.",
@@ -98,10 +102,6 @@
  "c321d9232818": {
   "en": "Walking Heart (banned)",
   "t": "ووكينغ هارت (محظور)"
- },
- "c401fbb82c9f": {
-  "en": "Recharged by **emotions** and **eating** (eating something alive absorbs some of its soul energy). On average you recover about **one nari stone's worth a day**.",
-  "t": "تُشحن بـ**المشاعر** و**الأكل** (أكل شيء حي يمتص بعض طاقة روحه). وفي المتوسط تستعيد ما يعادل **حجر ناري واحدًا في اليوم**."
  },
  "c448bb3b1c77": {
   "en": "Buhraies interface (blood-born)",

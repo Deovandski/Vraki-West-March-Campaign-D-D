@@ -111,6 +111,10 @@
   "en": "The wagon escort is now **one quest type** (Cargo Protection) among many; the four daily **shifts** are kept.",
   "t": "荷馬車の護衛は今では数ある中の**依頼の一種**（積み荷の護衛）になった。1日の四つの**時間帯**はそのまま残した。"
  },
+ "8d11c540d8c1": {
+  "en": "[Fishing](11%20-%20Fishing.md)",
+  "t": "[釣り](11%20-%20Fishing.md)"
+ },
  "8ea9379ca099": {
   "en": "Bahyum's Castle Mood, Hifuna exposure, desert, caverns, swamps",
   "t": "バヒュム城の機嫌、ヒフナでの被曝、砂漠、洞窟、沼地"
@@ -190,6 +194,10 @@
  "db66b7db2fe2": {
   "en": "[Adventurers](Adventurers)",
   "t": "[冒険者](Adventurers)"
+ },
+ "dbcde3074fb4": {
+  "en": "Optional: fishing checks, bait, the fish of every water, Hash fish, keeping fish, fishing jobs",
+  "t": "選択ルール：釣りの判定、餌、水域ごとの魚、ハッシュの魚、魚の飼育、釣りの仕事"
  },
  "dd623f4fc593": {
   "en": "[Death, Revival & Debt](05%20-%20Death,%20Revival%20&%20Debt.md)",

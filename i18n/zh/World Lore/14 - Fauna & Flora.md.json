@@ -1,4 +1,8 @@
 {
+ "0106a6cf09f5": {
+  "en": "**Legunia** — desert flamingo-like bird that also ranges toward Forway and down to Sweetlake, and onto the open plains; leaps high, sprints, flees at once. Its fat is a delicacy; its hump tells you how survivable the desert is right now.",
+  "t": "**莱古尼亚**——像火烈鸟的沙漠鸟类，也会往福威方向、往下到斯威特莱克，以及到开阔的平原上活动；跳得高，跑得快，一有动静就逃。它的脂肪是美味佳肴；看它的驼峰就知道眼下的沙漠有多容易活下去。"
+ },
  "0600148e6adf": {
   "en": "**Tibou** — antibacterial plant for soap, shampoo and comfy cloth.",
   "t": "**蒂布**——抗菌植物，用来做肥皂、洗发水和舒适的布料。"
@@ -6,6 +10,10 @@
  "135573f02781": {
   "en": "**Cinika** — small cyan butterflies every spring. Swarms paralyze Wozefaries and Sorefaries to lick their sweat, and gather before storms (free weather warning). Gel ingredient.",
   "t": "**西尼卡**——每年春天出现的青色小蝴蝶。成群时会麻痹沃泽法里斯和索雷法里斯来舔他们的汗，还会在暴风雨前聚集（免费的天气预报）。凝胶原料。"
+ },
+ "1475e7b96f25": {
+  "en": "**Wozen** — nocturnal leopard-smart fox predators of the Freeish Forests and Woodland, also found on the plains and in the other forests. Silent, dark, leaping, locking jaws. They love Bagarisa — and humans.",
+  "t": "**沃增**——弗里伊什森林和伍德兰里像豹子一样聪明的夜行狐狸捕食者，在平原和其他森林也能见到。无声、深色、善跳，咬住就不松口。它们爱吃巴加里萨——也爱吃人。"
  },
  "15b052e31d49": {
   "en": "**Lehuj** — hangover and toxin cure; a heavy dose kills.",
@@ -19,29 +27,13 @@
   "en": "Herbivores",
   "t": "草食动物"
  },
- "20e6bf0e3e79": {
-  "en": "Game stats are in `D&D Campaign/Stat Blocks/Fauna.md`.",
-  "t": "游戏数据在 `D&D Campaign/Stat Blocks/Fauna.md`。"
- },
  "28b26b2ade38": {
   "en": "Flora",
   "t": "植物"
  },
- "2c8b3d2646a5": {
-  "en": "**Sanbi** — tuna-like fish that give people migraines with radio waves and shed fake lips and tails as decoys. It takes a strong fisher to land two a day — unless you're from the one family the True Sanbi King blessed.",
-  "t": "**桑比**——像金枪鱼的鱼，会用无线电波让人偏头痛，还会甩掉假嘴唇和假尾巴当诱饵。要一天钓上两条得是个强壮的渔夫——除非你来自被真桑比王祝福过的那一个家族。"
- },
- "2f33b24e5113": {
-  "en": "**Legunia** — desert flamingo-like bird; leaps high, sprints, flees at once. Its fat is a delicacy; its hump tells you how survivable the desert is right now.",
-  "t": "**莱古尼亚**——像火烈鸟的沙漠鸟类；跳得高，跑得快，一有动静就逃。它的脂肪是美味佳肴；看它的驼峰就知道眼下的沙漠有多容易活下去。"
- },
  "34c837f44523": {
   "en": "**Gyut** — cherry-cranberry berry; picking it sets wages; sweetens livestock.",
   "t": "**久特**——像樱桃又像蔓越莓的浆果；采摘量决定工钱；能让牲畜的肉变甜。"
- },
- "36f59f416d74": {
-  "en": "**Fihi** — platypus-eel fish that absorb and release elemental energy and shock things. The huge ones in Lukewarm Lake and Flatland's lake eat people.",
-  "t": "**菲希**——像鸭嘴兽又像鳗鱼的鱼，能吸收和释放元素能量，还会电人。温水湖和弗拉特兰湖里的巨型菲希会吃人。"
  },
  "38353fb6b15f": {
   "en": "**Egua** — hippo-headed heavy horse; the pack animal of the kingdoms. Walks on water, shrugs off mud, resizes its legs, and ejects its intestines at predators. Loved, petted, given human burials; only old ones get eaten. Tamed adult ~1 sapphire; tamed foal ~1 aquamarine (carries lighter loads; adventurers walk alongside).",
@@ -59,25 +51,29 @@
   "en": "**Lakata** — grape that's dangerous to the heart; key gel ingredient.",
   "t": "**拉卡塔**——对心脏有危险的葡萄；重要的凝胶原料。"
  },
+ "487b041d6579": {
+  "en": "**Rakuja** — antifreeze vine that kills Wood People; tangy fruit; its juice gets you drunk. Grows at the base of Fuhrair, Old Fuhrair and Gandew, and on the plateau.",
+  "t": "**拉库贾**——能杀死伍德皮普尔的防冻藤蔓；果实酸爽；汁液能让人喝醉。生长在弗莱尔、旧弗莱尔和甘杜的山脚，以及高原上。"
+ },
  "4a1a6803fb50": {
   "en": "Any fauna, fish included, and any plant can mutate into a **Hash** variant (see Beasts), more rarely the farther from Hifuna. Hash flora is unfit to eat, like Hash meat.",
   "t": "任何动物（包括鱼）和任何植物都可能变异成**哈什**变种（见魔兽），离希富纳越远越少见。哈什植物和哈什肉一样不能吃。"
- },
- "4ad1d629b501": {
-  "en": "**Fanchaki** — mutant chicken from the first Buhraies soul experiments. Breeds like rats; an egg a day; tender purple-marbled meat. Fast reactions and a decoy body.",
-  "t": "**凡查基**——布莱斯最早的灵魂实验产生的变异鸡。繁殖得像老鼠一样快；一天一个蛋；肉嫩，带紫色大理石纹。反应快，还有一副诱饵身体。"
- },
- "4d88bd0f5a5c": {
-  "en": "**Purplebread** — spiky desert fruit; Sundeath staple; rub it in sand to kill the smell.",
-  "t": "**珀普尔布雷德**——带刺的沙漠水果；桑德斯的主食；在沙子里搓一搓就能去掉异味。"
  },
  "4fd5a620a91d": {
   "en": "**Soul Tree** — metallic bark, green wood; soul wood. Guarded by Trunk People in the wild.",
   "t": "**索尔树**——树皮像金属，木头是绿色的；就是灵魂木。野外的由特朗克皮普尔守护。"
  },
- "52b5e3897c48": {
-  "en": "**Barina** — pond frog with toxic gas from an explosive tail, spike-throwing back and camouflage. Its lungs and glands go into gels.",
-  "t": "**巴里纳**——池塘里的青蛙，有能爆炸的尾巴喷出毒气，背上能射刺，还会伪装。它的肺和腺体用来做凝胶。"
+ "52f908ebe9a1": {
+  "en": "**Sanbi** — tuna-like fish of the seas off the Sanbi Kingdom (Sanbi Bay, Aldemeri Reach, Eastreach, Fogwater, Stormwater) that give people migraines with radio waves and shed fake lips and tails as decoys. It takes a strong fisher to land two a day — unless you're from the one family the True Sanbi King blessed.",
+  "t": "**桑比**——像金枪鱼的鱼，住在桑比王国外海（桑比湾、阿尔德梅里海域、伊斯特里奇、福格沃特、斯托姆沃特），会用无线电波让人偏头痛，还会甩掉假嘴唇和假尾巴当诱饵。要一天钓上两条得是个强壮的渔夫——除非你来自被真桑比王祝福过的那一个家族。"
+ },
+ "545f796b9a65": {
+  "en": "**Wooly** — cow-sheep of Gandew and the Fuhrair Mountains, for altitudes of 4–6 km (they suffocate lower). Gandew's milk, wool and cheese; fed Gyut, their milk tastes like caramel. Their death scream carries for kilometers.",
+  "t": "**伍利**——生活在甘杜和弗莱尔山脉海拔4–6公里处的牛羊（再低就会窒息）。甘杜的奶、羊毛和奶酪都来自它；喂久特的话，奶会有焦糖味。它临死的惨叫能传好几公里。"
+ },
+ "5508718240d3": {
+  "en": "**Fatupari** — a scary-looking but dumb giant tree boa of Woodland; it launches itself and hovers. Tear its pink webbing to stop its magic. Bitter meat, waterproof hide.",
+  "t": "**法图帕里**——看起来很吓人但很笨的伍德兰巨型树蟒；会把自己弹射出去并悬浮在空中。撕破它粉色的蹼就能阻止它的魔法。肉苦，皮防水。"
  },
  "56875f59a0e5": {
   "en": "**Tyr** — nerve agent; worst case, you're locked in your own body.",
@@ -87,6 +83,14 @@
   "en": "**Basi** — Freeish berry crushed into a thick, earthy, bittersweet pulp. Cheap and filling.",
   "t": "**巴西**——弗里伊什的浆果，捣成浓稠、有泥土味、苦中带甜的果泥。便宜又顶饱。"
  },
+ "5e6fb3ac1e96": {
+  "en": "**Purplebread** — spiky fruit of the desert's edge (Midridge and Flatland's Oasis), not the open desert; Sundeath staple; rub it in sand to kill the smell.",
+  "t": "**珀普尔布雷德**——沙漠边缘（米德里奇和弗拉特兰绿洲）的带刺水果，开阔的沙漠里没有；桑德斯的主食；在沙子里搓一搓就能去掉异味。"
+ },
+ "61c0d37a29af": {
+  "en": "**Lansha** — a small elephant-hippo (about 40 to 50 cm) of the Cruro swamps; timid alone, territorial in herds. Pushes things down with gravity, oils itself slick, has sour glands. Tastes like lamb; Cruros love it.",
+  "t": "**兰沙**——克鲁罗沼泽里像大象又像河马的小动物（约40至50厘米）；独处时胆小，成群时有领地意识。用重力把东西压下去，给自己抹油变得滑溜溜的，还有发酸的腺体。味道像羊羔肉；克鲁罗很爱吃。"
+ },
  "659a45fc734b": {
   "en": "Fauna",
   "t": "动物"
@@ -94,6 +98,14 @@
  "71d749e4aaae": {
   "en": "**Girdol** — lemony gut tea and gel ingredient.",
   "t": "**吉尔多**——带柠檬味的养胃茶，也是凝胶原料。"
+ },
+ "76a6d45fd672": {
+  "en": "**Barina** — frog of the ponds (the Freeish Lakes, Sweetlake, the Flatland Lakes) and the coast, with toxic gas from an explosive tail, spike-throwing back and camouflage. Its lungs and glands go into gels.",
+  "t": "**巴里纳**——池塘（弗里伊什湖群、斯威特莱克、弗拉特兰湖群）和海岸的青蛙，有能爆炸的尾巴喷出毒气，背上能射刺，还会伪装。它的肺和腺体用来做凝胶。"
+ },
+ "7806cdb9beb8": {
+  "en": "**Fanchaki** — mutant chicken from the first Buhraies soul experiments, living in the Delta, Sanbi, Triangle and Cruro Forests and the Endless Forest, and some in the Freeish Forests. Breeds like rats; an egg a day; tender purple-marbled meat. Fast reactions and a decoy body.",
+  "t": "**凡查基**——布莱斯最早的灵魂实验产生的变异鸡，住在三角洲、桑比、特赖安格尔和克鲁罗森林以及恩德莱斯福雷斯特，弗里伊什森林里也有一些。繁殖得像老鼠一样快；一天一个蛋；肉嫩，带紫色大理石纹。反应快，还有一副诱饵身体。"
  },
  "78edb53b9c7f": {
   "en": "**Culuim** — worms that ate a pond's worth of dumped Walking Hearts near Freeish; they flip between heart \"modes\". Cheap, earthy Freeish street food.",
@@ -115,9 +127,9 @@
   "en": "**Greenbread** — huge fruit on tall trees. A falling one can turn you into jelly. Cacao-like seeds; its core binds bone wood.",
   "t": "**格林布雷德**——高大树木上结的巨大果实。掉下来一个就能把你砸成肉冻。种子像可可；果芯可以黏合骨木。"
  },
- "7e1220b006a7": {
-  "en": "**Lonllow** — caramel-banana fruit, mutation-prone; Endlessfog's crop.",
-  "t": "**朗洛**——焦糖香蕉味的水果，容易变异；恩德莱斯福格的作物。"
+ "83c2fdda6410": {
+  "en": "**Buzeta** — the mango of the southern forests (the Freeish Forests and Woodland): a fruit of about 9 cm and 150 g, 80% of it edible. A tree takes about ten months to give a harvest, so none of it goes to waste: it's dried for food stocks, road snacks and baking, pressed into juice, or fermented into **Buzeta Hard Juice**.",
+  "t": "**布泽塔**——南方森林（弗里伊什森林和伍德兰）的芒果：约9厘米、150克的果子，80%可以吃。一棵树要大约十个月才有一次收成，所以一点都不会浪费：晒干当储备粮、路上的零食和烘焙原料，榨成果汁，或发酵成**布泽塔硬果汁**。"
  },
  "878dd9134645": {
   "en": "Fauna & Flora",
@@ -135,25 +147,17 @@
   "en": "**Soreno** — rat-shrew grain pest and cheap lab animal. Camouflage, voice mimicry, darting, and squeaks that carry far (spies train them). Meat tastes like urine; Pearls eat it anyway because it's free.",
   "t": "**索雷诺**——介于老鼠和鼩鼱之间的谷物害虫，也是便宜的实验动物。会伪装、模仿声音、快速窜动，叫声传得很远（间谍会训练它们）。肉有尿味；珀尔照吃不误，因为不要钱。"
  },
- "9420367f614b": {
-  "en": "**Lolish** — ginger root for warm desert-night drinks (Gandew).",
-  "t": "**洛利什**——用来做沙漠夜晚热饮的姜根（甘杜）。"
- },
- "96a5c2752f4f": {
-  "en": "**Yabuca** — mutation-prone apple tree (Jonabuca is the prized one). Wood People were made from it.",
-  "t": "**亚布卡**——容易变异的苹果树（乔纳布卡最珍贵）。伍德皮普尔就是用它造出来的。"
- },
  "9b6c22d3fc81": {
   "en": "**Black Sapphire** (black wood) — endangered tree that kills life around it; the best soul energy container.",
   "t": "**布莱克萨菲尔**（黑木）——会杀死周围生命的濒危树木；最好的灵魂能量容器。"
  },
- "a1c4d0b04814": {
-  "en": "**Tenderthrough** — papaya-like island fruit; cheap gut cleanser.",
-  "t": "**滕德斯鲁**——像木瓜的海岛水果；便宜的清肠剂。"
+ "9f403c717dea": {
+  "en": "Game stats are in `D&D Campaign/Stat Blocks/Fauna.md`. To see where each animal and plant lives, tick **Fauna, Flora and Beasts** on the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/) (also on the [travel map](../Maps/README.md)) and press its name.",
+  "t": "游戏数据在`D&D Campaign/Stat Blocks/Fauna.md`。想看每种动物和植物住在哪里，就在世界观网站的[互动世界地图](https://www.husbandoutworld.com/lore/map/)（[旅行地图](../Maps/README.md)上也有）里勾选**动物、植物与魔兽**，再点它的名字。"
  },
- "a30ab5483d3e": {
-  "en": "**Fatupari** — a scary-looking but dumb giant tree boa; it launches itself and hovers. Tear its pink webbing to stop its magic. Bitter meat, waterproof hide.",
-  "t": "**法图帕里**——看起来很吓人但很笨的巨型树蟒；会把自己弹射出去并悬浮在空中。撕破它粉色的蹼就能阻止它的魔法。肉苦，皮防水。"
+ "a5050bdd4535": {
+  "en": "**Fihi** — platypus-eel fish that absorb and release elemental energy and shock things. The huge ones in Lukewarm Lake (Flatland's Abandoned Dock is on it) eat people.",
+  "t": "**菲希**——像鸭嘴兽又像鳗鱼的鱼，能吸收和释放元素能量，还会电人。温水湖（弗拉特兰的废弃码头就在湖边）里的巨型菲希会吃人。"
  },
  "a6f03e6f970a": {
   "en": "**Magina** — banned hallucinogen whose visions feel real (Black Magina's product).",
@@ -163,6 +167,10 @@
   "en": "**Tastyleaf** — the 104 m tree whose leaves make anything delicious; glows in rain; repels beasts.",
   "t": "**泰斯蒂利夫**——那棵104米高的树，叶子能让任何东西变得美味；雨中发光；能驱赶魔兽。"
  },
+ "b33eaf77e5da": {
+  "en": "**Lolish** — ginger root buried in the desert, closer to its edges (Midridge, Flatland's Oasis); warm desert-night drinks (Gandew).",
+  "t": "**洛利什**——埋在沙漠里的姜根，靠近沙漠边缘（米德里奇、弗拉特兰绿洲）；用来做沙漠夜晚的热饮（甘杜）。"
+ },
  "b9a608e1cd47": {
   "en": "**Nica** — pepper; insect-repellent gels (but you'll smell).",
   "t": "**尼卡**——胡椒；可做驱虫凝胶（但你身上会有味道）。"
@@ -170,14 +178,6 @@
  "b9d42d5b4bea": {
   "en": "**Monika** — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.",
   "t": "**莫妮卡**——独居的蓝触角蝴蝶，会被灵魂能量高的尸体吸引。跟着它们就能找到死去的冒险者（或者附近的捕食者）。莫妮卡赛特凝胶。"
- },
- "b9e9501d65f8": {
-  "en": "**Wozen** — nocturnal leopard-smart fox predators of the Freeish and Blood forests and the plains near Forway. Silent, dark, leaping, locking jaws. They love Bagarisa — and humans.",
-  "t": "**沃增**——弗里伊什和布拉德森林以及福威附近平原上像豹子一样聪明的夜行狐狸捕食者。无声、深色、善跳，咬住就不松口。它们爱吃巴加里萨——也爱吃人。"
- },
- "c2e8d36c1a33": {
-  "en": "**Lansha** — elephant-hippo of the Cruro swamps; timid alone, territorial in herds. Pushes things down with gravity, oils itself slick, has sour glands. Tastes like lamb; Cruros love it.",
-  "t": "**兰沙**——克鲁罗沼泽里像大象又像河马的动物；独处时胆小，成群时有领地意识。用重力把东西压下去，给自己抹油变得滑溜溜的，还有发酸的腺体。味道像羊羔肉；克鲁罗很爱吃。"
  },
  "c83071ffa015": {
   "en": "**Cadioca** — cassava-like root, poisonous raw; soaked, dried and fried. Farmed in Freeish.",
@@ -187,13 +187,13 @@
   "en": "**Siguash** — mango-pomegranate fruit; ferments into strong liquor.",
   "t": "**西瓜什**——像芒果又像石榴的水果；能发酵成烈酒。"
  },
- "e134357fabb0": {
-  "en": "**Bagarisa** — babirusa-deer; the most-hunted meat (earthy, mushroomy). Fire from the tusks, fireballs, a hot-air crest that makes a flamethrower, self-healing in blood. **Two hearts** (chest and gut) — shoot both. Musk smells like shrimp brine. Classic Amethyst hunt.",
-  "t": "**巴加里萨**——鹿豚；被猎杀最多的肉（有泥土和蘑菇的味道）。獠牙喷火、火球、能当喷火器用的热气冠、靠血自愈。**两颗心脏**（胸口和腹部）——两个都要打中。麝香闻起来像虾卤水。经典的阿米西斯特级狩猎。"
+ "ce24ce2f3629": {
+  "en": "**Yabuca** — mutation-prone apple tree (Jonabuca is the prized one), farmed in the Freeish Kingdom. Wood People were made from it. A wild breed grows in the desert: a tough shell and a sour taste, but tons of water inside.",
+  "t": "**亚布卡**——容易变异的苹果树（乔纳布卡是最珍贵的），种在弗里伊什王国。伍德皮普尔就是用它做出来的。沙漠里长着一种野生的：壳硬味酸，但里面水多得很。"
  },
- "e92c662f5c65": {
-  "en": "**Rakuja** — antifreeze vine that kills Wood People; tangy fruit; its juice gets you drunk.",
-  "t": "**拉库贾**——能杀死伍德皮普尔的防冻藤蔓；果实酸爽；汁液能让人喝醉。"
+ "cfd321f5655c": {
+  "en": "**Winga / Pink Winga** — macaw-like birds that eat Gyut berries. Couriers who remember faces and places; sweet meat; their hardened beaks and claws become **Winga dust**. Tamed ~1 amethyst. Killing a Forway courier Winga is a crime. Wingas live in the forests (Delta, Sanbi, Triangle, Cruro, Endless) and spread into Woodland, the Freeish Forests and the plains; most of all on Wingarest. Pink Wingas live only on the plateau (the Buhraies Plains) and camouflage well.",
+  "t": "**温加／粉温加**——吃久特浆果、像金刚鹦鹉的鸟。能记住面孔和地点的信使；肉很甜；硬化的喙和爪可以做成**温加粉**。驯服的约1阿米西斯特。杀死福威的信使温加是犯罪。温加住在森林里（三角洲、桑比、特赖安格尔、克鲁罗、恩德莱斯福雷斯特），也扩散到伍德兰、弗里伊什森林和平原；最多的地方是温加雷斯特。粉温加只住在高原（布莱斯平原）上，很擅长伪装。"
  },
  "e9b61b13e110": {
   "en": "**Gosutam** — vanilla fruit with a tough shell; open it wrong and it turns bitter.",
@@ -203,9 +203,21 @@
   "en": "**Emerenthy** — glows at night (makeshift torch); stalks eaten like celery.",
   "t": "**埃梅伦西**——夜里会发光（临时火把）；茎可以像芹菜一样吃。"
  },
- "f0bda17739b5": {
-  "en": "**Winga / Pink Winga** — macaw-like birds that eat Gyut berries. Couriers who remember faces and places; sweet meat; their hardened beaks and claws become **Winga dust**. Tamed ~1 amethyst. Killing a Forway courier Winga is a crime. Pink (Tolerideme) Wingas camouflage well.",
-  "t": "**温加／粉温加**——吃久特浆果、像金刚鹦鹉的鸟。能记住面孔和地点的信使；肉很甜；硬化的喙和爪可以做成**温加粉**。驯服的约1阿米西斯特。杀死福威的信使温加是犯罪。粉色的（托勒里德梅的）温加很擅长伪装。"
+ "ee6bf553f6db": {
+  "en": "**Yuyta** — hopping gopher-gerbil of the Sanbi Forests (some in the Cruro Forests); whiskers see through walls (gel ingredient); villagers judge the harvest by their plump rears. Screams like a dying human when attacked.",
+  "t": "**尤伊塔**——桑比森林里（克鲁罗森林也有一些）会蹦跳的囊鼠沙鼠；胡须能透视墙壁（凝胶原料）；村民看它们屁股肥不肥来判断收成。被攻击时会发出像垂死的人一样的尖叫。"
+ },
+ "ef49f7321c12": {
+  "en": "**Bagarisa** — babirusa-deer; the most-hunted meat (earthy, mushroomy). Fire from the tusks, fireballs, a hot-air crest that makes a flamethrower, self-healing in blood. **Two hearts** (chest and gut) — shoot both. Its musk (glands at the base of a dark red mane) smells like shrimp brine while it's alive; dead or rotting, like a wet dog, and whoever butchers one carries that smell. Classic Amethyst hunt.",
+  "t": "**巴加里萨**——鹿豚；被猎杀最多的肉（有泥土和蘑菇的味道）。獠牙喷火、火球、能当喷火器用的热气冠、靠血自愈。**两颗心脏**（胸口和腹部）——两个都要打中。它的麝香（来自深红色鬃毛根部的腺体）在它活着时闻起来像虾卤水；死了或腐烂后像湿狗，宰杀它的人身上会带着那股味道。经典的阿米西斯特级狩猎。"
+ },
+ "f2411a84d84e": {
+  "en": "**Tenderthrough** — papaya-like fruit of both islands (Endlessfog's and Triangle's) and the coastal forests; cheap gut cleanser. Endlessfog's taste far better, so people pay extra.",
+  "t": "**滕德斯鲁**——两座岛（恩德莱斯福格的和特赖安格尔的）和海岸森林里像木瓜的果子；便宜的清肠货。恩德莱斯福格产的好吃得多，所以人们愿意多付钱。"
+ },
+ "f2a6e18bac9d": {
+  "en": "**Lonllow** — caramel-banana fruit, mutation-prone; Endlessfog's crop, and it tastes far better from there, so people pay extra.",
+  "t": "**朗洛**——焦糖香蕉味的果子，容易变异；是恩德莱斯福格的作物，那里产的好吃得多，所以人们愿意多付钱。"
  },
  "f4bb5278a593": {
   "en": "Omnivores",
@@ -214,13 +226,5 @@
  "fc958d147bac": {
   "en": "**Carbey** — the staple grass; sets the base value of a pearl; Egua fodder.",
   "t": "**卡贝**——主食草；决定一珀尔的基本价值；埃瓜的饲料。"
- },
- "fd493fe39d80": {
-  "en": "**Wooly** — cow-sheep for altitudes of 4–6 km (they suffocate lower). Gandew's milk, wool and cheese; fed Gyut, their milk tastes like caramel. Their death scream carries for kilometers.",
-  "t": "**伍利**——生活在海拔4–6公里的牛羊（再低就会窒息）。甘杜的奶、羊毛和奶酪都来自它；喂久特的话，奶会有焦糖味。它临死的惨叫能传好几公里。"
- },
- "fee39fe83ac9": {
-  "en": "**Yuyta** — hopping gopher-gerbil; whiskers see through walls (gel ingredient); villagers judge the harvest by their plump rears. Screams like a dying human when attacked.",
-  "t": "**尤伊塔**——会蹦跳的囊鼠沙鼠；胡须能透视墙壁（凝胶原料）；村民看它们屁股肥不肥来判断收成。被攻击时会发出像垂死的人一样的尖叫。"
  }
 }

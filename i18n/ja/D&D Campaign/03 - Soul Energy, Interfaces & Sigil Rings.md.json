@@ -327,6 +327,10 @@
   "en": "*enlarge/reduce*",
   "t": "*エンラージ／リデュース*"
  },
+ "b40b36b848bc": {
+  "en": "Finish a long rest: regain **SP equal to your proficiency bonus + 1** (3 at level 1, up to 7), never above your maximum. In the lore, humans recharge 3 to 40 a day, and adventurers recharge more as they train their soul's capacity and how fast it refills.",
+  "t": "大休憩を終える：**習熟ボーナス+1に等しいSP**を回復する（1レベルで3、最大7）。最大値は超えない。世界観では、人間は1日に3〜40を回復し、冒険者は魂の容量と満ちる速さを鍛えるほど多く回復する。"
+ },
  "b92193c54fea": {
   "en": "**Action** (or the spell's casting time, if longer). Clench, \"eat\" the energy, release.",
   "t": "**アクション**（呪文の発動時間がそれより長ければその時間）。握り、エネルギーを「食べ」、放つ。"
@@ -378,10 +382,6 @@
  "ec3805b10a3c": {
   "en": "1 aquamarine",
   "t": "1アクアマリン"
- },
- "ed68cb4d720a": {
-  "en": "Finish a long rest: regain **1 SP** (about a nari stone's worth a day, as in the lore).",
-  "t": "大休憩を終える：**1 SP**回復する（設定どおり、1日にナリストーン1個分ほど）。"
  },
  "edb9652f8c34": {
   "en": "*ray of frost*",

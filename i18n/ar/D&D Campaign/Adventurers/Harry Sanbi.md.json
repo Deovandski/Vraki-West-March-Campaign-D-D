@@ -7,10 +7,6 @@
   "en": "**Heart Pulse (Recharge 6, or spend 1 SP).** 10-ft cone, 2d6 thunder, DC 11 Con save for half.",
   "t": "**نبضة القلب (إعادة شحن 6، أو أنفق 1 SP).** مخروط 10 أقدام، 2d6 رعد، إنقاذ بنية DC 11 للنصف."
  },
- "26776897960f": {
-  "en": "**People:** \"Pure\" human with a Bagarisa-touched soul · **Class:** Soul-Touched (homebrew Ranger/Monk hybrid) · **Background:** Isekai Stranger · **Alignment:** Neutral Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 3 (+1 extra on each long rest: Deep Soul)",
-  "t": "**الشعب:** بشري «نقي» بروح مسّها باغاريسا · **الفئة:** الممسوس بالروح (هجين منزلي بين الجوّال والراهب) · **الخلفية:** الغريب القادم من عالم آخر · **التوجه:** محايد خيّر · **الرتبة:** بيرل\n**الواجهة:** لا شيء (لا يستطيع استخدام خواتم سيجيل) · **نقاط الروح:** 3 (+1 إضافية في كل استراحة طويلة: روح عميقة)"
- },
  "395995bc9ea2": {
   "en": "**Improvised Weapon.** +4 to hit, 1d8+2.",
   "t": "**سلاح مرتجل.** +4 للإصابة، 1d8+2."
@@ -66,5 +62,9 @@
  "cbff27fce4eb": {
   "en": "**Unarmed Strike.** +4 to hit, 1d6+2 bludgeoning.",
   "t": "**ضربة بلا سلاح.** +4 للإصابة، 1d6+2 راض."
+ },
+ "fbeee95e1af8": {
+  "en": "**People:** \"Pure\" human with a Bagarisa-touched soul · **Class:** Soul-Touched (homebrew Ranger/Monk hybrid) · **Background:** Isekai Stranger · **Alignment:** Neutral Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 3 (+1 extra on each long rest: Deep Soul) · **Height:** 177 cm",
+  "t": "**الشعب:** بشري «نقي» بروح مسّها باغاريسا · **الفئة:** الممسوس بالروح (هجين منزلي بين الجوّال والراهب) · **الخلفية:** الغريب القادم من عالم آخر · **التوجه:** محايد خيّر · **الرتبة:** بيرل\n**الواجهة:** لا شيء (لا يستطيع استخدام خواتم سيجيل) · **نقاط الروح:** 3 (+1 إضافية في كل استراحة طويلة: روح عميقة) · **الطول:** 177 سم"
  }
 }

@@ -11,10 +11,6 @@
   "en": "Takeo Forway Tea-Drinkers — Level 3 Rogue (Inquisitive)",
   "t": "Takeo Forway Tea-Drinkers — Pícaro de nivel 3 (Inquisitivo)"
  },
- "119f0a1c469e": {
-  "en": "**People:** Human (looks Darfaries — tall, big tusks — but has no Darfaries veins) · **Class:** Rogue · **Background:** Guild Muscle (Tea-Drinkers) · **Alignment:** Lawful Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 4",
-  "t": "**Pueblo:** humano (parece darfaries — alto, colmillos grandes — pero no tiene venas darfaries) · **Clase:** pícaro · **Trasfondo:** Matón del gremio (Tea-Drinkers) · **Alineamiento:** legal neutral · **Rango:** Pearl\n**Interfaz:** Darfaries · **Soul Points:** 4"
- },
  "24a0c5096373": {
   "en": "**Dark Side.** Lie to him and the politeness ends. When his Insight catches someone's lie, he has advantage on attacks and Intimidation checks against that creature until the end of the scene. Once he starts questioning someone, stopping takes a DC 12 Wisdom save.",
   "t": "**Lado oscuro.** Miéntele y se acabó la educación. Cuando su Perspicacia pilla la mentira de alguien, tiene ventaja en los ataques y en las pruebas de Intimidación contra esa criatura hasta el final de la escena. Una vez que empieza a interrogar a alguien, parar requiere una salvación de Sabiduría DC 12."
@@ -34,6 +30,10 @@
  "6c865c4df135": {
   "en": "Rogue Features",
   "t": "Rasgos de pícaro"
+ },
+ "9c0b506db11d": {
+  "en": "**People:** Human (looks Darfaries — tall, big tusks — but has no Darfaries veins) · **Class:** Rogue · **Background:** Guild Muscle (Tea-Drinkers) · **Alignment:** Lawful Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 4 · **Height:** 244 cm",
+  "t": "**Pueblo:** humano (parece darfaries — alto, colmillos grandes — pero no tiene venas darfaries) · **Clase:** pícaro · **Trasfondo:** Matón del gremio (Tea-Drinkers) · **Alineamiento:** legal neutral · **Rango:** Pearl\n**Interfaz:** Darfaries · **Soul Points:** 4 · **Altura:** 244 cm"
  },
  "a3c24e61756d": {
   "en": "Features & Traits",

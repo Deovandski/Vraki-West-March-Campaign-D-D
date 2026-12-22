@@ -31,10 +31,6 @@
   "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
   "t": "`tools/fonts.py` — TeX Gyre の原本から `site/fonts/` の小さな WOFF2 フォントを作る"
  },
- "1b09ad8d1b54": {
-  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. The Pages workflow's first step fetches that file and the lore site's world map (`world-map.html`, `layer-map.js`, `layer-map.css`) into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
-  "t": "`tools/world-map.js` — `sync` は世界観サイトの `world-map.json`(道のサークルの正しい情報源)のサークルの数を `Maps/README.md` の道のりの表にコピーし、`check` は食い違う場所を示すだけ。Pages のワークフローの最初のステップがそのファイルと世界観サイトの世界地図(`world-map.html`、`layer-map.js`、`layer-map.css`)を `data/` に取ってきてから `sync` を実行するので、サイト全体が世界観ファイルの数で作られる。警告は出すが、失敗にはしない。`data/` はコミットしない。ローカルのサイトでは:"
- },
  "1c08d79c7d17": {
   "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
   "t": "**Google Search Console：** リポジトリの一番上にある`google0c08003a2b869d98.html`は、このサイトがDeovandskiのものだとGoogleに示すファイル。ワークフローが名前を指定してサイトにコピーする。消したり変えたりしないこと：Googleはときどき確認し直し、これがないとサイトの確認が外れる。"
@@ -107,13 +103,13 @@
   "en": "It reads the same Markdown files you see in the repo, so there's nothing to keep in sync by hand: edit a rule, push, and the site shows the change.",
   "t": "リポジトリで見えるのと同じMarkdownファイルを読むので、手作業で同期するものは何もない：ルールを編集してpushすれば、サイトに変更が反映される。"
  },
- "49893d838b29": {
-  "en": "Edit the `.md` file. The site and its tools read it directly. Keep the existing format (for example `## Name (CR 3) — Region` and `AC 14 · HP 80` in the stat blocks, numbered lists under each region in Events & Encounters) so the tools can read it.",
-  "t": "`.md`ファイルを編集する。サイトとツールはそれを直接読む。ツールが読めるよう、今の書式を守ること（たとえばデータの`## Name (CR 3) — Region`と`AC 14 · HP 80`、Events & Encountersの各地域の下の番号付きリスト）。"
- },
  "4b80f36e000f": {
   "en": "Do this",
   "t": "やり方"
+ },
+ "4c3cda6e289a": {
+  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `watch.js` (the lore site's Time Keeper from `data/`, placed on the pages that have a slot for it), `auto-link.js` (AutoLink: every #HusbandOutWorld on a page links to the series' site; a reusable component), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
+  "t": "`site/js/` — `parse.js`(Markdown をデータとして読む)、`core.js`(ダイスと保存)、`content.js`(ページ一覧と読み込み)、`app.js`(メニュー、ページ、検索、ダイストレイ)、`tools.js`(計算ツール、冒険者カード、配布物)、`travel.js`(旅のプランナー)、`dm.js`(パーティー、キャンペーン、魔獣図鑑、ランダム表)、`start.js`(プレイヤー入門と DM 入門)、`map.js`(旅の地図のページ:`data/` からの世界観サイトの世界地図、道のりの長さ、道のサークルのパネル)、`watch.js`(`data/` からの世界観サイトのタイムキーパーを、置き場所のあるページに置く)、`auto-link.js`(AutoLink:ページ上のすべての #HusbandOutWorld をシリーズのサイトにリンクする。再利用可能なコンポーネント)、`map-viewer.js`(ズーム&パンの地図ビューア。専用の `site/css/map-viewer.css` を持つ再利用可能なコンポーネント)"
  },
  "4df7a2e30816": {
   "en": "Files",
@@ -135,10 +131,6 @@
   "en": "Running it on your computer",
   "t": "手元のパソコンで動かす"
  },
- "5e4d232c5f80": {
-  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
-  "t": "`site/js/` — `parse.js`(Markdown をデータとして読む)、`core.js`(ダイスと保存)、`content.js`(ページ一覧と読み込み)、`app.js`(メニュー、ページ、検索、ダイストレイ)、`tools.js`(計算ツール、冒険者カード、配布物)、`travel.js`(旅のプランナー)、`dm.js`(パーティー、キャンペーン、魔獣図鑑、ランダム表)、`start.js`(プレイヤー入門と DM 入門)、`map.js`(旅の地図のページ:`data/` からの世界観サイトの世界地図、道のりの長さ、道のサークルのパネル)、`map-viewer.js`(ズーム&パンの地図ビューア。専用の `site/css/map-viewer.css` を持つ再利用可能なコンポーネント)"
- },
  "5f7b617d599b": {
   "en": "`index.html` — the page itself",
   "t": "`index.html` — ページそのもの"
@@ -146,6 +138,10 @@
  "60757df821f3": {
   "en": "**Not translated yet:** when the English changes, the new or changed text shows in English until the next translation batch. The site never waits for a translation.",
   "t": "**まだ訳されていないもの：** 英語が変わると、新しい文や変わった文は次の翻訳のまとまりまで英語で表示される。サイトが翻訳を待つことはない。"
+ },
+ "62185d2ee6e2": {
+  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. It matches a road by its two ends and, where two roads join the same places, by the place one passes (`via`). The Pages workflow's first step fetches that file and the lore site's world map (`world-map.html`, `layer-map.js`, `layer-map.css`) into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
+  "t": "`tools/world-map.js` — `sync` は世界観サイトの `world-map.json`(道のサークルの正しい情報源)のサークルの数を `Maps/README.md` の道のりの表にコピーし、`check` は食い違う場所を示すだけ。道は両端で見分け、二つの道が同じ場所を結ぶところでは、片方が通る場所(`via`)で見分ける。Pages のワークフローの最初のステップがそのファイルと世界観サイトの世界地図(`world-map.html`、`layer-map.js`、`layer-map.css`)を `data/` に取ってきてから `sync` を実行するので、サイト全体が世界観ファイルの数で作られる。警告は出すが、失敗にはしない。`data/` はコミットしない。ローカルのサイトでは:"
  },
  "63d7d38a3435": {
   "en": "**Search** across all the rules and lore. Player mode leaves DM pages out of the results.",
@@ -203,6 +199,10 @@
   "en": "The site's code and text are AI-assisted; see the [AI Disclosure](../AI-DISCLOSURE.md).",
   "t": "サイトのコードと文章にはAIの手が入っている。[AIの使用についての説明](../AI-DISCLOSURE.md)を参照。"
  },
+ "88b7bd9f157d": {
+  "en": "A road's circles change in the HusbandOutWorld repo's `content/world-map.json`, never here by hand. For a new road, add its row to the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table) and run `node tools/world-map.js sync`. When two roads join the same places, the one with a `via` in `world-map.json` names that place in its From cell: `Triangle (by Sandwich)`. The travel map page and the travel planner read the table directly and take the fewest circles to the place picked: players pick where they're going, never the road.",
+  "t": "道のサークルが変わるのはHusbandOutWorldリポジトリの`content/world-map.json`で、ここで手で変えることは決してない。新しい道を足すには、`Maps/README.md`の**Route lengths**の表に行を加え（From、To、Circles、On the map、Encounter table）、`node tools/world-map.js sync`を実行する。二つの道が同じ場所を結ぶときは、`world-map.json`に`via`のあるほうがFromのセルにその場所の名前を書く：`Triangle (by Sandwich)`。旅の地図のページと旅のプランナーは表を直接読み、選んだ場所までサークルのいちばん少ないほうを使う：プレイヤーが選ぶのは行き先で、道ではない。"
+ },
  "88f7fb74a3ca": {
   "en": "`site/build-llms.js` — writes `llms.txt`, `llms-full.txt` and `sitemap.xml` for AI tools and search engines (run by the publishing workflow)",
   "t": "`site/build-llms.js` — AIツールと検索エンジン向けに`llms.txt`、`llms-full.txt`、`sitemap.xml`を書き出す（公開のワークフローが実行する）"
@@ -258,6 +258,10 @@
  "b70a8ac2bc53": {
   "en": "**Party.** HP, temp HP, Soul Points, exhaustion, conditions, revival debt and death tracking, shared with the travel planner's fights.",
   "t": "**パーティー。** HP、一時的HP、ソウルポイント、消耗、状態、蘇生の借金、死亡の記録。旅のプランナーの戦闘と共有される。"
+ },
+ "ba1cdcc07a20": {
+  "en": "Edit the `.md` file. The site and its tools read it directly. Keep the existing format (for example `## Name (CR 3) — Region` and `Large · AC 14 · HP 80` in the stat blocks, the 5e size first, numbered lists under each region in Events & Encounters) so the tools can read it.",
+  "t": "`.md`ファイルを編集する。サイトとツールはそれを直接読む。ツールが読めるよう、今の書式を守ること（たとえばデータの`## Name (CR 3) — Region`と`Large · AC 14 · HP 80`、5版のサイズが先頭、Events & Encountersの各地域の下の番号付きリスト）。"
  },
  "bd9e20382f78": {
   "en": "Its step summary also lists how big the deployed site is and what fills it (about 80 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB). The workflows use the Node 24 releases of GitHub's actions.",
@@ -350,10 +354,6 @@
  "ebe9a6c9e97e": {
   "en": "`site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn (GUST Font License, see `GUST-FONT-LICENSE.txt`): the unmodified originals in `source/`, and the small WOFF2 copies the site loads, cut down to the characters it uses and renamed \"VWM\" as the license asks (`MANIFEST-vwm.txt`, made by `tools/fonts.py`). The Vraki font and the art come from the `Handouts/source/assets` folder.",
   "t": "`site/fonts/` — TeX Gyre ScholaとTeX Gyre Heros Cn（GUST Font License、`GUST-FONT-LICENSE.txt`を参照）：`source/` にある無改変の原本と、サイトが読み込む小さな WOFF2 版（サイトで使う文字だけに絞り、ライセンスの求めに従って \"VWM\" と改名。`MANIFEST-vwm.txt`、`tools/fonts.py` で作成）。Vrakiフォントと絵は`Handouts/source/assets`フォルダーから来ている。"
- },
- "ee0d90b0fb86": {
-  "en": "Edit the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table). The travel map page and the travel planner read it directly.",
-  "t": "`Maps/README.md`の**Route lengths**の表（From、To、Circles、On the map、Encounter table）を編集する。旅の地図のページと旅のプランナーはそれを直接読む。"
  },
  "f164e463e3f4": {
   "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",

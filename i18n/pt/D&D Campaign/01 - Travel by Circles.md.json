@@ -1,7 +1,19 @@
 {
+ "02148b707223": {
+  "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage** (or **fish**: [Fishing](11%20-%20Fishing.md)), **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
+  "t": "A cada turno, cada personagem escolhe uma coisa: **viajar**, **montar guarda**, **descansar**, **caçar/coletar** (ou **pescar**: [Pesca](11%20-%20Fishing.md)), **explorar** (com um companheiro como um Sayna, um Winga ou um sorefaries), **consertar**, **preparar** (géis de nari, anéis de sigilo, armadilhas) ou **socializar** (na cidade ou com outras caravanas: escambo, paquera, aposta, fofoca, roubo). Considera-se que a viagem acontece durante o dia; a contagem de círculos já cobre isso."
+ },
  "16c2ba8e971a": {
   "en": "Getting lost",
   "t": "Perder-se"
+ },
+ "1f1db0a1729e": {
+  "en": "**The travel planner** on the [travel map](../Maps) adds up a trip from anywhere to anywhere: the fares by the way you travel, the escort, the road inns, Egua upkeep and food, with the DM's pace knob for the days. It comes from the lore site, so its numbers are the lore's; the ones the author hasn't ruled yet say *Proposed*.",
+  "t": "**O planejador de viagens** no [mapa de viagem](../Maps) soma uma viagem de qualquer lugar a qualquer lugar: as tarifas conforme o jeito de viajar, a escolta, as pousadas de estrada, a manutenção dos Eguas e a comida, com o controle de ritmo do Mestre para os dias. Ele vem do site de lore, então os números são os do lore; os que o autor ainda não decidiu dizem *Proposto*."
+ },
+ "21a77f6ff135": {
+  "en": "Fares and the travel planner",
+  "t": "Tarifas e o planejador de viagens"
  },
  "25066a3e5d92": {
   "en": "Good roads, riding Eguas, traveling light, boats on open sea, or the DM wants to get to the action",
@@ -31,6 +43,10 @@
   "en": "**Food:** 1 ration per person per day (~2–5 pearls in town). Hunting/foraging for a shift: DC 12 Wisdom (Survival) feeds 1d4 people for a day (DC 15 in Slow-pace country). Some of it may be Hash and unfit to eat: see [Hash plants](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna).",
   "t": "**Comida:** 1 ração por pessoa por dia (~2–5 pearls na cidade). Caçar/coletar durante um turno: um teste de Sabedoria (Sobrevivência) DC 12 alimenta 1d4 pessoas por um dia (DC 15 em terreno de ritmo Lento). Parte disso pode ser Hash e imprópria para comer: veja [plantas Hash](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)."
  },
+ "4056fb9e6efe": {
+  "en": "**Walking** is free, but slower, and more trouble finds you on the way. A **Private Wagon** comes with an escort. An Egua travels on boats with people, and keeping one costs about a pearl a day.",
+  "t": "**Ir a pé** é de graça, mas mais lento, e mais problemas acham você no caminho. Uma **Carroça Particular** vem com escolta. Um Egua viaja nos barcos com as pessoas, e manter um custa cerca de um pearl por dia."
+ },
  "430fead4b0dc": {
   "en": "Decide who keeps watch (if anyone). The DM rolls for events.",
   "t": "Decidam quem monta guarda (se alguém montar). O Mestre rola os eventos."
@@ -46,6 +62,10 @@
  "4ca775823b63": {
   "en": "6am–12pm",
   "t": "6h–12h"
+ },
+ "524dc6363470": {
+  "en": "A night at an inn is a **long rest** with no Graveyard event roll; the town's own trouble (a thief, a brawl, a quest-giver at the door) is the DM's call.",
+  "t": "Uma noite numa pousada é um **descanso longo** sem rolagem de evento da Madrugada; os problemas da própria cidade (um ladrão, uma briga, alguém à porta com uma missão) ficam a critério do Mestre."
  },
  "58fb35dccbbb": {
   "en": "The party can push one step faster than the DM's knob (Slow → Standard, Standard → Fast) for a circle. Everyone makes a DC 12 Constitution save at the end of that circle or gains a level of exhaustion. Eguas pushed too hard get cranky (and kick).",
@@ -63,10 +83,6 @@
   "en": "Time",
   "t": "Horário"
  },
- "6454736e2bcb": {
-  "en": "**Winga mail** flies much faster than people: about **one day for every three circles**.",
-  "t": "O **correio por Winga** voa muito mais rápido que as pessoas: cerca de **um dia a cada três círculos**."
- },
  "64d246f50000": {
   "en": "Pace",
   "t": "Ritmo"
@@ -75,6 +91,10 @@
   "en": "2. Set the pace knob",
   "t": "2. Ajuste o ritmo"
  },
+ "66b0d3358a31": {
+  "en": "Pearl tier: share a room, keep your valuables close. Sapphire tier: the staff remember your name, and so do the people who matter.",
+  "t": "Nível pearl: divida o quarto e mantenha os objetos de valor por perto. Nível sapphire: os funcionários lembram o seu nome, e as pessoas que importam também."
+ },
  "6e6497e68381": {
   "en": "**Afternoon**",
   "t": "**Tarde**"
@@ -82,14 +102,6 @@
  "73b24b45ee6c": {
   "en": "**Night**",
   "t": "**Noite**"
- },
- "7b937334d4d2": {
-  "en": "**Boats** along the coast or between islands are usually a good fit for **Fast**. Passage costs about 5 pearls per person per circle on a merchant boat.",
-  "t": "**Barcos** pela costa ou entre ilhas costumam combinar com o ritmo **Rápido**. A passagem custa cerca de 5 pearls por pessoa por círculo num barco mercante."
- },
- "7ccbb0cf31bb": {
-  "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage**, **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
-  "t": "A cada turno, cada personagem escolhe uma coisa: **viajar**, **montar guarda**, **descansar**, **caçar/coletar**, **explorar** (com um companheiro como um Sayna, um Winga ou um sorefaries), **consertar**, **preparar** (géis de nari, anéis de sigilo, armadilhas) ou **socializar** (na cidade ou com outras caravanas: escambo, paquera, aposta, fofoca, roubo). Considera-se que a viagem acontece durante o dia; a contagem de círculos já cobre isso."
  },
  "7e29a7491056": {
   "en": "Each day has four **shifts**, kept from the Alpha campaign:",
@@ -115,6 +127,18 @@
   "en": "**Water:** only matters in the desert and on the plateau's dry stretches (see Dangerous Places).",
   "t": "**Água:** só importa no deserto e nos trechos secos do planalto (veja Lugares perigosos)."
  },
+ "884ace45ba83": {
+  "en": "Sleeping at an inn",
+  "t": "Dormir numa pousada"
+ },
+ "8913678de0c5": {
+  "en": "A **road inn** on the party's road lets them stop for the night there instead of camping. The DM decides which circle it sits on.",
+  "t": "Uma **pousada de estrada** no caminho do grupo permite parar ali para passar a noite em vez de acampar. O Mestre decide em qual círculo ela fica."
+ },
+ "930308295e52": {
+  "en": "The World Lore prices travel by the circle (Economy › Travel, on the #HusbandOutWorld site):",
+  "t": "O World Lore cobra a viagem por círculo (Economia › Viagem, no site de #HusbandOutWorld):"
+ },
  "9a9437371218": {
   "en": "Supplies",
   "t": "Suprimentos"
@@ -134,6 +158,10 @@
  "ae4c35ed5caa": {
   "en": "3. Play out the days (or skip them)",
   "t": "3. Jogue os dias (ou pule)"
+ },
+ "b0d94fe0e86e": {
+  "en": "**For the DM: a circle is a stage.** In the #HusbandOutWorld lore a road circle is a stop or a stage of the journey, not a fixed distance (Lore Consistency #262). Measured on the map, circles run from about 100 to 240 km apart, so don't turn circles into kilometers or back. That's what the pace knob is for: a stage can be one day for riders on a good road, or two or three for a heavy wagon or rough country. Where the lore does give a speed: a merchant's wagon makes about 65 km a day; riders who change to fresh Eguas at relays, or take a river boat for part of the way, go much farther; and a Winga flies about 130 km a day.",
+  "t": "**Para o Mestre: um círculo é uma etapa.** No lore de #HusbandOutWorld, um círculo da estrada é uma parada ou uma etapa da jornada, não uma distância fixa (Lore Consistency #262). Medidos no mapa, os círculos ficam a cerca de 100 a 240 km um do outro, então não converta círculos em quilômetros nem o contrário. É para isso que serve o controle de ritmo: uma etapa pode ser um dia para cavaleiros numa boa estrada, ou dois ou três para uma carroça pesada ou um terreno difícil. Onde o lore dá uma velocidade: a carroça de um mercador faz cerca de 65 km por dia; cavaleiros que trocam por Eguas descansados nas estações de muda, ou que pegam um barco fluvial em parte do caminho, vão muito mais longe; e um Winga voa cerca de 130 km por dia."
  },
  "b26f56e2fa18": {
   "en": "Players choose actions. The DM may roll for events.",
@@ -155,6 +183,10 @@
   "en": "The **Deltacross ferry** and the **Waterfall elevators** don't add time; they cost balls (see World Lore: Money).",
   "t": "A **balsa de Deltacross** e os **elevadores de Waterfall** não acrescentam tempo; eles custam bolas (veja World Lore: Dinheiro)."
  },
+ "bdcc6717b59f": {
+  "en": "**A seat on the Shared Wagon** (the kingdom's public wagon, with stops along the road; the **Shared Boat** on the water) costs **3 pearls a circle per person on the main roads** between the kingdoms and **5 everywhere else**, by land or by boat.",
+  "t": "**Um lugar na Carroça Compartilhada** (a carroça pública do reino, com paradas ao longo da estrada; o **Barco Compartilhado** na água) custa **3 pearls por círculo por pessoa nas estradas principais** entre os reinos e **5 em todos os outros lugares**, por terra ou de barco."
+ },
  "be2326901242": {
   "en": "Travel by Circles",
   "t": "Viajar por círculos"
@@ -166,6 +198,10 @@
  "c62c3d9454a5": {
   "en": "12am–6am",
   "t": "0h–6h"
+ },
+ "c869fef6290b": {
+  "en": "**Winga mail** flies faster than people: it arrives in about **half the days the trip would take by road** (the lore's ruling; a Winga flies about 130 km a day).",
+  "t": "**O correio winga** voa mais rápido que as pessoas: chega em cerca de **metade dos dias que a viagem levaria pela estrada** (decisão do lore; um Winga voa cerca de 130 km por dia)."
  },
  "d0d49d2915d8": {
   "en": "**Days = circles × the DM's pace (1, 2 or 3).** Forway to Sanbi, 6 circles: 6 days Fast, 12 Standard, 18 Slow.",
@@ -187,6 +223,10 @@
   "en": "**Slow**",
   "t": "**Lento**"
  },
+ "eb15dfb2197b": {
+  "en": "Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **5 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person.",
+  "t": "Toda cidade tem lugares para dormir em quatro níveis, e as estradas principais têm pousadas de estrada: veja [Lugares para dormir](../World%20Lore/18%20-%20Places%20to%20Sleep.md). Uma noite custa cerca de **5 pearls** (nível pearl), **1 amethyst**, **1 aquamarine** ou **1 sapphire** por pessoa."
+ },
  "f4e589953c66": {
   "en": "1. Count circles",
   "t": "1. Conte os círculos"
@@ -198,6 +238,10 @@
  "fb216e9e20ca": {
   "en": "**Each circle represents 1, 2 or 3 days of travel. The DM chooses**, trip by trip, to make the journey shorter or longer:",
   "t": "**Cada círculo representa 1, 2 ou 3 dias de viagem. O Mestre escolhe**, viagem por viagem, para encurtar ou alongar o trajeto:"
+ },
+ "ff454c375381": {
+  "en": "**Boats** along the coast, between islands, across the lakes and up the rivers are usually a good fit for **Fast**. Passage is the World Lore's fare by the circle (below): 3 pearls a circle per person on the main roads between the kingdoms, 5 everywhere else. Every waterway is **deep blue** on the map: the DM's travel planner marks those circles as boat legs, starts them at Fast and adds up the passage.",
+  "t": "**Barcos** pela costa, entre ilhas, pelos lagos e rio acima costumam combinar com o ritmo **Rápido**. A passagem é a tarifa do World Lore por círculo (abaixo): 3 pearls por círculo por pessoa nas estradas principais entre os reinos, 5 em todos os outros lugares. Toda via navegável é **azul-escura** no mapa: o planejador de viagens do Mestre marca esses círculos como trechos de barco, começa com eles em Rápido e soma a passagem."
  },
  "ffe392d8b0a9": {
   "en": "The knob is a **storytelling tool**, not physics. The DM can set it once for the whole trip or change it per leg when the terrain changes (Fast along a road, Slow once the party heads into the swamp).",

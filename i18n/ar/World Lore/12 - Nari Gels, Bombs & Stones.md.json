@@ -11,6 +11,10 @@
   "en": "Fish gills, seawater",
   "t": "خياشيم سمك، ماء البحر"
  },
+ "085ab3f83b7a": {
+  "en": "**Lure Glow Gel**",
+  "t": "**هلام لور غلو**"
+ },
  "08b5c760fa37": {
   "en": "See soul auras → feel like you're dying → tormented thoughts → hallucinations",
   "t": "ترى هالات الأرواح ← تشعر كأنك تموت ← أفكار معذَّبة ← هلوسات"
@@ -30,10 +34,6 @@
  "0ac532d1da3c": {
   "en": "145–205 (black market)",
   "t": "145–205 (السوق السوداء)"
- },
- "0bc024fc1403": {
-  "en": "Malformed gills → breathe water while swimming (no air) → breathe water standing still → fish-person in swamp water",
-  "t": "خياشيم مشوّهة ← تتنفس الماء وأنت تسبح (بلا هواء) ← تتنفس الماء وأنت ساكن ← إنسان سمكة في ماء المستنقع"
  },
  "0fd9b916a28f": {
   "en": "**Soul wood** — green, metallic-barked; stops soul energy leaking. Badges, rings, nari casings.",
@@ -215,6 +215,10 @@
   "en": "Revenge, anger, berserker rage",
   "t": "الانتقام، الغضب، هياج المحارب الهائج"
  },
+ "537ffd9fe4b1": {
+  "en": "~24 (about 6 a Tier I dose)",
+  "t": "~24 (نحو 6 لجرعة المستوى I)"
+ },
  "56d18c01dd7e": {
   "en": "Emotionless detachment",
   "t": "انفصال بلا مشاعر"
@@ -246,6 +250,10 @@
  "5cb87ce06209": {
   "en": "Everything here comes from the shed shells of the **Nari Worms** living under Blood. Forway protects those worms fiercely.",
   "t": "كل ما هنا يأتي من القشور التي تنسلخ عنها **ديدان الناري** التي تعيش تحت بلاد. وتحمي فورواي هذه الديدان بشراسة."
+ },
+ "5d0f1bb5d439": {
+  "en": "Rubbed on a lure, it glows yellow through the night like a courting Hotasol, and at dusk and at night the fish that eat Hotasol (Fihi, Luchuka, Rusiara, Botoruka, Tarukapa) follow it → glowing hands, enough to tie a knot or read a chart → swallowed, belly and chest glow at night and can't be put out, drawing those fish and bigger hunters → the whole body glows for about a day, and every predator that hunts by sight finds you. *Invented by a fisherman, but nobody knows where: many stories, many fishermen, so many versions (how big it glows, the kind of light).*",
+  "t": "يُدهن على طُعم صناعي فيتوهج بالأصفر طوال الليل مثل هوتاسول في موسم التودد، وعند الغسق وليلًا تتبعه الأسماك التي تأكل هوتاسول (فيهي، لوتشوكا، روسيارا، بوتوروكا، تاروكابا) ← يدان متوهجتان بما يكفي لعقد عقدة أو قراءة خريطة بحرية ← يُبتلع فيتوهج البطن والصدر ليلًا ولا يمكن إطفاؤهما، ويجذب تلك الأسماك وصيّادين أكبر ← يتوهج الجسد كله نحو يوم، ويجدك كل مفترس يصطاد بالبصر. *اخترعه صياد، لكن لا أحد يعرف أين: حكايات كثيرة، وصيادون كثيرون، فنُسخ كثيرة (مقدار التوهج، ونوع الضوء).*"
  },
  "62ff828dacd3": {
   "en": "Gift",
@@ -323,9 +331,17 @@
   "en": "Made with",
   "t": "المكونات"
  },
+ "8c58643097ef": {
+  "en": "Malformed gills → breathe water while swimming (no air) → breathe water perfectly, but keep swimming → breathe standing still, even in murky water",
+  "t": "خياشيم مشوّهة ← تتنفس الماء وأنت تسبح (بلا هواء) ← تتنفس الماء على أكمل وجه، لكن واصل السباحة ← تتنفس وأنت ساكن، حتى في الماء العكر"
+ },
  "98888ac1b5b2": {
   "en": "**Sore Mind**",
   "t": "**سور مايند**"
+ },
+ "99878ffda655": {
+  "en": "~32 (about 8 a Tier I dose)",
+  "t": "~32 (نحو 8 لجرعة المستوى I)"
  },
  "9d6708f33e48": {
   "en": "Fist-sized black stones that grow in Hifuna's radiation, veined with color. Replace your heart with one and, if your mind merges with the stone, you wake **undead**: no pulse, no eating, drinking, breathing or sleeping, recharging only through emotion (or by stabbing nari stones into your chest). Your skin and eyes take the stone's color, and a flame of that color bursts from your chest in strong emotion. Revival usually stops working. The law treats you as soul dead.",
@@ -423,6 +439,10 @@
   "en": "**Red**",
   "t": "**الأحمر**"
  },
+ "c4e5eef1bde0": {
+  "en": "**Rakuja Gel**",
+  "t": "**هلام راكوجا**"
+ },
  "ca38faeb8b69": {
   "en": "**Winga Skin**",
   "t": "**وينغا سكين**"
@@ -475,9 +495,17 @@
   "en": "**Water Breath**",
   "t": "**ووتر بريث**"
  },
+ "dab7d0fa2c4c": {
+  "en": "Rakuja vine sap (the vine's own antifreeze)",
+  "t": "نسغ كرمة راكوجا (مضاد التجمد الخاص بالكرمة نفسها)"
+ },
  "db04ece30a36": {
   "en": "Blood thinner → wounds won't close → bleed from eyes and ears → hemorrhage",
   "t": "مميّع للدم ← الجروح لا تلتئم ← نزيف من العينين والأذنين ← نزف حاد"
+ },
+ "dc68c7b00f56": {
+  "en": "Every kingdom and Forway has **Nari Gel shops**: a shop sells its gels at full price, and makes one for less when the customer brings its ingredient (Zanfuku eyes for a night-sight gel, Hotasol glow, a Rakuja vine for Rakuja Gel). Making a gel is the shop's craft, not a fisher's.",
+  "t": "في كل مملكة وفي فورواي **متاجر جل ناري**: يبيع المتجر الجل بالسعر الكامل، ويصنعه بأقل حين يُحضر الزبون مكوّنه (عيون زانفوكو لجل الرؤية الليلية، أو وهج هوتاسول، أو كرمة راكوجا لـهلام راكوجا). وصنع الجل حرفة المتجر، لا حرفة الصياد."
  },
  "dcaaa01b062a": {
   "en": "Focus and reflexes → fight-or-flight → body overclocks and tears → aneurysm, death. *Every adventurer's battle gel.*",
@@ -491,9 +519,17 @@
   "en": "Wozen eyes",
   "t": "عينا ووزن"
  },
+ "e24863ace52e": {
+  "en": "Hotasol glow",
+  "t": "وهج هوتاسول"
+ },
  "e3b274c4e8cc": {
   "en": "Groggy → asleep → coma → death",
   "t": "ترنّح ← نوم ← غيبوبة ← الموت"
+ },
+ "e4bf38f6020b": {
+  "en": "Rubbed on gear, no frost or ice for about a day (hands smell of passion fruit) → nimble hands or feet in the snow, no frostbite (faintly yellow-green skin) → swallowed, swim in winter water for a while (yellow lips and nails) → no harm from the cold for about a day, even in ice water (passion-fruit yellow skin, sticky sweet sap for sweat). *Ice fishers at the foot of Gandew and Fuhrair invented it.*",
+  "t": "يُدهن على العتاد فلا صقيع ولا جليد نحو يوم (تفوح من اليدين رائحة فاكهة العاطفة) ← يدان أو قدمان رشيقتان في الثلج بلا قضمة صقيع (جلد أخضر مصفرّ قليلًا) ← يُبتلع فتسبح في ماء الشتاء مدة (شفتان وأظافر صفراء) ← لا أذى من البرد نحو يوم، حتى في الماء المثلج (جلد أصفر كفاكهة العاطفة، ونسغ حلو لزج بدل العرق). *اخترعه صيادو الجليد عند سفح غانديو وفورير.*"
  },
  "e65f6190a694": {
   "en": "Steen, Cocona water",

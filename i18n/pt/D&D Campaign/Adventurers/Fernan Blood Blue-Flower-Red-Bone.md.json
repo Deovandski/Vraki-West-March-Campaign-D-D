@@ -7,6 +7,10 @@
   "en": "**Archer's Pride.** +1 damage with bows.",
   "t": "**Orgulho de Arqueiro.** +1 de dano com arcos."
  },
+ "49b26fd9fb7e": {
+  "en": "**People:** \"Pure\" human · **Class:** Fighter · **Background:** Sapphire Hero (young) · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 4 (+1 extra on each long rest: Deep Soul) · **Height:** 181 cm",
+  "t": "**Povo:** humano «puro» · **Classe:** guerreiro · **Antecedente:** Herói Sapphire (jovem) · **Tendência:** Caótico e Bom · **Patente:** Pearl\n**Interface:** nenhuma (não pode usar anéis de sigilo) · **Soul Points:** 4 (+1 extra a cada descanso longo: Alma profunda) · **Altura:** 181 cm"
+ },
  "7f49b0e07f7c": {
   "en": "**Shortsword.** +6 to hit, 1d6+4 slashing.",
   "t": "**Espada Curta.** +6 para acertar, 1d6+4 cortante."
@@ -18,10 +22,6 @@
  "a8ba00cb4e90": {
   "en": "**Canon note:** in the lore, Fernan is a famous Sapphire who \"died in Hifuna\". Play him as his **young self** in a flashback/one-shot, as a look-alike, or with your table's blessing to bend canon. The West March doesn't follow the novels, so it's your call.",
   "t": "**Nota sobre o cânone:** na ambientação, Fernan é um Sapphire famoso que «morreu em Hifuna». Jogue com ele como o seu **eu jovem** num flashback ou aventura curta, como um sósia, ou com a bênção da sua mesa para dobrar o cânone. A West March não segue os romances, então a decisão é sua."
- },
- "ac6e8077bfba": {
-  "en": "**People:** \"Pure\" human · **Class:** Fighter · **Background:** Sapphire Hero (young) · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 4 (+1 extra on each long rest: Deep Soul)",
-  "t": "**Povo:** humano «puro» · **Classe:** guerreiro · **Antecedente:** Herói Sapphire (jovem) · **Tendência:** Caótico e Bom · **Patente:** Pearl\n**Interface:** nenhuma (não pode usar anéis de sigilo) · **Soul Points:** 4 (+1 extra a cada descanso longo: Alma profunda)"
  },
  "b1ea7f1858f2": {
   "en": "Actions",

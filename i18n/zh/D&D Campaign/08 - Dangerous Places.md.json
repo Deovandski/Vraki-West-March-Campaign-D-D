@@ -7,6 +7,10 @@
   "en": "**Mood track (1–6).** At the start of each in-world day, roll a d6: on a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day they spend there.",
   "t": "**心情等级（1–6）。** 每个游戏内日的开始时掷一个d6：掷出1心情降1；掷出6升1。在城里战斗的队伍每在那里待一天，心情升1。"
  },
+ "0ba60257ad48": {
+  "en": "Its beasts keep to the cold, as if guarding something. Leftover experiments and the lack of people make it a strange land where Hash develops more.",
+  "t": "那里的魔兽守在寒冷之中，像在护卫什么。残留的实验和稀少的人口使它成了一片哈什更容易滋长的奇怪土地。"
+ },
  "0c814187591b": {
   "en": "Nari Caverns (under Blood)",
   "t": "纳里洞窟（布拉德地下）"
@@ -63,6 +67,10 @@
   "en": "**Gandew law:** any dispute can become a duel. Refuse and you lose face — and in Gandew, face matters.",
   "t": "**甘杜法：** 任何争端都可能变成决斗。拒绝就会丢脸——而在甘杜，脸面很重要。"
  },
+ "47a449631da4": {
+  "en": "Basically abandoned, but about 2,500 people still live there.",
+  "t": "基本已被废弃，但仍有约2,500人住在那里。"
+ },
  "488aff06b94b": {
   "en": "**Noise:** every loud action (combat, explosions, shouting) — roll a d6; on a 1 the worms stir and the cavern **quakes** (DC 13 Dex save or 2d6 bludgeoning and knocked prone).",
   "t": "**噪音：** 每次发出巨大声响的行动（战斗、爆炸、喊叫）都掷一个d6；掷出1时虫子会骚动，洞窟会**震动**（DC 13敏捷豁免，失败则受2d6钝击并倒地）。"
@@ -78,6 +86,10 @@
  "585cdf11ff4a": {
   "en": "Grumpy",
   "t": "脾气不好"
+ },
+ "5bfd035cdadf": {
+  "en": "The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **\"Today's Castle Mood\"** every morning.",
+  "t": "这座城堡（也叫**喜怒无常城堡**）是活的，喜怒无常，至今仍在进行布莱斯的实验。在它周围活动的强盗是伍德皮普尔强盗。巴休姆村每天早上都会公布 **“今日城堡心情”**。"
  },
  "5f63c7cf5839": {
   "en": "Walking Flesh hunt intruders; traps arm",
@@ -119,10 +131,6 @@
   "en": "**Walking Heart stones** grow here. A character who implants one (via a scientist willing to do it) becomes undead: no eating/breathing/sleep, recovers SP only through strong emotion or stabbing nari stones into the chest, takes the stone's color powers (+2 to one ability, −2 to another, per the color table in the World Lore) and its emotional flaw. **Can't be revived.** Forway treats them as soul dead and wanted.",
   "t": "**沃金哈特石**在这里生长。植入一块（找个愿意动手的科学家）的角色会变成亡灵：不吃、不呼吸、不睡觉，只能通过强烈的情绪或把纳里石刺进胸口来恢复SP，获得石头颜色的力量（按World Lore的颜色表，一项属性+2、另一项−2）以及它的情绪缺陷。**无法复活。** 福威把他们视为灵魂已死的通缉犯。"
  },
- "90ca8855e6ca": {
-  "en": "The castle is alive, moody, and still running Buhraies experiments. Bahyum village posts **\"Today's Castle Mood\"** every morning.",
-  "t": "这座城堡是活的，喜怒无常，至今仍在进行布莱斯的实验。巴休姆村每天早上都会公布 **“今日城堡心情”**。"
- },
  "90d4906e4123": {
   "en": "**Lukewarm Lake:** Fihi big enough to drag a person under (use Fihi stats ×2 HP, swallow on a crit).",
   "t": "**温水湖：** 菲希大得能把人拖到水下（使用菲希数据，HP ×2，重击时把人吞下）。"
@@ -150,6 +158,10 @@
  "9cec11d2ea5a": {
   "en": "**Harming a Nari Worm or its eggs** is a crime punishable by exile to Hifuna. The Nari Extraction Coordination Office in Blood investigates every death.",
   "t": "**伤害纳里沃姆或它们的蛋**是犯罪，会被流放到希富纳。布拉德的纳里开采协调办公室会调查每一起死亡。"
+ },
+ "a68db4d6a1f1": {
+  "en": "On the website's [travel map](../Maps/README.md), tick the **Danger types** layer in the map's Layers list to see where bandits or nature are the danger along each road, and how often Hash shows (its bands, 1 Most to 5 Rarest); a road circle's notes show its danger too.",
+  "t": "在网站的[旅行地图](../Maps/README.md)上，勾选地图图层列表里的**危险类型**图层，就能看到每条路上的危险是强盗还是自然，以及哈什出现得多频繁（从1 最多到5 最少见的等级）；道路圈的说明里也写着它的危险。"
  },
  "b1ec4d793ba7": {
   "en": "Without a Sweet Sting costume (Blood and Sweetlake tailors, 2 amethysts), every hour near the nest: 1d4 Sweet Sting workers attack.",

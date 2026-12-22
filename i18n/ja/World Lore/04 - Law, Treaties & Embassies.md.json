@@ -13,11 +13,7 @@
  },
  "0eecbe2cdd14": {
   "en": "**Free movement** between kingdoms and cities. **Adventuring is a Forway job**, organized through embassies as a decentralized army. *Sub-section 3:* adventurers may **not** punish anyone unless a Forway guard or kingdom representative authorizes it.",
-  "t": "王国と都市の間の**移動は自由**。**冒険者はフォーウェイの仕事**であり、大使館を通じて分散型の軍隊として組織される。*第3項:*冒険者は、フォーウェイの衛兵か王国の代表が許可しない限り、誰も罰しては**ならない**。"
- },
- "10d783a373eb": {
-  "en": "Every evening at **Monnalow**, the local captain shouts the Forway news in the public square. Weekly printouts (*Forway News*, *Forway and You*) come out on Forrday/Freeday — mostly read in Forway and Tolerideme.",
-  "t": "毎晩**モナロウ**に、その土地の隊長が広場でフォーウェイのニュースを大声で告げる。週刊の刷り物(『フォーウェイ・ニュース』『フォーウェイとあなた』)はフォーデイかフリーデイに出て、主にフォーウェイとトレリデメで読まれている。"
+  "t": "王国と都市の間の**移動は自由**。**冒険者はフォーウェイの仕事**であり、大使館を通じて分散型の軍隊として組織される。*第3項:* 冒険者は、フォーウェイの衛兵か王国の代表が許可しない限り、誰も罰しては**ならない**。"
  },
  "13936f87d08c": {
   "en": "**Sundeath:** **guilty until proven innocent**; public trials and executions.",
@@ -87,10 +83,6 @@
   "en": "Blood samples are flown to Forway's **central soul repository**, so a badge can't be duplicated and a mangled corpse can still be identified.",
   "t": "血液の試料はフォーウェイの**中央魂保管所**へ空輸されるので、身分証は複製できず、ぐちゃぐちゃになった死体でも身元がわかる。"
  },
- "72ca19940638": {
-  "en": "**Emergency** (1 sapphire): invasion-level. Never used. Requires housing, feeding and arming 100 adventurers within 3 days.",
-  "t": "**緊急**(1サファイア):侵略級。一度も使われたことがない。3日以内に100人の冒険者の住まい、食事、武装を用意しなければならない。"
- },
  "760cd861ca65": {
   "en": "The Prosperity Treaty (680 A.G.)",
   "t": "繁栄条約(680 A.G.)"
@@ -110,6 +102,10 @@
  "92b46dc8ed8b": {
   "en": "Anyone can pay to post:",
   "t": "誰でもお金を払えば掲示できる:"
+ },
+ "950b716fc671": {
+  "en": "**Emergency** (1 sapphire): invasion-level, or any payer's hostage or kingdom-scale case. Nobody has paid for one since Forway was established. Requires housing, feeding and arming 100 adventurers within 3 days.",
+  "t": "**緊急**（1サファイア）：侵略級、または依頼人の人質事件や王国規模の案件。フォーウェイの創設以来、払った者はいない。3日以内に冒険者100人の宿、食事、武器を用意する必要がある。"
  },
  "a2831a44a51b": {
   "en": "Cost: **1 amethyst**. Plenty of poor folk never get one — and without one you can't use embassy services.",
@@ -154,6 +150,10 @@
  "bb1da969f521": {
   "en": "**Red** = help · **Cyan** = conquered/complete · **Green** = safe/go ahead · **Yellow** = retreat. Misuse is punished. Bandits fake them to set traps.",
   "t": "**赤** = 救援 · **シアン** = 制圧・完了 · **緑** = 安全・進め · **黄** = 退却。悪用は罰せられる。盗賊は罠を張るために偽ののろしを上げる。"
+ },
+ "c22cedab9136": {
+  "en": "Every evening at **Monnalow**, the local captain shouts the Forway news in the public square. Weekly printouts (*Forway News*, *Forway and You*) are posted outside every embassy's door on Forrday — mostly read in Forway and Tolerideme.",
+  "t": "毎晩**モナロウ**に、その土地の隊長が広場でフォーウェイのニュースを大声で告げる。週刊の刷り物(『フォーウェイ・ニュース』『フォーウェイとあなた』)はフォーデイにすべての大使館の扉の外に貼り出され、主にフォーウェイとトレリデメで読まれている。"
  },
  "c2a95b39cb9e": {
   "en": "Written by **Freeish Paulin**'s rebellion and three courtroom scientists — **Asa the Powerful** (Gandew), **Adrian from North Tolerideme** (Tolerideme) and **Bijura Moacir** (Sanbi) — after they overthrew their own kings to end the Greed Period. Based on Sanbi law.",

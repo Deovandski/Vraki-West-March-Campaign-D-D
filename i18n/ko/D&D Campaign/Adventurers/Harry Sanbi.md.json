@@ -7,10 +7,6 @@
   "en": "**Heart Pulse (Recharge 6, or spend 1 SP).** 10-ft cone, 2d6 thunder, DC 11 Con save for half.",
   "t": "**심장 박동(재충전 6, 또는 SP 1 소모).** 10피트 원뿔, 2d6 천둥, DC 11 건강 내성 성공 시 절반."
  },
- "26776897960f": {
-  "en": "**People:** \"Pure\" human with a Bagarisa-touched soul · **Class:** Soul-Touched (homebrew Ranger/Monk hybrid) · **Background:** Isekai Stranger · **Alignment:** Neutral Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 3 (+1 extra on each long rest: Deep Soul)",
-  "t": "**종족:** 바가리사에 닿은 영혼을 지닌 ‘순수한’ 인간 · **클래스:** 영혼에 닿은 자(하우스룰 레인저/몽크 혼합) · **배경:** 이세계 이방인 · **성향:** 중립 선 · **계급:** 펄\n**인터페이스:** 없음(시질 링을 쓸 수 없다) · **소울 포인트:** 3(긴 휴식마다 추가 +1: 깊은 영혼)"
- },
  "395995bc9ea2": {
   "en": "**Improvised Weapon.** +4 to hit, 1d8+2.",
   "t": "**즉석 무기.** 명중 +4, 1d8+2."
@@ -66,5 +62,9 @@
  "cbff27fce4eb": {
   "en": "**Unarmed Strike.** +4 to hit, 1d6+2 bludgeoning.",
   "t": "**맨손 공격.** 명중 +4, 1d6+2 타격."
+ },
+ "fbeee95e1af8": {
+  "en": "**People:** \"Pure\" human with a Bagarisa-touched soul · **Class:** Soul-Touched (homebrew Ranger/Monk hybrid) · **Background:** Isekai Stranger · **Alignment:** Neutral Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 3 (+1 extra on each long rest: Deep Soul) · **Height:** 177 cm",
+  "t": "**종족:** 바가리사에 닿은 영혼을 지닌 ‘순수한’ 인간 · **클래스:** 영혼에 닿은 자(하우스룰 레인저/몽크 혼합) · **배경:** 이세계 이방인 · **성향:** 중립 선 · **계급:** 펄\n**인터페이스:** 없음(시질 링을 쓸 수 없다) · **소울 포인트:** 3(긴 휴식마다 추가 +1: 깊은 영혼) · **키:** 177 cm"
  }
 }

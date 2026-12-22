@@ -19,6 +19,10 @@
   "en": "**Miscasts:** missing or sloppy logograms make the spell fall back on whatever you're thinking. That can explode in your hand — or turn you into a chicken-like Fanchaki.",
   "t": "**施法失误：** 语标文字缺失或画得潦草，法术就会拿你脑子里正在想的东西来补。它可能在你手里爆炸——也可能把你变成一只像鸡一样的凡查基。"
  },
+ "2d46b06d4851": {
+  "en": "Recharged by **emotions** and **eating** (eating something alive absorbs some of its soul energy). How much comes back a day depends on the race and the person: **humans recharge 3 to 40 a day**, more or less with the strength of their emotions and their own ability. Each race also has a top tier its body can hold (humans and Wozefaries IX, X only with nari stones; Darfaries X; Sorefaries VIII).",
+  "t": "靠**情绪**和**进食**来恢复（吃活的东西会吸收它的一部分灵魂能量）。一天能恢复多少取决于种族和个人：**人类一天恢复3到40**，随情绪的强弱和自身能力而增减。每个种族的身体还有能承受的最高等级（人类和沃泽法里斯为IX，X只有借助纳里石才行；达尔法里斯为X；索雷法里斯为VIII）。"
+ },
  "4962021bae4d": {
   "en": "**World/Object VERB** changes density, attracts or repels, \"un-rusts\" things, or turns them to dust.",
   "t": "**沃尔德／奥布杰克特＋动词**可以改变密度、吸引或排斥、给东西“除锈”，或者把它们变成尘土。"
@@ -83,9 +87,9 @@
   "en": "**Common spells:**",
   "t": "**常用法术：**"
  },
- "b54bcd11081b": {
-  "en": "SE comes in **tiers** (I, II, III… X and up). Each tier needs double the energy of the one before it: **1 nari stone for Tier I, 2 for Tier II, 4 for Tier III, 8 for Tier IV…**",
-  "t": "SE分为不同**等级**（I、II、III……X及以上）。每一级所需的能量都是上一级的两倍：**第I级1颗纳里石，第II级2颗，第III级4颗，第IV级8颗……**"
+ "bc7705808c79": {
+  "en": "SE comes in **tiers** (I, II, III… X and up). Each tier needs double the energy of the one before it: **1 nari stone for Tier I, 2 for Tier II, 4 for Tier III, 8 for Tier IV…** Nobody reaches Tier X on their own soul energy; nari stones can push past it, at ruinous cost and risk.",
+  "t": "SE分为不同**等级**（I、II、III……X及以上）。每一级所需的能量都是上一级的两倍：**第I级1颗纳里石，第II级2颗，第III级4颗，第IV级8颗……** 没有人能靠自己的灵魂能量达到第X级；纳里石可以突破它，但代价和风险都是毁灭性的。"
  },
  "bf7af2224bd6": {
   "en": "The five rings hold **2, 8, 18, 32 and 50** tiers of energy. Nobody has officially cast at the fourth or fifth ring.",
@@ -98,10 +102,6 @@
  "c321d9232818": {
   "en": "Walking Heart (banned)",
   "t": "沃金哈特（禁止）"
- },
- "c401fbb82c9f": {
-  "en": "Recharged by **emotions** and **eating** (eating something alive absorbs some of its soul energy). On average you recover about **one nari stone's worth a day**.",
-  "t": "靠**情绪**和**进食**恢复（吃活的东西会吸收它的一部分灵魂能量）。平均每天能恢复大约**一颗纳里石的量**。"
  },
  "c448bb3b1c77": {
   "en": "Buhraies interface (blood-born)",

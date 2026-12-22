@@ -19,9 +19,17 @@
   "en": "Long rest for everyone",
   "t": "Descanso largo para todos"
  },
+ "00a740eb8c1a": {
+  "en": "Nature",
+  "t": "Naturaleza"
+ },
  "00c6ba91ea2f": {
   "en": "What the party sees",
   "t": "Lo que ve el grupo"
+ },
+ "00e4668e275b": {
+  "en": "Each day has four shifts. Roll the event die on Graveyard and Night: {a}. An encounter comes on 1 up to the circle's danger level (1 Low, 2 Watch out, 3 High, from the map), a sign on the next number.",
+  "t": "Cada día tiene cuatro turnos. Tira el dado de evento en la Madrugada y en la Noche: {a}. Hay encuentro con 1 y hasta el nivel de peligro del círculo (1 Bajo, 2 Atención, 3 Alto, del mapa), y señal con el número siguiente."
  },
  "02a8fbdc764c": {
   "en": "Remove this adventurer?",
@@ -67,6 +75,10 @@
   "en": "Conditions",
   "t": "Estados"
  },
+ "05ca9d245db4": {
+  "en": "Days and cost",
+  "t": "Días y coste"
+ },
  "05e1a9a214ec": {
   "en": "Party",
   "t": "Grupo"
@@ -90,6 +102,10 @@
  "08600f7c7ba5": {
   "en": "{from} to {to}",
   "t": "De {from} a {to}"
+ },
+ "086ad0049519": {
+  "en": "(by {place})",
+  "t": "(por {place})"
  },
  "08914b4b45ed": {
   "en": "Learn what's different from normal 5e",
@@ -122,6 +138,10 @@
  "099b65fac375": {
   "en": "Kaiana",
   "t": "Kaiana"
+ },
+ "0a5e54ffd7f1": {
+  "en": "Character voices (Sound-Alike)",
+  "t": "Voces de los personajes (Sound-Alike)"
  },
  "0a681e5d9fd3": {
   "en": "Start the guide over",
@@ -231,6 +251,10 @@
   "en": "After the session, help fill in the expedition report so the next party knows what's out there.",
   "t": "Después de la sesión, ayuda a rellenar el informe de expedición para que el siguiente grupo sepa qué hay ahí fuera."
  },
+ "14a7315ed04b": {
+  "en": "Fishing",
+  "t": "Pesca"
+ },
  "156c70d374bd": {
   "en": "Not saving: this browser blocks storage. Download a save file to keep your work.",
   "t": "No se guarda nada: este navegador bloquea el almacenamiento. Descarga un archivo de guardado para no perder tu trabajo."
@@ -278,10 +302,6 @@
  "1acece3e1c58": {
   "en": "Reset round",
   "t": "Reiniciar asalto"
- },
- "1b5a8f5e5d65": {
-  "en": "Long rest: HP restored, +1 SP, −1 exhaustion.",
-  "t": "Descanso largo: HP recuperados, +1 SP, −1 de cansancio."
  },
  "1b7393a4e0bd": {
   "en": "Circles on this route, in order: {list}",
@@ -350,6 +370,10 @@
  "21e529f348a8": {
   "en": "Rules used: <a href=\"{money}\">money</a>, <a href=\"{travel}\">travel by circles</a>, <a href=\"{quests}\">quest board</a>, <a href=\"{death}\">death, revival &amp; debt</a>, <a href=\"{soul}\">soul energy</a>.",
   "t": "Reglas usadas: <a href=\"{money}\">dinero</a>, <a href=\"{travel}\">viajar por círculos</a>, <a href=\"{quests}\">tablón de misiones</a>, <a href=\"{death}\">muerte, reanimación y deuda</a>, <a href=\"{soul}\">energía del alma</a>."
+ },
+ "224823677dc4": {
+  "en": "{n}, passage about {pearls} pearls for {people} people, one way",
+  "t": "{n}, pasaje de unas {pearls} pearls para {people} personas, solo ida"
  },
  "229180c589d5": {
   "en": "−3 hunted · −2 hostile · −1 distrusted · 0 unknown · +1 friendly · +2 trusted · +3 family. One step per session at most.",
@@ -471,10 +495,6 @@
   "en": "Skip to the travel planner",
   "t": "Ir directamente al planificador de viajes"
  },
- "2a6e789e0a34": {
-  "en": "<b>Event roll:</b> d6 per shift that rolls. {enc} = encounter (d12 on the region table), {sign} = a sign of one (d12), the rest = quiet.",
-  "t": "<b>Tirada de evento:</b> d6 por cada turno que tira. {enc} = encuentro (d12 en la tabla de la región), {sign} = una señal de uno (d12), el resto = tranquilo."
- },
  "2afe12c726e6": {
   "en": "Creature",
   "t": "Criatura"
@@ -495,6 +515,10 @@
   "en": "Standard",
   "t": "Normal"
  },
+ "2cc8e161aa88": {
+  "en": "High",
+  "t": "Alto"
+ },
  "2d6f2ef30ed8": {
   "en": "Reward",
   "t": "Recompensa"
@@ -514,6 +538,10 @@
  "2e68613791e6": {
   "en": "Party size",
   "t": "Tamaño del grupo"
+ },
+ "2ea0f9e51f6d": {
+  "en": "Hash band {n} {band}",
+  "t": "Franja Hash {n} {band}"
  },
  "2f055cedfd68": {
   "en": "Vraki West March home",
@@ -566,6 +594,10 @@
  "3201cb08ca3a": {
   "en": "Circles can override this below, for trips that cross regions.",
   "t": "Los círculos pueden cambiarla abajo, para viajes que cruzan regiones."
+ },
+ "325709225d45": {
+  "en": "Dangerous trip: one more encounter number on every circle",
+  "t": "Viaje peligroso: un número de encuentro más en cada círculo"
  },
  "325dcd29c3a4": {
   "en": "Down (dying)",
@@ -711,6 +743,10 @@
   "en": "My West March",
   "t": "Mi West March"
  },
+ "3c4302189c1f": {
+  "en": "Dangerous trip: one more encounter number on every circle (slow country, night, loud or smelly party, valuable cargo)",
+  "t": "Viaje peligroso: un número de encuentro más en cada círculo (terreno lento, noche, grupo ruidoso o apestoso, carga valiosa)"
+ },
  "3c45285e41c1": {
   "en": "Open the dice tray",
   "t": "Abrir la bandeja de dados"
@@ -718,6 +754,10 @@
  "3c46db3d64a0": {
   "en": "Travel without math",
   "t": "Viajar sin cuentas"
+ },
+ "3c6104f86050": {
+  "en": "A circle is a stage of the road (a stop or a leg), not a fixed distance: that's why you pick its days.",
+  "t": "Un círculo es una etapa del camino (una parada o un tramo), no una distancia fija: por eso eliges tú sus días."
  },
  "3d24c308ae06": {
   "en": "Pick a people: mixed-blood human, Darfaries, Wozefaries, Cruro and more. There are no elves or dwarves.",
@@ -807,6 +847,10 @@
   "en": "Length",
   "t": "Duración"
  },
+ "470e9f63b371": {
+  "en": "Long rest: HP restored, SP back (proficiency bonus + 1), −1 exhaustion.",
+  "t": "Descanso largo: HP recuperados, SP de vuelta (bonificador por competencia + 1), −1 de cansancio."
+ },
  "47af4a13e32b": {
   "en": "Six steps from never heard of it to sitting at the table with an adventurer. Each one takes a few minutes; open the links when you need the details.",
   "t": "Seis pasos para pasar de no haber oído hablar de esto a estar sentado a la mesa con un aventurero. Cada uno lleva unos minutos; abre los enlaces cuando necesites los detalles."
@@ -814,6 +858,10 @@
  "484e1850fd63": {
   "en": "Roll the daily change (d6)",
   "t": "Tirar el cambio diario (d6)"
+ },
+ "48784c341c87": {
+  "en": "On the water: boats fit Fast. Passage is about {pearls} pearls a person on a merchant boat.",
+  "t": "En el agua: los barcos encajan con el ritmo Rápido. El pasaje cuesta unas {pearls} pearls por persona en un barco mercante."
  },
  "488e7618ba06": {
   "en": "{n} results for “{q}”",
@@ -979,9 +1027,17 @@
   "en": "Track your character between and during sessions: HP, Soul Points, exhaustion, balls and revival debt. It saves in this browser as you type.",
   "t": "Sigue a tu personaje entre sesiones y durante ellas: HP, Soul Points, cansancio, bolas y deuda de reanimación. Se guarda en este navegador mientras escribes."
  },
+ "53384ab8b976": {
+  "en": "Proficiency bonus <b>+{pb}</b>, so maximum Soul Points are <b>{max}</b>. Regain {back} SP per long rest (proficiency bonus + 1).",
+  "t": "Bonificador por competencia <b>+{pb}</b>, así que el máximo de Soul Points es <b>{max}</b>. Se recuperan {back} SP por descanso largo (bonificador por competencia + 1)."
+ },
  "535d9023a85d": {
   "en": "You’re using the installed app.",
   "t": "Estás usando la aplicación instalada."
+ },
+ "536e40e8cded": {
+  "en": "Rarest",
+  "t": "Rarísimo"
  },
  "53d83bde3793": {
   "en": "Dice",
@@ -1042,6 +1098,10 @@
  "56f22adee6bf": {
   "en": "Where",
   "t": "Dónde"
+ },
+ "573be00ab196": {
+  "en": "Low (no map levels)",
+  "t": "Bajo (sin niveles en el mapa)"
  },
  "5756406ba97c": {
   "en": "Cargo:",
@@ -1171,6 +1231,10 @@
   "en": "How far is it?",
   "t": "¿A qué distancia está?"
  },
+ "5e5b93f1cec8": {
+  "en": "From the map",
+  "t": "Del mapa"
+ },
  "5fc3f2710731": {
   "en": "Add a faction or guild",
   "t": "Añadir una facción o gremio"
@@ -1203,10 +1267,6 @@
   "en": "Printable trip sheet",
   "t": "Hoja de viaje imprimible"
  },
- "61af8fd1a904": {
-  "en": "Proficiency bonus <b>+{pb}</b>, so maximum Soul Points are <b>{max}</b>. Regain 1 SP per long rest.",
-  "t": "Bonificador por competencia <b>+{pb}</b>, así que el máximo de Soul Points es <b>{max}</b>. Se recupera 1 SP por descanso largo."
- },
  "624c727b5e79": {
   "en": "Revival debt",
   "t": "Deuda de reanimación"
@@ -1214,6 +1274,14 @@
  "62a18fa04152": {
   "en": "Marks are saved in this browser, with your trips (and in the save file).",
   "t": "Las marcas se guardan en este navegador, con tus viajes (y en el archivo de guardado)."
+ },
+ "62e3f6441767": {
+  "en": "<b>{n}</b> by boat, passage about {pearls} pearls for {people} people",
+  "t": "<b>{n}</b> en barco, pasaje de unas {pearls} pearls para {people} personas"
+ },
+ "634220418eb5": {
+  "en": "Danger level for this circle",
+  "t": "Nivel de peligro de este círculo"
  },
  "6415212afd5e": {
   "en": "Add to the fight",
@@ -1343,10 +1411,6 @@
   "en": "poisoned, frightened…",
   "t": "envenenado, asustado…"
  },
- "6deec64815af": {
-  "en": "Dangerous trip: encounters on 1–2 (slow country, night, loud or smelly party, valuable cargo)",
-  "t": "Viaje peligroso: encuentros con 1–2 (terreno lento, de noche, grupo ruidoso o maloliente, carga valiosa)"
- },
  "6e06a9af5127": {
   "en": "Vraki West March · Trip sheet",
   "t": "Vraki West March · Hoja de viaje"
@@ -1451,6 +1515,10 @@
   "en": "Damage taken",
   "t": "Daño recibido"
  },
+ "766a2b41f2b3": {
+  "en": "Places to sleep",
+  "t": "Sitios para dormir"
+ },
  "76be22c2e761": {
   "en": "Page not found",
   "t": "Página no encontrada"
@@ -1522,6 +1590,10 @@
  "7c3240bef1f4": {
   "en": "Campaign",
   "t": "Campaña"
+ },
+ "7cb8eafbfd67": {
+  "en": "From the <a href=\"{url}\">Interactive World Map</a>: the World Lore’s fares, ways to travel and nights on the road (Economy › Travel). It counts a circle as one day; the DM’s pace knob turns that into 2 or 3. Proposed numbers wait on the author.",
+  "t": "Del <a href=\"{url}\">Mapa interactivo del mundo</a>: las tarifas, las formas de viajar y las noches en el camino del lore del mundo (Economía › Viaje). Cuenta un círculo como un día; el control de ritmo del DM lo convierte en 2 o 3. Los números propuestos esperan al autor."
  },
  "7ce66824a857": {
   "en": "Hash",
@@ -1606,10 +1678,6 @@
  "82d787e2df53": {
   "en": "Patrol roll (d6 &lt; Heat)",
   "t": "Tirada de patrulla (d6 &lt; Sospecha)"
- },
- "82e1bab03f64": {
-  "en": "Each day has four shifts. Roll the event die on Graveyard and Night: {a}, 1 is an encounter, 2 a sign of one.",
-  "t": "Cada día tiene cuatro turnos. Tira el dado de evento en Madrugada y Noche: {a}; un 1 es un encuentro, un 2 una señal de uno."
  },
  "82f74dd93c31": {
   "en": "The party ({n})",
@@ -1707,6 +1775,10 @@
   "en": "Class",
   "t": "Clase"
  },
+ "89b032835558": {
+  "en": "Rare",
+  "t": "Raro"
+ },
  "89c2a7e50b97": {
   "en": "goods from the cargo",
   "t": "mercancía de la carga"
@@ -1763,13 +1835,13 @@
   "en": "Replace the creatures here with the ones from this entry?",
   "t": "¿Sustituir las criaturas de aquí por las de esta entrada?"
  },
- "8db9e96a339b": {
-  "en": "The map is the <a href=\"{url}\">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, water and economic regions (in English for now). Press a place for its notes.",
-  "t": "El mapa es el <a href=\"{url}\">Mapa interactivo del mundo</a> de la web de #HusbandOutWorld, con sus lugares, aldeas, puntos de referencia, regiones de agua y regiones económicas (de momento en inglés). Pulsa un lugar para ver sus notas."
- },
  "8dd63043aa5a": {
   "en": "Cargo value",
   "t": "Valor de la carga"
+ },
+ "8df2df1acb2d": {
+  "en": "Type something and hear it in a #HusbandOutWorld character's voice (opens the HusbandOutWorld Sound-Alike site)",
+  "t": "Escribe algo y escúchalo en la voz de un personaje de #HusbandOutWorld (abre la web HusbandOutWorld Sound-Alike)"
  },
  "8e7f360ed765": {
   "en": "{what} costs <b>{cost} or SP</b>. With {have} between stones and SP, {can}.",
@@ -1795,6 +1867,10 @@
   "en": "New trip",
   "t": "Viaje nuevo"
  },
+ "90d831b409fe": {
+  "en": "Sometimes",
+  "t": "A veces"
+ },
  "91329920c016": {
   "en": "The travel map has circles drawn along its routes. Count the circles to where you're going. Each circle is 1, 2 or 3 days, and the DM picks which.",
   "t": "El mapa de viaje tiene círculos dibujados a lo largo de sus rutas. Cuenta los círculos hasta donde vas. Cada círculo son 1, 2 o 3 días, y el DM decide cuántos."
@@ -1810,6 +1886,14 @@
  "91aecfc722fd": {
   "en": "Handouts",
   "t": "Material"
+ },
+ "91ea31641c2a": {
+  "en": "Bandits",
+  "t": "Bandidos"
+ },
+ "9284be5ac4ed": {
+  "en": "By boat",
+  "t": "En barco"
  },
  "928dc2f662a4": {
   "en": "Your work saves in this browser. Use the save button at the top to download a file for another device.",
@@ -1842,6 +1926,10 @@
  "9416e843348e": {
   "en": "No one in the party yet. Add the adventurers who showed up tonight, or start from the pre-made ones.",
   "t": "Todavía no hay nadie en el grupo. Añade a los aventureros que han venido esta noche, o empieza con los ya hechos."
+ },
+ "9417712792ba": {
+  "en": "Danger",
+  "t": "Peligro"
  },
  "947a0a39c960": {
   "en": "Read the DM guide",
@@ -1894,6 +1982,10 @@
  "97fc9445a06c": {
   "en": "Go-between, cut, cargo and payment. Roll the secret Deal roll in the travel planner when the party accepts.",
   "t": "Intermediario, parte, carga y pago. Haz la tirada secreta del Trato en el planificador de viajes cuando el grupo acepte."
+ },
+ "9889bc694c6c": {
+  "en": "The #HusbandOutWorld series' website",
+  "t": "La web de la serie #HusbandOutWorld"
  },
  "993700571014": {
   "en": "Nari gels & gear",
@@ -2031,6 +2123,10 @@
   "en": "Label, like Long Bridge",
   "t": "Etiqueta, como Long Bridge"
  },
+ "a4af28c2205e": {
+  "en": "Circle {n}, {days}, by boat",
+  "t": "Círculo {n}, {days}, en barco"
+ },
  "a4d30719f6bc": {
   "en": "Until it's paid, half of every quest reward goes to Forway. Die again while you owe and you're drafted into the Forway Guard.",
   "t": "Hasta que se pague, la mitad de cada recompensa de misión va a Forway. Muere otra vez mientras debes y te reclutan en la Guardia de Forway."
@@ -2143,6 +2239,10 @@
   "en": "{n} foe",
   "t": "{n} enemigo"
  },
+ "ab202be47533": {
+  "en": "{type} {n} {level}",
+  "t": "{type} {n} {level}"
+ },
  "ab403ed4eaa4": {
   "en": "Their cut (d6)",
   "t": "Su parte (d6)"
@@ -2243,6 +2343,14 @@
   "en": "Mark or unmark a circle by pressing it on the map",
   "t": "Marcar o desmarcar un círculo pulsándolo en el mapa"
  },
+ "b49f1bc91afe": {
+  "en": "<b>Event roll:</b> d6 per shift that rolls. An encounter (d12 on the region table) on 1 up to the circle's danger level (1 Low, 2 Watch out, 3 High){plus}, a sign of one (d12) on the next number, the rest = quiet.",
+  "t": "<b>Tirada de evento:</b> d6 por cada turno que tira. Un encuentro (d12 en la tabla de la región) con 1 y hasta el nivel de peligro del círculo (1 Bajo, 2 Atención, 3 Alto){plus}, una señal de uno (d12) con el número siguiente, el resto = calma."
+ },
+ "b4a31893219c": {
+  "en": "Pixel Deo in his yellow robes and crown hat, shrugging",
+  "t": "Deo en píxeles, con su túnica amarilla y su sombrero de corona, encogiéndose de hombros"
+ },
  "b4c85155890f": {
   "en": "Save the sharp map for offline zooming (2 MB)",
   "t": "Guardar el mapa nítido para hacer zoom sin conexión (2 MB)"
@@ -2282,6 +2390,10 @@
  "b7b621ec595b": {
   "en": "you can cast it",
   "t": "puedes lanzarlo"
+ },
+ "b81e3d7a1d6b": {
+  "en": "Most",
+  "t": "Más"
  },
  "b822d5b7e9c5": {
   "en": "Share this page",
@@ -2363,6 +2475,10 @@
   "en": "Set up",
   "t": "Preparación"
  },
+ "bed662ce9fc5": {
+  "en": "Watch out",
+  "t": "Atención"
+ },
  "bf51489db17c": {
   "en": "A handful of rules change how the game feels. Skim them now; the DM will remind you at the table.",
   "t": "Unas cuantas reglas cambian cómo se siente el juego. Échales un vistazo ahora; el DM te las recordará en la mesa."
@@ -2370,6 +2486,10 @@
  "bfd74d26bc53": {
   "en": "{n} amethysts",
   "t": "{n} amethysts"
+ },
+ "c02a3c15959f": {
+  "en": "Long rest: HP restored, SP back (proficiency bonus + 1), −1 exhaustion for everyone still standing.",
+  "t": "Descanso largo: HP recuperados, SP de vuelta (bonificador por competencia + 1), −1 de cansancio para todos los que siguen en pie."
  },
  "c04646b67a94": {
   "en": "Travel & events",
@@ -2435,6 +2555,10 @@
   "en": "First day of the trip",
   "t": "Primer día del viaje"
  },
+ "c333de0acc47": {
+  "en": "Map{n}: {levels}",
+  "t": "Mapa{n}: {levels}"
+ },
  "c348746f0425": {
   "en": "{n} days",
   "t": "{n} días"
@@ -2446,6 +2570,10 @@
  "c38ae85a7237": {
   "en": "Couldn't load this page",
   "t": "No se ha podido cargar esta página"
+ },
+ "c390055b0adc": {
+  "en": "The map is the <a href=\"{url}\">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, regions (forests, highlands, lowlands, open land, swamps, water and economic), where creatures and plants live, factions, danger types and the lands past its edge (in English for now). Pick layers in the Layers list beside the map (on a phone, the Layers tab at the bottom of the screen), and press a place or a road circle for its notes.",
+  "t": "El mapa es el <a href=\"{url}\">Mapa interactivo del mundo</a> de la web de #HusbandOutWorld, con sus lugares, aldeas, puntos de referencia, regiones (bosques, tierras altas, tierras bajas, tierra abierta, pantanos, agua y económicas), dónde viven las criaturas y las plantas, las facciones, los tipos de peligro y las tierras más allá de su borde (en inglés por ahora). Elige las capas en la lista de capas junto al mapa (en el móvil, la pestaña Capas en la parte inferior de la pantalla) y pulsa un lugar o un círculo del camino para ver sus notas."
  },
  "c4c39aa5c54b": {
   "en": "Trip",
@@ -2567,6 +2695,10 @@
   "en": "Learn travel and events",
   "t": "Aprende los viajes y los eventos"
  },
+ "cab2d4e705c9": {
+  "en": "Encounter on {enc}, sign on {sign}.",
+  "t": "Encuentro con {enc}, señal con {sign}."
+ },
  "cabf599ee3ef": {
   "en": "If the quest fails",
   "t": "Si la misión fracasa"
@@ -2631,6 +2763,10 @@
   "en": "Get ready to play",
   "t": "Prepárate para jugar"
  },
+ "d0de6d8e19be": {
+  "en": "{first} to {last}",
+  "t": "{first} a {last}"
+ },
  "d0fb3b18f08e": {
   "en": "Circles from the map",
   "t": "Círculos según el mapa"
@@ -2694,6 +2830,10 @@
  "d746ce464925": {
   "en": "Travel and quest deadline",
   "t": "Viaje y plazo de la misión"
+ },
+ "d7f40010a78e": {
+  "en": "Days a circle (the DM’s pace)",
+  "t": "Días por círculo (el ritmo del DM)"
  },
  "d8564c5ee89f": {
   "en": "Load a save file",
@@ -2762,6 +2902,10 @@
  "de262c99bfb6": {
   "en": "Mark as not done",
   "t": "Marcar como no hecho"
+ },
+ "de272e6d5e15": {
+  "en": "{shift} on the Time Keeper",
+  "t": "{shift} en el Time Keeper"
  },
  "de61280dff44": {
   "en": "Rumors",
@@ -2939,10 +3083,6 @@
   "en": "Player 101",
   "t": "Jugador 101"
  },
- "ed0c9ac14f52": {
-  "en": "Long rest: HP restored, +1 SP, −1 exhaustion for everyone still standing.",
-  "t": "Descanso largo: HP recuperados, +1 SP, −1 de cansancio para todos los que siguen en pie."
- },
  "ed4a38fe9259": {
   "en": "DM",
   "t": "DM"
@@ -2975,6 +3115,10 @@
   "en": "nothing",
   "t": "nada"
  },
+ "f15bf9cfbba9": {
+  "en": "Often",
+  "t": "A menudo"
+ },
  "f1989158ed20": {
   "en": "Count a purse",
   "t": "Contar una bolsa"
@@ -2990,6 +3134,14 @@
  "f20c7a381028": {
   "en": "App",
   "t": "App"
+ },
+ "f21e0482a573": {
+  "en": ", plus one for a dangerous trip",
+  "t": ", más uno por viaje peligroso"
+ },
+ "f226267b5670": {
+  "en": "The travel planner, with the days and the cost of a trip, comes from the #HusbandOutWorld site and couldn’t load here. The circle counts above still work.",
+  "t": "El planificador de viajes, con los días y el coste de un viaje, viene de la web de #HusbandOutWorld y no se ha podido cargar aquí. Los recuentos de círculos de arriba siguen funcionando."
  },
  "f2be7a7f42df": {
   "en": "Pick an entry…",
@@ -3119,6 +3271,10 @@
   "en": "Reputation with {name}",
   "t": "Reputación con {name}"
  },
+ "fd4ba423ff31": {
+  "en": "Low",
+  "t": "Bajo"
+ },
  "fd6d73ae6d1e": {
   "en": "Table entry",
   "t": "Entrada de la tabla"
@@ -3150,9 +3306,5 @@
  "ff951936ea78": {
   "en": "Quest board",
   "t": "Tablón de misiones"
- },
- "ffa2caa57460": {
-  "en": "Dangerous trip: encounters on 1–2",
-  "t": "Viaje peligroso: encuentros con 1–2"
  }
 }

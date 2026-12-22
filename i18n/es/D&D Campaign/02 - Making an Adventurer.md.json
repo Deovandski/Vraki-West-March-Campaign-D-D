@@ -31,6 +31,10 @@
   "en": "Making an Adventurer",
   "t": "Crear un aventurero"
  },
+ "13efc89c964e": {
+  "en": "**Tall Darfaries** (if you chose Large). You take up a 10-ft square and have to squeeze through spaces narrower than that (as in 5e), and you can't ride a Medium or Large mount. Your reach and your weapons' damage stay as a Medium creature's.",
+  "t": "**Darfaries alto** (si elegiste Grande). Ocupas una casilla de 10 pies y tienes que apretujarte para pasar por espacios más estrechos (como en 5e), y no puedes montar una montura Mediana ni Grande. Tu alcance y el daño de tus armas siguen siendo los de una criatura Mediana."
+ },
  "158dd47ad88f": {
   "en": "Companions instead of pets",
   "t": "Compañeros en lugar de mascotas"
@@ -138,10 +142,6 @@
  "50df7a6f2daf": {
   "en": "1 **Amethyst** (50 pearls)",
   "t": "1 **Amethyst** (50 pearls)"
- },
- "5243ee017081": {
-  "en": "**Size** Medium (2–2.5 m tall). **Speed** 30 ft.",
-  "t": "**Tamaño** Mediano (2–2,5 m de alto). **Velocidad** 30 pies."
  },
  "5443e491030b": {
   "en": "Amethyst",
@@ -322,6 +322,10 @@
  "ca57581358e7": {
   "en": "**Sterile & Short-lived.** Flavor only: Sorefaries grow senile in their thirties.",
   "t": "**Estéril y de vida corta.** Solo ambientación: los sorefaries chochean a los treinta y tantos."
+ },
+ "cbe79768f8cd": {
+  "en": "**Size** Medium or Large. Adults stand about 2.2 to 3.4 m tall, some nearly twice as tall as a human. Up to about 2.4 m (like Hiromi, 232 cm) you're Medium; taller, you can choose Large. **Speed** 30 ft.",
+  "t": "**Tamaño** Mediano o Grande. Los adultos miden de unos 2,2 a 3,4 m, algunos casi el doble que un humano. Hasta unos 2,4 m (como Hiromi, 232 cm) eres Mediano; si eres más alto, puedes elegir Grande. **Velocidad** 30 pies."
  },
  "cdd56a55cf48": {
   "en": "7. Ranks and levels",

@@ -1,0 +1,1314 @@
+{
+ "006ec0e8c732": {
+  "en": "Trutawa *(also)*",
+  "t": "トルタワ *（ここにも）*"
+ },
+ "0148e27bb605": {
+  "en": "summer ×1.3, winter ×0.7",
+  "t": "夏 ×1.3、冬 ×0.7"
+ },
+ "029fea412d00": {
+  "en": "spring ×1.2, summer ×1.4, winter ×0.6",
+  "t": "春 ×1.2、夏 ×1.4、冬 ×0.6"
+ },
+ "05fe7708f4d6": {
+  "en": "**On a success,** roll on the water's table for one catch, and one more for every 5 the check beat the DC by. **On a failure,** nothing bites; fail by 5 or more and something took the bait (in the Cruro Swamps, a Topiela).",
+  "t": "**成功したら、** その水域の表で獲物を1匹ロールし、判定がDCを5上回るごとにもう1匹。**失敗したら、** 何も食いつかない。5以上の差で失敗すると何かに餌を取られる（クルロ沼沢地ならトピエラ）。"
+ },
+ "0703d730ae0c": {
+  "en": "**Make a Wisdom (Survival) check**, adding your proficiency bonus if you're proficient with fishing tackle. In snow or freezing weather your hands and line stiffen: disadvantage, unless the reel has **Rakuja Gel** on it (Tier I) or your hands do (Tier II).",
+  "t": "**【判断力】〈生存〉判定をする。** 釣り道具に習熟していれば習熟ボーナスを加える。雪や凍える寒さでは手と糸がこわばる：リールに**ラクジャ・ジェル**（ティアI）を塗るか、手に塗って（ティアII）いなければ不利。"
+ },
+ "0892c37799fb": {
+  "en": "*Fresh water · Hash band 5 (Rarest).* The rivers around Freeish, down to the coast.",
+  "t": "*淡水 · ハッシュバンド5（最もまれ）。* フリーイッシュの周りから海岸へ下る川。"
+ },
+ "0a7982f0c398": {
+  "en": "Topiela *(also)*",
+  "t": "トピエラ *（ここにも）*"
+ },
+ "0c3ed57d68c6": {
+  "en": "1 to 3 pearls for one",
+  "t": "1匹1〜3パール"
+ },
+ "0cd762cb187d": {
+  "en": "**Check that it bites now.** Each fish bites at its own time of day: *by day* means the Morning and Afternoon shifts, *at night* the Night and Graveyard shifts, *dusk* the start of the Night shift and *dawn* the end of the Graveyard shift. A fish rolled outside its time doesn't bite: that catch is lost.",
+  "t": "**今食いつくか確かめる。** 魚ごとに食いつく時間が違う：*昼*は朝と午後のシフト、*夜*は夜と深夜のシフト、*夕暮れ*は夜のシフトの始まり、*夜明け*は深夜のシフトの終わり。時間外に出た魚は食いつかない：その獲物は失われる。"
+ },
+ "0ce53d837c53": {
+  "en": "Nykuma",
+  "t": "ニュクマ"
+ },
+ "0d0be250e8fc": {
+  "en": "**Seijau**",
+  "t": "**セイヤウ**"
+ },
+ "0d970d5aa8c5": {
+  "en": "Hifuna Lakes",
+  "t": "ヒフナ湖群"
+ },
+ "0e464f289802": {
+  "en": "**Winter Stores** *(Amethyst)* — A ship's cook needs Seijau from the Whiteland Sea this winter: salted and dried, it keeps for a year and gets sailors through. 4 amethysts.",
+  "t": "**冬の備蓄** *（アメジスト）* — 船の料理人がこの冬、ホワイトランド海のセイヤウを必要としている：塩漬けにして干せば1年もち、船乗りたちを支える。4アメジスト。"
+ },
+ "0f4fe050e9ca": {
+  "en": "Bites",
+  "t": "食いつく時間"
+ },
+ "0f7d515a444c": {
+  "en": "\"Not written\" (—) means the lore doesn't say yet. Sizes are adults'.",
+  "t": "「記載なし」（—）は、世界観がまだ語っていないという意味。大きさは成魚のもの。"
+ },
+ "0fb3c15bd798": {
+  "en": "At night",
+  "t": "夜"
+ },
+ "1039d6b2bc21": {
+  "en": "20 to 150 pearls for one",
+  "t": "1匹20〜150パール"
+ },
+ "10a2b149719b": {
+  "en": "fall ×1.3, summer ×1.1, winter ×0.7",
+  "t": "秋 ×1.3、夏 ×1.1、冬 ×0.7"
+ },
+ "10c3a22b527f": {
+  "en": "**Follow the Thief** *(Pearl)* — A Kasabodi stole a widow's ring at Ganyrami Bay. Ganyrami fishermen follow them home to their rock nests: find this one's. 1 amethyst (and whatever else the nest holds is yours).",
+  "t": "**泥棒を追え** *（パール）* — ガニラミ湾でカサボディが未亡人の指輪を盗んだ。ガニラミの漁師は岩場の巣まで後をつける：この1匹の巣を見つけろ。1アメジスト（巣にあるほかのものは君のもの）。"
+ },
+ "10cbc647518d": {
+  "en": "spring ×1.3, fall ×1.2, winter ×0.8",
+  "t": "春 ×1.3、秋 ×1.2、冬 ×0.8"
+ },
+ "1143c6141964": {
+  "en": "spring ×0.9, winter ×1.4",
+  "t": "春 ×0.9、冬 ×1.4"
+ },
+ "126034945296": {
+  "en": "*Salt water · Hash band 5 (Rarest).* Off Freeish's south coast, between Cliffbay and Cocona Island.",
+  "t": "*海水 · ハッシュバンド5（最もまれ）。* フリーイッシュの南の海岸の沖、クリフベイとココナ島のあいだ。"
+ },
+ "14a7315ed04b": {
+  "en": "Fishing",
+  "t": "釣り"
+ },
+ "171733d296df": {
+  "en": "**Young or adult.** Roll a d6 for each fish: on 1–3 it's young, about half an adult in size, strength and price (the DM can change the odds: how much of a school is young changes by place, by day, and between day and night). An adult's size is anywhere in its range.",
+  "t": "**若魚か成魚か。** 魚1匹ごとにd6を振る：1–3なら若魚で、大きさ、力、値段は成魚の約半分（確率はDMが変えてよい：群れの中の若魚の割合は、場所、日、昼と夜で変わる）。成魚の大きさは範囲内のどこか。"
+ },
+ "17f114d6e477": {
+  "en": "summer ×1.5, fall ×1.2, winter ×0.4",
+  "t": "夏 ×1.5、秋 ×1.2、冬 ×0.4"
+ },
+ "18442e3bab87": {
+  "en": "Cut up from your own Tobilula",
+  "t": "自分で釣ったトビルラを切ったもの"
+ },
+ "1a11bf29db31": {
+  "en": "Cut, sold by the bucket at every dock",
+  "t": "切り身。どの波止場でもバケツで売られる"
+ },
+ "1a16fdc5b3b6": {
+  "en": "Medgarupa",
+  "t": "メドガルパ"
+ },
+ "1a3edce52bb5": {
+  "en": "*Fresh water · Hash band 5 (Rarest).* The river from the fall at Waterfall down to Fostwater's harbor.",
+  "t": "*淡水 · ハッシュバンド5（最もまれ）。* ウォーターフォールの滝からフォストウォーターの港まで流れる川。"
+ },
+ "1a4e75e20dc2": {
+  "en": "*Fresh water · Hash band 3 (Sometimes).* The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
+  "t": "*淡水 · ハッシュバンド3（ときどき）。* ブライエス・プレーンズの上、高さ2 kmにある、トレリデメとウィンガレストの周りの湖。本当は海ではなく、名ばかりの海。"
+ },
+ "1b8b087c1fc7": {
+  "en": "15 to 40 cm",
+  "t": "15〜40 cm"
+ },
+ "1bd07dc6f6f7": {
+  "en": "*Salt water · Hash band 4 (Rare).* Between Triangle's island and Endlessfog.",
+  "t": "*海水 · ハッシュバンド4（まれ）。* トライアングルの島とエンドレスフォグのあいだ。"
+ },
+ "1cda73de76c5": {
+  "en": "**Sabala Bait**",
+  "t": "**サバラの餌**"
+ },
+ "1d5c25264389": {
+  "en": "summer ×1.4, fall ×1.1, winter ×0.5",
+  "t": "夏 ×1.4、秋 ×1.1、冬 ×0.5"
+ },
+ "1e237ed72809": {
+  "en": "spring ×1.2, winter ×0.8",
+  "t": "春 ×1.2、冬 ×0.8"
+ },
+ "1e549ddab5e5": {
+  "en": "summer ×1.3, winter ×0.8",
+  "t": "夏 ×1.3、冬 ×0.8"
+ },
+ "1eaff2cd0bd9": {
+  "en": "**Night Hash Hunt** *(Amethyst)* — The embassy wants Hash fish out of the Hifuna Lakes. Fish by night, bring the heads as proof. Hash bounty per fish (a Beast Hunt of its rank).",
+  "t": "**夜のハッシュ狩り** *（アメジスト）* — 大使館がヒフナ湖群からハッシュの魚を取り除きたがっている。夜に釣り、証拠に頭を持ってくること。1匹ごとにハッシュの賞金（そのランクの魔獣狩り）。"
+ },
+ "1f3100d88dcd": {
+  "en": "Luchuka",
+  "t": "ルチュカ"
+ },
+ "1fcecea99c57": {
+  "en": "*Fresh water · Hash band 4 (Rare).* Where those rivers reach the sea at Deltacross.",
+  "t": "*淡水 · ハッシュバンド4（まれ）。* その川がデルタクロスで海に出るところ。"
+ },
+ "2006fecd6626": {
+  "en": "1 pearl for one dead, 5 to 30 for a good fighter alive",
+  "t": "死んだもの1匹1パール、生きた強い闘魚なら5〜30"
+ },
+ "21d8120b8129": {
+  "en": "Where you get it",
+  "t": "手に入れる場所"
+ },
+ "220ff1c67056": {
+  "en": "Depth",
+  "t": "深さ"
+ },
+ "2339a5a7c38e": {
+  "en": "winter ×1.2",
+  "t": "冬 ×1.2"
+ },
+ "233a5cb31ede": {
+  "en": "Seen by day; it can't be caught with a rod: whalers hunt it, rarely",
+  "t": "昼に見られる。竿では釣れない：捕鯨船が、まれに狩る"
+ },
+ "23e7173ae14e": {
+  "en": "Midridge Ponds",
+  "t": "ミッドリッジ池沼"
+ },
+ "251ba18d69bb": {
+  "en": "Karkoi",
+  "t": "カルコイ"
+ },
+ "2671e8d8a5a1": {
+  "en": "The waters",
+  "t": "水域"
+ },
+ "288e3511876d": {
+  "en": "Ormorea *(also)*",
+  "t": "オルモレア *（ここにも）*"
+ },
+ "2967832b5648": {
+  "en": "Each water's table lists the fish that live there; a fish that is \"also\" found there bites a third as often. The Hash band is the water's own, from the lore map. **Dock Sanbi** lives off the docks' waste in Sanbi, Tastyleaf and Triangle: fishing from those docks, a Sabala on an even roll is a Dock Sanbi.",
+  "t": "各水域の表には、そこにすむ魚が載っている。「ここにも」とある魚の食いつきは3分の1。ハッシュバンドはその水域自身のもので、世界観地図による。**ドック・サンビ**はサンビ、テイスティリーフ、トライアングルの波止場のごみで生きている：その波止場で釣りをしていてサバラが偶数の目で出たら、それはドック・サンビ。"
+ },
+ "2b585843a63a": {
+  "en": "At dusk and at night, the fish that eat Hotasol: Fihi, Luchuka, Rusiara, Botoruka and Tarukapa",
+  "t": "夕暮れと夜に、ホタソルを食べる魚：フィヒ、ルチュカ、ルシアラ、ボトルカ、タルカパ"
+ },
+ "2b5b13ca905a": {
+  "en": "Keeping fish",
+  "t": "魚を飼う"
+ },
+ "2c0d687d6455": {
+  "en": "**Nykuma**",
+  "t": "**ニュクマ**"
+ },
+ "2c117f395a16": {
+  "en": "Sanbi Bay",
+  "t": "サンビ湾"
+ },
+ "2c1751e962b4": {
+  "en": "150 to 350 cm",
+  "t": "150〜350 cm"
+ },
+ "2c8c02be5c82": {
+  "en": "Topiela",
+  "t": "トピエラ"
+ },
+ "2d5905be1b07": {
+  "en": "*Fresh water · Hash band 4 (Rare).* The ponds where the desert meets the trees, toward Sundeath.",
+  "t": "*淡水 · ハッシュバンド4（まれ）。* 砂漠と木々が出会う、サンデス寄りの池。"
+ },
+ "2ed09718cdd3": {
+  "en": "40 to 150 pearls for one; many delta fishermen won't kill one at all (bad luck)",
+  "t": "1匹40〜150パール。デルタの漁師の多くは決して殺さない（縁起が悪い）"
+ },
+ "2f9da4f498a6": {
+  "en": "**Roe** (Fihi, Sanbi, Ptaina, Trutawa or Magatum roe)",
+  "t": "**魚卵**（フィヒ、サンビ、プタイナ、トルタワ、マガトゥムの卵）"
+ },
+ "32bb4b3ff7dc": {
+  "en": "30 to 90 cm",
+  "t": "30〜90 cm"
+ },
+ "33acdc3f2327": {
+  "en": "Rusiara *(also)*",
+  "t": "ルシアラ *（ここにも）*"
+ },
+ "34f22f5d0786": {
+  "en": "1 to 3 pearls for one (plus whatever its nest holds)",
+  "t": "1匹1〜3パール（巣にあるものは別）"
+ },
+ "3531a3828912": {
+  "en": "*Salt water · Hash band 2 (Often).* The east coast, from the Aldemeri headland up to Tastyleaf.",
+  "t": "*海水 · ハッシュバンド2（多い）。* アルデメリの岬からテイスティリーフまでの東海岸。"
+ },
+ "35ba771ea4d9": {
+  "en": "30 to 70 cm",
+  "t": "30〜70 cm"
+ },
+ "3627a81068d3": {
+  "en": "*Salt water · Hash band 4 (Rare).* The waters around Endlessfog's island and its eastern islets.",
+  "t": "*海水 · ハッシュバンド4（まれ）。* エンドレスフォグの島と東の小島の周りの海。"
+ },
+ "37099e6056f0": {
+  "en": "**Ormorea**",
+  "t": "**オルモレア**"
+ },
+ "372eb210e830": {
+  "en": "summer ×1.2 (low water), spring ×0.8 (floods)",
+  "t": "夏 ×1.2（渇水期）、春 ×0.8（増水期）"
+ },
+ "37ee697becd5": {
+  "en": "Midwater",
+  "t": "ミッドウォーター"
+ },
+ "3a199191bdeb": {
+  "en": "Bozumola *(also)*",
+  "t": "ボズモラ *（ここにも）*"
+ },
+ "3a4c2beefcea": {
+  "en": "Rusiara",
+  "t": "ルシアラ"
+ },
+ "3bb86d61c440": {
+  "en": "Tobilula",
+  "t": "トビルラ"
+ },
+ "3bbb0ba103d4": {
+  "en": "**Fighter Wanted** *(Pearl)* — A Deltacross tavern wants a good Galokamp fighter, alive, for the weekend's fish fights. 40 pearls, or a share of the bets.",
+  "t": "**闘魚求む** *（パール）* — デルタクロスの酒場が、週末の魚の闘いのために生きた強いガロカンプを欲しがっている。40パール、または賭けの分け前。"
+ },
+ "3bfdd5b93233": {
+  "en": "Sanbi, Magatum and anything else with teeth",
+  "t": "サンビ、マガトゥム、そのほか歯のあるものなら何でも"
+ },
+ "3c1c5dca58a8": {
+  "en": "2 to 6 pearls for one (as a curiosity; most won't eat it)",
+  "t": "1匹2〜6パール（珍品として。ほとんどの人は食べない）"
+ },
+ "3ca881942a43": {
+  "en": "Cruro Swamps",
+  "t": "クルロ沼沢地"
+ },
+ "3cad4f80d13e": {
+  "en": "Going fishing",
+  "t": "釣りに行く"
+ },
+ "3e4219097808": {
+  "en": "12 to 25 m",
+  "t": "12〜25 m"
+ },
+ "3e8aa6e32f26": {
+  "en": "It draws",
+  "t": "寄ってくる魚"
+ },
+ "3f2220a84bbe": {
+  "en": "Nykuma *(also)*",
+  "t": "ニュクマ *（ここにも）*"
+ },
+ "41d62fdd276a": {
+  "en": "*Salt water · Hash band 4 (Rare).* Where the Shared Delta meets Midwater, off Winga Beak.",
+  "t": "*海水 · ハッシュバンド4（まれ）。* シェアード・デルタがミッドウォーターと出会う、ウィンガ・ビークの沖。"
+ },
+ "4252471f2ff9": {
+  "en": "Magatum",
+  "t": "マガトゥム"
+ },
+ "43a2754a471b": {
+  "en": "Deltamouth",
+  "t": "デルタマウス"
+ },
+ "4416f30418be": {
+  "en": "2 to 5 pearls for one (and whatever's inside)",
+  "t": "1匹2〜5パール（中に入っているものは別）"
+ },
+ "446ff537282d": {
+  "en": "Piraspa *(also)*",
+  "t": "ピラスパ *（ここにも）*"
+ },
+ "4656481968cb": {
+  "en": "60 to 400 pearls for one",
+  "t": "1匹60〜400パール"
+ },
+ "46847de8b624": {
+  "en": "8 to 70 pearls for one",
+  "t": "1匹8〜70パール"
+ },
+ "46d4bb361d37": {
+  "en": "**Ice Fishing Season** *(Pearl)* — A Nari Gel shop wants Zanfuku eyes from the Blood Lakes in winter (ice fishing season) for its night-sight gel. Rakuja Gel recommended. 50 pearls + a jar of the gel.",
+  "t": "**氷上釣りの季節** *（パール）* — ナリジェルの店が夜目のジェルのために、冬（氷上釣りの季節）のブラッド湖群のザンフクの目を欲しがっている。ラクジャ・ジェル推奨。50パール＋そのジェル1瓶。"
+ },
+ "4769c1831d6c": {
+  "en": "Kumurso *(also)*",
+  "t": "クムルソ *（ここにも）*"
+ },
+ "48a464213443": {
+  "en": "Whiteland Sea",
+  "t": "ホワイトランド海"
+ },
+ "4a48d1d9082c": {
+  "en": "30 to 120 pearls for one (the fur is worth most of it)",
+  "t": "1匹30〜120パール（ほとんどは毛皮の値打ち）"
+ },
+ "4a8b642c7e98": {
+  "en": "**Topiela**",
+  "t": "**トピエラ**"
+ },
+ "4b84aeae6753": {
+  "en": "At dusk and at night",
+  "t": "夕暮れと夜"
+ },
+ "4bbf5878d26d": {
+  "en": "Kumurso",
+  "t": "クムルソ"
+ },
+ "505f340749ba": {
+  "en": "Piratu",
+  "t": "ピラトゥ"
+ },
+ "509c5c620a7d": {
+  "en": "Gufajira",
+  "t": "グファジラ"
+ },
+ "50c50d229c38": {
+  "en": "Sold by the jar in every town; a forager turns them up on the road",
+  "t": "どの町でも瓶売り。採集する者なら道中で見つける"
+ },
+ "52020db205e4": {
+  "en": "3 to 9 pearls for one (Fost Run's shiny ones fetch more: see Land › Water Regions)",
+  "t": "1匹3〜9パール（フォスト川の輝くものはもっと高い：土地 › 水域を参照）"
+ },
+ "52326a474f90": {
+  "en": "**Hotasol Bait**",
+  "t": "**ホタソルの餌**"
+ },
+ "52db450861f5": {
+  "en": "**Whale Hand** *(Aquamarine)* — A whale crew is hiring for a Gufajira in Newland Crossing. It can't be caught with a rod; whalers hunt it, rarely. A share of 2,000 to 8,000 pearls.",
+  "t": "**捕鯨の人手** *（アクアマリン）* — 捕鯨船がニューランド航路のグファジラのために人を雇っている。竿では釣れない。捕鯨船が、まれに狩る。2,000〜8,000パールの分け前。"
+ },
+ "537e23c862e6": {
+  "en": "The dark blue trenches (mid-Midwater, Otherside Strait, Newland Crossing); you need a boat",
+  "t": "濃い青の海溝（ミッドウォーターの中央、アザーサイド海峡、ニューランド航路）。船が必要"
+ },
+ "53fe66d3feb2": {
+  "en": "about 45 cm (its picture)",
+  "t": "約45 cm（絵による）"
+ },
+ "54520e9a673e": {
+  "en": "10 to 40 pearls for one",
+  "t": "1匹10〜40パール"
+ },
+ "55db19f56073": {
+  "en": "50 to 250 pearls for one",
+  "t": "1匹50〜250パール"
+ },
+ "569af236dfa3": {
+  "en": "More of its own kind. Not Tainhamu Roe (\"Sanbi gold\"): that one's for eating",
+  "t": "同じ種類の魚。ただしタイニャムの卵（「サンビの金」）は別：あれは食べるもの"
+ },
+ "59aaa7948dcb": {
+  "en": "Sabala",
+  "t": "サバラ"
+ },
+ "59d58edd71c5": {
+  "en": "Open water",
+  "t": "沖"
+ },
+ "5bf50eb96626": {
+  "en": "Seijau",
+  "t": "セイヤウ"
+ },
+ "5cf5d59228ca": {
+  "en": "Fishing work for the [quest board](06%20-%20Quest%20Board.md), or for a fishing campaign. Swap one in for a board entry of its rank, or roll a d8.",
+  "t": "[依頼掲示板](06%20-%20Quest%20Board.md)や釣りキャンペーンのための釣りの仕事。同じランクの掲示板の依頼と入れ替えるか、d8を振る。"
+ },
+ "5db0a6c94da8": {
+  "en": "An optional chapter for tables that want to fish: a rod and a line between quests, a fishing trip as a quest of its own, or a whole fishing campaign along the West March's rivers, lakes and seas. Every fish, size, season, price, bait and water here comes from the #HusbandOutWorld World Lore (Fauna, the Food Chains, Natural and Crafted Resources and the lore map's water regions); the checks and tables are this campaign's.",
+  "t": "釣りをしたい卓のための選択ルールの章：依頼の合間に竿と糸を、釣り旅そのものを依頼に、あるいはウェストマーチの川、湖、海をめぐる釣りキャンペーンを丸ごと。ここに出てくる魚、大きさ、季節、値段、餌、水域はすべて#HusbandOutWorldの世界観（動物、食物連鎖、天然資源と加工資源、世界観地図の水域）から来ている。判定と表はこのキャンペーンのもの。"
+ },
+ "602b321ff252": {
+  "en": "Flatland Lakes",
+  "t": "フラットランド湖群"
+ },
+ "6084658b59db": {
+  "en": "Sanbi *(also)*",
+  "t": "サンビ *（ここにも）*"
+ },
+ "610c5370bc9c": {
+  "en": "winter ×1.5, fall ×1.2, summer ×0.6",
+  "t": "冬 ×1.5、秋 ×1.2、夏 ×0.6"
+ },
+ "6152df0821da": {
+  "en": "Fost Run",
+  "t": "フォスト川"
+ },
+ "6247dfa99505": {
+  "en": "Ormorea",
+  "t": "オルモレア"
+ },
+ "63922600cddb": {
+  "en": "Bozumola",
+  "t": "ボズモラ"
+ },
+ "63cd82c21f9e": {
+  "en": "Sabala *(also)*",
+  "t": "サバラ *（ここにも）*"
+ },
+ "63fbf73ce339": {
+  "en": "Aldemeri Reach",
+  "t": "アルデメリ海域"
+ },
+ "642cc771d637": {
+  "en": "**Salauo**",
+  "t": "**サラウオ**"
+ },
+ "6604dea58167": {
+  "en": "**Medgarupa**",
+  "t": "**メドガルパ**"
+ },
+ "67fddc2afde8": {
+  "en": "Samiena *(also)*",
+  "t": "サミエナ *（ここにも）*"
+ },
+ "685087f8e301": {
+  "en": "Medgarupa *(also)*",
+  "t": "メドガルパ *（ここにも）*"
+ },
+ "689beee57b2f": {
+  "en": "**Selazara**",
+  "t": "**セラザラ**"
+ },
+ "6a97c7d42964": {
+  "en": "summer ×1.5 (low water), winter ×0.7",
+  "t": "夏 ×1.5（渇水期）、冬 ×0.7"
+ },
+ "6aa9f0666c55": {
+  "en": "150 to 300 cm (and as tall)",
+  "t": "150〜300 cm（高さも同じくらい）"
+ },
+ "6b4fe3cb6639": {
+  "en": "*Salt water · Hash band 1 (Most).* The ocean to the right of Hifuna.",
+  "t": "*海水 · ハッシュバンド1（最多）。* ヒフナの右側の大洋。"
+ },
+ "6b712e6645d6": {
+  "en": "A fish bites what it eats, so each bait draws the fish one step up its food chain. **With bait that draws a fish of this water, roll twice on its table and pick.** Bait that draws nothing here does nothing.",
+  "t": "魚は自分の食べるものに食いつくので、餌は食物連鎖で一段上の魚を引き寄せる。**その水域の魚を引き寄せる餌なら、表を2回振って選ぶ。** ここで何も引き寄せない餌には効果がない。"
+ },
+ "6c32170cef9a": {
+  "en": "**Luchuka**",
+  "t": "**ルチュカ**"
+ },
+ "6d70ad915e19": {
+  "en": "**Rusiara**",
+  "t": "**ルシアラ**"
+ },
+ "6dc61cbc1e40": {
+  "en": "10 to 60 pearls for one (for the parts; nobody eats it)",
+  "t": "1匹10〜60パール（体の一部が目当て。誰も食べない）"
+ },
+ "6def362f68c1": {
+  "en": "**Land it.** A fish under 50 cm comes in by itself. Up to 1.5 m: DC 12 Strength (Athletics). Bigger: DC 15 Strength (Athletics), or two successes out of three for a weaker fisher. A fish with a stat block (Fihi, Sanbi, Ptaina) fights: use the landing check in its block, or run the fight. Even many muscular fishermen land at most **two adult Sanbi a day**, if they're lucky. A failed landing loses the fish and the bait.",
+  "t": "**引き上げる。** 50 cm未満の魚はそのまま上がる。1.5 mまで：DC 12の【筋力】〈運動〉。それより大きい：DC 15の【筋力】〈運動〉、力の弱い釣り人なら3回中2回の成功。データのある魚（フィヒ、サンビ、プタイナ）は抵抗する：データにある引き上げの判定を使うか、戦闘にする。腕っぷしの強い漁師が大勢いても、運がよくて**1日に成魚のサンビ2匹**まで。引き上げに失敗すると魚も餌も失う。"
+ },
+ "6e3f98eebf4f": {
+  "en": "**Kasabodi**",
+  "t": "**カサボディ**"
+ },
+ "6fcab74d2dbc": {
+  "en": "30 to 120 cm",
+  "t": "30〜120 cm"
+ },
+ "6fe5b799c63f": {
+  "en": "**Zanfuku**",
+  "t": "**ザンフク**"
+ },
+ "700d8750bb5b": {
+  "en": "**Rakili**",
+  "t": "**ラキリ**"
+ },
+ "70c2ccf8a283": {
+  "en": "15 to 35 cm",
+  "t": "15〜35 cm"
+ },
+ "717ca7d8d110": {
+  "en": "Dugoshi",
+  "t": "ドゥゴシ"
+ },
+ "7350ef2828f4": {
+  "en": "Shared Delta",
+  "t": "シェアード・デルタ"
+ },
+ "74249d5179ca": {
+  "en": "Ambiru *(also)*",
+  "t": "アンビル *（ここにも）*"
+ },
+ "75cc1bc494e6": {
+  "en": "**Gufajira**",
+  "t": "**グファジラ**"
+ },
+ "7724a936d63c": {
+  "en": "The insect eaters: Hotasol, Karkoi, Trutawa and Rakili",
+  "t": "虫を食べる魚：ホタソル、カルコイ、トルタワ、ラキリ"
+ },
+ "7896e0bf2b2b": {
+  "en": "Botoruka *(also)*",
+  "t": "ボトルカ *（ここにも）*"
+ },
+ "78f90dc311f3": {
+  "en": "Samiena",
+  "t": "サミエナ"
+ },
+ "798e32fe6d07": {
+  "en": "Bait",
+  "t": "餌"
+ },
+ "7baf535f93c0": {
+  "en": "A Nari Gel shop ([Nari Gels & Gear](04%20-%20Nari%20Gels%20&%20Gear.md))",
+  "t": "ナリジェルの店（[ナリジェルと装備](04%20-%20Nari%20Gels%20&%20Gear.md)）"
+ },
+ "7cf71f3597ba": {
+  "en": "Nutaranha",
+  "t": "ヌタランニャ"
+ },
+ "7e12a8b56599": {
+  "en": "**Kumurso**",
+  "t": "**クムルソ**"
+ },
+ "7e67c0109cbb": {
+  "en": "*Fresh water · Hash band 4 (Rare).* The ponds in Flatland's oasis.",
+  "t": "*淡水 · ハッシュバンド4（まれ）。* フラットランドのオアシスの池。"
+ },
+ "7f8418b0a041": {
+  "en": "**Piraspa**",
+  "t": "**ピラスパ**"
+ },
+ "7f88107c1a5c": {
+  "en": "fall ×1.3, winter ×1.1",
+  "t": "秋 ×1.3、冬 ×1.1"
+ },
+ "7ff5f10aef26": {
+  "en": "Hash fish",
+  "t": "ハッシュの魚"
+ },
+ "80130920c226": {
+  "en": "**Pick the water and the depth.** The water is the region on the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/) (Regions › Water); its table is under [The waters](#the-waters). The depth sets the DC:",
+  "t": "**水域と深さを選ぶ。** 水域は世界観サイトの[インタラクティブ世界地図](https://www.husbandoutworld.com/lore/map/)（地域 › 水）の地域で、その表は[水域](#the-waters)にある。深さでDCが決まる："
+ },
+ "80c6a2d9fb1f": {
+  "en": "Boiling Lake",
+  "t": "ボイリング湖"
+ },
+ "8118f453415d": {
+  "en": "Serrame",
+  "t": "セラメ"
+ },
+ "82b9ef5738a2": {
+  "en": "Shallows",
+  "t": "浅瀬"
+ },
+ "830b334c8fba": {
+  "en": "**Bait Run** *(Pearl)* — A Forkwaters fishing village needs Hotasol Bait, sold only at Deltacross's docks. Bring three jars back before it spoils. 30 pearls.",
+  "t": "**餌の買い出し** *（パール）* — フォークウォーターズの漁村が、デルタクロスの波止場でしか売っていないホタソルの餌を欲しがっている。傷む前に3瓶持ち帰れ。30パール。"
+ },
+ "84533011096c": {
+  "en": "Seijau *(also)*",
+  "t": "セイヤウ *（ここにも）*"
+ },
+ "84bde138e938": {
+  "en": "*Salt water · Hash band 4 (Rare).* The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
+  "t": "*海水 · ハッシュバンド4（まれ）。* フォーウェイの海岸、シェアード・デルタ、トライアングルの島に囲まれた大きな湾。"
+ },
+ "84e4f3f52168": {
+  "en": "Adult size",
+  "t": "成魚の大きさ"
+ },
+ "85e0917858af": {
+  "en": "50 to 140 cm",
+  "t": "50〜140 cm"
+ },
+ "877b16bb074b": {
+  "en": "4 to 25 pearls for one",
+  "t": "1匹4〜25パール"
+ },
+ "87bedfbb5aa7": {
+  "en": "summer ×1.3, winter ×0.6",
+  "t": "夏 ×1.3、冬 ×0.6"
+ },
+ "8adc9a8d2d1d": {
+  "en": "fall ×1.3 (storm season), summer ×1.0",
+  "t": "秋 ×1.3（嵐の季節）、夏 ×1.0"
+ },
+ "8b3d4d7192da": {
+  "en": "**Night Bank Thief** *(Pearl)* — Catches left on the Cruro Swamp banks overnight are gone by morning, and the footprints look almost like a child's hands. The Cruros think it's hilarious. 40 pearls.",
+  "t": "**夜の岸の泥棒** *（パール）* — クルロ沼沢地の岸に一晩置いた獲物が朝には消え、足跡はまるで子どもの手のようだ。クルロたちは大笑いしている。40パール。"
+ },
+ "8b8c127ad38b": {
+  "en": "**Bagnazu**",
+  "t": "**バグナズ**"
+ },
+ "8c10717b268d": {
+  "en": "spring ×1.5 (after the rains), summer ×0.6",
+  "t": "春 ×1.5（雨のあと）、夏 ×0.6"
+ },
+ "8ce19019d616": {
+  "en": "30 to 120 pearls for one",
+  "t": "1匹30〜120パール"
+ },
+ "8db42ed050eb": {
+  "en": "25 to 55 cm",
+  "t": "25〜55 cm"
+ },
+ "8e24413b8e8a": {
+  "en": "The fish",
+  "t": "魚"
+ },
+ "8eabc7639729": {
+  "en": "**Fihi** *(stat block)*",
+  "t": "**フィヒ** *（データあり）*"
+ },
+ "8efef3e5972b": {
+  "en": "**Tobilula Bait**",
+  "t": "**トビルラの餌**"
+ },
+ "8f35a52f1335": {
+  "en": "summer ×1.2",
+  "t": "夏 ×1.2"
+ },
+ "8f4794be79ef": {
+  "en": "Away from land (the mid blue); you need a boat",
+  "t": "陸から離れた場所（中間の青）。船が必要"
+ },
+ "8f7ef74360d9": {
+  "en": "**Sanbi** *(stat block)*",
+  "t": "**サンビ** *（データあり）*"
+ },
+ "8fa07c8d4712": {
+  "en": "**Dock Sanbi Bait**",
+  "t": "**ドック・サンビの餌**"
+ },
+ "8fd3890b1fce": {
+  "en": "Karkoi *(also)*",
+  "t": "カルコイ *（ここにも）*"
+ },
+ "917e1ffcc58a": {
+  "en": "Galokamp *(also)*",
+  "t": "ガロカンプ *（ここにも）*"
+ },
+ "91bfbdc479ac": {
+  "en": "**Samiena**",
+  "t": "**サミエナ**"
+ },
+ "932e3b8cc1b0": {
+  "en": "Serrame *(also)*",
+  "t": "セラメ *（ここにも）*"
+ },
+ "937eaf8e6d12": {
+  "en": "60 to 180 cm",
+  "t": "60〜180 cm"
+ },
+ "94bf7cdaa5f7": {
+  "en": "3 to 10 pearls for one",
+  "t": "1匹3〜10パール"
+ },
+ "94cc6b20c7e2": {
+  "en": "**Serrame**",
+  "t": "**セラメ**"
+ },
+ "94f95b427309": {
+  "en": "*Fresh water · Hash band 2 (Often).* The swamps and channels of the Cruro lands, toward Sanbi and up to Tastyleaf.",
+  "t": "*淡水 · ハッシュバンド2（多い）。* クルロの土地の沼と水路。サンビのほうへ、そしてテイスティリーフまで続く。"
+ },
+ "94f9d68962b2": {
+  "en": "**Magatum**",
+  "t": "**マガトゥム**"
+ },
+ "960557a63a2d": {
+  "en": "Forkwaters",
+  "t": "フォークウォーターズ"
+ },
+ "963ab7cdd320": {
+  "en": "Selazara",
+  "t": "セラザラ"
+ },
+ "9804fc44d9a7": {
+  "en": "60 to 200 cm",
+  "t": "60〜200 cm"
+ },
+ "985598261d09": {
+  "en": "30 to 200 pearls for one",
+  "t": "1匹30〜200パール"
+ },
+ "98e990577170": {
+  "en": "Lyngame *(also)*",
+  "t": "リンガメ *（ここにも）*"
+ },
+ "993af116efc8": {
+  "en": "Selling the catch",
+  "t": "獲物を売る"
+ },
+ "99433d0c24bb": {
+  "en": "**Botoruka**",
+  "t": "**ボトルカ**"
+ },
+ "9977b776e31d": {
+  "en": "A fisherman is paid the price on the fish list, per fish, at the docks and markets (half for a young one). Fresh fish are **Tier I goods**: sell them where you caught them, or keep them cold with an ice spell. Some fish are worth more alive (Ambiru, Galokamp), some for their parts (Samiena, Selazara's fur), and a few hold a surprise (a Tainhamu's cheek pouch, a Kasabodi's nest of stolen shiny things). Many delta fishermen won't kill a **Botoruka** at all: it's bad luck.",
+  "t": "漁師には魚の一覧の値段が、1匹ごとに、波止場や市場で支払われる（若魚は半額）。鮮魚は**ティアIの品**：釣った場所で売るか、氷の呪文で冷やしておく。生きているほうが高い魚（アンビル、ガロカンプ）、体の一部が目当ての魚（サミエナ、セラザラの毛皮）、驚きを隠している魚（タイニャムの頬袋、盗んだ光り物でできたカサボディの巣）もいる。デルタの漁師の多くは**ボトルカ**を決して殺さない：縁起が悪いからだ。"
+ },
+ "9a95ddc816df": {
+  "en": "Otherside Strait",
+  "t": "アザーサイド海峡"
+ },
+ "9ab0e93915b0": {
+  "en": "Mostly at night, and by day too",
+  "t": "主に夜、昼も"
+ },
+ "9b0bb0049b67": {
+  "en": "winter ×1.3, summer ×0.8",
+  "t": "冬 ×1.3、夏 ×0.8"
+ },
+ "9b694f3fdc4f": {
+  "en": "25 to 80 cm",
+  "t": "25〜80 cm"
+ },
+ "9baae38ababf": {
+  "en": "spring ×1.3, summer ×1.2, winter ×0.5",
+  "t": "春 ×1.3、夏 ×1.2、冬 ×0.5"
+ },
+ "9d4156399f28": {
+  "en": "50 to 120 cm (shell)",
+  "t": "50〜120 cm（甲羅）"
+ },
+ "9e176984baf0": {
+  "en": "Tarukapa *(also)*",
+  "t": "タルカパ *（ここにも）*"
+ },
+ "a03e1c7d53bb": {
+  "en": "100 to 250 cm",
+  "t": "100〜250 cm"
+ },
+ "a071bbc7ce61": {
+  "en": "spring ×1.1, fall ×1.3, winter ×1.4 (ice fishing season), summer ×0.7",
+  "t": "春 ×1.1、秋 ×1.3、冬 ×1.4（氷上釣りの季節）、夏 ×0.7"
+ },
+ "a07f0ae6847e": {
+  "en": "Sanbi is a fishing kingdom (\"our soul is tied to the sea\"): every day its docks dance the **Safe Fishing Prayer**, and cut Sabala, the Sanbi Kingdom's bait, is sold by the bucket at every dock. A fisherman's catch is a living, and the big ones are a story.",
+  "t": "サンビは漁業王国だ（「我らの魂は海につながっている」）：波止場では毎日**大漁安全祈願**の踊りが踊られ、サンビ王国の餌である切ったサバラがどの波止場でもバケツで売られている。漁師にとって獲物は暮らしの糧で、大物は語り草になる。"
+ },
+ "a197887ae02b": {
+  "en": "Gufajira *(also)*",
+  "t": "グファジラ *（ここにも）*"
+ },
+ "a1d101975baf": {
+  "en": "By day, and at dusk when it glows",
+  "t": "昼、そして光る夕暮れ"
+ },
+ "a22fae01e9cc": {
+  "en": "Kasabodi *(also)*",
+  "t": "カサボディ *（ここにも）*"
+ },
+ "a275d011c3b0": {
+  "en": "Ptaina *(also)*",
+  "t": "プタイナ *（ここにも）*"
+ },
+ "a2ee601e69e1": {
+  "en": "20 to 80 pearls for one",
+  "t": "1匹20〜80パール"
+ },
+ "a38427b11cd2": {
+  "en": "**Fost Run** never has Hash fish (the Hash roll's own exception): the Fost stones in its bed keep them out, and the big things stay away too.",
+  "t": "**フォスト川**にはハッシュの魚が決していない（ハッシュのロール自身の例外）：川底のフォストストーンが寄せつけず、大物も近寄らない。"
+ },
+ "a385f779482b": {
+  "en": "Dugoshi *(also)*",
+  "t": "ドゥゴシ *（ここにも）*"
+ },
+ "a48238ffbff5": {
+  "en": "Blood Lakes",
+  "t": "ブラッド湖群"
+ },
+ "a5a8bf815269": {
+  "en": "**Season.** The fish list gives how often each fish bites next to a normal day, by season (the Vraki months are the seasons: Asa spring, Paulin summer, Moacir fall, Adrian winter). At **×1.2 or more** it bites well: when it's caught, catch one more. At **×0.8 or less** it bites poorly: reroll it once, and keep the second roll whatever it is.",
+  "t": "**季節。** 魚の一覧には、季節ごとに普段の日と比べてどれだけ食いつくかが載っている（ヴラキの月は季節にあたる：アサは春、パウリンは夏、モアシルは秋、アドリアンは冬）。**×1.2以上**ならよく食いつく：釣れたらもう1匹釣れる。**×0.8以下**なら食いつきが悪い：1回だけ振り直し、2回目の結果に従う。"
+ },
+ "a5c2cc66b705": {
+  "en": "Hotasol *(also)*",
+  "t": "ホタソル *（ここにも）*"
+ },
+ "a648d5cb6617": {
+  "en": "2 to 5 pearls for one",
+  "t": "1匹2〜5パール"
+ },
+ "a7604f5c0e03": {
+  "en": "**Dock Sanbi**",
+  "t": "**ドック・サンビ**"
+ },
+ "a820ccca68df": {
+  "en": "*Fresh water · Hash band 1 (Most).* The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater.",
+  "t": "*淡水 · ハッシュバンド1（最多）。* ヒフナの周りの緑がかった湖。ルークウォーム湖の上端からバッドウォーターまで。"
+ },
+ "a8b2c71c0908": {
+  "en": "Trutawa",
+  "t": "トルタワ"
+ },
+ "a9dd366c78a6": {
+  "en": "*Salt water · Hash band 4 (Rare).* The sea between Aldemeri's headland and Endlessfog, east of the Sanbi Kingdom.",
+  "t": "*海水 · ハッシュバンド4（まれ）。* アルデメリの岬とエンドレスフォグのあいだ、サンビ王国の東の海。"
+ },
+ "aa05646408e8": {
+  "en": "By day",
+  "t": "昼"
+ },
+ "ab02ac06bce4": {
+  "en": "Freeish Bay",
+  "t": "フリーイッシュ湾"
+ },
+ "acbef059a69c": {
+  "en": "Lukewarm Lake",
+  "t": "ルークウォーム湖"
+ },
+ "acd65ac2ad6f": {
+  "en": "Bays and near the coast (the pale blue on the map)",
+  "t": "湾と海岸の近く（地図の淡い青）"
+ },
+ "aefb19e3940a": {
+  "en": "**Tarukapa**",
+  "t": "**タルカパ**"
+ },
+ "af6c5edb5b7c": {
+  "en": "**Bozumola**",
+  "t": "**ボズモラ**"
+ },
+ "b18cfabc47d0": {
+  "en": "Lyngame",
+  "t": "リンガメ"
+ },
+ "b1f224ddad40": {
+  "en": "The open sea's hunters: Magatum, Serrame and Ambiru",
+  "t": "外海の狩人：マガトゥム、セラメ、アンビル"
+ },
+ "b217e13f006f": {
+  "en": "Docks, banks, rocks, river mouths",
+  "t": "波止場、川岸、岩場、河口"
+ },
+ "b2d8411cea5b": {
+  "en": "40 to 900 pearls for one",
+  "t": "1匹40〜900パール"
+ },
+ "b41fb3dfdfc9": {
+  "en": "Fihi *(also)*",
+  "t": "フィヒ *（ここにも）*"
+ },
+ "b42360959f4f": {
+  "en": "Hotasol",
+  "t": "ホタソル"
+ },
+ "b56cc81b5ac8": {
+  "en": "10 to 25 cm",
+  "t": "10〜25 cm"
+ },
+ "b8d043815fe7": {
+  "en": "spring ×1.2, summer ×1.2, winter ×0.7",
+  "t": "春 ×1.2、夏 ×1.2、冬 ×0.7"
+ },
+ "b983e0ae87d0": {
+  "en": "**Hotasol**",
+  "t": "**ホタソル**"
+ },
+ "b9f51772c1a7": {
+  "en": "Nutaranha *(also)*",
+  "t": "ヌタランニャ *（ここにも）*"
+ },
+ "ba5716dc1b43": {
+  "en": "Piraspa",
+  "t": "ピラスパ"
+ },
+ "bb004f9e9c70": {
+  "en": "**Karkoi**",
+  "t": "**カルコイ**"
+ },
+ "bc2c1c7cdf8f": {
+  "en": "Botoruka",
+  "t": "ボトルカ"
+ },
+ "bc4e7996c458": {
+  "en": "100 to 300 cm (with its saw)",
+  "t": "100〜300 cm（のこぎりを含む）"
+ },
+ "bc613620e156": {
+  "en": "50 to 120 cm",
+  "t": "50〜120 cm"
+ },
+ "bc806aebd417": {
+  "en": "The Deep",
+  "t": "ザ・ディープ"
+ },
+ "be29a5b6913d": {
+  "en": "*Fresh water · Hash band 5 (Rarest).* The lake in the far west, and its streams along the roads near Blood.",
+  "t": "*淡水 · ハッシュバンド5（最もまれ）。* はるか西の湖と、ブラッド近くの道沿いの小川。"
+ },
+ "bec432e4da6e": {
+  "en": "Tolerideme Sea",
+  "t": "トレリデメ海"
+ },
+ "bf8c0da4e248": {
+  "en": "*Salt water · Hash band 3 (Sometimes).* The open ocean east, toward Newland.",
+  "t": "*海水 · ハッシュバンド3（ときどき）。* ニューランドへ向かう東の外洋。"
+ },
+ "c04efba56162": {
+  "en": "**Ambiru**",
+  "t": "**アンビル**"
+ },
+ "c119994b61ec": {
+  "en": "From cleaning that fish",
+  "t": "その魚をさばいて"
+ },
+ "c521d8eb7215": {
+  "en": "20 to 45 cm",
+  "t": "20〜45 cm"
+ },
+ "c5763e042dbc": {
+  "en": "80 to 300 cm",
+  "t": "80〜300 cm"
+ },
+ "c7153fdcb561": {
+  "en": "Ganyrami Bay",
+  "t": "ガニラミ湾"
+ },
+ "c7d7331b5188": {
+  "en": "*Fresh water · Hash band 5 (Rarest).* The mountain lakes and streams around Blood, and the lakes to its south-west.",
+  "t": "*淡水 · ハッシュバンド5（最もまれ）。* ブラッドの周りの山の湖と小川、そしてその南西の湖。"
+ },
+ "c7d87068e402": {
+  "en": "Eastreach",
+  "t": "イーストリーチ"
+ },
+ "c836bf0df3f4": {
+  "en": "30 to 250 pearls for one",
+  "t": "1匹30〜250パール"
+ },
+ "c9043451fe9d": {
+  "en": "60 to 140 cm",
+  "t": "60〜140 cm"
+ },
+ "c927a7a6308a": {
+  "en": "Fishing jobs",
+  "t": "釣りの仕事"
+ },
+ "cb1cd2f699b8": {
+  "en": "Shore",
+  "t": "岸"
+ },
+ "cb2185d82a83": {
+  "en": "**Galokamp fights.** Deltacross has fish fights. Yes, really: two Galokamps go in a bowl, the combs go up, the fins flare, and the whole tavern throws pearls on the table. To run one, each owner rolls a d20 and adds their fish's size in cm; the higher wins, and a tie is a draw. Bets pay even money.",
+  "t": "**ガロカンプの闘い。** デルタクロスには魚の闘いがある。そう、本当に：2匹のガロカンプを鉢に入れると、とさかが立ち、ひれが広がり、酒場中がテーブルにパールを投げる。やるときは、飼い主がそれぞれd20を振って魚の大きさ（cm）を足す。高いほうの勝ちで、同点は引き分け。賭けは同額の払い戻し。"
+ },
+ "ccc09ebcec6e": {
+  "en": "Selazara *(also)*",
+  "t": "セラザラ *（ここにも）*"
+ },
+ "ccc9ac88a3cf": {
+  "en": "Galokamp",
+  "t": "ガロカンプ"
+ },
+ "cd0320c8d4fa": {
+  "en": "**Lyngame**",
+  "t": "**リンガメ**"
+ },
+ "cd08ac7c49de": {
+  "en": "Tarukapa",
+  "t": "タルカパ"
+ },
+ "cd73c57c14f4": {
+  "en": "Kasabodi",
+  "t": "カサボディ"
+ },
+ "cdca34e7077e": {
+  "en": "Bagnazu",
+  "t": "バグナズ"
+ },
+ "cdfb47d2979c": {
+  "en": "Luchuka *(also)*",
+  "t": "ルチュカ *（ここにも）*"
+ },
+ "ce750140cfd2": {
+  "en": "100 to 200 cm",
+  "t": "100〜200 cm"
+ },
+ "cef2ffbc950a": {
+  "en": "*Salt water · Hash band 5 (Rarest).* The open sea south, toward the pole.",
+  "t": "*海水 · ハッシュバンド5（最もまれ）。* 極地へ向かう南の外海。"
+ },
+ "cf63eb2685ea": {
+  "en": "spring ×1.3, summer ×1.2, winter ×0.6",
+  "t": "春 ×1.3、夏 ×1.2、冬 ×0.6"
+ },
+ "cfd8b663f395": {
+  "en": "15 to 30 cm",
+  "t": "15〜30 cm"
+ },
+ "cfefaee1cb05": {
+  "en": "Tobilula *(also)*",
+  "t": "トビルラ *（ここにも）*"
+ },
+ "d0145d455902": {
+  "en": "1 to 4 pearls for one",
+  "t": "1匹1〜4パール"
+ },
+ "d083551fc6df": {
+  "en": "*Fresh water · Hash band 2 (Often).* Between Flatland and Bahyum; its north end reaches toward Fuhrair and Hifuna.",
+  "t": "*淡水 · ハッシュバンド2（多い）。* フラットランドとバヒュムのあいだ。北の端はフライアとヒフナのほうへ伸びる。"
+ },
+ "d0a6d1a3cc86": {
+  "en": "Day and night (the young; the big ones are left alone)",
+  "t": "昼も夜も（若いもの。大きいものには手を出さない）"
+ },
+ "d3647fe61416": {
+  "en": "summer ×1.5, winter ×0.5",
+  "t": "夏 ×1.5、冬 ×0.5"
+ },
+ "d3a9ccc1b9b0": {
+  "en": "**Piratu**",
+  "t": "**ピラトゥ**"
+ },
+ "d3aa3ee10627": {
+  "en": "6 to 40 pearls for one",
+  "t": "1匹6〜40パール"
+ },
+ "d3df1b4e1135": {
+  "en": "1 pearl for a handful",
+  "t": "ひとつかみ1パール"
+ },
+ "d3f12623c89c": {
+  "en": "A bait lasts one shift. Bait prices are the DM's: a pearl or two a bucket or jar.",
+  "t": "餌は1シフトもつ。餌の値段はDMが決める：バケツ一杯か瓶一つで1、2パール。"
+ },
+ "d6b5e2dcfdb1": {
+  "en": "Newland Crossing",
+  "t": "ニューランド航路"
+ },
+ "d7f1e9e6be52": {
+  "en": "**Trutawa**",
+  "t": "**トルタワ**"
+ },
+ "d7fcfa5d1822": {
+  "en": "summer ×1.3, winter ×0.4 (it sleeps in the mud)",
+  "t": "夏 ×1.3、冬 ×0.4（泥の中で眠る）"
+ },
+ "d8579ea80af2": {
+  "en": "Tainhamu",
+  "t": "タイニャム"
+ },
+ "d947eb8ddc11": {
+  "en": "150 to 250 cm",
+  "t": "150〜250 cm"
+ },
+ "d981f0d43839": {
+  "en": "2 to 6 pearls for one",
+  "t": "1匹2〜6パール"
+ },
+ "d9d89af754d9": {
+  "en": "Badwater",
+  "t": "バッドウォーター"
+ },
+ "db899b45a6a0": {
+  "en": "By day, best at dawn and dusk",
+  "t": "昼、夜明けと夕暮れがいちばん"
+ },
+ "de14739e599f": {
+  "en": "**Grubs**",
+  "t": "**地虫**"
+ },
+ "dfe3f65681c2": {
+  "en": "8 to 20 cm",
+  "t": "8〜20 cm"
+ },
+ "e23b2ba8afbf": {
+  "en": "Paid to a fisher",
+  "t": "漁師の受け取り"
+ },
+ "e2d2422f35f7": {
+  "en": "*Fresh water · Hash band 4 (Rare).* The top of Endlessboil's mountain.",
+  "t": "*淡水 · ハッシュバンド4（まれ）。* エンドレスボイルの山の頂。"
+ },
+ "e2f0ce1cecac": {
+  "en": "Zanfuku",
+  "t": "ザンフク"
+ },
+ "e3e2fe6c463f": {
+  "en": "1 to 2 pearls for one",
+  "t": "1匹1〜2パール"
+ },
+ "e48a190fa1cb": {
+  "en": "**Ptaina** *(stat block)*",
+  "t": "**プタイナ** *（データあり）*"
+ },
+ "e4ac59520002": {
+  "en": "10 to 400 pearls for one",
+  "t": "1匹10〜400パール"
+ },
+ "e501e1e86d01": {
+  "en": "Stormwater",
+  "t": "ストームウォーター"
+ },
+ "e60638c0cdbd": {
+  "en": "30 to 80 cm",
+  "t": "30〜80 cm"
+ },
+ "e655b0b54e47": {
+  "en": "**Galokamp**",
+  "t": "**ガロカンプ**"
+ },
+ "e6f0bd47794f": {
+  "en": "2,000 to 8,000 pearls for one (to a whale crew)",
+  "t": "1匹2,000〜8,000パール（捕鯨船の乗組員に）"
+ },
+ "e6f7da95667e": {
+  "en": "Tainhamu *(also)*",
+  "t": "タイニャム *（ここにも）*"
+ },
+ "e781bc26e75b": {
+  "en": "People keep live fish at home to look at: a barrel of water at first, then a bigger barrel, and a glass tank for those who can afford one. Some build ponds for their fish too. A live fish keeps in a bucket or a barrel of its own water for as long as someone changes it; that's how an Ambiru or a Galokamp reaches a buyer alive, and why a rich keeper might post a job for a pretty one.",
+  "t": "人々は眺めるために家で生きた魚を飼う：最初は水を張った樽、次はもっと大きな樽、余裕のある者はガラスの水槽。魚のために池を造る者もいる。生きた魚は、誰かが水を替えてやるかぎり、もといた水を入れたバケツや樽で生きている。アンビルやガロカンプが生きたまま買い手に届くのはそのためで、金持ちの愛好家がきれいな1匹を求めて仕事を出すこともある。"
+ },
+ "e7e9a97dba6d": {
+  "en": "Bagnazu *(also)*",
+  "t": "バグナズ *（ここにも）*"
+ },
+ "e8919b076845": {
+  "en": "Fishing takes a **shift** ([Travel by Circles](01%20-%20Travel%20by%20Circles.md)): it's one of the things a character can do instead of hunting or foraging. You need **fishing tackle** (the PHB's, 10 pearls) and, for anything past the shore, a boat.",
+  "t": "釣りには**シフト**一つかかる（[サークルで旅する](01%20-%20Travel%20by%20Circles.md)）：狩りや採集の代わりにキャラクターができることの一つだ。**釣り道具**（PHBのもの、10パール）と、岸より先で釣るなら船が要る。"
+ },
+ "e8cda8d7b791": {
+  "en": "**Tainhamu**",
+  "t": "**タイニャム**"
+ },
+ "e97f11881f1e": {
+  "en": "**Sabala**",
+  "t": "**サバラ**"
+ },
+ "ea7fc9d656c4": {
+  "en": "25 to 45 cm",
+  "t": "25〜45 cm"
+ },
+ "eb95d05b4878": {
+  "en": "summer ×1.2, winter ×0.8",
+  "t": "夏 ×1.2、冬 ×0.8"
+ },
+ "ec443a8fafe7": {
+  "en": "**Tobilula**",
+  "t": "**トビルラ**"
+ },
+ "ed2a39546c44": {
+  "en": "Sold by the jar at Deltacross's docks, and nowhere else",
+  "t": "デルタクロスの波止場で瓶売り。ほかでは売っていない"
+ },
+ "ee95559e2e21": {
+  "en": "Salauo",
+  "t": "サラウオ"
+ },
+ "f0d32f8f4be0": {
+  "en": "Luchuka, Rusiara, Botoruka and Tarukapa, and Fihi on Lukewarm Lake",
+  "t": "ルチュカ、ルシアラ、ボトルカ、タルカパ、そしてルークウォーム湖のフィヒ"
+ },
+ "f18e04607c74": {
+  "en": "6 to 15 cm",
+  "t": "6〜15 cm"
+ },
+ "f206e68142a6": {
+  "en": "At night, any fish can be **Hash**. Roll the water's **Hash band** on the [Hash roll](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna) for each fish caught in the Night or Graveyard shift. A Hash fish is about **twice the size** of the plain fish, bites only at night and the same all year (seasons don't change it), and isn't food: nobody buys it to eat. Some markets buy one as a **trophy**, a **Cruro** will barter for one at about half the plain fish's worth (not every Cruro wants to eat it), and every Forway embassy pays a **Hash bounty** on proof, because Hash fish damage the ecology that hunters and fishers live on. Adventurers fish for the big ones on purpose. A handful become **legends**, 150% to 200% the size of an adult: see the Hash roll.",
+  "t": "夜にはどんな魚も**ハッシュ**でありうる。夜か深夜のシフトに釣れた魚ごとに、[ハッシュのロール](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)でその水域の**ハッシュバンド**を振る。ハッシュの魚は普通の魚の約**2倍の大きさ**で、夜にしか食いつかず、一年中同じ（季節で変わらない）。食べ物ではない：食べるために買う者はいない。**戦利品**として買う市場もあり、**クルロ**は普通の魚の約半値で物々交換してくれ（クルロなら誰でも食べたがるわけではない）、フォーウェイの大使館はどこでも証拠と引き換えに**ハッシュの賞金**を払う。ハッシュの魚は、狩人や漁師が頼る生態系を傷つけるからだ。冒険者は大物をわざわざ狙う。ごくわずかが**伝説**になり、成魚の150%〜200%の大きさになる：ハッシュのロールを参照。"
+ },
+ "f2621e91633a": {
+  "en": "The swamp's mud and carrion eaters, Bagnazu and Topiela, and the Piraspa and Piratu that hunt them",
+  "t": "沼の泥や死肉を食べるバグナズとトピエラ、それを狩るピラスパとピラトゥ"
+ },
+ "f38ae11fea33": {
+  "en": "40 to 110 cm",
+  "t": "40〜110 cm"
+ },
+ "f484638cc8af": {
+  "en": "*Fresh water · Hash band 3 (Sometimes).* The rivers through the forests west and south of Forway.",
+  "t": "*淡水 · ハッシュバンド3（ときどき）。* フォーウェイの西と南の森を抜ける川。"
+ },
+ "f562493db987": {
+  "en": "6 to 20 pearls for one (few go up the mountain to fish)",
+  "t": "1匹6〜20パール（釣りに山を登る者は少ない）"
+ },
+ "f60c61d0316f": {
+  "en": "Magatum *(also)*",
+  "t": "マガトゥム *（ここにも）*"
+ },
+ "f64d0414e5fc": {
+  "en": "Seasons (how often it bites next to a normal day)",
+  "t": "季節（普段の日と比べた食いつき）"
+ },
+ "f678584e99e8": {
+  "en": "Cut up from your own Dock Sanbi (\"the only thing it's really good for\")",
+  "t": "自分で釣ったドック・サンビを切ったもの（「本当に役に立つのはそれだけ」）"
+ },
+ "f7682aad8f77": {
+  "en": "Ambiru",
+  "t": "アンビル"
+ },
+ "f7aba7aeb032": {
+  "en": "same all year",
+  "t": "一年中同じ"
+ },
+ "f878bb3a3597": {
+  "en": "Fish",
+  "t": "魚"
+ },
+ "f891818c2a9c": {
+  "en": "Fogwater",
+  "t": "フォグウォーター"
+ },
+ "f8e232d7a050": {
+  "en": "Day and night",
+  "t": "昼も夜も"
+ },
+ "faf81d7d9fc5": {
+  "en": "3 to 8 pearls for one dead, 15 to 40 alive",
+  "t": "死んだもの1匹3〜8パール、生きていれば15〜40"
+ },
+ "fc80fb8aba73": {
+  "en": "At night (it's always night down there)",
+  "t": "夜（下のほうはいつも夜）"
+ },
+ "fd54a02645a4": {
+  "en": "Rakili",
+  "t": "ラキリ"
+ },
+ "fd98c2a04200": {
+  "en": "**Dugoshi**",
+  "t": "**ドゥゴシ**"
+ },
+ "fdcd4ddf3c72": {
+  "en": "**Nutaranha**",
+  "t": "**ヌタランニャ**"
+ },
+ "fe0c6f430670": {
+  "en": "2 to 6 m (shell)",
+  "t": "2〜6 m（甲羅）"
+ },
+ "fe5775ca6ad6": {
+  "en": "*Salt water · Hash band 4 (Rare).* In front of Sanbi, from Northpoint past Saltwater to Fastwater, and the inlet up to Fostwater.",
+  "t": "*海水 · ハッシュバンド4（まれ）。* サンビの正面、ノースポイントからソルトウォーターを過ぎてファストウォーターまで、そしてフォストウォーターまでの入り江。"
+ },
+ "feabaedaf6d5": {
+  "en": "150 to 300 cm",
+  "t": "150〜300 cm"
+ },
+ "ff14fc143246": {
+  "en": "*Salt water · Hash band 5 (Rarest).* South and east of Triangle.",
+  "t": "*海水 · ハッシュバンド5（最もまれ）。* トライアングルの南と東。"
+ },
+ "ffab0666ec68": {
+  "en": "**Lure Glow Gel** (Tier I, on a lure)",
+  "t": "**ルアー・グロウ・ジェル**（ティアI、ルアーに）"
+ }
+}

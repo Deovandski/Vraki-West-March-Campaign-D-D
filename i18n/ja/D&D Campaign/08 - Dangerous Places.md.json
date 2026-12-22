@@ -7,6 +7,10 @@
   "en": "**Mood track (1–6).** At the start of each in-world day, roll a d6: on a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day they spend there.",
   "t": "**機嫌の段階（1–6）。** 作中の毎日のはじめにd6を振る：1なら機嫌が1下がり、6なら1上がる。城の中で戦う一行がいると、そこで過ごした日ごとに1上がる。"
  },
+ "0ba60257ad48": {
+  "en": "Its beasts keep to the cold, as if guarding something. Leftover experiments and the lack of people make it a strange land where Hash develops more.",
+  "t": "魔獣は何かを守るように寒さの中にとどまっている。実験の名残と人の少なさが、ハッシュの育ちやすい奇妙な土地にしている。"
+ },
  "0c814187591b": {
   "en": "Nari Caverns (under Blood)",
   "t": "ナリ・カヴァーンズ（ブラッドの地下）"
@@ -63,6 +67,10 @@
   "en": "**Gandew law:** any dispute can become a duel. Refuse and you lose face — and in Gandew, face matters.",
   "t": "**ガンデューの法：** どんな争いも決闘になりうる。断れば面目を失う — そしてガンデューでは面目がものを言う。"
  },
+ "47a449631da4": {
+  "en": "Basically abandoned, but about 2,500 people still live there.",
+  "t": "ほぼ打ち捨てられているが、今も約2,500人が住んでいる。"
+ },
  "488aff06b94b": {
   "en": "**Noise:** every loud action (combat, explosions, shouting) — roll a d6; on a 1 the worms stir and the cavern **quakes** (DC 13 Dex save or 2d6 bludgeoning and knocked prone).",
   "t": "**物音：** 大きな音を立てる行動（戦闘、爆発、叫び声）のたびにd6を振る。1が出ると虫たちが身じろぎし、洞窟が**揺れる**（DC 13の【敏捷力】セーヴに失敗すると2d6の殴打を受け、伏せ状態になる）。"
@@ -78,6 +86,10 @@
  "585cdf11ff4a": {
   "en": "Grumpy",
   "t": "不機嫌"
+ },
+ "5bfd035cdadf": {
+  "en": "The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **\"Today's Castle Mood\"** every morning.",
+  "t": "城（**気分屋の城**とも呼ばれる）は生きていて、気分屋で、今もブライエスの実験を続けている。周りで活動する盗賊はウッドピープルの盗賊団だ。バヒュム村は毎朝 **「今日の城の機嫌」** を掲示する。"
  },
  "5f63c7cf5839": {
   "en": "Walking Flesh hunt intruders; traps arm",
@@ -119,10 +131,6 @@
   "en": "**Walking Heart stones** grow here. A character who implants one (via a scientist willing to do it) becomes undead: no eating/breathing/sleep, recovers SP only through strong emotion or stabbing nari stones into the chest, takes the stone's color powers (+2 to one ability, −2 to another, per the color table in the World Lore) and its emotional flaw. **Can't be revived.** Forway treats them as soul dead and wanted.",
   "t": "**ウォーキングハートの石**はここで育つ。（引き受けてくれる科学者の手で）それを埋め込んだキャラクターはアンデッドになる：食べず、息をせず、眠らず、SPは強い感情か、ナリストーンを胸に突き刺すことでしか回復しない。石の色の力（World Loreの色の表に従い、ある能力値に+2、別の能力値に−2）と、その感情の欠点を得る。**蘇生できない。** フォーウェイは魂の死を迎えた指名手配者として扱う。"
  },
- "90ca8855e6ca": {
-  "en": "The castle is alive, moody, and still running Buhraies experiments. Bahyum village posts **\"Today's Castle Mood\"** every morning.",
-  "t": "城は生きていて、気分屋で、今もブライエスの実験を続けている。バヒュム村は毎朝 **「今日の城の機嫌」** を掲示する。"
- },
  "90d4906e4123": {
   "en": "**Lukewarm Lake:** Fihi big enough to drag a person under (use Fihi stats ×2 HP, swallow on a crit).",
   "t": "**ぬるま湖：** 人を水中に引きずり込めるほど大きなフィヒ（フィヒのデータをHP 2倍で使い、クリティカルで丸のみ）。"
@@ -150,6 +158,10 @@
  "9cec11d2ea5a": {
   "en": "**Harming a Nari Worm or its eggs** is a crime punishable by exile to Hifuna. The Nari Extraction Coordination Office in Blood investigates every death.",
   "t": "**ナリワームやその卵を傷つける**ことは、ヒフナへの追放で罰せられる犯罪だ。ブラッドのナリ採掘調整局がすべての死を調べる。"
+ },
+ "a68db4d6a1f1": {
+  "en": "On the website's [travel map](../Maps/README.md), tick the **Danger types** layer in the map's Layers list to see where bandits or nature are the danger along each road, and how often Hash shows (its bands, 1 Most to 5 Rarest); a road circle's notes show its danger too.",
+  "t": "ウェブサイトの[旅の地図](../Maps/README.md)で、地図のレイヤーの一覧の**危険の種類**をチェックすると、道ごとに盗賊と自然のどちらが危険か、ハッシュがどれくらい出るか（1 最多から5 最もまれまでのバンド）がわかる。道のサークルの説明にも危険度が出る。"
  },
  "b1ec4d793ba7": {
   "en": "Without a Sweet Sting costume (Blood and Sweetlake tailors, 2 amethysts), every hour near the nest: 1d4 Sweet Sting workers attack.",

@@ -31,6 +31,10 @@
   "en": "Making an Adventurer",
   "t": "创建冒险者"
  },
+ "13efc89c964e": {
+  "en": "**Tall Darfaries** (if you chose Large). You take up a 10-ft square and have to squeeze through spaces narrower than that (as in 5e), and you can't ride a Medium or Large mount. Your reach and your weapons' damage stay as a Medium creature's.",
+  "t": "**高大的达尔法里斯**（如果你选择了大型）。你占据10尺见方的空间，必须挤过比这更窄的地方（与5e相同），而且不能骑乘中型或大型坐骑。你的触及范围和武器伤害仍与中型生物相同。"
+ },
  "158dd47ad88f": {
   "en": "Companions instead of pets",
   "t": "是伙伴，不是宠物"
@@ -138,10 +142,6 @@
  "50df7a6f2daf": {
   "en": "1 **Amethyst** (50 pearls)",
   "t": "1 **阿米西斯特**（50珀尔）"
- },
- "5243ee017081": {
-  "en": "**Size** Medium (2–2.5 m tall). **Speed** 30 ft.",
-  "t": "**体型** 中型（身高2–2.5米）。**速度** 30尺。"
  },
  "5443e491030b": {
   "en": "Amethyst",
@@ -322,6 +322,10 @@
  "ca57581358e7": {
   "en": "**Sterile & Short-lived.** Flavor only: Sorefaries grow senile in their thirties.",
   "t": "**不育且短寿。** 仅为背景设定：索雷法里斯三十多岁就会变得老糊涂。"
+ },
+ "cbe79768f8cd": {
+  "en": "**Size** Medium or Large. Adults stand about 2.2 to 3.4 m tall, some nearly twice as tall as a human. Up to about 2.4 m (like Hiromi, 232 cm) you're Medium; taller, you can choose Large. **Speed** 30 ft.",
+  "t": "**体型** 中型或大型。成年人身高约2.2至3.4米，有些几乎是人类的两倍高。约2.4米以下（比如弘美，232厘米）为中型；再高的话，你可以选择大型。**速度** 30尺。"
  },
  "cdd56a55cf48": {
   "en": "7. Ranks and levels",

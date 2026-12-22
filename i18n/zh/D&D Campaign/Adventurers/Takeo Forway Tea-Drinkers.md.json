@@ -11,10 +11,6 @@
   "en": "Takeo Forway Tea-Drinkers — Level 3 Rogue (Inquisitive)",
   "t": "武雄·福威·蒂德林克斯——3级游荡者（审判者）"
  },
- "119f0a1c469e": {
-  "en": "**People:** Human (looks Darfaries — tall, big tusks — but has no Darfaries veins) · **Class:** Rogue · **Background:** Guild Muscle (Tea-Drinkers) · **Alignment:** Lawful Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 4",
-  "t": "**种族：** 人类（看起来像达尔法里斯——高个子、大獠牙——但没有达尔法里斯血管） · **职业：** 游荡者 · **背景：** 公会打手（蒂德林克斯） · **阵营：** 守序中立 · **级别：** 珀尔\n**界面：** 达尔法里斯 · **灵魂点数：** 4"
- },
  "24a0c5096373": {
   "en": "**Dark Side.** Lie to him and the politeness ends. When his Insight catches someone's lie, he has advantage on attacks and Intimidation checks against that creature until the end of the scene. Once he starts questioning someone, stopping takes a DC 12 Wisdom save.",
   "t": "**阴暗面。** 对他撒谎，礼貌就到头了。当他的洞悉识破某人的谎言时，直到这一幕结束，他对那个生物的攻击和威吓检定具有优势。一旦他开始审问某人，要停下来需要一次DC 12感知豁免。"
@@ -34,6 +30,10 @@
  "6c865c4df135": {
   "en": "Rogue Features",
   "t": "游荡者特性"
+ },
+ "9c0b506db11d": {
+  "en": "**People:** Human (looks Darfaries — tall, big tusks — but has no Darfaries veins) · **Class:** Rogue · **Background:** Guild Muscle (Tea-Drinkers) · **Alignment:** Lawful Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 4 · **Height:** 244 cm",
+  "t": "**种族：** 人类（看起来像达尔法里斯——高个子、大獠牙——但没有达尔法里斯血管） · **职业：** 游荡者 · **背景：** 公会打手（蒂德林克斯） · **阵营：** 守序中立 · **级别：** 珀尔\n**界面：** 达尔法里斯 · **灵魂点数：** 4 · **身高：** 244厘米"
  },
  "a3c24e61756d": {
   "en": "Features & Traits",

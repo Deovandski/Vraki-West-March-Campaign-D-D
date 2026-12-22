@@ -47,6 +47,10 @@
   "en": "**Cargo: Nari Gels to Waterfall** — Fragile, expensive, and someone wants them. 6 amethysts.",
   "t": "**Carga: geles de nari a Waterfall** — Frágiles, caros, y alguien los quiere. 6 amethysts."
  },
+ "17111bf588cd": {
+  "en": "**PPs Problem** — PPs vigilantes beat a man half to death. He might have deserved it. Investigate. 3 aquamarines.",
+  "t": "**El problema de las PPs** — Unas justicieras de las PPs han dejado medio muerto a un hombre. Puede que se lo mereciera. Investiga. 3 aquamarines."
+ },
  "19f126e731b5": {
   "en": "Quest types by rank",
   "t": "Tipos de misión por rango"
@@ -83,6 +87,10 @@
   "en": "**The Forest That Eats People** — Travelers keep vanishing overnight in a southern forest. 6 aquamarines.",
   "t": "**El bosque que se come a la gente** — Los viajeros siguen desapareciendo de la noche a la mañana en un bosque del sur. 6 aquamarines."
  },
+ "320aa269dad3": {
+  "en": "**Bandit Traps on the Delta** — Set traps on the trails around Deltacross where Beer Balls bandits rob travelers. 4 amethysts.",
+  "t": "**Trampas para bandidos en el Delta** — Pon trampas en los senderos alrededor de Deltacross, donde bandidos de los Beer Balls roban a los viajeros. 4 amethysts."
+ },
  "32759c5067f7": {
   "en": "**Lighthouse Duty** — Cliffbay's keeper broke a leg; keep the fost stone wet for a week. Something keeps knocking on the door at night. 40 pearls.",
   "t": "**Turno de faro** — El farero de Cliffbay se rompió una pierna; mantén húmeda la piedra fost durante una semana. Algo llama a la puerta todas las noches. 40 pearls."
@@ -90,10 +98,6 @@
  "38e9a2f48365": {
   "en": "Every embassy's Floor 1 has a **quest board**. Quests are contracts: sign with your blood, agree to the **deadline**, and the embassy will send a search party if you don't come back. The captain announces new quests every evening at **Monnalow**.",
   "t": "La planta 1 de cada embajada tiene un **tablón de misiones**. Las misiones son contratos: firma con tu sangre, acepta el **plazo**, y la embajada enviará una partida de búsqueda si no vuelves. El capitán anuncia las misiones nuevas cada tarde a **Monnalow**."
- },
- "3a2bca99734c": {
-  "en": "**Pussy Power Problem** — Pussy Power vigilantes beat a man half to death. He might have deserved it. Investigate. 3 aquamarines.",
-  "t": "**El problema de Pussy Power** — Unas justicieras de Pussy Power han dejado medio muerto a un hombre. Puede que se lo mereciera. Investiga. 3 aquamarines."
  },
  "3adaf1aecd21": {
   "en": "**Road Crew Escort** — Watch road maintainers clearing the Long Bridge road; Wozens hunt there at night. 50 pearls.",
@@ -114,10 +118,6 @@
  "4474716fd65a": {
   "en": "Add loot: Bagarisa meat and hides, Wood People vines and wood, chitin, rare nari gel ingredients (Koalin parts are illegal!), bandit stashes (surrender them to Forway for investigation… or don't).",
   "t": "Añade botín: carne y pieles de Bagarisa, lianas y madera de Wood People, quitina, ingredientes raros de geles de nari (¡las partes de Koalin son ilegales!), alijos de bandidos (entrégalos a Forway para la investigación… o no)."
- },
- "4a3239eb6639": {
-  "en": "**Lansha Herd** — A Lansha herd is trampling Cruro-border farms. 5 amethysts.",
-  "t": "**Manada de Lanshas** — Una manada de Lanshas está pisoteando granjas de la frontera cruro. 5 amethysts."
  },
  "50150b6c8f89": {
   "en": "**Hifuna Control** — Something Hash crawled down from Hifuna near Tastyleaf. 5 aquamarines.",
@@ -187,10 +187,6 @@
   "en": "**Kidnapped Courtroom Apprentice** — Ransom note, no badge, a trail into Ganyrami. 7 aquamarines.",
   "t": "**Aprendiz de la corte secuestrado** — Nota de rescate, sin insignia, un rastro hacia Ganyrami. 7 aquamarines."
  },
- "82f30e86b10c": {
-  "en": "**Koalin Problem** — Farmers in the eastern grasslands are losing their minds. Do NOT harvest the brains. 8 amethysts.",
-  "t": "**El problema del Koalin** — Los granjeros de las praderas del este están perdiendo la cabeza. NO cosechéis los cerebros. 8 amethysts."
- },
  "82f6c08644d7": {
   "en": "**Red Winga Runaway** — A choker-wearing girl begs for protection. Red Winga has a contract. So does Forway. 4 aquamarines (or nothing, depending on whose side you take).",
   "t": "**La fugada de Red Winga** — Una chica con gargantilla suplica protección. Red Winga tiene un contrato. Forway también. 4 aquamarines (o nada, según de qué lado te pongas)."
@@ -198,6 +194,10 @@
  "84be65baf404": {
   "en": "**Blue Wozens Den** — Find and raid the Blue Wozens' hidden den between Forway and Sanbi. 6 aquamarines.",
   "t": "**La guarida de los Blue Wozens** — Encuentra y asalta la guarida escondida de los Blue Wozens entre Forway y Sanbi. 6 aquamarines."
+ },
+ "84fb6f2b4e7d": {
+  "en": "**Koalin Problem** — Farmers by the Sanbi forests are losing their minds. Do NOT harvest the brains. 8 amethysts.",
+  "t": "**El problema del Koalin** — Los granjeros junto a los bosques de Sanbi están perdiendo la cabeza. NO cosechéis los cerebros. 8 amethysts."
  },
  "85c565555c57": {
   "en": "**Winga Wrangle** — A courier Winga escaped. Don't kill it (that's a crime). 1 amethyst.",
@@ -230,10 +230,6 @@
  "9a5b47656d13": {
   "en": "**Archeologist Escort: Fuhrair** — Guard a historian climbing to the snow houses. 5 aquamarines.",
   "t": "**Escolta de arqueólogo: Fuhrair** — Protege a un historiador que sube a las casas de nieve. 5 aquamarines."
- },
- "9a63316724d4": {
-  "en": "**Pearl:** Soul Energy Assist, Fauna Hunting, Construction Assistance, Lighthouse Assistance, Area Surveillance (around cities), Message Spreader, Road Maintenance, Soreno pest control.",
-  "t": "**Pearl:** Ayuda con energía del alma, Caza de fauna, Ayuda en construcción, Ayuda en faros, Vigilancia de zona (alrededor de las ciudades), Pregonero, Mantenimiento de caminos, control de plagas de Soreno."
  },
  "9a7a2f37207b": {
   "en": "**Aquamarine:** Bandit Extermination, Personal Protection, Adventurer Hunter/Rescuer (search parties), Archeologist Assistance, Bahyum control, Hifuna control, Black Magina shutdown.",
@@ -278,10 +274,6 @@
  "ac1bbc8eec8d": {
   "en": "Big",
   "t": "Grande"
- },
- "b011d4e0f3c1": {
-  "en": "**Bandit Traps on the Delta** — Set traps on the trails around Deltacross where Beer Balls copycats rob travelers. 4 amethysts.",
-  "t": "**Trampas para bandidos en el Delta** — Pon trampas en los senderos alrededor de Deltacross, donde imitadores de los Beer Balls roban a los viajeros. 4 amethysts."
  },
  "b157f3eef49e": {
   "en": "**Failure:** fail a quest or miss the deadline without a good reason and you owe a penalty equal to **10% of the reward**. Lose a borrowed badge on a Missing Person quest and you owe **10× the reward**.",
@@ -363,6 +355,10 @@
   "en": "20–60 pearls",
   "t": "20–60 pearls"
  },
+ "dc2d8012adde": {
+  "en": "**Lansha Herd** — A Lansha herd is stripping the crops and trees of Cruro-border farms. 5 amethysts.",
+  "t": "**Manada de Lanshas** — Una manada de Lanshas está dejando peladas las cosechas y los árboles de las granjas de la frontera cruro. 5 amethysts."
+ },
  "dc4441201127": {
   "en": "6–10 amethysts",
   "t": "6–10 amethysts"
@@ -374,6 +370,10 @@
  "e05439939503": {
   "en": "**Fihi Fishing** — Lukewarm Lake's Fihi ate a fisher. Get the fisher's badge back. 6 amethysts.",
   "t": "**Pesca de Fihi** — Los Fihi del Lago Templado se comieron a un pescador. Recupera su insignia. 6 amethysts."
+ },
+ "e06f5f9baa94": {
+  "en": "**Pearl:** Soul Energy Assist, Fauna Hunting, Construction Assistance, Lighthouse Assistance, Area Surveillance (around cities), Message Spreader, Road Maintenance, Soreno pest control, fishing jobs ([Fishing](11%20-%20Fishing.md#fishing-jobs)).",
+  "t": "**Pearl:** Ayuda con energía del alma, Caza de fauna, Ayuda en construcción, Ayuda en faros, Vigilancia de zona (alrededor de las ciudades), Pregonero, Mantenimiento de caminos, control de plagas de Soreno, trabajos de pesca ([Pesca](11%20-%20Fishing.md#fishing-jobs))."
  },
  "e2c025692149": {
   "en": "3–5 sapphires",

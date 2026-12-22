@@ -31,6 +31,10 @@
   "en": "Making an Adventurer",
   "t": "모험가 만들기"
  },
+ "13efc89c964e": {
+  "en": "**Tall Darfaries** (if you chose Large). You take up a 10-ft square and have to squeeze through spaces narrower than that (as in 5e), and you can't ride a Medium or Large mount. Your reach and your weapons' damage stay as a Medium creature's.",
+  "t": "**키 큰 다르파리에스**(대형을 골랐다면). 10피트 칸을 차지하고 그보다 좁은 곳은 비집고 지나가야 하며(5판과 같음), 중형이나 대형 탈것은 탈 수 없다. 간격과 무기 피해는 중형 크리처와 같다."
+ },
  "158dd47ad88f": {
   "en": "Companions instead of pets",
   "t": "애완동물이 아닌 동료"
@@ -138,10 +142,6 @@
  "50df7a6f2daf": {
   "en": "1 **Amethyst** (50 pearls)",
   "t": "1 **애머시스트**(50 펄)"
- },
- "5243ee017081": {
-  "en": "**Size** Medium (2–2.5 m tall). **Speed** 30 ft.",
-  "t": "**크기** 중형(키 2–2.5 m). **이동속도** 30피트."
  },
  "5443e491030b": {
   "en": "Amethyst",
@@ -322,6 +322,10 @@
  "ca57581358e7": {
   "en": "**Sterile & Short-lived.** Flavor only: Sorefaries grow senile in their thirties.",
   "t": "**불임과 짧은 수명.** 분위기용 설정: 소레파리에스는 서른 즈음에 노망이 든다."
+ },
+ "cbe79768f8cd": {
+  "en": "**Size** Medium or Large. Adults stand about 2.2 to 3.4 m tall, some nearly twice as tall as a human. Up to about 2.4 m (like Hiromi, 232 cm) you're Medium; taller, you can choose Large. **Speed** 30 ft.",
+  "t": "**크기** 중형 또는 대형. 성인의 키는 약 2.2~3.4 m이고, 인간의 거의 두 배인 이도 있다. 약 2.4 m까지(히로미의 232 cm처럼)는 중형이고, 그보다 크면 대형을 고를 수 있다. **이동속도** 30피트."
  },
  "cdd56a55cf48": {
   "en": "7. Ranks and levels",

@@ -3,6 +3,10 @@
   "en": "Lighthouses",
   "t": "المنارات"
  },
+ "0917d4d44ecb": {
+  "en": "**Woodland** — dense forest west of Sweetlake full of Trunk People that grow more aggressive the farther south-west you go, as if trained to keep humans out.",
+  "t": "**وودلاند** — غابة كثيفة غرب سويت ليك مليئة بالترانك بيبول الذين تزداد عدوانيتهم كلما توغلت جنوبًا غربًا، كأنهم دُرّبوا على إبعاد البشر."
+ },
  "0e02a4ec591b": {
   "en": "Adventure sites",
   "t": "مواقع المغامرة"
@@ -19,10 +23,6 @@
   "en": "**Endlessboil** — a forever-boiling lake on Endlessfog's mountain, made by the Buhraies to change the island's climate.",
   "t": "**إندلس بويل** — بحيرة تغلي إلى الأبد على جبل إندلس فوغ، صنعها البورايس لتغيير مناخ الجزيرة."
  },
- "273474790b6f": {
-  "en": "**Woodland** — dense forest west of Sweetlake full of Tree Trunks (Trunk People) that grow more aggressive the farther south-west you go, as if trained to keep humans out.",
-  "t": "**وودلاند** — غابة كثيفة غرب سويت ليك مليئة بجذوع الأشجار (الترانك بيبول) التي تزداد عدوانية كلما توغلت جنوبًا غربًا، كأنها دُرّبت على إبعاد البشر."
- },
  "301d35755c53": {
   "en": "**Aldemeri** — once the biggest livestock and farm region of the ancients; now ruined plains with bandits, Cruros and small farming villages.",
   "t": "**ألديميري** — كانت يومًا أكبر منطقة مواشٍ وزراعة لدى القدماء؛ وهي الآن سهول خربة فيها قطّاع طرق وكرورو وقرى زراعية صغيرة."
@@ -34,6 +34,10 @@
  "3cb35e966e94": {
   "en": "**Nari Caverns** (under Blood) — home of the protected **Nari Worms**. Noise causes tremors. The **Deep Hole Chamber** is rumored to hold the Queen Nari Worm and chunks of every mineral.",
   "t": "**كهوف ناري** (تحت بلاد) — موطن **ديدان الناري** المحمية. الضجيج يسبب هزات. ويُشاع أن **حجرة الحفرة العميقة** تضم ملكة ديدان الناري وكتلًا من كل معدن."
+ },
+ "5256fdafd57e": {
+  "en": "**Forway villages:** Lakeeye (south-east of Forway, near Likenia), Likenia (west of Northpoint; a lighthouse), Long Bridge (a very long bridge on the Forway road; elder Tomanius), **Rebula** (walled village deep in the forest; wood carver Nailah and elder Severino).\n**Freeish region:** Banhia (to-go food stalls on the Deltacross road), Fiera's Hut (an old lady's tradition of caring for every traveler; famous pies), Fork Point (river confluence), Jack Wood (earlier residents blocked roads with trees to rob wagons), Minala and New Freeish (flood every spring; houses on stilts), Old Village (very old, very inbred), Cliffbay, Cocona Island, Ganyrami Bay and Winga Beak (lighthouses), Bagarisa Hut, Magina Farm (don't ask).\n**By Sweetlake:** Byblood and Bysun, Sweetlake's two shore villages, the connecting points between the road and the lake's islands (Byblood toward Blood, where the road to Blood crosses the lake; Bysun on the other side, toward Sundeath; see Cities).\n**Gandew region:** Broken Tip (near Flatland; once a bandit nest flattened by adventurers. Its bandits weren't special or big, and worked Flatland, Sundeath and the roads into Forway, but adventurers still gloat about it).\n**Tolerideme region:** Bahyum village (castle mood tracker), Broken Redtree (north; walled with fost-stone-paralyzed Wood People), and fourteen vassal villages that act as extensions of the kingdom: Tobame, Tocame, Todame, Tofame, Togame, Tohame, Tojame, Tolame, Tomame, Toname, Topame, Torame, Tosame, Totame. Totame was the Fallen Tree's HQ until Forway took it over.\n**Sanbi region:** Fostwater (harbor water glows when salt and fresh water mix), Fastwater, Northpoint, Saltwater, Rich Island and Foggy Point (lighthouses), Fishing Tree, Dead Fish, Sanbi East (the Smith father and son are terrible at their job), Green Sea (chief Tupinamba, old and blunt: if he says it's shit, it is), Depoint (chief Manbola, chill old lady), Otherside (on the island across the bay), Sandwich (nobody knows why it's called that).",
+  "t": "**قرى فورواي:** ليك آي (جنوب شرق فورواي، قرب ليكينيا)، وليكينيا (غرب نورثبوينت؛ منارة)، ولونغ بريدج (جسر طويل جدًا على طريق فورواي؛ الشيخ تومانيوس)، و**ريبولا** (قرية مسوّرة في عمق الغابة؛ النحّاتة نايلة والشيخ سيفيرينو).\n**إقليم فريئيش:** بانيا (أكشاك طعام سفري على طريق دلتاكروس)، وكوخ فييرا (تقليد سيدة عجوز في رعاية كل مسافر؛ فطائر شهيرة)، وفورك بوينت (ملتقى الأنهار)، وجاك وود (كان سكانها السابقون يسدّون الطرق بالأشجار لسرقة العربات)، ومينالا ونيو فريئيش (تغرقان كل ربيع؛ بيوت على ركائز)، وأولد فيليدج (قديمة جدًا، وزواج الأقارب فيها كثير جدًا)، وكليفباي، وجزيرة كوكونا، وخليج غانيرامي ووينغا بيك (منارات)، وكوخ باغاريسا، ومزرعة ماجينا (لا تسأل).\n**عند سويت ليك:** بايبلاد وبايصن، قريتا شاطئ سويت ليك، نقطتا الوصل بين الطريق وجزر البحيرة (بايبلاد نحو بلاد، حيث يعبر الطريق إلى بلاد البحيرة؛ وبايصن على الجانب الآخر، نحو صنديث؛ انظر المدن).\n**إقليم غانديو:** بروكن تيب (قرب فلاتلاند؛ كانت وكرًا لقطّاع الطرق سوّاه المغامرون بالأرض. لم يكن قطّاع الطرق فيها مميزين ولا كبارًا، وكانوا يعملون في فلاتلاند وصنديث والطرق المؤدية إلى فورواي، لكن المغامرين ما زالوا يتباهون بذلك).\n**إقليم توليريديمي:** قرية باهيوم (مؤشر مزاج القلعة)، وبروكن ريدتري (في الشمال؛ مسوّرة بوود بيبول مشلولين بحجر فوست)، وأربع عشرة قرية تابعة تعمل امتدادًا للمملكة: توبامي، توكامي، تودامي، توفامي، توغامي، توهامي، توجامي، تولامي، تومامي، تونامي، توبامي (Topame)، تورامي، توسامي، توتامي. كانت توتامي مقر فولن تري حتى استولت عليها فورواي.\n**إقليم سانبي:** فوستووتر (يتوهج ماء الميناء حين يختلط المالح بالعذب)، وفاستووتر، ونورثبوينت، وسولتووتر، وجزيرة ريتش وفوغي بوينت (منارات)، وفيشينغ تري، وديد فيش، وسانبي إيست (الأب والابن سميث سيئان جدًا في عملهما)، وغرين سي (الزعيم توبينامبا، عجوز وصريح: إن قال إنها قذارة فهي قذارة)، وديبوينت (الزعيمة مانبولا، عجوز هادئة)، وأذرسايد (على الجزيرة المقابلة عبر الخليج)، وساندويتش (لا أحد يعرف لماذا سُمّيت كذلك)."
  },
  "5ed08b267d5f": {
   "en": "Villages",
@@ -47,21 +51,17 @@
   "en": "**Lishin** — the old Lishies city under Forway: an ancient four-story building, an ancient plaza, fighting pits (some flooded, some still used \"the Lishin way\").",
   "t": "**ليشين** — مدينة الليشيس القديمة تحت فورواي: مبنى قديم من أربعة طوابق، وساحة قديمة، وحفر قتال (بعضها غمرته المياه، وبعضها ما زال يُستخدم «على طريقة ليشين»)."
  },
+ "7c90c0b81cdf": {
+  "en": "**Buhraies Plains** (the plateau north-east of Forway) — a 2 km-high cliff-plateau raised by the Buhraies; erosion doesn't touch it, soul energy does. Covered in pink-red **Wood People** forests. The **East Dip** collapsed long ago (how humans escaped); the **South Dip** road was blown up in 572 A.G. New roads were built into the cliff side near the old ones; the Forway to Bahyum road climbs it.",
+  "t": "**سهول بورايس** (الهضبة شمال شرق فورواي) — هضبة جرفية بارتفاع 2 كم رفعها البورايس؛ لا يمسّها التآكل، لكن طاقة الروح تمسّها. تغطيها غابات **الوود بيبول** الوردية الحمراء. انهار **المنحدر الشرقي** منذ زمن بعيد (وهكذا هرب البشر)؛ ونُسف طريق **المنحدر الجنوبي** في 572 A.G. وبُنيت طرق جديدة في جانب الجرف قرب القديمة؛ وطريق فورواي إلى باهيوم يصعده."
+ },
  "82583182a1a4": {
   "en": "Roads",
   "t": "الطرق"
  },
- "863f472b501a": {
-  "en": "**Fuhrair** — the largest Fuhraies city, empty and too cold to live in. Doorless snow houses linked by tunnels; Forway science stations hidden around. Valuables and dangers for those who climb.",
-  "t": "**فورير** — أكبر مدن الفورايس، خالية وأبرد من أن يُعاش فيها. بيوت ثلجية بلا أبواب تربطها أنفاق؛ ومحطات علمية لفورواي مخبأة في الأرجاء. نفائس وأخطار لمن يتسلق."
- },
  "945bc115b0ea": {
   "en": "**Sweetlake Sweet Sting Nest** — an island of giant bee nests and huge flowers. Deadly unless you wear a Sweet Sting costume.",
   "t": "**عش سويت ستينغ في سويت ليك** — جزيرة من أعشاش نحل عملاقة وأزهار هائلة. قاتلة ما لم ترتدِ زيّ سويت ستينغ."
- },
- "97c18b525106": {
-  "en": "**Buhraies Plains** (the plateau north-east of Forway) — a 2 km-high cliff-plateau raised by the Buhraies; erosion doesn't touch it, soul energy does. Covered in pink-red **Wood People** forests. The **East Dip** collapsed long ago (how humans escaped); the **South Dip** road was blown up in 572 A.G.",
-  "t": "**سهول بورايس** (الهضبة شمال شرق فورواي) — هضبة جرفية بارتفاع 2 كم رفعها البورايس؛ لا يمسّها التآكل، لكن طاقة الروح تمسّها. تغطيها غابات **الوود بيبول** الوردية الحمراء. انهار **المنحدر الشرقي** منذ زمن بعيد (وهكذا هرب البشر)؛ ونُسف طريق **المنحدر الجنوبي** في 572 A.G."
  },
  "9f9562bf7012": {
   "en": "The wild between the cities is where West March parties earn their balls.",
@@ -79,6 +79,10 @@
   "en": "Every coast is dotted with fost-stone lighthouses (pump salt water onto the stone and it glows). Keeping them is classic Pearl work — boring, and every so often dangerous.",
   "t": "كل ساحل منقّط بمنارات من حجر فوست (اضخّ ماءً مالحًا على الحجر فيتوهج). صيانتها عمل كلاسيكي لرتبة بيرل — مملّ، وخطِر بين حين وآخر."
  },
+ "be613a2133cc": {
+  "en": "**Bahyum Castle** — the Buhraies' greatest research station, built to be an automated army factory. It never stopped working. A \"moody\" ruin full of undead (Walking Flesh, Walking Skin, Walking Flatheads); new rooms appear now and then, as if the castle were alive. The village of **Bahyum** next door posts a daily **\"Today's Castle Mood\"** tracker. When the mood maxes out, undead spill onto the plains and every adventurer is called. Favorite site for adventurers, bandits and researchers. Also called **Moody Castle**; its bandits are Wood People bandits (see Factions).",
+  "t": "**قلعة باهيوم** — أعظم محطة أبحاث للبورايس، بُنيت لتكون مصنع جيوش آليًا. ولم تتوقف عن العمل قط. أطلال «متقلبة المزاج» مليئة بالموتى الأحياء (ووكينغ فليش، ووكينغ سكين، ووكينغ فلاتهيدز)؛ وتظهر فيها غرف جديدة بين حين وآخر، كأن القلعة حيّة. وقرية **باهيوم** المجاورة تنشر يوميًا مؤشر **«مزاج القلعة اليوم»**. حين يبلغ المزاج أقصاه، يتدفق الموتى الأحياء على السهول ويُستدعى كل المغامرين. الموقع المفضل للمغامرين وقطّاع الطرق والباحثين. وتسمى أيضًا **القلعة المتقلبة المزاج**؛ وقطّاع الطرق فيها من قطّاع طرق الوود بيبول (انظر الفصائل)."
+ },
  "ca7e68d3c8ef": {
   "en": "**Hifuna** (row 1–2 across the north) — an irradiated wasteland made by Finaies meteors. Everything that lives there mutates into a bigger, nastier \"Hash\" version, and nothing there is safe to eat. The radiation also leeched into the ocean, mostly east of Hifuna, and spread through the ecosystem; with nobody controlling who goes in or out, Hash animals and plants turn up far from it, more rarely the farther away. **Walking Heart** stones grow here. Exile destination for the worst criminals.",
   "t": "**هيفونا** (الصفان 1–2 على امتداد الشمال) — أرض قاحلة مشعّة صنعتها نيازك الفينايس. كل ما يعيش هناك يتحوّر إلى نسخة «هاش» أكبر وأشرس، ولا شيء هناك آمن للأكل. وتسرّب الإشعاع أيضًا إلى المحيط، شرق هيفونا في الغالب، وانتشر في النظام البيئي؛ ولأن أحدًا لا يتحكم بمن يدخل أو يخرج، تظهر حيوانات ونباتات الهاش بعيدًا عنها، وتندر كلما ابتعدت. تنمو هنا أحجار **ووكينغ هارت**. منفى أسوأ المجرمين."
@@ -91,13 +95,9 @@
   "en": "**Woods that swallow people** — somewhere in the south, a forest where travelers vanish overnight without a trace (DM's choice).",
   "t": "**غابات تبتلع الناس** — في مكان ما في الجنوب، غابة يختفي فيها المسافرون بين ليلة وضحاها بلا أثر (حسب اختيار مدير اللعبة)."
  },
- "e2ee1d9eac94": {
-  "en": "**Around Forway (Freeish region):** Banhia (to-go food stalls on the Deltacross road), Fiera's Hut (an old lady's tradition of caring for every traveler; famous pies), Fork Point (river confluence), Jack Wood (earlier residents blocked roads with trees to rob wagons), Minala and New Freeish (flood every spring; houses on stilts), **Rebula** (walled village deep in the forest; wood carver Nailah and elder Severino), Old Village (very old, very inbred), Cliffbay, Cocona Island, Ganyrami Bay and Winga Beak (lighthouses), Lakeeye and Likenia (south-east of Forway), Bagarisa Hut, Magina Farm (don't ask).\n**Gandew region:** Broken Tip (near Flatland; once a bandit nest flattened by adventurers).\n**Tolerideme region:** Bahyum village (castle mood tracker), Broken Redtree (north; walled with fost-stone-paralyzed Wood People), and fourteen vassal villages that act as extensions of the kingdom: Tobame, Tocame, Todame, Tofame, Togame, Tohame, Tojame, Tolame, Tomame, Toname, Topame, Torame, Tosame, Totame.\n**Sanbi region:** Long Bridge (a very long bridge on the Forway road; elder Tomanius), Fostwater (harbor water glows when salt and fresh water mix), Fastwater, Northpoint, Saltwater, Likenia, Rich Island and Foggy Point (lighthouses), Fishing Tree, Dead Fish, Sanbi East (the Smith father and son are terrible at their job), Green Sea (chief Tupinamba, old and blunt: if he says it's shit, it is), Depoint (chief Manbola, chill old lady), Otherside (on the island across the bay), Sandwich (nobody knows why it's called that).",
-  "t": "**حول فورواي (إقليم فريئيش):** بانيا (أكشاك طعام سفري على طريق دلتاكروس)، وكوخ فييرا (تقليد سيدة عجوز في رعاية كل مسافر؛ فطائر شهيرة)، وفورك بوينت (ملتقى الأنهار)، وجاك وود (كان سكانها السابقون يسدّون الطرق بالأشجار لسرقة العربات)، ومينالا ونيو فريئيش (تغرقان كل ربيع؛ بيوت على ركائز)، و**ريبولا** (قرية مسوّرة في عمق الغابة؛ النحّاتة نايلة والشيخ سيفيرينو)، وأولد فيليدج (قديمة جدًا، وزواج الأقارب فيها كثير جدًا)، وكليف باي، وجزيرة كوكونا، وخليج غانيرامي ووينغا بيك (منارات)، وليك آي وليكينيا (جنوب شرق فورواي)، وكوخ باغاريسا، ومزرعة ماجينا (لا تسأل).\n**إقليم غانديو:** بروكن تيب (قرب فلاتلاند؛ كانت وكرًا لقطّاع الطرق سوّاه المغامرون بالأرض).\n**إقليم توليريديمي:** قرية باهيوم (مؤشر مزاج القلعة)، وبروكن ريدتري (في الشمال؛ مسوّرة بوود بيبول مشلولين بحجر فوست)، وأربع عشرة قرية تابعة تعمل امتدادًا للمملكة: توبامي، توكامي، تودامي، توفامي، توغامي، توهامي، توجامي، تولامي، تومامي، تونامي، توبامي (Topame)، تورامي، توسامي، توتامي.\n**إقليم سانبي:** لونغ بريدج (جسر طويل جدًا على طريق فورواي؛ الشيخ تومانيوس)، وفوستووتر (يتوهج ماء الميناء حين يختلط المالح بالعذب)، وفاستووتر، ونورثبوينت، وسولتووتر، وليكينيا، وجزيرة ريتش وفوغي بوينت (منارات)، وفيشينغ تري، وديد فيش، وسانبي إيست (الأب والابن سميث سيئان جدًا في عملهما)، وغرين سي (الزعيم توبينامبا، عجوز وصريح: إن قال إنها قذارة فهي قذارة)، وديبوينت (الزعيمة مانبولا، عجوز هادئة)، وأذرسايد (على الجزيرة المقابلة عبر الخليج)، وساندويتش (لا أحد يعرف لماذا سُمّيت كذلك)."
- },
- "eddc2007fb1a": {
-  "en": "**Bahyum Castle** — the Buhraies' greatest research station, built to be an automated army factory. It never stopped working. A \"moody\" ruin full of undead (Walking Flesh, Walking Skin, Walking Flatheads); new rooms appear now and then, as if the castle were alive. The village of **Bahyum** next door posts a daily **\"Today's Castle Mood\"** tracker. When the mood maxes out, undead spill onto the plains and every adventurer is called. Favorite site for adventurers, bandits and researchers.",
-  "t": "**قلعة باهيوم** — أعظم محطة أبحاث للبورايس، بُنيت لتكون مصنع جيوش آليًا. ولم تتوقف عن العمل قط. أطلال «متقلبة المزاج» مليئة بالموتى الأحياء (ووكينغ فليش، ووكينغ سكين، ووكينغ فلاتهيدز)؛ وتظهر فيها غرف جديدة بين حين وآخر، كأن القلعة حيّة. وقرية **باهيوم** المجاورة تنشر يوميًا مؤشر **«مزاج القلعة اليوم»**. حين يبلغ المزاج أقصاه، يتدفق الموتى الأحياء على السهول ويُستدعى كل المغامرين. الموقع المفضل للمغامرين وقطّاع الطرق والباحثين."
+ "f033133bd5eb": {
+  "en": "**Fuhrair** — the largest Fuhraies city, basically abandoned and bitterly cold, though about 2,500 people still live there. Doorless snow houses linked by tunnels; Forway science stations hidden around. Valuables and dangers for those who climb. Its beasts keep to the cold, as if guarding something, and Hash develops more in this strange land.",
+  "t": "**فورير** — أكبر مدن الفورايس، شبه مهجورة وشديدة البرد، مع أن نحو 2,500 شخص ما زالوا يعيشون هناك. بيوت ثلجية بلا أبواب تربطها أنفاق؛ ومحطات علمية لفورواي مخبأة في الأرجاء. نفائس وأخطار لمن يتسلق. تلزم وحوشها البرد كأنها تحرس شيئًا، ويتطور الهاش أكثر في هذه الأرض الغريبة."
  },
  "f0fa842243cd": {
   "en": "**Desert outposts** — the abandoned watchtowers dotting the desert between Gandew, Flatland and Sundeath.",

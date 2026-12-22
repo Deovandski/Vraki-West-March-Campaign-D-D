@@ -19,9 +19,17 @@
   "en": "Long rest for everyone",
   "t": "모두 긴 휴식"
  },
+ "00a740eb8c1a": {
+  "en": "Nature",
+  "t": "자연"
+ },
  "00c6ba91ea2f": {
   "en": "What the party sees",
   "t": "파티가 보는 것"
+ },
+ "00e4668e275b": {
+  "en": "Each day has four shifts. Roll the event die on Graveyard and Night: {a}. An encounter comes on 1 up to the circle's danger level (1 Low, 2 Watch out, 3 High, from the map), a sign on the next number.",
+  "t": "하루는 네 시간대입니다. 심야와 밤에 이벤트 주사위를 굴리세요: {a}. 1부터 서클의 위험 단계(지도 기준 1 낮음, 2 주의, 3 높음)까지 나오면 조우, 그다음 숫자가 나오면 징후입니다."
  },
  "02a8fbdc764c": {
   "en": "Remove this adventurer?",
@@ -67,6 +75,10 @@
   "en": "Conditions",
   "t": "상태 이상"
  },
+ "05ca9d245db4": {
+  "en": "Days and cost",
+  "t": "일수와 비용"
+ },
  "05e1a9a214ec": {
   "en": "Party",
   "t": "파티"
@@ -90,6 +102,10 @@
  "08600f7c7ba5": {
   "en": "{from} to {to}",
   "t": "{from}에서 {to}까지"
+ },
+ "086ad0049519": {
+  "en": "(by {place})",
+  "t": "({place} 경유)"
  },
  "08914b4b45ed": {
   "en": "Learn what's different from normal 5e",
@@ -122,6 +138,10 @@
  "099b65fac375": {
   "en": "Kaiana",
   "t": "카이아나"
+ },
+ "0a5e54ffd7f1": {
+  "en": "Character voices (Sound-Alike)",
+  "t": "등장인물 목소리(사운드어라이크)"
  },
  "0a681e5d9fd3": {
   "en": "Start the guide over",
@@ -231,6 +251,10 @@
   "en": "After the session, help fill in the expedition report so the next party knows what's out there.",
   "t": "세션이 끝나면 다음 파티가 바깥에 무엇이 있는지 알 수 있도록 원정 보고서 작성을 도와주세요."
  },
+ "14a7315ed04b": {
+  "en": "Fishing",
+  "t": "낚시"
+ },
  "156c70d374bd": {
   "en": "Not saving: this browser blocks storage. Download a save file to keep your work.",
   "t": "저장되지 않음: 이 브라우저가 저장소를 막고 있습니다. 작업을 남기려면 저장 파일을 내려받으세요."
@@ -278,10 +302,6 @@
  "1acece3e1c58": {
   "en": "Reset round",
   "t": "라운드 초기화"
- },
- "1b5a8f5e5d65": {
-  "en": "Long rest: HP restored, +1 SP, −1 exhaustion.",
-  "t": "긴 휴식: HP 모두 회복, SP +1, 탈진 −1."
  },
  "1b7393a4e0bd": {
   "en": "Circles on this route, in order: {list}",
@@ -350,6 +370,10 @@
  "21e529f348a8": {
   "en": "Rules used: <a href=\"{money}\">money</a>, <a href=\"{travel}\">travel by circles</a>, <a href=\"{quests}\">quest board</a>, <a href=\"{death}\">death, revival &amp; debt</a>, <a href=\"{soul}\">soul energy</a>.",
   "t": "사용한 규칙: <a href=\"{money}\">돈</a>, <a href=\"{travel}\">서클로 여행하기</a>, <a href=\"{quests}\">의뢰 게시판</a>, <a href=\"{death}\">죽음, 부활, 빚</a>, <a href=\"{soul}\">영혼 에너지</a>."
+ },
+ "224823677dc4": {
+  "en": "{n}, passage about {pearls} pearls for {people} people, one way",
+  "t": "{n}, {people}명 편도 뱃삯 약 {pearls} 펄"
  },
  "229180c589d5": {
   "en": "−3 hunted · −2 hostile · −1 distrusted · 0 unknown · +1 friendly · +2 trusted · +3 family. One step per session at most.",
@@ -471,10 +495,6 @@
   "en": "Skip to the travel planner",
   "t": "여행 계획으로 건너뛰기"
  },
- "2a6e789e0a34": {
-  "en": "<b>Event roll:</b> d6 per shift that rolls. {enc} = encounter (d12 on the region table), {sign} = a sign of one (d12), the rest = quiet.",
-  "t": "<b>이벤트 굴림:</b> 굴리는 시간대마다 d6. {enc} = 조우(지역 표에서 d12), {sign} = 조우의 징조(d12), 나머지 = 조용함."
- },
  "2afe12c726e6": {
   "en": "Creature",
   "t": "생물"
@@ -495,6 +515,10 @@
   "en": "Standard",
   "t": "보통"
  },
+ "2cc8e161aa88": {
+  "en": "High",
+  "t": "높음"
+ },
  "2d6f2ef30ed8": {
   "en": "Reward",
   "t": "보수"
@@ -514,6 +538,10 @@
  "2e68613791e6": {
   "en": "Party size",
   "t": "파티 인원"
+ },
+ "2ea0f9e51f6d": {
+  "en": "Hash band {n} {band}",
+  "t": "해시 단계 {n} {band}"
  },
  "2f055cedfd68": {
   "en": "Vraki West March home",
@@ -566,6 +594,10 @@
  "3201cb08ca3a": {
   "en": "Circles can override this below, for trips that cross regions.",
   "t": "여러 지역을 지나는 여행이라면 아래에서 서클마다 바꿀 수 있습니다."
+ },
+ "325709225d45": {
+  "en": "Dangerous trip: one more encounter number on every circle",
+  "t": "위험한 여행: 서클마다 조우 숫자 하나 더"
  },
  "325dcd29c3a4": {
   "en": "Down (dying)",
@@ -711,6 +743,10 @@
   "en": "My West March",
   "t": "나의 웨스트 마치"
  },
+ "3c4302189c1f": {
+  "en": "Dangerous trip: one more encounter number on every circle (slow country, night, loud or smelly party, valuable cargo)",
+  "t": "위험한 여행: 서클마다 조우 숫자 하나 더(느린 지역, 밤, 시끄럽거나 냄새나는 일행, 값비싼 화물)"
+ },
  "3c45285e41c1": {
   "en": "Open the dice tray",
   "t": "주사위 쟁반 열기"
@@ -718,6 +754,10 @@
  "3c46db3d64a0": {
   "en": "Travel without math",
   "t": "계산 없는 여행"
+ },
+ "3c6104f86050": {
+  "en": "A circle is a stage of the road (a stop or a leg), not a fixed distance: that's why you pick its days.",
+  "t": "서클은 길의 한 구간(들르는 곳이나 한 여정)이지 정해진 거리가 아닙니다. 그래서 며칠이 걸리는지 직접 고릅니다."
  },
  "3d24c308ae06": {
   "en": "Pick a people: mixed-blood human, Darfaries, Wozefaries, Cruro and more. There are no elves or dwarves.",
@@ -807,6 +847,10 @@
   "en": "Length",
   "t": "길이"
  },
+ "470e9f63b371": {
+  "en": "Long rest: HP restored, SP back (proficiency bonus + 1), −1 exhaustion.",
+  "t": "긴 휴식: HP 모두 회복, SP 회복(숙련 보너스 + 1), 탈진 −1."
+ },
  "47af4a13e32b": {
   "en": "Six steps from never heard of it to sitting at the table with an adventurer. Each one takes a few minutes; open the links when you need the details.",
   "t": "들어 본 적도 없는 상태에서 모험가를 데리고 테이블에 앉기까지 여섯 단계. 각 단계는 몇 분이면 됩니다. 자세한 내용이 필요할 때 링크를 여세요."
@@ -814,6 +858,10 @@
  "484e1850fd63": {
   "en": "Roll the daily change (d6)",
   "t": "매일의 변화 굴리기(d6)"
+ },
+ "48784c341c87": {
+  "en": "On the water: boats fit Fast. Passage is about {pearls} pearls a person on a merchant boat.",
+  "t": "물 위: 배는 빠름에 잘 맞습니다. 상선 뱃삯은 1인당 약 {pearls} 펄입니다."
  },
  "488e7618ba06": {
   "en": "{n} results for “{q}”",
@@ -979,9 +1027,17 @@
   "en": "Track your character between and during sessions: HP, Soul Points, exhaustion, balls and revival debt. It saves in this browser as you type.",
   "t": "세션 사이와 세션 중에 캐릭터를 관리하세요: HP, 소울 포인트, 탈진, 볼, 부활 빚. 입력하는 대로 이 브라우저에 저장됩니다."
  },
+ "53384ab8b976": {
+  "en": "Proficiency bonus <b>+{pb}</b>, so maximum Soul Points are <b>{max}</b>. Regain {back} SP per long rest (proficiency bonus + 1).",
+  "t": "숙련 보너스 <b>+{pb}</b>이므로 소울 포인트 최대치는 <b>{max}</b>입니다. 긴 휴식마다 SP {back}을 회복합니다(숙련 보너스 + 1)."
+ },
  "535d9023a85d": {
   "en": "You’re using the installed app.",
   "t": "설치된 앱으로 보고 있어요."
+ },
+ "536e40e8cded": {
+  "en": "Rarest",
+  "t": "가장 드묾"
  },
  "53d83bde3793": {
   "en": "Dice",
@@ -1042,6 +1098,10 @@
  "56f22adee6bf": {
   "en": "Where",
   "t": "서식지"
+ },
+ "573be00ab196": {
+  "en": "Low (no map levels)",
+  "t": "낮음(지도에 단계 없음)"
  },
  "5756406ba97c": {
   "en": "Cargo:",
@@ -1171,6 +1231,10 @@
   "en": "How far is it?",
   "t": "얼마나 먼가요?"
  },
+ "5e5b93f1cec8": {
+  "en": "From the map",
+  "t": "지도에서"
+ },
  "5fc3f2710731": {
   "en": "Add a faction or guild",
   "t": "파벌이나 길드 추가"
@@ -1203,10 +1267,6 @@
   "en": "Printable trip sheet",
   "t": "인쇄용 여행 시트"
  },
- "61af8fd1a904": {
-  "en": "Proficiency bonus <b>+{pb}</b>, so maximum Soul Points are <b>{max}</b>. Regain 1 SP per long rest.",
-  "t": "숙련 보너스 <b>+{pb}</b>이므로 소울 포인트 최대치는 <b>{max}</b>입니다. 긴 휴식마다 SP 1을 회복합니다."
- },
  "624c727b5e79": {
   "en": "Revival debt",
   "t": "부활 빚"
@@ -1214,6 +1274,14 @@
  "62a18fa04152": {
   "en": "Marks are saved in this browser, with your trips (and in the save file).",
   "t": "표시는 이 브라우저에 여행 기록과 함께 저장돼요(저장 파일에도 들어가요)."
+ },
+ "62e3f6441767": {
+  "en": "<b>{n}</b> by boat, passage about {pearls} pearls for {people} people",
+  "t": "배로 <b>{n}</b>, {people}명 뱃삯 약 {pearls} 펄"
+ },
+ "634220418eb5": {
+  "en": "Danger level for this circle",
+  "t": "이 서클의 위험 단계"
  },
  "6415212afd5e": {
   "en": "Add to the fight",
@@ -1343,10 +1411,6 @@
   "en": "poisoned, frightened…",
   "t": "중독, 공포…"
  },
- "6deec64815af": {
-  "en": "Dangerous trip: encounters on 1–2 (slow country, night, loud or smelly party, valuable cargo)",
-  "t": "위험한 여행: 1–2에서 조우(험한 지형, 밤, 시끄럽거나 냄새나는 파티, 값비싼 화물)"
- },
  "6e06a9af5127": {
   "en": "Vraki West March · Trip sheet",
   "t": "Vraki West March · 여행 시트"
@@ -1451,6 +1515,10 @@
   "en": "Damage taken",
   "t": "받은 피해"
  },
+ "766a2b41f2b3": {
+  "en": "Places to sleep",
+  "t": "묵을 곳"
+ },
  "76be22c2e761": {
   "en": "Page not found",
   "t": "페이지를 찾을 수 없습니다"
@@ -1522,6 +1590,10 @@
  "7c3240bef1f4": {
   "en": "Campaign",
   "t": "캠페인"
+ },
+ "7cb8eafbfd67": {
+  "en": "From the <a href=\"{url}\">Interactive World Map</a>: the World Lore’s fares, ways to travel and nights on the road (Economy › Travel). It counts a circle as one day; the DM’s pace knob turns that into 2 or 3. Proposed numbers wait on the author.",
+  "t": "<a href=\"{url}\">인터랙티브 세계 지도</a>에서: 세계관의 운임, 여행 방법, 길에서 보내는 밤(경제 › 여행). 서클 하나를 하루로 세며, DM의 속도 조절로 2일이나 3일로 바꿀 수 있습니다. 제안 중인 숫자는 작가의 결정을 기다립니다."
  },
  "7ce66824a857": {
   "en": "Hash",
@@ -1606,10 +1678,6 @@
  "82d787e2df53": {
   "en": "Patrol roll (d6 &lt; Heat)",
   "t": "순찰 굴림(d6 &lt; 경계도)"
- },
- "82e1bab03f64": {
-  "en": "Each day has four shifts. Roll the event die on Graveyard and Night: {a}, 1 is an encounter, 2 a sign of one.",
-  "t": "하루는 네 시간대로 나뉩니다. 심야와 밤에 이벤트 주사위를 굴리세요: {a}. 1은 조우, 2는 조우의 징조입니다."
  },
  "82f74dd93c31": {
   "en": "The party ({n})",
@@ -1707,6 +1775,10 @@
   "en": "Class",
   "t": "클래스"
  },
+ "89b032835558": {
+  "en": "Rare",
+  "t": "드묾"
+ },
  "89c2a7e50b97": {
   "en": "goods from the cargo",
   "t": "화물에서 나온 물건으로"
@@ -1763,13 +1835,13 @@
   "en": "Replace the creatures here with the ones from this entry?",
   "t": "여기 있는 생물을 이 항목의 생물로 바꿀까요?"
  },
- "8db9e96a339b": {
-  "en": "The map is the <a href=\"{url}\">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, water and economic regions (in English for now). Press a place for its notes.",
-  "t": "이 지도는 #HusbandOutWorld 사이트의 <a href=\"{url}\">인터랙티브 세계 지도</a>로, 장소, 마을, 명소, 수역, 경제권이 담겨 있어요(지금은 영어로만). 장소를 누르면 그 설명이 나와요."
- },
  "8dd63043aa5a": {
   "en": "Cargo value",
   "t": "화물 가치"
+ },
+ "8df2df1acb2d": {
+  "en": "Type something and hear it in a #HusbandOutWorld character's voice (opens the HusbandOutWorld Sound-Alike site)",
+  "t": "글을 입력하면 #HusbandOutWorld 등장인물의 목소리로 들을 수 있습니다(HusbandOutWorld 사운드어라이크 사이트가 열립니다)"
  },
  "8e7f360ed765": {
   "en": "{what} costs <b>{cost} or SP</b>. With {have} between stones and SP, {can}.",
@@ -1795,6 +1867,10 @@
   "en": "New trip",
   "t": "새 여행"
  },
+ "90d831b409fe": {
+  "en": "Sometimes",
+  "t": "가끔"
+ },
  "91329920c016": {
   "en": "The travel map has circles drawn along its routes. Count the circles to where you're going. Each circle is 1, 2 or 3 days, and the DM picks which.",
   "t": "여행 지도에는 경로를 따라 서클이 그려져 있습니다. 목적지까지 서클을 세세요. 서클 하나는 1일, 2일, 3일 중 하나이며 DM이 정합니다."
@@ -1810,6 +1886,14 @@
  "91aecfc722fd": {
   "en": "Handouts",
   "t": "배포물"
+ },
+ "91ea31641c2a": {
+  "en": "Bandits",
+  "t": "산적"
+ },
+ "9284be5ac4ed": {
+  "en": "By boat",
+  "t": "배로"
  },
  "928dc2f662a4": {
   "en": "Your work saves in this browser. Use the save button at the top to download a file for another device.",
@@ -1842,6 +1926,10 @@
  "9416e843348e": {
   "en": "No one in the party yet. Add the adventurers who showed up tonight, or start from the pre-made ones.",
   "t": "아직 파티에 아무도 없습니다. 오늘 밤 온 모험가를 추가하거나 미리 만든 모험가로 시작하세요."
+ },
+ "9417712792ba": {
+  "en": "Danger",
+  "t": "위험"
  },
  "947a0a39c960": {
   "en": "Read the DM guide",
@@ -1894,6 +1982,10 @@
  "97fc9445a06c": {
   "en": "Go-between, cut, cargo and payment. Roll the secret Deal roll in the travel planner when the party accepts.",
   "t": "중개인, 몫, 화물, 지급 방식. 파티가 받아들이면 여행 계획에서 비밀 거래 굴림을 하세요."
+ },
+ "9889bc694c6c": {
+  "en": "The #HusbandOutWorld series' website",
+  "t": "#HusbandOutWorld 시리즈의 웹사이트"
  },
  "993700571014": {
   "en": "Nari gels & gear",
@@ -2031,6 +2123,10 @@
   "en": "Label, like Long Bridge",
   "t": "라벨(예: 롱 브리지)"
  },
+ "a4af28c2205e": {
+  "en": "Circle {n}, {days}, by boat",
+  "t": "서클 {n}, {days}, 배로"
+ },
  "a4d30719f6bc": {
   "en": "Until it's paid, half of every quest reward goes to Forway. Die again while you owe and you're drafted into the Forway Guard.",
   "t": "다 갚을 때까지 모든 의뢰 보수의 절반이 포웨이로 갑니다. 빚이 있는 동안 또 죽으면 포웨이 경비대에 징집됩니다."
@@ -2143,6 +2239,10 @@
   "en": "{n} foe",
   "t": "적 {n}"
  },
+ "ab202be47533": {
+  "en": "{type} {n} {level}",
+  "t": "{type} {n} {level}"
+ },
  "ab403ed4eaa4": {
   "en": "Their cut (d6)",
   "t": "그들의 몫(d6)"
@@ -2243,6 +2343,14 @@
   "en": "Mark or unmark a circle by pressing it on the map",
   "t": "지도에서 서클을 눌러 표시하거나 표시 해제하기"
  },
+ "b49f1bc91afe": {
+  "en": "<b>Event roll:</b> d6 per shift that rolls. An encounter (d12 on the region table) on 1 up to the circle's danger level (1 Low, 2 Watch out, 3 High){plus}, a sign of one (d12) on the next number, the rest = quiet.",
+  "t": "<b>이벤트 굴림:</b> 굴리는 시간대마다 d6. 1부터 서클의 위험 단계(1 낮음, 2 주의, 3 높음)까지{plus} 조우(지역 표에서 d12), 그다음 숫자는 조우의 징후(d12), 나머지 = 조용함."
+ },
+ "b4a31893219c": {
+  "en": "Pixel Deo in his yellow robes and crown hat, shrugging",
+  "t": "노란 로브와 왕관 모자 차림으로 어깨를 으쓱하는 픽셀 데오"
+ },
  "b4c85155890f": {
   "en": "Save the sharp map for offline zooming (2 MB)",
   "t": "오프라인 확대용 선명한 지도 저장(2 MB)"
@@ -2282,6 +2390,10 @@
  "b7b621ec595b": {
   "en": "you can cast it",
   "t": "쓸 수 있습니다"
+ },
+ "b81e3d7a1d6b": {
+  "en": "Most",
+  "t": "가장 많음"
  },
  "b822d5b7e9c5": {
   "en": "Share this page",
@@ -2363,6 +2475,10 @@
   "en": "Set up",
   "t": "준비"
  },
+ "bed662ce9fc5": {
+  "en": "Watch out",
+  "t": "주의"
+ },
  "bf51489db17c": {
   "en": "A handful of rules change how the game feels. Skim them now; the DM will remind you at the table.",
   "t": "몇 가지 규칙이 게임의 느낌을 바꿉니다. 지금 훑어보세요. 테이블에서 DM이 다시 알려 줄 겁니다."
@@ -2370,6 +2486,10 @@
  "bfd74d26bc53": {
   "en": "{n} amethysts",
   "t": "애머시스트 {n}개"
+ },
+ "c02a3c15959f": {
+  "en": "Long rest: HP restored, SP back (proficiency bonus + 1), −1 exhaustion for everyone still standing.",
+  "t": "긴 휴식: 아직 서 있는 모두가 HP 모두 회복, SP 회복(숙련 보너스 + 1), 탈진 −1."
  },
  "c04646b67a94": {
   "en": "Travel & events",
@@ -2435,6 +2555,10 @@
   "en": "First day of the trip",
   "t": "여행 첫날"
  },
+ "c333de0acc47": {
+  "en": "Map{n}: {levels}",
+  "t": "지도{n}: {levels}"
+ },
  "c348746f0425": {
   "en": "{n} days",
   "t": "{n}일"
@@ -2446,6 +2570,10 @@
  "c38ae85a7237": {
   "en": "Couldn't load this page",
   "t": "이 페이지를 불러올 수 없습니다"
+ },
+ "c390055b0adc": {
+  "en": "The map is the <a href=\"{url}\">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, regions (forests, highlands, lowlands, open land, swamps, water and economic), where creatures and plants live, factions, danger types and the lands past its edge (in English for now). Pick layers in the Layers list beside the map (on a phone, the Layers tab at the bottom of the screen), and press a place or a road circle for its notes.",
+  "t": "이 지도는 #HusbandOutWorld 사이트의 <a href=\"{url}\">인터랙티브 세계 지도</a>입니다. 장소, 마을, 명소, 지역(숲, 고지대, 저지대, 트인 땅, 늪지대, 물, 경제), 생물과 식물이 사는 곳, 파벌, 위험 유형, 지도 가장자리 너머의 땅이 있습니다(지금은 영어로). 지도 옆의 레이어 목록(휴대전화에서는 화면 아래쪽의 ‘레이어’ 탭)에서 레이어를 고르고, 장소나 도로 서클을 누르면 설명이 나옵니다."
  },
  "c4c39aa5c54b": {
   "en": "Trip",
@@ -2567,6 +2695,10 @@
   "en": "Learn travel and events",
   "t": "여행과 이벤트 배우기"
  },
+ "cab2d4e705c9": {
+  "en": "Encounter on {enc}, sign on {sign}.",
+  "t": "{enc}이면 조우, {sign}이면 징후."
+ },
  "cabf599ee3ef": {
   "en": "If the quest fails",
   "t": "의뢰에 실패하면"
@@ -2631,6 +2763,10 @@
   "en": "Get ready to play",
   "t": "플레이 준비하기"
  },
+ "d0de6d8e19be": {
+  "en": "{first} to {last}",
+  "t": "{first}~{last}"
+ },
  "d0fb3b18f08e": {
   "en": "Circles from the map",
   "t": "지도에서 센 서클"
@@ -2694,6 +2830,10 @@
  "d746ce464925": {
   "en": "Travel and quest deadline",
   "t": "여행과 의뢰 기한"
+ },
+ "d7f40010a78e": {
+  "en": "Days a circle (the DM’s pace)",
+  "t": "서클당 일수(DM의 속도)"
  },
  "d8564c5ee89f": {
   "en": "Load a save file",
@@ -2762,6 +2902,10 @@
  "de262c99bfb6": {
   "en": "Mark as not done",
   "t": "안 한 것으로 표시"
+ },
+ "de272e6d5e15": {
+  "en": "{shift} on the Time Keeper",
+  "t": "타임 키퍼에서 {shift} 보기"
  },
  "de61280dff44": {
   "en": "Rumors",
@@ -2939,10 +3083,6 @@
   "en": "Player 101",
   "t": "플레이어 입문"
  },
- "ed0c9ac14f52": {
-  "en": "Long rest: HP restored, +1 SP, −1 exhaustion for everyone still standing.",
-  "t": "긴 휴식: 아직 서 있는 모두가 HP 모두 회복, SP +1, 탈진 −1."
- },
  "ed4a38fe9259": {
   "en": "DM",
   "t": "DM"
@@ -2975,6 +3115,10 @@
   "en": "nothing",
   "t": "없음"
  },
+ "f15bf9cfbba9": {
+  "en": "Often",
+  "t": "자주"
+ },
  "f1989158ed20": {
   "en": "Count a purse",
   "t": "지갑 세기"
@@ -2990,6 +3134,14 @@
  "f20c7a381028": {
   "en": "App",
   "t": "앱"
+ },
+ "f21e0482a573": {
+  "en": ", plus one for a dangerous trip",
+  "t": ", 위험한 여행이면 하나 더"
+ },
+ "f226267b5670": {
+  "en": "The travel planner, with the days and the cost of a trip, comes from the #HusbandOutWorld site and couldn’t load here. The circle counts above still work.",
+  "t": "여행의 일수와 비용을 알려 주는 여행 계획은 #HusbandOutWorld 사이트에서 오는데, 여기서 불러오지 못했습니다. 위의 서클 수는 그대로 쓸 수 있습니다."
  },
  "f2be7a7f42df": {
   "en": "Pick an entry…",
@@ -3119,6 +3271,10 @@
   "en": "Reputation with {name}",
   "t": "{name}와의 평판"
  },
+ "fd4ba423ff31": {
+  "en": "Low",
+  "t": "낮음"
+ },
  "fd6d73ae6d1e": {
   "en": "Table entry",
   "t": "표 항목"
@@ -3150,9 +3306,5 @@
  "ff951936ea78": {
   "en": "Quest board",
   "t": "의뢰 게시판"
- },
- "ffa2caa57460": {
-  "en": "Dangerous trip: encounters on 1–2",
-  "t": "위험한 여행: 1–2에서 조우"
  }
 }

@@ -3,6 +3,10 @@
   "en": "Taxes",
   "t": "税收"
  },
+ "017264cd974e": {
+  "en": "**Tolerideme region** (Tolerideme, Waterfall, Wingarest; it ends right at the cliff, so not Tastyleaf): Domar Carbey, Wood People goods, Wingas, booze.",
+  "t": "**托勒里德梅地区**（托勒里德梅、沃特福尔、温加雷斯特；到悬崖为止，所以不含泰斯蒂利夫）：多马尔卡贝、伍德皮普尔货品、温加、酒。"
+ },
  "041b46bb9c49": {
   "en": "base unit",
   "t": "基本单位"
@@ -27,10 +31,6 @@
   "en": "10 amethysts = 500 pearls",
   "t": "10阿米西斯特 = 500珀尔"
  },
- "143bf5af4f46": {
-  "en": "**Sanbi region** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog): Sanbi fish, fish meal, fish oil, salt.",
-  "t": "**桑比地区**（桑比、沃特福尔、特赖安格尔、泰斯蒂利夫、恩德莱斯福格）：桑比鱼、鱼粉、鱼油、盐。"
- },
  "14968d11efb7": {
   "en": "Money, Prices & Economy",
   "t": "金钱、物价与经济"
@@ -39,13 +39,13 @@
   "en": "Ice preserver (fridge): 1 amethyst (wood/clay) or 1 aquamarine (iron)",
   "t": "冰鲜柜（冰箱）：1阿米西斯特（木或陶）或1阿夸马林（铁）"
  },
+ "1978800c25f3": {
+  "en": "Deltacross ferry: 2 per person, and 15 per wagon on a private wagon (a shared wagon's fare covers its crossing; Deovandski, 2026-12-22) · Waterfall elevator: 20 per person (double for Darfaries and the very fat, Sorefaries ride free), 1 per 3 kg cargo",
+  "t": "德尔塔克罗斯渡船：每人2，乘私人马车则每辆马车15（共享马车的车费已包含渡河；Deovandski，2026-12-22） · 沃特福尔升降机：每人20（达尔法里斯和特别胖的人加倍，索雷法里斯免费），货物每3公斤1"
+ },
  "1f80948eae1e": {
   "en": "**Tier IV (nobility):** custom gear, master-crafted household items, top hides, banned nari gels.",
   "t": "**第IV级（贵族）：** 定制装备、大师手工家居用品、顶级皮革、违禁纳里凝胶。"
- },
- "1f84a86b63f2": {
-  "en": "Deltacross ferry: 15 per wagon, 2 per person · Waterfall elevator: 20 per person (double for Darfaries and the very fat, Sorefaries ride free), 1 per 3 kg cargo",
-  "t": "德尔塔克罗斯渡船：每辆马车15，每人2 · 沃特福尔升降机：每人20（达尔法里斯和特别胖的人加倍，索雷法里斯免费），货物每3公斤1"
  },
  "202e6ad33591": {
   "en": "Ink: black 5, yellow 11, red 11, white (Cruro coral) 10, pink (Wood People sap) 15, blue (lapis) 28",
@@ -55,10 +55,6 @@
   "en": "Custom/good gear, a young tamed Egua, a tamed Big Winga, guarded travel, fancy hotels, fundamental school, some people's life savings",
   "t": "定制或优质装备、一匹驯服的幼年埃瓜、一只驯服的大温加、有护卫的旅行、高档旅馆、基础学校、有些人一辈子的积蓄"
  },
- "287e7fee3a4f": {
-  "en": "Introduced by the Prosperity Treaty (Section 3). **Bartering between treaty citizens is illegal**; haggling is fine if the seller agrees (Toleridemians never agree). Coins are marble-sized gemstone **balls** (~2 cm) wrapped in golden metal filigree that protects the stone and stops counterfeits. Each kingdom mints under embassy oversight; Gandew mints Sapphires and Aquamarines, Flatland mines Amethysts.",
-  "t": "由繁荣条约（第3条）引入。**条约公民之间以物易物是违法的**；如果卖家同意，讨价还价没问题（托勒里德梅人从不同意）。硬币是弹珠大小（约2厘米）的宝石**球**，外面裹着金色金属花丝，既保护宝石又防止伪造。各王国在大使馆监督下铸造；甘杜铸造萨菲尔和阿夸马林，弗拉特兰开采阿米西斯特。"
- },
  "2a9913e65d85": {
   "en": "Trade regions",
   "t": "贸易地区"
@@ -67,9 +63,9 @@
   "en": "50 pearls",
   "t": "50珀尔"
  },
- "3fcd6c660fee": {
-  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls)",
-  "t": "温加邮件寄往任何大使馆：**1珀尔**（明信片大小，最重相当于4颗珀尔球）"
+ "4143da8a7d88": {
+  "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, but interest is added daily: about 7% a day around Sanbi, more the farther you go. Deadlines are short, and the debt is paid to a shark in the region it was taken in.",
+  "t": "高利贷是私人放贷者，只要有市场就有他们（往往是派系里的人）。他们借得比福威多，也不多问，但利息每天累加：桑比一带每天约7%，离得越远越高。期限很短，债要还给借款地区的高利贷。"
  },
  "41defc8c87ed": {
   "en": "**Writing**",
@@ -107,9 +103,9 @@
   "en": "What it buys",
   "t": "能买什么"
  },
- "58600edcbf0b": {
-  "en": "**Tolerideme region** (Tolerideme, Waterfall, Tastyleaf, Wingarest): Domar Carbey, Wood People goods, Wingas, booze.",
-  "t": "**托勒里德梅地区**（托勒里德梅、沃特福尔、泰斯蒂利夫、温加雷斯特）：多马尔卡贝、伍德皮普尔货品、温加、酒。"
+ "5881861724d4": {
+  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds). Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
+  "t": "任何大使馆都能替你存钱。福威对存在那里的球每月大约付半个百分点的利息，不收手续费，也没有上限（你身上的球少了，强盗能抢的也就少了）；取出的钱大约两天后可以在那座大使馆领取。也可以贷款（个人和公会的利率不同）。大使馆的**寄存**服务可以送到任何其他大使馆——慢，但那是存放东西最安全的地方。"
  },
  "59436f85e4e6": {
   "en": "Tibou soap ~5 · Bagarisa-fur toothbrush ~12 · Toothpaste ~9 · Water pull-gate handle ~20",
@@ -179,6 +175,10 @@
   "en": "Nari bombs: 10–30 per ~100 g · Nari gels: 25–750 per ~200 g (see Nari Gels)",
   "t": "纳里炸弹：每约100克10–30 · 纳里凝胶：每约200克25–750（见纳里凝胶）"
  },
+ "a1664832d9a8": {
+  "en": "Introduced by the Prosperity Treaty (Section 3). **Bartering between treaty citizens is illegal**; haggling is fine if the seller agrees (Toleridemians never agree). Coins are marble-sized gemstone **balls** (~2 cm) wrapped in golden metal filigree that protects the stone and stops counterfeits. Forway mints every ball; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint, and Flatland mines Amethysts.",
+  "t": "由繁荣条约（第3条）引入。**条约公民之间以物易物是违法的**；如果卖家同意，讨价还价没问题（托勒里德梅人从不同意）。硬币是弹珠大小（约2厘米）的宝石**球**，外面裹着金色金属花丝，既保护宝石又防止伪造。所有的球都由福威铸造；甘杜只为福威的铸币厂切割萨菲尔球和阿夸马林球，弗拉特兰则开采阿米西斯特。"
+ },
  "a4ee28f018d4": {
   "en": "The farther goods travel, the more they cost. Goods are grouped by how much distance raises their price:",
   "t": "货物运得越远，价格越贵。货物按距离让价格上涨多少来分组："
@@ -187,9 +187,9 @@
   "en": "Guild registration: **1 sapphire**",
   "t": "公会登记：**1萨菲尔**"
  },
- "b1b64468cfcc": {
-  "en": "Any embassy banks for you. Withdrawals and deposits take a few days while the embassy confirms with Forway. Loans are available (rates differ for individuals and guilds). Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
-  "t": "任何大使馆都能为你办理银行业务。取款和存款要几天时间，因为大使馆要向福威确认。可以贷款（个人和公会的利率不同）。大使馆的**储物处**可以把东西送到其他任何大使馆——很慢，但这是存放东西最安全的地方。"
+ "b9235bd6b8fc": {
+  "en": "**Sanbi region** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, Endlessboil, Sandwich, Cruro, Aldemeri): Sanbi fish, fish meal, fish oil, salt.",
+  "t": "**桑比地区**（桑比、沃特福尔、特赖安格尔、泰斯蒂利夫、恩德莱斯福格、恩德莱斯博伊尔、桑德威奇、克鲁罗、阿尔德梅里）：桑比鱼、鱼粉、鱼油、盐。"
  },
  "bc2a30d07242": {
   "en": "Worth",
@@ -230,6 +230,10 @@
  "e636d6e584c3": {
   "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath): flora and fauna.",
   "t": "**弗里伊什地区**（弗里伊什、布拉德、斯威特莱克、德尔塔克罗斯、特赖安格尔、桑德斯）：动植物。"
+ },
+ "e99fbccadfb0": {
+  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies there in about half the days of the road",
+  "t": "温加邮件寄往任何大使馆：**1珀尔**（明信片大小，最重相当于4颗珀尔球）；飞到那里大约只要走陆路天数的一半"
  },
  "f0124f44434c": {
   "en": "Sanbi kingdom post: 1 pearl flat",

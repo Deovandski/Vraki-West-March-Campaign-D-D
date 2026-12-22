@@ -19,9 +19,17 @@
   "en": "Long rest for everyone",
   "t": "全員で大休憩"
  },
+ "00a740eb8c1a": {
+  "en": "Nature",
+  "t": "自然"
+ },
  "00c6ba91ea2f": {
   "en": "What the party sees",
   "t": "パーティーに見えるもの"
+ },
+ "00e4668e275b": {
+  "en": "Each day has four shifts. Roll the event die on Graveyard and Night: {a}. An encounter comes on 1 up to the circle's danger level (1 Low, 2 Watch out, 3 High, from the map), a sign on the next number.",
+  "t": "1日には四つのシフトがある。深夜と夜にイベントのダイスを振る：{a}。1からサークルの危険度（地図の 1 低、2 要注意、3 高）までが遭遇、その次の数字が兆し。"
  },
  "02a8fbdc764c": {
   "en": "Remove this adventurer?",
@@ -67,6 +75,10 @@
   "en": "Conditions",
   "t": "状態異常"
  },
+ "05ca9d245db4": {
+  "en": "Days and cost",
+  "t": "日数と費用"
+ },
  "05e1a9a214ec": {
   "en": "Party",
   "t": "パーティー"
@@ -90,6 +102,10 @@
  "08600f7c7ba5": {
   "en": "{from} to {to}",
   "t": "{from}から{to}へ"
+ },
+ "086ad0049519": {
+  "en": "(by {place})",
+  "t": "（{place}経由）"
  },
  "08914b4b45ed": {
   "en": "Learn what's different from normal 5e",
@@ -122,6 +138,10 @@
  "099b65fac375": {
   "en": "Kaiana",
   "t": "カイアナ"
+ },
+ "0a5e54ffd7f1": {
+  "en": "Character voices (Sound-Alike)",
+  "t": "キャラクターの声（サウンドアライク）"
  },
  "0a681e5d9fd3": {
   "en": "Start the guide over",
@@ -231,6 +251,10 @@
   "en": "After the session, help fill in the expedition report so the next party knows what's out there.",
   "t": "セッションのあとは、次のパーティーが外の様子を知れるよう、遠征報告書の記入を手伝いましょう。"
  },
+ "14a7315ed04b": {
+  "en": "Fishing",
+  "t": "釣り"
+ },
  "156c70d374bd": {
   "en": "Not saving: this browser blocks storage. Download a save file to keep your work.",
   "t": "保存されていません:このブラウザーはストレージをブロックしています。作業を残すには保存ファイルをダウンロードしてください。"
@@ -278,10 +302,6 @@
  "1acece3e1c58": {
   "en": "Reset round",
   "t": "ラウンドをリセット"
- },
- "1b5a8f5e5d65": {
-  "en": "Long rest: HP restored, +1 SP, −1 exhaustion.",
-  "t": "大休憩:HPが全回復、SP+1、消耗−1。"
  },
  "1b7393a4e0bd": {
   "en": "Circles on this route, in order: {list}",
@@ -350,6 +370,10 @@
  "21e529f348a8": {
   "en": "Rules used: <a href=\"{money}\">money</a>, <a href=\"{travel}\">travel by circles</a>, <a href=\"{quests}\">quest board</a>, <a href=\"{death}\">death, revival &amp; debt</a>, <a href=\"{soul}\">soul energy</a>.",
   "t": "使ったルール:<a href=\"{money}\">お金</a>、<a href=\"{travel}\">サークルで旅をする</a>、<a href=\"{quests}\">依頼掲示板</a>、<a href=\"{death}\">死、蘇生、借金</a>、<a href=\"{soul}\">魂のエネルギー</a>。"
+ },
+ "224823677dc4": {
+  "en": "{n}, passage about {pearls} pearls for {people} people, one way",
+  "t": "{n}、船賃は{people}人で約{pearls}パール、片道"
  },
  "229180c589d5": {
   "en": "−3 hunted · −2 hostile · −1 distrusted · 0 unknown · +1 friendly · +2 trusted · +3 family. One step per session at most.",
@@ -471,10 +495,6 @@
   "en": "Skip to the travel planner",
   "t": "旅のプランナーへ進む"
  },
- "2a6e789e0a34": {
-  "en": "<b>Event roll:</b> d6 per shift that rolls. {enc} = encounter (d12 on the region table), {sign} = a sign of one (d12), the rest = quiet.",
-  "t": "<b>イベントロール:</b>ロールするシフトごとにd6。{enc} = 遭遇(地域の表でd12)、{sign} = その兆し(d12)、それ以外 = 静か。"
- },
  "2afe12c726e6": {
   "en": "Creature",
   "t": "クリーチャー"
@@ -495,6 +515,10 @@
   "en": "Standard",
   "t": "普通"
  },
+ "2cc8e161aa88": {
+  "en": "High",
+  "t": "高"
+ },
  "2d6f2ef30ed8": {
   "en": "Reward",
   "t": "報酬"
@@ -514,6 +538,10 @@
  "2e68613791e6": {
   "en": "Party size",
   "t": "パーティーの人数"
+ },
+ "2ea0f9e51f6d": {
+  "en": "Hash band {n} {band}",
+  "t": "ハッシュバンド{n} {band}"
  },
  "2f055cedfd68": {
   "en": "Vraki West March home",
@@ -566,6 +594,10 @@
  "3201cb08ca3a": {
   "en": "Circles can override this below, for trips that cross regions.",
   "t": "複数の地域をまたぐ旅では、下でサークルごとに変えられます。"
+ },
+ "325709225d45": {
+  "en": "Dangerous trip: one more encounter number on every circle",
+  "t": "危険な旅：すべてのサークルで遭遇の数字を一つ増やす"
  },
  "325dcd29c3a4": {
   "en": "Down (dying)",
@@ -711,6 +743,10 @@
   "en": "My West March",
   "t": "わたしのウェストマーチ"
  },
+ "3c4302189c1f": {
+  "en": "Dangerous trip: one more encounter number on every circle (slow country, night, loud or smelly party, valuable cargo)",
+  "t": "危険な旅：すべてのサークルで遭遇の数字を一つ増やす（遅い土地、夜、うるさいか臭い一行、価値ある積み荷）"
+ },
  "3c45285e41c1": {
   "en": "Open the dice tray",
   "t": "ダイストレイを開く"
@@ -718,6 +754,10 @@
  "3c46db3d64a0": {
   "en": "Travel without math",
   "t": "計算いらずの旅"
+ },
+ "3c6104f86050": {
+  "en": "A circle is a stage of the road (a stop or a leg), not a fixed distance: that's why you pick its days.",
+  "t": "サークルは道の一区切り（立ち寄る場所や一行程）で、決まった距離ではない。だから日数は自分で選ぶ。"
  },
  "3d24c308ae06": {
   "en": "Pick a people: mixed-blood human, Darfaries, Wozefaries, Cruro and more. There are no elves or dwarves.",
@@ -807,6 +847,10 @@
   "en": "Length",
   "t": "長さ"
  },
+ "470e9f63b371": {
+  "en": "Long rest: HP restored, SP back (proficiency bonus + 1), −1 exhaustion.",
+  "t": "大休憩:HPが全回復、SPが回復（習熟ボーナス+1）、消耗−1。"
+ },
  "47af4a13e32b": {
   "en": "Six steps from never heard of it to sitting at the table with an adventurer. Each one takes a few minutes; open the links when you need the details.",
   "t": "聞いたこともない状態から、冒険者を連れて卓に着くまでの6ステップ。どれも数分で済みます。詳しく知りたいときはリンクを開いてください。"
@@ -814,6 +858,10 @@
  "484e1850fd63": {
   "en": "Roll the daily change (d6)",
   "t": "毎日の変化を振る(d6)"
+ },
+ "48784c341c87": {
+  "en": "On the water: boats fit Fast. Passage is about {pearls} pearls a person on a merchant boat.",
+  "t": "水の上：船には「速い」ペースが合う。商船の船賃は1人約{pearls}パール。"
  },
  "488e7618ba06": {
   "en": "{n} results for “{q}”",
@@ -979,9 +1027,17 @@
   "en": "Track your character between and during sessions: HP, Soul Points, exhaustion, balls and revival debt. It saves in this browser as you type.",
   "t": "セッションの合間も最中も、キャラクターを記録しましょう:HP、ソウルポイント、消耗、ボール、蘇生の借金。入力するそばからこのブラウザーに保存されます。"
  },
+ "53384ab8b976": {
+  "en": "Proficiency bonus <b>+{pb}</b>, so maximum Soul Points are <b>{max}</b>. Regain {back} SP per long rest (proficiency bonus + 1).",
+  "t": "習熟ボーナス<b>+{pb}</b>なので、ソウルポイントの最大値は<b>{max}</b>。大休憩ごとにSPを{back}回復（習熟ボーナス+1）。"
+ },
  "535d9023a85d": {
   "en": "You’re using the installed app.",
   "t": "インストール済みのアプリで見ています。"
+ },
+ "536e40e8cded": {
+  "en": "Rarest",
+  "t": "最もまれ"
  },
  "53d83bde3793": {
   "en": "Dice",
@@ -1042,6 +1098,10 @@
  "56f22adee6bf": {
   "en": "Where",
   "t": "生息地"
+ },
+ "573be00ab196": {
+  "en": "Low (no map levels)",
+  "t": "低（地図に危険度なし）"
  },
  "5756406ba97c": {
   "en": "Cargo:",
@@ -1171,6 +1231,10 @@
   "en": "How far is it?",
   "t": "どのくらい遠い?"
  },
+ "5e5b93f1cec8": {
+  "en": "From the map",
+  "t": "地図から"
+ },
  "5fc3f2710731": {
   "en": "Add a faction or guild",
   "t": "派閥やギルドを追加"
@@ -1203,10 +1267,6 @@
   "en": "Printable trip sheet",
   "t": "印刷用の旅シート"
  },
- "61af8fd1a904": {
-  "en": "Proficiency bonus <b>+{pb}</b>, so maximum Soul Points are <b>{max}</b>. Regain 1 SP per long rest.",
-  "t": "習熟ボーナス<b>+{pb}</b>なので、ソウルポイントの最大値は<b>{max}</b>。大休憩ごとにSPを1回復。"
- },
  "624c727b5e79": {
   "en": "Revival debt",
   "t": "蘇生の借金"
@@ -1214,6 +1274,14 @@
  "62a18fa04152": {
   "en": "Marks are saved in this browser, with your trips (and in the save file).",
   "t": "印はこのブラウザに、旅の記録と一緒に保存されます(セーブファイルにも入ります)。"
+ },
+ "62e3f6441767": {
+  "en": "<b>{n}</b> by boat, passage about {pearls} pearls for {people} people",
+  "t": "船で<b>{n}</b>、船賃は{people}人で約{pearls}パール"
+ },
+ "634220418eb5": {
+  "en": "Danger level for this circle",
+  "t": "このサークルの危険度"
  },
  "6415212afd5e": {
   "en": "Add to the fight",
@@ -1343,10 +1411,6 @@
   "en": "poisoned, frightened…",
   "t": "毒、恐怖…"
  },
- "6deec64815af": {
-  "en": "Dangerous trip: encounters on 1–2 (slow country, night, loud or smelly party, valuable cargo)",
-  "t": "危険な旅:1〜2で遭遇(進みにくい土地、夜、うるさいか臭いパーティー、高価な積み荷)"
- },
  "6e06a9af5127": {
   "en": "Vraki West March · Trip sheet",
   "t": "Vraki West March · 旅シート"
@@ -1451,6 +1515,10 @@
   "en": "Damage taken",
   "t": "受けたダメージ"
  },
+ "766a2b41f2b3": {
+  "en": "Places to sleep",
+  "t": "泊まる場所"
+ },
  "76be22c2e761": {
   "en": "Page not found",
   "t": "ページが見つかりません"
@@ -1522,6 +1590,10 @@
  "7c3240bef1f4": {
   "en": "Campaign",
   "t": "キャンペーン"
+ },
+ "7cb8eafbfd67": {
+  "en": "From the <a href=\"{url}\">Interactive World Map</a>: the World Lore’s fares, ways to travel and nights on the road (Economy › Travel). It counts a circle as one day; the DM’s pace knob turns that into 2 or 3. Proposed numbers wait on the author.",
+  "t": "<a href=\"{url}\">インタラクティブ世界地図</a>から：世界観の運賃、旅の方法、道中の宿泊（経済 › 旅）です。1サークルを1日と数え、DMのペースのつまみで2日か3日に変わります。提案中の数字は作者の決定待ちです。"
  },
  "7ce66824a857": {
   "en": "Hash",
@@ -1606,10 +1678,6 @@
  "82d787e2df53": {
   "en": "Patrol roll (d6 &lt; Heat)",
   "t": "巡回ロール(d6 &lt; 警戒度)"
- },
- "82e1bab03f64": {
-  "en": "Each day has four shifts. Roll the event die on Graveyard and Night: {a}, 1 is an encounter, 2 a sign of one.",
-  "t": "1日は4つのシフトに分かれます。深夜と夜にイベントのダイスを振る:{a}。1なら遭遇、2ならその兆し。"
  },
  "82f74dd93c31": {
   "en": "The party ({n})",
@@ -1707,6 +1775,10 @@
   "en": "Class",
   "t": "クラス"
  },
+ "89b032835558": {
+  "en": "Rare",
+  "t": "まれ"
+ },
  "89c2a7e50b97": {
   "en": "goods from the cargo",
   "t": "積み荷の品物で"
@@ -1763,13 +1835,13 @@
   "en": "Replace the creatures here with the ones from this entry?",
   "t": "ここのクリーチャーをこの項目のものに置き換えますか?"
  },
- "8db9e96a339b": {
-  "en": "The map is the <a href=\"{url}\">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, water and economic regions (in English for now). Press a place for its notes.",
-  "t": "この地図は #HusbandOutWorld のサイトの<a href=\"{url}\">インタラクティブ世界地図</a>で、場所、村、名所、水域、経済圏も載っています(今のところ英語のみ)。場所を押すと、その説明が出ます。"
- },
  "8dd63043aa5a": {
   "en": "Cargo value",
   "t": "積み荷の価値"
+ },
+ "8df2df1acb2d": {
+  "en": "Type something and hear it in a #HusbandOutWorld character's voice (opens the HusbandOutWorld Sound-Alike site)",
+  "t": "何か入力すると、#HusbandOutWorldのキャラクターの声で聞けます（HusbandOutWorld サウンドアライクのサイトが開きます）"
  },
  "8e7f360ed765": {
   "en": "{what} costs <b>{cost} or SP</b>. With {have} between stones and SP, {can}.",
@@ -1795,6 +1867,10 @@
   "en": "New trip",
   "t": "新しい旅"
  },
+ "90d831b409fe": {
+  "en": "Sometimes",
+  "t": "ときどき"
+ },
  "91329920c016": {
   "en": "The travel map has circles drawn along its routes. Count the circles to where you're going. Each circle is 1, 2 or 3 days, and the DM picks which.",
   "t": "旅の地図には、道に沿ってサークルが描かれています。目的地までのサークルを数えましょう。1サークルは1日、2日、3日のいずれかで、どれにするかはDMが決めます。"
@@ -1810,6 +1886,14 @@
  "91aecfc722fd": {
   "en": "Handouts",
   "t": "配布物"
+ },
+ "91ea31641c2a": {
+  "en": "Bandits",
+  "t": "盗賊"
+ },
+ "9284be5ac4ed": {
+  "en": "By boat",
+  "t": "船で"
  },
  "928dc2f662a4": {
   "en": "Your work saves in this browser. Use the save button at the top to download a file for another device.",
@@ -1842,6 +1926,10 @@
  "9416e843348e": {
   "en": "No one in the party yet. Add the adventurers who showed up tonight, or start from the pre-made ones.",
   "t": "まだパーティーに誰もいません。今夜来た冒険者を追加するか、作成済みの冒険者から始めましょう。"
+ },
+ "9417712792ba": {
+  "en": "Danger",
+  "t": "危険"
  },
  "947a0a39c960": {
   "en": "Read the DM guide",
@@ -1894,6 +1982,10 @@
  "97fc9445a06c": {
   "en": "Go-between, cut, cargo and payment. Roll the secret Deal roll in the travel planner when the party accepts.",
   "t": "仲介役、分け前、積み荷、支払い。パーティーが受けたら、旅のプランナーで秘密の取引ロールを振ってください。"
+ },
+ "9889bc694c6c": {
+  "en": "The #HusbandOutWorld series' website",
+  "t": "#HusbandOutWorldシリーズの公式サイト"
  },
  "993700571014": {
   "en": "Nari gels & gear",
@@ -2031,6 +2123,10 @@
   "en": "Label, like Long Bridge",
   "t": "ラベル(例:ロング・ブリッジ)"
  },
+ "a4af28c2205e": {
+  "en": "Circle {n}, {days}, by boat",
+  "t": "サークル{n}、{days}、船"
+ },
  "a4d30719f6bc": {
   "en": "Until it's paid, half of every quest reward goes to Forway. Die again while you owe and you're drafted into the Forway Guard.",
   "t": "返し終わるまで、依頼の報酬の半分がフォーウェイに行きます。借金があるうちにまた死ぬと、フォーウェイ衛兵隊に徴集されます。"
@@ -2143,6 +2239,10 @@
   "en": "{n} foe",
   "t": "敵{n}体"
  },
+ "ab202be47533": {
+  "en": "{type} {n} {level}",
+  "t": "{type} {n} {level}"
+ },
  "ab403ed4eaa4": {
   "en": "Their cut (d6)",
   "t": "向こうの分け前(d6)"
@@ -2243,6 +2343,14 @@
   "en": "Mark or unmark a circle by pressing it on the map",
   "t": "地図上のサークルを押して、印を付けたり外したりする"
  },
+ "b49f1bc91afe": {
+  "en": "<b>Event roll:</b> d6 per shift that rolls. An encounter (d12 on the region table) on 1 up to the circle's danger level (1 Low, 2 Watch out, 3 High){plus}, a sign of one (d12) on the next number, the rest = quiet.",
+  "t": "<b>イベントのロール：</b>ロールするシフトごとにd6。1からサークルの危険度（1 低、2 要注意、3 高）まで{plus}が遭遇（地域の表でd12）、その次の数字が遭遇の兆し（d12）、残りは何もなし。"
+ },
+ "b4a31893219c": {
+  "en": "Pixel Deo in his yellow robes and crown hat, shrugging",
+  "t": "黄色いローブと王冠の帽子で肩をすくめる、ドット絵のデオ"
+ },
  "b4c85155890f": {
   "en": "Save the sharp map for offline zooming (2 MB)",
   "t": "オフラインで拡大できるよう鮮明な地図を保存(2 MB)"
@@ -2282,6 +2390,10 @@
  "b7b621ec595b": {
   "en": "you can cast it",
   "t": "使える"
+ },
+ "b81e3d7a1d6b": {
+  "en": "Most",
+  "t": "最多"
  },
  "b822d5b7e9c5": {
   "en": "Share this page",
@@ -2363,6 +2475,10 @@
   "en": "Set up",
   "t": "準備"
  },
+ "bed662ce9fc5": {
+  "en": "Watch out",
+  "t": "要注意"
+ },
  "bf51489db17c": {
   "en": "A handful of rules change how the game feels. Skim them now; the DM will remind you at the table.",
   "t": "いくつかのルールがゲームの手触りを変えます。今ざっと目を通しておけば、卓でDMが思い出させてくれます。"
@@ -2370,6 +2486,10 @@
  "bfd74d26bc53": {
   "en": "{n} amethysts",
   "t": "{n}アメジスト"
+ },
+ "c02a3c15959f": {
+  "en": "Long rest: HP restored, SP back (proficiency bonus + 1), −1 exhaustion for everyone still standing.",
+  "t": "大休憩:まだ立っている全員のHPが全回復、SPが回復（習熟ボーナス+1）、消耗−1。"
  },
  "c04646b67a94": {
   "en": "Travel & events",
@@ -2435,6 +2555,10 @@
   "en": "First day of the trip",
   "t": "旅の初日"
  },
+ "c333de0acc47": {
+  "en": "Map{n}: {levels}",
+  "t": "地図{n}：{levels}"
+ },
  "c348746f0425": {
   "en": "{n} days",
   "t": "{n}日"
@@ -2446,6 +2570,10 @@
  "c38ae85a7237": {
   "en": "Couldn't load this page",
   "t": "このページを読み込めませんでした"
+ },
+ "c390055b0adc": {
+  "en": "The map is the <a href=\"{url}\">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, regions (forests, highlands, lowlands, open land, swamps, water and economic), where creatures and plants live, factions, danger types and the lands past its edge (in English for now). Pick layers in the Layers list beside the map (on a phone, the Layers tab at the bottom of the screen), and press a place or a road circle for its notes.",
+  "t": "この地図は#HusbandOutWorldのサイトの<a href=\"{url}\">インタラクティブ世界地図</a>です。場所、村、名所、地域（森林、高地、低地、開けた土地、湿地、水、経済）、生き物と植物のすみか、派閥、危険の種類、地図の端の先にある土地が載っています（今のところ英語）。地図の横のレイヤーの一覧（スマートフォンでは画面下の「レイヤー」タブ）でレイヤーを選び、場所や道のサークルを押すと説明が出ます。"
  },
  "c4c39aa5c54b": {
   "en": "Trip",
@@ -2567,6 +2695,10 @@
   "en": "Learn travel and events",
   "t": "旅とイベントを知る"
  },
+ "cab2d4e705c9": {
+  "en": "Encounter on {enc}, sign on {sign}.",
+  "t": "遭遇は{enc}、兆しは{sign}。"
+ },
  "cabf599ee3ef": {
   "en": "If the quest fails",
   "t": "依頼に失敗したら"
@@ -2631,6 +2763,10 @@
   "en": "Get ready to play",
   "t": "プレイの準備"
  },
+ "d0de6d8e19be": {
+  "en": "{first} to {last}",
+  "t": "{first}から{last}"
+ },
  "d0fb3b18f08e": {
   "en": "Circles from the map",
   "t": "地図から求めるサークル"
@@ -2694,6 +2830,10 @@
  "d746ce464925": {
   "en": "Travel and quest deadline",
   "t": "旅と依頼の期限"
+ },
+ "d7f40010a78e": {
+  "en": "Days a circle (the DM’s pace)",
+  "t": "1サークルの日数（DMのペース）"
  },
  "d8564c5ee89f": {
   "en": "Load a save file",
@@ -2762,6 +2902,10 @@
  "de262c99bfb6": {
   "en": "Mark as not done",
   "t": "未完了に戻す"
+ },
+ "de272e6d5e15": {
+  "en": "{shift} on the Time Keeper",
+  "t": "タイムキーパーで{shift}を見る"
  },
  "de61280dff44": {
   "en": "Rumors",
@@ -2939,10 +3083,6 @@
   "en": "Player 101",
   "t": "プレイヤー入門"
  },
- "ed0c9ac14f52": {
-  "en": "Long rest: HP restored, +1 SP, −1 exhaustion for everyone still standing.",
-  "t": "大休憩:まだ立っている全員のHPが全回復、SP+1、消耗−1。"
- },
  "ed4a38fe9259": {
   "en": "DM",
   "t": "DM"
@@ -2975,6 +3115,10 @@
   "en": "nothing",
   "t": "なし"
  },
+ "f15bf9cfbba9": {
+  "en": "Often",
+  "t": "多い"
+ },
  "f1989158ed20": {
   "en": "Count a purse",
   "t": "財布を数える"
@@ -2990,6 +3134,14 @@
  "f20c7a381028": {
   "en": "App",
   "t": "アプリ"
+ },
+ "f21e0482a573": {
+  "en": ", plus one for a dangerous trip",
+  "t": "、危険な旅ならさらに一つ"
+ },
+ "f226267b5670": {
+  "en": "The travel planner, with the days and the cost of a trip, comes from the #HusbandOutWorld site and couldn’t load here. The circle counts above still work.",
+  "t": "旅の日数と費用を出す旅のプランナーは#HusbandOutWorldのサイトから来ていて、ここでは読み込めませんでした。上のサークルの数はそのまま使えます。"
  },
  "f2be7a7f42df": {
   "en": "Pick an entry…",
@@ -3119,6 +3271,10 @@
   "en": "Reputation with {name}",
   "t": "{name}との評判"
  },
+ "fd4ba423ff31": {
+  "en": "Low",
+  "t": "低"
+ },
  "fd6d73ae6d1e": {
   "en": "Table entry",
   "t": "表の項目"
@@ -3150,9 +3306,5 @@
  "ff951936ea78": {
   "en": "Quest board",
   "t": "依頼掲示板"
- },
- "ffa2caa57460": {
-  "en": "Dangerous trip: encounters on 1–2",
-  "t": "危険な旅:1〜2で遭遇"
  }
 }

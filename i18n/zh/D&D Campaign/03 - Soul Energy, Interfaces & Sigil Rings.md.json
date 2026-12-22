@@ -327,6 +327,10 @@
   "en": "*enlarge/reduce*",
   "t": "*变巨／缩小术*"
  },
+ "b40b36b848bc": {
+  "en": "Finish a long rest: regain **SP equal to your proficiency bonus + 1** (3 at level 1, up to 7), never above your maximum. In the lore, humans recharge 3 to 40 a day, and adventurers recharge more as they train their soul's capacity and how fast it refills.",
+  "t": "完成一次长休：恢复**等于熟练加值 + 1 的SP**（1级时为3，最多7），不会超过你的上限。在世界观里，人类一天恢复3到40，而冒险者会随着锻炼灵魂的容量和恢复速度而恢复得更多。"
+ },
  "b92193c54fea": {
   "en": "**Action** (or the spell's casting time, if longer). Clench, \"eat\" the energy, release.",
   "t": "**动作**（如果法术的施法时间更长，则按施法时间）。握拳，“吃下”能量，释放。"
@@ -378,10 +382,6 @@
  "ec3805b10a3c": {
   "en": "1 aquamarine",
   "t": "1阿夸马林"
- },
- "ed68cb4d720a": {
-  "en": "Finish a long rest: regain **1 SP** (about a nari stone's worth a day, as in the lore).",
-  "t": "完成一次长休：恢复**1 SP**（大约每天一颗纳里石的量，和设定一致）。"
  },
  "edb9652f8c34": {
   "en": "*ray of frost*",

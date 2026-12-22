@@ -91,6 +91,10 @@
   "en": "Resort access, Sorefaries companions at a discount",
   "t": "리조트 이용, 할인된 소레파리에스 동료"
  },
+ "44a75b537d8d": {
+  "en": "**PPs** (formerly Pussy Power)",
+  "t": "**PPs**(옛 이름 푸시 파워)"
+ },
  "453ad71216b8": {
   "en": "Forway Law defenders",
   "t": "포웨이 법 옹호자"
@@ -187,6 +191,10 @@
   "en": "Forway inspectors",
   "t": "포웨이 감찰관"
  },
+ "873ec84c1f79": {
+  "en": "The website's [travel map](../Maps/README.md) has a **Factions** layer: tick it in the map's Layers list to see which faction holds each area, which helps when a party's route crosses someone's turf.",
+  "t": "웹사이트의 [여행 지도](../Maps/README.md)에는 **파벌** 레이어가 있다: 지도의 레이어 목록에서 체크하면 어느 파벌이 어디를 차지하고 있는지 보인다. 일행의 경로가 누군가의 구역을 가로지를 때 도움이 된다."
+ },
  "8a57754cde6e": {
   "en": "**Freeish villages**",
   "t": "**프리이시 마을들**"
@@ -207,10 +215,6 @@
   "en": "Safe passage on the Forway–Sanbi road",
   "t": "포웨이–산비 길의 안전한 통행"
  },
- "a3113cdad5dc": {
-  "en": "**Hidden Sorenos**",
-  "t": "**히든 소레노스**"
- },
  "a4e3d5c17989": {
   "en": "Profit without bodies",
   "t": "시체 없이 내는 이익"
@@ -218,10 +222,6 @@
  "ad96f2a7bbd7": {
   "en": "**Forway (embassies)**",
   "t": "**포웨이(대사관)**"
- },
- "ae7ae3c72fcb": {
-  "en": "**Pussy Power**",
-  "t": "**푸시 파워**"
  },
  "b0a1e8267185": {
   "en": "Gaining and losing",
@@ -242,6 +242,10 @@
  "bd1e2f7d0881": {
   "en": "Village guides, hunting grounds, a free guild if you marry in",
   "t": "마을 안내인, 사냥터, 마을 사람과 결혼하면 공짜 길드"
+ },
+ "bd9023900a82": {
+  "en": "**Hidden Soreno**",
+  "t": "**히든 소레노**"
  },
  "c0a514b7f2fb": {
   "en": "Unknown",

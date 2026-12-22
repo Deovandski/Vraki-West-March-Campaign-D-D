@@ -15,6 +15,10 @@
   "en": "Copyright, trademark and font notices (November 2026)",
   "t": "版权、商标和字体声明（2026年11月）"
  },
+ "06fa7e910ae4": {
+  "en": "**Game design by the AI:** the fishing check, DCs, bait and season rules, the d100 tables (worked out from the lore map's habitats), the Galokamp fight rule and the fishing jobs.",
+  "t": "**由AI设计的游戏规则：** 钓鱼检定、DC、鱼饵和季节规则、d100表（根据世界观地图的栖息地推算）、加洛坎普斗鱼规则和钓鱼工作。"
+ },
  "09656f9a6dee": {
   "en": "**The world is human-made.** The lore, the kingdoms, the characters, the names, the original Alpha D&D campaign and the Vraki font come from Deovandski Skibinski Junior, and the illustrations are by the series' artists, **Mitsukiven** and **Feiourm**. All of it comes from the #HusbandOutWorld series: the originals in the main repo's [Legacy folder](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy) (the full docs in `Behind The Scenes`, and the old blog, now retired, in `Public`).",
   "t": "**世界是人创造的。** 设定、王国、角色、名字、原版阿尔法D&D战役和Vraki字体都出自Deovandski Skibinski Junior，插画出自系列画师**Mitsukiven**和**Feiourm**。这一切都来自#HusbandOutWorld系列：原始资料在主仓库的[Legacy文件夹](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy)里（完整文档在`Behind The Scenes`中，已停用的旧博客在`Public`中）。"
@@ -31,6 +35,10 @@
   "en": "West Marches format (Ben Robbins' [original idea](https://arsludi.lamemage.com/?p=81)); the world (human).",
   "t": "西境格式（Ben Robbins的[最初构想](https://arsludi.lamemage.com/?p=81)）；世界（人）。"
  },
+ "1313a6bd911c": {
+  "en": "**Deovandski asked for it** (\"go ahead with the fishing stuff too. We could even do a Fishing based West March Campaign addition\"). Every fish, size, season, price, bait, water and Hash band comes from the main repo's World Lore (Fauna, its Food Chains, Natural and Crafted Resources, Sports, Games and Passtime) and the lore map's `water-regions.json` and `habitats.json` (human).",
+  "t": "**应Deovandski的要求**（“go ahead with the fishing stuff too. We could even do a Fishing based West March Campaign addition”）。每种鱼、尺寸、季节、价格、鱼饵、水域和哈什等级都来自主仓库的世界观（动物及其食物链、天然与加工资源、运动游戏与消遣）以及世界观地图的`water-regions.json`和`habitats.json`（人的作品）。"
+ },
  "14f45bb4e6d6": {
   "en": "Edited: replaced distance and Egua-speed math with circles, switched to normal initiative, added links.",
   "t": "编辑：把距离和埃瓜速度的计算换成了圈，改用常规先攻，并加了链接。"
@@ -46,6 +54,10 @@
  "19dfdfab66e0": {
   "en": "Written by the AI (guards, bandits, Kozaku Forway, The Stinger and others).",
   "t": "由AI编写（卫兵、强盗、小作·福威、斯廷格等）。"
+ },
+ "1df5a73f58f3": {
+  "en": "[11 Fishing](D&D%20Campaign/11%20-%20Fishing.md) (December 2026)",
+  "t": "[11 钓鱼](D&D%20Campaign/11%20-%20Fishing.md)（2026年12月）"
  },
  "213392095475": {
   "en": "[AI-DISCLOSURE.md](AI-DISCLOSURE.md)",
@@ -91,9 +103,9 @@
   "en": "Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit) (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "参照IBM的[AI Attribution Toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit)中的问题（用了什么AI、它贡献了什么、人对它做了多少调整、由谁负责）："
  },
- "416947c2a87c": {
-  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: [marked](https://github.com/markedjs/marked) (MIT License) and the TeX Gyre Schola and Heros Cn fonts (GUST Font License).",
-  "t": "按原样读取本仓库的Markdown文件。应用图标是福威徽章（人的美术作品），缩小后放在网站的绿色背景上；快捷方式图标是从旅行地图和委托板道具上裁下来的。Mitsukiven和Feiourm的美术以及Deovandski的Vraki字体，复用自Handouts文件夹（人）。第三方文件，未经修改：[marked](https://github.com/markedjs/marked)（MIT许可证）以及TeX Gyre Schola和Heros Cn字体（GUST Font License）。"
+ "4229d8ee088c": {
+  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: [marked](https://github.com/markedjs/marked) (MIT License) and the TeX Gyre Schola and Heros Cn fonts (GUST Font License). The travel map's Interactive World Map and the Time Keeper pocket watch come from the HusbandOutWorld website as they are (copied at each deploy, not changed here); the Time Keeper's picture is the series' own (human art).",
+  "t": "按原样读取本仓库的Markdown文件。应用图标是福威徽章（人的美术作品），缩小后放在网站的绿色背景上；快捷方式图标是从旅行地图和委托板道具上裁下来的。Mitsukiven和Feiourm的美术以及Deovandski的Vraki字体，复用自Handouts文件夹（人）。第三方文件，未经修改：[marked](https://github.com/markedjs/marked)（MIT许可证）以及TeX Gyre Schola和Heros Cn字体（GUST Font License）。旅行地图上的互动世界地图和泰姆基珀怀表原样来自HusbandOutWorld网站（每次部署时复制，在这里不作改动）；泰姆基珀的图片是本系列自己的（人的美术作品）。"
  },
  "49f5a0fc8661": {
   "en": "Canon characters and factions (human).",
@@ -167,10 +179,6 @@
   "en": "[Maps](Maps)",
   "t": "[地图](Maps)"
  },
- "77f03a8afc97": {
-  "en": "**Designed and coded by the AI:** the layout and look, and all the code (Markdown pages, search, dice tray, calculators, the travel map viewer and route finder, the installable app and offline support, travel planner, fight and party trackers, campaign tracker, bestiary, random tables, saving and loading). The tools read stat blocks, encounter tables, quests and the Inside Job tables straight from the Markdown. For people entries without their own AC and HP, the site uses the 5e SRD block the entry names (Bandit, Veteran, Spy and so on). The site's own text (menus, help, labels) is AI-written.",
-  "t": "**由AI设计并编写：** 布局和外观，以及全部代码（Markdown页面、搜索、骰盘、计算器、旅行地图查看器和路线查询、可安装的应用和离线支持、旅行计划、战斗和队伍记录、战役记录、怪物图鉴、随机表、保存和载入）。这些工具直接从Markdown中读取数据卡、遭遇表、委托和内应计划的表格。对于没有自己AC和HP的人物条目，网站使用条目所指的5e SRD数据（Bandit、Veteran、Spy等）。网站自身的文字（菜单、帮助、标签）由AI撰写。"
- },
  "7c53bfccd360": {
   "en": "All facts come from the main repo's World Lore and the blog, both now in its [Legacy folder](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy) (human).",
   "t": "所有事实都来自主仓库的世界设定和博客，两者现在都在其[Legacy文件夹](https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy)里（人）。"
@@ -230,6 +238,10 @@
  "a81a8ec185f9": {
   "en": "**Eight original pre-gens by Deovandski:** Harry, Magi, Fernan, Hiromi, July, Kaiana, Morika, Posaqui.",
   "t": "**Deovandski原创的八个预制角色：** 哈利、玛姬、费尔南、弘美、朱莉、凯阿娜、莫里卡、波萨基。"
+ },
+ "ab7b3fda8b97": {
+  "en": "**Designed and coded by the AI:** the layout and look, and all the code (Markdown pages, search, dice tray, calculators, the travel map viewer and route finder, the code that places the lore site's world map and Time Keeper on these pages, the installable app and offline support, travel planner, fight and party trackers, campaign tracker, bestiary, random tables, saving and loading). The tools read stat blocks, encounter tables, quests and the Inside Job tables straight from the Markdown. For people entries without their own AC and HP, the site uses the 5e SRD block the entry names (Bandit, Veteran, Spy and so on). The site's own text (menus, help, labels) is AI-written.",
+  "t": "**由AI设计并编写：** 布局和外观，以及全部代码（Markdown页面、搜索、骰盘、计算器、旅行地图查看器和路线查询、把世界观网站的世界地图和泰姆基珀放到这些页面上的代码、可安装的应用和离线支持、旅行计划、战斗和队伍记录、战役记录、怪物图鉴、随机表、保存和载入）。这些工具直接从Markdown中读取数据卡、遭遇表、委托和内应计划的表格。对于没有自己AC和HP的人物条目，网站使用条目所指的5e SRD数据（Bandit、Veteran、Spy等）。网站自身的文字（菜单、帮助、标签）由AI撰写。"
  },
  "b2317f09f20d": {
   "en": "Compiled and summarized them.",

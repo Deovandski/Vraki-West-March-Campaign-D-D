@@ -1,8 +1,4 @@
 {
- "067317ddd229": {
-  "en": "**Religion.** They pray to the sea every day (\"our soul is tied to the sea\") and honor the legend of the **True Sanbi King**, a giant fish that made a pact with one fishing family.",
-  "t": "**信仰。** 他们每天向大海祈祷（“我们的灵魂与大海相连”），并敬奉**真桑比王**的传说——一条与某个渔民家族立下契约的巨鱼。"
- },
  "06826de8a4d5": {
   "en": "**Threats.** Cruros if they grow too many; the True Sanbi King fish if the pact breaks.",
   "t": "**威胁。** 克鲁罗太多的时候；契约破裂时的真桑比王巨鱼。"
@@ -19,6 +15,10 @@
   "en": "*Darfaries-only kingdom of duels and cave homes. ~43,000 people.*",
   "t": "*只有达尔法里斯的王国，充满决斗和洞穴住宅。约43,000人。*"
  },
+ "21b3787170e5": {
+  "en": "**Economy.** Wooly milk, wool and jerky, Rakuja, minerals, blacksmithing, **cutting Sapphire and Aquamarine balls for Forway's mint**.",
+  "t": "**经济。** 伍利奶、羊毛和肉干、拉库贾、矿物、打铁、**为福威的铸币厂切割萨菲尔球和阿夸马林球**。"
+ },
  "2445952d1345": {
   "en": "**Post.** Kingdom courier for 1 pearl flat, white envelopes, no Wingas (slow).",
   "t": "**邮政。** 王国信差一律1珀尔，白色信封，不用温加（很慢）。"
@@ -26,10 +26,6 @@
  "24c1def5d32a": {
   "en": "**Guards.** Flexible fighters with knives, big bows (often with nari-gel-poisoned arrows), nari gels and nari bombs. \"Everything is a weapon.\"",
   "t": "**卫兵。** 灵活的战士，使用刀、大弓（箭上常涂纳里凝胶毒）、纳里凝胶和纳里炸弹。“万物皆可为武器。”"
- },
- "288763f33af4": {
-  "en": "**Religion.** The ancient Darfaries who cleansed the mountain; spirits get lost in the desert without proper rites.",
-  "t": "**信仰。** 净化了这座山的古代达尔法里斯；没有正确的仪式，灵魂会在沙漠中迷失。"
  },
  "298bd0955c80": {
   "en": "Tolerideme (Toleridemian) — atop the Buhraies Plains",
@@ -71,6 +67,10 @@
   "en": "*Loose federation of forest villages. ~70,000 people across the villages.*",
   "t": "*松散的森林村落联邦。各村合计约70,000人。*"
  },
+ "5c70b8a19265": {
+  "en": "**Villages.** Governor State, Carbeyland (two \"originals\": both keep the name, fight over which one is really Carbeyland, and neither side will bend the knee), Farplace, Treetop, The Mill, Big Gyut, Sweet Siguash, Peaceful Life, Endland, Crossroads, Lishies Eater (oldest).",
+  "t": "**村庄。** 总督州、卡贝兰（两个“元老村”：双方都不改名，为谁才是真正的卡贝兰争斗不休，谁也不肯屈膝）、法普莱斯、特里托普、磨坊村、大久特、甜西瓜什、平安村、恩德兰、克罗斯罗兹、利希斯伊特（最古老）。"
+ },
  "5e4c4b4133bc": {
   "en": "**Courtroom Scientist** — security, investigations, the guards.",
   "t": "**宫廷科学家**——治安、调查、卫兵。"
@@ -82,6 +82,10 @@
  "689c7d57f37c": {
   "en": "**Government.** Two kings: the **Farm King** (\"Dirt King\"; carries an heirloom wooden shovel; currently **Alford Dirt-Lover**) and the **Alcohol King** (\"Booze King\"; carries an heirloom corkscrew; currently **Jimmie Whoop-Ass**), checked by a Forway-appointed courtroom scientist. A new king is chosen at an elite castle party.",
   "t": "**政府。** 两位国王：**农场之王**（“泥巴王”；带着一把祖传的木铲；现任**阿尔福德·达特拉弗**）和**酒之王**（“酒鬼王”；带着一把祖传的开瓶器；现任**吉米·胡普阿斯**），由福威任命的宫廷科学家加以制衡。新国王在城堡的精英派对上选出。"
+ },
+ "6ac55c20277c": {
+  "en": "**Places.** Sanbi Castle (three floors plus three five-story towers in a row along the castle's south side: west (also called Southwest) = Soul Energy department and labs, south (the middle tower) = royal quarters, east (also called Southeast) = guest rooms and a playroom; only one gate, by the **Sanbi Fish Fountain**), the Dockyard, the **Old Wharf** (burials), Ungady's factory (deep-blue nari bombs), Main Street Market, the Fish Drier and Fish Oil factories, **The Dead Wozen** tavern, Miirin's Cookery (tapas and killer desserts), **Broken Beak Hotel** (adventurers from Tastyleaf), the **Shaved Bagarisa** tavern, the Fish Gut Triage suburbs. Two-to-three-story buildings with white lime interiors.",
+  "t": "**地点。** 桑比城堡（三层，外加沿城堡南侧排成一列的三座五层塔：西塔（也叫西南塔） =灵魂能量部门和实验室，南塔（中间那座） = 王族居所，东塔（也叫东南塔） =客房和游戏室；只有一扇门，就在**桑比鱼喷泉**旁）、船坞、**老码头**（安葬之处）、安甘迪的工厂（深蓝色纳里炸弹）、主街市场、鱼干厂和鱼油厂、**德德·沃增**酒馆、米林的厨房（小吃和要命的甜点）、**布罗肯比克旅馆**（来自泰斯蒂利夫的冒险者）、**谢夫德巴加里萨**酒馆、鱼肠分拣区郊外。两三层的楼房，内部刷着白石灰。"
  },
  "715b6d841035": {
   "en": "Sanbi (Sanbian) — on the east coast",
@@ -119,9 +123,9 @@
   "en": "**Food.** Wooly cheeses (Gyut, Rakuja, artisan), Wooly sauce, Lollish-Floaters (~9), fried or stewed \"Gandew Roundies\" (Wooly testicles, 45–50), potted Wooly, Hard Mud, Milk String (frozen milk ribbons made with ice spells).",
   "t": "**食物。** 伍利奶酪（久特、拉库贾、手工）、伍利酱、洛利什浮球（约9）、炸或炖的“甘杜圆球”（伍利的睾丸，45–50）、罐焖伍利、硬泥、奶丝（用冰法术做成的冻牛奶丝带）。"
  },
- "91ba43740098": {
-  "en": "**Economy.** Wooly milk, wool and jerky, Rakuja, minerals, blacksmithing, **minting Sapphires and Aquamarines**.",
-  "t": "**经济。** 伍利奶、羊毛和肉干、拉库贾、矿物、打铁、**铸造萨菲尔和阿夸马林**。"
+ "937abacf5eed": {
+  "en": "**Customs.** They pray to the sea every day (\"our soul is tied to the sea\") and honor the legend of the **True Sanbi King**, a giant fish that made a pact with one fishing family.",
+  "t": "**习俗。** 他们每天向大海祈祷（“我们的灵魂与大海相连”），并敬奉**真桑比王**的传说——一条与某个渔民家族立下契约的巨鱼。"
  },
  "96dfedbb69d2": {
   "en": "**Burial.** *Soul Send Away*: a collar of sea-floor stones, a weight, and into the sea from the Old Wharf: \"A person lives from the sea, and so shall the sea live from the body.\"",
@@ -139,10 +143,6 @@
   "en": "**Economy.** Domar Carbey, beer, ales and spirits, fost stones, Wood People goods, Wingas.",
   "t": "**经济。** 多马尔卡贝、啤酒、麦芽酒和烈酒、福斯特石、伍德皮普尔货品、温加。"
  },
- "a65465cde023": {
-  "en": "**Government.** The king is whoever wins the **King Fest** (every Asa) by killing the old king and ripping out both his tusks. The loser's daughter must be given in marriage; sons can't challenge their father; there is no queen-regnant. The king is also the courtroom scientist unless he appoints one. Currently **King Nooru** and **Queen Satomi**.",
-  "t": "**政府。** 谁在**王者祭**（每年阿萨月）中杀死老国王并拔下他的两根獠牙，谁就是国王。输家的女儿必须嫁出去；儿子不能挑战父亲；没有女王执政。除非国王另行任命，否则国王也兼任宫廷科学家。现任**努鲁国王**和**里美王后**。"
- },
  "ae9b4a0bc219": {
   "en": "**Law.** Set by each village; some follow Forway Law, some change it every election.",
   "t": "**法律。** 由各村自定；有的遵循福威法，有的每次选举都改。"
@@ -154,10 +154,6 @@
  "b2005d596bdd": {
   "en": "**Guilds.** Gyut Farming, Greenbread Farming, Two Hearts (adventurers).",
   "t": "**公会。** 久特农场、格林布雷德农场、图哈茨（冒险者）。"
- },
- "b92530749048": {
-  "en": "**Places.** Sanbi Castle (three floors plus three five-story towers: west = Soul Energy department and labs, south = royal quarters, east = guest rooms and a playroom; only one gate, by the **Sanbi Fish Fountain**), the Dockyard, the **Old Wharf** (burials), Ungandy's factory (deep-blue nari bombs), Main Street Market, the Fish Drier and Fish Oil factories, **The Dead Wozen** tavern, Miirin's Cookery (tapas and killer desserts), **Broken Beak Hotel** (adventurers from Tastyleaf), the **Shaved Bagarisa** tavern, the Fish Gut Triage suburbs. Two-to-three-story buildings with white lime interiors.",
-  "t": "**地点。** 桑比城堡（三层，外加三座五层塔：西塔 = 灵魂能量部门和实验室，南塔 = 王族居所，东塔 = 客房和游戏室；只有一扇门，就在**桑比鱼喷泉**旁）、船坞、**老码头**（安葬之处）、安甘迪的工厂（深蓝色纳里炸弹）、主街市场、鱼干厂和鱼油厂、**德德·沃增**酒馆、米林的厨房（小吃和要命的甜点）、**布罗肯比克旅馆**（来自泰斯蒂利夫的冒险者）、**谢夫德巴加里萨**酒馆、鱼肠分拣区郊外。两三层的楼房，内部刷着白石灰。"
  },
  "bb7b92dc0f86": {
   "en": "Gandew (Gandewian) — a lone 6 km mountain in the western desert",
@@ -207,10 +203,6 @@
   "en": "Kingdoms",
   "t": "王国"
  },
- "e2d056e6cb21": {
-  "en": "**Villages.** Governor State, Carbeyland (two \"originals\"), Farplace, Treetop, The Mill, Big Gyut, Sweet Siguash, Peaceful Life, Endland, Crossroads, Lishies Eater (oldest).",
-  "t": "**村庄。** 总督州、卡贝兰（两个“元老村”）、法普莱斯、特里托普、磨坊村、大久特、甜西瓜什、平安村、恩德兰、克罗斯罗兹、利希斯伊特（最古老）。"
- },
  "e30eb250ee78": {
   "en": "**Food.** Fried Fish Balls (5 pearls/stick of 10), Sanbi Beer (with fish oil; supposedly an aphrodisiac; ~6/L), Bread Beer (~3/L), Hard Mud snack.",
   "t": "**食物。** 炸鱼丸（5珀尔一串，每串10个）、桑比啤酒（加了鱼油；据说能壮阳；约6/升）、面包啤酒（约3/升）、零食硬泥。"
@@ -231,9 +223,17 @@
   "en": "**Local quests.** Ganyrami bounty hunting, nari stone transport.",
   "t": "**本地委托。** 在加尼拉米猎取赏金、运送纳里石。"
  },
+ "ea7fdde790a5": {
+  "en": "**Government.** The king is whoever wins the **King Fest** (every Asa) by ripping out both of the old king's tusks (killing him is allowed, not required). The loser's daughter must be given in marriage; sons can't challenge their father; there is no queen-regnant. The king is also the courtroom scientist unless he appoints one. Currently **King Nooru** and **Queen Satomi**.",
+  "t": "**政府。** 谁在**王者祭**（每年阿萨月）中拔下老国王的两根獠牙（可以杀死他，但并非必须），谁就是国王。输家的女儿必须嫁出去；儿子不能挑战父亲；没有女王执政。除非国王另行任命，否则国王也兼任宫廷科学家。现任**努鲁国王**和**里美王后**。"
+ },
  "ebd09be54071": {
   "en": "**Local quests.** Crocus control, Cruro reconnaissance, Aldemeri bounties, Newland exploration, sea patrol.",
   "t": "**本地委托。** 管控克罗卡斯、侦察克鲁罗、阿尔德梅里的悬赏、探索纽兰、海上巡逻。"
+ },
+ "f4f65befb079": {
+  "en": "**Customs.** The ancient Darfaries who cleansed the mountain; spirits get lost in the desert without proper rites.",
+  "t": "**习俗。** 净化了这座山的古代达尔法里斯；没有正确的仪式，灵魂会在沙漠中迷失。"
  },
  "f83597bfe915": {
   "en": "**Law.** Forway Law, but punishment is **starvation**.",

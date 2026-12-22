@@ -1,8 +1,4 @@
 {
- "16aa506d617f": {
-  "en": "**People:** Human · **Class:** Monk · **Background:** Tea-Drinkers Guild Fighter · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3",
-  "t": "**种族：** 人类 · **职业：** 武僧 · **背景：** 蒂德林克斯公会斗士 · **阵营：** 混乱善良 · **级别：** 珀尔\n**界面：** 达尔法里斯 · **灵魂点数：** 3"
- },
  "1b15ede6276a": {
   "en": "Monk Features",
   "t": "武僧特性"
@@ -58,6 +54,10 @@
  "cdcf651cab1f": {
   "en": "**CQC Master.** Unarmed strikes deal 1d6 instead of 1d4.",
   "t": "**近身格斗大师。** 徒手打击造成1d6而不是1d4。"
+ },
+ "d477bbc92959": {
+  "en": "**People:** Human · **Class:** Monk · **Background:** Tea-Drinkers Guild Fighter · **Alignment:** Chaotic Good · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3 · **Height:** 163 cm",
+  "t": "**种族：** 人类 · **职业：** 武僧 · **背景：** 蒂德林克斯公会斗士 · **阵营：** 混乱善良 · **级别：** 珀尔\n**界面：** 达尔法里斯 · **灵魂点数：** 3 · **身高：** 163厘米"
  },
  "da5fac24f004": {
   "en": "July Forway Tea-Drinkers — Level 3 Monk (CQC Specialist)",

@@ -15,10 +15,6 @@
   "en": "**Free movement** between kingdoms and cities. **Adventuring is a Forway job**, organized through embassies as a decentralized army. *Sub-section 3:* adventurers may **not** punish anyone unless a Forway guard or kingdom representative authorizes it.",
   "t": "**حرية التنقل** بين الممالك والمدن. **المغامرة وظيفة لدى فورواي**، تُنظَّم عبر السفارات كجيش لا مركزي. *الفقرة الفرعية 3:* **لا** يجوز للمغامرين معاقبة أحد إلا بإذن من حارس فورواي أو ممثل المملكة."
  },
- "10d783a373eb": {
-  "en": "Every evening at **Monnalow**, the local captain shouts the Forway news in the public square. Weekly printouts (*Forway News*, *Forway and You*) come out on Forrday/Freeday — mostly read in Forway and Tolerideme.",
-  "t": "كل مساء عند **مونالو**، يصرخ القائد المحلي بأخبار فورواي في الساحة العامة. وتصدر المطبوعات الأسبوعية (*أخبار فورواي*، *فورواي وأنت*) يوم فورداي/فريداي — وتُقرأ غالبًا في فورواي وتوليريديمي."
- },
  "13936f87d08c": {
   "en": "**Sundeath:** **guilty until proven innocent**; public trials and executions.",
   "t": "**صنديث:** **المتهم مدان حتى تثبت براءته**؛ محاكمات وإعدامات علنية."
@@ -87,10 +83,6 @@
   "en": "Blood samples are flown to Forway's **central soul repository**, so a badge can't be duplicated and a mangled corpse can still be identified.",
   "t": "تُنقل عينات الدم جوًا إلى **المستودع المركزي للأرواح** في فورواي، فلا يمكن نسخ البطاقة، ويمكن التعرف على الجثة المشوّهة."
  },
- "72ca19940638": {
-  "en": "**Emergency** (1 sapphire): invasion-level. Never used. Requires housing, feeding and arming 100 adventurers within 3 days.",
-  "t": "**طوارئ** (1 سافاير): بمستوى الغزو. لم تُستخدم قط. تتطلب إيواء 100 مغامر وإطعامهم وتسليحهم خلال 3 أيام."
- },
  "760cd861ca65": {
   "en": "The Prosperity Treaty (680 A.G.)",
   "t": "معاهدة الازدهار (680 A.G.)"
@@ -110,6 +102,10 @@
  "92b46dc8ed8b": {
   "en": "Anyone can pay to post:",
   "t": "يمكن لأي أحد أن يدفع لينشر:"
+ },
+ "950b716fc671": {
+  "en": "**Emergency** (1 sapphire): invasion-level, or any payer's hostage or kingdom-scale case. Nobody has paid for one since Forway was established. Requires housing, feeding and arming 100 adventurers within 3 days.",
+  "t": "**طوارئ** (1 سافاير): بمستوى غزو، أو قضية رهائن أو قضية بحجم مملكة لأي دافع. لم يدفع أحد ثمن واحدة منذ تأسيس فورواي. تتطلب إيواء 100 مغامر وإطعامهم وتسليحهم خلال 3 أيام."
  },
  "a2831a44a51b": {
   "en": "Cost: **1 amethyst**. Plenty of poor folk never get one — and without one you can't use embassy services.",
@@ -154,6 +150,10 @@
  "bb1da969f521": {
   "en": "**Red** = help · **Cyan** = conquered/complete · **Green** = safe/go ahead · **Yellow** = retreat. Misuse is punished. Bandits fake them to set traps.",
   "t": "**أحمر** = النجدة · **سماوي** = تم الاستيلاء/اكتمل · **أخضر** = آمن/تقدّم · **أصفر** = انسحاب. يُعاقَب على سوء الاستخدام. ويزيّفها اللصوص لنصب الفخاخ."
+ },
+ "c22cedab9136": {
+  "en": "Every evening at **Monnalow**, the local captain shouts the Forway news in the public square. Weekly printouts (*Forway News*, *Forway and You*) are posted outside every embassy's door on Forrday — mostly read in Forway and Tolerideme.",
+  "t": "كل مساء عند **مونالو**، يصرخ القائد المحلي بأخبار فورواي في الساحة العامة. وتُعلَّق المطبوعات الأسبوعية (*أخبار فورواي*، *فورواي وأنت*) خارج باب كل سفارة يوم فورداي — وتُقرأ غالبًا في فورواي وتوليريديمي."
  },
  "c2a95b39cb9e": {
   "en": "Written by **Freeish Paulin**'s rebellion and three courtroom scientists — **Asa the Powerful** (Gandew), **Adrian from North Tolerideme** (Tolerideme) and **Bijura Moacir** (Sanbi) — after they overthrew their own kings to end the Greed Period. Based on Sanbi law.",

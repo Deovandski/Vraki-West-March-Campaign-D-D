@@ -1,4 +1,8 @@
 {
+ "0106a6cf09f5": {
+  "en": "**Legunia** — desert flamingo-like bird that also ranges toward Forway and down to Sweetlake, and onto the open plains; leaps high, sprints, flees at once. Its fat is a delicacy; its hump tells you how survivable the desert is right now.",
+  "t": "**Legunia** — ave do deserto parecida com um flamingo, que também se espalha em direção a Forway e desce até Sweetlake, e pelas planícies abertas; salta alto, dispara correndo e foge na hora. A gordura é uma iguaria; a corcova diz o quanto dá para sobreviver no deserto naquele momento."
+ },
  "0600148e6adf": {
   "en": "**Tibou** — antibacterial plant for soap, shampoo and comfy cloth.",
   "t": "**Tibou** — planta antibacteriana para sabão, xampu e tecido confortável."
@@ -6,6 +10,10 @@
  "135573f02781": {
   "en": "**Cinika** — small cyan butterflies every spring. Swarms paralyze Wozefaries and Sorefaries to lick their sweat, and gather before storms (free weather warning). Gel ingredient.",
   "t": "**Cinika** — pequenas borboletas ciano de toda primavera. Os enxames paralisam wozefaries e sorefaries para lamber o suor deles, e se juntam antes das tempestades (previsão do tempo de graça). Ingrediente de géis."
+ },
+ "1475e7b96f25": {
+  "en": "**Wozen** — nocturnal leopard-smart fox predators of the Freeish Forests and Woodland, also found on the plains and in the other forests. Silent, dark, leaping, locking jaws. They love Bagarisa — and humans.",
+  "t": "**Wozen** — raposas predadoras noturnas, espertas como leopardos, das florestas de Freeish e de Woodland, encontradas também nas planícies e nas outras florestas. Silenciosas, escuras, saltadoras, de mandíbulas que travam. Adoram Bagarisa — e humanos."
  },
  "15b052e31d49": {
   "en": "**Lehuj** — hangover and toxin cure; a heavy dose kills.",
@@ -19,29 +27,13 @@
   "en": "Herbivores",
   "t": "Herbívoros"
  },
- "20e6bf0e3e79": {
-  "en": "Game stats are in `D&D Campaign/Stat Blocks/Fauna.md`.",
-  "t": "As estatísticas de jogo estão em `D&D Campaign/Stat Blocks/Fauna.md`."
- },
  "28b26b2ade38": {
   "en": "Flora",
   "t": "Flora"
  },
- "2c8b3d2646a5": {
-  "en": "**Sanbi** — tuna-like fish that give people migraines with radio waves and shed fake lips and tails as decoys. It takes a strong fisher to land two a day — unless you're from the one family the True Sanbi King blessed.",
-  "t": "**Sanbi** — peixes parecidos com atum que dão enxaqueca nas pessoas com ondas de rádio e soltam lábios e caudas falsos como isca. É preciso um pescador forte para tirar dois por dia — a menos que você seja da única família que o Verdadeiro Rei Sanbi abençoou."
- },
- "2f33b24e5113": {
-  "en": "**Legunia** — desert flamingo-like bird; leaps high, sprints, flees at once. Its fat is a delicacy; its hump tells you how survivable the desert is right now.",
-  "t": "**Legunia** — ave do deserto parecida com um flamingo; salta alto, dispara correndo e foge na hora. A gordura é uma iguaria; a corcova diz o quanto dá para sobreviver no deserto naquele momento."
- },
  "34c837f44523": {
   "en": "**Gyut** — cherry-cranberry berry; picking it sets wages; sweetens livestock.",
   "t": "**Gyut** — fruta entre cereja e cranberry; a colheita dela define os salários; adoça o gado."
- },
- "36f59f416d74": {
-  "en": "**Fihi** — platypus-eel fish that absorb and release elemental energy and shock things. The huge ones in Lukewarm Lake and Flatland's lake eat people.",
-  "t": "**Fihi** — peixes ornitorrinco-enguia que absorvem e liberam energia elemental e dão choques. Os enormes do Lago Morno e do lago de Flatland comem gente."
  },
  "38353fb6b15f": {
   "en": "**Egua** — hippo-headed heavy horse; the pack animal of the kingdoms. Walks on water, shrugs off mud, resizes its legs, and ejects its intestines at predators. Loved, petted, given human burials; only old ones get eaten. Tamed adult ~1 sapphire; tamed foal ~1 aquamarine (carries lighter loads; adventurers walk alongside).",
@@ -59,25 +51,29 @@
   "en": "**Lakata** — grape that's dangerous to the heart; key gel ingredient.",
   "t": "**Lakata** — uva perigosa para o coração; ingrediente-chave de géis."
  },
+ "487b041d6579": {
+  "en": "**Rakuja** — antifreeze vine that kills Wood People; tangy fruit; its juice gets you drunk. Grows at the base of Fuhrair, Old Fuhrair and Gandew, and on the plateau.",
+  "t": "**Rakuja** — cipó anticongelante que mata a Wood People; fruta azedinha; o suco deixa a gente bêbado. Cresce ao pé de Fuhrair, Old Fuhrair e Gandew, e no planalto."
+ },
  "4a1a6803fb50": {
   "en": "Any fauna, fish included, and any plant can mutate into a **Hash** variant (see Beasts), more rarely the farther from Hifuna. Hash flora is unfit to eat, like Hash meat.",
   "t": "Qualquer fauna, peixes incluídos, e qualquer planta pode sofrer mutação para uma variante **Hash** (veja Bestas), mais raramente quanto mais longe de Hifuna. A flora Hash é imprópria para comer, como a carne Hash."
- },
- "4ad1d629b501": {
-  "en": "**Fanchaki** — mutant chicken from the first Buhraies soul experiments. Breeds like rats; an egg a day; tender purple-marbled meat. Fast reactions and a decoy body.",
-  "t": "**Fanchaki** — galinha mutante dos primeiros experimentos de alma dos buhraies. Procria como rato; um ovo por dia; carne macia marmorizada de roxo. Reações rápidas e um corpo-isca."
- },
- "4d88bd0f5a5c": {
-  "en": "**Purplebread** — spiky desert fruit; Sundeath staple; rub it in sand to kill the smell.",
-  "t": "**Purplebread** — fruta espinhosa do deserto; alimento básico de Sundeath; esfregue na areia para tirar o cheiro."
  },
  "4fd5a620a91d": {
   "en": "**Soul Tree** — metallic bark, green wood; soul wood. Guarded by Trunk People in the wild.",
   "t": "**Soul Tree** — casca metálica, madeira verde; madeira de alma. Na natureza, é guardada pela Trunk People."
  },
- "52b5e3897c48": {
-  "en": "**Barina** — pond frog with toxic gas from an explosive tail, spike-throwing back and camouflage. Its lungs and glands go into gels.",
-  "t": "**Barina** — sapo de lagoa com gás tóxico de uma cauda explosiva, costas que lançam espinhos e camuflagem. Os pulmões e as glândulas vão para os géis."
+ "52f908ebe9a1": {
+  "en": "**Sanbi** — tuna-like fish of the seas off the Sanbi Kingdom (Sanbi Bay, Aldemeri Reach, Eastreach, Fogwater, Stormwater) that give people migraines with radio waves and shed fake lips and tails as decoys. It takes a strong fisher to land two a day — unless you're from the one family the True Sanbi King blessed.",
+  "t": "**Sanbi** — peixes parecidos com atum dos mares ao largo do Reino de Sanbi (Sanbi Bay, Aldemeri Reach, Eastreach, Fogwater, Stormwater), que dão enxaqueca nas pessoas com ondas de rádio e soltam lábios e caudas falsos como isca. É preciso um pescador forte para tirar dois por dia — a menos que você seja da única família que o Verdadeiro Rei Sanbi abençoou."
+ },
+ "545f796b9a65": {
+  "en": "**Wooly** — cow-sheep of Gandew and the Fuhrair Mountains, for altitudes of 4–6 km (they suffocate lower). Gandew's milk, wool and cheese; fed Gyut, their milk tastes like caramel. Their death scream carries for kilometers.",
+  "t": "**Wooly** — vaca-ovelha de Gandew e das montanhas de Fuhrair, para altitudes de 4–6 km (mais abaixo, ela sufoca). O leite, a lã e o queijo de Gandew; alimentada com Gyut, o leite tem gosto de caramelo. O grito de morte se ouve a quilômetros."
+ },
+ "5508718240d3": {
+  "en": "**Fatupari** — a scary-looking but dumb giant tree boa of Woodland; it launches itself and hovers. Tear its pink webbing to stop its magic. Bitter meat, waterproof hide.",
+  "t": "**Fatupari** — uma jiboia arbórea gigante de aparência assustadora, mas burra, de Woodland; se lança e fica pairando. Rasgue a membrana rosa dela para parar sua magia. Carne amarga, couro impermeável."
  },
  "56875f59a0e5": {
   "en": "**Tyr** — nerve agent; worst case, you're locked in your own body.",
@@ -87,6 +83,14 @@
   "en": "**Basi** — Freeish berry crushed into a thick, earthy, bittersweet pulp. Cheap and filling.",
   "t": "**Basi** — fruta freeish amassada até virar uma polpa grossa, terrosa e agridoce. Barata e sustenta."
  },
+ "5e6fb3ac1e96": {
+  "en": "**Purplebread** — spiky fruit of the desert's edge (Midridge and Flatland's Oasis), not the open desert; Sundeath staple; rub it in sand to kill the smell.",
+  "t": "**Purplebread** — fruta espinhosa da borda do deserto (Midridge e o oásis de Flatland), não do deserto aberto; alimento básico de Sundeath; esfregue na areia para tirar o cheiro."
+ },
+ "61c0d37a29af": {
+  "en": "**Lansha** — a small elephant-hippo (about 40 to 50 cm) of the Cruro swamps; timid alone, territorial in herds. Pushes things down with gravity, oils itself slick, has sour glands. Tastes like lamb; Cruros love it.",
+  "t": "**Lansha** — um pequeno elefante-hipopótamo (cerca de 40 a 50 cm) dos pântanos cruros; tímido sozinho, territorial em manada. Empurra as coisas para baixo com gravidade, se lubrifica até ficar escorregadio e tem glândulas azedas. Tem gosto de cordeiro; os cruros adoram."
+ },
  "659a45fc734b": {
   "en": "Fauna",
   "t": "Fauna"
@@ -94,6 +98,14 @@
  "71d749e4aaae": {
   "en": "**Girdol** — lemony gut tea and gel ingredient.",
   "t": "**Girdol** — chá limonado para o estômago e ingrediente de géis."
+ },
+ "76a6d45fd672": {
+  "en": "**Barina** — frog of the ponds (the Freeish Lakes, Sweetlake, the Flatland Lakes) and the coast, with toxic gas from an explosive tail, spike-throwing back and camouflage. Its lungs and glands go into gels.",
+  "t": "**Barina** — sapo das lagoas (os lagos de Freeish, Sweetlake, os lagos de Flatland) e da costa, com gás tóxico de uma cauda explosiva, costas que lançam espinhos e camuflagem. Os pulmões e as glândulas vão para os géis."
+ },
+ "7806cdb9beb8": {
+  "en": "**Fanchaki** — mutant chicken from the first Buhraies soul experiments, living in the Delta, Sanbi, Triangle and Cruro Forests and the Endless Forest, and some in the Freeish Forests. Breeds like rats; an egg a day; tender purple-marbled meat. Fast reactions and a decoy body.",
+  "t": "**Fanchaki** — galinha mutante dos primeiros experimentos de alma dos buhraies, que vive nas florestas do Delta, de Sanbi, de Triangle e de Cruro e na Endless Forest, e em parte nas florestas de Freeish. Procria como rato; um ovo por dia; carne macia marmorizada de roxo. Reações rápidas e um corpo-isca."
  },
  "78edb53b9c7f": {
   "en": "**Culuim** — worms that ate a pond's worth of dumped Walking Hearts near Freeish; they flip between heart \"modes\". Cheap, earthy Freeish street food.",
@@ -115,9 +127,9 @@
   "en": "**Greenbread** — huge fruit on tall trees. A falling one can turn you into jelly. Cacao-like seeds; its core binds bone wood.",
   "t": "**Greenbread** — fruta enorme de árvores altas. Uma caindo pode te transformar em geleia. Sementes parecidas com cacau; o miolo dá liga à madeira de osso."
  },
- "7e1220b006a7": {
-  "en": "**Lonllow** — caramel-banana fruit, mutation-prone; Endlessfog's crop.",
-  "t": "**Lonllow** — fruta de caramelo e banana, propensa a mutações; a lavoura de Endlessfog."
+ "83c2fdda6410": {
+  "en": "**Buzeta** — the mango of the southern forests (the Freeish Forests and Woodland): a fruit of about 9 cm and 150 g, 80% of it edible. A tree takes about ten months to give a harvest, so none of it goes to waste: it's dried for food stocks, road snacks and baking, pressed into juice, or fermented into **Buzeta Hard Juice**.",
+  "t": "**Buzeta** — a manga das florestas do sul (as florestas de Freeish e Woodland): uma fruta de cerca de 9 cm e 150 g, 80% dela comestível. Uma árvore leva cerca de dez meses para dar uma colheita, então nada se desperdiça: ela é seca para estoque, lanche de estrada e confeitaria, espremida em suco, ou fermentada em **Buzeta Hard Juice**."
  },
  "878dd9134645": {
   "en": "Fauna & Flora",
@@ -135,25 +147,17 @@
   "en": "**Soreno** — rat-shrew grain pest and cheap lab animal. Camouflage, voice mimicry, darting, and squeaks that carry far (spies train them). Meat tastes like urine; Pearls eat it anyway because it's free.",
   "t": "**Soreno** — praga de grãos entre rato e musaranho, e cobaia de laboratório barata. Camuflagem, imitação de voz, movimentos rápidos e guinchos que se ouvem de longe (espiões os treinam). A carne tem gosto de urina; os Pearls comem mesmo assim porque é de graça."
  },
- "9420367f614b": {
-  "en": "**Lolish** — ginger root for warm desert-night drinks (Gandew).",
-  "t": "**Lolish** — raiz de gengibre para bebidas quentes nas noites do deserto (Gandew)."
- },
- "96a5c2752f4f": {
-  "en": "**Yabuca** — mutation-prone apple tree (Jonabuca is the prized one). Wood People were made from it.",
-  "t": "**Yabuca** — macieira propensa a mutações (a Jonabuca é a mais valorizada). A Wood People foi feita a partir dela."
- },
  "9b6c22d3fc81": {
   "en": "**Black Sapphire** (black wood) — endangered tree that kills life around it; the best soul energy container.",
   "t": "**Black Sapphire** (madeira negra) — árvore ameaçada que mata a vida ao redor; o melhor recipiente de energia da alma."
  },
- "a1c4d0b04814": {
-  "en": "**Tenderthrough** — papaya-like island fruit; cheap gut cleanser.",
-  "t": "**Tenderthrough** — fruta de ilha parecida com mamão; limpa o intestino e é barata."
+ "9f403c717dea": {
+  "en": "Game stats are in `D&D Campaign/Stat Blocks/Fauna.md`. To see where each animal and plant lives, tick **Fauna, Flora and Beasts** on the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/) (also on the [travel map](../Maps/README.md)) and press its name.",
+  "t": "As estatísticas de jogo estão em `D&D Campaign/Stat Blocks/Fauna.md`. Para ver onde vive cada animal e planta, marque **Fauna, Flora e Bestas** no [Mapa-múndi interativo](https://www.husbandoutworld.com/lore/map/) do site de lore (também no [mapa de viagem](../Maps/README.md)) e toque no nome."
  },
- "a30ab5483d3e": {
-  "en": "**Fatupari** — a scary-looking but dumb giant tree boa; it launches itself and hovers. Tear its pink webbing to stop its magic. Bitter meat, waterproof hide.",
-  "t": "**Fatupari** — uma jiboia arbórea gigante de aparência assustadora, mas burra; se lança e fica pairando. Rasgue a membrana rosa dela para parar sua magia. Carne amarga, couro impermeável."
+ "a5050bdd4535": {
+  "en": "**Fihi** — platypus-eel fish that absorb and release elemental energy and shock things. The huge ones in Lukewarm Lake (Flatland's Abandoned Dock is on it) eat people.",
+  "t": "**Fihi** — peixes ornitorrinco-enguia que absorvem e liberam energia elemental e dão choques. Os enormes do Lago Morno (a doca abandonada de Flatland fica nele) comem gente."
  },
  "a6f03e6f970a": {
   "en": "**Magina** — banned hallucinogen whose visions feel real (Black Magina's product).",
@@ -163,6 +167,10 @@
   "en": "**Tastyleaf** — the 104 m tree whose leaves make anything delicious; glows in rain; repels beasts.",
   "t": "**Tastyleaf** — a árvore de 104 m cujas folhas deixam qualquer coisa deliciosa; brilha na chuva; espanta as feras."
  },
+ "b33eaf77e5da": {
+  "en": "**Lolish** — ginger root buried in the desert, closer to its edges (Midridge, Flatland's Oasis); warm desert-night drinks (Gandew).",
+  "t": "**Lolish** — raiz de gengibre enterrada no deserto, mais perto das bordas (Midridge, o oásis de Flatland); bebidas quentes para as noites do deserto (Gandew)."
+ },
  "b9a608e1cd47": {
   "en": "**Nica** — pepper; insect-repellent gels (but you'll smell).",
   "t": "**Nica** — pimenta; géis repelentes de insetos (mas você vai feder)."
@@ -170,14 +178,6 @@
  "b9d42d5b4bea": {
   "en": "**Monika** — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.",
   "t": "**Monika** — borboletas solitárias de antenas azuis atraídas por cadáveres com muita energia da alma. Siga-as até aventureiros mortos (ou até o predador ali perto). Gel Monika Sight."
- },
- "b9e9501d65f8": {
-  "en": "**Wozen** — nocturnal leopard-smart fox predators of the Freeish and Blood forests and the plains near Forway. Silent, dark, leaping, locking jaws. They love Bagarisa — and humans.",
-  "t": "**Wozen** — raposas predadoras noturnas, espertas como leopardos, das florestas de Freeish e Blood e das planícies perto de Forway. Silenciosas, escuras, saltadoras, de mandíbulas que travam. Adoram Bagarisa — e humanos."
- },
- "c2e8d36c1a33": {
-  "en": "**Lansha** — elephant-hippo of the Cruro swamps; timid alone, territorial in herds. Pushes things down with gravity, oils itself slick, has sour glands. Tastes like lamb; Cruros love it.",
-  "t": "**Lansha** — elefante-hipopótamo dos pântanos cruros; tímido sozinho, territorial em manada. Empurra as coisas para baixo com gravidade, se lubrifica até ficar escorregadio e tem glândulas azedas. Tem gosto de cordeiro; os cruros adoram."
  },
  "c83071ffa015": {
   "en": "**Cadioca** — cassava-like root, poisonous raw; soaked, dried and fried. Farmed in Freeish.",
@@ -187,13 +187,13 @@
   "en": "**Siguash** — mango-pomegranate fruit; ferments into strong liquor.",
   "t": "**Siguash** — fruta entre manga e romã; fermenta numa bebida forte."
  },
- "e134357fabb0": {
-  "en": "**Bagarisa** — babirusa-deer; the most-hunted meat (earthy, mushroomy). Fire from the tusks, fireballs, a hot-air crest that makes a flamethrower, self-healing in blood. **Two hearts** (chest and gut) — shoot both. Musk smells like shrimp brine. Classic Amethyst hunt.",
-  "t": "**Bagarisa** — babirussa-cervo; a carne mais caçada (terrosa, com gosto de cogumelo). Fogo das presas, bolas de fogo, uma crista de ar quente que vira lança-chamas, autocura com sangue. **Dois corações** (peito e barriga) — acerte os dois. O almíscar cheira a salmoura de camarão. Caçada clássica de Amethyst."
+ "ce24ce2f3629": {
+  "en": "**Yabuca** — mutation-prone apple tree (Jonabuca is the prized one), farmed in the Freeish Kingdom. Wood People were made from it. A wild breed grows in the desert: a tough shell and a sour taste, but tons of water inside.",
+  "t": "**Yabuca** — macieira propensa a mutações (a Jonabuca é a valorizada), cultivada no Reino de Freeish. A Wood People foi feita dela. Uma variedade selvagem cresce no deserto: casca dura e gosto azedo, mas toneladas de água dentro."
  },
- "e92c662f5c65": {
-  "en": "**Rakuja** — antifreeze vine that kills Wood People; tangy fruit; its juice gets you drunk.",
-  "t": "**Rakuja** — cipó anticongelante que mata a Wood People; fruta azedinha; o suco deixa a gente bêbado."
+ "cfd321f5655c": {
+  "en": "**Winga / Pink Winga** — macaw-like birds that eat Gyut berries. Couriers who remember faces and places; sweet meat; their hardened beaks and claws become **Winga dust**. Tamed ~1 amethyst. Killing a Forway courier Winga is a crime. Wingas live in the forests (Delta, Sanbi, Triangle, Cruro, Endless) and spread into Woodland, the Freeish Forests and the plains; most of all on Wingarest. Pink Wingas live only on the plateau (the Buhraies Plains) and camouflage well.",
+  "t": "**Winga / Winga rosa** — aves parecidas com araras que comem frutinhas de Gyut. Mensageiros que se lembram de rostos e lugares; carne doce; os bicos e garras endurecidos viram **pó de Winga**. Domado ~1 amethyst. Matar um Winga mensageiro de Forway é crime. Os Wingas vivem nas florestas (Delta, Sanbi, Triangle, Cruro, Endless) e se espalham por Woodland, pelas florestas de Freeish e pelas planícies; mais que tudo em Wingarest. Os Wingas rosa vivem só no planalto (as Planícies de Buhraies) e se camuflam bem."
  },
  "e9b61b13e110": {
   "en": "**Gosutam** — vanilla fruit with a tough shell; open it wrong and it turns bitter.",
@@ -203,9 +203,21 @@
   "en": "**Emerenthy** — glows at night (makeshift torch); stalks eaten like celery.",
   "t": "**Emerenthy** — brilha à noite (tocha improvisada); os talos se comem como salsão."
  },
- "f0bda17739b5": {
-  "en": "**Winga / Pink Winga** — macaw-like birds that eat Gyut berries. Couriers who remember faces and places; sweet meat; their hardened beaks and claws become **Winga dust**. Tamed ~1 amethyst. Killing a Forway courier Winga is a crime. Pink (Tolerideme) Wingas camouflage well.",
-  "t": "**Winga / Winga rosa** — aves parecidas com araras que comem frutinhas de Gyut. Mensageiros que se lembram de rostos e lugares; carne doce; os bicos e garras endurecidos viram **pó de Winga**. Domado ~1 amethyst. Matar um Winga mensageiro de Forway é crime. Os Wingas rosa (de Tolerideme) se camuflam bem."
+ "ee6bf553f6db": {
+  "en": "**Yuyta** — hopping gopher-gerbil of the Sanbi Forests (some in the Cruro Forests); whiskers see through walls (gel ingredient); villagers judge the harvest by their plump rears. Screams like a dying human when attacked.",
+  "t": "**Yuyta** — esquilo-gerbo saltitante das florestas de Sanbi (alguns nas florestas de Cruro); os bigodes enxergam através das paredes (ingrediente de géis); os aldeões julgam a colheita pelo traseiro gordinho deles. Grita como um humano morrendo quando atacado."
+ },
+ "ef49f7321c12": {
+  "en": "**Bagarisa** — babirusa-deer; the most-hunted meat (earthy, mushroomy). Fire from the tusks, fireballs, a hot-air crest that makes a flamethrower, self-healing in blood. **Two hearts** (chest and gut) — shoot both. Its musk (glands at the base of a dark red mane) smells like shrimp brine while it's alive; dead or rotting, like a wet dog, and whoever butchers one carries that smell. Classic Amethyst hunt.",
+  "t": "**Bagarisa** — babirussa-cervo; a carne mais caçada (terrosa, com gosto de cogumelo). Fogo das presas, bolas de fogo, uma crista de ar quente que vira lança-chamas, autocura com sangue. **Dois corações** (peito e barriga) — acerte os dois. O almíscar (glândulas na base de uma juba vermelho-escura) cheira a salmoura de camarão enquanto está vivo; morto ou apodrecendo, a cachorro molhado, e quem destrincha um fica com esse cheiro. Caçada clássica de Amethyst."
+ },
+ "f2411a84d84e": {
+  "en": "**Tenderthrough** — papaya-like fruit of both islands (Endlessfog's and Triangle's) and the coastal forests; cheap gut cleanser. Endlessfog's taste far better, so people pay extra.",
+  "t": "**Tenderthrough** — fruta parecida com mamão das duas ilhas (a de Endlessfog e a de Triangle) e das florestas costeiras; limpador de tripas barato. A de Endlessfog é muito mais gostosa, então as pessoas pagam a mais."
+ },
+ "f2a6e18bac9d": {
+  "en": "**Lonllow** — caramel-banana fruit, mutation-prone; Endlessfog's crop, and it tastes far better from there, so people pay extra.",
+  "t": "**Lonllow** — fruta de banana com caramelo, propensa a mutações; a lavoura de Endlessfog, e a de lá é muito mais gostosa, então as pessoas pagam a mais."
  },
  "f4bb5278a593": {
   "en": "Omnivores",
@@ -214,13 +226,5 @@
  "fc958d147bac": {
   "en": "**Carbey** — the staple grass; sets the base value of a pearl; Egua fodder.",
   "t": "**Carbey** — o capim básico; define o valor-base de uma pearl; forragem de Egua."
- },
- "fd493fe39d80": {
-  "en": "**Wooly** — cow-sheep for altitudes of 4–6 km (they suffocate lower). Gandew's milk, wool and cheese; fed Gyut, their milk tastes like caramel. Their death scream carries for kilometers.",
-  "t": "**Wooly** — vaca-ovelha para altitudes de 4–6 km (mais abaixo, ela sufoca). O leite, a lã e o queijo de Gandew; alimentada com Gyut, o leite tem gosto de caramelo. O grito de morte se ouve a quilômetros."
- },
- "fee39fe83ac9": {
-  "en": "**Yuyta** — hopping gopher-gerbil; whiskers see through walls (gel ingredient); villagers judge the harvest by their plump rears. Screams like a dying human when attacked.",
-  "t": "**Yuyta** — esquilo-gerbo saltitante; os bigodes enxergam através das paredes (ingrediente de géis); os aldeões julgam a colheita pelo traseiro gordinho deles. Grita como um humano morrendo quando atacado."
  }
 }

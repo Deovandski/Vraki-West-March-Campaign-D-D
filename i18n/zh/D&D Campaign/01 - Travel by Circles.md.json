@@ -1,7 +1,19 @@
 {
+ "02148b707223": {
+  "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage** (or **fish**: [Fishing](11%20-%20Fishing.md)), **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
+  "t": "每个时段，每个角色选一件事：**赶路**、**守夜**、**休息**、**打猎／采集**（或**钓鱼**：[钓鱼](11%20-%20Fishing.md)）、**侦察**（带着赛纳、温加或索雷法里斯之类的伙伴）、**修理**、**准备**（纳里凝胶、西吉尔戒指、陷阱），或者**社交**（在镇上或和其他商队：以物易物、调情、赌博、八卦、偷东西）。默认赶路在白天进行；圈数已经把它算进去了。"
+ },
  "16c2ba8e971a": {
   "en": "Getting lost",
   "t": "迷路"
+ },
+ "1f1db0a1729e": {
+  "en": "**The travel planner** on the [travel map](../Maps) adds up a trip from anywhere to anywhere: the fares by the way you travel, the escort, the road inns, Egua upkeep and food, with the DM's pace knob for the days. It comes from the lore site, so its numbers are the lore's; the ones the author hasn't ruled yet say *Proposed*.",
+  "t": "[旅行地图](../Maps)上的**旅行计划**能算出从任何地方到任何地方的总账：按旅行方式计算的车船费、护卫、路边旅馆、埃瓜的饲养费和食物，天数则用DM的速度旋钮来定。它来自世界观网站，所以数字都是世界观的；作者还没裁定的会标明*提议中*。"
+ },
+ "21a77f6ff135": {
+  "en": "Fares and the travel planner",
+  "t": "车船费与旅行计划"
  },
  "25066a3e5d92": {
   "en": "Good roads, riding Eguas, traveling light, boats on open sea, or the DM wants to get to the action",
@@ -31,6 +43,10 @@
   "en": "**Food:** 1 ration per person per day (~2–5 pearls in town). Hunting/foraging for a shift: DC 12 Wisdom (Survival) feeds 1d4 people for a day (DC 15 in Slow-pace country). Some of it may be Hash and unfit to eat: see [Hash plants](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna).",
   "t": "**食物：** 每人每天1份口粮（在城里约2–5珀尔）。打猎/采集一个时段：DC 12 的感知（生存）检定可以养活1d4人一天（慢速地区为 DC 15）。其中一部分可能是哈什，不能吃：见[哈什植物](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)。"
  },
+ "4056fb9e6efe": {
+  "en": "**Walking** is free, but slower, and more trouble finds you on the way. A **Private Wagon** comes with an escort. An Egua travels on boats with people, and keeping one costs about a pearl a day.",
+  "t": "**步行**免费，但更慢，路上碰到的麻烦也更多。**私人马车**带有护卫。埃瓜可以和人一起乘船，养一只每天约需一珀尔。"
+ },
  "430fead4b0dc": {
   "en": "Decide who keeps watch (if anyone). The DM rolls for events.",
   "t": "决定谁守夜（如果有人守的话）。DM为事件掷骰。"
@@ -46,6 +62,10 @@
  "4ca775823b63": {
   "en": "6am–12pm",
   "t": "6点–12点"
+ },
+ "524dc6363470": {
+  "en": "A night at an inn is a **long rest** with no Graveyard event roll; the town's own trouble (a thief, a brawl, a quest-giver at the door) is the DM's call.",
+  "t": "在旅馆住一晚算一次**长休**，不掷深夜的事件骰；城镇自己的麻烦（小偷、斗殴、上门的委托人）由DM决定。"
  },
  "58fb35dccbbb": {
   "en": "The party can push one step faster than the DM's knob (Slow → Standard, Standard → Fast) for a circle. Everyone makes a DC 12 Constitution save at the end of that circle or gains a level of exhaustion. Eguas pushed too hard get cranky (and kick).",
@@ -63,10 +83,6 @@
   "en": "Time",
   "t": "时间"
  },
- "6454736e2bcb": {
-  "en": "**Winga mail** flies much faster than people: about **one day for every three circles**.",
-  "t": "**温加邮件**飞得比人快得多：大约**每三个圈一天**。"
- },
  "64d246f50000": {
   "en": "Pace",
   "t": "速度"
@@ -75,6 +91,10 @@
   "en": "2. Set the pace knob",
   "t": "2. 调节速度旋钮"
  },
+ "66b0d3358a31": {
+  "en": "Pearl tier: share a room, keep your valuables close. Sapphire tier: the staff remember your name, and so do the people who matter.",
+  "t": "珀尔档：与人合住，看好你的贵重物品。萨菲尔档：员工记得你的名字，重要人物也一样记得。"
+ },
  "6e6497e68381": {
   "en": "**Afternoon**",
   "t": "**下午**"
@@ -82,14 +102,6 @@
  "73b24b45ee6c": {
   "en": "**Night**",
   "t": "**夜晚**"
- },
- "7b937334d4d2": {
-  "en": "**Boats** along the coast or between islands are usually a good fit for **Fast**. Passage costs about 5 pearls per person per circle on a merchant boat.",
-  "t": "沿海岸或在岛屿之间航行的**船**通常适合**快速**。在商船上，每人每个圈的船费大约5珀尔。"
- },
- "7ccbb0cf31bb": {
-  "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage**, **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
-  "t": "每个时段，每个角色选一件事：**赶路**、**守夜**、**休息**、**打猎／采集**、**侦察**（带着赛纳、温加或索雷法里斯之类的伙伴）、**修理**、**准备**（纳里凝胶、西吉尔戒指、陷阱），或者**社交**（在镇上或和其他商队：以物易物、调情、赌博、八卦、偷东西）。默认赶路在白天进行；圈数已经把它算进去了。"
  },
  "7e29a7491056": {
   "en": "Each day has four **shifts**, kept from the Alpha campaign:",
@@ -115,6 +127,18 @@
   "en": "**Water:** only matters in the desert and on the plateau's dry stretches (see Dangerous Places).",
   "t": "**水：** 只有在沙漠和高原的干旱地带才要紧（见“危险之地”）。"
  },
+ "884ace45ba83": {
+  "en": "Sleeping at an inn",
+  "t": "在旅馆过夜"
+ },
+ "8913678de0c5": {
+  "en": "A **road inn** on the party's road lets them stop for the night there instead of camping. The DM decides which circle it sits on.",
+  "t": "如果队伍走的路上有**路边旅馆**，他们可以在那里过夜，不必露营。它在哪个圈上由DM决定。"
+ },
+ "930308295e52": {
+  "en": "The World Lore prices travel by the circle (Economy › Travel, on the #HusbandOutWorld site):",
+  "t": "世界观按圈给旅行定价（经济 › 旅行，在#HusbandOutWorld网站上）："
+ },
  "9a9437371218": {
   "en": "Supplies",
   "t": "补给"
@@ -134,6 +158,10 @@
  "ae4c35ed5caa": {
   "en": "3. Play out the days (or skip them)",
   "t": "3. 把日子玩出来（或者跳过）"
+ },
+ "b0d94fe0e86e": {
+  "en": "**For the DM: a circle is a stage.** In the #HusbandOutWorld lore a road circle is a stop or a stage of the journey, not a fixed distance (Lore Consistency #262). Measured on the map, circles run from about 100 to 240 km apart, so don't turn circles into kilometers or back. That's what the pace knob is for: a stage can be one day for riders on a good road, or two or three for a heavy wagon or rough country. Where the lore does give a speed: a merchant's wagon makes about 65 km a day; riders who change to fresh Eguas at relays, or take a river boat for part of the way, go much farther; and a Winga flies about 130 km a day.",
+  "t": "**给DM：一个圈就是一段路。** 在#HusbandOutWorld的世界观里，道路圈是旅途中的一个停靠点或一段路，不是固定的距离（Lore Consistency #262）。按地图测量，圈与圈相隔约100到240公里，所以不要把圈换算成公里，也不要反过来换算。速度旋钮就是为此准备的：一段路对走在好路上的骑手来说可以是一天，对沉重的货车或崎岖的地形来说可以是两三天。世界观给出速度的地方：商人的货车一天走约65公里；在驿站换乘精力充沛的埃瓜、或途中有一段改乘河船的骑手能走得远得多；温加一天能飞约130公里。"
  },
  "b26f56e2fa18": {
   "en": "Players choose actions. The DM may roll for events.",
@@ -155,6 +183,10 @@
   "en": "The **Deltacross ferry** and the **Waterfall elevators** don't add time; they cost balls (see World Lore: Money).",
   "t": "**德尔塔克罗斯渡船**和**沃特福尔升降机**不会增加时间；它们要花球（见World Lore：钱）。"
  },
+ "bdcc6717b59f": {
+  "en": "**A seat on the Shared Wagon** (the kingdom's public wagon, with stops along the road; the **Shared Boat** on the water) costs **3 pearls a circle per person on the main roads** between the kingdoms and **5 everywhere else**, by land or by boat.",
+  "t": "**共享马车的座位**（王国的公共马车，沿路停靠；水上则是**共享船**），在王国之间的**主要道路上每人每圈3珀尔**，**其他任何地方5珀尔**，陆路和水路都一样。"
+ },
  "be2326901242": {
   "en": "Travel by Circles",
   "t": "按圈旅行"
@@ -166,6 +198,10 @@
  "c62c3d9454a5": {
   "en": "12am–6am",
   "t": "0点–6点"
+ },
+ "c869fef6290b": {
+  "en": "**Winga mail** flies faster than people: it arrives in about **half the days the trip would take by road** (the lore's ruling; a Winga flies about 130 km a day).",
+  "t": "**温加邮件**飞得比人快：大约只要**走陆路天数的一半**就能送到（世界观的裁定；温加一天能飞约130公里）。"
  },
  "d0d49d2915d8": {
   "en": "**Days = circles × the DM's pace (1, 2 or 3).** Forway to Sanbi, 6 circles: 6 days Fast, 12 Standard, 18 Slow.",
@@ -187,6 +223,10 @@
   "en": "**Slow**",
   "t": "**慢速**"
  },
+ "eb15dfb2197b": {
+  "en": "Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **5 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person.",
+  "t": "每座城镇都有四个档次的住处，主要道路上还有路边旅馆：见[住宿](../World%20Lore/18%20-%20Places%20to%20Sleep.md)。每人一晚约**5珀尔**（珀尔档）、**1阿米西斯特**、**1阿夸马林**或**1萨菲尔**。"
+ },
  "f4e589953c66": {
   "en": "1. Count circles",
   "t": "1. 数圈"
@@ -198,6 +238,10 @@
  "fb216e9e20ca": {
   "en": "**Each circle represents 1, 2 or 3 days of travel. The DM chooses**, trip by trip, to make the journey shorter or longer:",
   "t": "**每个圈代表1、2或3天的旅程。由DM选择**，每趟旅程都可以重新选，让路途变短或变长："
+ },
+ "ff454c375381": {
+  "en": "**Boats** along the coast, between islands, across the lakes and up the rivers are usually a good fit for **Fast**. Passage is the World Lore's fare by the circle (below): 3 pearls a circle per person on the main roads between the kingdoms, 5 everywhere else. Every waterway is **deep blue** on the map: the DM's travel planner marks those circles as boat legs, starts them at Fast and adds up the passage.",
+  "t": "沿海岸、在岛屿之间、横渡湖泊或溯河而上的**船**通常适合**快速**。船费按世界观的每圈价格（见下文）：王国之间的主要道路上每人每圈3珀尔，其他任何地方5珀尔。地图上的水路都是**深蓝色**：DM的旅行计划会把这些圈标为乘船段，默认设为“快速”，并算出船费总额。"
  },
  "ffe392d8b0a9": {
   "en": "The knob is a **storytelling tool**, not physics. The DM can set it once for the whole trip or change it per leg when the terrain changes (Fast along a road, Slow once the party heads into the swamp).",

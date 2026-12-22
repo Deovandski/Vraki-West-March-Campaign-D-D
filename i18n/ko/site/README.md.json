@@ -31,10 +31,6 @@
   "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
   "t": "`tools/fonts.py` — TeX Gyre 원본으로 `site/fonts/`의 작은 WOFF2 글꼴을 만든다"
  },
- "1b09ad8d1b54": {
-  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. The Pages workflow's first step fetches that file and the lore site's world map (`world-map.html`, `layer-map.js`, `layer-map.css`) into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
-  "t": "`tools/world-map.js` — `sync`는 세계관 사이트 `world-map.json`(도로 서클의 기준 출처)의 서클 수를 `Maps/README.md`의 경로 표에 복사하고, `check`는 어디가 다른지만 알려 줘요. Pages 워크플로의 첫 단계가 그 파일과 세계관 사이트의 세계 지도(`world-map.html`, `layer-map.js`, `layer-map.css`)를 `data/`로 가져온 다음 `sync`를 실행하므로, 사이트 전체가 세계관 파일의 수로 만들어져요. 경고만 하고 실패시키지는 않아요. `data/`는 커밋하지 않아요. 로컬 사이트에서는:"
- },
  "1c08d79c7d17": {
   "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
   "t": "**Google Search Console:** 저장소 맨 위의 `google0c08003a2b869d98.html`는 이 사이트가 Deovandski의 것임을 Google에 증명한다. 워크플로가 이름을 지정해 사이트로 복사한다. 절대 지우거나 바꾸지 말 것: Google이 가끔 다시 확인하며, 이 파일이 없으면 사이트 인증이 풀린다."
@@ -107,13 +103,13 @@
   "en": "It reads the same Markdown files you see in the repo, so there's nothing to keep in sync by hand: edit a rule, push, and the site shows the change.",
   "t": "저장소에서 보이는 것과 같은 Markdown 파일을 읽으므로, 손으로 맞춰 둘 게 없다: 규칙을 고치고 push하면 사이트에 변경이 나타난다."
  },
- "49893d838b29": {
-  "en": "Edit the `.md` file. The site and its tools read it directly. Keep the existing format (for example `## Name (CR 3) — Region` and `AC 14 · HP 80` in the stat blocks, numbered lists under each region in Events & Encounters) so the tools can read it.",
-  "t": "`.md` 파일을 고친다. 사이트와 도구가 그것을 바로 읽는다. 도구가 읽을 수 있도록 기존 형식을 지켜라(예를 들어 능력치의 `## Name (CR 3) — Region`과 `AC 14 · HP 80`, Events & Encounters의 지역마다 붙은 번호 목록)."
- },
  "4b80f36e000f": {
   "en": "Do this",
   "t": "이렇게 한다"
+ },
+ "4c3cda6e289a": {
+  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `watch.js` (the lore site's Time Keeper from `data/`, placed on the pages that have a slot for it), `auto-link.js` (AutoLink: every #HusbandOutWorld on a page links to the series' site; a reusable component), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
+  "t": "`site/js/` — `parse.js`(Markdown을 데이터로 읽음), `core.js`(주사위와 저장), `content.js`(페이지 목록과 불러오기), `app.js`(메뉴, 페이지, 검색, 주사위 트레이), `tools.js`(계산기, 모험가 카드, 배포물), `travel.js`(여행 계획), `dm.js`(파티, 캠페인, 마수 도감, 무작위 표), `start.js`(플레이어 입문과 DM 입문), `map.js`(여행 지도 페이지: `data/`에서 가져온 세계관 사이트의 세계 지도, 경로 길이, 도로 서클 패널), `watch.js`(`data/`에서 가져온 세계관 사이트의 타임 키퍼를, 자리가 마련된 페이지에 놓음), `auto-link.js`(AutoLink: 페이지의 모든 #HusbandOutWorld를 시리즈 사이트에 연결하는 재사용 컴포넌트), `map-viewer.js`(확대·이동 지도 뷰어, 자체 `site/css/map-viewer.css`가 있는 재사용 컴포넌트)"
  },
  "4df7a2e30816": {
   "en": "Files",
@@ -135,10 +131,6 @@
   "en": "Running it on your computer",
   "t": "내 컴퓨터에서 돌리기"
  },
- "5e4d232c5f80": {
-  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
-  "t": "`site/js/` — `parse.js`(Markdown을 데이터로 읽음), `core.js`(주사위와 저장), `content.js`(페이지 목록과 불러오기), `app.js`(메뉴, 페이지, 검색, 주사위 트레이), `tools.js`(계산기, 모험가 카드, 배포물), `travel.js`(여행 계획), `dm.js`(파티, 캠페인, 마수 도감, 무작위 표), `start.js`(플레이어 입문과 DM 입문), `map.js`(여행 지도 페이지: `data/`에서 가져온 세계관 사이트의 세계 지도, 경로 길이, 도로 서클 패널), `map-viewer.js`(확대·이동 지도 뷰어, 자체 `site/css/map-viewer.css`가 있는 재사용 컴포넌트)"
- },
  "5f7b617d599b": {
   "en": "`index.html` — the page itself",
   "t": "`index.html` — 페이지 자체"
@@ -146,6 +138,10 @@
  "60757df821f3": {
   "en": "**Not translated yet:** when the English changes, the new or changed text shows in English until the next translation batch. The site never waits for a translation.",
   "t": "**아직 번역되지 않은 것:** 영어가 바뀌면, 새로 생기거나 바뀐 글은 다음 번역 묶음 때까지 영어로 보인다. 사이트는 번역을 기다리지 않는다."
+ },
+ "62185d2ee6e2": {
+  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. It matches a road by its two ends and, where two roads join the same places, by the place one passes (`via`). The Pages workflow's first step fetches that file and the lore site's world map (`world-map.html`, `layer-map.js`, `layer-map.css`) into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
+  "t": "`tools/world-map.js` — `sync`는 세계관 사이트 `world-map.json`(도로 서클의 기준 출처)의 서클 수를 `Maps/README.md`의 경로 표에 복사하고, `check`는 어디가 다른지만 알려 줘요. 길은 양 끝으로 구분하고, 두 길이 같은 곳을 이으면 한쪽이 지나는 장소(`via`)로 구분해요. Pages 워크플로의 첫 단계가 그 파일과 세계관 사이트의 세계 지도(`world-map.html`, `layer-map.js`, `layer-map.css`)를 `data/`로 가져온 다음 `sync`를 실행하므로, 사이트 전체가 세계관 파일의 수로 만들어져요. 경고만 하고 실패시키지는 않아요. `data/`는 커밋하지 않아요. 로컬 사이트에서는:"
  },
  "63d7d38a3435": {
   "en": "**Search** across all the rules and lore. Player mode leaves DM pages out of the results.",
@@ -203,6 +199,10 @@
   "en": "The site's code and text are AI-assisted; see the [AI Disclosure](../AI-DISCLOSURE.md).",
   "t": "사이트의 코드와 글에는 AI의 도움이 들어갔다. [AI 사용 안내](../AI-DISCLOSURE.md)를 보라."
  },
+ "88b7bd9f157d": {
+  "en": "A road's circles change in the HusbandOutWorld repo's `content/world-map.json`, never here by hand. For a new road, add its row to the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table) and run `node tools/world-map.js sync`. When two roads join the same places, the one with a `via` in `world-map.json` names that place in its From cell: `Triangle (by Sandwich)`. The travel map page and the travel planner read the table directly and take the fewest circles to the place picked: players pick where they're going, never the road.",
+  "t": "길의 서클은 HusbandOutWorld 저장소의 `content/world-map.json`에서 바뀌고, 여기서 손으로 바꾸는 일은 절대 없다. 새 길을 넣으려면 `Maps/README.md`의 **Route lengths** 표에 그 줄을 더하고(From, To, Circles, On the map, Encounter table) `node tools/world-map.js sync`를 실행한다. 두 길이 같은 곳을 이으면, `world-map.json`에 `via`가 있는 쪽이 From 칸에 그 장소의 이름을 적는다: `Triangle (by Sandwich)`. 여행 지도 페이지와 여행 계획은 이 표를 바로 읽고, 고른 장소까지 서클이 가장 적은 쪽을 쓴다: 플레이어는 갈 곳을 고르지, 길을 고르지 않는다."
+ },
  "88f7fb74a3ca": {
   "en": "`site/build-llms.js` — writes `llms.txt`, `llms-full.txt` and `sitemap.xml` for AI tools and search engines (run by the publishing workflow)",
   "t": "`site/build-llms.js` — AI 도구와 검색 엔진을 위해 `llms.txt`, `llms-full.txt`, `sitemap.xml`을 써낸다(배포 워크플로가 실행)"
@@ -258,6 +258,10 @@
  "b70a8ac2bc53": {
   "en": "**Party.** HP, temp HP, Soul Points, exhaustion, conditions, revival debt and death tracking, shared with the travel planner's fights.",
   "t": "**파티.** HP, 임시 HP, 소울 포인트, 탈진, 상태, 부활 빚과 죽음 기록. 여행 계획의 전투와 공유된다."
+ },
+ "ba1cdcc07a20": {
+  "en": "Edit the `.md` file. The site and its tools read it directly. Keep the existing format (for example `## Name (CR 3) — Region` and `Large · AC 14 · HP 80` in the stat blocks, the 5e size first, numbered lists under each region in Events & Encounters) so the tools can read it.",
+  "t": "`.md` 파일을 고친다. 사이트와 도구가 그것을 바로 읽는다. 도구가 읽을 수 있도록 기존 형식을 지켜라(예를 들어 능력치의 `## Name (CR 3) — Region`과 `Large · AC 14 · HP 80`(5판 크기가 맨 앞), Events & Encounters의 지역마다 붙은 번호 목록)."
  },
  "bd9e20382f78": {
   "en": "Its step summary also lists how big the deployed site is and what fills it (about 80 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB). The workflows use the Node 24 releases of GitHub's actions.",
@@ -350,10 +354,6 @@
  "ebe9a6c9e97e": {
   "en": "`site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn (GUST Font License, see `GUST-FONT-LICENSE.txt`): the unmodified originals in `source/`, and the small WOFF2 copies the site loads, cut down to the characters it uses and renamed \"VWM\" as the license asks (`MANIFEST-vwm.txt`, made by `tools/fonts.py`). The Vraki font and the art come from the `Handouts/source/assets` folder.",
   "t": "`site/fonts/` — TeX Gyre Schola와 TeX Gyre Heros Cn(GUST Font License, `GUST-FONT-LICENSE.txt` 참고): `source/`에 있는 수정하지 않은 원본과, 사이트가 불러오는 작은 WOFF2 사본(사이트가 쓰는 글자만 남기고, 라이선스의 요청에 따라 \"VWM\"으로 이름을 바꿈. `MANIFEST-vwm.txt`, `tools/fonts.py`로 만듦). Vraki 글꼴과 그림은 `Handouts/source/assets` 폴더에서 가져온다."
- },
- "ee0d90b0fb86": {
-  "en": "Edit the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table). The travel map page and the travel planner read it directly.",
-  "t": "`Maps/README.md`의 **Route lengths** 표(From, To, Circles, On the map, Encounter table)를 고친다. 여행 지도 페이지와 여행 계획이 그것을 바로 읽는다."
  },
  "f164e463e3f4": {
   "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",

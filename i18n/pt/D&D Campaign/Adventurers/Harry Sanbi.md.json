@@ -7,10 +7,6 @@
   "en": "**Heart Pulse (Recharge 6, or spend 1 SP).** 10-ft cone, 2d6 thunder, DC 11 Con save for half.",
   "t": "**Pulso do Coração (Recarga 6, ou gaste 1 SP).** Cone de 10 pés, 2d6 trovejante, teste de resistência de Con DC 11 reduz à metade."
  },
- "26776897960f": {
-  "en": "**People:** \"Pure\" human with a Bagarisa-touched soul · **Class:** Soul-Touched (homebrew Ranger/Monk hybrid) · **Background:** Isekai Stranger · **Alignment:** Neutral Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 3 (+1 extra on each long rest: Deep Soul)",
-  "t": "**Povo:** humano «puro» com uma alma tocada por um Bagarisa · **Classe:** Tocado pela Alma (híbrido caseiro de patrulheiro e monge) · **Antecedente:** Estranho isekai · **Tendência:** Neutro e Bom · **Patente:** Pearl\n**Interface:** nenhuma (não pode usar anéis de sigilo) · **Soul Points:** 3 (+1 extra a cada descanso longo: Alma profunda)"
- },
  "395995bc9ea2": {
   "en": "**Improvised Weapon.** +4 to hit, 1d8+2.",
   "t": "**Arma Improvisada.** +4 para acertar, 1d8+2."
@@ -66,5 +62,9 @@
  "cbff27fce4eb": {
   "en": "**Unarmed Strike.** +4 to hit, 1d6+2 bludgeoning.",
   "t": "**Ataque Desarmado.** +4 para acertar, 1d6+2 concussão."
+ },
+ "fbeee95e1af8": {
+  "en": "**People:** \"Pure\" human with a Bagarisa-touched soul · **Class:** Soul-Touched (homebrew Ranger/Monk hybrid) · **Background:** Isekai Stranger · **Alignment:** Neutral Good · **Rank:** Pearl\n**Interface:** none (can't use sigil rings) · **Soul Points:** 3 (+1 extra on each long rest: Deep Soul) · **Height:** 177 cm",
+  "t": "**Povo:** humano «puro» com uma alma tocada por um Bagarisa · **Classe:** Tocado pela Alma (híbrido caseiro de patrulheiro e monge) · **Antecedente:** Estranho isekai · **Tendência:** Neutro e Bom · **Patente:** Pearl\n**Interface:** nenhuma (não pode usar anéis de sigilo) · **Soul Points:** 3 (+1 extra a cada descanso longo: Alma profunda) · **Altura:** 177 cm"
  }
 }

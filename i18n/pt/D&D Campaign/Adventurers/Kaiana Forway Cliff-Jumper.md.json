@@ -1,8 +1,4 @@
 {
- "09227714f03f": {
-  "en": "**People:** Human · **Class:** Sorcerer (Soul-Energy origin) · **Background:** Investor-Guild Adventurer (Cliff-Jumpers) · **Alignment:** Chaotic Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3",
-  "t": "**Povo:** humana · **Classe:** feiticeira (origem de energia da alma) · **Antecedente:** Aventureira de guilda investidora (Cliff-Jumpers) · **Tendência:** Caótico e Neutro · **Patente:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3"
- },
  "17b8a8419a92": {
   "en": "**Drunk Caster.** While drunk: spell damage +1, spell save DC −1.",
   "t": "**Conjuradora Bêbada.** Enquanto bêbada: dano de magia +1, DC de resistência de magia −1."
@@ -54,6 +50,10 @@
  "c2b878ae3ed0": {
   "en": "**Quick-Witted White Caster.** +2 to initiative. \"QWWC\" is sewn on her uniform. Everyone calls her \"AWC with Double D\" instead.",
   "t": "**Conjuradora Branca de Raciocínio Rápido.** +2 na iniciativa. «QWWC» está costurado no uniforme dela. Em vez disso, todo mundo a chama de «AWC com Duplo D»."
+ },
+ "ece3d49e81b2": {
+  "en": "**People:** Human · **Class:** Sorcerer (Soul-Energy origin) · **Background:** Investor-Guild Adventurer (Cliff-Jumpers) · **Alignment:** Chaotic Neutral · **Rank:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3 · **Height:** 147 cm",
+  "t": "**Povo:** humana · **Classe:** feiticeira (origem de energia da alma) · **Antecedente:** Aventureira de guilda investidora (Cliff-Jumpers) · **Tendência:** Caótico e Neutro · **Patente:** Pearl\n**Interface:** Darfaries · **Soul Points:** 3 · **Altura:** 147 cm"
  },
  "f6d59ac6c2ab": {
   "en": "**White-Caster Burst (Recharge 6).** 2d6 radiant in a 10-ft radius.",

@@ -47,6 +47,10 @@
   "en": "**Cargo: Nari Gels to Waterfall** — Fragile, expensive, and someone wants them. 6 amethysts.",
   "t": "**货物：送往沃特福尔的纳里凝胶**——易碎、昂贵，而且有人想要。6阿米西斯特。"
  },
+ "17111bf588cd": {
+  "en": "**PPs Problem** — PPs vigilantes beat a man half to death. He might have deserved it. Investigate. 3 aquamarines.",
+  "t": "**PPs问题**——PPs的义警把一个男人打得半死。他也许是活该。去调查。3阿夸马林。"
+ },
  "19f126e731b5": {
   "en": "Quest types by rank",
   "t": "各级别的委托类型"
@@ -83,6 +87,10 @@
   "en": "**The Forest That Eats People** — Travelers keep vanishing overnight in a southern forest. 6 aquamarines.",
   "t": "**吃人的森林**——南方一片森林里，旅人接二连三地一夜消失。6阿夸马林。"
  },
+ "320aa269dad3": {
+  "en": "**Bandit Traps on the Delta** — Set traps on the trails around Deltacross where Beer Balls bandits rob travelers. 4 amethysts.",
+  "t": "**三角洲的强盗陷阱**——在德尔塔克罗斯周围的小路上设陷阱，那里有比尔博尔斯强盗在抢劫旅人。4阿米西斯特。"
+ },
  "32759c5067f7": {
   "en": "**Lighthouse Duty** — Cliffbay's keeper broke a leg; keep the fost stone wet for a week. Something keeps knocking on the door at night. 40 pearls.",
   "t": "**灯塔值班**——克利夫贝的灯塔看守摔断了腿；让福斯特石保持湿润一周。每天夜里都有什么东西在敲门。40珀尔。"
@@ -90,10 +98,6 @@
  "38e9a2f48365": {
   "en": "Every embassy's Floor 1 has a **quest board**. Quests are contracts: sign with your blood, agree to the **deadline**, and the embassy will send a search party if you don't come back. The captain announces new quests every evening at **Monnalow**.",
   "t": "每座大使馆的一楼都有一块**委托板**。委托就是合同：用你的血签名，同意**期限**，如果你没回来，大使馆会派出搜救队。队长每天傍晚在**蒙纳洛**时宣布新的委托。"
- },
- "3a2bca99734c": {
-  "en": "**Pussy Power Problem** — Pussy Power vigilantes beat a man half to death. He might have deserved it. Investigate. 3 aquamarines.",
-  "t": "**普西帕瓦问题**——普西帕瓦的义警把一个男人打得半死。他也许是活该。去调查。3阿夸马林。"
  },
  "3adaf1aecd21": {
   "en": "**Road Crew Escort** — Watch road maintainers clearing the Long Bridge road; Wozens hunt there at night. 50 pearls.",
@@ -114,10 +118,6 @@
  "4474716fd65a": {
   "en": "Add loot: Bagarisa meat and hides, Wood People vines and wood, chitin, rare nari gel ingredients (Koalin parts are illegal!), bandit stashes (surrender them to Forway for investigation… or don't).",
   "t": "再加上战利品：巴加里萨的肉和皮、伍德皮普尔的藤蔓和木材、甲壳质、稀有的纳里凝胶原料（科阿林的部位是违禁品！）、强盗的藏货（上交福威接受调查……或者不交）。"
- },
- "4a3239eb6639": {
-  "en": "**Lansha Herd** — A Lansha herd is trampling Cruro-border farms. 5 amethysts.",
-  "t": "**兰沙兽群**——一群兰沙正在践踏克鲁罗边界的农场。5阿米西斯特。"
  },
  "50150b6c8f89": {
   "en": "**Hifuna Control** — Something Hash crawled down from Hifuna near Tastyleaf. 5 aquamarines.",
@@ -187,10 +187,6 @@
   "en": "**Kidnapped Courtroom Apprentice** — Ransom note, no badge, a trail into Ganyrami. 7 aquamarines.",
   "t": "**被绑架的宫廷学徒**——赎金信、没有身份牌、一条通往加尼拉米的踪迹。7阿夸马林。"
  },
- "82f30e86b10c": {
-  "en": "**Koalin Problem** — Farmers in the eastern grasslands are losing their minds. Do NOT harvest the brains. 8 amethysts.",
-  "t": "**科阿林问题**——东部草原的农夫们快疯了。绝对**不要**采集脑子。8阿米西斯特。"
- },
  "82f6c08644d7": {
   "en": "**Red Winga Runaway** — A choker-wearing girl begs for protection. Red Winga has a contract. So does Forway. 4 aquamarines (or nothing, depending on whose side you take).",
   "t": "**雷德温加的逃亡者**——一个戴着项圈的女孩乞求保护。雷德温加有合同。福威也有。4阿夸马林（或者一分没有，取决于你站哪边）。"
@@ -198,6 +194,10 @@
  "84be65baf404": {
   "en": "**Blue Wozens Den** — Find and raid the Blue Wozens' hidden den between Forway and Sanbi. 6 aquamarines.",
   "t": "**布卢沃增斯巢穴**——找到并突袭布卢沃增斯藏在福威和桑比之间的巢穴。6阿夸马林。"
+ },
+ "84fb6f2b4e7d": {
+  "en": "**Koalin Problem** — Farmers by the Sanbi forests are losing their minds. Do NOT harvest the brains. 8 amethysts.",
+  "t": "**科阿林问题**——桑比森林边的农夫们快疯了。绝对**不要**采集脑子。8阿米西斯特。"
  },
  "85c565555c57": {
   "en": "**Winga Wrangle** — A courier Winga escaped. Don't kill it (that's a crime). 1 amethyst.",
@@ -230,10 +230,6 @@
  "9a5b47656d13": {
   "en": "**Archeologist Escort: Fuhrair** — Guard a historian climbing to the snow houses. 5 aquamarines.",
   "t": "**护送考古学家：弗莱尔**——保护一位攀登去雪屋的历史学家。5阿夸马林。"
- },
- "9a63316724d4": {
-  "en": "**Pearl:** Soul Energy Assist, Fauna Hunting, Construction Assistance, Lighthouse Assistance, Area Surveillance (around cities), Message Spreader, Road Maintenance, Soreno pest control.",
-  "t": "**珀尔级：** 灵魂能量协助、捕猎动物、建筑协助、灯塔协助、区域巡视（城市周边）、传话、道路维护、清除索雷诺害虫。"
  },
  "9a7a2f37207b": {
   "en": "**Aquamarine:** Bandit Extermination, Personal Protection, Adventurer Hunter/Rescuer (search parties), Archeologist Assistance, Bahyum control, Hifuna control, Black Magina shutdown.",
@@ -278,10 +274,6 @@
  "ac1bbc8eec8d": {
   "en": "Big",
   "t": "大活"
- },
- "b011d4e0f3c1": {
-  "en": "**Bandit Traps on the Delta** — Set traps on the trails around Deltacross where Beer Balls copycats rob travelers. 4 amethysts.",
-  "t": "**三角洲的强盗陷阱**——在德尔塔克罗斯周围的小路上设陷阱，那里有模仿比尔博尔斯的人在抢劫旅人。4阿米西斯特。"
  },
  "b157f3eef49e": {
   "en": "**Failure:** fail a quest or miss the deadline without a good reason and you owe a penalty equal to **10% of the reward**. Lose a borrowed badge on a Missing Person quest and you owe **10× the reward**.",
@@ -363,6 +355,10 @@
   "en": "20–60 pearls",
   "t": "20–60珀尔"
  },
+ "dc2d8012adde": {
+  "en": "**Lansha Herd** — A Lansha herd is stripping the crops and trees of Cruro-border farms. 5 amethysts.",
+  "t": "**兰沙兽群**——一群兰沙正在把克鲁罗边界农场的庄稼和树木啃得精光。5阿米西斯特。"
+ },
  "dc4441201127": {
   "en": "6–10 amethysts",
   "t": "6–10阿米西斯特"
@@ -374,6 +370,10 @@
  "e05439939503": {
   "en": "**Fihi Fishing** — Lukewarm Lake's Fihi ate a fisher. Get the fisher's badge back. 6 amethysts.",
   "t": "**钓菲希**——温水湖的菲希吃了一个渔夫。把渔夫的身份牌拿回来。6阿米西斯特。"
+ },
+ "e06f5f9baa94": {
+  "en": "**Pearl:** Soul Energy Assist, Fauna Hunting, Construction Assistance, Lighthouse Assistance, Area Surveillance (around cities), Message Spreader, Road Maintenance, Soreno pest control, fishing jobs ([Fishing](11%20-%20Fishing.md#fishing-jobs)).",
+  "t": "**珀尔级：** 灵魂能量协助、捕猎动物、建筑协助、灯塔协助、区域巡视（城市周边）、传话、道路维护、清除索雷诺害虫、钓鱼工作（[钓鱼](11%20-%20Fishing.md#fishing-jobs)）。"
  },
  "e2c025692149": {
   "en": "3–5 sapphires",

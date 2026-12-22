@@ -1,0 +1,514 @@
+{
+ "00658e49fb31": {
+  "en": "**Swamp Pearl Hut** (amethyst) — guests pay in goods. Every tribe tolerates it for the steady supply of interesting food.",
+  "t": "**كوخ لؤلؤة المستنقع** (أميثيست) — يدفع الضيوف بالبضائع. وتتقبله كل القبائل لأجل الإمداد المستمر من الطعام المثير للاهتمام."
+ },
+ "03aad375e9ef": {
+  "en": "**Fost Eye Inn** (amethyst) — its mud protectors are Saynas with Fost stone eyes.",
+  "t": "**نُزل عين فوست** (أميثيست) — حُماته الطينيون من الـساينا بعيون من حجر فوست."
+ },
+ "0542b2e76a02": {
+  "en": "**Drenched in Perfume Hotel** (aquamarine) — it smells of perfume, and sells a great collection of them.",
+  "t": "**فندق الغارق في العطر** (أكوامارين) — تفوح منه رائحة العطر، ويبيع مجموعة رائعة من العطور."
+ },
+ "07365fbec1eb": {
+  "en": "**All In Inn** (amethyst) — tied to the Falling Rock Tavern; a guest can gamble for the room.",
+  "t": "**نُزل الكل أو لا شيء** (أميثيست) — مرتبط بـحانة الصخرة الساقطة؛ ويمكن للضيف أن يقامر على الغرفة."
+ },
+ "0ba8eb319164": {
+  "en": "**Glowing Harbor Inn**",
+  "t": "**نُزل الميناء المضيء**"
+ },
+ "0c9db068640b": {
+  "en": "**Forway**",
+  "t": "**فورواي**"
+ },
+ "0cce6c42c767": {
+  "en": "**Good Mood Inn** (amethyst) — shut on any day the Moody Castle is in a bad mood.",
+  "t": "**نُزل المزاج الجيد** (أميثيست) — يُغلق في أي يوم تكون فيه القلعة المتقلبة المزاج في مزاج سيئ."
+ },
+ "0d31d9e7625d": {
+  "en": "**Glowing Tree Hotel** (aquamarine) — the rooms face the tree, to watch it light up in the rain. The four guilds share it equally so their in-fighting can't ruin it.",
+  "t": "**فندق الشجرة المضيئة** (أكوامارين) — تطل الغرف على الشجرة لمشاهدتها تضيء في المطر. وتتقاسمه النقابات الأربع بالتساوي حتى لا يفسده اقتتالها."
+ },
+ "10082da1a402": {
+  "en": "**Third Corner Hostel** (pearl) — belongs to one of the royal guilds; nothing special, but popular.",
+  "t": "**نُزل الركن الثالث** (بيرل) — يعود إلى إحدى النقابات الملكية؛ لا شيء مميز، لكنه محبوب."
+ },
+ "120046077989": {
+  "en": "**The Sunken Egua Hotel** (aquamarine) — another famous one.",
+  "t": "**فندق الإيغوا الغارقة** (أكوامارين) — فندق مشهور آخر."
+ },
+ "1231606e8d54": {
+  "en": "Just a name; great appetizers and Cocona dishes.",
+  "t": "مجرد اسم؛ مقبلات رائعة وأطباق كوكونا."
+ },
+ "12e9527bd74e": {
+  "en": "**Boiling Ramen Inn** (amethyst) — owned by locals; guests cook their own ramen in the hot water in a shared kitchen hall.",
+  "t": "**نُزل الرامن المغلي** (أميثيست) — يملكه أهل البلدة؛ ويطبخ الضيوف الرامن بأنفسهم في الماء الحار في قاعة مطبخ مشتركة."
+ },
+ "137ec977113d": {
+  "en": "Road inns",
+  "t": "نُزل الطريق"
+ },
+ "198f9ad4fe80": {
+  "en": "A hostel or a cheap hotel",
+  "t": "بيت ضيافة أو فندق رخيص"
+ },
+ "1a1c4f0b8ebd": {
+  "en": "**Same Hour Inn** (amethyst) — everything is synced for the guests. You don't have to follow it, but some come for the novelty.",
+  "t": "**نُزل الساعة نفسها** (أميثيست) — كل شيء متزامن للضيوف. لست مضطرًا إلى اتباعه، لكن بعضهم يأتي لطرافة الأمر."
+ },
+ "1ab57743b5d4": {
+  "en": "A fancier hotel",
+  "t": "فندق أفخم"
+ },
+ "1ab6e3b56991": {
+  "en": "At the harbor; boats bound for Waterfall stop for the night, and guests watch the water light up.",
+  "t": "في الميناء؛ تتوقف القوارب المتجهة إلى ووترفول لقضاء الليلة، ويشاهد الضيوف الماء وهو يضيء."
+ },
+ "1b461dea59d9": {
+  "en": "Forway–Sanbi",
+  "t": "فورواي–سانبي"
+ },
+ "202147a6ba9c": {
+  "en": "**Sticky Floor Hostel** (pearl) — named for the black honey; the floor is surprisingly clean, since everyone takes off their boots and washes their stuff at the entrance.",
+  "t": "**نُزل الأرضية اللزجة** (بيرل) — سُمّي على العسل الأسود؛ والأرضية نظيفة على نحو مدهش، إذ يخلع الجميع أحذيتهم ويغسلون أغراضهم عند المدخل."
+ },
+ "21e163569ecb": {
+  "en": "**Endlessboil**",
+  "t": "**إندلس بويل**"
+ },
+ "243b0b6a4fdc": {
+  "en": "The best there is: Forway, Tolerideme, Freeish, Sanbi and Gandew have one each",
+  "t": "الأفضل على الإطلاق: في كل من فورواي وتوليريديمي وفريئيش وسانبي وغانديو واحد"
+ },
+ "246683cebc17": {
+  "en": "Waterfall–Tolerideme (by water)",
+  "t": "ووترفول–توليريديمي (بالماء)"
+ },
+ "2760c7e708ec": {
+  "en": "**Fuhrair**",
+  "t": "**فورير**"
+ },
+ "298e3768bf08": {
+  "en": "Average lodging, often with breakfast",
+  "t": "إقامة عادية، مع الإفطار غالبًا"
+ },
+ "2ddf1410793d": {
+  "en": "**Green Circle Hotel** (aquamarine) — named after the village leader's tattoo.",
+  "t": "**فندق الدائرة الخضراء** (أكوامارين) — سُمّي على وشم زعيم القرية."
+ },
+ "3165e5fcf586": {
+  "en": "**Sleepy Jona** (amethyst) — the Sleepy Jona guild's beds, rented out.",
+  "t": "**سليبي جونا** (أميثيست) — أسرّة نقابة سليبي جونا، للإيجار."
+ },
+ "3576cc066358": {
+  "en": "Sanbi–Waterfall (by water)",
+  "t": "سانبي–ووترفول (بالماء)"
+ },
+ "3734753222a6": {
+  "en": "**No Door Lodge** (pearl) — one of the old snow houses, entered by tunnel; a cozy ancient spot that climbers use on the way, like the known stops on a great mountain.",
+  "t": "**نُزل بلا باب** (بيرل) — أحد البيوت الثلجية القديمة، يُدخل إليه عبر نفق؛ مكان عتيق دافئ يستخدمه المتسلقون في طريقهم، مثل المحطات المعروفة على جبل عظيم."
+ },
+ "3c59f7ae5a90": {
+  "en": "Inn",
+  "t": "النُّزل"
+ },
+ "3e6b7b8305c8": {
+  "en": "**Blood**",
+  "t": "**بلاد**"
+ },
+ "46075f63cd6c": {
+  "en": "**Broken Knuckle** (pearl) — a tavern.",
+  "t": "**بروكن ناكل** (بيرل) — حانة."
+ },
+ "4d0f82ed94c5": {
+  "en": "**Spent Sapphire Hotel** (aquamarine) — built with the large sapphire the Big Rock guild found and spent.",
+  "t": "**فندق السافاير المنفَق** (أكوامارين) — بُني بالسافاير الكبير الذي وجدته نقابة بيغ روك وأنفقته."
+ },
+ "527d4268bf70": {
+  "en": "**Deltacross**",
+  "t": "**دلتاكروس**"
+ },
+ "538b24e03ca1": {
+  "en": "**Falling Rock Tavern** (pearl) — a tavern.",
+  "t": "**حانة الصخرة الساقطة** (بيرل) — حانة."
+ },
+ "5573810f97cc": {
+  "en": "**First Steam Inn**",
+  "t": "**نُزل البخار الأول**"
+ },
+ "568f62e860ce": {
+  "en": "**Sundeath**",
+  "t": "**صنديث**"
+ },
+ "5b468aaaf8d5": {
+  "en": "**Freeish**",
+  "t": "**فريئيش**"
+ },
+ "5d4dda858a3d": {
+  "en": "**Both Tusks Hotel** (aquamarine) — displays a former king's tusks, and it's packed during King Fest.",
+  "t": "**فندق النابين** (أكوامارين) — يعرض نابَي ملك سابق، ويمتلئ خلال مهرجان الملك."
+ },
+ "60b41f60e335": {
+  "en": "**Banhia Traveler's Inn**",
+  "t": "**نُزل المسافر في بانيا**"
+ },
+ "63399dc2f15e": {
+  "en": "**Lonllow Breadcake Inn** (amethyst) — run by the Moacir Lonllow Harvest guild.",
+  "t": "**نُزل كعكة خبز لونلو** (أميثيست) — تديره نقابة حصاد لونلو في مواسير."
+ },
+ "68e08e589c5b": {
+  "en": "**Half Face Hotel** (sapphire) — it just happens to face the governor's place across the river; the governor has nothing to do with it.",
+  "t": "**فندق نصف الوجه** (سافاير) — يصادف فقط أنه يواجه بيت الحاكم عبر النهر؛ ولا علاقة للحاكم به."
+ },
+ "694e3ab539d1": {
+  "en": "Where the road reaches Flatland, named for the first geyser steam a traveler sees. It has hot water of its own.",
+  "t": "حيث يبلغ الطريق فلاتلاند، سُمّي على أول بخار نبع حار يراه المسافر. وله ماؤه الساخن الخاص."
+ },
+ "6c299294eb67": {
+  "en": "**Cloud Maker Camp** (pearl) — at the foot of the mountain. Only locals, adventurers and the rare traveler camp there.",
+  "t": "**مخيم صانع الغيوم** (بيرل) — عند سفح الجبل. لا يخيّم هناك إلا أهل المنطقة والمغامرون والمسافر النادر."
+ },
+ "6c4023a0d18f": {
+  "en": "**Flatland**",
+  "t": "**فلاتلاند**"
+ },
+ "6d579dcd02d0": {
+  "en": "The road inns are marked on the [travel map](../Maps/README.md) with the towns' landmarks. Rules for a night at an inn are in [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn).",
+  "t": "نُزل الطريق معلَّمة على [خريطة السفر](../Maps/README.md) مع معالم البلدات. وقواعد الليلة في نُزل موجودة في [السفر بالدوائر](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn)."
+ },
+ "6d6d0d297030": {
+  "en": "A joke on all the To… villages.",
+  "t": "نكتة على كل القرى التي تبدأ بـ«تو…»."
+ },
+ "6e373e2735c9": {
+  "en": "**Old Fuhrair**",
+  "t": "**أولد فورير**"
+ },
+ "6f277c84a198": {
+  "en": "**Burnt Barn Too Inn** (pearl) — the barn didn't survive the fire but was rebuilt in the same place. Nobody runs it: a group effort, more like a shared hippie community, so don't expect much.",
+  "t": "**نُزل الحظيرة المحترقة أيضًا** (بيرل) — لم تنجُ الحظيرة من الحريق لكنها أُعيد بناؤها في المكان نفسه. لا أحد يديره: جهد جماعي، أقرب إلى مجتمع هيبيين مشترك، فلا تتوقع الكثير."
+ },
+ "7190d11ac3f4": {
+  "en": "**No Badge Hostel** (pearl) — no badges asked, and no backstory: nobody wants to know. The guards keep an eye on it these days.",
+  "t": "**نُزل بلا شارة** (بيرل) — لا تُطلب بطاقات ولا قصة ماضٍ: لا أحد يريد أن يعرف. والحراس يراقبونه هذه الأيام."
+ },
+ "722d34f07d87": {
+  "en": "**Warm Ash Hostel** (pearl) — kept by hunters who grew too old. You save some balls, and pay by listening to their stories by the fire.",
+  "t": "**نُزل الرماد الدافئ** (بيرل) — يعتني به صيادون شاخوا. توفّر بعض الكرات، وتدفع بالاستماع إلى قصصهم عند النار."
+ },
+ "742ab5a0c8b0": {
+  "en": "**Sweetlake**",
+  "t": "**سويت ليك**"
+ },
+ "74961f561f35": {
+  "en": "**Wrong Feet Hostel** (pearl) — its owner was a cruddy old man known in the village, whose prices went by his mood, and his mood by which feet he woke up on.",
+  "t": "**نُزل الأقدام الخاطئة** (بيرل) — كان صاحبه عجوزًا رثًّا معروفًا في القرية، تتبع أسعاره مزاجه، ويتبع مزاجه القدم التي استيقظ عليها."
+ },
+ "74a183c99001": {
+  "en": "**The Biggest Catch** (sapphire) — a block from Sanbi's Fountain. Anyone can stay, if they have the balls.",
+  "t": "**الصيدة الأكبر** (سافاير) — على بُعد شارع من نافورة سانبي. يمكن لأي أحد الإقامة، إن كانت معه الكرات."
+ },
+ "7604d1993431": {
+  "en": "**Empty Glass Hotel** (aquamarine) — a timeshare, tied to the Alcohol District.",
+  "t": "**فندق الكأس الفارغة** (أكوامارين) — فندق بنظام المشاركة بالوقت، مرتبط بحي الكحول."
+ },
+ "76dd643ce0e8": {
+  "en": "**New Name Inn** (amethyst) — guests pick their name from a jar and go by it for the stay, at least inside.",
+  "t": "**نُزل الاسم الجديد** (أميثيست) — يسحب الضيوف أسماءهم من جرة ويُعرفون بها طوال الإقامة، في الداخل على الأقل."
+ },
+ "77bc1923abcb": {
+  "en": "Run by a family.",
+  "t": "تديره عائلة."
+ },
+ "79f92af540ca": {
+  "en": "Leans into the area's thieving past: the family that runs it has notorious thieving roots, and became great hotel managers.",
+  "t": "يستثمر ماضي المنطقة في السرقة: للعائلة التي تديره جذور لصوصية سيئة الصيت، وصارت بارعة في إدارة الفنادق."
+ },
+ "7a9c404e2b9c": {
+  "en": "The resting point the village of Long Bridge grew around. Elder Tomanius owns a small share.",
+  "t": "نقطة الراحة التي نمت حولها قرية لونغ بريدج. ويملك الشيخ تومانيوس حصة صغيرة."
+ },
+ "7b25375c8b74": {
+  "en": "Road",
+  "t": "الطريق"
+ },
+ "7b2f31b9059c": {
+  "en": "**Tolerideme**",
+  "t": "**توليريديمي**"
+ },
+ "7b8f47f45deb": {
+  "en": "**Endlessfog**",
+  "t": "**إندلس فوغ**"
+ },
+ "7bef64a71949": {
+  "en": "**Cruro**",
+  "t": "**كرورو**"
+ },
+ "7cffd2ab211f": {
+  "en": "**Pathway Hostel** (pearl) — inside one of the two Pathway tunnels, near the entrance (the only part non-citizens may enter).",
+  "t": "**نُزل الممر** (بيرل) — داخل أحد نفقَي باثواي، قرب المدخل (الجزء الوحيد الذي يحق لغير المواطنين دخوله)."
+ },
+ "8370e1bad836": {
+  "en": "**Aldemeri** (ruins)",
+  "t": "**ألديميري** (أطلال)"
+ },
+ "849ed510fb8c": {
+  "en": "**Storm-Proof Hotel** (aquamarine) — one of the original triangle buildings that survived the storms.",
+  "t": "**فندق الصامد للعواصف** (أكوامارين) — أحد المباني المثلثة الأصلية التي نجت من العواصف."
+ },
+ "859835cec427": {
+  "en": "**To Bed Inn**",
+  "t": "**نُزل إلى الفراش**"
+ },
+ "87ff1c97ecb6": {
+  "en": "Guests fish from the shore, and from rooms built over the water. Yes, the Fihi has taken someone nearby.",
+  "t": "يصطاد الضيوف من الشاطئ، ومن غرف مبنية فوق الماء. نعم، أخذ الفيهي أحدهم في الجوار."
+ },
+ "8ad74c2b4bbd": {
+  "en": "**Damp Blanket Hostel** (pearl) — the complaint that stuck. Its real name is Buhyn House, but nobody calls it that.",
+  "t": "**نُزل البطانية الرطبة** (بيرل) — الشكوى التي التصقت به. اسمه الحقيقي بيت بوهين، لكن لا أحد يسمّيه كذلك."
+ },
+ "8b29eb539157": {
+  "en": "**The Black Bathtub** (sapphire) — only certain ranks get in. A spa and a guild in one: \"the\" place every aspiring adventurer wants to be part of.",
+  "t": "**حوض الاستحمام الأسود** (سافاير) — لا تدخله إلا رتب معينة. منتجع صحي ونقابة في آن واحد: «المكان» الذي يريد كل مغامر طموح أن يكون جزءًا منه."
+ },
+ "8b462945b861": {
+  "en": "**Black Mead Inn** (amethyst) — makes its own black mead, and is a stop on the Drunken Sweet Sting Festival's bar-hop.",
+  "t": "**نُزل شراب العسل الأسود** (أميثيست) — يصنع الميد الأسود الخاص به، وهو محطة في جولة الحانات في مهرجان سويت ستينغ السكران."
+ },
+ "8b48b8fe47f1": {
+  "en": "**Ganyrami**",
+  "t": "**غانيرامي**"
+ },
+ "8e4e01ebc330": {
+  "en": "**Halfway Inn** (amethyst) — a couples' discount if you take the stairs together.",
+  "t": "**نُزُل منتصف الطريق** (أميثيست) — خصم للأزواج إن صعدتما الدرج معًا."
+ },
+ "951c92d4bbd9": {
+  "en": "**Two Pearl Hostel** (pearl) — on the north side of the crossing. A bed costs two pearls, like the passage. Tiny, basic rooms that smell like a thousand farts baked into the walls.",
+  "t": "**نُزل البيرلين** (بيرل) — في الجانب الشمالي من المعبر. يكلّف السرير بيرلين، مثل العبور. غرف ضئيلة بسيطة رائحتها كألف ضرطة مخبوزة في الجدران."
+ },
+ "96338669dc1a": {
+  "en": "**Triangle**",
+  "t": "**ترايانغل**"
+ },
+ "997a964e9ada": {
+  "en": "**Lime White Hotel** (aquamarine) — owned by locals, and so bland that people often struggle to find it.",
+  "t": "**فندق الأبيض الجيري** (أكوامارين) — يملكه أهل البلدة، وهو باهت إلى حد أن الناس كثيرًا ما يتعبون في العثور عليه."
+ },
+ "9991245fcc03": {
+  "en": "**Long Bridge Rest**",
+  "t": "**استراحة لونغ بريدج**"
+ },
+ "9dc9fce3cde0": {
+  "en": "Places to Sleep",
+  "t": "أماكن للنوم"
+ },
+ "9dd31cfb46a6": {
+  "en": "**Waterfall**",
+  "t": "**ووترفول**"
+ },
+ "9e5ade301d71": {
+  "en": "**Two-Handed Bowl Inn** (amethyst) — known for a drink served in the two-handed bowls; the dungeon parties' bards work out of it.",
+  "t": "**نُزل الوعاء ذي اليدين** (أميثيست) — معروف بمشروب يُقدَّم في أوعية تُحمل باليدين؛ ومنه يعمل شعراء فرق الأبراج المحصنة."
+ },
+ "9fed7f4677fd": {
+  "en": "**Great Hunter Hotel** (aquamarine) — welcomes anyone; the winners of the Great Hunter/Huntress competition stay free.",
+  "t": "**فندق الصياد العظيم** (أكوامارين) — يرحّب بالجميع؛ والفائزون في مسابقة الصياد/الصيادة الكبرى يقيمون مجانًا."
+ },
+ "a0a3378d7c9a": {
+  "en": "**The Corkscrew & Shovel** (sapphire) — only named after the two Leaders' positions; someone else owns it.",
+  "t": "**البريمة والمجرفة** (سافاير) — سُمّي فقط على منصبَي القائدين؛ ومالكه شخص آخر."
+ },
+ "a52a18d22de9": {
+  "en": "**Tastyleaf**",
+  "t": "**تيستي ليف**"
+ },
+ "a5be5e00414d": {
+  "en": "Forway–Flatland",
+  "t": "فورواي–فلاتلاند"
+ },
+ "a5ff4d44e570": {
+  "en": "**North Light Inn**",
+  "t": "**نُزل ضوء الشمال**"
+ },
+ "aa09b1afc7fc": {
+  "en": "**Cocona Inn** (amethyst) — the village's inn.",
+  "t": "**نُزل كوكونا** (أميثيست) — نُزل القرية."
+ },
+ "aab4c47639c4": {
+  "en": "**Castle Mood Hostel** (pearl) — relays \"Today's Castle Mood\". Only its defense preparations change with the mood.",
+  "t": "**نُزل مزاج القلعة** (بيرل) — ينقل «مزاج القلعة اليوم». ولا يتغير مع المزاج إلا استعداداته الدفاعية."
+ },
+ "aaf4ba0d2675": {
+  "en": "**Broken Beak Hotel** (amethyst) — hosts adventurers off the Tastyleaf boat.",
+  "t": "**فندق بروكن بيك** (أميثيست) — يستضيف المغامرين النازلين من قارب تيستي ليف."
+ },
+ "ab291e3c29c2": {
+  "en": "**Geyser Side Hostel** (pearl) — by the Skin Peeler Geyser. A guest has been caught by it. Shit happens.",
+  "t": "**نُزل جانب الينبوع** (بيرل) — عند نبع سكين بيلر الحار. وقد أصاب النبع أحد الضيوف مرة. هذه الأمور القذرة تحدث."
+ },
+ "ab78fe58e92f": {
+  "en": "**On Time Inn** (amethyst) — show up late and the door is shut. Strict rules, and you clean up after yourself, but it's very clean.",
+  "t": "**نُزل في الموعد** (أميثيست) — تأخرْ وستجد الباب مغلقًا. قواعد صارمة، وتنظّف وراءك بنفسك، لكنه نظيف جدًا."
+ },
+ "ac6c97403bc7": {
+  "en": "**Sanbi**",
+  "t": "**سانبي**"
+ },
+ "ac7380a79020": {
+  "en": "**One Way Camp** (pearl) — made by the people shipped to Hifuna. Some leave: some are never seen again, others make it back to civilization and have to wear nari gel to fake who they are.",
+  "t": "**مخيم الاتجاه الواحد** (بيرل) — صنعه الناس الذين شُحنوا إلى هيفونا. بعضهم يغادر: منهم من لا يُرى ثانية، ومنهم من يعود إلى الحضارة ويضطر إلى وضع جل ناري ليزيّف هويته."
+ },
+ "ae8107e94f1c": {
+  "en": "**Life 'n' Oasis Resort** (aquamarine) — where the rich go.",
+  "t": "**منتجع لايف آند أوايسس** (أكوامارين) — حيث يذهب الأغنياء."
+ },
+ "afcc44687457": {
+  "en": "**Fogged Window Hotel** (aquamarine) — for visitors hoping to bond at the House of Bruntos.",
+  "t": "**فندق النافذة الضبابية** (أكوامارين) — للزوار الذين يأملون في الارتباط في بيت البرونتوس."
+ },
+ "b39063b07a1f": {
+  "en": "A night, per person",
+  "t": "الليلة للشخص"
+ },
+ "b5cc6eabdcd4": {
+  "en": "**Lazy Morning Hotel** (aquamarine) — uses Sleepy Jona's beds. No set check-in or check-out: just be gone before the afternoon's guests arrive, or pay extra.",
+  "t": "**فندق الصباح الكسول** (أكوامارين) — يستخدم أسرّة سليبي جونا. لا موعد محددًا للدخول أو الخروج: ارحل فقط قبل وصول ضيوف ما بعد الظهر، أو ادفع زيادة."
+ },
+ "bcb5bda402bd": {
+  "en": "~1 aquamarine",
+  "t": "~1 أكوامارين"
+ },
+ "bcbf9dbebb98": {
+  "en": "**Hifuna**",
+  "t": "**هيفونا**"
+ },
+ "bdc496c69c01": {
+  "en": "Deltacross–Freeish",
+  "t": "دلتاكروس–فريئيش"
+ },
+ "c5f847078b78": {
+  "en": "**Bone Meal Inn** (amethyst) — the food has bone meal in it, and some of it slaps (the porridge: thick and hearty).",
+  "t": "**نُزل مسحوق العظام** (أميثيست) — في الطعام مسحوق عظام، وبعضه لذيذ جدًا (العصيدة: كثيفة ومُشبعة)."
+ },
+ "c70341a8a260": {
+  "en": "**Mud Hole Hostel** (pearl) — inside the Great Cluster's old mud houses, shared with the Wingas. Noisy all day, and some Wingas drop their weight on you like cats and expect a warm bed (be a dick to them and you're out).",
+  "t": "**نُزل حفرة الطين** (بيرل) — داخل البيوت الطينية القديمة في العنقود الكبير، بالمشاركة مع الوينغا. صاخب طوال اليوم، وبعض الوينغا يُلقون بثقلهم عليك كالقطط ويتوقعون سريرًا دافئًا (كن وغدًا معهم وستُطرد)."
+ },
+ "c72407f98fca": {
+  "en": "**Blocked Road Inn**",
+  "t": "**نُزل الطريق المسدود**"
+ },
+ "c730056d5595": {
+  "en": "**Fallen Leaf Hostel** (pearl) — on South Ground; only busy in the fall.",
+  "t": "**نُزل الورقة الساقطة** (بيرل) — في ساوث غراوند؛ لا يزدحم إلا في الخريف."
+ },
+ "ccb4a3e0973e": {
+  "en": "What it's like",
+  "t": "كيف هو"
+ },
+ "ce9ae18e1917": {
+  "en": "**Hive View Hotel** (aquamarine) — owned by the Bloody Honey guild.",
+  "t": "**فندق إطلالة الخلية** (أكوامارين) — تملكه نقابة بلودي هاني."
+ },
+ "cfe48557bc8e": {
+  "en": "~1 sapphire",
+  "t": "~1 سافاير"
+ },
+ "d17a32079520": {
+  "en": "**The Floating Egua Hotel** (amethyst) — one of the oldest hotels.",
+  "t": "**فندق الإيغوا العائمة** (أميثيست) — من أقدم الفنادق."
+ },
+ "d2c1aa219e32": {
+  "en": "~1 amethyst",
+  "t": "~1 أميثيست"
+ },
+ "d537e380c37e": {
+  "en": "**Above the Clouds Hotel** (aquamarine) — for the rich.",
+  "t": "**فندق فوق الغيوم** (أكوامارين) — للأغنياء."
+ },
+ "d569965860c9": {
+  "en": "Just above the village, named after the lighthouse's light.",
+  "t": "فوق القرية مباشرة، سُمّي على ضوء المنارة."
+ },
+ "dbc585b10fe5": {
+  "en": "**Fish Gut Hostel** (pearl) — out in Fish Gut Triage. All kinds of people sleep there, usually poor.",
+  "t": "**نُزل أحشاء السمك** (بيرل) — هناك في فرز أحشاء السمك. ينام فيه كل أنواع الناس، والفقراء عادةً."
+ },
+ "de5d23c7af85": {
+  "en": "**Cocona Island**",
+  "t": "**كوكونا آيلاند**"
+ },
+ "df249e551865": {
+  "en": "Forway–Deltacross",
+  "t": "فورواي–دلتاكروس"
+ },
+ "df924445ecdd": {
+  "en": "**Red Corner Hotel** (aquamarine) — nearly as old as Forway, outside the badge line. Its ownership is as complicated as the romantic history of an avoidant woman.",
+  "t": "**فندق الركن الأحمر** (أكوامارين) — يكاد يكون بقِدَم فورواي، خارج خط البطاقات. ملكيته معقدة بقدر التاريخ العاطفي لامرأة تتجنب الارتباط."
+ },
+ "dfbb878c3437": {
+  "en": "**Fixed Price Hostel** (pearl) — the owner's boast, and what foreigners call it. The breakfast tastes like shit, but \"an egua can't complain about free hay\".",
+  "t": "**نُزل السعر الثابت** (بيرل) — تباهي صاحبه، وما يسمّيه به الغرباء. طعم الإفطار كالخراء، لكن «لا يحق للإيغوا أن تشكو من التبن المجاني»."
+ },
+ "e1c33813c35b": {
+  "en": "Every town has somewhere to sleep, and the main roads have road inns. The places come in four tiers that follow the ball scale:",
+  "t": "في كل بلدة مكان للنوم، وعلى الطرق الرئيسية نُزل طريق. والأماكن أربع درجات تتبع سلّم الكرات:"
+ },
+ "e3d70f6d9b77": {
+  "en": "**Sandal Rack Hostel** (pearl) — in Low Gandew, where visitors who aren't Darfaries end up.",
+  "t": "**نُزل رف الصنادل** (بيرل) — في لو غانديو، حيث ينتهي المطاف بالزوار من غير الـدارفاريس."
+ },
+ "e6faa45ff448": {
+  "en": "**The Stamped Form Inn** (amethyst) — inside the badge line. Mostly people stuck in bureaucracy, and people sucking up to officials. Its founder spent more on hotels than his business ever made while waiting on Forway's paperwork, so he opened one.",
+  "t": "**نُزل الاستمارة المختومة** (أميثيست) — داخل خط البطاقات. معظم من فيه عالقون في البيروقراطية أو متملّقون للمسؤولين. أنفق مؤسسه على الفنادق أكثر مما ربحه عمله يومًا وهو ينتظر أوراق فورواي، فافتتح واحدًا."
+ },
+ "e6fc45be025b": {
+  "en": "**Bahyum** (the village by the castle)",
+  "t": "**باهيوم** (القرية عند القلعة)"
+ },
+ "e96b8d6fbac0": {
+  "en": "**Shore Cast Inn**",
+  "t": "**نُزل الصيد من الشاطئ**"
+ },
+ "eb22b0565ca6": {
+  "en": "**Never Robbed Hotel** (aquamarine) — never robbed, because everyone knows its shady connections, and people who mess with it disappear in the night.",
+  "t": "**فندق لم يُسرق قط** (أكوامارين) — لم يُسرق قط، لأن الجميع يعرف صلاته المشبوهة، ومن يعبث معه يختفي ليلًا."
+ },
+ "ec36c2959355": {
+  "en": "~5 pearls",
+  "t": "~5 بيرل"
+ },
+ "ece1c1f225c1": {
+  "en": "**Wingarest**",
+  "t": "**وينغاريست**"
+ },
+ "edb1dcca5e09": {
+  "en": "**Longing for Sun Hotel** (pearl) — cheap and windowless, with painted suns.",
+  "t": "**فندق الحنين إلى الشمس** (بيرل) — رخيص وبلا نوافذ، بشموس مرسومة."
+ },
+ "ef81706257de": {
+  "en": "**WhiteLeaf Hotel/Tavern** (amethyst) — one of the first hotels there.",
+  "t": "**فندق/حانة وايت ليف** (أميثيست) — من أوائل الفنادق هناك."
+ },
+ "f116df0f22a5": {
+  "en": "**The Mountain Greeting** (sapphire) — in Low Gandew. Anyone can stay.",
+  "t": "**تحية الجبل** (سافاير) — في لو غانديو. يمكن لأي أحد الإقامة."
+ },
+ "fbc6992bd090": {
+  "en": "**Dry Wagon Inn**",
+  "t": "**نُزل العربة الجافة**"
+ },
+ "fc24c2de31be": {
+  "en": "**Half-Cruro Guest Hut** (pearl) — kept by the Half-Cruro guild, with tribe #9's blessing. Mostly adventurers and traders come this far; travelers between Sanbi and Tastyleaf take the boat.",
+  "t": "**كوخ ضيوف نصف الكرورو** (بيرل) — تديره نقابة هاف كرورو بمباركة القبيلة #9. لا يصل إلى هذا البعد غالبًا إلا المغامرون والتجار؛ أما المسافرون بين سانبي وتيستي ليف فيركبون القارب."
+ },
+ "ff0bcef3cb9c": {
+  "en": "**FoodShare Inn** (amethyst) — run by the FoodShare community.",
+  "t": "**نُزل تقاسم الطعام** (أميثيست) — تديره جماعة فود شير."
+ }
+}

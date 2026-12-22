@@ -1,7 +1,19 @@
 {
+ "02148b707223": {
+  "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage** (or **fish**: [Fishing](11%20-%20Fishing.md)), **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
+  "t": "時間帯ごとに、各キャラクターは一つ選ぶ：**移動**、**見張り**、**休む**、**狩り／採集**（または**釣り**：[釣り](11%20-%20Fishing.md)）、**偵察**（サイナ、ウィンガ、ソレファリエスのような仲間と）、**修理**、**準備**（ナリジェル、シジルリング、罠）、あるいは**交流**（町で、またはほかの隊商と：物々交換、口説く、賭け、噂話、盗み）。移動は日中に行われるものとし、サークル数ですでに計算済みだ。"
+ },
  "16c2ba8e971a": {
   "en": "Getting lost",
   "t": "道に迷う"
+ },
+ "1f1db0a1729e": {
+  "en": "**The travel planner** on the [travel map](../Maps) adds up a trip from anywhere to anywhere: the fares by the way you travel, the escort, the road inns, Egua upkeep and food, with the DM's pace knob for the days. It comes from the lore site, so its numbers are the lore's; the ones the author hasn't ruled yet say *Proposed*.",
+  "t": "[旅の地図](../Maps)の**旅のプランナー**は、どこからどこへの旅でも合計を出す：旅の方法ごとの運賃、護衛、街道宿、エグアの世話代、食費、そして日数はDMのペースのつまみで。世界観サイトのものなので、数字も世界観のもの。作者がまだ決めていないものには*提案中*と出る。"
+ },
+ "21a77f6ff135": {
+  "en": "Fares and the travel planner",
+  "t": "運賃と旅のプランナー"
  },
  "25066a3e5d92": {
   "en": "Good roads, riding Eguas, traveling light, boats on open sea, or the DM wants to get to the action",
@@ -31,6 +43,10 @@
   "en": "**Food:** 1 ration per person per day (~2–5 pearls in town). Hunting/foraging for a shift: DC 12 Wisdom (Survival) feeds 1d4 people for a day (DC 15 in Slow-pace country). Some of it may be Hash and unfit to eat: see [Hash plants](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna).",
   "t": "**食料:** 1人1日1食分(町で約2〜5パール)。1シフトの狩り・採集:DC 12 の【判断力】〈生存〉で1d4人を1日養える(遅いペースの土地では DC 15)。その一部がハッシュで食べられないこともある:[ハッシュの植物](07%20-%20Events%20&%20Encounters.md#hash-creatures-outside-hifuna)を参照。"
  },
+ "4056fb9e6efe": {
+  "en": "**Walking** is free, but slower, and more trouble finds you on the way. A **Private Wagon** comes with an escort. An Egua travels on boats with people, and keeping one costs about a pearl a day.",
+  "t": "**徒歩**はただだが遅く、道中で厄介ごとに出くわしやすい。**貸切馬車**には護衛が付く。エグアは人と一緒に船に乗れ、飼うには1日約1パールかかる。"
+ },
  "430fead4b0dc": {
   "en": "Decide who keeps watch (if anyone). The DM rolls for events.",
   "t": "見張りを誰がするか決める（するなら）。DMはイベントのロールをする。"
@@ -46,6 +62,10 @@
  "4ca775823b63": {
   "en": "6am–12pm",
   "t": "6時〜12時"
+ },
+ "524dc6363470": {
+  "en": "A night at an inn is a **long rest** with no Graveyard event roll; the town's own trouble (a thief, a brawl, a quest-giver at the door) is the DM's call.",
+  "t": "宿での一泊は**大休憩**で、深夜のイベントのロールはない。町そのものの厄介ごと（泥棒、けんか、戸口に立つ依頼人）はDM次第。"
  },
  "58fb35dccbbb": {
   "en": "The party can push one step faster than the DM's knob (Slow → Standard, Standard → Fast) for a circle. Everyone makes a DC 12 Constitution save at the end of that circle or gains a level of exhaustion. Eguas pushed too hard get cranky (and kick).",
@@ -63,10 +83,6 @@
   "en": "Time",
   "t": "時刻"
  },
- "6454736e2bcb": {
-  "en": "**Winga mail** flies much faster than people: about **one day for every three circles**.",
-  "t": "**ウィンガ便**は人よりずっと速く飛ぶ：およそ**3サークルにつき1日**。"
- },
  "64d246f50000": {
   "en": "Pace",
   "t": "ペース"
@@ -75,6 +91,10 @@
   "en": "2. Set the pace knob",
   "t": "2. ペースのつまみを決める"
  },
+ "66b0d3358a31": {
+  "en": "Pearl tier: share a room, keep your valuables close. Sapphire tier: the staff remember your name, and so do the people who matter.",
+  "t": "パール級：相部屋なので、貴重品は手元に。サファイア級：従業員が君の名前を覚えていて、大事な人たちも覚えている。"
+ },
  "6e6497e68381": {
   "en": "**Afternoon**",
   "t": "**午後**"
@@ -82,14 +102,6 @@
  "73b24b45ee6c": {
   "en": "**Night**",
   "t": "**夜**"
- },
- "7b937334d4d2": {
-  "en": "**Boats** along the coast or between islands are usually a good fit for **Fast**. Passage costs about 5 pearls per person per circle on a merchant boat.",
-  "t": "海岸沿いや島と島のあいだを行く**船**は、たいてい**速い**ペースが合う。商船の運賃は1人1サークルあたりおよそ5パール。"
- },
- "7ccbb0cf31bb": {
-  "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage**, **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
-  "t": "時間帯ごとに、各キャラクターは一つ選ぶ：**移動**、**見張り**、**休む**、**狩り／採集**、**偵察**（サイナ、ウィンガ、ソレファリエスのような仲間と）、**修理**、**準備**（ナリジェル、シジルリング、罠）、あるいは**交流**（町で、またはほかの隊商と：物々交換、口説く、賭け、噂話、盗み）。移動は日中に行われるものとし、サークル数ですでに計算済みだ。"
  },
  "7e29a7491056": {
   "en": "Each day has four **shifts**, kept from the Alpha campaign:",
@@ -115,6 +127,18 @@
   "en": "**Water:** only matters in the desert and on the plateau's dry stretches (see Dangerous Places).",
   "t": "**水：** 問題になるのは砂漠と台地の乾いた一帯だけ（「危険な場所」を参照）。"
  },
+ "884ace45ba83": {
+  "en": "Sleeping at an inn",
+  "t": "宿に泊まる"
+ },
+ "8913678de0c5": {
+  "en": "A **road inn** on the party's road lets them stop for the night there instead of camping. The DM decides which circle it sits on.",
+  "t": "一行の道に**街道宿**があれば、野営せずそこで夜を明かせる。どのサークルにあるかはDMが決める。"
+ },
+ "930308295e52": {
+  "en": "The World Lore prices travel by the circle (Economy › Travel, on the #HusbandOutWorld site):",
+  "t": "世界観では旅の値段はサークル単位で決まる（経済 › 旅、#HusbandOutWorldのサイト）："
+ },
  "9a9437371218": {
   "en": "Supplies",
   "t": "物資"
@@ -134,6 +158,10 @@
  "ae4c35ed5caa": {
   "en": "3. Play out the days (or skip them)",
   "t": "3. 日々を遊ぶ（または飛ばす）"
+ },
+ "b0d94fe0e86e": {
+  "en": "**For the DM: a circle is a stage.** In the #HusbandOutWorld lore a road circle is a stop or a stage of the journey, not a fixed distance (Lore Consistency #262). Measured on the map, circles run from about 100 to 240 km apart, so don't turn circles into kilometers or back. That's what the pace knob is for: a stage can be one day for riders on a good road, or two or three for a heavy wagon or rough country. Where the lore does give a speed: a merchant's wagon makes about 65 km a day; riders who change to fresh Eguas at relays, or take a river boat for part of the way, go much farther; and a Winga flies about 130 km a day.",
+  "t": "**DMへ：サークルは一区切り。** #HusbandOutWorldの世界観では、道のサークルは旅の立ち寄り先や一区切りで、決まった距離ではない（Lore Consistency #262）。地図で測るとサークルの間隔はおよそ100〜240 kmなので、サークルをキロメートルに、あるいはその逆に換算しないこと。そのためにペースのつまみがある。一区切りは、よい道を行く騎乗者なら1日、重い荷馬車や荒れた土地なら2日か3日になりうる。世界観が速さを示している場合：商人の荷馬車は1日約65 km。中継所で元気なエグアに乗り換える者や、途中で川船に乗る者はずっと遠くまで行ける。ウィンガは1日約130 km飛ぶ。"
  },
  "b26f56e2fa18": {
   "en": "Players choose actions. The DM may roll for events.",
@@ -155,6 +183,10 @@
   "en": "The **Deltacross ferry** and the **Waterfall elevators** don't add time; they cost balls (see World Lore: Money).",
   "t": "**デルタクロスの渡し船**と**ウォーターフォールの昇降機**は時間を増やさない。代わりにボールがかかる（World Loreの「お金」を参照）。"
  },
+ "bdcc6717b59f": {
+  "en": "**A seat on the Shared Wagon** (the kingdom's public wagon, with stops along the road; the **Shared Boat** on the water) costs **3 pearls a circle per person on the main roads** between the kingdoms and **5 everywhere else**, by land or by boat.",
+  "t": "**乗合馬車の席**（道沿いに停まる王国の公共の馬車。水の上では**乗合船**）は、王国どうしを結ぶ**主要な道では1人1サークル3パール**、**それ以外はどこでも5パール**。陸でも船でも同じ。"
+ },
  "be2326901242": {
   "en": "Travel by Circles",
   "t": "サークルで旅する"
@@ -166,6 +198,10 @@
  "c62c3d9454a5": {
   "en": "12am–6am",
   "t": "0時〜6時"
+ },
+ "c869fef6290b": {
+  "en": "**Winga mail** flies faster than people: it arrives in about **half the days the trip would take by road** (the lore's ruling; a Winga flies about 130 km a day).",
+  "t": "**ウィンガ便**は人より速く飛ぶ：**道で行く日数の約半分**で届く（世界観の決まり。ウィンガは1日約130 km飛ぶ）。"
  },
  "d0d49d2915d8": {
   "en": "**Days = circles × the DM's pace (1, 2 or 3).** Forway to Sanbi, 6 circles: 6 days Fast, 12 Standard, 18 Slow.",
@@ -187,6 +223,10 @@
   "en": "**Slow**",
   "t": "**遅い**"
  },
+ "eb15dfb2197b": {
+  "en": "Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **5 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person.",
+  "t": "どの町にも四つのランクの泊まる場所があり、主要な街道には街道宿がある：[泊まる場所](../World%20Lore/18%20-%20Places%20to%20Sleep.md)を参照。一泊は1人およそ**5パール**（パール級）、**1アメジスト**、**1アクアマリン**、または**1サファイア**。"
+ },
  "f4e589953c66": {
   "en": "1. Count circles",
   "t": "1. サークルを数える"
@@ -198,6 +238,10 @@
  "fb216e9e20ca": {
   "en": "**Each circle represents 1, 2 or 3 days of travel. The DM chooses**, trip by trip, to make the journey shorter or longer:",
   "t": "**1サークルは旅の1日、2日、または3日を表す。どれにするかはDMが**旅ごとに選び、道のりを短くも長くもできる。"
+ },
+ "ff454c375381": {
+  "en": "**Boats** along the coast, between islands, across the lakes and up the rivers are usually a good fit for **Fast**. Passage is the World Lore's fare by the circle (below): 3 pearls a circle per person on the main roads between the kingdoms, 5 everywhere else. Every waterway is **deep blue** on the map: the DM's travel planner marks those circles as boat legs, starts them at Fast and adds up the passage.",
+  "t": "海岸沿い、島と島のあいだ、湖の横断、川の遡上をする**船**には、たいてい**速い**ペースが合う。船賃は世界観のサークルごとの運賃（下記）：王国どうしを結ぶ主要な道では1人1サークル3パール、それ以外は5パール。地図では水路はすべて**濃い青**：DMの旅のプランナーはそのサークルを船の行程として示し、「速い」から始め、船賃を合計する。"
  },
  "ffe392d8b0a9": {
   "en": "The knob is a **storytelling tool**, not physics. The DM can set it once for the whole trip or change it per leg when the terrain changes (Fast along a road, Slow once the party heads into the swamp).",

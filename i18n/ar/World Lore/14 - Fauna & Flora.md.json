@@ -1,4 +1,8 @@
 {
+ "0106a6cf09f5": {
+  "en": "**Legunia** — desert flamingo-like bird that also ranges toward Forway and down to Sweetlake, and onto the open plains; leaps high, sprints, flees at once. Its fat is a delicacy; its hump tells you how survivable the desert is right now.",
+  "t": "**ليغونيا** — طائر صحراوي يشبه النحام، يمتد أيضًا نحو فورواي ونزولًا إلى سويت ليك وإلى السهول المفتوحة؛ يقفز عاليًا، ويعدو بسرعة، ويهرب في الحال. دهنه طعام فاخر؛ وسنامه يخبرك بمدى إمكان النجاة في الصحراء الآن."
+ },
  "0600148e6adf": {
   "en": "**Tibou** — antibacterial plant for soap, shampoo and comfy cloth.",
   "t": "**تيبو** — نبتة مضادة للبكتيريا للصابون والشامبو والقماش المريح."
@@ -6,6 +10,10 @@
  "135573f02781": {
   "en": "**Cinika** — small cyan butterflies every spring. Swarms paralyze Wozefaries and Sorefaries to lick their sweat, and gather before storms (free weather warning). Gel ingredient.",
   "t": "**سينيكا** — فراشات سماوية صغيرة كل ربيع. أسرابها تشلّ الووزيفاريس والسوريفاريس لتلعق عرقهم، وتتجمع قبل العواصف (إنذار طقس مجاني). مكوّن للجل."
+ },
+ "1475e7b96f25": {
+  "en": "**Wozen** — nocturnal leopard-smart fox predators of the Freeish Forests and Woodland, also found on the plains and in the other forests. Silent, dark, leaping, locking jaws. They love Bagarisa — and humans.",
+  "t": "**ووزن** — ثعالب مفترسة ليلية بذكاء الفهد في غابات فريئيش ووودلاند، وتوجد أيضًا في السهول والغابات الأخرى. صامتة، داكنة، قافزة، بفكوك تنطبق ولا تفلت. تحب الباغاريسا — والبشر."
  },
  "15b052e31d49": {
   "en": "**Lehuj** — hangover and toxin cure; a heavy dose kills.",
@@ -19,29 +27,13 @@
   "en": "Herbivores",
   "t": "آكلات العشب"
  },
- "20e6bf0e3e79": {
-  "en": "Game stats are in `D&D Campaign/Stat Blocks/Fauna.md`.",
-  "t": "إحصاءات اللعب في `D&D Campaign/Stat Blocks/Fauna.md`."
- },
  "28b26b2ade38": {
   "en": "Flora",
   "t": "النبات"
  },
- "2c8b3d2646a5": {
-  "en": "**Sanbi** — tuna-like fish that give people migraines with radio waves and shed fake lips and tails as decoys. It takes a strong fisher to land two a day — unless you're from the one family the True Sanbi King blessed.",
-  "t": "**سانبي** — أسماك تشبه التونة تصيب الناس بالصداع النصفي بموجات الراديو وتطرح شفاهًا وذيولًا مزيفة طُعمًا. يحتاج الأمر صيادًا قويًا ليصطاد اثنتين في اليوم — إلا إن كنت من العائلة الوحيدة التي باركها ملك سانبي الحقيقي."
- },
- "2f33b24e5113": {
-  "en": "**Legunia** — desert flamingo-like bird; leaps high, sprints, flees at once. Its fat is a delicacy; its hump tells you how survivable the desert is right now.",
-  "t": "**ليغونيا** — طائر صحراوي يشبه النحام؛ يقفز عاليًا، ويعدو بسرعة، ويهرب في الحال. دهنه طعام فاخر؛ وسنامه يخبرك بمدى إمكان النجاة في الصحراء الآن."
- },
  "34c837f44523": {
   "en": "**Gyut** — cherry-cranberry berry; picking it sets wages; sweetens livestock.",
   "t": "**غيوت** — توتة بين الكرز والتوت البري؛ قطافها يحدد الأجور؛ ويحلّي لحم الماشية."
- },
- "36f59f416d74": {
-  "en": "**Fihi** — platypus-eel fish that absorb and release elemental energy and shock things. The huge ones in Lukewarm Lake and Flatland's lake eat people.",
-  "t": "**فيهي** — أسماك تشبه خلد الماء والأنقليس، تمتص الطاقة العنصرية وتطلقها وتصعق الأشياء. والضخمة منها في البحيرة الفاترة وبحيرة فلاتلاند تأكل البشر."
  },
  "38353fb6b15f": {
   "en": "**Egua** — hippo-headed heavy horse; the pack animal of the kingdoms. Walks on water, shrugs off mud, resizes its legs, and ejects its intestines at predators. Loved, petted, given human burials; only old ones get eaten. Tamed adult ~1 sapphire; tamed foal ~1 aquamarine (carries lighter loads; adventurers walk alongside).",
@@ -59,25 +51,29 @@
   "en": "**Lakata** — grape that's dangerous to the heart; key gel ingredient.",
   "t": "**لاكاتا** — عنب خطِر على القلب؛ مكوّن أساسي للجل."
  },
+ "487b041d6579": {
+  "en": "**Rakuja** — antifreeze vine that kills Wood People; tangy fruit; its juice gets you drunk. Grows at the base of Fuhrair, Old Fuhrair and Gandew, and on the plateau.",
+  "t": "**راكوجا** — كرمة مضادة للتجمد تقتل الوود بيبول؛ ثمرتها لاذعة؛ وعصيرها يُسكر. تنمو عند سفح فورير وفورير القديمة وغانديو، وعلى الهضبة."
+ },
  "4a1a6803fb50": {
   "en": "Any fauna, fish included, and any plant can mutate into a **Hash** variant (see Beasts), more rarely the farther from Hifuna. Hash flora is unfit to eat, like Hash meat.",
   "t": "أي حيوان، والأسماك منها، وأي نبات قد يتحوّر إلى نوع **هاش** (انظر الوحوش)، ويندر ذلك كلما ابتعدنا عن هيفونا. نباتات الهاش غير صالحة للأكل، مثل لحم الهاش."
- },
- "4ad1d629b501": {
-  "en": "**Fanchaki** — mutant chicken from the first Buhraies soul experiments. Breeds like rats; an egg a day; tender purple-marbled meat. Fast reactions and a decoy body.",
-  "t": "**فانتشاكي** — دجاجة متحوّرة من أولى تجارب الروح لدى البورايس. تتكاثر كالجرذان؛ بيضة كل يوم؛ لحم طري مُعرّق بالبنفسجي. ردود فعل سريعة وجسد للتمويه."
- },
- "4d88bd0f5a5c": {
-  "en": "**Purplebread** — spiky desert fruit; Sundeath staple; rub it in sand to kill the smell.",
-  "t": "**بيربلبريد** — ثمرة صحراوية شائكة؛ غذاء أساسي في صنديث؛ افركها بالرمل لتزيل رائحتها."
  },
  "4fd5a620a91d": {
   "en": "**Soul Tree** — metallic bark, green wood; soul wood. Guarded by Trunk People in the wild.",
   "t": "**سول تري** — لحاء معدني وخشب أخضر؛ خشب الروح. يحرسها الترانك بيبول في البرية."
  },
- "52b5e3897c48": {
-  "en": "**Barina** — pond frog with toxic gas from an explosive tail, spike-throwing back and camouflage. Its lungs and glands go into gels.",
-  "t": "**بارينا** — ضفدع بِرك يطلق غازًا سامًا من ذيل متفجر، وظهر يقذف الأشواك، ويتخفى. رئتاه وغدده تدخل في صنع الجل."
+ "52f908ebe9a1": {
+  "en": "**Sanbi** — tuna-like fish of the seas off the Sanbi Kingdom (Sanbi Bay, Aldemeri Reach, Eastreach, Fogwater, Stormwater) that give people migraines with radio waves and shed fake lips and tails as decoys. It takes a strong fisher to land two a day — unless you're from the one family the True Sanbi King blessed.",
+  "t": "**سانبي** — أسماك تشبه التونة في البحار قبالة مملكة سانبي (خليج سانبي، مياه ألديميري، إيست ريتش، فوغ ووتر، ستورم ووتر)، تصيب الناس بالصداع النصفي بموجات الراديو وتطرح شفاهًا وذيولًا مزيفة طُعمًا. يحتاج الأمر صيادًا قويًا ليصطاد اثنتين في اليوم — إلا إن كنت من العائلة الوحيدة التي باركها ملك سانبي الحقيقي."
+ },
+ "545f796b9a65": {
+  "en": "**Wooly** — cow-sheep of Gandew and the Fuhrair Mountains, for altitudes of 4–6 km (they suffocate lower). Gandew's milk, wool and cheese; fed Gyut, their milk tastes like caramel. Their death scream carries for kilometers.",
+  "t": "**وولي** — بقرة-خروف في غانديو وجبال فورير، للارتفاعات بين 4–6 كم (تختنق إن نزلت أدنى). حليب غانديو وصوفها وجبنها؛ وإن أُطعم الغيوت صار طعم حليبه كالكراميل. صرخة موته تُسمع على بعد كيلومترات."
+ },
+ "5508718240d3": {
+  "en": "**Fatupari** — a scary-looking but dumb giant tree boa of Woodland; it launches itself and hovers. Tear its pink webbing to stop its magic. Bitter meat, waterproof hide.",
+  "t": "**فاتوباري** — بوا شجرية عملاقة مخيفة المظهر لكنها غبية، في وودلاند؛ تقذف نفسها وتحوم. مزّق غشاءها الوردي لتوقف سحرها. لحم مرّ، وجلد مقاوم للماء."
  },
  "56875f59a0e5": {
   "en": "**Tyr** — nerve agent; worst case, you're locked in your own body.",
@@ -87,6 +83,14 @@
   "en": "**Basi** — Freeish berry crushed into a thick, earthy, bittersweet pulp. Cheap and filling.",
   "t": "**باسي** — توت فريئيشي يُهرس إلى لبّ كثيف ترابي حلو مرّ. رخيص ومُشبع."
  },
+ "5e6fb3ac1e96": {
+  "en": "**Purplebread** — spiky fruit of the desert's edge (Midridge and Flatland's Oasis), not the open desert; Sundeath staple; rub it in sand to kill the smell.",
+  "t": "**بيربلبريد** — ثمرة شائكة من حافة الصحراء (ميدريدج وواحة فلاتلاند)، لا من الصحراء المفتوحة؛ غذاء أساسي في صنديث؛ افركها بالرمل لتزيل رائحتها."
+ },
+ "61c0d37a29af": {
+  "en": "**Lansha** — a small elephant-hippo (about 40 to 50 cm) of the Cruro swamps; timid alone, territorial in herds. Pushes things down with gravity, oils itself slick, has sour glands. Tastes like lamb; Cruros love it.",
+  "t": "**لانشا** — فيل-فرس نهر صغير (نحو 40 إلى 50 سم) في مستنقعات الكرورو؛ جبان منفردًا، ويدافع عن أرضه في القطيع. يدفع الأشياء إلى الأسفل بالجاذبية، ويدهن نفسه حتى يصير زلقًا، وله غدد حامضة. طعمه كلحم الحمل؛ ويحبه الكرورو."
+ },
  "659a45fc734b": {
   "en": "Fauna",
   "t": "حيوان"
@@ -94,6 +98,14 @@
  "71d749e4aaae": {
   "en": "**Girdol** — lemony gut tea and gel ingredient.",
   "t": "**غيردول** — شاي ليموني للمعدة ومكوّن للجل."
+ },
+ "76a6d45fd672": {
+  "en": "**Barina** — frog of the ponds (the Freeish Lakes, Sweetlake, the Flatland Lakes) and the coast, with toxic gas from an explosive tail, spike-throwing back and camouflage. Its lungs and glands go into gels.",
+  "t": "**بارينا** — ضفدع البرك (بحيرات فريئيش، وسويت ليك، وبحيرات فلاتلاند) والساحل، يطلق غازًا سامًا من ذيل متفجر، وظهر يقذف الأشواك، ويتخفى. رئتاه وغدده تدخل في صنع الجل."
+ },
+ "7806cdb9beb8": {
+  "en": "**Fanchaki** — mutant chicken from the first Buhraies soul experiments, living in the Delta, Sanbi, Triangle and Cruro Forests and the Endless Forest, and some in the Freeish Forests. Breeds like rats; an egg a day; tender purple-marbled meat. Fast reactions and a decoy body.",
+  "t": "**فانتشاكي** — دجاجة متحوّرة من أولى تجارب الروح لدى البورايس، تعيش في غابات الدلتا وسانبي وترايانغل وكرورو وفي إندلس فورست، وبعضها في غابات فريئيش. تتكاثر كالجرذان؛ بيضة كل يوم؛ لحم طري مُعرّق بالبنفسجي. ردود فعل سريعة وجسد للتمويه."
  },
  "78edb53b9c7f": {
   "en": "**Culuim** — worms that ate a pond's worth of dumped Walking Hearts near Freeish; they flip between heart \"modes\". Cheap, earthy Freeish street food.",
@@ -115,9 +127,9 @@
   "en": "**Greenbread** — huge fruit on tall trees. A falling one can turn you into jelly. Cacao-like seeds; its core binds bone wood.",
   "t": "**غرينبريد** — ثمرة ضخمة على أشجار عالية. إن سقطت عليك واحدة فقد تصير هلامًا. بذورها تشبه الكاكاو؛ ولبّها يربط خشب العظم."
  },
- "7e1220b006a7": {
-  "en": "**Lonllow** — caramel-banana fruit, mutation-prone; Endlessfog's crop.",
-  "t": "**لونلو** — فاكهة بطعم الكراميل والموز، سريعة التحوّر؛ محصول إندلس فوغ."
+ "83c2fdda6410": {
+  "en": "**Buzeta** — the mango of the southern forests (the Freeish Forests and Woodland): a fruit of about 9 cm and 150 g, 80% of it edible. A tree takes about ten months to give a harvest, so none of it goes to waste: it's dried for food stocks, road snacks and baking, pressed into juice, or fermented into **Buzeta Hard Juice**.",
+  "t": "**بوزيتا** — مانجو الغابات الجنوبية (غابات فريئيش ووودلاند): ثمرة من نحو 9 سم و150 غ، يؤكل 80% منها. تستغرق الشجرة نحو عشرة أشهر لتعطي محصولًا، فلا يضيع منه شيء: يُجفف للمؤونة ولوجبات الطريق والخَبز، أو يُعصر، أو يُخمَّر ليصير **عصير بوزيتا القوي**."
  },
  "878dd9134645": {
   "en": "Fauna & Flora",
@@ -135,25 +147,17 @@
   "en": "**Soreno** — rat-shrew grain pest and cheap lab animal. Camouflage, voice mimicry, darting, and squeaks that carry far (spies train them). Meat tastes like urine; Pearls eat it anyway because it's free.",
   "t": "**سورينو** — آفة حبوب بين الجرذ والزبابة، وحيوان مختبر رخيص. تخفٍّ، وتقليد للأصوات، وانطلاق خاطف، وصئي يُسمع من بعيد (يدرّبها الجواسيس). لحمها طعمه كالبول؛ ويأكله البيرل على أي حال لأنه مجاني."
  },
- "9420367f614b": {
-  "en": "**Lolish** — ginger root for warm desert-night drinks (Gandew).",
-  "t": "**لوليش** — جذر زنجبيل لمشروبات ليالي الصحراء الدافئة (غانديو)."
- },
- "96a5c2752f4f": {
-  "en": "**Yabuca** — mutation-prone apple tree (Jonabuca is the prized one). Wood People were made from it.",
-  "t": "**يابوكا** — شجرة تفاح سريعة التحوّر (جونابوكا هي الأثمن). ومنها صُنع الوود بيبول."
- },
  "9b6c22d3fc81": {
   "en": "**Black Sapphire** (black wood) — endangered tree that kills life around it; the best soul energy container.",
   "t": "**بلاك سافاير** (الخشب الأسود) — شجرة مهددة تقتل الحياة من حولها؛ أفضل وعاء لطاقة الروح."
  },
- "a1c4d0b04814": {
-  "en": "**Tenderthrough** — papaya-like island fruit; cheap gut cleanser.",
-  "t": "**تندرثرو** — ثمرة جزرية تشبه البابايا؛ منظّف رخيص للأمعاء."
+ "9f403c717dea": {
+  "en": "Game stats are in `D&D Campaign/Stat Blocks/Fauna.md`. To see where each animal and plant lives, tick **Fauna, Flora and Beasts** on the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/) (also on the [travel map](../Maps/README.md)) and press its name.",
+  "t": "إحصاءات اللعبة في `D&D Campaign/Stat Blocks/Fauna.md`. ولترى أين يعيش كل حيوان ونبات، فعّل **الحيوانات والنباتات والوحوش** في [خريطة العالم التفاعلية](https://www.husbandoutworld.com/lore/map/) على موقع عالم القصة (وهي أيضًا على [خريطة السفر](../Maps/README.md)) واضغط على اسمه."
  },
- "a30ab5483d3e": {
-  "en": "**Fatupari** — a scary-looking but dumb giant tree boa; it launches itself and hovers. Tear its pink webbing to stop its magic. Bitter meat, waterproof hide.",
-  "t": "**فاتوباري** — بوا شجرية عملاقة مخيفة المظهر لكنها غبية؛ تقذف نفسها وتحوم. مزّق غشاءها الوردي لتوقف سحرها. لحم مرّ، وجلد مقاوم للماء."
+ "a5050bdd4535": {
+  "en": "**Fihi** — platypus-eel fish that absorb and release elemental energy and shock things. The huge ones in Lukewarm Lake (Flatland's Abandoned Dock is on it) eat people.",
+  "t": "**فيهي** — أسماك تشبه خلد الماء والأنقليس، تمتص الطاقة العنصرية وتطلقها وتصعق الأشياء. والضخمة منها في البحيرة الفاترة (وعليها رصيف فلاتلاند المهجور) تأكل البشر."
  },
  "a6f03e6f970a": {
   "en": "**Magina** — banned hallucinogen whose visions feel real (Black Magina's product).",
@@ -163,6 +167,10 @@
   "en": "**Tastyleaf** — the 104 m tree whose leaves make anything delicious; glows in rain; repels beasts.",
   "t": "**تيستي ليف** — الشجرة البالغ ارتفاعها 104 م التي تجعل أوراقها أي شيء لذيذًا؛ تتوهج في المطر؛ وتطرد الوحوش."
  },
+ "b33eaf77e5da": {
+  "en": "**Lolish** — ginger root buried in the desert, closer to its edges (Midridge, Flatland's Oasis); warm desert-night drinks (Gandew).",
+  "t": "**لوليش** — جذر زنجبيل مدفون في الصحراء، أقرب إلى حوافها (ميدريدج، واحة فلاتلاند)؛ لمشروبات ليالي الصحراء الدافئة (غانديو)."
+ },
  "b9a608e1cd47": {
   "en": "**Nica** — pepper; insect-repellent gels (but you'll smell).",
   "t": "**نيكا** — فلفل؛ يُصنع منه جل طارد للحشرات (لكنك ستفوح برائحته)."
@@ -170,14 +178,6 @@
  "b9d42d5b4bea": {
   "en": "**Monika** — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.",
   "t": "**مونيكا** — فراشات منفردة بقرون استشعار زرقاء تنجذب إلى الجثث ذات طاقة الروح العالية. اتبعها إلى المغامرين الموتى (أو إلى المفترس القريب). جل مونيكا سايت."
- },
- "b9e9501d65f8": {
-  "en": "**Wozen** — nocturnal leopard-smart fox predators of the Freeish and Blood forests and the plains near Forway. Silent, dark, leaping, locking jaws. They love Bagarisa — and humans.",
-  "t": "**ووزن** — ثعالب مفترسة ليلية بذكاء الفهد في غابات فريئيش وبلاد والسهول قرب فورواي. صامتة، داكنة، قافزة، بفكوك تنطبق ولا تفلت. تحب الباغاريسا — والبشر."
- },
- "c2e8d36c1a33": {
-  "en": "**Lansha** — elephant-hippo of the Cruro swamps; timid alone, territorial in herds. Pushes things down with gravity, oils itself slick, has sour glands. Tastes like lamb; Cruros love it.",
-  "t": "**لانشا** — فيل-فرس نهر في مستنقعات الكرورو؛ جبان منفردًا، ويدافع عن أرضه في القطيع. يدفع الأشياء إلى الأسفل بالجاذبية، ويدهن نفسه حتى يصير زلقًا، وله غدد حامضة. طعمه كلحم الحمل؛ ويحبه الكرورو."
  },
  "c83071ffa015": {
   "en": "**Cadioca** — cassava-like root, poisonous raw; soaked, dried and fried. Farmed in Freeish.",
@@ -187,13 +187,13 @@
   "en": "**Siguash** — mango-pomegranate fruit; ferments into strong liquor.",
   "t": "**سيغواش** — فاكهة بين المانجو والرمان؛ تتخمر إلى خمر قوي."
  },
- "e134357fabb0": {
-  "en": "**Bagarisa** — babirusa-deer; the most-hunted meat (earthy, mushroomy). Fire from the tusks, fireballs, a hot-air crest that makes a flamethrower, self-healing in blood. **Two hearts** (chest and gut) — shoot both. Musk smells like shrimp brine. Classic Amethyst hunt.",
-  "t": "**باغاريسا** — بابيروسا-غزال؛ أكثر اللحوم صيدًا (ترابي بطعم الفطر). نار من الأنياب، وكرات نارية، وعُرف من الهواء الساخن يصنع قاذف لهب، وشفاء ذاتي بالدم. **قلبان** (في الصدر والبطن) — أصب كليهما. مسكه رائحته كمحلول الروبيان المالح. صيد كلاسيكي لرتبة أميثيست."
+ "ce24ce2f3629": {
+  "en": "**Yabuca** — mutation-prone apple tree (Jonabuca is the prized one), farmed in the Freeish Kingdom. Wood People were made from it. A wild breed grows in the desert: a tough shell and a sour taste, but tons of water inside.",
+  "t": "**يابوكا** — شجرة تفاح عرضة للتحوّر (والـجونابوكا هي الثمينة منها)، تُزرع في مملكة فريئيش. صُنع الوود بيبول منها. وينمو نوع بري في الصحراء: قشرة قاسية وطعم حامض، لكن في داخله ماء كثير جدًا."
  },
- "e92c662f5c65": {
-  "en": "**Rakuja** — antifreeze vine that kills Wood People; tangy fruit; its juice gets you drunk.",
-  "t": "**راكوجا** — كرمة مضادة للتجمد تقتل الوود بيبول؛ ثمرتها لاذعة؛ وعصيرها يُسكر."
+ "cfd321f5655c": {
+  "en": "**Winga / Pink Winga** — macaw-like birds that eat Gyut berries. Couriers who remember faces and places; sweet meat; their hardened beaks and claws become **Winga dust**. Tamed ~1 amethyst. Killing a Forway courier Winga is a crime. Wingas live in the forests (Delta, Sanbi, Triangle, Cruro, Endless) and spread into Woodland, the Freeish Forests and the plains; most of all on Wingarest. Pink Wingas live only on the plateau (the Buhraies Plains) and camouflage well.",
+  "t": "**وينغا / وينغا الوردي** — طيور تشبه المكاو تأكل توت الغيوت. سعاة يتذكرون الوجوه والأماكن؛ لحمها حلو؛ ومناقيرها ومخالبها المتصلبة تصير **غبار وينغا**. المروّض ~1 أميثيست. وقتل وينغا ساعٍ تابع لفورواي جريمة. تعيش الوينغا في الغابات (الدلتا، سانبي، ترايانغل، كرورو، إندلس فورست) وتنتشر إلى وودلاند وغابات فريئيش والسهول؛ وأكثرها على الإطلاق في وينغاريست. ووينغا الوردي يعيش على الهضبة فقط (سهول بورايس) ويتخفى جيدًا."
  },
  "e9b61b13e110": {
   "en": "**Gosutam** — vanilla fruit with a tough shell; open it wrong and it turns bitter.",
@@ -203,9 +203,21 @@
   "en": "**Emerenthy** — glows at night (makeshift torch); stalks eaten like celery.",
   "t": "**إيميرينثي** — يتوهج ليلًا (شعلة مرتجلة)؛ تؤكل سيقانه كالكرفس."
  },
- "f0bda17739b5": {
-  "en": "**Winga / Pink Winga** — macaw-like birds that eat Gyut berries. Couriers who remember faces and places; sweet meat; their hardened beaks and claws become **Winga dust**. Tamed ~1 amethyst. Killing a Forway courier Winga is a crime. Pink (Tolerideme) Wingas camouflage well.",
-  "t": "**وينغا / وينغا الوردي** — طيور تشبه المكاو تأكل توت الغيوت. سعاة يتذكرون الوجوه والأماكن؛ لحمها حلو؛ ومناقيرها ومخالبها المتصلبة تصير **غبار وينغا**. المروّض ~1 أميثيست. وقتل وينغا ساعٍ تابع لفورواي جريمة. ووينغا الوردي (من توليريديمي) يتخفى جيدًا."
+ "ee6bf553f6db": {
+  "en": "**Yuyta** — hopping gopher-gerbil of the Sanbi Forests (some in the Cruro Forests); whiskers see through walls (gel ingredient); villagers judge the harvest by their plump rears. Screams like a dying human when attacked.",
+  "t": "**يويتا** — جرذ جيبي-جربوع قافز في غابات سانبي (وبعضه في غابات كرورو)؛ شواربه ترى عبر الجدران (مكوّن للجل)؛ ويحكم القرويون على المحصول من امتلاء مؤخراته. يصرخ كإنسان يحتضر حين يُهاجَم."
+ },
+ "ef49f7321c12": {
+  "en": "**Bagarisa** — babirusa-deer; the most-hunted meat (earthy, mushroomy). Fire from the tusks, fireballs, a hot-air crest that makes a flamethrower, self-healing in blood. **Two hearts** (chest and gut) — shoot both. Its musk (glands at the base of a dark red mane) smells like shrimp brine while it's alive; dead or rotting, like a wet dog, and whoever butchers one carries that smell. Classic Amethyst hunt.",
+  "t": "**باغاريسا** — بابيروسا-غزال؛ أكثر اللحوم صيدًا (ترابي بطعم الفطر). نار من الأنياب، وكرات نارية، وعُرف من الهواء الساخن يصنع قاذف لهب، وشفاء ذاتي بالدم. **قلبان** (في الصدر والبطن) — أصب كليهما. مسكه (غدد عند قاعدة عُرف أحمر داكن) رائحته كمحلول الروبيان المالح ما دام حيًّا؛ وميتًا أو متعفنًا ككلب مبلل، ومن يذبح واحدًا يحمل تلك الرائحة. صيد كلاسيكي لرتبة أميثيست."
+ },
+ "f2411a84d84e": {
+  "en": "**Tenderthrough** — papaya-like fruit of both islands (Endlessfog's and Triangle's) and the coastal forests; cheap gut cleanser. Endlessfog's taste far better, so people pay extra.",
+  "t": "**تندرثرو** — ثمرة تشبه البابايا في الجزيرتين (جزيرة إندلس فوغ وجزيرة ترايانغل) والغابات الساحلية؛ منظّف رخيص للأمعاء. وطعم التي من إندلس فوغ أفضل بكثير، فيدفع الناس أكثر."
+ },
+ "f2a6e18bac9d": {
+  "en": "**Lonllow** — caramel-banana fruit, mutation-prone; Endlessfog's crop, and it tastes far better from there, so people pay extra.",
+  "t": "**لونلو** — ثمرة بطعم الموز والكراميل، عرضة للتحوّر؛ محصول إندلس فوغ، وطعم ما يأتي من هناك أفضل بكثير، فيدفع الناس أكثر."
  },
  "f4bb5278a593": {
   "en": "Omnivores",
@@ -214,13 +226,5 @@
  "fc958d147bac": {
   "en": "**Carbey** — the staple grass; sets the base value of a pearl; Egua fodder.",
   "t": "**كاربي** — العشب الأساسي؛ يحدد القيمة الأساسية للبيرل؛ وعلف الإيغوا."
- },
- "fd493fe39d80": {
-  "en": "**Wooly** — cow-sheep for altitudes of 4–6 km (they suffocate lower). Gandew's milk, wool and cheese; fed Gyut, their milk tastes like caramel. Their death scream carries for kilometers.",
-  "t": "**وولي** — بقرة-خروف للارتفاعات بين 4–6 كم (تختنق إن نزلت أدنى). حليب غانديو وصوفها وجبنها؛ وإن أُطعم الغيوت صار طعم حليبه كالكراميل. صرخة موته تُسمع على بعد كيلومترات."
- },
- "fee39fe83ac9": {
-  "en": "**Yuyta** — hopping gopher-gerbil; whiskers see through walls (gel ingredient); villagers judge the harvest by their plump rears. Screams like a dying human when attacked.",
-  "t": "**يويتا** — جرذ جيبي-جربوع قافز؛ شواربه ترى عبر الجدران (مكوّن للجل)؛ ويحكم القرويون على المحصول من امتلاء مؤخراته. يصرخ كإنسان يحتضر حين يُهاجَم."
  }
 }

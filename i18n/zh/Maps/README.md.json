@@ -1,4 +1,12 @@
 {
+ "00adc2558cab": {
+  "en": "south, toward Whiteland",
+  "t": "向南，通往怀特兰"
+ },
+ "00ccb9554e67": {
+  "en": "orange, then teal into Deltacross",
+  "t": "橙色，然后青绿色进入德尔塔克罗斯"
+ },
  "0210c2d7b398": {
   "en": "yellow",
   "t": "黄色"
@@ -11,77 +19,141 @@
   "en": "Tastyleaf",
   "t": "泰斯蒂利夫"
  },
+ "09060c6ccc95": {
+  "en": "Delta & Sanbi Forests",
+  "t": "三角洲与桑比森林"
+ },
+ "0ace4c6f34ec": {
+  "en": "These lanes run off the map toward the lands past its edge: **Newland** in the east, **Whiteland** in the south, **Woodland** in the south-west and **Sunland** in the north-west (the lore map's lands past the edge, where each lane's line says which land it leads to). The count is to the edge; the DM decides how far the rest is.",
+  "t": "这些航线和道路通向地图之外、边缘以外的土地：东边的**纽兰**、南边的**怀特兰**、西南的**伍德兰**和西北的**桑兰**（世界观地图上边缘之外的土地，每条线的说明写着它通往哪里）。圈数只算到边缘；剩下的有多远由DM决定。"
+ },
  "11577c2f2403": {
   "en": "Wingarest",
   "t": "温加雷斯特"
  },
- "14d1d26ca726": {
-  "en": "green, grey, white, then grey up the east coast",
-  "t": "绿色、灰色、白色，然后沿东海岸北上的灰色"
+ "13b5a78d3dc8": {
+  "en": "deep blue, along Sanbi's south shore",
+  "t": "深蓝色，沿桑比的南岸"
+ },
+ "15bc9b7a5703": {
+  "en": "**Count the circles** between where the party is and where it's going. Count every circle on the way. A circle next to a town counts for every road that leaves from it, and where two roads share circles (like the two deep blue circles just north of Sanbi), count them on both.",
+  "t": "**数一数**队伍所在地和目的地之间的圈。路上的每个圈都要数。城镇旁边的圈对从那里出发的每条路都算数；两条路共用圈的地方（比如桑比正北的那两个深蓝色圈），两条路都要算上。"
+ },
+ "16a6265a17b7": {
+  "en": "These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map *is* that map, copied from the lore site on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages and landmarks too; the **Regions** (Forests, Highlands, Lowlands, Open Land, Swamps, Water and Economic); **Fauna, Flora and Beasts** (where each creature and plant of the lore lives, one entry at a time); the **Factions** and **Danger types** layers (who holds each area, where bandits and nature are the danger, and the Hash bands); and the lands past the map's edge (Newland, Whiteland, Woodland and Sunland). Tick them in the map's Layers list.",
+  "t": "这些道路圈是 #HusbandOutWorld 官方的道路记录工具，它们的**权威来源是世界观网站的**[互动世界地图](https://www.husbandoutworld.com/lore/map/)：每个圈的编号（从左到右、从上到下）、位置和颜色，以及每条道路的圈，都在它的 [world-map.json](https://www.husbandoutworld.com/data/world-map.json) 里。网站的旅行地图*就是*那张地图，每次部署时从世界观网站复制过来，你选的路线会被圈出，你走过的圈会被标记。上面也有地点、村庄和地标；**区域**（森林、高地、低地、开阔地、沼泽、水域和经济区）；**动物、植物与魔兽**（世界观里每种生物和植物住在哪里，一次看一项）；**派系**和**危险类型**图层（谁把持着各个地区、哪里有强盗和自然的危险，以及哈什等级）；还有地图边缘之外的土地（纽兰、怀特兰、伍德兰和桑兰）。在地图的图层列表里勾选它们。"
+ },
+ "17a9ed2c5d2b": {
+  "en": "The Plains",
+  "t": "平原"
+ },
+ "1af749e9498c": {
+  "en": "**The circle counts and the \"On the map\" colours below come from that file; don't change them by hand.** A road changes in the HusbandOutWorld repo (`content/world-map.json`, where road counts are Deovandski's to rule). Every deploy copies the new counts and colours into this table before it builds the site, and `node tools/world-map.js sync` does the same here, to commit.",
+  "t": "**下面的圈数和“地图上的样子”的颜色来自那个文件；不要手动修改。** 道路在 HusbandOutWorld 仓库里修改（`content/world-map.json`，道路的圈数由 Deovandski 裁定）。每次部署都会在构建网站之前把新的圈数和颜色复制进这张表，`node tools/world-map.js sync` 也会在这里做同样的事，方便提交。"
  },
  "1b137c5ecaae": {
   "en": "Deltacross",
   "t": "德尔塔克罗斯"
  },
+ "1bb0779e9182": {
+  "en": "Whiteland",
+  "t": "怀特兰"
+ },
+ "1c9547e2c259": {
+  "en": "deep green, then light blue, to the north edge",
+  "t": "深绿色，然后浅蓝色，直到北部边缘"
+ },
  "1ec59d42d7b9": {
   "en": "Sundeath",
   "t": "桑德斯"
+ },
+ "2310baef877c": {
+  "en": "deep blue by circle 192, then teal into Deltacross",
+  "t": "深蓝色经192号圈，然后青绿色进入德尔塔克罗斯"
+ },
+ "23197af2e8fa": {
+  "en": "Cliffbay",
+  "t": "克利夫贝"
+ },
+ "256c9b2f7d1b": {
+  "en": "deep blue, straight across the open sea",
+  "t": "深蓝色，直接横渡外海"
  },
  "289507905090": {
   "en": "Forway",
   "t": "福威"
  },
- "29aed0bbc0c3": {
-  "en": "light blue",
-  "t": "浅蓝色"
- },
  "2a8f515b1158": {
   "en": "Buhraies Plains",
   "t": "布莱斯平原"
- },
- "2acc73d59453": {
-  "en": "The table map for the West March: the world map with **circles drawn along the roads and sea lanes connecting places**. Each road has its own colour so you can follow it across the map.",
-  "t": "西境的桌面地图：一张**沿着连接各地的道路和航线画着圈**的世界地图。每条路都有自己的颜色，方便你在地图上一路追踪。"
  },
  "2b51b722702b": {
   "en": "[![The Vraki West March travel map: the world map with coloured circles along the roads and sea lanes between places](web/west-march-map-2400.jpg)](Vraki%20World%20Map%20-%20West%20March.png)",
   "t": "[![弗拉基西境旅行地图：沿着各地之间的道路和航线画着彩色圆圈的世界地图](web/west-march-map-2400.jpg)](Vraki%20World%20Map%20-%20West%20March.png)"
  },
+ "2cce507d74b5": {
+  "en": "Fork Point",
+  "t": "福克波因特"
+ },
  "2e4178e46288": {
   "en": "orange",
   "t": "橙色"
  },
- "2f3b5167d79a": {
-  "en": "grey, across the lake to the north edge",
-  "t": "灰色，横穿湖面到北部边缘"
+ "3028f1e2c963": {
+  "en": "deep blue, then teal up the river, then deep green through the swamps",
+  "t": "深蓝色，然后青绿色溯河而上，然后深绿色穿过沼泽"
+ },
+ "31d0c783e668": {
+  "en": "teal across the lake, then grey to the north edge",
+  "t": "青绿色横渡湖面，然后灰色直到北部边缘"
  },
  "325ff50ba847": {
   "en": "On the map",
   "t": "地图上的样子"
  },
- "3366ec4bda5c": {
-  "en": "These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map *is* that map, copied from the lore site on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages, landmarks, water and economic regions too.",
-  "t": "这些道路圈是 #HusbandOutWorld 官方的道路记录工具，它们的**权威来源是世界观网站的**[互动世界地图](https://www.husbandoutworld.com/lore/map/)：每个圈的编号（从左到右、从上到下）、位置和颜色，以及每条道路的圈，都在它的 [world-map.json](https://www.husbandoutworld.com/data/world-map.json) 里。网站的旅行地图*就是*那张地图，每次部署时从世界观网站复制过来，你选的路线会被圈出，你走过的圈会被标记。上面也有地点、村庄、地标、水域和经济区。"
+ "3418b95429a6": {
+  "en": "Leads to",
+  "t": "通往"
+ },
+ "3890ded1ec00": {
+  "en": "deep blue, down the east coast",
+  "t": "深蓝色，沿东部海岸南下"
+ },
+ "3b90cda00bd7": {
+  "en": "teal down the river, then deep blue along the south coast",
+  "t": "青绿色顺河而下，然后深蓝色沿南部海岸"
  },
  "3c5bbe37d12c": {
   "en": "Endlessboil",
   "t": "恩德莱斯博伊尔"
  },
- "3eef871173ce": {
-  "en": "green",
-  "t": "绿色"
+ "3de90b537d71": {
+  "en": "deep blue, by circles 319 and 198",
+  "t": "深蓝色，经319号和198号圈"
+ },
+ "41b7d607a572": {
+  "en": "grey, teal at the delta, then deep blue",
+  "t": "灰色，三角洲处为青绿色，然后深蓝色"
+ },
+ "423228128d50": {
+  "en": "Lakes & Rivers",
+  "t": "湖泊与河流"
+ },
+ "46e36393adea": {
+  "en": "Gandew Desert",
+  "t": "甘杜沙漠"
  },
  "47dc4925f40f": {
   "en": "**Keep a shared copy** and mark the circles your parties have traveled or explored. DMs can draw new circles as parties push into unknown land. On the website's travel map, the DM can mark a route's circles as traveled, and the marks stay in that browser.",
   "t": "**保留一份共享副本**，标记你们队伍走过或探索过的圈。队伍进入未知之地时，DM 可以画上新的圈。在网站的旅行地图上，DM 可以把一条路线的圈标记为已走过，标记会留在那个浏览器里。"
  },
- "4aa393c4643f": {
-  "en": "**Full size, for printing:** [Vraki World Map - West March.png](Vraki%20World%20Map%20-%20West%20March.png) (8000 × 4000, 34 MB). It's a 2:1 map: print it 24 × 12 in, 36 × 18 in or bigger.",
-  "t": "**全尺寸，用于打印：** [Vraki World Map - West March.png](Vraki%20World%20Map%20-%20West%20March.png)（8000 × 4000，34 MB）。这是一张2:1的地图：可以打印成24 × 12英寸、36 × 18英寸或更大。"
- },
  "4b8f1731c75e": {
   "en": "Maps",
   "t": "地图"
+ },
+ "4c53a606a08e": {
+  "en": "Byblood",
+  "t": "拜布拉德"
  },
  "4d005acc69ee": {
   "en": "Cruro",
@@ -91,13 +163,29 @@
   "en": "SweetLake",
   "t": "斯威特莱克"
  },
- "4d82c9663dd3": {
-  "en": "grey, past Forway's lighthouse",
-  "t": "灰色，经过福威的灯塔"
+ "4e5e34d98b45": {
+  "en": "3, High",
+  "t": "3，高"
  },
- "5396de0fb3a7": {
-  "en": "white, then grey",
-  "t": "白色，然后灰色"
+ "4f880bca515e": {
+  "en": "Northpoint",
+  "t": "诺斯波因特"
+ },
+ "515ea66b496b": {
+  "en": "deep blue, along the north coast by circle 144",
+  "t": "深蓝色，沿北部海岸经144号圈"
+ },
+ "53bf8228d247": {
+  "en": "Saltwater",
+  "t": "索尔特沃特"
+ },
+ "53d1d866f611": {
+  "en": "deep blue, by sea",
+  "t": "深蓝色，走海路"
+ },
+ "54548ffee93b": {
+  "en": "orange, teal by Ganyrami, then deep blue",
+  "t": "橙色，加尼拉米旁为青绿色，然后深蓝色"
  },
  "5475a939ba73": {
   "en": "Blood",
@@ -107,25 +195,33 @@
   "en": "Off the edge of the map",
   "t": "地图边缘之外"
  },
- "5fd86e8c3566": {
-  "en": "Hifuna & the Far North",
-  "t": "希富纳与极北之地"
+ "5eef27262b65": {
+  "en": "golden, then yellow by Sundeath",
+  "t": "金色，然后桑德斯旁为黄色"
  },
- "60cf22944d47": {
-  "en": "south-west, along the coast",
-  "t": "西南，沿着海岸"
+ "60bd553104e5": {
+  "en": "Village roads",
+  "t": "村庄道路"
  },
  "60f0853dfedc": {
   "en": "Waterfall",
   "t": "沃特福尔"
  },
- "65d4ab386238": {
-  "en": "A white lane also branches south from the Sanbi–Endlessfog lane (where it meets the Triangle lane) and ends in open sea after 11 circles.",
-  "t": "还有一条白色航线从桑比–恩德莱斯福格航线（与特赖安格尔航线交会处）向南分出，经过11个圈后在开阔的海面上结束。"
+ "6100cd4dab97": {
+  "en": "Woodland",
+  "t": "伍德兰"
+ },
+ "65a4a40f7bca": {
+  "en": "Cruro Swamps & Sanbi Coast",
+  "t": "克鲁罗沼泽与桑比海岸"
  },
  "6637b6dc488e": {
   "en": "World maps",
   "t": "世界地图"
+ },
+ "6637f151bdf5": {
+  "en": "Winga Beak",
+  "t": "温加比克"
  },
  "67907200c248": {
   "en": "Route lengths",
@@ -139,6 +235,14 @@
   "en": "grey",
   "t": "灰色"
  },
+ "6ace58e81340": {
+  "en": "south-west, along the coast, toward Whiteland",
+  "t": "向西南，沿海岸，通往怀特兰"
+ },
+ "6af576e00ae2": {
+  "en": "Triangle (by Sandwich)",
+  "t": "特赖安格尔（经桑德威奇）"
+ },
  "6bdf0cf5986c": {
   "en": "white",
   "t": "白色"
@@ -147,25 +251,53 @@
   "en": "Freeish",
   "t": "弗里伊什"
  },
+ "7189e6a18c30": {
+  "en": "How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country. The open Gandew desert's circles are golden; the yellow circles round it, out of Flatland and Sundeath and on the road from Sundeath to Midridge, are the desert's edge, where you roll The Desert's Edge whatever the road's table (Deovandski, 2026-12-22; the travel planner does it for you). Where two roads join the same places, the longer one names a place it passes in brackets: Triangle to Endlessfog is 15 circles on the northern lane, or 17 by Sandwich. Players pick where they're going, not the road; the website takes the fewest circles.",
+  "t": "地图上每条道路或航线要走多少个圈。如果一趟旅程经过几个地方，就把各段加起来（福威 → 桑比 → 克鲁罗是6 + 10 = 16个圈）。遭遇表一栏是建议你在[事件与遭遇](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md)的哪张表上掷骰；旅程进入别的地区时就换一张。开阔的甘杜沙漠的圈是金色的；围着它的黄色圈，也就是从弗拉特兰和桑德斯延伸出来的以及从桑德斯到米德里奇路上的，是沙漠边缘，不管道路的表是什么都在“沙漠边缘”上掷骰（Deovandski，2026-12-22；旅行计划会替你做这件事）。如果两条路连接同样的地方，较长的那条会在括号里注明它经过的地方：从特赖安格尔到恩德莱斯福格走北边航线是15个圈，经桑德威奇是17个。玩家选的是目的地，不是道路；网站会取圈数最少的那条。"
+ },
  "71c706a2454c": {
   "en": "Fuhrair",
   "t": "弗莱尔"
  },
- "755e2c251f07": {
-  "en": "Forway Plains & Roads",
-  "t": "福威平原与道路"
+ "71d819011963": {
+  "en": "The table map for the West March: the world map with **circles drawn along the roads and sea lanes connecting places**. Each road has its own colour so you can follow it across the map, and every waterway is blue: the sea lanes are **deep blue**, with their circle numbers in blue, the lakes and rivers are **teal**, with their numbers in teal, and the Cruro swamps are **deep green**, with their numbers in green (Deovandski, 2026-12-22, HusbandOutWorld's World Map Q&A, M31).",
+  "t": "西境的桌面地图：一张**沿着连接各地的道路和航线画着圈**的世界地图。每条路都有自己的颜色，方便你在地图上一路追踪，而所有水路都是蓝色系：航线是**深蓝色**，圈号也是蓝色；湖泊和河流是**青绿色**，编号也是青绿色；克鲁罗沼泽是**深绿色**，编号是绿色（Deovandski，2026-12-22，HusbandOutWorld的世界地图问答，M31）。"
  },
  "75b7861847ca": {
   "en": "**For screens:** [2400 px](web/west-march-map-2400.jpg) and [5000 px](web/west-march-map-5000.jpg) copies. The website has the map with zoom and pan.",
   "t": "**用于屏幕：** [2400 px](web/west-march-map-2400.jpg)和[5000 px](web/west-march-map-5000.jpg)的版本。网站上的地图可以缩放和拖动。"
  },
+ "75d6e09ceae6": {
+  "en": "2, Watch out",
+  "t": "2，注意"
+ },
  "7728dc17a25b": {
   "en": "Ganyrami",
   "t": "加尼拉米"
  },
- "7d3b26f4e651": {
-  "en": "green, grey, then white",
-  "t": "绿色、灰色，然后白色"
+ "7a8342cd5acd": {
+  "en": "**Full size, for printing:** [Vraki World Map - West March.png](Vraki%20World%20Map%20-%20West%20March.png) (8000 × 4000, 34 MB). It's a 2:1 map: print it 24 × 12 in, 36 × 18 in or bigger. Its circles are hand-drawn and older than the lore map's: the circles themselves are now drawn by code from the lore site's data (Deovandski's ruling, 2026-12-19), so newer ones like #269 and the village roads' are only on the website's travel map.",
+  "t": "**原尺寸，供打印：** [Vraki World Map - West March.png](Vraki%20World%20Map%20-%20West%20March.png)（8000 × 4000，34 MB）。这是一张2:1的地图：可打印成24 × 12英寸、36 × 18英寸或更大。它上面的圈是手绘的，比世界观地图的旧：现在的圈由代码根据世界观网站的数据绘制（Deovandski的裁定，2026-12-19），所以像#269和村庄道路那样较新的圈只在网站的旅行地图上才有。"
+ },
+ "7acabaad0ab0": {
+  "en": "deep blue, by Saltwater",
+  "t": "深蓝色，经索尔特沃特"
+ },
+ "7d30cfdd5e6e": {
+  "en": "teal across SweetLake, then orange",
+  "t": "青绿色横渡斯威特莱克，然后橙色"
+ },
+ "80313d4197e7": {
+  "en": "Newland",
+  "t": "纽兰"
+ },
+ "87351d7bcb41": {
+  "en": "Fuhrair Mountains",
+  "t": "弗莱尔山脉"
+ },
+ "87dcbb8922ed": {
+  "en": "teal",
+  "t": "青绿色"
  },
  "88c0b5c816a5": {
   "en": "Sanbi",
@@ -179,17 +311,21 @@
   "en": "Circles",
   "t": "圈数"
  },
- "8ecfabb247b2": {
-  "en": "green, then grey",
-  "t": "绿色，然后灰色"
+ "8bd27ee8ef81": {
+  "en": "deep blue, then teal into Deltacross, by circle 192",
+  "t": "深蓝色，然后青绿色进入德尔塔克罗斯，经192号圈"
+ },
+ "8eb7ab7d12ea": {
+  "en": "yellow by Flatland, then golden",
+  "t": "弗拉特兰旁为黄色，然后金色"
  },
  "8f7eaa47ff4e": {
   "en": "Old Fuhrair",
   "t": "老弗莱尔"
  },
- "9101cd941d28": {
-  "en": "south",
-  "t": "南"
+ "8f960792bc4a": {
+  "en": "deep green",
+  "t": "深绿色"
  },
  "96a74ffac375": {
   "en": "How to use it",
@@ -203,17 +339,21 @@
   "en": "Tolerideme",
   "t": "托勒里德梅"
  },
- "9d508eab4816": {
-  "en": "light blue, to the north edge",
-  "t": "浅蓝色，到北部边缘"
+ "980b0e58bb5f": {
+  "en": "Midridge",
+  "t": "米德里奇"
+ },
+ "988527d30f6a": {
+  "en": "north-west, toward Sunland",
+  "t": "向西北，通往桑兰"
+ },
+ "9d3cf61a7356": {
+  "en": "teal, then deep green through the swamps",
+  "t": "青绿色，然后深绿色穿过沼泽"
  },
  "9db4f13ef375": {
   "en": "Endlessfog",
   "t": "恩德莱斯福格"
- },
- "9e261a7d148e": {
-  "en": "How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country.",
-  "t": "地图上每条道路或航线占多少个圈。要经过几个地方的旅程，就把各段加起来（福威 → 桑比 → 克鲁罗是6 + 10 = 16个圈）。遭遇表一栏是建议你掷[事件与遭遇](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md)里的哪张表；旅程进入别的地区时就换表。"
  },
  "9fbaa09bcb9c": {
   "en": "east, toward Newland",
@@ -223,53 +363,69 @@
   "en": "Full rules: [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md).",
   "t": "完整规则：[按圈旅行](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md)。"
  },
- "a0e98cadf6bf": {
-  "en": "**Count the circles** between where the party is and where it's going. Count every circle on the way. A circle next to a town counts for every road that leaves from it, and where two roads share circles (like the two green circles just north of Sanbi), count them on both.",
-  "t": "**数一数**队伍所在地和目的地之间的圈。路上的每个圈都要数。城镇旁边的圈对从那里出发的每条路都算数；两条路共用圈的地方（比如桑比正北的那两个绿圈），两条路都要算上。"
+ "a2f702cfe88c": {
+  "en": "red, then teal across the Tolerideme Sea, a lake route",
+  "t": "红色，然后青绿色横渡托勒里德梅海，一条湖上路线"
+ },
+ "a37cc44ab2bd": {
+  "en": "The Desert's Edge",
+  "t": "沙漠边缘"
  },
  "a522d847927c": {
   "en": "Hifuna",
   "t": "希富纳"
  },
+ "a737c1adc2bf": {
+  "en": "deep blue, along the south coast",
+  "t": "深蓝色，沿南部海岸"
+ },
  "a7f53e96f0a7": {
   "en": "Encounter table",
   "t": "遭遇表"
  },
- "af8b4adcaa37": {
-  "en": "Desert",
-  "t": "沙漠"
+ "ab863d9bee71": {
+  "en": "Fastwater",
+  "t": "法斯特沃特"
+ },
+ "ad6172987711": {
+  "en": "teal, up the river",
+  "t": "青绿色，溯河而上"
+ },
+ "b2332fb523b8": {
+  "en": "Roads to the villages, ruled on 2026-12-13 (Triangle to Sandwich, and the boat lanes up the river from Deltacross to Minala and Fork Point, on 2026-12-19; Saltwater to Triangle, the lane from Ganyrami Bay straight across the sea to Sanbi, Sundeath to Midridge, the sea roads from Ganyrami to Cliffbay and on from Cliffbay, and the north coast lane and Ganyrami Bay's road along the south coast, on 2026-12-22). Count the circles as for any road; the village itself isn't counted. To travel the southern road from Triangle, go to Sandwich: players pick where they're going, not the road.",
+  "t": "通往村庄的道路，于2026-12-13裁定（特赖安格尔到桑德威奇，以及从德尔塔克罗斯溯河而上到米纳拉和福克波因特的船路，裁定于2026-12-19；索尔特沃特到特赖安格尔、从加尼拉米湾直接渡海到桑比的航线、桑德斯到米德里奇、从加尼拉米到克利夫贝以及从克利夫贝继续延伸的海路，还有北部海岸航线和加尼拉米湾沿南部海岸的路，裁定于2026-12-22）。圈的数法和其他道路一样；村庄本身不算。要从特赖安格尔走南边的路，就去桑德威奇：玩家选的是目的地，不是道路。"
+ },
+ "b41a05c07028": {
+  "en": "deep blue, south past Sandwich",
+  "t": "深蓝色，向南经过桑德威奇"
  },
  "b6013f8a5440": {
   "en": "Heading",
   "t": "方向"
  },
- "b828d5ecbb59": {
-  "en": "Sanbi Coast & Swamps",
-  "t": "桑比海岸与沼泽"
- },
  "b84d62d2586b": {
   "en": "The West March travel map",
   "t": "西境旅行地图"
- },
- "b850a37c5ce5": {
-  "en": "blue",
-  "t": "蓝色"
- },
- "b99b14ddd8ba": {
-  "en": "grey, along the south coast",
-  "t": "灰色，沿着南部海岸"
- },
- "ba1c35e14ad0": {
-  "en": "green, then light blue",
-  "t": "绿色，然后浅蓝色"
  },
  "bbeeed41a1f0": {
   "en": "**Each circle is 1, 2 or 3 days of travel. The DM chooses**, trip by trip, to make the journey shorter or longer. Forway to Sanbi is 6 circles: 6 days at Fast, 12 at Standard, 18 at Slow.",
   "t": "**每个圈代表1、2或3天的旅程。由DM每次旅行选择**，让路途变短或变长。福威到桑比是6个圈：快速6天，标准12天，慢速18天。"
  },
+ "bc1b03639d99": {
+  "en": "The second lane to **Woodland** leaves from **Byblood**, SweetLake's village on the shore by circle 216 of the SweetLake to Blood road: it follows the lake's south shore and runs straight south-west off the map. The two Hifuna roads (from Flatland and from Tastyleaf) end at circles 1 and 3, in Hifuna itself.",
+  "t": "通往**伍德兰**的第二条路从**拜布拉德**出发，那是斯威特莱克的岸边村庄，就在斯威特莱克到布拉德的路上216号圈旁：它沿湖的南岸走，然后径直向西南出地图。通往希富纳的两条路（从弗拉特兰和从泰斯蒂利夫）止于1号和3号圈，就在希富纳境内。"
+ },
+ "bc27d68e853f": {
+  "en": "deep blue, then teal up the river",
+  "t": "深蓝色，然后青绿色溯河而上"
+ },
  "bd487b0038b7": {
   "en": "purple",
   "t": "紫色"
+ },
+ "bd8a09fc6fd6": {
+  "en": "south-west, along the lake's south shore, toward Woodland",
+  "t": "向西南，沿湖的南岸，通往伍德兰"
  },
  "bddaa0abb34e": {
   "en": "Map © Deovandski Skibinski Junior · CC-BY-NC-SA-4.0",
@@ -279,6 +435,10 @@
   "en": "yellow, then orange",
   "t": "黄色，然后橙色"
  },
+ "c3a06e3ee40c": {
+  "en": "Sandwich",
+  "t": "桑德威奇"
+ },
  "c54f62514da3": {
   "en": "Circle numbers: the road tracking tool",
   "t": "圈的编号：道路记录工具"
@@ -287,21 +447,37 @@
   "en": "From",
   "t": "出发地"
  },
- "c70adeb9a7f1": {
-  "en": "These lanes run off the map. The count is to the edge; the DM decides how far the rest is.",
-  "t": "这些航线一直延伸到地图外。圈数只算到地图边缘；剩下还有多远由DM决定。"
+ "c6dd60551248": {
+  "en": "Sunland",
+  "t": "桑兰"
+ },
+ "c7153fdcb561": {
+  "en": "Ganyrami Bay",
+  "t": "加尼拉米湾"
  },
  "cba0eaef0185": {
   "en": "red",
   "t": "红色"
  },
- "d0a6dcecf386": {
-  "en": "orange, then grey",
-  "t": "橙色，然后灰色"
+ "d61fe5882cd9": {
+  "en": "yellow, orange, then teal across SweetLake",
+  "t": "黄色、橙色，然后青绿色横渡斯威特莱克"
  },
  "da02cfd46fa7": {
   "en": "Freeish Forests",
   "t": "弗里伊什森林"
+ },
+ "da46b9a7f0de": {
+  "en": "Minala",
+  "t": "米纳拉"
+ },
+ "db40fabdb43f": {
+  "en": "deep blue, along the coast to Sanbi's shore by Saltwater",
+  "t": "深蓝色，沿海岸经索尔特沃特到桑比岸边"
+ },
+ "dba7459a503f": {
+  "en": "teal down the stream past Lakeeye, then deep blue past Forway's lighthouse",
+  "t": "青绿色沿溪而下经过莱克艾，然后深蓝色经过福威的灯塔"
  },
  "e5512f4a91e6": {
   "en": "Flatland",
@@ -311,21 +487,37 @@
   "en": "Triangle",
   "t": "特赖安格尔"
  },
- "ec7334a81392": {
-  "en": "grey, down the east coast",
-  "t": "灰色，沿东海岸南下"
+ "ec95c002fba6": {
+  "en": "Cocona Island",
+  "t": "科科纳岛"
+ },
+ "ef0c1e8c1bf7": {
+  "en": "**Trips past the edge.** Past the last circle, the road's own danger no longer counts: roll encounters at the **nature** level of the land the lane leads to, as the [encounter range](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) says for a circle (the lore map's dialog for each land gives it). **Newland** is 3, High. **Whiteland** is 2, Watch out. **Woodland** is 2, Watch out, and has its own region table there (Woodland). **Sunland** is 3, High: nothing but desert as far as anyone has seen, and very harsh on the body (use the desert rules in [Dangerous Places](../D&D%20Campaign/08%20-%20Dangerous%20Places.md)).",
+  "t": "**边缘之外的旅程。** 过了最后一个圈，道路自己的危险就不再算数：按该路所通往土地的**自然**等级掷遭遇，方法与[遭遇范围](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md)中对圈的说明相同（世界观地图上每片土地的窗口会给出等级）。**纽兰**是3，高。**怀特兰**是2，注意。**伍德兰**是2，注意，而且在那里有自己的地区表（伍德兰）。**桑兰**是3，高：目力所及只有沙漠，对身体非常严酷（使用[危险之地](../D&D%20Campaign/08%20-%20Dangerous%20Places.md)里的沙漠规则）。"
+ },
+ "ef1df3a7c686": {
+  "en": "Nature there",
+  "t": "那里的自然危险"
+ },
+ "f0d7e2fe65fa": {
+  "en": "deep blue",
+  "t": "深蓝色"
+ },
+ "f34e569d8daa": {
+  "en": "deep blue, up the east coast",
+  "t": "深蓝色，沿东部海岸北上"
+ },
+ "f3901072ce5e": {
+  "en": "cyan",
+  "t": "青色"
  },
  "f5aea10a8548": {
   "en": "To",
   "t": "目的地"
  },
- "f669e2224c59": {
-  "en": "west",
-  "t": "西"
- },
- "fb05e9ec9959": {
-  "en": "**The circle counts below come from that file; don't change them by hand.** A road changes in the HusbandOutWorld repo (`content/world-map.json`, where road counts are Deovandski's to rule). Every deploy copies the new counts into this table before it builds the site, and `node tools/world-map.js sync` does the same here, to commit.",
-  "t": "**下面的圈数来自那个文件；不要手动修改。** 道路在 HusbandOutWorld 仓库里修改（`content/world-map.json`，道路的圈数由 Deovandski 裁定）。每次部署都会在构建网站之前把新的圈数复制进这张表，`node tools/world-map.js sync` 也会在这里做同样的事，方便提交。"
+ "f5dd4f080e2a": {
+  "en": "west, toward Woodland",
+  "t": "向西，通往伍德兰"
  },
  "fcd11baaa769": {
   "en": "Bahyum",

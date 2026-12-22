@@ -1,8 +1,4 @@
 {
- "067317ddd229": {
-  "en": "**Religion.** They pray to the sea every day (\"our soul is tied to the sea\") and honor the legend of the **True Sanbi King**, a giant fish that made a pact with one fishing family.",
-  "t": "**信仰。** 毎日海に祈り(「我らの魂は海につながっている」)、ある漁師の一家と契約を結んだ巨大な魚**トゥルー・サンビ・キング**の伝説を敬う。"
- },
  "06826de8a4d5": {
   "en": "**Threats.** Cruros if they grow too many; the True Sanbi King fish if the pact breaks.",
   "t": "**脅威。** 増えすぎたクルロ。契約が破れたときのトゥルー・サンビ・キング。"
@@ -19,6 +15,10 @@
   "en": "*Darfaries-only kingdom of duels and cave homes. ~43,000 people.*",
   "t": "*決闘と洞窟の家の、ダルファリエスだけの王国。人口約43,000人。*"
  },
+ "21b3787170e5": {
+  "en": "**Economy.** Wooly milk, wool and jerky, Rakuja, minerals, blacksmithing, **cutting Sapphire and Aquamarine balls for Forway's mint**.",
+  "t": "**経済。** ウーリーの乳、毛、干し肉、ラクジャ、鉱物、鍛冶、**フォーウェイの造幣所のためのサファイアとアクアマリンのボールのカット**。"
+ },
  "2445952d1345": {
   "en": "**Post.** Kingdom courier for 1 pearl flat, white envelopes, no Wingas (slow).",
   "t": "**郵便。** 王国の配達便は一律1パール、白い封筒、ウィンガは使わない(遅い)。"
@@ -26,10 +26,6 @@
  "24c1def5d32a": {
   "en": "**Guards.** Flexible fighters with knives, big bows (often with nari-gel-poisoned arrows), nari gels and nari bombs. \"Everything is a weapon.\"",
   "t": "**衛兵。** ナイフ、大弓(矢にナリジェルの毒を塗ることが多い)、ナリジェル、ナリボムを使いこなす柔軟な戦士。「すべてが武器になる」。"
- },
- "288763f33af4": {
-  "en": "**Religion.** The ancient Darfaries who cleansed the mountain; spirits get lost in the desert without proper rites.",
-  "t": "**信仰。** 山を清めた古代のダルファリエス。正しい儀式をしないと、魂は砂漠で迷う。"
  },
  "298bd0955c80": {
   "en": "Tolerideme (Toleridemian) — atop the Buhraies Plains",
@@ -71,6 +67,10 @@
   "en": "*Loose federation of forest villages. ~70,000 people across the villages.*",
   "t": "*森の村々のゆるい連合。村全体で人口約70,000人。*"
  },
+ "5c70b8a19265": {
+  "en": "**Villages.** Governor State, Carbeyland (two \"originals\": both keep the name, fight over which one is really Carbeyland, and neither side will bend the knee), Farplace, Treetop, The Mill, Big Gyut, Sweet Siguash, Peaceful Life, Endland, Crossroads, Lishies Eater (oldest).",
+  "t": "**村。** 総督州、カーベイランド（「元祖」が二つ：どちらも名前を譲らず、どちらが本物のカーベイランドかで争い、どちらも膝を屈しない）、ファープレイス、ツリートップ、ザ・ミル、ビッグ・ギュット、スイート・シグアッシュ、ピースフル・ライフ、エンドランド、クロスロード、リシエス・イーター（最古）。"
+ },
  "5e4c4b4133bc": {
   "en": "**Courtroom Scientist** — security, investigations, the guards.",
   "t": "**宮廷科学者**――治安、捜査、衛兵。"
@@ -82,6 +82,10 @@
  "689c7d57f37c": {
   "en": "**Government.** Two kings: the **Farm King** (\"Dirt King\"; carries an heirloom wooden shovel; currently **Alford Dirt-Lover**) and the **Alcohol King** (\"Booze King\"; carries an heirloom corkscrew; currently **Jimmie Whoop-Ass**), checked by a Forway-appointed courtroom scientist. A new king is chosen at an elite castle party.",
   "t": "**政治。** 王は二人。**農の王**(「土の王」。代々伝わる木のシャベルを持つ。現在は**アルフォード・ダート・ラバー**)と**酒の王**(「酒浸りの王」。代々伝わるコルク抜きを持つ。現在は**ジミー・フープ・アス**)。フォーウェイが任命した宮廷科学者が両者を見張る。新しい王は城での選り抜きの宴で選ばれる。"
+ },
+ "6ac55c20277c": {
+  "en": "**Places.** Sanbi Castle (three floors plus three five-story towers in a row along the castle's south side: west (also called Southwest) = Soul Energy department and labs, south (the middle tower) = royal quarters, east (also called Southeast) = guest rooms and a playroom; only one gate, by the **Sanbi Fish Fountain**), the Dockyard, the **Old Wharf** (burials), Ungady's factory (deep-blue nari bombs), Main Street Market, the Fish Drier and Fish Oil factories, **The Dead Wozen** tavern, Miirin's Cookery (tapas and killer desserts), **Broken Beak Hotel** (adventurers from Tastyleaf), the **Shaved Bagarisa** tavern, the Fish Gut Triage suburbs. Two-to-three-story buildings with white lime interiors.",
+  "t": "**名所。** サンビ城(3階建てに城の南側に並ぶ5階建ての塔が三つ。西（南西とも呼ばれる） =魂のエネルギー部門と研究所、南（中央の塔） = 王族の居室、東（南東とも呼ばれる） =客室と遊戯室。門は一つだけで、**サンビの魚の噴水**のそば)、造船所、**オールド・ワーフ**(埋葬の場)、アンガンディの工場(濃紺のナリボム)、メインストリート市場、干物工場と魚油工場、酒場**デッド・ウォゼン**、ミーリンの料理店(タパスと絶品デザート)、**ブロークン・ビーク・ホテル**(テイスティリーフから来た冒険者たち)、酒場**シェイヴド・バガリサ**、フィッシュ・ガット・トリアージの下町。内装を白い石灰で塗った2〜3階建ての建物が並ぶ。"
  },
  "715b6d841035": {
   "en": "Sanbi (Sanbian) — on the east coast",
@@ -119,9 +123,9 @@
   "en": "**Food.** Wooly cheeses (Gyut, Rakuja, artisan), Wooly sauce, Lollish-Floaters (~9), fried or stewed \"Gandew Roundies\" (Wooly testicles, 45–50), potted Wooly, Hard Mud, Milk String (frozen milk ribbons made with ice spells).",
   "t": "**食べ物。** ウーリーのチーズ(ギュット、ラクジャ、職人もの)、ウーリーソース、ロリッシュ・フローター(約9)、揚げるか煮込んだ「ガンデュー・ラウンディーズ」(ウーリーの睾丸、45〜50)、ウーリーの壺煮、ハードマッド、ミルクひも(氷の術で作る凍った牛乳のリボン)。"
  },
- "91ba43740098": {
-  "en": "**Economy.** Wooly milk, wool and jerky, Rakuja, minerals, blacksmithing, **minting Sapphires and Aquamarines**.",
-  "t": "**経済。** ウーリーの乳、毛、干し肉、ラクジャ、鉱物、鍛冶、**サファイアとアクアマリンの鋳造**。"
+ "937abacf5eed": {
+  "en": "**Customs.** They pray to the sea every day (\"our soul is tied to the sea\") and honor the legend of the **True Sanbi King**, a giant fish that made a pact with one fishing family.",
+  "t": "**風習。** 毎日海に祈り(「我らの魂は海につながっている」)、ある漁師の一家と契約を結んだ巨大な魚**トゥルー・サンビ・キング**の伝説を敬う。"
  },
  "96dfedbb69d2": {
   "en": "**Burial.** *Soul Send Away*: a collar of sea-floor stones, a weight, and into the sea from the Old Wharf: \"A person lives from the sea, and so shall the sea live from the body.\"",
@@ -139,10 +143,6 @@
   "en": "**Economy.** Domar Carbey, beer, ales and spirits, fost stones, Wood People goods, Wingas.",
   "t": "**経済。** ドマー・カーベイ、ビール、エールと蒸留酒、フォストストーン、ウッドピープルの品、ウィンガ。"
  },
- "a65465cde023": {
-  "en": "**Government.** The king is whoever wins the **King Fest** (every Asa) by killing the old king and ripping out both his tusks. The loser's daughter must be given in marriage; sons can't challenge their father; there is no queen-regnant. The king is also the courtroom scientist unless he appoints one. Currently **King Nooru** and **Queen Satomi**.",
-  "t": "**政治。** 王になるのは、**キングフェスト**(毎年アサ)で老王を殺し、その牙を両方引き抜いた者。負けた者の娘は嫁に出さねばならない。息子は父に挑戦できない。女王が君臨することはない。王は宮廷科学者を任命しない限り、自分が宮廷科学者を兼ねる。現在は**ヌール王**と**サトミ女王**。"
- },
  "ae9b4a0bc219": {
   "en": "**Law.** Set by each village; some follow Forway Law, some change it every election.",
   "t": "**法。** 村ごとに決める。フォーウェイ法に従う村もあれば、選挙のたびに変える村もある。"
@@ -154,10 +154,6 @@
  "b2005d596bdd": {
   "en": "**Guilds.** Gyut Farming, Greenbread Farming, Two Hearts (adventurers).",
   "t": "**ギルド。** ギュット・ファーミング、グリーンブレッド・ファーミング、トゥー・ハーツ（冒険者）。"
- },
- "b92530749048": {
-  "en": "**Places.** Sanbi Castle (three floors plus three five-story towers: west = Soul Energy department and labs, south = royal quarters, east = guest rooms and a playroom; only one gate, by the **Sanbi Fish Fountain**), the Dockyard, the **Old Wharf** (burials), Ungandy's factory (deep-blue nari bombs), Main Street Market, the Fish Drier and Fish Oil factories, **The Dead Wozen** tavern, Miirin's Cookery (tapas and killer desserts), **Broken Beak Hotel** (adventurers from Tastyleaf), the **Shaved Bagarisa** tavern, the Fish Gut Triage suburbs. Two-to-three-story buildings with white lime interiors.",
-  "t": "**名所。** サンビ城(3階建てに5階建ての塔が三つ。西 = 魂のエネルギー部門と研究所、南 = 王族の居室、東 = 客室と遊戯室。門は一つだけで、**サンビの魚の噴水**のそば)、造船所、**オールド・ワーフ**(埋葬の場)、アンガンディの工場(濃紺のナリボム)、メインストリート市場、干物工場と魚油工場、酒場**デッド・ウォゼン**、ミーリンの料理店(タパスと絶品デザート)、**ブロークン・ビーク・ホテル**(テイスティリーフから来た冒険者たち)、酒場**シェイヴド・バガリサ**、フィッシュ・ガット・トリアージの下町。内装を白い石灰で塗った2〜3階建ての建物が並ぶ。"
  },
  "bb7b92dc0f86": {
   "en": "Gandew (Gandewian) — a lone 6 km mountain in the western desert",
@@ -207,10 +203,6 @@
   "en": "Kingdoms",
   "t": "王国"
  },
- "e2d056e6cb21": {
-  "en": "**Villages.** Governor State, Carbeyland (two \"originals\"), Farplace, Treetop, The Mill, Big Gyut, Sweet Siguash, Peaceful Life, Endland, Crossroads, Lishies Eater (oldest).",
-  "t": "**村。** 総督州、カーベイランド（「元祖」が二つ）、ファープレイス、ツリートップ、ザ・ミル、ビッグ・ギュット、スイート・シグアッシュ、ピースフル・ライフ、エンドランド、クロスロード、リシエス・イーター（最古）。"
- },
  "e30eb250ee78": {
   "en": "**Food.** Fried Fish Balls (5 pearls/stick of 10), Sanbi Beer (with fish oil; supposedly an aphrodisiac; ~6/L), Bread Beer (~3/L), Hard Mud snack.",
   "t": "**食べ物。** 魚のボールのフライ(10個の串で5パール)、サンビ・ビール(魚油入り。媚薬だと言われる。1Lで約6)、パンビール(1Lで約3)、おやつのハードマッド。"
@@ -231,9 +223,17 @@
   "en": "**Local quests.** Ganyrami bounty hunting, nari stone transport.",
   "t": "**地元の依頼。** ガニラミでの賞金稼ぎ、ナリストーンの輸送。"
  },
+ "ea7fdde790a5": {
+  "en": "**Government.** The king is whoever wins the **King Fest** (every Asa) by ripping out both of the old king's tusks (killing him is allowed, not required). The loser's daughter must be given in marriage; sons can't challenge their father; there is no queen-regnant. The king is also the courtroom scientist unless he appoints one. Currently **King Nooru** and **Queen Satomi**.",
+  "t": "**政治。** 王になるのは、**キングフェスト**(毎年アサ)で老王の牙を両方引き抜いた者（殺すのは許されるが、必須ではない）。負けた者の娘は嫁に出さねばならない。息子は父に挑戦できない。女王が君臨することはない。王は宮廷科学者を任命しない限り、自分が宮廷科学者を兼ねる。現在は**ヌール王**と**サトミ女王**。"
+ },
  "ebd09be54071": {
   "en": "**Local quests.** Crocus control, Cruro reconnaissance, Aldemeri bounties, Newland exploration, sea patrol.",
   "t": "**地域の依頼。** クロッカスの管理、クルロの偵察、アルデメリの賞金首、ニューランドの探検、海の巡回。"
+ },
+ "f4f65befb079": {
+  "en": "**Customs.** The ancient Darfaries who cleansed the mountain; spirits get lost in the desert without proper rites.",
+  "t": "**風習。** 山を清めた古代のダルファリエス。正しい儀式をしないと、魂は砂漠で迷う。"
  },
  "f83597bfe915": {
   "en": "**Law.** Forway Law, but punishment is **starvation**.",

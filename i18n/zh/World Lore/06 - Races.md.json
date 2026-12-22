@@ -27,6 +27,10 @@
   "en": "Finaies + Buhraies",
   "t": "菲奈斯 + 布莱斯"
  },
+ "1d5e97c78eac": {
+  "en": "**Giant tusked humanoids** born from Lishies and Buhraies interbreeding. Tall and muscular (both sexes): adults stand about 2.2 to 3.4 m, some nearly twice as tall as a human. A wide range of hair and eye colors (women lighter, men darker). About **1.5× human intelligence** and longer-lived. Most live in **Gandew** under its rigid laws; those who left young tend to be easygoing. They pick fights fast, especially drunk.",
+  "t": "由利希斯和布莱斯杂交生出的**长獠牙的巨型类人种族**。男女都高大健壮：成年人身高约2.2至3.4米，有些几乎是人类的两倍高。发色和瞳色多种多样（女性偏浅，男性偏深）。智力约为**人类的1.5倍**，寿命更长。大多数住在法律严苛的**甘杜**；年轻时离开的人往往比较随和。他们动不动就打架，喝醉了尤其如此。"
+ },
  "219123b29c6d": {
   "en": "Scholars sort creatures three ways: **Races** (as smart as humans or smarter), **Beasts** (somewhat intelligent or very dangerous) and **Fauna** (animals). Several creatures sit on the line and start bar fights among scientists.",
   "t": "学者把生物分成三类：**种族**（和人类一样聪明或更聪明）、**魔兽**（有些智慧或非常危险）和**动物**（野兽）。有几种生物正好在分界线上，常常引发科学家之间的酒馆斗殴。"
@@ -107,10 +111,6 @@
   "en": "Darfaries",
   "t": "达尔法里斯"
  },
- "9c9536dfbe61": {
-  "en": "The most numerous people. The ancient Buhraies created or altered them from **Bruntos** (a chimp-like species) as blood cattle, playthings, research subjects, or soldiers — nobody agrees which. Humans escaped, multiplied, and wiped out the ancient races. ~9-month pregnancy, 1–5 babies.\nAlmost every human by 1000 A.G. has a little Darfaries or Wozefaries blood, which lets them use the **Darfaries interface** (sigil rings). Rarely, a \"pure\" human can't use it at all. Some show floppy ears or bigger lower teeth.",
-  "t": "人数最多的民族。古代布莱斯从**布伦托斯**（一种类似黑猩猩的物种）创造或改造了他们，用作血畜、玩物、实验对象或士兵——到底是哪种，众说纷纭。人类逃了出来，繁衍壮大，并消灭了古老种族。怀孕约9个月，一胎1–5个。\n到1000 A.G.时，几乎每个人类都带有一点达尔法里斯或沃泽法里斯的血统，所以能使用**达尔法里斯界面**（西吉尔戒指）。极少数“纯种”人类完全用不了。有些人耳朵耷拉，或下牙较大。"
- },
  "a88dcb989554": {
   "en": "**Finaies** — the primordial race, tree-born and all-female, from which every non-human race descends. Weak alone, strong together; they can share or drain soul energy from anything. Survivors live **north of Hifuna** and, rumor says, watch the south for entertainment. Speak Old Vraki.",
   "t": "**菲奈斯**——由树木诞生、全为女性的原始种族，所有非人类种族都是她们的后代。单个很弱，聚在一起很强；她们能与任何东西分享或吸取灵魂能量。幸存者住在**希富纳以北**，传说她们把观察南方当作消遣。说古弗拉基语。"
@@ -118,6 +118,10 @@
  "a942b8d210fa": {
   "en": "Mixed blood",
   "t": "混血"
+ },
+ "b12a0ae1c614": {
+  "en": "The most numerous people. The ancient Buhraies created or altered them from **Bruntos** (a chimp-like species) as blood cattle, playthings, research subjects, or soldiers — nobody agrees which. Humans escaped, multiplied, and wiped out the ancient races. ~9-month pregnancy, 1–5 babies.\nAlmost every human by 1000 A.G. has a little Darfaries or Wozefaries blood, which lets them use the **Darfaries interface** (sigil rings). Rarely, a \"pure\" human can't use it at all. Humans have the Darfaries nerves inside (enough to cast) but no visible veins; Arm Light gel makes them show. Some show floppy ears or bigger lower teeth.",
+  "t": "人数最多的民族。古代布莱斯从**布伦托斯**（一种类似黑猩猩的物种）创造或改造了他们，用作血畜、玩物、实验对象或士兵——到底是哪种，众说纷纭。人类逃了出来，繁衍壮大，并消灭了古老种族。怀孕约9个月，一胎1–5个。\n到1000 A.G.时，几乎每个人类都带有一点达尔法里斯或沃泽法里斯的血统，所以能使用**达尔法里斯界面**（西吉尔戒指）。极少数“纯种”人类完全用不了。人类体内有达尔法里斯的神经（足以施法），但看不见脉络；阿姆莱特凝胶能让它们显现。有些人耳朵耷拉，或下牙较大。"
  },
  "b4b624dd516c": {
   "en": "**Lishies** — meat-eating brutes with no interface, little sense of pain, tribal cannibals. Extinct since Ganyrami fell (maybe some in the far south-west woods).",
@@ -146,10 +150,6 @@
  "e2b7994ea6c7": {
   "en": "**Buhraies** — vampire-like masters of the soul who drank blood and marrow, reshaped the land, and created Wood People, Big Wingas, Fanchakis, Bruntos and humans. They could shape-shift and move souls between bodies. Driven out by humans; maybe hiding far west of Sundeath or in the southern forests.",
   "t": "**布莱斯**——类似吸血鬼的灵魂主宰，喝血吸髓，改造大地，创造了伍德皮普尔、大温加、凡查基、布伦托斯和人类。他们能变形，还能把灵魂在躯体之间转移。被人类赶走；也许藏在桑德斯以西很远的地方，或南方的森林里。"
- },
- "e661a3feccd1": {
-  "en": "**Giant tusked humanoids** born from Lishies and Buhraies interbreeding. Tall and muscular (both sexes), with a wide range of hair and eye colors (women lighter, men darker). About **1.5× human intelligence** and longer-lived. Most live in **Gandew** under its rigid laws; those who left young tend to be easygoing. They pick fights fast, especially drunk.",
-  "t": "由利希斯和布莱斯杂交生出的**长獠牙的巨型类人种族**。男女都高大健壮，发色和瞳色多种多样（女性偏浅，男性偏深）。智力约为**人类的1.5倍**，寿命更长。大多数住在法律严苛的**甘杜**；年轻时离开的人往往比较随和。他们动不动就打架，喝醉了尤其如此。"
  },
  "e76aab4034d3": {
   "en": "Ancient races (NPCs, legends, or deep secrets)",
