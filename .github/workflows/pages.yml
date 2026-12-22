@@ -91,7 +91,8 @@ jobs:
         run: |
           mkdir _site
           # google0c08003a2b869d98.html is the Google Search Console check (#28): never remove it from this list or the repo.
-          cp -r index.html sw.js google0c08003a2b869d98.html debug site Handouts Maps "World Lore" "D&D Campaign" ./*.md llms.txt llms-full.txt sitemap.xml _site/
+          # 404.html is what GitHub shows for an address that doesn't exist (#106).
+          cp -r index.html 404.html sw.js google0c08003a2b869d98.html debug site Handouts Maps "World Lore" "D&D Campaign" ./*.md llms.txt llms-full.txt sitemap.xml _site/
           # The handout renderer's Playwright install isn't part of the site.
           rm -rf _site/Handouts/source/node_modules _site/Handouts/source/package*.json
           # The fonts' unmodified originals (tools/fonts.py makes the small ones the site loads).
