@@ -112,17 +112,17 @@
     const b = blankState();
     if (!s || typeof s !== "object") return b;
     const out = Object.assign(b, s);
-    out.campaign = Object.assign(blankState().campaign, upgradeMood(s.campaign || {}));
+    out.campaign = Object.assign(blankState().campaign, s.campaign || {});
     out.player = Object.assign(blankState().player, s.player || {});
     out.version = VERSION;
+    // Saves from before the Castle Mood calculator had six moods, moved by a daily roll. One in use (moved off 1, or
+    // rolled) stays as the DM's own pick, on the lore's five; the sixth, Rampage, is part of Furious now.
+    const c = out.campaign;
+    if (s.campaign && !s.campaign.moodFrom && (num(c.mood, 1) !== 1 || (c.moodLog || []).length)) {
+      c.moodFrom = "dm";
+      c.mood = clamp(num(c.mood, 1), 1, 5);
+    }
     return out;
-  }
-
-  // Saves from before the Castle Mood calculator had six moods, moved by a daily roll. One in use (moved off 1, or
-  // rolled) stays as the DM's own pick, on the lore's five; the sixth, Rampage, is part of Furious now.
-  function upgradeMood(c) {
-    if (c.moodFrom || (num(c.mood, 1) === 1 && !(c.moodLog || []).length)) return c;
-    return Object.assign({}, c, { moodFrom: "dm", mood: clamp(num(c.mood, 1), 1, 5) });
   }
 
   function save(now) {
