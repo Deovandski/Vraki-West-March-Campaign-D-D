@@ -34,6 +34,7 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 | Bahyum | Tolerideme | 4 | red | Buhraies Plains |
 | Tolerideme | Wingarest | 3 | deep blue | Buhraies Plains |
 | Tolerideme | Waterfall | 3 | deep blue | Buhraies Plains |
+| Bahyum | Waterfall | 9 | red, then deep blue across the Tolerideme Sea, a lake route | Buhraies Plains |
 | Waterfall | Wingarest | 4 | deep blue | Buhraies Plains |
 | Sanbi | Waterfall | 5 | deep blue | Lakes & Rivers |
 | Sanbi | Cruro | 10 | deep blue | Cruro Swamps & Sanbi Coast |
