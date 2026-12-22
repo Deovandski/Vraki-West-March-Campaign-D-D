@@ -28,7 +28,7 @@ Most history before Ganyrami was word of mouth, the Darfaries burned their own, 
 - **640 A.G.** — **Freeish Paulin** builds a secret rebel base where Forway now stands. **648** — betrayed and sold to Gandew; the Gandew king is won over, executes Paulin publicly to save face, and carries on his plan. **650** — the courtroom scientists **Asa the Powerful**, **Adrian from North Tolerideme** and **Bijura Moacir** conspire. The people turn; all three kings fall (Gandew's executed calmly, Tolerideme's starved, Sanbi's spanked in public and dropped in the sea).
 
 ## The Prosperity era (680 A.G. – today)
-- **671** naming schema · **680** the **Prosperity Treaty**, common currency, Vraki calendar and units; embassies founded; ruins and major cities handed to Forway. Sundeath resists, but gives in and keeps its Pharaohs. **705** essential goods section.
+- **680** the **Prosperity Treaty**, the naming schema, common currency, Vraki calendar and units; embassies founded; ruins and major cities handed to Forway. Sundeath resists, but gives in and keeps its Pharaohs. **705** essential goods section.
 - **~800s** — Forway nearly bans freehand interface casting; by the 900s only fringe scientists still try it.
 - **987** — The scientist Gabiro standardizes the Darfaries interface verbs.
 - **998** — Freeish's Village Competition ends in a brawl; never held again.

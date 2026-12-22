@@ -25,7 +25,7 @@
  },
  "02e713f624ab": {
   "en": "Hifuna Lakes (around Hifuna) and Badwater (the ocean east of Hifuna)",
-  "t": "ヒフナ湖群（ヒフナの周り）とバッドウォーター（ヒフナの東の大洋）"
+  "t": "ヒフナ湖群（ヒフナの周り）と悪い水（ヒフナの東の大洋）"
  },
  "05c50fc377f3": {
   "en": "Hifuna People grove (1d2)",
@@ -69,7 +69,7 @@
  },
  "0f1e4ac23dec": {
   "en": "The Fost stones in the water are also why the Tolerideme Sea, Sanbi Bay and Aldemeri Reach sit lower than their distance from Hifuna alone would put them.",
-  "t": "水中のフォストストーンは、トレリデメ海、サンビ湾、アルデメリ海域が、ヒフナからの距離だけで考えるより低いバンドにある理由でもある。"
+  "t": "水中のフォストストーンは、トレリデメ海、サンビ湾、アルデメリ水域が、ヒフナからの距離だけで考えるより低いバンドにある理由でもある。"
  },
  "108ae2c42f06": {
   "en": "Sucker Lady begins stalking one character (it attacks in 1d3 nights)",
@@ -173,7 +173,7 @@
  },
  "24fe06821a24": {
   "en": "Lukewarm Lake, the Cruro Swamps (Sanbi to Tastyleaf), Eastreach (the east coast from the Aldemeri headland up to Tastyleaf)",
-  "t": "ルークウォーム湖、クルロ沼沢地(サンビからテイスティリーフまで)、イーストリーチ(アルデメリの岬からテイスティリーフまでの東海岸)"
+  "t": "ぬるま湖、クルロ湿地(サンビからテイスティリーフまで)、東の水域(アルデメリの岬からテイスティリーフまでの東海岸)"
  },
  "25840c471123": {
   "en": "Sea fog: Survival DC 13 or +1 day",
@@ -257,7 +257,7 @@
  },
  "3ea122432636": {
   "en": "A Wozefaries baby glides down from the Goodbye Cliff (if near Gandew)",
-  "t": "ウォゼファリエスの赤ん坊がグッバイ・クリフから滑空してくる（ガンデューの近くなら）"
+  "t": "ウォゼファリエスの赤ん坊がさよならの崖から滑空してくる（ガンデューの近くなら）"
  },
  "3ee29ff54486": {
   "en": "A giant Sanbi fish rises and stares at the oldest person aboard",
@@ -285,7 +285,7 @@
  },
  "42ac971f5d83": {
   "en": "Tolerideme Sea (the lakes on the plateau), the Forkwaters (the rivers west and south of Forway), Newland Crossing (the open ocean east)",
-  "t": "トレリデメ海(台地の上の湖)、フォークウォーターズ(フォーウェイの西と南の川)、ニューランド航路(東の外洋)"
+  "t": "トレリデメ海(台地の上の湖)、分かれ水(フォーウェイの西と南の川)、ニューランド渡し(東の外洋)"
  },
  "4307ec5cc167": {
   "en": "Culuim (1d4) in the shallows (the Freeish lakes and Sweetlake)",
@@ -401,11 +401,11 @@
  },
  "65a4a40f7bca": {
   "en": "Cruro Swamps & Sanbi Coast",
-  "t": "クルロ沼沢地とサンビの海岸"
+  "t": "クルロ湿地とサンビの海岸"
  },
  "65eef095381a": {
   "en": "Lakes & Rivers (by boat: up the Forkwaters from Deltacross, Fost Run by Waterfall, and the lakes)",
-  "t": "湖と川（船で：デルタクロスからフォークウォーターズを上り、ウォーターフォールのそばのフォスト川、そして湖）"
+  "t": "湖と川（船で：デルタクロスから分かれ水を上り、ウォーターフォールのそばのフォスト川、そして湖）"
  },
  "666e518fa908": {
   "en": "Sand blows in off the desert, weaker than out in the open: lost for half a day unless DC 12 Survival",
@@ -513,7 +513,7 @@
  },
  "8eb3c5edd04e": {
   "en": "**When:** in a region whose table has bandits (The Plains, Delta & Sanbi Forests, Buhraies Plains, Cruro Swamps & Sanbi Coast), when the event roll comes up a sign or omen, roll a d6. On a **1**, the sign is this camp. It's rare on purpose: about once in every 36 event rolls there. The DM can also place it after a bandit row on the region table, as what the bandits left behind.",
-  "t": "**いつ:** 遭遇表に盗賊がいる地域(平原、デルタとサンビの森、ブライエス・プレーンズ、クルロ沼沢地とサンビの海岸)で、イベントのロールが兆しや前触れになったら d6 を振る。**1** なら、その兆しはこの野営地だ。わざとまれにしてある:その地域でのイベントのロール約36回に1回。DM は地域の表の盗賊の行のあとに、盗賊が残していったものとして置いてもよい。"
+  "t": "**いつ:** 遭遇表に盗賊がいる地域(平原、デルタとサンビの森、ブライエス平原、クルロ湿地とサンビの海岸)で、イベントのロールが兆しや前触れになったら d6 を振る。**1** なら、その兆しはこの野営地だ。わざとまれにしてある:その地域でのイベントのロール約36回に1回。DM は地域の表の盗賊の行のあとに、盗賊が残していったものとして置いてもよい。"
  },
  "8f0b0216d31e": {
   "en": "Flinga circling low — and something small and wooden riding it",
@@ -553,7 +553,7 @@
  },
  "96ab692f0950": {
   "en": "Freeish Bay, the Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, the Whiteland Sea. **Fost Run: never**, the Fost stones keep Hash fish out",
-  "t": "フリーイッシュ湾、ブラッド湖群、スイートレイク、ガニラミ湾、ストームウォーター、ホワイトランド海。**フォスト川:決してない**、フォストストーンがハッシュの魚を寄せつけない"
+  "t": "フリーイッシュ湾、血の湖群、スイートレイク、ガニラミ湾、嵐の水、ホワイトランド海。**フォスト川:決してない**、フォストストーンがハッシュの魚を寄せつけない"
  },
  "99397a06f8be": {
   "en": "Half-Cruro recruiters negotiating with a frightened Cruro",
@@ -605,7 +605,7 @@
  },
  "abe70fc7d93b": {
   "en": "Ptaina in the Shared Delta scrambling every compass",
-  "t": "シェアード・デルタで羅針盤をすべて狂わせるプタイナ"
+  "t": "共有の三角州で羅針盤をすべて狂わせるプタイナ"
  },
  "ac3baf674787": {
   "en": "Fake green signal smoke ahead (bandit trap)",
@@ -665,7 +665,7 @@
  },
  "c04fb64bc828": {
   "en": "Cruro Swamps & Sanbi Coast (Sanbi, Aldemeri, Cruro, Tastyleaf, and the swamps between them)",
-  "t": "クルロ沼沢地とサンビの海岸（サンビ、アルデメリ、クルロ、テイスティリーフとそのあいだの沼）"
+  "t": "クルロ湿地とサンビの海岸（サンビ、アルデメリ、クルロ、テイスティリーフとそのあいだの沼）"
  },
  "c29e095b486e": {
   "en": "A drunk Toleridemian toastmaster insists you toast for hours",
@@ -717,7 +717,7 @@
  },
  "d517e31f6555": {
   "en": "Buhraies Plains (Tolerideme, Bahyum, Wingarest, Waterfall and the Tolerideme Sea, up on the plateau)",
-  "t": "ブライエス・プレーンズ（台地の上のトレリデメ、バヒュム、ウィンガレスト、ウォーターフォール、トレリデメ海）"
+  "t": "ブライエス平原（台地の上のトレリデメ、バヒュム、ウィンガレスト、ウォーターフォール、トレリデメ海）"
  },
  "d54bdca0a20e": {
   "en": "**Danger sets the range.** Every road circle on the [travel map](../Maps/README.md) has two danger levels from the lore, for **bandits** and **nature**: 1 Low, 2 Watch out, 3 High, and a **Hash band**, 1 Most to 5 Rarest (tick the Danger types layer to see them, or press a circle). The circle's highest level sets the encounter range:",
@@ -757,7 +757,7 @@
  },
  "e140c9659564": {
   "en": "Use the region the party is crossing. On a circle of the **desert's edge** (the yellow circles out of Flatland and Sundeath, and the road from Sundeath to Midridge, round the golden open desert on the travel map), use The Desert's Edge, whatever the road's own table. On the water it's the same: a deep blue circle (the sea) uses Sea & Islands, a teal circle (a lake or a river) uses Lakes & Rivers, and a deep green circle (the Cruro swamps) uses Cruro Swamps & Sanbi Coast, whatever the road's own table. The travel planner does this for you. The tables follow the lore's own regions (the Regions layer of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/), and its Water regions), and each lists only creatures that live there, from its **Fauna, Flora and Beasts** layer. The bandit rows follow the **Factions** layer. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.",
-  "t": "一行が横切っている地域の表を使う。**砂漠の端**のサークル（旅の地図で金色の開けた砂漠を囲む、フラットランドとサンデスから出る黄色いサークルと、サンデスからミッドリッジへの道）では、道自身の表にかかわらず「砂漠の端」を使う。水の上も同じ：濃い青のサークル（海）は「海と島々」、青緑のサークル（湖や川）は「湖と川」、深緑のサークル（クルロ沼沢地）は「クルロ沼沢地とサンビの海岸」を、道自身の表にかかわらず使う。旅のプランナーは自動でやってくれる。表は世界観自身の地域（世界観サイトの[インタラクティブ世界地図](https://www.husbandoutworld.com/lore/map/)の「地域」のレイヤーとその水域）に沿っていて、載っているのは**動物・植物・魔獣**のレイヤーでそこにすむ生き物だけ。盗賊の行は**派閥**のレイヤーに従う。データは[データ](Stat%20Blocks)にある。数は一行に合わせて調整する。"
+  "t": "一行が横切っている地域の表を使う。**砂漠の端**のサークル（旅の地図で金色の開けた砂漠を囲む、フラットランドとサンデスから出る黄色いサークルと、サンデスからミッドリッジへの道）では、道自身の表にかかわらず「砂漠の端」を使う。水の上も同じ：濃い青のサークル（海）は「海と島々」、青緑のサークル（湖や川）は「湖と川」、深緑のサークル（クルロ湿地）は「クルロ湿地とサンビの海岸」を、道自身の表にかかわらず使う。旅のプランナーは自動でやってくれる。表は世界観自身の地域（世界観サイトの[インタラクティブ世界地図](https://www.husbandoutworld.com/lore/map/)の「地域」のレイヤーとその水域）に沿っていて、載っているのは**動物・植物・魔獣**のレイヤーでそこにすむ生き物だけ。盗賊の行は**派閥**のレイヤーに従う。データは[データ](Stat%20Blocks)にある。数は一行に合わせて調整する。"
  },
  "e1cfbf6c6b76": {
   "en": "A Winga flock overhead; they remember faces",
@@ -765,7 +765,7 @@
  },
  "e25e0397ba2b": {
   "en": "A giant Fihi nudges the boat (on Lukewarm Lake)",
-  "t": "巨大なフィヒが船を小突く（ルークウォーム湖で）"
+  "t": "巨大なフィヒが船を小突く（ぬるま湖で）"
  },
  "e572bdfb2b55": {
   "en": "Walking Skin swarm drifting from Bahyum (2d4)",
@@ -793,11 +793,11 @@
  },
  "ee21ebde1971": {
   "en": "Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater (around Endlessfog), the Shared Delta, the Midridge Ponds (the ponds toward Sundeath), the Flatland Lakes (the ponds in Flatland's oasis), Boiling Lake",
-  "t": "サンビ湾、アルデメリ海域、ミッドウォーター、デルタマウス、アザーサイド海峡、フォグウォーター(エンドレスフォグの周り)、シェアード・デルタ、ミッドリッジ池沼（サンデス寄りの池）、フラットランド湖群（フラットランドのオアシスの池）、ボイリング湖"
+  "t": "サンビ湾、アルデメリ水域、中の水、三角州の河口、向こう岸海峡、霧の水(エンドレスフォグの周り)、共有の三角州、ミッドリッジの池（サンデス寄りの池）、フラットランド湖群（フラットランドのオアシスの池）、沸騰湖"
  },
  "ee966cb8a983": {
   "en": "01–15 (band 2 by Lukewarm Lake; nearer Forway and Sanbi it's band 3 to 5)",
-  "t": "01–15（ルークウォーム湖のそばはバンド2、フォーウェイとサンビに近いほうはバンド3〜5）"
+  "t": "01–15（ぬるま湖のそばはバンド2、フォーウェイとサンビに近いほうはバンド3〜5）"
  },
  "f02de34439ca": {
   "en": "White Roundies swim alongside (winter) — trade food for treasure",
@@ -813,7 +813,7 @@
  },
  "f716ae6da528": {
   "en": "Hifuna (Hifuna, and the Cruro Forests and Lukewarm Lake on the way up)",
-  "t": "ヒフナ（ヒフナと、そこへ向かう途中のクルロの森とルークウォーム湖）"
+  "t": "ヒフナ（ヒフナと、そこへ向かう途中のクルロの森とぬるま湖）"
  },
  "f8b201f5b11a": {
   "en": "Hash Bagarisa (template)",

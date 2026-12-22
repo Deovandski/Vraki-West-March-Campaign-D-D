@@ -41,7 +41,7 @@ Add loot: Bagarisa meat and hides, Wood People vines and wood, chitin, rare nari
 12. **Fanchaki Stampede** — A farm's Fanchakis bred out of control. 30 pearls + eggs.
 13. **Herbs for a Healer** — Gather Girdol and Lehuj in the Freeish woods. 35 pearls.
 14. **The Lost Pearl** — Find a missing Pearl adventurer last seen at Jack Wood. 1 amethyst.
-15. **Embassy Errand** — Carry nari stone sticks to Deltacross (transport-free; theft = Forway's very unhappy). 1 amethyst.
+15. **Embassy Errand** — Carry nari stone sticks to Deltacross (Forway subsidizes the transport; theft = Forway's very unhappy). 1 amethyst.
 16. **Sweet Sting Scouting** — Map hive locations east of Sweetlake (costume provided, smells awful). 2 amethysts.
 17. **Wood Hammering Champion** — A tavern owner needs someone to beat the local champion and break his winning streak. 20 pearls + drinks.
 18. **Bridge Toll Trouble** — Someone's charging an illegal "toll" on a forest bridge. Report, don't punish (§2 Sub 3!). 40 pearls.

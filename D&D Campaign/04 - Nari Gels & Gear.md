@@ -84,6 +84,6 @@ Use PHB equipment and prices (1 gp = 10 pearls), with Vraki materials:
 | Tamed Bagarisa | 3 amethysts | Rare; fire-tusked guard pig |
 | Young Egua | 1 aquamarine | Pack animal; light loads |
 | Adult Egua | 1 sapphire | Full wagon puller |
-| Big Winga (egg or adult) | 1+ aquamarine, if you can find one | Loyal flying companion |
+| Big Winga | egg 1 aquamarine, tamed adult 1 sapphire, if you can find one | Loyal flying companion |
 | Sorefaries companion | Flatland Companion Meetup fee (2 aquamarines) | Flying scout with a huge soul; a person, not a pet |
 | Brunto | free (Endlessfog's House of Bruntos, if one bonds with you) | Porter for rough terrain |

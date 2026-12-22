@@ -162,7 +162,7 @@ Use the region the party is crossing. On a circle of the **desert's edge** (the 
 4. Sand Sea guild hunters with nets and an empty cage
 5. A Wozefaries baby glides down from the Goodbye Cliff (if near Gandew)
 6. Sandstorm: lost for a day unless DC 15 Survival
-7. Abandoned watchtower with a dead adventurer and a half-full water skin
+7. A Sunpathing tower with its fire out: inside, a dead adventurer and a half-full water skin
 8. Darfaries "dungeon party" crawling out of a tunnel, drunk and challenging anyone
 9. Saynas playing — "Pohw-pohhhww!" (one might adopt the party)
 10. A wild desert Yabuca: tough shell, sour taste, but tons of water inside (a day's water for one, if someone cracks it)
@@ -177,7 +177,7 @@ Use the region the party is crossing. On a circle of the **desert's edge** (the 
 5. A Sundeath patrol looking for someone guilty (that could be you)
 6. Sand blows in off the desert, weaker than out in the open: lost for half a day unless DC 12 Survival
 7. Lolish roots under the sand: dug up, they make a warm drink for the cold desert night
-8. Abandoned watchtower with a dead adventurer and a half-full water skin
+8. A Sunpathing tower with its fire out: inside, a dead adventurer and a half-full water skin
 9. Travelers going the other way: swap gossip (roll a rumor)
 10. A stray Egua that loves whoever feeds it
 11. A Freeish Blood-group hunting party (on the roads out of Sundeath toward Blood) tests whether you're "worth a damn"

@@ -29,7 +29,7 @@
  },
  "0d62d8a2101d": {
   "en": "Deltamouth and the Shared Delta, also the open sea",
-  "t": "دلتاماوث ودلتا شيرد، والبحر المفتوح أيضًا"
+  "t": "مصبّ الدلتا والدلتا المشتركة، والبحر المفتوح أيضًا"
  },
  "158f6a5f63c4": {
   "en": "**Legunia (CR 2)** — Small · AC 12 · HP 20 · speed 60 ft\nHigh Jump: 30 ft vertical. Super Speed: Dash as a bonus action. Desert Sense: senses dangerous desert conditions within 1 mile (its hump shrinks).",
@@ -113,7 +113,7 @@
  },
  "457c23dc1b83": {
   "en": "Lukewarm Lake, also the plateau and the Hifuna Lakes",
-  "t": "بحيرة لوكوورم، والهضبة وبحيرات هيفونا أيضًا"
+  "t": "البحيرة الفاترة، والهضبة وبحيرات هيفونا أيضًا"
  },
  "48e17fb64e56": {
   "en": "**Cinika (CR 0)** — Tiny · AC 11 · HP 5 · fly 30 ft\nParalyzing Dust: DC 10 Con save or paralyzed 1 round. Weather Sense: detects pressure, humidity and temperature changes. Swarm Instinct: advantage on attacks while adjacent to another Cinika. Favors licking Wozefaries and Sorefaries sweat.",
@@ -193,7 +193,7 @@
  },
  "866943579564": {
   "en": "Winga: the Delta, Sanbi, Triangle and Cruro Forests and the Endless Forest, also Woodland, the Freeish Forests and the plains. Pink Winga: the plateau (Buhraies Plains) only. Most of all on Wingarest",
-  "t": "وينغا: غابات الدلتا وسانبي وترايانغل وكرورو وإندلس فورست، وأيضًا وودلاند وغابات فريئيش والسهول. بينك وينغا: الهضبة (سهول بورايس) فقط. وأكثرها على الإطلاق في وينغاريست"
+  "t": "وينغا: غابات الدلتا وسانبي وترايانغل وكرورو وإندلس فورست، وأيضًا وودلاند وغابات فريئيش والسهول. بينك وينغا: الهضبة (سهول البورايس) فقط. وأكثرها على الإطلاق في وينغاريست"
  },
  "88c0b5c816a5": {
   "en": "Sanbi",
@@ -217,7 +217,7 @@
  },
  "9799343e6d99": {
   "en": "Oil, gills (gels); giant man-eaters in Lukewarm Lake",
-  "t": "الزيت، الخياشيم (جل)؛ وعمالقة آكلة للبشر في بحيرة لوكوورم"
+  "t": "الزيت، الخياشيم (جل)؛ وعمالقة آكلة للبشر في البحيرة الفاترة"
  },
  "97dc2f9e428e": {
   "en": "**Yuyta (CR ½)** — Tiny · AC 11 · HP 12\nHop Strike: +3, 1d4+1. Harvest Sense: detects crop quality within 100 ft. Wall Sight: whiskers sense objects through 1 ft of wall or dirt. Group Scatter: when one is damaged, all Yuytas within 20 ft move 10 ft away. Screams like a dying human.",
@@ -245,7 +245,7 @@
  },
  "a0928a338e27": {
   "en": "Sanbi Bay, Aldemeri Reach, Eastreach, Fogwater and Stormwater",
-  "t": "خليج سانبي ومياه ألديميري وإيست ريتش وفوغ ووتر وستورم ووتر"
+  "t": "خليج سانبي ومياه ألديميري والمياه الشرقية ومياه الضباب ومياه العواصف"
  },
  "a2b90decb4b9": {
   "en": "Milk, wool, cheese",
@@ -325,7 +325,7 @@
  },
  "ed468ea8e741": {
   "en": "**Bagarisa (CR 2)** — Small · AC 14 · HP 40\n**Two Hearts:** the first time it drops to 0 HP it drops to 1 HP instead, unless the hit was a critical (you hit both hearts). Flaming Tusks: +5, 2d6+3 fire. Fireball Gust (Recharge 5–6): 3d10 fire in a 15-ft cone, DC 13 Dex half. Blood Heal: regains 5 HP when it deals fire damage. Musk (glands at the base of its dark red mane): shrimp brine while it's alive, wet dog once it's dead; anyone who butchers one smells of wet dog (Wozens track the smell).",
-  "t": "**باغاريسا (CR 2)** — صغير · AC 14 · HP 40\n**تو هارتس:** في أول مرة يهبط فيها إلى 0 HP يبقى بـ1 HP بدلًا من ذلك، ما لم تكن الضربة حرجة (أصبتَ القلبين). الأنياب المشتعلة: +5، 2d6+3 نار. عصفة كرة النار (إعادة شحن 5–6): 3d10 نار في مخروط 15 قدمًا، إنقاذ براعة DC 13 للنصف. شفاء الدم: يستعيد 5 HP حين يُحدث ضرر نار. المسك (غدد عند قاعدة عُرفه الأحمر الداكن): ماء روبيان مالح ما دام حيًّا، وكلب مبلل متى مات؛ ومن يذبح واحدًا تفوح منه رائحة كلب مبلل (والووزن يتعقبون الرائحة)."
+  "t": "**باغاريسا (CR 2)** — صغير · AC 14 · HP 40\n**القلبان:** في أول مرة يهبط فيها إلى 0 HP يبقى بـ1 HP بدلًا من ذلك، ما لم تكن الضربة حرجة (أصبتَ القلبين). الأنياب المشتعلة: +5، 2d6+3 نار. عصفة كرة النار (إعادة شحن 5–6): 3d10 نار في مخروط 15 قدمًا، إنقاذ براعة DC 13 للنصف. شفاء الدم: يستعيد 5 HP حين يُحدث ضرر نار. المسك (غدد عند قاعدة عُرفه الأحمر الداكن): ماء روبيان مالح ما دام حيًّا، وكلب مبلل متى مات؛ ومن يذبح واحدًا تفوح منه رائحة كلب مبلل (والووزن يتعقبون الرائحة)."
  },
  "eef2b848901f": {
   "en": "**Culuim (CR 1)** — Tiny · AC 12 · HP 10\nHeart Flip: switches Walking Heart modes (+2 to one ability, −2 to another, DM's choice). Blood Surge: +2 AC for 1 round. Contaminated Flesh: creatures that bite it make a DC 12 Con save or are poisoned.",

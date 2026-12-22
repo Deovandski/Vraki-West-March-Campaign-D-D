@@ -47,9 +47,9 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 | Flatland | Fuhrair | 5 | white | Fuhrair Mountains |
 | Flatland | Hifuna | 11 | teal across the lake, then grey to the north edge | Hifuna |
 | Old Fuhrair | Freeish | 13 | white | Fuhrair Mountains |
-| Sundeath | SweetLake | 7 | yellow, orange, then teal across SweetLake | Freeish Forests |
+| Sundeath | Sweetlake | 7 | yellow, orange, then teal across Sweetlake | Freeish Forests |
 | Sundeath | Blood | 10 | yellow, then orange | Freeish Forests |
-| SweetLake | Blood | 5 | teal across SweetLake, then orange | Freeish Forests |
+| Sweetlake | Blood | 5 | teal across Sweetlake, then orange | Freeish Forests |
 | Blood | Freeish | 4 | orange | Freeish Forests |
 | Freeish | Deltacross | 5 | orange, then teal into Deltacross | Freeish Forests |
 | Freeish | Ganyrami | 3 | orange | Freeish Forests |
@@ -98,11 +98,11 @@ These lanes run off the map toward the lands past its edge: **Newland** in the e
 | Endlessfog | east, toward Newland | 12 | Newland | 3, High |
 | Triangle | south, toward Whiteland | 3 | Whiteland | 2, Watch out |
 | Freeish | south-west, along the coast, toward Whiteland | 8 | Whiteland | 2, Watch out |
-| SweetLake | west, toward Woodland | 2 | Woodland | 2, Watch out |
+| Sweetlake | west, toward Woodland | 2 | Woodland | 2, Watch out |
 | Byblood | south-west, along the lake's south shore, toward Woodland | 10 | Woodland | 2, Watch out |
 | Gandew | north-west, toward Sunland | 4 | Sunland | 3, High |
 
-The second lane to **Woodland** leaves from **Byblood**, SweetLake's village on the shore by circle 216 of the SweetLake to Blood road: it follows the lake's south shore and runs straight south-west off the map. The two Hifuna roads (from Flatland and from Tastyleaf) end at circles 1 and 3, in Hifuna itself.
+The second lane to **Woodland** leaves from **Byblood**, Sweetlake's village on the shore by circle 216 of the Sweetlake to Blood road: it follows the lake's south shore and runs straight south-west off the map. The two Hifuna roads (from Flatland and from Tastyleaf) end at circles 1 and 3, in Hifuna itself.
 
 **Trips past the edge.** Past the last circle, the road's own danger no longer counts: roll encounters at the **nature** level of the land the lane leads to, as the [encounter range](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) says for a circle (the lore map's dialog for each land gives it). **Newland** is 3, High. **Whiteland** is 2, Watch out. **Woodland** is 2, Watch out, and has its own region table there (Woodland). **Sunland** is 3, High: nothing but desert as far as anyone has seen, and very harsh on the body (use the desert rules in [Dangerous Places](../D&D%20Campaign/08%20-%20Dangerous%20Places.md)).
 

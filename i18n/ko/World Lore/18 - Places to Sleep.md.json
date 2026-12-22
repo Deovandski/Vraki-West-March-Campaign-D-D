@@ -13,7 +13,7 @@
  },
  "07365fbec1eb": {
   "en": "**All In Inn** (amethyst) — tied to the Falling Rock Tavern; a guest can gamble for the room.",
-  "t": "**올인 여관** (애머시스트) — 폴링 록 선술집과 연결되어 있다. 손님은 방값을 걸고 도박할 수 있다."
+  "t": "**올인 여관** (애머시스트) — 떨어지는 바위 주점과 연결되어 있다. 손님은 방값을 걸고 도박할 수 있다."
  },
  "0ba8eb319164": {
   "en": "**Glowing Harbor Inn**",
@@ -101,7 +101,7 @@
  },
  "3165e5fcf586": {
   "en": "**Sleepy Jona** (amethyst) — the Sleepy Jona guild's beds, rented out.",
-  "t": "**슬리피 조나** (애머시스트) — 슬리피 조나 길드의 침대를 빌려준다."
+  "t": "**졸린 조나** (애머시스트) — 졸린 조나 길드의 침대를 빌려준다."
  },
  "3576cc066358": {
   "en": "Sanbi–Waterfall (by water)",
@@ -121,11 +121,11 @@
  },
  "46075f63cd6c": {
   "en": "**Broken Knuckle** (pearl) — a tavern.",
-  "t": "**브로큰 너클** (펄) — 선술집."
+  "t": "**부러진 주먹** (펄) — 선술집."
  },
  "4d0f82ed94c5": {
   "en": "**Spent Sapphire Hotel** (aquamarine) — built with the large sapphire the Big Rock guild found and spent.",
-  "t": "**써 버린 사파이어 호텔** (아쿠아마린) — 빅 록 길드가 찾아내 써 버린 커다란 사파이어로 지었다."
+  "t": "**써 버린 사파이어 호텔** (아쿠아마린) — 큰 바위 길드가 찾아내 써 버린 커다란 사파이어로 지었다."
  },
  "527d4268bf70": {
   "en": "**Deltacross**",
@@ -133,7 +133,7 @@
  },
  "538b24e03ca1": {
   "en": "**Falling Rock Tavern** (pearl) — a tavern.",
-  "t": "**폴링 록 선술집** (펄) — 선술집."
+  "t": "**떨어지는 바위 주점** (펄) — 선술집."
  },
  "5573810f97cc": {
   "en": "**First Steam Inn**",
@@ -285,11 +285,11 @@
  },
  "8e4e01ebc330": {
   "en": "**Halfway Inn** (amethyst) — a couples' discount if you take the stairs together.",
-  "t": "**하프웨이 여관** (애머시스트) — 계단을 함께 올라오면 커플 할인."
+  "t": "**중간 여관** (애머시스트) — 계단을 함께 올라오면 커플 할인."
  },
  "951c92d4bbd9": {
   "en": "**Two Pearl Hostel** (pearl) — on the north side of the crossing. A bed costs two pearls, like the passage. Tiny, basic rooms that smell like a thousand farts baked into the walls.",
-  "t": "**두 펄 호스텔** (펄) — 나루의 북쪽에 있다. 침대 값은 뱃삯과 같은 2 펄. 벽에 방귀 천 방이 구워진 듯한 냄새가 나는 작고 허름한 방들."
+  "t": "**진주 두 알 호스텔** (펄) — 나루의 북쪽에 있다. 침대 값은 뱃삯과 같은 2 펄. 벽에 방귀 천 방이 구워진 듯한 냄새가 나는 작고 허름한 방들."
  },
  "96338669dc1a": {
   "en": "**Triangle**",
@@ -297,11 +297,11 @@
  },
  "997a964e9ada": {
   "en": "**Lime White Hotel** (aquamarine) — owned by locals, and so bland that people often struggle to find it.",
-  "t": "**라임 화이트 호텔** (아쿠아마린) — 현지인이 운영하며, 너무 밋밋해서 찾는 데 애먹는 사람이 많다."
+  "t": "**석회빛 흰 호텔** (아쿠아마린) — 현지인이 운영하며, 너무 밋밋해서 찾는 데 애먹는 사람이 많다."
  },
  "9991245fcc03": {
   "en": "**Long Bridge Rest**",
-  "t": "**롱 브리지 쉼터**"
+  "t": "**긴 다리 쉼터**"
  },
  "9dc9fce3cde0": {
   "en": "Places to Sleep",
@@ -321,7 +321,7 @@
  },
  "a0a3378d7c9a": {
   "en": "**The Corkscrew & Shovel** (sapphire) — only named after the two Leaders' positions; someone else owns it.",
-  "t": "**코르크따개와 삽** (사파이어) — 두 지도자의 직책에서 이름만 땄을 뿐, 주인은 따로 있다."
+  "t": "**코르크 따개와 삽** (사파이어) — 두 지도자의 직책에서 이름만 땄을 뿐, 주인은 따로 있다."
  },
  "a52a18d22de9": {
   "en": "**Tastyleaf**",
@@ -345,7 +345,7 @@
  },
  "aaf4ba0d2675": {
   "en": "**Broken Beak Hotel** (amethyst) — hosts adventurers off the Tastyleaf boat.",
-  "t": "**브로큰 비크 호텔** (애머시스트) — 테이스티리프 배에서 내린 모험가를 맞는다."
+  "t": "**부러진 부리 호텔** (애머시스트) — 테이스티리프 배에서 내린 모험가를 맞는다."
  },
  "ab291e3c29c2": {
   "en": "**Geyser Side Hostel** (pearl) — by the Skin Peeler Geyser. A guest has been caught by it. Shit happens.",
@@ -365,7 +365,7 @@
  },
  "ae8107e94f1c": {
   "en": "**Life 'n' Oasis Resort** (aquamarine) — where the rich go.",
-  "t": "**라이프 앤 오아시스 리조트** (아쿠아마린) — 부자들이 가는 곳."
+  "t": "**생명과 오아시스 리조트** (아쿠아마린) — 부자들이 가는 곳."
  },
  "afcc44687457": {
   "en": "**Fogged Window Hotel** (aquamarine) — for visitors hoping to bond at the House of Bruntos.",
@@ -377,7 +377,7 @@
  },
  "b5cc6eabdcd4": {
   "en": "**Lazy Morning Hotel** (aquamarine) — uses Sleepy Jona's beds. No set check-in or check-out: just be gone before the afternoon's guests arrive, or pay extra.",
-  "t": "**게으른 아침 호텔** (아쿠아마린) — 슬리피 조나의 침대를 쓴다. 정해진 체크인도 체크아웃도 없다: 오후 손님이 오기 전에만 나가거나, 돈을 더 내면 된다."
+  "t": "**게으른 아침 호텔** (아쿠아마린) — 졸린 조나의 침대를 쓴다. 정해진 체크인도 체크아웃도 없다: 오후 손님이 오기 전에만 나가거나, 돈을 더 내면 된다."
  },
  "bcb5bda402bd": {
   "en": "~1 aquamarine",
@@ -405,7 +405,7 @@
  },
  "c730056d5595": {
   "en": "**Fallen Leaf Hostel** (pearl) — on South Ground; only busy in the fall.",
-  "t": "**낙엽 호스텔** (펄) — 사우스 그라운드에 있다. 가을에만 붐빈다."
+  "t": "**낙엽 호스텔** (펄) — 남쪽 땅에 있다. 가을에만 붐빈다."
  },
  "ccb4a3e0973e": {
   "en": "What it's like",
@@ -429,7 +429,7 @@
  },
  "d537e380c37e": {
   "en": "**Above the Clouds Hotel** (aquamarine) — for the rich.",
-  "t": "**어보브 더 클라우즈 호텔** (아쿠아마린) — 부자용."
+  "t": "**구름 위 호텔** (아쿠아마린) — 부자용."
  },
  "d569965860c9": {
   "en": "Just above the village, named after the lighthouse's light.",
@@ -437,7 +437,7 @@
  },
  "dbc585b10fe5": {
   "en": "**Fish Gut Hostel** (pearl) — out in Fish Gut Triage. All kinds of people sleep there, usually poor.",
-  "t": "**생선 내장 호스텔** (펄) — 피시 거트 트리아지 쪽에 있다. 온갖 사람이 자지만 대개 가난하다."
+  "t": "**생선 내장 호스텔** (펄) — 생선 내장 선별장 쪽에 있다. 온갖 사람이 자지만 대개 가난하다."
  },
  "de5d23c7af85": {
   "en": "**Cocona Island**",
@@ -469,7 +469,7 @@
  },
  "e6fc45be025b": {
   "en": "**Bahyum** (the village by the castle)",
-  "t": "**바혐**(성 옆의 마을)"
+  "t": "**바흄**(성 옆의 마을)"
  },
  "e96b8d6fbac0": {
   "en": "**Shore Cast Inn**",
@@ -489,11 +489,11 @@
  },
  "edb1dcca5e09": {
   "en": "**Longing for Sun Hotel** (pearl) — cheap and windowless, with painted suns.",
-  "t": "**롱잉 포 선 호텔** (펄) — 싸고 창문이 없으며 해를 그려 놓았다."
+  "t": "**해를 그리는 호텔** (펄) — 싸고 창문이 없으며 해를 그려 놓았다."
  },
  "ef81706257de": {
   "en": "**WhiteLeaf Hotel/Tavern** (amethyst) — one of the first hotels there.",
-  "t": "**화이트리프 호텔/선술집** (애머시스트) — 그곳의 첫 호텔 가운데 하나."
+  "t": "**하얀 잎 호텔/주점** (애머시스트) — 그곳의 첫 호텔 가운데 하나."
  },
  "f116df0f22a5": {
   "en": "**The Mountain Greeting** (sapphire) — in Low Gandew. Anyone can stay.",
@@ -509,6 +509,6 @@
  },
  "ff0bcef3cb9c": {
   "en": "**FoodShare Inn** (amethyst) — run by the FoodShare community.",
-  "t": "**푸드셰어 여관** (애머시스트) — 푸드셰어 공동체가 운영한다."
+  "t": "**음식 나눔 여관** (애머시스트) — 푸드셰어 공동체가 운영한다."
  }
 }

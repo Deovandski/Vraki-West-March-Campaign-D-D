@@ -65,7 +65,7 @@
  },
  "21528474094e": {
   "en": "Added regions, loot and fixes (\"Monica\" → Monika), and new entries: Shapeshifter, Trunk People, Nari Worm, Flinga, Bruntos, White Roundies and the Hash template.",
-  "t": "أضاف الأقاليم والغنائم والتصحيحات («Monica» ← مونيكا)، ومداخل جديدة: المتحوّل، والترانك بيبول، ودودة ناري، والفلينغا، والبرونتوس، والوايت راونديز، وقالب الهاش."
+  "t": "أضاف الأقاليم والغنائم والتصحيحات («Monica» ← مونيكا)، ومداخل جديدة: شيبشيفتر، والترانك بيبول، ودودة ناري، والفلينغا، والبرونتوس، والوايت راونديز، وقالب الهاش."
  },
  "22395c22f6fe": {
   "en": "Written by the AI.",
@@ -105,7 +105,7 @@
  },
  "4229d8ee088c": {
   "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: [marked](https://github.com/markedjs/marked) (MIT License) and the TeX Gyre Schola and Heros Cn fonts (GUST Font License). The travel map's Interactive World Map and the Time Keeper pocket watch come from the HusbandOutWorld website as they are (copied at each deploy, not changed here); the Time Keeper's picture is the series' own (human art).",
-  "t": "يقرأ ملفات Markdown في هذا المستودع كما هي. أيقونات التطبيق هي شعار فورواي (فن بشري)، مصغّرًا وموضوعًا على أخضر الموقع؛ وأيقونات الاختصارات قصاصات من خريطة السفر ومطبوعة لوحة المهام. وفن Mitsukiven وFeiourm وخط Vraki من Deovandski مُعاد استخدامها من مجلد Handouts (بشري). وملفات الأطراف الثالثة، دون تعديل: [marked](https://github.com/markedjs/marked) (ترخيص MIT) وخطا TeX Gyre Schola وHeros Cn (GUST Font License). خريطة العالم التفاعلية في خريطة السفر وساعة الجيب تايم كيبر تأتيان من موقع HusbandOutWorld كما هما (تُنسخان في كل نشر ولا تُغيَّران هنا)؛ وصورة تايم كيبر من السلسلة نفسها (فن بشري)."
+  "t": "يقرأ ملفات Markdown في هذا المستودع كما هي. أيقونات التطبيق هي شعار فورواي (فن بشري)، مصغّرًا وموضوعًا على أخضر الموقع؛ وأيقونات الاختصارات قصاصات من خريطة السفر ومطبوعة لوحة المهام. وفن Mitsukiven وFeiourm وخط Vraki من Deovandski مُعاد استخدامها من مجلد Handouts (بشري). وملفات الأطراف الثالثة، دون تعديل: [marked](https://github.com/markedjs/marked) (ترخيص MIT) وخطا TeX Gyre Schola وHeros Cn (GUST Font License). خريطة العالم التفاعلية في خريطة السفر وساعة الجيب حافظ الوقت تأتيان من موقع HusbandOutWorld كما هما (تُنسخان في كل نشر ولا تُغيَّران هنا)؛ وصورة حافظ الوقت من السلسلة نفسها (فن بشري)."
  },
  "49f5a0fc8661": {
   "en": "Canon characters and factions (human).",
@@ -241,7 +241,7 @@
  },
  "ab7b3fda8b97": {
   "en": "**Designed and coded by the AI:** the layout and look, and all the code (Markdown pages, search, dice tray, calculators, the travel map viewer and route finder, the code that places the lore site's world map and Time Keeper on these pages, the installable app and offline support, travel planner, fight and party trackers, campaign tracker, bestiary, random tables, saving and loading). The tools read stat blocks, encounter tables, quests and the Inside Job tables straight from the Markdown. For people entries without their own AC and HP, the site uses the 5e SRD block the entry names (Bandit, Veteran, Spy and so on). The site's own text (menus, help, labels) is AI-written.",
-  "t": "**صمّمه وبرمجه الذكاء الاصطناعي:** التخطيط والمظهر، وكل الشيفرة (صفحات Markdown، والبحث، وصينية النرد، والحاسبات، وعارض خريطة السفر وأداة إيجاد الطرق، والشيفرة التي تضع خريطة العالم وتايم كيبر من موقع عالم القصة في هذه الصفحات، والتطبيق القابل للتثبيت والعمل دون اتصال، ومخطط السفر، ومتابعة المعارك والمجموعة، ومتابعة الحملة، ومعجم المخلوقات، والجداول العشوائية، والحفظ والتحميل). وتقرأ الأدوات بطاقات الإحصاءات وجداول اللقاءات والمهام وجداول العمل من الداخل مباشرة من الـMarkdown. ولمداخل الناس التي ليس لها AC وHP خاصة بها، يستخدم الموقع بطاقة 5e SRD التي يسمّيها المدخل (Bandit، وVeteran، وSpy، وغيرها). ونص الموقع نفسه (القوائم، والمساعدة، والتسميات) من كتابة الذكاء الاصطناعي."
+  "t": "**صمّمه وبرمجه الذكاء الاصطناعي:** التخطيط والمظهر، وكل الشيفرة (صفحات Markdown، والبحث، وصينية النرد، والحاسبات، وعارض خريطة السفر وأداة إيجاد الطرق، والشيفرة التي تضع خريطة العالم وحافظ الوقت من موقع عالم القصة في هذه الصفحات، والتطبيق القابل للتثبيت والعمل دون اتصال، ومخطط السفر، ومتابعة المعارك والمجموعة، ومتابعة الحملة، ومعجم المخلوقات، والجداول العشوائية، والحفظ والتحميل). وتقرأ الأدوات بطاقات الإحصاءات وجداول اللقاءات والمهام وجداول العمل من الداخل مباشرة من الـMarkdown. ولمداخل الناس التي ليس لها AC وHP خاصة بها، يستخدم الموقع بطاقة 5e SRD التي يسمّيها المدخل (Bandit، وVeteran، وSpy، وغيرها). ونص الموقع نفسه (القوائم، والمساعدة، والتسميات) من كتابة الذكاء الاصطناعي."
  },
  "b2317f09f20d": {
   "en": "Compiled and summarized them.",

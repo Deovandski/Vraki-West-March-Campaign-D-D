@@ -5,7 +5,7 @@ Everything here comes from the shed shells of the **Nari Worms** living under Bl
 ## Nari stones — soul batteries
 - Ground worm shell, heated until it recrystallizes, set into **soul wood** and polished to a point so stones stack into a **nari stone stick**. Full: blue, like liquid trapped inside. Spent: clear and hollow like a diamond (sold in bulk to be melted into a plasticky glass).
 - Power spells: **1 stone per Tier I, 2 for Tier II, 4 for Tier III, 8 for Tier IV**, and so on.
-- About **1 amethyst** each. Adventurers who move nari stones travel transport-free for Forway.
+- About **1 amethyst** each. Forway subsidizes their transport: adventurers take responsibility for moving them, and they ship as Tier II goods.
 
 ## Nari bombs
 - Mostly **smoke bombs**, tamed to puff colored smoke (10–30 pearls per ~100 g). Some explode violently on contact with water; wrap one in paper to delay it.

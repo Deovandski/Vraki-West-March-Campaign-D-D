@@ -49,7 +49,7 @@
  },
  "19937d6ca5f8": {
   "en": "Time Keeper *(from HusbandOutWorld)*",
-  "t": "タイムキーパー *（HusbandOutWorldから）*"
+  "t": "時計 *（HusbandOutWorldから）*"
  },
  "1cd71ccc7384": {
   "en": "LayerMap *(from HusbandOutWorld)*",
@@ -413,7 +413,7 @@
  },
  "f7218687bb36": {
   "en": "The lore site's pocket watch that tells the time in half timehunks: pressing it opens the Time Keeper's dial with the half timehunk it is right now lit up (by the device's clock), and the list of all sixteen. **Not kept here:** the Pages workflow copies `time-keeper.js`, `time-keeper.css` and the finished watch (`time-keeper.html`, and `time-keeper.<lang>.html` for zh, ja, pt, es, ar and ko) from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo. [watch.js](site/js/watch.js) loads it once and moves it into the page's `data-watch-slot` (the component allows one per page, and this site swaps pages without reloading), turns the half timehunk names on the Time page into buttons (`data-time-keeper=\"Monnalow\"`), and gives the travel planner's shifts a button that lights theirs. Themed with the `--time-keeper-…` custom properties.",
-  "t": "半timehunkで時刻を示す、世界観サイトの懐中時計。押すとタイムキーパーの文字盤が開き、今の半timehunk（端末の時計による）が光り、十六個すべての一覧が出る。**ここには置いていない：** Pagesのワークフローがデプロイのたびに、`time-keeper.js`、`time-keeper.css`、完成した時計（`time-keeper.html`と、zh、ja、pt、es、ar、ko用の`time-keeper.<lang>.html`）をwww.husbandoutworld.comから`data/`にコピーする。ここでは決して編集しないこと。新しく必要なものは、HusbandOutWorldリポジトリの新しいオプションにする。[watch.js](site/js/watch.js)が一度だけ読み込んでページの`data-watch-slot`に移し（コンポーネントは1ページに一つまでで、このサイトは再読み込みなしでページを切り替える）、時間のページにある半timehunkの名前をボタンにし（`data-time-keeper=\"Monnalow\"`）、旅のプランナーのシフトに、そのシフトを光らせるボタンを付ける。テーマは`--time-keeper-…`カスタムプロパティで設定する。"
+  "t": "半timehunkで時刻を示す、世界観サイトの懐中時計。押すと時計の文字盤が開き、今の半timehunk（端末の時計による）が光り、十六個すべての一覧が出る。**ここには置いていない：** Pagesのワークフローがデプロイのたびに、`time-keeper.js`、`time-keeper.css`、完成した時計（`time-keeper.html`と、zh、ja、pt、es、ar、ko用の`time-keeper.<lang>.html`）をwww.husbandoutworld.comから`data/`にコピーする。ここでは決して編集しないこと。新しく必要なものは、HusbandOutWorldリポジトリの新しいオプションにする。[watch.js](site/js/watch.js)が一度だけ読み込んでページの`data-watch-slot`に移し（コンポーネントは1ページに一つまでで、このサイトは再読み込みなしでページを切り替える）、時間のページにある半timehunkの名前をボタンにし（`data-time-keeper=\"Monnalow\"`）、旅のプランナーのシフトに、そのシフトを光らせるボタンを付ける。テーマは`--time-keeper-…`カスタムプロパティで設定する。"
  },
  "f8b3f111065d": {
   "en": "Want to reach out to the author? We’re open to a copyright/trademark transfer for an Omnibus vol or other publishing ideas, including a new version through a ghostwriter. Reach out on [LinkedIn](https://www.linkedin.com/in/deovandski/) or email [Deovandski@outlook.com](mailto:Deovandski@outlook.com) for more info!",

@@ -89,7 +89,7 @@
  },
  "2df1de50ad75": {
   "en": "**Darfaries Interface.** You can use sigil rings and drawn logograms (see Soul Energy rules).",
-  "t": "**达尔法里斯界面。** 你可以使用西吉尔戒指和手绘的语标文字（见灵魂能量规则）。"
+  "t": "**达尔法里斯界面。** 你可以使用印戒和手绘的语标文字（见灵魂能量规则）。"
  },
  "2e59c978609a": {
   "en": "Wozefaries",
@@ -105,7 +105,7 @@
  },
  "389064e4087e": {
   "en": "Small, slight cousins of the Darfaries; most grew up in Flatland after the Goodbye Cliff.",
-  "t": "达尔法里斯个头小、身材纤细的表亲；大多在再见崖之后于弗拉特兰长大。"
+  "t": "达尔法里斯个头小、身材纤细的表亲；大多在再见悬崖之后于弗拉特兰长大。"
  },
  "3e91d889b2ec": {
   "en": "Reaching the level isn't enough. You also need a **promotion**: complete a promotion quest set by the embassy, or get recognized at the **Adventurer Feast** (Paulin 100th). Aquamarine needs fundamental schooling or passing a test (DC 13 Intelligence check, or a scene). Sapphire needs Adventurer School — Forway pays, but it takes half a year of in-world time (and Forway now considers you *theirs*).",
@@ -221,7 +221,7 @@
  },
  "81843314c8e8": {
   "en": "Any 5e background works with a Vraki twist. Ideas: **Goodbye Cliff Survivor** (Wozefaries/Sorefaries raised in Flatland), **Guild Debtor**, **Blood Hunter**, **Sanbi Fisher**, **Toleridemian Brewer**, **Gandew Duelist**, **Freeish Villager** (Soil or Blood group), **Embassy Clerk**, **Runaway Courtesan**, **Contract Servant** (you sold your freedom and bought it back), **Ex-Bandit** (Beer Balls, Wood People…), **Half-Cruro Laborer**, **Soul Energy School Dropout**, **Lighthouse Keeper**.",
-  "t": "任何5e背景加上一点弗拉基特色都能用。点子：**再见崖幸存者**（在弗拉特兰长大的沃泽法里斯／索雷法里斯）、**公会欠债人**、**布拉德猎人**、**桑比渔夫**、**托勒里德梅酿酒人**、**甘杜决斗者**、**弗里伊什村民**（土之派或血之派）、**大使馆职员**、**出逃的交际花**、**契约仆役**（你卖掉了自由，又把它赎了回来）、**前强盗**（比尔博尔斯、伍德皮普尔……）、**哈夫·克鲁罗劳工**、**灵魂能量学校辍学生**、**灯塔看守人**。"
+  "t": "任何5e背景加上一点弗拉基特色都能用。点子：**再见悬崖幸存者**（在弗拉特兰长大的沃泽法里斯／索雷法里斯）、**公会欠债人**、**布拉德猎人**、**桑比渔夫**、**托勒里德梅酿酒人**、**甘杜决斗者**、**弗里伊什村民**（土之派或血之派）、**大使馆职员**、**出逃的交际花**、**契约仆役**（你卖掉了自由，又把它赎了回来）、**前强盗**（比尔博尔斯、伍德皮普尔……）、**哈夫·克鲁罗劳工**、**灵魂能量学校辍学生**、**灯塔看守人**。"
  },
  "83c21c16ab6f": {
   "en": "**Glide.** When you fall, you can descend at 60 ft per round and move up to 2 ft horizontally for every 1 ft you descend; you take no falling damage while gliding. You can't gain altitude.",
@@ -277,7 +277,7 @@
  },
  "ad5a671c847e": {
   "en": "Every character has **Soul Points (SP)** = **proficiency bonus + Constitution modifier** (minimum 1). See [Soul Energy, Interfaces & Sigil Rings](03%20-%20Soul%20Energy,%20Interfaces%20&%20Sigil%20Rings.md).",
-  "t": "每个角色都有**灵魂点数（SP）** = **熟练加值 + 体质调整值**（最少1）。见[灵魂能量、界面与西吉尔戒指](03%20-%20Soul%20Energy,%20Interfaces%20&%20Sigil%20Rings.md)。"
+  "t": "每个角色都有**灵魂点数（SP）** = **熟练加值 + 体质调整值**（最少1）。见[灵魂能量、界面与印戒](03%20-%20Soul%20Energy,%20Interfaces%20&%20Sigil%20Rings.md)。"
  },
  "adcd6b2aef13": {
   "en": "Tolerideme names have 4 or 6 letters; Gandew names sound Chinese/Japanese and your place must be High-, Mid- or Low-Gandew; Sanbi names are unique and changeable; Freeish and Sanbi names often sound Brazilian.",
@@ -305,7 +305,7 @@
  },
  "bf25b878618a": {
   "en": "**Cruro Interface.** You can't use sigil rings (no Darfaries blood), but your Fade and Itchy Back use soul energy.",
-  "t": "**克鲁罗界面。** 你不能使用西吉尔戒指（没有达尔法里斯的血），但你的“隐没”和“背痒”会用到灵魂能量。"
+  "t": "**克鲁罗界面。** 你不能使用印戒（没有达尔法里斯的血），但你的“隐没”和“背痒”会用到灵魂能量。"
  },
  "c7b48369c89f": {
   "en": "Prices in the PHB convert easily:",
@@ -369,7 +369,7 @@
  },
  "f330256022e7": {
   "en": "**No Interface.** You can't use sigil rings or logograms. (Class spellcasting still works — see Soul Energy rules for why.)",
-  "t": "**没有界面。** 你不能使用西吉尔戒指或语标文字。（职业施法依然有效——原因见灵魂能量规则。）"
+  "t": "**没有界面。** 你不能使用印戒或语标文字。（职业施法依然有效——原因见灵魂能量规则。）"
  },
  "f4b689fbd2c0": {
   "en": "**Soften the Fall.** Reaction when falling: take no damage from the first 30 ft of a fall.",

@@ -45,7 +45,7 @@
  },
  "239d23dc7c58": {
   "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (with the daily roll), the Inside Job Heat, faction reputation and a session log.",
-  "t": "**캠페인.** 세계 속 날짜, 바혐 성의 기분(매일 굴림 포함), 내부자 작업의 경계도, 파벌 평판, 세션 기록."
+  "t": "**캠페인.** 세계 속 날짜, 바흄 성의 기분(매일 굴림 포함), 내부자 작업의 경계도, 파벌 평판, 세션 기록."
  },
  "240c0ac4564f": {
   "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
@@ -109,7 +109,7 @@
  },
  "4c3cda6e289a": {
   "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `watch.js` (the lore site's Time Keeper from `data/`, placed on the pages that have a slot for it), `auto-link.js` (AutoLink: every #HusbandOutWorld on a page links to the series' site; a reusable component), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
-  "t": "`site/js/` — `parse.js`(Markdown을 데이터로 읽음), `core.js`(주사위와 저장), `content.js`(페이지 목록과 불러오기), `app.js`(메뉴, 페이지, 검색, 주사위 트레이), `tools.js`(계산기, 모험가 카드, 배포물), `travel.js`(여행 계획), `dm.js`(파티, 캠페인, 마수 도감, 무작위 표), `start.js`(플레이어 입문과 DM 입문), `map.js`(여행 지도 페이지: `data/`에서 가져온 세계관 사이트의 세계 지도, 경로 길이, 도로 서클 패널), `watch.js`(`data/`에서 가져온 세계관 사이트의 타임 키퍼를, 자리가 마련된 페이지에 놓음), `auto-link.js`(AutoLink: 페이지의 모든 #HusbandOutWorld를 시리즈 사이트에 연결하는 재사용 컴포넌트), `map-viewer.js`(확대·이동 지도 뷰어, 자체 `site/css/map-viewer.css`가 있는 재사용 컴포넌트)"
+  "t": "`site/js/` — `parse.js`(Markdown을 데이터로 읽음), `core.js`(주사위와 저장), `content.js`(페이지 목록과 불러오기), `app.js`(메뉴, 페이지, 검색, 주사위 트레이), `tools.js`(계산기, 모험가 카드, 배포물), `travel.js`(여행 계획), `dm.js`(파티, 캠페인, 마수 도감, 무작위 표), `start.js`(플레이어 입문과 DM 입문), `map.js`(여행 지도 페이지: `data/`에서 가져온 세계관 사이트의 세계 지도, 경로 길이, 도로 서클 패널), `watch.js`(`data/`에서 가져온 세계관 사이트의 시계를, 자리가 마련된 페이지에 놓음), `auto-link.js`(AutoLink: 페이지의 모든 #HusbandOutWorld를 시리즈 사이트에 연결하는 재사용 컴포넌트), `map-viewer.js`(확대·이동 지도 뷰어, 자체 `site/css/map-viewer.css`가 있는 재사용 컴포넌트)"
  },
  "4df7a2e30816": {
   "en": "Files",

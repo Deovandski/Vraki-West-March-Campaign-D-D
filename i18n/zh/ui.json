@@ -177,7 +177,7 @@
  },
  "0d47958f568d": {
   "en": "Walking Flesh hunt intruders; traps arm. Stragglers on the plains.",
-  "t": "沃金·弗莱什猎杀入侵者；陷阱启动。平原上有落单的。"
+  "t": "沃金弗莱什猎杀入侵者；陷阱启动。平原上有落单的。"
  },
  "0d798d801b5a": {
   "en": "the Inside Job offer",
@@ -433,7 +433,7 @@
  },
  "2765e1ff99a2": {
   "en": "Soul energy & sigil rings",
-  "t": "灵魂能量与西吉尔戒指"
+  "t": "灵魂能量与印戒"
  },
  "277d27c89260": {
   "en": "All pre-made adventurers",
@@ -1485,7 +1485,7 @@
  },
  "72a027dd7c1b": {
   "en": "Rooms rearrange; a Walking Flathead wakes. Walking Skin packs raid nearby farms.",
-  "t": "房间重新排列；一只沃金·弗拉特黑德醒来。成群的沃金·斯金袭击附近的农场。"
+  "t": "房间重新排列；一只沃金·弗拉特黑德醒来。成群的沃金斯金袭击附近的农场。"
  },
  "72ff867cb9bd": {
   "en": "DM notes",
@@ -1973,11 +1973,11 @@
  },
  "9662a9f7be46": {
   "en": "Walking Skin patrols inside. Quiet outside.",
-  "t": "沃金·斯金在城内巡逻。城外安静。"
+  "t": "沃金斯金在城内巡逻。城外安静。"
  },
  "973dd791b9ed": {
   "en": "<b>Soul Points</b> = proficiency bonus + Constitution modifier. Sigil rings and nari gels spend them.",
-  "t": "<b>灵魂点数</b> = 熟练加值 + 体质调整值。西吉尔戒指和纳里凝胶会消耗它。"
+  "t": "<b>灵魂点数</b> = 熟练加值 + 体质调整值。印戒和纳里凝胶会消耗它。"
  },
  "97fc9445a06c": {
   "en": "Go-between, cut, cargo and payment. Roll the secret Deal roll in the travel planner when the party accepts.",
@@ -2905,7 +2905,7 @@
  },
  "de272e6d5e15": {
   "en": "{shift} on the Time Keeper",
-  "t": "在泰姆基珀上看{shift}"
+  "t": "在时计上看{shift}"
  },
  "de61280dff44": {
   "en": "Rumors",

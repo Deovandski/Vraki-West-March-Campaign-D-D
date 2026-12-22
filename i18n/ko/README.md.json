@@ -49,7 +49,7 @@
  },
  "19937d6ca5f8": {
   "en": "Time Keeper *(from HusbandOutWorld)*",
-  "t": "타임 키퍼 *(HusbandOutWorld에서)*"
+  "t": "시계 *(HusbandOutWorld에서)*"
  },
  "1cd71ccc7384": {
   "en": "LayerMap *(from HusbandOutWorld)*",
@@ -413,7 +413,7 @@
  },
  "f7218687bb36": {
   "en": "The lore site's pocket watch that tells the time in half timehunks: pressing it opens the Time Keeper's dial with the half timehunk it is right now lit up (by the device's clock), and the list of all sixteen. **Not kept here:** the Pages workflow copies `time-keeper.js`, `time-keeper.css` and the finished watch (`time-keeper.html`, and `time-keeper.<lang>.html` for zh, ja, pt, es, ar and ko) from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo. [watch.js](site/js/watch.js) loads it once and moves it into the page's `data-watch-slot` (the component allows one per page, and this site swaps pages without reloading), turns the half timehunk names on the Time page into buttons (`data-time-keeper=\"Monnalow\"`), and gives the travel planner's shifts a button that lights theirs. Themed with the `--time-keeper-…` custom properties.",
-  "t": "반 timehunk 단위로 시각을 알려 주는 세계관 사이트의 회중시계. 누르면 타임 키퍼의 문자판이 열리고 지금의 반 timehunk(기기의 시계 기준)에 불이 들어오며, 열여섯 개 전체의 목록이 나온다. **여기에 보관하지 않는다:** Pages 워크플로가 배포할 때마다 `time-keeper.js`, `time-keeper.css`, 완성된 시계(`time-keeper.html`과 zh, ja, pt, es, ar, ko용 `time-keeper.<lang>.html`)를 www.husbandoutworld.com에서 `data/`로 복사한다. 여기서는 절대 고치지 마라. 새로 필요한 것은 HusbandOutWorld 저장소의 새 옵션으로 만든다. [watch.js](site/js/watch.js)가 한 번만 불러와 페이지의 `data-watch-slot`으로 옮기고(컴포넌트는 페이지당 하나만 허용하고, 이 사이트는 새로 고침 없이 페이지를 바꾼다), 시간 페이지의 반 timehunk 이름을 버튼으로 바꾸고(`data-time-keeper=\"Monnalow\"`), 여행 계획의 시간대마다 해당 부분에 불을 켜는 버튼을 붙인다. 테마는 `--time-keeper-…` 사용자 지정 속성으로 정한다."
+  "t": "반 timehunk 단위로 시각을 알려 주는 세계관 사이트의 회중시계. 누르면 시계의 문자판이 열리고 지금의 반 timehunk(기기의 시계 기준)에 불이 들어오며, 열여섯 개 전체의 목록이 나온다. **여기에 보관하지 않는다:** Pages 워크플로가 배포할 때마다 `time-keeper.js`, `time-keeper.css`, 완성된 시계(`time-keeper.html`과 zh, ja, pt, es, ar, ko용 `time-keeper.<lang>.html`)를 www.husbandoutworld.com에서 `data/`로 복사한다. 여기서는 절대 고치지 마라. 새로 필요한 것은 HusbandOutWorld 저장소의 새 옵션으로 만든다. [watch.js](site/js/watch.js)가 한 번만 불러와 페이지의 `data-watch-slot`으로 옮기고(컴포넌트는 페이지당 하나만 허용하고, 이 사이트는 새로 고침 없이 페이지를 바꾼다), 시간 페이지의 반 timehunk 이름을 버튼으로 바꾸고(`data-time-keeper=\"Monnalow\"`), 여행 계획의 시간대마다 해당 부분에 불을 켜는 버튼을 붙인다. 테마는 `--time-keeper-…` 사용자 지정 속성으로 정한다."
  },
  "f8b3f111065d": {
   "en": "Want to reach out to the author? We’re open to a copyright/trademark transfer for an Omnibus vol or other publishing ideas, including a new version through a ghostwriter. Reach out on [LinkedIn](https://www.linkedin.com/in/deovandski/) or email [Deovandski@outlook.com](mailto:Deovandski@outlook.com) for more info!",

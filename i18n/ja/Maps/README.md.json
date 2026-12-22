@@ -85,7 +85,7 @@
  },
  "2a8f515b1158": {
   "en": "Buhraies Plains",
-  "t": "ブライエス・プレーンズ"
+  "t": "ブライエス平原"
  },
  "2b51b722702b": {
   "en": "[![The Vraki West March travel map: the world map with coloured circles along the roads and sea lanes between places](web/west-march-map-2400.jpg)](Vraki%20World%20Map%20-%20West%20March.png)",
@@ -159,10 +159,6 @@
   "en": "Cruro",
   "t": "クルロ"
  },
- "4d16271e833b": {
-  "en": "SweetLake",
-  "t": "スイートレイク"
- },
  "4e5e34d98b45": {
   "en": "3, High",
   "t": "3、高"
@@ -213,7 +209,7 @@
  },
  "65a4a40f7bca": {
   "en": "Cruro Swamps & Sanbi Coast",
-  "t": "クルロ沼沢地とサンビの海岸"
+  "t": "クルロ湿地とサンビの海岸"
  },
  "6637b6dc488e": {
   "en": "World maps",
@@ -283,8 +279,8 @@
   "en": "deep blue, by Saltwater",
   "t": "濃い青、ソルトウォーター経由"
  },
- "7d30cfdd5e6e": {
-  "en": "teal across SweetLake, then orange",
+ "7f27af4d19c3": {
+  "en": "teal across Sweetlake, then orange",
   "t": "スイートレイクを渡る青緑、それからオレンジ"
  },
  "80313d4197e7": {
@@ -326,6 +322,10 @@
  "8f960792bc4a": {
   "en": "deep green",
   "t": "深緑"
+ },
+ "931d81a9a183": {
+  "en": "The second lane to **Woodland** leaves from **Byblood**, Sweetlake's village on the shore by circle 216 of the Sweetlake to Blood road: it follows the lake's south shore and runs straight south-west off the map. The two Hifuna roads (from Flatland and from Tastyleaf) end at circles 1 and 3, in Hifuna itself.",
+  "t": "**ウッドランド**への二つ目の道は、スイートレイクの岸の村**バイブラッド**から出る。スイートレイクからブラッドへの道のサークル216のそばだ：湖の南岸をたどり、まっすぐ南西へ地図の外に出る。ヒフナへの二つの道（フラットランドからとテイスティリーフから）は、ヒフナの中のサークル1と3で終わる。"
  },
  "96a74ffac375": {
   "en": "How to use it",
@@ -411,10 +411,6 @@
   "en": "**Each circle is 1, 2 or 3 days of travel. The DM chooses**, trip by trip, to make the journey shorter or longer. Forway to Sanbi is 6 circles: 6 days at Fast, 12 at Standard, 18 at Slow.",
   "t": "**1サークルは旅の1日、2日、または3日。どれにするかはDMが**旅ごとに選び、道のりを短くも長くもする。フォーウェイからサンビまでは6サークル：速いなら6日、普通なら12日、遅いなら18日。"
  },
- "bc1b03639d99": {
-  "en": "The second lane to **Woodland** leaves from **Byblood**, SweetLake's village on the shore by circle 216 of the SweetLake to Blood road: it follows the lake's south shore and runs straight south-west off the map. The two Hifuna roads (from Flatland and from Tastyleaf) end at circles 1 and 3, in Hifuna itself.",
-  "t": "**ウッドランド**への二つ目の道は、スイートレイクの岸の村**バイブラッド**から出る。スイートレイクからブラッドへの道のサークル216のそばだ：湖の南岸をたどり、まっすぐ南西へ地図の外に出る。ヒフナへの二つの道（フラットランドからとテイスティリーフから）は、ヒフナの中のサークル1と3で終わる。"
- },
  "bc27d68e853f": {
   "en": "deep blue, then teal up the river",
   "t": "濃い青、それから川を上る青緑"
@@ -459,9 +455,9 @@
   "en": "red",
   "t": "赤"
  },
- "d61fe5882cd9": {
-  "en": "yellow, orange, then teal across SweetLake",
-  "t": "黄、オレンジ、それからスイートレイクを渡る青緑"
+ "cde862687492": {
+  "en": "Sweetlake",
+  "t": "スイートレイク"
  },
  "da02cfd46fa7": {
   "en": "Freeish Forests",
@@ -478,6 +474,10 @@
  "dba7459a503f": {
   "en": "teal down the stream past Lakeeye, then deep blue past Forway's lighthouse",
   "t": "青緑で川を下りレイクアイを過ぎ、それからフォーウェイの灯台を過ぎて濃い青"
+ },
+ "e4765f2e5ab4": {
+  "en": "yellow, orange, then teal across Sweetlake",
+  "t": "黄、オレンジ、それからスイートレイクを渡る青緑"
  },
  "e5512f4a91e6": {
   "en": "Flatland",

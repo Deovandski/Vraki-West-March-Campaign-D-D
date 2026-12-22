@@ -114,7 +114,19 @@
     }
     return worldP;
   }
-  // world-map.json names places by id ("sweetlake"); the route table by name ("SweetLake").
+  // The World Lore's fares by the circle (travel.json "fares", HusbandOutWorld Travel T1): "main" pearls on the main
+  // roads between the kingdoms ("main_roads"), "other" everywhere else. Null when the file isn't there.
+  let faresP = null;
+  function fares() {
+    if (!faresP) {
+      faresP = fetch(PLANNER.data)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d) => (d && d.fares && Array.isArray(d.fares.main_roads) ? d.fares : null))
+        .catch(() => null);
+    }
+    return faresP;
+  }
+  // world-map.json names places by id ("sweetlake"); the route table by name ("Sweetlake").
   const key = (x) => String(x || "").toLowerCase().replace(/[^a-z0-9]/g, "");
 
   // The circle numbers along a route from find(), in travel order (a circle shared by two legs counts once here).
@@ -135,13 +147,13 @@
   // published "danger" › "hash" › "bands". Returns how many it found.
   // A circle drawn deep blue (the sea), teal (a lake or a river) or deep green (the Cruro swamps) is on the
   // water (HusbandOutWorld #447 and M31), so it's
-  // a boat leg (c.boat, issue #82).
+  // a boat leg (c.boat, issue #82). With `fare` (fares()), it also carries what a seat costs on its road (c.fare).
   // A circle in one of the map's zones ("zones", HusbandOutWorld M29 and M31) rolls that zone's table instead of its
   // road's: the desert's edge, the yellow circles round the golden open desert (Deovandski, 2026-12-22), rolls The
   // Desert's Edge; a sea circle rolls Sea & Islands, a lake or river circle Lakes & Rivers and a Cruro swamp circle (deep green) Cruro
   // Swamps & Sanbi Coast (Deovandski, 2026-12-22).
   // With `data` (the campaign's parsed tables), such a circle gets that region as its own.
-  function attachDanger(w, res, list, data) {
+  function attachDanger(w, res, list, data, fare) {
     if (!w || !Array.isArray(w.routes) || !res || !Array.isArray(list)) return 0;
     const dangers = (w.danger && w.danger.circles) || {};
     const looks = new Map((w.circles || []).map((x) => [x.id, x.look]));
@@ -150,6 +162,7 @@
       const region = data && ZONE_TABLES[z.id] ? regionId(data, ZONE_TABLES[z.id]) : "";
       if (region && Array.isArray(z.ids)) z.ids.forEach((id) => zoneOf.set(id, region));
     });
+    const mainRoads = new Set(fare ? fare.main_roads.map(([a, b]) => pairKey(a, b)) : []);
     let i = 0, found = 0;
     res.legs.forEach((l) => {
       const r = w.routes.find((x) => sameRoad(x, l));
@@ -159,7 +172,10 @@
         const band = n != null && w.danger ? hashBand(w, n) : null;
         if (!c) continue;
         if (n != null) c.n = n;
-        if (n != null && BOAT_LOOKS.includes(looks.get(n))) { c.boat = true; found++; }
+        if (n != null && BOAT_LOOKS.includes(looks.get(n))) {
+          c.boat = true; found++;
+          if (fare) c.fare = mainRoads.has(pairKey(l.from, l.to)) ? fare.main : fare.other;
+        }
         if (Array.isArray(d) && (d.length === 2 || d.length === 3)) { c.danger = d.map((x) => clampLevel(x)); found++; }
         if (band) c.hash = band;
         if (n != null && zoneOf.has(n)) { c.region = zoneOf.get(n); found++; }
@@ -180,7 +196,7 @@
   // The LayerMap component's script and stylesheet, loaded the first time the map page opens (VW.loadOnce).
   const layerMap = () => VW.loadOnce("LayerMap", WORLD.js, WORLD.css);
 
-  VW.routes = { places, find, toCircles, describe, regionId, MAP, viewerText, world, circleIds, attachDanger, dangerLevel };
+  VW.routes = { places, find, toCircles, describe, regionId, MAP, viewerText, world, fares, circleIds, attachDanger, dangerLevel };
   // The route picked on the travel map page.
   const picked = (data) => { const r = store.state.mapRoute; return find(data, r.from, r.to); };
 

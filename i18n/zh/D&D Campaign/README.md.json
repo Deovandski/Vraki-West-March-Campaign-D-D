@@ -25,7 +25,7 @@
  },
  "22c41f087f9d": {
   "en": "Fauna and beast stat blocks gained regions, a few fixes (\"Monica\" → Monika), and new entries (Shapeshifter, Trunk People, Nari Worm, Flinga, Bruntos, White Roundies, Hash template), plus guards and bandits.",
-  "t": "动物和魔兽的数据卡加上了地区，做了几处修正（“Monica”→莫妮卡），并新增了条目（变形者、特朗克皮普尔、纳里沃姆、弗林加、布伦托斯、怀特朗迪斯、哈什模板），还有卫兵和强盗。"
+  "t": "动物和魔兽的数据卡加上了地区，做了几处修正（“Monica”→莫妮卡），并新增了条目（谢普希夫特、特朗克皮普尔、纳里沃姆、弗林加、布伦托斯、怀特朗迪斯、哈什模板），还有卫兵和强盗。"
  },
  "243b22d2db0d": {
   "en": "The pitch for players",
@@ -97,7 +97,7 @@
  },
  "78916cae64ba": {
   "en": "Soul Points, nari stones, sigil rings, casting, miscasts",
-  "t": "灵魂点数、纳里石、西吉尔戒指、施法、施法失误"
+  "t": "灵魂点数、纳里石、印戒、施法、施法失误"
  },
  "7ad96484b6f8": {
   "en": "Travel uses **circles and a pace knob** instead of distances, Egua speeds and load math.",
@@ -129,7 +129,7 @@
  },
  "99f71fd1e62e": {
   "en": "Added rules for soul energy, sigil rings, nari gels, revival debt, ranks, quests, events, factions and dangerous places.",
-  "t": "新增了灵魂能量、西吉尔戒指、纳里凝胶、复活债、级别、委托、事件、派系和危险之地的规则。"
+  "t": "新增了灵魂能量、印戒、纳里凝胶、复活债、级别、委托、事件、派系和危险之地的规则。"
  },
  "9f24b4a15ad7": {
   "en": "[Stat Blocks](Stat%20Blocks)",
@@ -137,7 +137,7 @@
  },
  "a1a1dd91c6bf": {
   "en": "[Soul Energy, Interfaces & Sigil Rings](03%20-%20Soul%20Energy,%20Interfaces%20&%20Sigil%20Rings.md)",
-  "t": "[灵魂能量、界面与西吉尔戒指](03%20-%20Soul%20Energy,%20Interfaces%20&%20Sigil%20Rings.md)"
+  "t": "[灵魂能量、界面与印戒](03%20-%20Soul%20Energy,%20Interfaces%20&%20Sigil%20Rings.md)"
  },
  "a34c7942af55": {
   "en": "**Players drive.** Before a session, the players pick a **quest** from the board (or a rumor, a ruin, a spot on the map they want to explore) and tell the DM. The DM preps that.",

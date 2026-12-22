@@ -7,16 +7,16 @@ Introduced by the Prosperity Treaty (Section 3). **Bartering between treaty citi
 |---|---|---|
 | **Pearl** | base unit | Food and beer, a hostel bed, a wagon ride, used clothes, paper and ink, cheap gear, weak nari gels |
 | **Amethyst** | 50 pearls | A nari stone, household goods, average gear, decent lodging with breakfast, maps, most nari gels, sigil rings, a tamed Winga, a badge |
-| **Aquamarine** | 10 amethysts = 500 pearls | Custom/good gear, a young tamed Egua, a tamed Big Winga, guarded travel, fancy hotels, fundamental school, some people's life savings |
-| **Sapphire** | 10 aquamarines = 5,000 pearls | An adult tamed Egua, property, founding a guild, lifelong contracts, specialized school |
+| **Aquamarine** | 10 amethysts = 500 pearls | Custom/good gear, a young tamed Egua, a Big Winga egg, guarded travel, fancy hotels, fundamental school, some people's life savings |
+| **Sapphire** | 10 aquamarines = 5,000 pearls | An adult tamed Egua, an adult tamed Big Winga, property, founding a guild, lifelong contracts, specialized school |
 
 Pearls are harvested by Cruros in Sanbi's swamps; the gems are mined ~1 km deep in the mountains between Flatland and Blood.
 
-**What a day looks like:** a Gyut berry picker earns about **1 pearl per kg** (30–60 minutes of work). A newcomer working a 12-hour day might spend 5 pearls on dinner and cheap beer, 5 on a hostel bed, and save 2. **Carbey** grass sets the base value of a pearl.
+**What a day looks like:** a Gyut berry picker earns about **1 pearl per kg** (30–60 minutes of work). A newcomer working a 12-hour day might spend 5 pearls on dinner and cheap beer and save the rest: a hostel bed (about 10) takes nearly a whole day's pay. **Gyut** is what the pearl is anchored to: 1 pearl a kg.
 
 ## Price list (approximate, in pearls unless noted)
 **Living**
-- Hostel bed: ~5 · Cheap meal + beer: ~5 · Bread bowl (eat it, then give it to the poor): 0–2
+- Hostel bed: ~10 · Cheap meal + beer: ~5 · Bread bowl (eat it, then give it to the poor): 0–2
 - Fost lamp (glows for ~a year in salt water): ~20
 - Tibou soap ~5 · Bagarisa-fur toothbrush ~12 · Toothpaste ~9 · Water pull-gate handle ~20
 - Ice preserver (fridge): 1 amethyst (wood/clay) or 1 aquamarine (iron)
@@ -53,15 +53,19 @@ The farther goods travel, the more they cost. Goods are grouped by how much dist
 
 ## Trade regions
 The treaty bans mass production of goods unless a region holds a **comparative advantage** granted by Forway (renewed every 5 years, with price ceilings and quotas). Forway sits in every region.
-- **Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath): flora and fauna.
-- **Gandew region** (Gandew, Flatland, Sundeath): minerals, Wooly products, chitin.
+- **Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath, Ganyrami, Cocona Island, Midridge): flora and fauna.
+- **Gandew region** (Gandew, Flatland, Sundeath, Fuhrair, Old Fuhrair): minerals, Wooly products, chitin.
 - **Sanbi region** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, Endlessboil, Sandwich, Cruro, Aldemeri): Sanbi fish, fish meal, fish oil, salt.
-- **Tolerideme region** (Tolerideme, Waterfall, Wingarest; it ends right at the cliff, so not Tastyleaf): Domar Carbey, Wood People goods, Wingas, booze.
+- **Tolerideme region** (Tolerideme, Waterfall, Wingarest, Bahyum; it ends right at the cliff, so not Tastyleaf): Domar Carbey, Wood People goods, Wingas, booze. Tolerideme holds the advantage on beer, but Forway gave Sanbi an exemption for its own **Sanbi Beer**, for its uniqueness.
 
 ## Taxes
 Forway cities pay 20% of their wealth, villages 15%, kingdoms 10%. A city or village whose debt to Forway reaches 50% of its estimated output gets a Forway battalion and new leaders.
 
 ## Banking
-Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds). Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.
+Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds): roughly 3% interest a day on 50 to 200 pearls, with Forway taking 70% of whatever you sell until it's paid. Let one go bad and your badge is flagged, your belongings are seized, and Forway takes 90% of everything you earn. Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.
 
-Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, but interest is added daily: about 7% a day around Sanbi, more the farther you go. Deadlines are short, and the debt is paid to a shark in the region it was taken in.
+Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, and make it sound like no problem: 100 to 500 pearls, due in 30 days, at 4% a day around Sanbi, 4.5% around Tolerideme, 5% around Freeish and 5.5% around Gandew. It compounds. The debt is paid to a shark in the region it was taken in.
+- **Buying a month:** pay a fifth of what you owe and the deadline moves a month. The next time it's two fifths, then three, then four, and the rest keeps growing.
+- **Begging by Winga mail:** a shark is tolerant at the start, but a yes only gives about 5 days, adds 10% to the debt (20% the second time, and so on), and gets harder to get.
+- **Another shark** may take the debt over at a discount. Do that a few times and the sharks start to talk: it all becomes one debt that any of them collects.
+- **Late?** They go after your family, and hold them until every shark is paid.

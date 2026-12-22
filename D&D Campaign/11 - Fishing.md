@@ -57,7 +57,7 @@ A bait lasts one shift. Bait prices are the DM's: a pearl or two a bucket or jar
 | **Bozumola** | 150 to 300 cm (and as tall) | At night | summer ×1.3, winter ×0.7 | 30 to 200 pearls for one |
 | **Dock Sanbi** | 25 to 45 cm | Day and night | same all year | 1 to 4 pearls for one |
 | **Dugoshi** | 150 to 300 cm | By day | spring ×1.2, winter ×0.8 | 50 to 250 pearls for one |
-| **Fihi** *(stat block)* | 80 to 300 cm | Day and night | winter ×1.2 | — |
+| **Fihi** *(stat block)* | 80 to 300 cm | Day and night | winter ×1.2 | 8 to 20 pearls for one |
 | **Galokamp** | 6 to 15 cm | By day | summer ×1.2 | 1 pearl for one dead, 5 to 30 for a good fighter alive |
 | **Gufajira** | 12 to 25 m | Seen by day; it can't be caught with a rod: whalers hunt it, rarely | — | 2,000 to 8,000 pearls for one (to a whale crew) |
 | **Hotasol** | 10 to 25 cm | By day, and at dusk when it glows | spring ×1.2, summer ×1.4, winter ×0.6 | 1 to 2 pearls for one |
@@ -73,13 +73,13 @@ A bait lasts one shift. Bait prices are the DM's: a pearl or two a bucket or jar
 | **Ormorea** | 100 to 250 cm | At night | summer ×1.2, winter ×0.8 | 6 to 40 pearls for one |
 | **Piraspa** | 15 to 30 cm | By day | summer ×1.5 (low water), winter ×0.7 | 1 to 3 pearls for one |
 | **Piratu** | 150 to 300 cm | By day | summer ×1.2 (low water), spring ×0.8 (floods) | 60 to 400 pearls for one |
-| **Ptaina** *(stat block)* | about 45 cm (its picture) | — | — | — |
+| **Ptaina** *(stat block)* | 50 to 120 cm | — | — | 4 to 80 pearls for one |
 | **Rakili** | 8 to 20 cm | By day | spring ×1.5 (after the rains), summer ×0.6 | 1 pearl for a handful |
 | **Rusiara** | 60 to 140 cm | At dusk and at night | spring ×1.2, summer ×1.2, winter ×0.7 | 20 to 80 pearls for one |
 | **Sabala** | 20 to 45 cm | By day | summer ×1.3, winter ×0.8 | 1 to 2 pearls for one |
 | **Salauo** | 15 to 40 cm | Day and night | same all year | 6 to 20 pearls for one (few go up the mountain to fish) |
 | **Samiena** | 150 to 350 cm | At night | same all year | 10 to 60 pearls for one (for the parts; nobody eats it) |
-| **Sanbi** *(stat block)* | 40 to 110 cm | Day and night | spring ×0.9, winter ×1.4 | — |
+| **Sanbi** *(stat block)* | 40 to 110 cm | Day and night | spring ×0.9, winter ×1.4 | 10 to 25 pearls for one |
 | **Seijau** | 60 to 180 cm | Day and night | winter ×1.5, fall ×1.2, summer ×0.6 | 8 to 70 pearls for one |
 | **Selazara** | 100 to 200 cm | By day | winter ×1.3, summer ×0.8 | 30 to 120 pearls for one (the fur is worth most of it) |
 | **Serrame** | 100 to 300 cm (with its saw) | By day | summer ×1.3, winter ×0.6 | 20 to 150 pearls for one |
@@ -109,9 +109,9 @@ Each water's table lists the fish that live there; a fish that is "also" found t
 
 | d100 | Fish | Bites |
 |---|---|---|
-| 01–43 | Nykuma | At night |
-| 44–86 | Trutawa | By day |
-| 87–00 | Fihi *(also)* | Day and night |
+| 01–33 | Nykuma | At night |
+| 34–67 | Trutawa | By day |
+| 68–00 | Fihi | Day and night |
 
 ### Fost Run
 *Fresh water · Hash band 5 (Rarest).* The river from the fall at Waterfall down to Fostwater's harbor.

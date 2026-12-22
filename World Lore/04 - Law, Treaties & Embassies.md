@@ -36,11 +36,11 @@ Applies in every Forway territory; kings may override it inside their kingdoms.
 - **Ganyrami:** nobody reports anything; you sort it out yourself.
 
 ## Gandew Duel Rights (~375 A.G.)
-- Held in the Low, Medium or High Pit with **at least ten witnesses**. Both duelists state why they fight and what they win or lose. In **marriage duels**, the woman attacks first; win = lifelong bond.
-- A witness **checks** each duelist by smelling them and tasting the vein junction at the base of the fingers. Any mind- or body-altering effect must be declared. Fleeing or postponing = loss, punishable by death.
+- Held in the Low, Medium or High Pit with **at least ten witnesses**. Both duelists state why they fight and what they win or lose. In **marriage duels**, the woman attacks first, and a win is a lifelong bond. So is a draw: both still standing after the agreed rounds.
+- A witness **checks** each duelist by smelling them and tasting the vein junction at the base of the fingers. Any mind- or body-altering effect must be declared, and both duelists and the witnesses must agree to go on. Fleeing or postponing = loss, punishable by death.
 - Duelists start 10 Adi apart. The **attacker** moves and strikes with physical weapons only; the **defender** must stand still, take the hit, and may counter without moving. Roles swap every turn. No healing.
-- Last one breathing wins and **must revive the loser**, who must honor the terms or be executed (the body goes to the winner).
-- **King-Fest:** only natural-born Darfaries; the king is healed between bouts; to take the throne you must rip out both of the dead king's tusks.
+- Last one breathing wins and **must revive the loser**, who must honor the terms or be executed (the body goes to the winner). A winner who refuses to revive the loser is executed too.
+- **King-Fest:** only natural-born Darfaries; the king is healed between bouts; to take the throne you must rip out both of the king's tusks (killing him is allowed, not required).
 
 ## Embassies
 Every kingdom and major city has a **seven-story embassy**: dark stone, accents in the four kingdoms' colors (**red, orange, blue, green**), nari-glass, a black fence and a moat. Embassy grounds are **Forway soil** even inside a kingdom. They're patrolled by **Big Wingas** (guards transformed with nari gel), and ordinary Wingas fly the mail.
@@ -50,13 +50,13 @@ Every kingdom and major city has a **seven-story embassy**: dark stone, accents 
 - **Services:** badges, Winga courier, banking, loans, revival, guild registration, contracts, storage, quests, news.
 
 ## Badges
-- Official ID and proof of citizenship. **One badge per soul.** Made of greenish **soul wood**; four corner balls (pearl for citizens, or your adventurer rank's gem). Front: name, city, guild. A thermometer-like gauge shows your current **Soul Energy**, visible only to you (your blood and ground nari are sealed inside). Back: the Forway logo. Smells of burnt wood when new.
+- Official ID and proof of citizenship. **One badge per soul.** Made of greenish **soul wood**; four corner balls (iron for citizens, or your adventurer rank's ball, starting at pearl). Front: name, city, guild. A thermometer-like gauge shows your current **Soul Energy**, visible only to you (your blood and ground nari are sealed inside). Back: the Forway logo. Smells of burnt wood when new.
 - **Black wood badges** mark officials and kingdom representatives.
 - Blood samples are flown to Forway's **central soul repository**, so a badge can't be duplicated and a mangled corpse can still be identified.
 - Cost: **1 amethyst**. Plenty of poor folk never get one — and without one you can't use embassy services.
 
 ### Names
-Everyone born after 671 A.G. is registered as **NAME PLACE GUILD** — e.g., *Magi Blood Blue-Flower-Red-Bone*. There are no surnames: **guilds are families**. If your guild is "CITY-GUILD" and you live in that city, the city is dropped (*Itagiba Sanbi Royal*). No guild? Just name and place. Sanbians can change their names whenever they like.
+Everyone born after 680 A.G. is registered as **NAME PLACE GUILD** — e.g., *Magi Blood Blue-Flower-Red-Bone*. There are no surnames: **guilds are families**. If your guild is "CITY-GUILD" and you live in that city, the city is dropped (*Itagiba Sanbi Royal*). No guild? Just name and place. Sanbians can change their names whenever they like.
 
 ## Contracts
 - Signed in **blood**, mixed with nari. To verify, press the signer's badge to the signature: the thumb spot lights up if it matches.
@@ -70,6 +70,8 @@ Everyone born after 671 A.G. is registered as **NAME PLACE GUILD** — e.g., *Ma
   2. **Local Warning** (1 amethyst): the quest board; announced at Monnalow. All quests are posted here.
   3. **Kingdom Alert** (1 aquamarine): shouted across the kingdom's cities and villages to gather every adventurer.
   4. **Emergency** (1 sapphire): invasion-level, or any payer's hostage or kingdom-scale case. Nobody has paid for one since Forway was established. Requires housing, feeding and arming 100 adventurers within 3 days.
+
+A Kingdom Alert can't be taken back quietly: the embassy can only play it down, and whoever posted it has to announce the withdrawal in public.
 
 ## Signal smoke (Forway-official colors)
 **Red** = help · **Cyan** = conquered/complete · **Green** = safe/go ahead · **Yellow** = retreat. Misuse is punished. Bandits fake them to set traps.

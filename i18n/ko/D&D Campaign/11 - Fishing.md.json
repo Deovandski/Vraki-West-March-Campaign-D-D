@@ -13,7 +13,7 @@
  },
  "05fe7708f4d6": {
   "en": "**On a success,** roll on the water's table for one catch, and one more for every 5 the check beat the DC by. **On a failure,** nothing bites; fail by 5 or more and something took the bait (in the Cruro Swamps, a Topiela).",
-  "t": "**성공하면** 그 수역의 표에서 한 마리를 굴리고, 판정이 DC를 5 넘길 때마다 한 마리 더. **실패하면** 아무것도 물지 않는다. 5 이상 차이로 실패하면 무언가가 미끼를 채 간다(크루로 늪지에서는 토피엘라)."
+  "t": "**성공하면** 그 수역의 표에서 한 마리를 굴리고, 판정이 DC를 5 넘길 때마다 한 마리 더. **실패하면** 아무것도 물지 않는다. 5 이상 차이로 실패하면 무언가가 미끼를 채 간다(크루로 늪에서는 토피엘라)."
  },
  "0703d730ae0c": {
   "en": "**Make a Wisdom (Survival) check**, adding your proficiency bonus if you're proficient with fishing tackle. In snow or freezing weather your hands and line stiffen: disadvantage, unless the reel has **Rakuja Gel** on it (Tier I) or your hands do (Tier II).",
@@ -265,7 +265,7 @@
  },
  "37ee697becd5": {
   "en": "Midwater",
-  "t": "미드워터"
+  "t": "가운데 물"
  },
  "3a199191bdeb": {
   "en": "Bozumola *(also)*",
@@ -293,7 +293,7 @@
  },
  "3ca881942a43": {
   "en": "Cruro Swamps",
-  "t": "크루로 늪지"
+  "t": "크루로 늪"
  },
  "3cad4f80d13e": {
   "en": "Going fishing",
@@ -313,7 +313,7 @@
  },
  "41d62fdd276a": {
   "en": "*Salt water · Hash band 4 (Rare).* Where the Shared Delta meets Midwater, off Winga Beak.",
-  "t": "*바닷물 · 해시 단계 4(드묾).* 셰어드 델타가 미드워터와 만나는 곳, 윙가 비크 앞바다."
+  "t": "*바닷물 · 해시 단계 4(드묾).* 함께 쓰는 삼각주가 가운데 물과 만나는 곳, 윙가 비크 앞바다."
  },
  "4252471f2ff9": {
   "en": "Magatum",
@@ -321,7 +321,7 @@
  },
  "43a2754a471b": {
   "en": "Deltamouth",
-  "t": "델타마우스"
+  "t": "삼각주 어귀"
  },
  "4416f30418be": {
   "en": "2 to 5 pearls for one (and whatever's inside)",
@@ -341,7 +341,7 @@
  },
  "46d4bb361d37": {
   "en": "**Ice Fishing Season** *(Pearl)* — A Nari Gel shop wants Zanfuku eyes from the Blood Lakes in winter (ice fishing season) for its night-sight gel. Rakuja Gel recommended. 50 pearls + a jar of the gel.",
-  "t": "**얼음낚시철** *(펄)* — 나리 젤 가게가 야간 시야 젤을 만들려고 겨울(얼음낚시철)에 블러드 호수들의 잔후쿠 눈을 원한다. 라쿠자 젤 권장. 50 펄 + 그 젤 한 병."
+  "t": "**얼음낚시철** *(펄)* — 나리 젤 가게가 야간 시야 젤을 만들려고 겨울(얼음낚시철)에 피의 호수들의 잔후쿠 눈을 원한다. 라쿠자 젤 권장. 50 펄 + 그 젤 한 병."
  },
  "4769c1831d6c": {
   "en": "Kumurso *(also)*",
@@ -389,11 +389,11 @@
  },
  "52db450861f5": {
   "en": "**Whale Hand** *(Aquamarine)* — A whale crew is hiring for a Gufajira in Newland Crossing. It can't be caught with a rod; whalers hunt it, rarely. A share of 2,000 to 8,000 pearls.",
-  "t": "**고래잡이 일손** *(아쿠아마린)* — 포경선이 뉴랜드 항로의 구파지라를 잡을 사람을 구한다. 낚싯대로는 잡을 수 없고, 포경선이 드물게 사냥한다. 2,000–8,000 펄 중의 몫."
+  "t": "**고래잡이 일손** *(아쿠아마린)* — 포경선이 뉴랜드 나루의 구파지라를 잡을 사람을 구한다. 낚싯대로는 잡을 수 없고, 포경선이 드물게 사냥한다. 2,000–8,000 펄 중의 몫."
  },
  "537e23c862e6": {
   "en": "The dark blue trenches (mid-Midwater, Otherside Strait, Newland Crossing); you need a boat",
-  "t": "짙은 파랑의 해구(미드워터 한가운데, 아더사이드 해협, 뉴랜드 항로). 배가 필요하다"
+  "t": "짙은 파랑의 해구(가운데 물 한가운데, 건너편 해협, 뉴랜드 나루). 배가 필요하다"
  },
  "53fe66d3feb2": {
   "en": "about 45 cm (its picture)",
@@ -461,7 +461,7 @@
  },
  "63fbf73ce339": {
   "en": "Aldemeri Reach",
-  "t": "알데메리 해역"
+  "t": "알데메리 물길"
  },
  "642cc771d637": {
   "en": "**Salauo**",
@@ -541,7 +541,7 @@
  },
  "7350ef2828f4": {
   "en": "Shared Delta",
-  "t": "셰어드 델타"
+  "t": "함께 쓰는 삼각주"
  },
  "74249d5179ca": {
   "en": "Ambiru *(also)*",
@@ -601,7 +601,7 @@
  },
  "80c6a2d9fb1f": {
   "en": "Boiling Lake",
-  "t": "보일링 호수"
+  "t": "끓는 호수"
  },
  "8118f453415d": {
   "en": "Serrame",
@@ -613,7 +613,7 @@
  },
  "830b334c8fba": {
   "en": "**Bait Run** *(Pearl)* — A Forkwaters fishing village needs Hotasol Bait, sold only at Deltacross's docks. Bring three jars back before it spoils. 30 pearls.",
-  "t": "**미끼 심부름** *(펄)* — 포크워터스의 어촌에 델타크로스 부두에서만 파는 호타솔 미끼가 필요하다. 상하기 전에 세 병을 가져와라. 30 펄."
+  "t": "**미끼 심부름** *(펄)* — 갈래물의 어촌에 델타크로스 부두에서만 파는 호타솔 미끼가 필요하다. 상하기 전에 세 병을 가져와라. 30 펄."
  },
  "84533011096c": {
   "en": "Seijau *(also)*",
@@ -621,7 +621,7 @@
  },
  "84bde138e938": {
   "en": "*Salt water · Hash band 4 (Rare).* The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
-  "t": "*바닷물 · 해시 단계 4(드묾).* 포웨이 해안, 셰어드 델타, 트라이앵글 섬 사이의 큰 만."
+  "t": "*바닷물 · 해시 단계 4(드묾).* 포웨이 해안, 함께 쓰는 삼각주, 트라이앵글 섬 사이의 큰 만."
  },
  "84e4f3f52168": {
   "en": "Adult size",
@@ -729,7 +729,7 @@
  },
  "960557a63a2d": {
   "en": "Forkwaters",
-  "t": "포크워터스"
+  "t": "갈래물"
  },
  "963ab7cdd320": {
   "en": "Selazara",
@@ -761,7 +761,7 @@
  },
  "9a95ddc816df": {
   "en": "Otherside Strait",
-  "t": "아더사이드 해협"
+  "t": "건너편 해협"
  },
  "9ab0e93915b0": {
   "en": "Mostly at night, and by day too",
@@ -829,7 +829,7 @@
  },
  "a48238ffbff5": {
   "en": "Blood Lakes",
-  "t": "블러드 호수들"
+  "t": "피의 호수들"
  },
  "a5a8bf815269": {
   "en": "**Season.** The fish list gives how often each fish bites next to a normal day, by season (the Vraki months are the seasons: Asa spring, Paulin summer, Moacir fall, Adrian winter). At **×1.2 or more** it bites well: when it's caught, catch one more. At **×0.8 or less** it bites poorly: reroll it once, and keep the second roll whatever it is.",
@@ -849,7 +849,7 @@
  },
  "a820ccca68df": {
   "en": "*Fresh water · Hash band 1 (Most).* The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater.",
-  "t": "*민물 · 해시 단계 1(가장 많음).* 히푸나 주변의 푸르스름한 호수들. 루크웜 호수 위쪽 끝에서 배드워터까지."
+  "t": "*민물 · 해시 단계 1(가장 많음).* 히푸나 주변의 푸르스름한 호수들. 미지근한 호수 위쪽 끝에서 나쁜 물까지."
  },
  "a8b2c71c0908": {
   "en": "Trutawa",
@@ -869,7 +869,7 @@
  },
  "acbef059a69c": {
   "en": "Lukewarm Lake",
-  "t": "루크웜 호수"
+  "t": "미지근한 호수"
  },
  "acd65ac2ad6f": {
   "en": "Bays and near the coast (the pale blue on the map)",
@@ -985,7 +985,7 @@
  },
  "c7d87068e402": {
   "en": "Eastreach",
-  "t": "이스트리치"
+  "t": "동쪽 물길"
  },
  "c836bf0df3f4": {
   "en": "30 to 250 pearls for one",
@@ -1061,7 +1061,7 @@
  },
  "d083551fc6df": {
   "en": "*Fresh water · Hash band 2 (Often).* Between Flatland and Bahyum; its north end reaches toward Fuhrair and Hifuna.",
-  "t": "*민물 · 해시 단계 2(자주).* 플랫랜드와 바혐 사이. 북쪽 끝은 푸레어와 히푸나 쪽으로 뻗는다."
+  "t": "*민물 · 해시 단계 2(자주).* 플랫랜드와 바흄 사이. 북쪽 끝은 푸레어와 히푸나 쪽으로 뻗는다."
  },
  "d0a6d1a3cc86": {
   "en": "Day and night (the young; the big ones are left alone)",
@@ -1089,7 +1089,7 @@
  },
  "d6b5e2dcfdb1": {
   "en": "Newland Crossing",
-  "t": "뉴랜드 항로"
+  "t": "뉴랜드 나루"
  },
  "d7f1e9e6be52": {
   "en": "**Trutawa**",
@@ -1113,7 +1113,7 @@
  },
  "d9d89af754d9": {
   "en": "Badwater",
-  "t": "배드워터"
+  "t": "나쁜 물"
  },
  "db899b45a6a0": {
   "en": "By day, best at dawn and dusk",
@@ -1153,7 +1153,7 @@
  },
  "e501e1e86d01": {
   "en": "Stormwater",
-  "t": "스톰워터"
+  "t": "폭풍 물"
  },
  "e60638c0cdbd": {
   "en": "30 to 80 cm",
@@ -1213,7 +1213,7 @@
  },
  "f0d32f8f4be0": {
   "en": "Luchuka, Rusiara, Botoruka and Tarukapa, and Fihi on Lukewarm Lake",
-  "t": "루추카, 루시아라, 보토루카, 타루카파, 그리고 루크웜 호수의 피히"
+  "t": "루추카, 루시아라, 보토루카, 타루카파, 그리고 미지근한 호수의 피히"
  },
  "f18e04607c74": {
   "en": "6 to 15 cm",
@@ -1265,7 +1265,7 @@
  },
  "f891818c2a9c": {
   "en": "Fogwater",
-  "t": "포그워터"
+  "t": "안개 물"
  },
  "f8e232d7a050": {
   "en": "Day and night",

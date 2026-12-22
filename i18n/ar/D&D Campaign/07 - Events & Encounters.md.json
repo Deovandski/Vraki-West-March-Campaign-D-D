@@ -25,7 +25,7 @@
  },
  "02e713f624ab": {
   "en": "Hifuna Lakes (around Hifuna) and Badwater (the ocean east of Hifuna)",
-  "t": "بحيرات هيفونا (حول هيفونا) وباد ووتر (المحيط شرق هيفونا)"
+  "t": "بحيرات هيفونا (حول هيفونا) والمياه الرديئة (المحيط شرق هيفونا)"
  },
  "05c50fc377f3": {
   "en": "Hifuna People grove (1d2)",
@@ -173,7 +173,7 @@
  },
  "24fe06821a24": {
   "en": "Lukewarm Lake, the Cruro Swamps (Sanbi to Tastyleaf), Eastreach (the east coast from the Aldemeri headland up to Tastyleaf)",
-  "t": "بحيرة لوكوورم، ومستنقعات كرورو (من سانبي إلى تيستي ليف)، وإيست ريتش (الساحل الشرقي من رأس ألديميري حتى تيستي ليف)"
+  "t": "البحيرة الفاترة، ومستنقعات كرورو (من سانبي إلى تيستي ليف)، والمياه الشرقية (الساحل الشرقي من رأس ألديميري حتى تيستي ليف)"
  },
  "25840c471123": {
   "en": "Sea fog: Survival DC 13 or +1 day",
@@ -285,7 +285,7 @@
  },
  "42ac971f5d83": {
   "en": "Tolerideme Sea (the lakes on the plateau), the Forkwaters (the rivers west and south of Forway), Newland Crossing (the open ocean east)",
-  "t": "بحر توليريديمي (البحيرات فوق الهضبة)، وفورك ووترز (الأنهار غرب فورواي وجنوبها)، ومعبر نيولاند (المحيط المفتوح شرقًا)"
+  "t": "بحر توليريديمي (البحيرات فوق الهضبة)، والمياه المتفرّعة (الأنهار غرب فورواي وجنوبها)، ومعبر نيولاند (المحيط المفتوح شرقًا)"
  },
  "4307ec5cc167": {
   "en": "Culuim (1d4) in the shallows (the Freeish lakes and Sweetlake)",
@@ -405,7 +405,7 @@
  },
  "65eef095381a": {
   "en": "Lakes & Rivers (by boat: up the Forkwaters from Deltacross, Fost Run by Waterfall, and the lakes)",
-  "t": "البحيرات والأنهار (بالقارب: صعودًا في فورك ووترز من دلتاكروس، وجدول فوست عند ووترفول، والبحيرات)"
+  "t": "البحيرات والأنهار (بالقارب: صعودًا في المياه المتفرّعة من دلتاكروس، ومجرى فوست عند ووترفول، والبحيرات)"
  },
  "666e518fa908": {
   "en": "Sand blows in off the desert, weaker than out in the open: lost for half a day unless DC 12 Survival",
@@ -513,7 +513,7 @@
  },
  "8eb3c5edd04e": {
   "en": "**When:** in a region whose table has bandits (The Plains, Delta & Sanbi Forests, Buhraies Plains, Cruro Swamps & Sanbi Coast), when the event roll comes up a sign or omen, roll a d6. On a **1**, the sign is this camp. It's rare on purpose: about once in every 36 event rolls there. The DM can also place it after a bandit row on the region table, as what the bandits left behind.",
-  "t": "**متى:** في منطقة في جدولها قطّاع طرق (السهول، غابات الدلتا وسانبي، سهول بورايس، مستنقعات كرورو وساحل سانبي)، حين تأتي رمية الحدث علامة أو نذيرًا، ارمِ d6. على **1** تكون العلامة هذا المخيم. نادر عن قصد: نحو مرة كل 36 رمية حدث هناك. ويمكن لمدير اللعبة أيضًا أن يضعه بعد صف قطّاع الطرق في جدول المنطقة، كأنه ما تركوه وراءهم."
+  "t": "**متى:** في منطقة في جدولها قطّاع طرق (السهول، غابات الدلتا وسانبي، سهول البورايس، مستنقعات كرورو وساحل سانبي)، حين تأتي رمية الحدث علامة أو نذيرًا، ارمِ d6. على **1** تكون العلامة هذا المخيم. نادر عن قصد: نحو مرة كل 36 رمية حدث هناك. ويمكن لمدير اللعبة أيضًا أن يضعه بعد صف قطّاع الطرق في جدول المنطقة، كأنه ما تركوه وراءهم."
  },
  "8f0b0216d31e": {
   "en": "Flinga circling low — and something small and wooden riding it",
@@ -553,7 +553,7 @@
  },
  "96ab692f0950": {
   "en": "Freeish Bay, the Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, the Whiteland Sea. **Fost Run: never**, the Fost stones keep Hash fish out",
-  "t": "خليج فريئيش، وبحيرات بلاد، وسويت ليك، وخليج غانيرامي، وستورم ووتر، وبحر وايتلاند. **جدول فوست: أبدًا**، فأحجار فوست تُبعد أسماك الهاش"
+  "t": "خليج فريئيش، وبحيرات الدم، وسويت ليك، وغانيرامي باي، ومياه العواصف، وبحر وايت لاند. **مجرى فوست: أبدًا**، فأحجار فوست تُبعد أسماك الهاش"
  },
  "99397a06f8be": {
   "en": "Half-Cruro recruiters negotiating with a frightened Cruro",
@@ -561,7 +561,7 @@
  },
  "9a286af2af41": {
   "en": "Fost stones glinting on the bed of Fost Run: the reason no Hash fish swim here",
-  "t": "أحجار فوست تلمع في قاع جدول فوست: السبب في أن لا أسماك هاش تسبح هنا"
+  "t": "أحجار فوست تلمع في قاع مجرى فوست: السبب في أن لا أسماك هاش تسبح هنا"
  },
  "a02fc7fd512f": {
   "en": "**4–5, the bandits come back:** they were only gone to fetch help. Use that region's bandit row (Blue Wozens, Beer Balls or Wood People bandits), arriving while the party is busy with the packs. If anyone kept watch, a DC 13 Wisdom (Perception) check hears them coming.",
@@ -605,7 +605,7 @@
  },
  "abe70fc7d93b": {
   "en": "Ptaina in the Shared Delta scrambling every compass",
-  "t": "بتاينا في دلتا شيرد تربك كل البوصلات"
+  "t": "بتاينا في الدلتا المشتركة تربك كل البوصلات"
  },
  "ac3baf674787": {
   "en": "Fake green signal smoke ahead (bandit trap)",
@@ -717,7 +717,7 @@
  },
  "d517e31f6555": {
   "en": "Buhraies Plains (Tolerideme, Bahyum, Wingarest, Waterfall and the Tolerideme Sea, up on the plateau)",
-  "t": "سهول بورايس (توليريديمي وباهيوم ووينغاريست وووترفول وبحر توليريديمي، فوق الهضبة)"
+  "t": "سهول البورايس (توليريديمي وباهيوم ووينغاريست وووترفول وبحر توليريديمي، فوق الهضبة)"
  },
  "d54bdca0a20e": {
   "en": "**Danger sets the range.** Every road circle on the [travel map](../Maps/README.md) has two danger levels from the lore, for **bandits** and **nature**: 1 Low, 2 Watch out, 3 High, and a **Hash band**, 1 Most to 5 Rarest (tick the Danger types layer to see them, or press a circle). The circle's highest level sets the encounter range:",
@@ -765,7 +765,7 @@
  },
  "e25e0397ba2b": {
   "en": "A giant Fihi nudges the boat (on Lukewarm Lake)",
-  "t": "فيهي عملاقة تنكز القارب (في بحيرة لوكوورم)"
+  "t": "فيهي عملاقة تنكز القارب (في البحيرة الفاترة)"
  },
  "e572bdfb2b55": {
   "en": "Walking Skin swarm drifting from Bahyum (2d4)",
@@ -793,11 +793,11 @@
  },
  "ee21ebde1971": {
   "en": "Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater (around Endlessfog), the Shared Delta, the Midridge Ponds (the ponds toward Sundeath), the Flatland Lakes (the ponds in Flatland's oasis), Boiling Lake",
-  "t": "خليج سانبي، ومياه ألديميري، وميد ووتر، ودلتاماوث، ومضيق أذرسايد، وفوغ ووتر (حول إندلس فوغ)، ودلتا شيرد، وبرك ميدريدج (البرك نحو صنديث)، وبحيرات فلاتلاند (البرك في واحة فلاتلاند)، وبحيرة بويلينغ"
+  "t": "خليج سانبي، ومياه ألديميري، والمياه الوسطى، ومصبّ الدلتا، ومضيق الضفة الأخرى، ومياه الضباب (حول إندلس فوغ)، والدلتا المشتركة، وبرك ميدريدج (البرك نحو صنديث)، وبحيرات فلاتلاند (البرك في واحة فلاتلاند)، والبحيرة المغلية"
  },
  "ee966cb8a983": {
   "en": "01–15 (band 2 by Lukewarm Lake; nearer Forway and Sanbi it's band 3 to 5)",
-  "t": "01–15 (المرتبة 2 عند بحيرة لوكوورم؛ وأقرب إلى فورواي وسانبي المراتب 3 إلى 5)"
+  "t": "01–15 (المرتبة 2 عند البحيرة الفاترة؛ وأقرب إلى فورواي وسانبي المراتب 3 إلى 5)"
  },
  "f02de34439ca": {
   "en": "White Roundies swim alongside (winter) — trade food for treasure",
@@ -813,7 +813,7 @@
  },
  "f716ae6da528": {
   "en": "Hifuna (Hifuna, and the Cruro Forests and Lukewarm Lake on the way up)",
-  "t": "هيفونا (هيفونا، وغابات كرورو وبحيرة لوكوورم في الطريق إليها)"
+  "t": "هيفونا (هيفونا، وغابات كرورو والبحيرة الفاترة في الطريق إليها)"
  },
  "f8b201f5b11a": {
   "en": "Hash Bagarisa (template)",

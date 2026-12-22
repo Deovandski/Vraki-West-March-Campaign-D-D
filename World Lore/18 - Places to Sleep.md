@@ -4,12 +4,12 @@ Every town has somewhere to sleep, and the main roads have road inns. The places
 
 | Tier | What it is | A night, per person |
 |---|---|---|
-| **Pearl** | A hostel or a cheap hotel | ~5 pearls |
+| **Pearl** | A hostel or a cheap hotel | ~10 pearls |
 | **Amethyst** | Average lodging, often with breakfast | ~1 amethyst |
 | **Aquamarine** | A fancier hotel | ~1 aquamarine |
 | **Sapphire** | The best there is: Forway, Tolerideme, Freeish, Sanbi and Gandew have one each | ~1 sapphire |
 
-The road inns are marked on the [travel map](../Maps/README.md) with the towns' landmarks. Rules for a night at an inn are in [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn).
+On the road, a better inn (amethyst and up) costs one and a half times the city's price. The road inns are marked on the [travel map](../Maps/README.md) with the towns' landmarks. Rules for a night at an inn are in [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn).
 
 ## Kingdoms
 

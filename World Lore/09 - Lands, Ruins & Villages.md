@@ -19,16 +19,18 @@ The wild between the cities is where West March parties earn their balls.
 - **Newland** (across the eastern sea) — a land of giant mammals ruled by **giant sloths**. Lots to explore and eat.
 - **Whiteland** (south pole) — home of the White Roundies. Nobody goes unless they're running from everyone.
 - **Sunland** — unexplored far north-west.
-- **Desert outposts** — the abandoned watchtowers dotting the desert between Gandew, Flatland and Sundeath.
+- **Sunpathing** — the way stations on the desert roads between Gandew, Flatland and Sundeath: seven towers. You reach one, see the next one's signal fire by night or mirror flash by day, and push on. The long last leg to Flatland has no tower, and it's the dangerous one.
 - **Woods that swallow people** — somewhere in the south, a forest where travelers vanish overnight without a trace (DM's choice).
 
 ## Villages
 **Forway villages:** Lakeeye (south-east of Forway, near Likenia), Likenia (west of Northpoint; a lighthouse), Long Bridge (a very long bridge on the Forway road; elder Tomanius), **Rebula** (walled village deep in the forest; wood carver Nailah and elder Severino).
-**Freeish region:** Banhia (to-go food stalls on the Deltacross road), Fiera's Hut (an old lady's tradition of caring for every traveler; famous pies), Fork Point (river confluence), Jack Wood (earlier residents blocked roads with trees to rob wagons), Minala and New Freeish (flood every spring; houses on stilts), Old Village (very old, very inbred), Cliffbay, Cocona Island, Ganyrami Bay and Winga Beak (lighthouses), Bagarisa Hut, Magina Farm (don't ask).
+**Freeish region:** Banhia (to-go food stalls on the Deltacross road), Fiera's Hut (an old lady's tradition of caring for every traveler; famous pies), Fork Point (river confluence), Jack Wood (earlier residents blocked roads with trees to rob wagons), Minala and New Freeish (flood every spring; houses on stilts), Old Village (very old, very inbred), Cliffbay, Cocona Island, Ganyrami Bay and Winga Beak (lighthouses), Midridge (north-west of Freeish; nothing special, but a good place for fishing enthusiasts).
 **By Sweetlake:** Byblood and Bysun, Sweetlake's two shore villages, the connecting points between the road and the lake's islands (Byblood toward Blood, where the road to Blood crosses the lake; Bysun on the other side, toward Sundeath; see Cities).
 **Gandew region:** Broken Tip (near Flatland; once a bandit nest flattened by adventurers. Its bandits weren't special or big, and worked Flatland, Sundeath and the roads into Forway, but adventurers still gloat about it).
 **Tolerideme region:** Bahyum village (castle mood tracker), Broken Redtree (north; walled with fost-stone-paralyzed Wood People), and fourteen vassal villages that act as extensions of the kingdom: Tobame, Tocame, Todame, Tofame, Togame, Tohame, Tojame, Tolame, Tomame, Toname, Topame, Torame, Tosame, Totame. Totame was the Fallen Tree's HQ until Forway took it over.
-**Sanbi region:** Fostwater (harbor water glows when salt and fresh water mix), Fastwater, Northpoint, Saltwater, Rich Island and Foggy Point (lighthouses), Fishing Tree, Dead Fish, Sanbi East (the Smith father and son are terrible at their job), Green Sea (chief Tupinamba, old and blunt: if he says it's shit, it is), Depoint (chief Manbola, chill old lady), Otherside (on the island across the bay), Sandwich (nobody knows why it's called that).
+**Sanbi region:** Fostwater (harbor water glows when salt and fresh water mix), Fastwater, Northpoint, Saltwater, Rich Island and Foggy Point (lighthouses), Fishing Tree, Dead Fish, Sanbi East (the Smith father and son are terrible at their job), Green Sea (chief Tupinamba, old and blunt: if he says it's shit, it is), Depoint (chief Manbola, chill old lady), Otherside (on the island across the bay), Sandwich (nobody knows why it's called that), River Court (east of Sanbi; a courtyard so famous nobody remembers the village's own name).
+
+**Not villages, but on the map:** Bagarisa Hut (a simple, forgotten place in the wilds), Magina Farm (don't ask) and Forway's Lighthouse (Forway's own fishing shore, on Midwater).
 
 ## Lighthouses
 Every coast is dotted with fost-stone lighthouses (pump salt water onto the stone and it glows). Keeping them is classic Pearl work — boring, and every so often dangerous.

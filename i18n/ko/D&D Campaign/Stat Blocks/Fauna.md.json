@@ -1,7 +1,7 @@
 {
  "00d6d8e611bf": {
   "en": "The Cruro Swamps",
-  "t": "크루로 늪지"
+  "t": "크루로 늪"
  },
  "02b38dad4323": {
   "en": "**Fatupari (CR 2)** — Large · AC 13 · HP 40\nLaunch: moves 40 ft in a line; its next attack deals +1d6. Air Buoyancy: hovers for 1 round. Webbing Shield: while its pink webbing is intact, resistance to spell damage (attack the webbing, AC 13, 10 HP, to tear it). Bite: +5, 1d8+3, grappled.",
@@ -29,7 +29,7 @@
  },
  "0d62d8a2101d": {
   "en": "Deltamouth and the Shared Delta, also the open sea",
-  "t": "델타마우스와 셰어드 델타. 먼바다에도"
+  "t": "삼각주 어귀와 함께 쓰는 삼각주. 먼바다에도"
  },
  "158f6a5f63c4": {
   "en": "**Legunia (CR 2)** — Small · AC 12 · HP 20 · speed 60 ft\nHigh Jump: 30 ft vertical. Super Speed: Dash as a bonus action. Desert Sense: senses dangerous desert conditions within 1 mile (its hump shrinks).",
@@ -65,7 +65,7 @@
  },
  "2af3c83071ed": {
   "en": "The Cruro Swamps (Sanbi to Tastyleaf)",
-  "t": "크루로 늪지(산비에서 테이스티리프까지)"
+  "t": "크루로 늪(산비에서 테이스티리프까지)"
  },
  "2afe12c726e6": {
   "en": "Creature",
@@ -113,7 +113,7 @@
  },
  "457c23dc1b83": {
   "en": "Lukewarm Lake, also the plateau and the Hifuna Lakes",
-  "t": "루크웜 호수. 고원과 히푸나 호수들에도"
+  "t": "미지근한 호수. 고원과 히푸나 호수들에도"
  },
  "48e17fb64e56": {
   "en": "**Cinika (CR 0)** — Tiny · AC 11 · HP 5 · fly 30 ft\nParalyzing Dust: DC 10 Con save or paralyzed 1 round. Weather Sense: detects pressure, humidity and temperature changes. Swarm Instinct: advantage on attacks while adjacent to another Cinika. Favors licking Wozefaries and Sorefaries sweat.",
@@ -217,7 +217,7 @@
  },
  "9799343e6d99": {
   "en": "Oil, gills (gels); giant man-eaters in Lukewarm Lake",
-  "t": "기름, 아가미(젤). 루크웜 호수에는 사람을 잡아먹는 거대종"
+  "t": "기름, 아가미(젤). 미지근한 호수에는 사람을 잡아먹는 거대종"
  },
  "97dc2f9e428e": {
   "en": "**Yuyta (CR ½)** — Tiny · AC 11 · HP 12\nHop Strike: +3, 1d4+1. Harvest Sense: detects crop quality within 100 ft. Wall Sight: whiskers sense objects through 1 ft of wall or dirt. Group Scatter: when one is damaged, all Yuytas within 20 ft move 10 ft away. Screams like a dying human.",
@@ -245,7 +245,7 @@
  },
  "a0928a338e27": {
   "en": "Sanbi Bay, Aldemeri Reach, Eastreach, Fogwater and Stormwater",
-  "t": "산비 만, 알데메리 해역, 이스트리치, 포그워터, 스톰워터"
+  "t": "산비 만, 알데메리 물길, 동쪽 물길, 안개 물, 폭풍 물"
  },
  "a2b90decb4b9": {
   "en": "Milk, wool, cheese",
@@ -325,7 +325,7 @@
  },
  "ed468ea8e741": {
   "en": "**Bagarisa (CR 2)** — Small · AC 14 · HP 40\n**Two Hearts:** the first time it drops to 0 HP it drops to 1 HP instead, unless the hit was a critical (you hit both hearts). Flaming Tusks: +5, 2d6+3 fire. Fireball Gust (Recharge 5–6): 3d10 fire in a 15-ft cone, DC 13 Dex half. Blood Heal: regains 5 HP when it deals fire damage. Musk (glands at the base of its dark red mane): shrimp brine while it's alive, wet dog once it's dead; anyone who butchers one smells of wet dog (Wozens track the smell).",
-  "t": "**바가리사(CR 2)** — 소형 · AC 14 · HP 40\n**투 하츠:** 처음으로 HP가 0이 될 때, 그 공격이 치명타가 아니라면(심장 둘을 다 맞힌 게 아니라면) 대신 HP 1이 된다. 불타는 엄니: +5, 2d6+3 화염. 화염구 돌풍(재충전 5–6): 15피트 원뿔에 3d10 화염, DC 13 민첩 내성 성공 시 절반. 피의 치유: 화염 피해를 주면 HP 5를 회복한다. 사향(검붉은 갈기 밑동의 분비샘): 살아 있을 때는 새우젓 국물 냄새, 죽으면 젖은 개 냄새. 이것을 손질한 사람에게도 젖은 개 냄새가 밴다(워젠은 그 냄새를 쫓는다)."
+  "t": "**바가리사(CR 2)** — 소형 · AC 14 · HP 40\n**두 심장:** 처음으로 HP가 0이 될 때, 그 공격이 치명타가 아니라면(심장 둘을 다 맞힌 게 아니라면) 대신 HP 1이 된다. 불타는 엄니: +5, 2d6+3 화염. 화염구 돌풍(재충전 5–6): 15피트 원뿔에 3d10 화염, DC 13 민첩 내성 성공 시 절반. 피의 치유: 화염 피해를 주면 HP 5를 회복한다. 사향(검붉은 갈기 밑동의 분비샘): 살아 있을 때는 새우젓 국물 냄새, 죽으면 젖은 개 냄새. 이것을 손질한 사람에게도 젖은 개 냄새가 밴다(워젠은 그 냄새를 쫓는다)."
  },
  "eef2b848901f": {
   "en": "**Culuim (CR 1)** — Tiny · AC 12 · HP 10\nHeart Flip: switches Walking Heart modes (+2 to one ability, −2 to another, DM's choice). Blood Surge: +2 AC for 1 round. Contaminated Flesh: creatures that bite it make a DC 12 Con save or are poisoned.",
