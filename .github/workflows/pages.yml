@@ -51,6 +51,11 @@ jobs:
           get "$LORE/js/layer-map.js" "$RAW/site/js/layer-map.js" data/layer-map.js "the travel map shows the campaign's own picture."
           get "$LORE/css/layer-map.css" "$RAW/site/css/layer-map.css" data/layer-map.css "the travel map shows the campaign's own picture."
           if [ -f data/world-map.json ]; then node tools/world-map.js sync data/world-map.json; fi
+          # The travel planner (HusbandOutWorld #519): the component as it is, its form, and the travel rules and roads.
+          get "$LORE/js/travel-planner.js" "$RAW/site/js/travel-planner.js" data/travel-planner.js "the travel map has no travel planner this deploy."
+          get "$LORE/css/travel-planner.css" "$RAW/site/css/travel-planner.css" data/travel-planner.css "the travel map has no travel planner this deploy."
+          get "$LORE/data/travel-planner.html" "" data/travel-planner.html "the travel map has no travel planner this deploy."
+          get "$LORE/data/travel.json" "" data/travel.json "the travel map has no travel planner this deploy."
           # The Time Keeper pocket watch (issue #58): the component as it is, and the finished watch in each language.
           get "$LORE/js/time-keeper.js" "$RAW/site/js/time-keeper.js" data/time-keeper.js "no Time Keeper this deploy."
           get "$LORE/css/time-keeper.css" "$RAW/site/css/time-keeper.css" data/time-keeper.css "no Time Keeper this deploy."
