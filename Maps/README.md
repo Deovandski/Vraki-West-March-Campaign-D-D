@@ -4,7 +4,7 @@
 
 [![The Vraki West March travel map: the world map with coloured circles along the roads and sea lanes between places](web/west-march-map-2400.jpg)](Vraki%20World%20Map%20-%20West%20March.png)
 
-The table map for the West March: the world map with **circles drawn along the roads and sea lanes connecting places**. Each road has its own colour so you can follow it across the map, and every waterway (sea lanes, lakes and rivers) is **deep blue**, with its circle numbers in blue.
+The table map for the West March: the world map with **circles drawn along the roads and sea lanes connecting places**. Each road has its own colour so you can follow it across the map, and every waterway is blue: the sea lanes are **deep blue**, with their circle numbers in blue, and the lakes and rivers are **teal**, with their numbers in teal (Deovandski, 2026-12-22, HusbandOutWorld's World Map Q&A, M31).
 
 - **Full size, for printing:** [Vraki World Map - West March.png](Vraki%20World%20Map%20-%20West%20March.png) (8000 × 4000, 34 MB). It's a 2:1 map: print it 24 × 12 in, 36 × 18 in or bigger. Its circles are hand-drawn and older than the lore map's: the circles themselves are now drawn by code from the lore site's data (Deovandski's ruling, 2026-12-19), so newer ones like #269 and the village roads' are only on the website's travel map.
 - **For screens:** [2400 px](web/west-march-map-2400.jpg) and [5000 px](web/west-march-map-5000.jpg) copies. The website has the map with zoom and pan.
@@ -30,32 +30,32 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 | Forway | Flatland | 7 | purple | The Plains |
 | Forway | Deltacross | 7 | grey | Delta & Sanbi Forests |
 | Forway | Bahyum | 9 | red | Buhraies Plains |
-| Forway | Triangle | 14 | deep blue, past Forway's lighthouse | Sea & Islands |
+| Forway | Triangle | 14 | teal down the stream past Lakeeye, then deep blue past Forway's lighthouse | Sea & Islands |
 | Bahyum | Tolerideme | 4 | red | Buhraies Plains |
-| Tolerideme | Wingarest | 3 | deep blue | Buhraies Plains |
-| Tolerideme | Waterfall | 3 | deep blue | Buhraies Plains |
-| Bahyum | Waterfall | 9 | red, then deep blue across the Tolerideme Sea, a lake route | Buhraies Plains |
-| Waterfall | Wingarest | 4 | deep blue | Buhraies Plains |
-| Sanbi | Waterfall | 5 | deep blue | Lakes & Rivers |
-| Sanbi | Cruro | 10 | deep blue | Cruro Swamps & Sanbi Coast |
-| Waterfall | Cruro | 10 | deep blue | Cruro Swamps & Sanbi Coast |
-| Cruro | Tastyleaf | 5 | deep blue | Cruro Swamps & Sanbi Coast |
-| Tastyleaf | Hifuna | 6 | deep blue, then light blue, to the north edge | Hifuna |
+| Tolerideme | Wingarest | 3 | teal | Buhraies Plains |
+| Tolerideme | Waterfall | 3 | teal | Buhraies Plains |
+| Bahyum | Waterfall | 9 | red, then teal across the Tolerideme Sea, a lake route | Buhraies Plains |
+| Waterfall | Wingarest | 4 | teal | Buhraies Plains |
+| Sanbi | Waterfall | 5 | deep blue, then teal up the river | Lakes & Rivers |
+| Sanbi | Cruro | 10 | deep blue, then teal up the river | Cruro Swamps & Sanbi Coast |
+| Waterfall | Cruro | 10 | teal | Cruro Swamps & Sanbi Coast |
+| Cruro | Tastyleaf | 5 | teal | Cruro Swamps & Sanbi Coast |
+| Tastyleaf | Hifuna | 6 | teal, then light blue, to the north edge | Hifuna |
 | Flatland | Gandew | 10 | yellow by Flatland, then golden | Gandew Desert |
 | Flatland | Sundeath | 18 | yellow by Flatland, then golden | Gandew Desert |
 | Gandew | Sundeath | 19 | golden, then yellow by Sundeath | Gandew Desert |
 | Flatland | Fuhrair | 5 | white | Fuhrair Mountains |
-| Flatland | Hifuna | 11 | deep blue across the lake, then grey to the north edge | Hifuna |
+| Flatland | Hifuna | 11 | teal across the lake, then grey to the north edge | Hifuna |
 | Old Fuhrair | Freeish | 13 | white | Fuhrair Mountains |
-| Sundeath | SweetLake | 7 | yellow, orange, then deep blue across SweetLake | Freeish Forests |
+| Sundeath | SweetLake | 7 | yellow, orange, then teal across SweetLake | Freeish Forests |
 | Sundeath | Blood | 10 | yellow, then orange | Freeish Forests |
-| SweetLake | Blood | 5 | deep blue across SweetLake, then orange | Freeish Forests |
+| SweetLake | Blood | 5 | teal across SweetLake, then orange | Freeish Forests |
 | Blood | Freeish | 4 | orange | Freeish Forests |
-| Freeish | Deltacross | 5 | orange, then deep blue into Deltacross | Freeish Forests |
+| Freeish | Deltacross | 5 | orange, then teal into Deltacross | Freeish Forests |
 | Freeish | Ganyrami | 3 | orange | Freeish Forests |
-| Deltacross | Triangle | 12 | grey, then deep blue | Sea & Islands |
-| Freeish | Triangle | 15 | deep blue, along the south coast | Sea & Islands |
-| Ganyrami | Triangle | 14 | orange, then deep blue | Sea & Islands |
+| Deltacross | Triangle | 12 | grey, teal at the delta, then deep blue | Sea & Islands |
+| Freeish | Triangle | 15 | teal down the river, then deep blue along the south coast | Sea & Islands |
+| Ganyrami | Triangle | 14 | orange, teal by Ganyrami, then deep blue | Sea & Islands |
 | Sanbi | Endlessfog | 13 | deep blue | Sea & Islands |
 | Sanbi | Triangle | 9 | deep blue, by Saltwater | Sea & Islands |
 | Sanbi | Tastyleaf | 26 | deep blue, up the east coast | Sea & Islands |
@@ -65,24 +65,29 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 | Endlessfog | Endlessboil | 2 | deep blue | Sea & Islands |
 
 ### Village roads
-Roads to the villages, ruled on 2026-12-13 (Triangle to Sandwich, and the boat lanes up the river from Deltacross to Minala and Fork Point, on 2026-12-19; Saltwater to Triangle, the lane from Ganyrami Bay straight across the sea to Sanbi, Sundeath to Midridge, and the sea roads from Ganyrami to Cliffbay and on from Cliffbay, on 2026-12-22). Count the circles as for any road; the village itself isn't counted. To travel the southern road from Triangle, go to Sandwich: players pick where they're going, not the road.
+Roads to the villages, ruled on 2026-12-13 (Triangle to Sandwich, and the boat lanes up the river from Deltacross to Minala and Fork Point, on 2026-12-19; Saltwater to Triangle, the lane from Ganyrami Bay straight across the sea to Sanbi, Sundeath to Midridge, the sea roads from Ganyrami to Cliffbay and on from Cliffbay, and the north coast lane and Ganyrami Bay's road along the south coast, on 2026-12-22). Count the circles as for any road; the village itself isn't counted. To travel the southern road from Triangle, go to Sandwich: players pick where they're going, not the road.
 
 | From | To | Circles | On the map | Encounter table |
 |---|---|---|---|---|
 | Midridge | Freeish | 5 | white | Freeish Forests |
-| Cocona Island | Freeish | 8 | deep blue | Sea & Islands |
+| Cocona Island | Freeish | 8 | deep blue, then teal up the river | Sea & Islands |
 | Sandwich | Endlessfog | 11 | deep blue | Sea & Islands |
 | Sandwich | Sanbi | 17 | deep blue | Sea & Islands |
 | Sandwich | Triangle | 8 | deep blue | Sea & Islands |
-| Deltacross | Minala | 3 | deep blue, up the river | Lakes & Rivers |
-| Minala | Fork Point | 3 | deep blue, up the river | Lakes & Rivers |
+| Deltacross | Minala | 3 | teal, up the river | Lakes & Rivers |
+| Minala | Fork Point | 3 | teal, up the river | Lakes & Rivers |
 | Fork Point | Forway | 1 | grey | The Plains |
 | Saltwater | Triangle | 9 | deep blue | Sea & Islands |
 | Ganyrami Bay | Sanbi | 17 | deep blue, straight across the open sea | Sea & Islands |
 | Sundeath | Midridge | 8 | yellow | The Desert's Edge |
 | Ganyrami | Cliffbay | 1 | deep blue, by sea | Sea & Islands |
-| Cliffbay | Deltacross | 6 | deep blue, by circle 192 | Sea & Islands |
-| Cliffbay | Triangle | 10 | deep blue, by circle 210 | Sea & Islands |
+| Cliffbay | Deltacross | 6 | deep blue by circle 192, then teal into Deltacross | Sea & Islands |
+| Cliffbay | Triangle | 10 | deep blue, by circles 319 and 198 | Sea & Islands |
+| Winga Beak | Deltacross | 6 | deep blue, then teal into Deltacross, by circle 192 | Sea & Islands |
+| Winga Beak | Northpoint | 8 | deep blue, along the north coast by circle 144 | Sea & Islands |
+| Northpoint | Sanbi | 4 | deep blue, along the coast to Sanbi's shore by Saltwater | Sea & Islands |
+| Saltwater | Fastwater | 6 | deep blue, along Sanbi's south shore | Sea & Islands |
+| Ganyrami Bay | Triangle | 10 | deep blue, along the south coast | Sea & Islands |
 
 ### Off the edge of the map
 These lanes run off the map toward the lands past its edge: **Newland** in the east, **Whiteland** in the south, **Woodland** in the south-west and **Sunland** in the north-west (the lore map's lands past the edge, where each lane's line says which land it leads to). The count is to the edge; the DM decides how far the rest is.
@@ -97,7 +102,7 @@ These lanes run off the map toward the lands past its edge: **Newland** in the e
 | Byblood | south-west, along the lake's south shore, toward Woodland | 10 | Woodland | 2, Watch out |
 | Gandew | north-west, toward Sunland | 4 | Sunland | 3, High |
 
-The second lane to **Woodland** leaves from **Byblood**, SweetLake's village on the shore by circle 216 of the SweetLake to Blood road: it follows the lake's south shore and runs straight south-west off the map. A deep blue lane also branches south from the Sanbi–Endlessfog lane (where it meets the Triangle lane) and ends in open sea after 11 circles. The two Hifuna roads (from Flatland and from Tastyleaf) end at circles 1 and 3, in Hifuna itself.
+The second lane to **Woodland** leaves from **Byblood**, SweetLake's village on the shore by circle 216 of the SweetLake to Blood road: it follows the lake's south shore and runs straight south-west off the map. The two Hifuna roads (from Flatland and from Tastyleaf) end at circles 1 and 3, in Hifuna itself.
 
 **Trips past the edge.** Past the last circle, the road's own danger no longer counts: roll encounters at the **nature** level of the land the lane leads to, as the [encounter range](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) says for a circle (the lore map's dialog for each land gives it). **Newland** is 3, High. **Whiteland** is 2, Watch out. **Woodland** is 2, Watch out, and has its own region table there (Woodland). **Sunland** is 3, High: nothing but desert as far as anyone has seen, and very harsh on the body (use the desert rules in [Dangerous Places](../D&D%20Campaign/08%20-%20Dangerous%20Places.md)).
 
