@@ -56,7 +56,7 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 | Freeish | Triangle | 15 | deep blue, along the south coast | Sea & Islands |
 | Ganyrami | Triangle | 14 | orange, then deep blue | Sea & Islands |
 | Sanbi | Endlessfog | 13 | deep blue | Sea & Islands |
-| Sanbi | Triangle | 17 | deep blue | Sea & Islands |
+| Sanbi | Triangle | 9 | deep blue, by Saltwater | Sea & Islands |
 | Sanbi | Tastyleaf | 26 | deep blue, up the east coast | Sea & Islands |
 | Triangle (by Sandwich) | Endlessfog | 17 | deep blue, south past Sandwich | Sea & Islands |
 | Triangle | Endlessfog | 15 | deep blue | Sea & Islands |
@@ -64,7 +64,7 @@ How many circles each road or sea lane on the map takes. For a trip through seve
 | Endlessfog | Endlessboil | 2 | deep blue | Sea & Islands |
 
 ### Village roads
-Roads to the villages, ruled on 2026-12-13 (Triangle to Sandwich, and the boat lanes up the river from Deltacross to Minala and Fork Point, on 2026-12-19; Saltwater to Triangle, the lane from Ganyrami Bay straight across the sea to Sanbi, and Sundeath to Midridge, on 2026-12-22). Count the circles as for any road; the village itself isn't counted. To travel the southern road from Triangle, go to Sandwich: players pick where they're going, not the road.
+Roads to the villages, ruled on 2026-12-13 (Triangle to Sandwich, and the boat lanes up the river from Deltacross to Minala and Fork Point, on 2026-12-19; Saltwater to Triangle, the lane from Ganyrami Bay straight across the sea to Sanbi, Sundeath to Midridge, and the sea roads from Ganyrami to Cliffbay and on from Cliffbay, on 2026-12-22). Count the circles as for any road; the village itself isn't counted. To travel the southern road from Triangle, go to Sandwich: players pick where they're going, not the road.
 
 | From | To | Circles | On the map | Encounter table |
 |---|---|---|---|---|
@@ -79,6 +79,9 @@ Roads to the villages, ruled on 2026-12-13 (Triangle to Sandwich, and the boat l
 | Saltwater | Triangle | 9 | deep blue | Sea & Islands |
 | Ganyrami Bay | Sanbi | 17 | deep blue, straight across the open sea | Sea & Islands |
 | Sundeath | Midridge | 8 | yellow | Gandew Desert |
+| Ganyrami | Cliffbay | 1 | deep blue, by sea | Sea & Islands |
+| Cliffbay | Deltacross | 6 | deep blue, by circle 192 | Sea & Islands |
+| Cliffbay | Triangle | 10 | deep blue, by circle 210 | Sea & Islands |
 
 ### Off the edge of the map
 These lanes run off the map toward the lands past its edge: **Newland** in the east, **Whiteland** in the south, **Woodland** in the south-west and **Sunland** in the north-west (the lore map's lands past the edge, where each lane's line says which land it leads to). The count is to the edge; the DM decides how far the rest is.
