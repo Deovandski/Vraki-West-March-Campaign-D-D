@@ -25,7 +25,7 @@
  },
  "02e713f624ab": {
   "en": "Hifuna Lakes (around Hifuna) and Badwater (the ocean east of Hifuna)",
-  "t": "希富纳湖群（希富纳周围）和巴德沃特（希富纳以东的大洋）"
+  "t": "希富纳湖群（希富纳周围）和恶水（希富纳以东的大洋）"
  },
  "05c50fc377f3": {
   "en": "Hifuna People grove (1d2)",
@@ -69,7 +69,7 @@
  },
  "0f1e4ac23dec": {
   "en": "The Fost stones in the water are also why the Tolerideme Sea, Sanbi Bay and Aldemeri Reach sit lower than their distance from Hifuna alone would put them.",
-  "t": "水中的福斯特石，也是托勒里德梅海、桑比湾和阿尔德梅里海域的等级比单看离希富纳的距离更低的原因。"
+  "t": "水中的福斯特石，也是托勒里德梅海、桑比湾和阿尔德梅里水道的等级比单看离希富纳的距离更低的原因。"
  },
  "108ae2c42f06": {
   "en": "Sucker Lady begins stalking one character (it attacks in 1d3 nights)",
@@ -173,7 +173,7 @@
  },
  "24fe06821a24": {
   "en": "Lukewarm Lake, the Cruro Swamps (Sanbi to Tastyleaf), Eastreach (the east coast from the Aldemeri headland up to Tastyleaf)",
-  "t": "卢克沃姆湖、克鲁罗沼泽（桑比到泰斯蒂利夫）、伊斯特里奇（从阿尔德梅里岬角到泰斯蒂利夫的东海岸）"
+  "t": "温湖、克鲁罗沼泽（桑比到泰斯蒂利夫）、东水道（从阿尔德梅里岬角到泰斯蒂利夫的东海岸）"
  },
  "25840c471123": {
   "en": "Sea fog: Survival DC 13 or +1 day",
@@ -257,7 +257,7 @@
  },
  "3ea122432636": {
   "en": "A Wozefaries baby glides down from the Goodbye Cliff (if near Gandew)",
-  "t": "一个沃泽法里斯婴儿从再见崖滑翔下来（如果在甘杜附近）"
+  "t": "一个沃泽法里斯婴儿从再见悬崖滑翔下来（如果在甘杜附近）"
  },
  "3ee29ff54486": {
   "en": "A giant Sanbi fish rises and stares at the oldest person aboard",
@@ -285,7 +285,7 @@
  },
  "42ac971f5d83": {
   "en": "Tolerideme Sea (the lakes on the plateau), the Forkwaters (the rivers west and south of Forway), Newland Crossing (the open ocean east)",
-  "t": "托勒里德梅海（高原上的湖泊）、福克沃特斯（福威西边和南边的河流）、纽兰航道（东边的外海）"
+  "t": "托勒里德梅海（高原上的湖泊）、分叉水（福威西边和南边的河流）、纽兰航道（东边的外海）"
  },
  "4307ec5cc167": {
   "en": "Culuim (1d4) in the shallows (the Freeish lakes and Sweetlake)",
@@ -405,7 +405,7 @@
  },
  "65eef095381a": {
   "en": "Lakes & Rivers (by boat: up the Forkwaters from Deltacross, Fost Run by Waterfall, and the lakes)",
-  "t": "湖泊与河流（乘船：从德尔塔克罗斯溯福克沃特斯而上、沃特福尔旁的福斯特溪，以及各处湖泊）"
+  "t": "湖泊与河流（乘船：从德尔塔克罗斯溯分叉水而上、沃特福尔旁的福斯特河，以及各处湖泊）"
  },
  "666e518fa908": {
   "en": "Sand blows in off the desert, weaker than out in the open: lost for half a day unless DC 12 Survival",
@@ -553,7 +553,7 @@
  },
  "96ab692f0950": {
   "en": "Freeish Bay, the Blood Lakes, Sweetlake, Ganyrami Bay, Stormwater, the Whiteland Sea. **Fost Run: never**, the Fost stones keep Hash fish out",
-  "t": "弗里伊什湾、布拉德湖群、斯威特莱克、加尼拉米湾、斯托姆沃特、怀特兰海。**福斯特溪：从不**，福斯特石让哈什鱼进不来"
+  "t": "弗里伊什湾、血湖群、斯威特莱克、加尼拉米湾、风暴水、怀特兰海。**福斯特河：从不**，福斯特石让哈什鱼进不来"
  },
  "99397a06f8be": {
   "en": "Half-Cruro recruiters negotiating with a frightened Cruro",
@@ -561,7 +561,7 @@
  },
  "9a286af2af41": {
   "en": "Fost stones glinting on the bed of Fost Run: the reason no Hash fish swim here",
-  "t": "福斯特溪河床上闪光的福斯特石：这就是这里没有哈什鱼的原因"
+  "t": "福斯特河河床上闪光的福斯特石：这就是这里没有哈什鱼的原因"
  },
  "a02fc7fd512f": {
   "en": "**4–5, the bandits come back:** they were only gone to fetch help. Use that region's bandit row (Blue Wozens, Beer Balls or Wood People bandits), arriving while the party is busy with the packs. If anyone kept watch, a DC 13 Wisdom (Perception) check hears them coming.",
@@ -605,7 +605,7 @@
  },
  "abe70fc7d93b": {
   "en": "Ptaina in the Shared Delta scrambling every compass",
-  "t": "谢尔德三角洲里一条普泰纳把所有指南针都搅乱了"
+  "t": "共享三角洲里一条普泰纳把所有指南针都搅乱了"
  },
  "ac3baf674787": {
   "en": "Fake green signal smoke ahead (bandit trap)",
@@ -713,7 +713,7 @@
  },
  "d31f012a863a": {
   "en": "Walking Flesh (1) standing perfectly still in a field",
-  "t": "一个沃金·弗莱什（1）一动不动地站在田里"
+  "t": "一个沃金弗莱什（1）一动不动地站在田里"
  },
  "d517e31f6555": {
   "en": "Buhraies Plains (Tolerideme, Bahyum, Wingarest, Waterfall and the Tolerideme Sea, up on the plateau)",
@@ -765,11 +765,11 @@
  },
  "e25e0397ba2b": {
   "en": "A giant Fihi nudges the boat (on Lukewarm Lake)",
-  "t": "一条巨大的菲希顶了顶船（在卢克沃姆湖上）"
+  "t": "一条巨大的菲希顶了顶船（在温湖上）"
  },
  "e572bdfb2b55": {
   "en": "Walking Skin swarm drifting from Bahyum (2d4)",
-  "t": "一群从巴休姆飘过来的沃金·斯金（2d4）"
+  "t": "一群从巴休姆飘过来的沃金斯金（2d4）"
  },
  "e79de586e852": {
   "en": "A Bagarisa herd blocks the road (2d4 Bagarisa) — great dinner, bad musk",
@@ -777,7 +777,7 @@
  },
  "e7a5fd07a8fb": {
   "en": "Shapeshifter mimicking a lost traveler's voice",
-  "t": "变形者模仿一个迷路旅人的声音"
+  "t": "谢普希夫特模仿一个迷路旅人的声音"
  },
  "e95ea1fd5d36": {
   "en": "3 High",
@@ -793,11 +793,11 @@
  },
  "ee21ebde1971": {
   "en": "Sanbi Bay, Aldemeri Reach, Midwater, Deltamouth, Otherside Strait, Fogwater (around Endlessfog), the Shared Delta, the Midridge Ponds (the ponds toward Sundeath), the Flatland Lakes (the ponds in Flatland's oasis), Boiling Lake",
-  "t": "桑比湾、阿尔德梅里海域、米德沃特、德尔塔茅斯、阿瑟赛德海峡、福格沃特（恩德莱斯福格周围）、谢尔德三角洲、米德里奇池塘（靠近桑德斯的池塘）、弗拉特兰湖群（弗拉特兰绿洲里的池塘）、博伊林湖"
+  "t": "桑比湾、阿尔德梅里水道、中水、三角洲口、彼岸海峡、雾水（恩德莱斯福格周围）、共享三角洲、米德里奇池塘（靠近桑德斯的池塘）、弗拉特兰湖群（弗拉特兰绿洲里的池塘）、沸湖"
  },
  "ee966cb8a983": {
   "en": "01–15 (band 2 by Lukewarm Lake; nearer Forway and Sanbi it's band 3 to 5)",
-  "t": "01–15（卢克沃姆湖旁为等级2；靠近福威和桑比的地方为等级3到5）"
+  "t": "01–15（温湖旁为等级2；靠近福威和桑比的地方为等级3到5）"
  },
  "f02de34439ca": {
   "en": "White Roundies swim alongside (winter) — trade food for treasure",
@@ -813,7 +813,7 @@
  },
  "f716ae6da528": {
   "en": "Hifuna (Hifuna, and the Cruro Forests and Lukewarm Lake on the way up)",
-  "t": "希富纳（希富纳，以及往上走途中的克鲁罗森林和卢克沃姆湖）"
+  "t": "希富纳（希富纳，以及往上走途中的克鲁罗森林和温湖）"
  },
  "f8b201f5b11a": {
   "en": "Hash Bagarisa (template)",

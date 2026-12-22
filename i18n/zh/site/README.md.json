@@ -109,7 +109,7 @@
  },
  "4c3cda6e289a": {
   "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `watch.js` (the lore site's Time Keeper from `data/`, placed on the pages that have a slot for it), `auto-link.js` (AutoLink: every #HusbandOutWorld on a page links to the series' site; a reusable component), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
-  "t": "`site/js/` —— `parse.js`（把 Markdown 读成数据）、`core.js`（骰子和保存）、`content.js`（页面列表和加载）、`app.js`（菜单、页面、搜索、骰子盘）、`tools.js`（计算器、冒险者卡片、道具）、`travel.js`（旅行计划）、`dm.js`（队伍、战役、魔兽图鉴、随机表）、`start.js`（玩家入门和 DM 入门）、`map.js`（旅行地图页：来自 `data/` 的世界观网站世界地图、路线长度和道路圈面板）、`watch.js`（世界观网站的泰姆基珀，来自 `data/`，放在留有位置的页面上）、`auto-link.js`（AutoLink：页面上的每个 #HusbandOutWorld 都链接到本系列的网站；一个可复用组件）、`map-viewer.js`（缩放平移地图查看器，一个可复用组件，有自己的 `site/css/map-viewer.css`）"
+  "t": "`site/js/` —— `parse.js`（把 Markdown 读成数据）、`core.js`（骰子和保存）、`content.js`（页面列表和加载）、`app.js`（菜单、页面、搜索、骰子盘）、`tools.js`（计算器、冒险者卡片、道具）、`travel.js`（旅行计划）、`dm.js`（队伍、战役、魔兽图鉴、随机表）、`start.js`（玩家入门和 DM 入门）、`map.js`（旅行地图页：来自 `data/` 的世界观网站世界地图、路线长度和道路圈面板）、`watch.js`（世界观网站的时计，来自 `data/`，放在留有位置的页面上）、`auto-link.js`（AutoLink：页面上的每个 #HusbandOutWorld 都链接到本系列的网站；一个可复用组件）、`map-viewer.js`（缩放平移地图查看器，一个可复用组件，有自己的 `site/css/map-viewer.css`）"
  },
  "4df7a2e30816": {
   "en": "Files",

@@ -49,7 +49,7 @@
  },
  "19937d6ca5f8": {
   "en": "Time Keeper *(from HusbandOutWorld)*",
-  "t": "泰姆基珀 *（来自HusbandOutWorld）*"
+  "t": "时计 *（来自HusbandOutWorld）*"
  },
  "1cd71ccc7384": {
   "en": "LayerMap *(from HusbandOutWorld)*",
@@ -205,7 +205,7 @@
  },
  "7253091964c0": {
   "en": "The Four Kingdoms were practically built for it: Forway's embassies already run a quest board, a ranking system from Pearl to Sapphire, revival services (for a fee, of course), and a decentralized army of adventurers deep in debt. Pick up a quest, sign the contract in blood, and try not to come back as Walking Flesh.",
-  "t": "四王国简直就是为此而生：福威的大使馆早就有委托板、从珀尔到萨菲尔的级别制度、复活服务（当然要收费），还有一支负债累累、分散各地的冒险者大军。接个委托，用血签下合同，尽量别变成沃金·弗莱什回来。"
+  "t": "四王国简直就是为此而生：福威的大使馆早就有委托板、从珀尔到萨菲尔的级别制度、复活服务（当然要收费），还有一支负债累累、分散各地的冒险者大军。接个委托，用血签下合同，尽量别变成沃金弗莱什回来。"
  },
  "74298f28aebf": {
   "en": "Zoom-and-pan viewer for one big picture: drag, pinch, Ctrl + scroll, keyboard, full screen, and a sharper copy loaded when you zoom in. An optional SVG layer (markers, routes) moves and zooms with the picture. Set up from data attributes; no libraries.",
@@ -413,7 +413,7 @@
  },
  "f7218687bb36": {
   "en": "The lore site's pocket watch that tells the time in half timehunks: pressing it opens the Time Keeper's dial with the half timehunk it is right now lit up (by the device's clock), and the list of all sixteen. **Not kept here:** the Pages workflow copies `time-keeper.js`, `time-keeper.css` and the finished watch (`time-keeper.html`, and `time-keeper.<lang>.html` for zh, ja, pt, es, ar and ko) from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo. [watch.js](site/js/watch.js) loads it once and moves it into the page's `data-watch-slot` (the component allows one per page, and this site swaps pages without reloading), turns the half timehunk names on the Time page into buttons (`data-time-keeper=\"Monnalow\"`), and gives the travel planner's shifts a button that lights theirs. Themed with the `--time-keeper-…` custom properties.",
-  "t": "世界观网站的怀表，以半 timehunk 报时：按下它会打开泰姆基珀的表盘，亮起此刻所在的半 timehunk（按设备的时钟），并列出全部十六个。**不保存在这里：** Pages工作流在每次部署时把`time-keeper.js`、`time-keeper.css`和做好的怀表（`time-keeper.html`，以及zh、ja、pt、es、ar和ko的`time-keeper.<lang>.html`）从www.husbandoutworld.com复制到`data/`。绝不要在这里编辑它们；有新需求就在HusbandOutWorld仓库里加新选项。[watch.js](site/js/watch.js)只加载它一次，并把它移到页面的`data-watch-slot`里（这个组件每页只允许一个，而本网站切换页面时不会重新加载），把时间页上的半 timehunk 名称变成按钮（`data-time-keeper=\"Monnalow\"`），并给旅行计划的每个时段加一个按钮，按下就亮起对应的部分。主题用`--time-keeper-…`自定义属性设置。"
+  "t": "世界观网站的怀表，以半 timehunk 报时：按下它会打开时计的表盘，亮起此刻所在的半 timehunk（按设备的时钟），并列出全部十六个。**不保存在这里：** Pages工作流在每次部署时把`time-keeper.js`、`time-keeper.css`和做好的怀表（`time-keeper.html`，以及zh、ja、pt、es、ar和ko的`time-keeper.<lang>.html`）从www.husbandoutworld.com复制到`data/`。绝不要在这里编辑它们；有新需求就在HusbandOutWorld仓库里加新选项。[watch.js](site/js/watch.js)只加载它一次，并把它移到页面的`data-watch-slot`里（这个组件每页只允许一个，而本网站切换页面时不会重新加载），把时间页上的半 timehunk 名称变成按钮（`data-time-keeper=\"Monnalow\"`），并给旅行计划的每个时段加一个按钮，按下就亮起对应的部分。主题用`--time-keeper-…`自定义属性设置。"
  },
  "f8b3f111065d": {
   "en": "Want to reach out to the author? We’re open to a copyright/trademark transfer for an Omnibus vol or other publishing ideas, including a new version through a ghostwriter. Reach out on [LinkedIn](https://www.linkedin.com/in/deovandski/) or email [Deovandski@outlook.com](mailto:Deovandski@outlook.com) for more info!",

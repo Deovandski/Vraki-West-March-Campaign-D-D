@@ -197,7 +197,7 @@
  },
  "bbd5e550928b": {
   "en": "Coasts are humid (75–90%); humidity drops about 10% for every 2 km up. The Buhraies Plains sit ~2 km up; Gandew's mountain tops out at ~6 km; the Fuhrair peaks reach ~9 km.",
-  "t": "海岸は湿度が高い(75〜90%)。湿度は2km上がるごとに約10%下がる。ブライエス・プレーンズは標高約2km、ガンデューの山は約6km、フライアの峰々は約9kmに達する。"
+  "t": "海岸は湿度が高い(75〜90%)。湿度は2km上がるごとに約10%下がる。ブライエス平原は標高約2km、ガンデューの山は約6km、フライアの峰々は約9kmに達する。"
  },
  "bc0cfd110d7a": {
   "en": "Units (Vraki UOM)",
@@ -249,11 +249,11 @@
  },
  "eea6868cca44": {
   "en": "Smaller units (quarter, small and tiny timehunks) are measured with a sand-clock **Time Counter**. Embassy captains shout the daily news at **Monnalow** (early evening).",
-  "t": "もっと細かい単位(四分の一、小、極小のタイムハンク)は砂時計式の**タイムカウンター**で測る。大使館の隊長たちは**モナロウ**(夕方の早い時間)にその日のニュースを大声で告げる。"
+  "t": "もっと細かい単位(四分の一、小、極小のtimehunk)は砂時計式の**タイムカウンター**で測る。大使館の隊長たちは**モナロウ**(夕方の早い時間)にその日のニュースを大声で告げる。"
  },
  "ef10082d27a1": {
   "en": "The day is read on a sundial-like **Time Keeper**. Sunrise is 6 o'clock; sundown is 12 o'clock on the dial. Each **timehunk** is about 3 hours, split into a *low* and *high* half (named after the ratio of nari crystals in the keeper):",
-  "t": "一日の時刻は日時計のような**タイムキーパー**で読む。日の出は6時、日の入りは文字盤の12時。1**タイムハンク**は約3時間で、*ロー*と*ハイ*の半分ずつに分かれる(キーパーの中のナリ結晶の比率にちなむ):"
+  "t": "一日の時刻は日時計のような**時計**で読む。日の出は6時、日の入りは文字盤の12時。1**timehunk**は約3時間で、*ロー*と*ハイ*の半分ずつに分かれる(キーパーの中のナリ結晶の比率にちなむ):"
  },
  "f1d659548752": {
   "en": "**Night:** Monnalow, Monnahigh, Monnilow, Monnihigh, Monnolow, Monnohigh, Monnulow, Monnuhigh",
@@ -261,6 +261,6 @@
  },
  "f3b3bc60f3f7": {
   "en": "Time of day (\"timehunks\")",
-  "t": "一日の時刻(「タイムハンク」)"
+  "t": "一日の時刻(「timehunk」)"
  }
 }

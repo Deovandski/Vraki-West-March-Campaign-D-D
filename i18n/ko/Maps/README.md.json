@@ -159,10 +159,6 @@
   "en": "Cruro",
   "t": "크루로"
  },
- "4d16271e833b": {
-  "en": "SweetLake",
-  "t": "스위트레이크"
- },
  "4e5e34d98b45": {
   "en": "3, High",
   "t": "3, 높음"
@@ -213,7 +209,7 @@
  },
  "65a4a40f7bca": {
   "en": "Cruro Swamps & Sanbi Coast",
-  "t": "크루로 늪지와 산비 해안"
+  "t": "크루로 늪과 산비 해안"
  },
  "6637b6dc488e": {
   "en": "World maps",
@@ -283,8 +279,8 @@
   "en": "deep blue, by Saltwater",
   "t": "짙은 파랑, 솔트워터를 지나"
  },
- "7d30cfdd5e6e": {
-  "en": "teal across SweetLake, then orange",
+ "7f27af4d19c3": {
+  "en": "teal across Sweetlake, then orange",
   "t": "스위트레이크를 건너는 청록, 그다음 주황"
  },
  "80313d4197e7": {
@@ -326,6 +322,10 @@
  "8f960792bc4a": {
   "en": "deep green",
   "t": "짙은 초록"
+ },
+ "931d81a9a183": {
+  "en": "The second lane to **Woodland** leaves from **Byblood**, Sweetlake's village on the shore by circle 216 of the Sweetlake to Blood road: it follows the lake's south shore and runs straight south-west off the map. The two Hifuna roads (from Flatland and from Tastyleaf) end at circles 1 and 3, in Hifuna itself.",
+  "t": "**우드랜드**로 가는 두 번째 길은 스위트레이크의 물가 마을 **바이블러드**에서, 스위트레이크에서 블러드로 가는 길의 216번 서클 옆에서 떠나요: 호수의 남쪽 물가를 따라가다 곧장 남서쪽으로 지도 밖으로 나가요. 히푸나로 가는 두 길(플랫랜드에서, 그리고 테이스티리프에서)은 히푸나 안의 1번과 3번 서클에서 끝나요."
  },
  "96a74ffac375": {
   "en": "How to use it",
@@ -411,10 +411,6 @@
   "en": "**Each circle is 1, 2 or 3 days of travel. The DM chooses**, trip by trip, to make the journey shorter or longer. Forway to Sanbi is 6 circles: 6 days at Fast, 12 at Standard, 18 at Slow.",
   "t": "**서클 하나는 여행 1일, 2일, 3일이다. DM이 여행마다 고른다**. 그렇게 여정을 짧게도 길게도 만든다. 포웨이에서 산비까지는 6서클: 빠름이면 6일, 보통이면 12일, 느림이면 18일."
  },
- "bc1b03639d99": {
-  "en": "The second lane to **Woodland** leaves from **Byblood**, SweetLake's village on the shore by circle 216 of the SweetLake to Blood road: it follows the lake's south shore and runs straight south-west off the map. The two Hifuna roads (from Flatland and from Tastyleaf) end at circles 1 and 3, in Hifuna itself.",
-  "t": "**우드랜드**로 가는 두 번째 길은 스위트레이크의 물가 마을 **바이블러드**에서, 스위트레이크에서 블러드로 가는 길의 216번 서클 옆에서 떠나요: 호수의 남쪽 물가를 따라가다 곧장 남서쪽으로 지도 밖으로 나가요. 히푸나로 가는 두 길(플랫랜드에서, 그리고 테이스티리프에서)은 히푸나 안의 1번과 3번 서클에서 끝나요."
- },
  "bc27d68e853f": {
   "en": "deep blue, then teal up the river",
   "t": "짙은 파랑, 그다음 강을 거슬러 청록"
@@ -459,9 +455,9 @@
   "en": "red",
   "t": "빨강"
  },
- "d61fe5882cd9": {
-  "en": "yellow, orange, then teal across SweetLake",
-  "t": "노랑, 주황, 그다음 스위트레이크를 건너는 청록"
+ "cde862687492": {
+  "en": "Sweetlake",
+  "t": "스위트레이크"
  },
  "da02cfd46fa7": {
   "en": "Freeish Forests",
@@ -478,6 +474,10 @@
  "dba7459a503f": {
   "en": "teal down the stream past Lakeeye, then deep blue past Forway's lighthouse",
   "t": "청록으로 개울을 따라 레이크아이를 지나 내려가다, 포웨이 등대를 지나 짙은 파랑"
+ },
+ "e4765f2e5ab4": {
+  "en": "yellow, orange, then teal across Sweetlake",
+  "t": "노랑, 주황, 그다음 스위트레이크를 건너는 청록"
  },
  "e5512f4a91e6": {
   "en": "Flatland",
@@ -521,6 +521,6 @@
  },
  "fcd11baaa769": {
   "en": "Bahyum",
-  "t": "바혐"
+  "t": "바흄"
  }
 }

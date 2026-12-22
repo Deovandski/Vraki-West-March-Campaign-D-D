@@ -49,7 +49,7 @@
  },
  "19937d6ca5f8": {
   "en": "Time Keeper *(from HusbandOutWorld)*",
-  "t": "تايم كيبر *(من HusbandOutWorld)*"
+  "t": "حافظ الوقت *(من HusbandOutWorld)*"
  },
  "1cd71ccc7384": {
   "en": "LayerMap *(from HusbandOutWorld)*",
@@ -413,7 +413,7 @@
  },
  "f7218687bb36": {
   "en": "The lore site's pocket watch that tells the time in half timehunks: pressing it opens the Time Keeper's dial with the half timehunk it is right now lit up (by the device's clock), and the list of all sixteen. **Not kept here:** the Pages workflow copies `time-keeper.js`, `time-keeper.css` and the finished watch (`time-keeper.html`, and `time-keeper.<lang>.html` for zh, ja, pt, es, ar and ko) from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo. [watch.js](site/js/watch.js) loads it once and moves it into the page's `data-watch-slot` (the component allows one per page, and this site swaps pages without reloading), turns the half timehunk names on the Time page into buttons (`data-time-keeper=\"Monnalow\"`), and gives the travel planner's shifts a button that lights theirs. Themed with the `--time-keeper-…` custom properties.",
-  "t": "ساعة الجيب في موقع عالم القصة التي تعطي الوقت بأنصاف timehunk: الضغط عليها يفتح وجه تايم كيبر وعليه نصف timehunk الحالي مضاء (بحسب ساعة الجهاز)، وقائمة الستة عشر كلها. **لا تُحفظ هنا:** سير عمل Pages ينسخ `time-keeper.js` و`time-keeper.css` والساعة الجاهزة (`time-keeper.html`، و`time-keeper.<lang>.html` للغات zh وja وpt وes وar وko) من www.husbandoutworld.com إلى `data/` في كل نشر. لا تعدّلها هنا أبدًا؛ فأي حاجة جديدة هي خيار جديد في مستودع HusbandOutWorld. يحمّلها [watch.js](site/js/watch.js) مرة واحدة وينقلها إلى `data-watch-slot` في الصفحة (المكوّن يسمح بواحدة لكل صفحة، وهذا الموقع يبدّل الصفحات دون إعادة تحميل)، ويحوّل أسماء أنصاف timehunk في صفحة الوقت إلى أزرار (`data-time-keeper=\"Monnalow\"`)، ويمنح نوبات مخطط السفر زرًا يضيء ما يخصّها. وتُضبط سمتها بخصائص `--time-keeper-…` المخصصة."
+  "t": "ساعة الجيب في موقع عالم القصة التي تعطي الوقت بأنصاف timehunk: الضغط عليها يفتح وجه حافظ الوقت وعليه نصف timehunk الحالي مضاء (بحسب ساعة الجهاز)، وقائمة الستة عشر كلها. **لا تُحفظ هنا:** سير عمل Pages ينسخ `time-keeper.js` و`time-keeper.css` والساعة الجاهزة (`time-keeper.html`، و`time-keeper.<lang>.html` للغات zh وja وpt وes وar وko) من www.husbandoutworld.com إلى `data/` في كل نشر. لا تعدّلها هنا أبدًا؛ فأي حاجة جديدة هي خيار جديد في مستودع HusbandOutWorld. يحمّلها [watch.js](site/js/watch.js) مرة واحدة وينقلها إلى `data-watch-slot` في الصفحة (المكوّن يسمح بواحدة لكل صفحة، وهذا الموقع يبدّل الصفحات دون إعادة تحميل)، ويحوّل أسماء أنصاف timehunk في صفحة الوقت إلى أزرار (`data-time-keeper=\"Monnalow\"`)، ويمنح نوبات مخطط السفر زرًا يضيء ما يخصّها. وتُضبط سمتها بخصائص `--time-keeper-…` المخصصة."
  },
  "f8b3f111065d": {
   "en": "Want to reach out to the author? We’re open to a copyright/trademark transfer for an Omnibus vol or other publishing ideas, including a new version through a ghostwriter. Reach out on [LinkedIn](https://www.linkedin.com/in/deovandski/) or email [Deovandski@outlook.com](mailto:Deovandski@outlook.com) for more info!",

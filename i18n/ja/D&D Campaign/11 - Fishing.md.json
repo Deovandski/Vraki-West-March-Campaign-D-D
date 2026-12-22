@@ -13,11 +13,11 @@
  },
  "05fe7708f4d6": {
   "en": "**On a success,** roll on the water's table for one catch, and one more for every 5 the check beat the DC by. **On a failure,** nothing bites; fail by 5 or more and something took the bait (in the Cruro Swamps, a Topiela).",
-  "t": "**成功したら、** その水域の表で獲物を1匹ロールし、判定がDCを5上回るごとにもう1匹。**失敗したら、** 何も食いつかない。5以上の差で失敗すると何かに餌を取られる（クルロ沼沢地ならトピエラ）。"
+  "t": "**成功したら、** その水域の表で獲物を1匹ロールし、判定がDCを5上回るごとにもう1匹。**失敗したら、** 何も食いつかない。5以上の差で失敗すると何かに餌を取られる（クルロ湿地ならトピエラ）。"
  },
  "0703d730ae0c": {
   "en": "**Make a Wisdom (Survival) check**, adding your proficiency bonus if you're proficient with fishing tackle. In snow or freezing weather your hands and line stiffen: disadvantage, unless the reel has **Rakuja Gel** on it (Tier I) or your hands do (Tier II).",
-  "t": "**【判断力】〈生存〉判定をする。** 釣り道具に習熟していれば習熟ボーナスを加える。雪や凍える寒さでは手と糸がこわばる：リールに**ラクジャ・ジェル**（ティアI）を塗るか、手に塗って（ティアII）いなければ不利。"
+  "t": "**【判断力】〈生存〉判定をする。** 釣り道具に習熟していれば習熟ボーナスを加える。雪や凍える寒さでは手と糸がこわばる：リールに**ラクジャのジェル**（ティアI）を塗るか、手に塗って（ティアII）いなければ不利。"
  },
  "0892c37799fb": {
   "en": "*Fresh water · Hash band 5 (Rarest).* The rivers around Freeish, down to the coast.",
@@ -117,7 +117,7 @@
  },
  "1a4e75e20dc2": {
   "en": "*Fresh water · Hash band 3 (Sometimes).* The lakes on top of the Buhraies Plains, 2 km up, around Tolerideme and Wingarest. Not really a sea, but a sea in name.",
-  "t": "*淡水 · ハッシュバンド3（ときどき）。* ブライエス・プレーンズの上、高さ2 kmにある、トレリデメとウィンガレストの周りの湖。本当は海ではなく、名ばかりの海。"
+  "t": "*淡水 · ハッシュバンド3（ときどき）。* ブライエス平原の上、高さ2 kmにある、トレリデメとウィンガレストの周りの湖。本当は海ではなく、名ばかりの海。"
  },
  "1b8b087c1fc7": {
   "en": "15 to 40 cm",
@@ -177,7 +177,7 @@
  },
  "23e7173ae14e": {
   "en": "Midridge Ponds",
-  "t": "ミッドリッジ池沼"
+  "t": "ミッドリッジの池"
  },
  "251ba18d69bb": {
   "en": "Karkoi",
@@ -193,7 +193,7 @@
  },
  "2967832b5648": {
   "en": "Each water's table lists the fish that live there; a fish that is \"also\" found there bites a third as often. The Hash band is the water's own, from the lore map. **Dock Sanbi** lives off the docks' waste in Sanbi, Tastyleaf and Triangle: fishing from those docks, a Sabala on an even roll is a Dock Sanbi.",
-  "t": "各水域の表には、そこにすむ魚が載っている。「ここにも」とある魚の食いつきは3分の1。ハッシュバンドはその水域自身のもので、世界観地図による。**ドック・サンビ**はサンビ、テイスティリーフ、トライアングルの波止場のごみで生きている：その波止場で釣りをしていてサバラが偶数の目で出たら、それはドック・サンビ。"
+  "t": "各水域の表には、そこにすむ魚が載っている。「ここにも」とある魚の食いつきは3分の1。ハッシュバンドはその水域自身のもので、世界観地図による。**桟橋サンビ**はサンビ、テイスティリーフ、トライアングルの波止場のごみで生きている：その波止場で釣りをしていてサバラが偶数の目で出たら、それは桟橋サンビ。"
  },
  "2b585843a63a": {
   "en": "At dusk and at night, the fish that eat Hotasol: Fihi, Luchuka, Rusiara, Botoruka and Tarukapa",
@@ -265,7 +265,7 @@
  },
  "37ee697becd5": {
   "en": "Midwater",
-  "t": "ミッドウォーター"
+  "t": "中の水"
  },
  "3a199191bdeb": {
   "en": "Bozumola *(also)*",
@@ -293,7 +293,7 @@
  },
  "3ca881942a43": {
   "en": "Cruro Swamps",
-  "t": "クルロ沼沢地"
+  "t": "クルロ湿地"
  },
  "3cad4f80d13e": {
   "en": "Going fishing",
@@ -313,7 +313,7 @@
  },
  "41d62fdd276a": {
   "en": "*Salt water · Hash band 4 (Rare).* Where the Shared Delta meets Midwater, off Winga Beak.",
-  "t": "*海水 · ハッシュバンド4（まれ）。* シェアード・デルタがミッドウォーターと出会う、ウィンガ・ビークの沖。"
+  "t": "*海水 · ハッシュバンド4（まれ）。* 共有の三角州が中の水と出会う、ウィンガ・ビークの沖。"
  },
  "4252471f2ff9": {
   "en": "Magatum",
@@ -321,7 +321,7 @@
  },
  "43a2754a471b": {
   "en": "Deltamouth",
-  "t": "デルタマウス"
+  "t": "三角州の河口"
  },
  "4416f30418be": {
   "en": "2 to 5 pearls for one (and whatever's inside)",
@@ -341,7 +341,7 @@
  },
  "46d4bb361d37": {
   "en": "**Ice Fishing Season** *(Pearl)* — A Nari Gel shop wants Zanfuku eyes from the Blood Lakes in winter (ice fishing season) for its night-sight gel. Rakuja Gel recommended. 50 pearls + a jar of the gel.",
-  "t": "**氷上釣りの季節** *（パール）* — ナリジェルの店が夜目のジェルのために、冬（氷上釣りの季節）のブラッド湖群のザンフクの目を欲しがっている。ラクジャ・ジェル推奨。50パール＋そのジェル1瓶。"
+  "t": "**氷上釣りの季節** *（パール）* — ナリジェルの店が夜目のジェルのために、冬（氷上釣りの季節）の血の湖群のザンフクの目を欲しがっている。ラクジャのジェル推奨。50パール＋そのジェル1瓶。"
  },
  "4769c1831d6c": {
   "en": "Kumurso *(also)*",
@@ -389,11 +389,11 @@
  },
  "52db450861f5": {
   "en": "**Whale Hand** *(Aquamarine)* — A whale crew is hiring for a Gufajira in Newland Crossing. It can't be caught with a rod; whalers hunt it, rarely. A share of 2,000 to 8,000 pearls.",
-  "t": "**捕鯨の人手** *（アクアマリン）* — 捕鯨船がニューランド航路のグファジラのために人を雇っている。竿では釣れない。捕鯨船が、まれに狩る。2,000〜8,000パールの分け前。"
+  "t": "**捕鯨の人手** *（アクアマリン）* — 捕鯨船がニューランド渡しのグファジラのために人を雇っている。竿では釣れない。捕鯨船が、まれに狩る。2,000〜8,000パールの分け前。"
  },
  "537e23c862e6": {
   "en": "The dark blue trenches (mid-Midwater, Otherside Strait, Newland Crossing); you need a boat",
-  "t": "濃い青の海溝（ミッドウォーターの中央、アザーサイド海峡、ニューランド航路）。船が必要"
+  "t": "濃い青の海溝（中の水の中央、向こう岸海峡、ニューランド渡し）。船が必要"
  },
  "53fe66d3feb2": {
   "en": "about 45 cm (its picture)",
@@ -461,7 +461,7 @@
  },
  "63fbf73ce339": {
   "en": "Aldemeri Reach",
-  "t": "アルデメリ海域"
+  "t": "アルデメリ水域"
  },
  "642cc771d637": {
   "en": "**Salauo**",
@@ -541,7 +541,7 @@
  },
  "7350ef2828f4": {
   "en": "Shared Delta",
-  "t": "シェアード・デルタ"
+  "t": "共有の三角州"
  },
  "74249d5179ca": {
   "en": "Ambiru *(also)*",
@@ -601,7 +601,7 @@
  },
  "80c6a2d9fb1f": {
   "en": "Boiling Lake",
-  "t": "ボイリング湖"
+  "t": "沸騰湖"
  },
  "8118f453415d": {
   "en": "Serrame",
@@ -613,7 +613,7 @@
  },
  "830b334c8fba": {
   "en": "**Bait Run** *(Pearl)* — A Forkwaters fishing village needs Hotasol Bait, sold only at Deltacross's docks. Bring three jars back before it spoils. 30 pearls.",
-  "t": "**餌の買い出し** *（パール）* — フォークウォーターズの漁村が、デルタクロスの波止場でしか売っていないホタソルの餌を欲しがっている。傷む前に3瓶持ち帰れ。30パール。"
+  "t": "**餌の買い出し** *（パール）* — 分かれ水の漁村が、デルタクロスの波止場でしか売っていないホタソルの餌を欲しがっている。傷む前に3瓶持ち帰れ。30パール。"
  },
  "84533011096c": {
   "en": "Seijau *(also)*",
@@ -621,7 +621,7 @@
  },
  "84bde138e938": {
   "en": "*Salt water · Hash band 4 (Rare).* The big gulf between the Forway coast, the Shared Delta and Triangle's island.",
-  "t": "*海水 · ハッシュバンド4（まれ）。* フォーウェイの海岸、シェアード・デルタ、トライアングルの島に囲まれた大きな湾。"
+  "t": "*海水 · ハッシュバンド4（まれ）。* フォーウェイの海岸、共有の三角州、トライアングルの島に囲まれた大きな湾。"
  },
  "84e4f3f52168": {
   "en": "Adult size",
@@ -689,7 +689,7 @@
  },
  "8fa07c8d4712": {
   "en": "**Dock Sanbi Bait**",
-  "t": "**ドック・サンビの餌**"
+  "t": "**桟橋サンビの餌**"
  },
  "8fd3890b1fce": {
   "en": "Karkoi *(also)*",
@@ -729,7 +729,7 @@
  },
  "960557a63a2d": {
   "en": "Forkwaters",
-  "t": "フォークウォーターズ"
+  "t": "分かれ水"
  },
  "963ab7cdd320": {
   "en": "Selazara",
@@ -761,7 +761,7 @@
  },
  "9a95ddc816df": {
   "en": "Otherside Strait",
-  "t": "アザーサイド海峡"
+  "t": "向こう岸海峡"
  },
  "9ab0e93915b0": {
   "en": "Mostly at night, and by day too",
@@ -829,7 +829,7 @@
  },
  "a48238ffbff5": {
   "en": "Blood Lakes",
-  "t": "ブラッド湖群"
+  "t": "血の湖群"
  },
  "a5a8bf815269": {
   "en": "**Season.** The fish list gives how often each fish bites next to a normal day, by season (the Vraki months are the seasons: Asa spring, Paulin summer, Moacir fall, Adrian winter). At **×1.2 or more** it bites well: when it's caught, catch one more. At **×0.8 or less** it bites poorly: reroll it once, and keep the second roll whatever it is.",
@@ -845,11 +845,11 @@
  },
  "a7604f5c0e03": {
   "en": "**Dock Sanbi**",
-  "t": "**ドック・サンビ**"
+  "t": "**桟橋サンビ**"
  },
  "a820ccca68df": {
   "en": "*Fresh water · Hash band 1 (Most).* The greenish lakes around Hifuna, from the top of Lukewarm Lake across to Badwater.",
-  "t": "*淡水 · ハッシュバンド1（最多）。* ヒフナの周りの緑がかった湖。ルークウォーム湖の上端からバッドウォーターまで。"
+  "t": "*淡水 · ハッシュバンド1（最多）。* ヒフナの周りの緑がかった湖。ぬるま湖の上端から悪い水まで。"
  },
  "a8b2c71c0908": {
   "en": "Trutawa",
@@ -869,7 +869,7 @@
  },
  "acbef059a69c": {
   "en": "Lukewarm Lake",
-  "t": "ルークウォーム湖"
+  "t": "ぬるま湖"
  },
  "acd65ac2ad6f": {
   "en": "Bays and near the coast (the pale blue on the map)",
@@ -985,7 +985,7 @@
  },
  "c7d87068e402": {
   "en": "Eastreach",
-  "t": "イーストリーチ"
+  "t": "東の水域"
  },
  "c836bf0df3f4": {
   "en": "30 to 250 pearls for one",
@@ -1089,7 +1089,7 @@
  },
  "d6b5e2dcfdb1": {
   "en": "Newland Crossing",
-  "t": "ニューランド航路"
+  "t": "ニューランド渡し"
  },
  "d7f1e9e6be52": {
   "en": "**Trutawa**",
@@ -1113,7 +1113,7 @@
  },
  "d9d89af754d9": {
   "en": "Badwater",
-  "t": "バッドウォーター"
+  "t": "悪い水"
  },
  "db899b45a6a0": {
   "en": "By day, best at dawn and dusk",
@@ -1153,7 +1153,7 @@
  },
  "e501e1e86d01": {
   "en": "Stormwater",
-  "t": "ストームウォーター"
+  "t": "嵐の水"
  },
  "e60638c0cdbd": {
   "en": "30 to 80 cm",
@@ -1213,7 +1213,7 @@
  },
  "f0d32f8f4be0": {
   "en": "Luchuka, Rusiara, Botoruka and Tarukapa, and Fihi on Lukewarm Lake",
-  "t": "ルチュカ、ルシアラ、ボトルカ、タルカパ、そしてルークウォーム湖のフィヒ"
+  "t": "ルチュカ、ルシアラ、ボトルカ、タルカパ、そしてぬるま湖のフィヒ"
  },
  "f18e04607c74": {
   "en": "6 to 15 cm",
@@ -1249,7 +1249,7 @@
  },
  "f678584e99e8": {
   "en": "Cut up from your own Dock Sanbi (\"the only thing it's really good for\")",
-  "t": "自分で釣ったドック・サンビを切ったもの（「本当に役に立つのはそれだけ」）"
+  "t": "自分で釣った桟橋サンビを切ったもの（「本当に役に立つのはそれだけ」）"
  },
  "f7682aad8f77": {
   "en": "Ambiru",
@@ -1265,7 +1265,7 @@
  },
  "f891818c2a9c": {
   "en": "Fogwater",
-  "t": "フォグウォーター"
+  "t": "霧の水"
  },
  "f8e232d7a050": {
   "en": "Day and night",

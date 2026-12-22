@@ -1,7 +1,7 @@
 {
  "04bdd83cd0e9": {
   "en": "**Paulin** — the annual Prosperity Treaty meeting of all kings at the Forway Palace.",
-  "t": "**파울린** — 모든 왕이 포웨이 궁전에 모이는 연례 번영 조약 회의."
+  "t": "**파울린** — 모든 왕이 포웨이 궁에 모이는 연례 번영 조약 회의."
  },
  "064d380e2f35": {
   "en": "Time, Calendar & Units",
@@ -253,7 +253,7 @@
  },
  "ef10082d27a1": {
   "en": "The day is read on a sundial-like **Time Keeper**. Sunrise is 6 o'clock; sundown is 12 o'clock on the dial. Each **timehunk** is about 3 hours, split into a *low* and *high* half (named after the ratio of nari crystals in the keeper):",
-  "t": "하루의 시간은 해시계 같은 **타임 키퍼**로 읽는다. 해 뜨는 때가 6시, 해 지는 때가 눈금판의 12시다. 1 **timehunk**는 약 3시간이며 *로*와 *하이* 두 절반으로 나뉜다(키퍼 안 나리 결정의 비율에서 따온 이름):"
+  "t": "하루의 시간은 해시계 같은 **시계**로 읽는다. 해 뜨는 때가 6시, 해 지는 때가 눈금판의 12시다. 1 **timehunk**는 약 3시간이며 *로*와 *하이* 두 절반으로 나뉜다(키퍼 안 나리 결정의 비율에서 따온 이름):"
  },
  "f1d659548752": {
   "en": "**Night:** Monnalow, Monnahigh, Monnilow, Monnihigh, Monnolow, Monnohigh, Monnulow, Monnuhigh",

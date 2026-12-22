@@ -65,7 +65,7 @@
  },
  "21528474094e": {
   "en": "Added regions, loot and fixes (\"Monica\" → Monika), and new entries: Shapeshifter, Trunk People, Nari Worm, Flinga, Bruntos, White Roundies and the Hash template.",
-  "t": "加上了地区、战利品和修正（“Monica”→莫妮卡），以及新条目：变形者、特朗克皮普尔、纳里虫、弗林加、布伦托斯、怀特朗迪斯和哈什模板。"
+  "t": "加上了地区、战利品和修正（“Monica”→莫妮卡），以及新条目：谢普希夫特、特朗克皮普尔、纳里虫、弗林加、布伦托斯、怀特朗迪斯和哈什模板。"
  },
  "22395c22f6fe": {
   "en": "Written by the AI.",
@@ -105,7 +105,7 @@
  },
  "4229d8ee088c": {
   "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: [marked](https://github.com/markedjs/marked) (MIT License) and the TeX Gyre Schola and Heros Cn fonts (GUST Font License). The travel map's Interactive World Map and the Time Keeper pocket watch come from the HusbandOutWorld website as they are (copied at each deploy, not changed here); the Time Keeper's picture is the series' own (human art).",
-  "t": "按原样读取本仓库的Markdown文件。应用图标是福威徽章（人的美术作品），缩小后放在网站的绿色背景上；快捷方式图标是从旅行地图和委托板道具上裁下来的。Mitsukiven和Feiourm的美术以及Deovandski的Vraki字体，复用自Handouts文件夹（人）。第三方文件，未经修改：[marked](https://github.com/markedjs/marked)（MIT许可证）以及TeX Gyre Schola和Heros Cn字体（GUST Font License）。旅行地图上的互动世界地图和泰姆基珀怀表原样来自HusbandOutWorld网站（每次部署时复制，在这里不作改动）；泰姆基珀的图片是本系列自己的（人的美术作品）。"
+  "t": "按原样读取本仓库的Markdown文件。应用图标是福威徽章（人的美术作品），缩小后放在网站的绿色背景上；快捷方式图标是从旅行地图和委托板道具上裁下来的。Mitsukiven和Feiourm的美术以及Deovandski的Vraki字体，复用自Handouts文件夹（人）。第三方文件，未经修改：[marked](https://github.com/markedjs/marked)（MIT许可证）以及TeX Gyre Schola和Heros Cn字体（GUST Font License）。旅行地图上的互动世界地图和时计怀表原样来自HusbandOutWorld网站（每次部署时复制，在这里不作改动）；时计的图片是本系列自己的（人的美术作品）。"
  },
  "49f5a0fc8661": {
   "en": "Canon characters and factions (human).",
@@ -241,7 +241,7 @@
  },
  "ab7b3fda8b97": {
   "en": "**Designed and coded by the AI:** the layout and look, and all the code (Markdown pages, search, dice tray, calculators, the travel map viewer and route finder, the code that places the lore site's world map and Time Keeper on these pages, the installable app and offline support, travel planner, fight and party trackers, campaign tracker, bestiary, random tables, saving and loading). The tools read stat blocks, encounter tables, quests and the Inside Job tables straight from the Markdown. For people entries without their own AC and HP, the site uses the 5e SRD block the entry names (Bandit, Veteran, Spy and so on). The site's own text (menus, help, labels) is AI-written.",
-  "t": "**由AI设计并编写：** 布局和外观，以及全部代码（Markdown页面、搜索、骰盘、计算器、旅行地图查看器和路线查询、把世界观网站的世界地图和泰姆基珀放到这些页面上的代码、可安装的应用和离线支持、旅行计划、战斗和队伍记录、战役记录、怪物图鉴、随机表、保存和载入）。这些工具直接从Markdown中读取数据卡、遭遇表、委托和内应计划的表格。对于没有自己AC和HP的人物条目，网站使用条目所指的5e SRD数据（Bandit、Veteran、Spy等）。网站自身的文字（菜单、帮助、标签）由AI撰写。"
+  "t": "**由AI设计并编写：** 布局和外观，以及全部代码（Markdown页面、搜索、骰盘、计算器、旅行地图查看器和路线查询、把世界观网站的世界地图和时计放到这些页面上的代码、可安装的应用和离线支持、旅行计划、战斗和队伍记录、战役记录、怪物图鉴、随机表、保存和载入）。这些工具直接从Markdown中读取数据卡、遭遇表、委托和内应计划的表格。对于没有自己AC和HP的人物条目，网站使用条目所指的5e SRD数据（Bandit、Veteran、Spy等）。网站自身的文字（菜单、帮助、标签）由AI撰写。"
  },
  "b2317f09f20d": {
   "en": "Compiled and summarized them.",
