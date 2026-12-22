@@ -30,7 +30,10 @@
     const day = VW.i18n.lang === "en" ? ord(d.day) : d.day;
     return year ? __("{month} {day}, {year} A.G.", { month: monthName(d.month), day, year: d.year }) : __("{month} {day}", { month: monthName(d.month), day });
   };
-  VW.calendar = { MONTHS, WEEKDAYS, addDays, fmtDate, ord, monthName, dayName };
+  const daysIn = (month) => (MONTHS.find((x) => x[0] === month) || MONTHS[0])[1];
+  // Keeps a date's day inside its month (an empty day stays empty while it's being typed).
+  function fit(date) { if (date && date.day !== "") date.day = clamp(Math.round(num(date.day, 1)), 1, daysIn(date.month)); return date; }
+  VW.calendar = { MONTHS, WEEKDAYS, addDays, daysIn, fit, fmtDate, ord, monthName, dayName };
 
   const SHIFTS = [
     // from: the minute of the day the shift begins, which the Time Keeper turns into its half timehunks (#58)
@@ -257,7 +260,7 @@
           <div class="f wide2"><span class="f-label">${__("First day of the trip")}</span>
             <div class="date-row">
               <select data-bind="${tp(t)}.start.month" data-rerender aria-label="${__("Month")}">${MONTHS.map(([mo]) => `<option value="${mo}"${t.start.month === mo ? " selected" : ""}>${esc(monthName(mo))}</option>`).join("")}</select>
-              <input type="number" min="1" max="110" data-bind="${tp(t)}.start.day" data-rerender value="${esc(t.start.day)}" aria-label="${__("Day")}">
+              <input type="number" min="1" max="${daysIn(t.start.month)}" data-bind="${tp(t)}.start.day" data-rerender value="${esc(t.start.day)}" aria-label="${__("Day")}">
               <input type="number" data-bind="${tp(t)}.start.year" data-rerender value="${esc(t.start.year)}" aria-label="${__("Year")}"><span class="unit">A.G.</span>
               <select data-bind="${tp(t)}.start.weekday" data-rerender aria-label="${__("Weekday")}"><option value="">${__("Weekday (optional)")}</option>${WEEKDAYS.map((w) => `<option value="${w}"${t.start.weekday === w ? " selected" : ""}>${esc(dayName(w))}</option>`).join("")}</select>
             </div></div>
@@ -313,6 +316,7 @@
   const LEVELS = [N_("Low"), N_("Watch out"), N_("High")];
   const DANGER_TYPES = { 2: [N_("Bandits"), N_("Nature")], 3: [N_("Bandits"), N_("Beasts"), N_("Nature")] };
   const HASH_BANDS = [N_("Most"), N_("Often"), N_("Sometimes"), N_("Rare"), N_("Rarest")];
+  VW.eventRoll = { range: encRange, LEVELS, HASH_BANDS };   // the Random tables page rolls with it too (dm.js)
   function dangerLine(t, c, ci) {
     const types = Array.isArray(c.danger) && DANGER_TYPES[c.danger.length];
     const fromMap = types ? c.danger.map((v, i) => __("{type} {n} {level}", { type: __(types[i]), n: v, level: __(LEVELS[v - 1]) }))
@@ -421,8 +425,9 @@
     }
     return { name: c.name, ac: c.ac, hp: c.hp, max: c.max, isParty: false };
   }
+  // Whoever is in the fight, by initiative. An adventurer removed from the party since is out of it.
   function order(ev) {
-    return ev.combatants.map((c, i) => ({ c, i })).sort((a, b) => {
+    return ev.combatants.map((c, i) => ({ c, i })).filter(({ c }) => combView(c)).sort((a, b) => {
       const ai = a.c.init === "" || a.c.init == null ? -999 : num(a.c.init), bi = b.c.init === "" || b.c.init == null ? -999 : num(b.c.init);
       return bi - ai || a.i - b.i;
     });
@@ -448,7 +453,6 @@
         <thead><tr><th scope="col">${__("Init")}</th><th scope="col">${__("Name")}</th><th scope="col">AC</th><th scope="col">HP</th><th scope="col">${__("Damage or heal")}</th><th scope="col">${__("Conditions")}</th><th scope="col"><span class="sr">${__("Remove")}</span></th></tr></thead>
         <tbody>${list.map(({ c, i }, pos) => {
           const v = combView(c);
-          if (!v) return "";
           const pct = v.max ? clamp((v.hp / v.max) * 100, 0, 100) : 0;
           const down = v.hp <= 0;
           const cb = base + ".combatants." + i;
@@ -824,7 +828,7 @@
       }
       case "cb-init": ev.combatants.forEach((c) => { if (!c.partyId) c.init = dice.die(20); }); ev.turn = 0; return save();
       case "cb-next": {
-        const n = ev.combatants.length; if (!n) return;
+        const n = order(ev).length; if (!n) return;
         ev.turn = num(ev.turn) + 1; if (ev.turn >= n) { ev.turn = 0; ev.round = num(ev.round, 1) + 1; }
         return save();
       }

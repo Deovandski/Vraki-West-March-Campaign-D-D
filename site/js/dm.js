@@ -76,7 +76,7 @@
           <div class="f"><span class="f-label">${__("In-world date")}</span>
             <div class="date-row">
               <select data-bind="campaign.date.month" data-rerender aria-label="${__("Month")}">${VW.calendar.MONTHS.map(([mo]) => `<option value="${mo}"${date.month === mo ? " selected" : ""}>${esc(VW.calendar.monthName(mo))}</option>`).join("")}</select>
-              <input type="number" min="1" max="110" data-bind="campaign.date.day" data-rerender value="${esc(date.day)}" aria-label="${__("Day")}">
+              <input type="number" min="1" max="${VW.calendar.daysIn(date.month)}" data-bind="campaign.date.day" data-rerender value="${esc(date.day)}" aria-label="${__("Day")}">
               <input type="number" data-bind="campaign.date.year" data-rerender value="${esc(date.year)}" aria-label="${__("Year")}"><span class="unit">A.G.</span>
             </div></div>
           <div class="today-row"><p class="today">${VW.calendar.fmtDate(date, true)}</p><div class="watch-slot" data-watch-slot></div></div>
@@ -216,10 +216,14 @@
   });
 
   /* ================= random tables ================= */
-  let gen = { rank: "Pearl", region: "", results: [] };
+  let gen = { rank: "Pearl", region: "", level: 1, hash: 3, danger: false, results: [] };
+  // The event roll here uses the same danger, Hash band and "dangerous trip" as the travel planner's circles.
+  const { LEVELS, HASH_BANDS } = VW.eventRoll;
+  const eventRange = () => VW.eventRoll.range({ danger: gen.danger }, { level: gen.level, hash: gen.hash });
   async function renderGen(m) {
     const d = await VW.content.data();
     if (!gen.region) gen.region = (d.regions[0] || {}).id;
+    const enc = eventRange();
     m.innerHTML = `<div class="page wide tool">
       <h1>${__("Random tables")}</h1>
       <p class="lede">${__("Roll on the campaign's tables between sessions or at the table. Results stack up below until you clear them.")}</p>
@@ -232,7 +236,11 @@
         <section class="panel">
           <h2>${__("Encounters")}</h2>
           <label class="f"><span class="f-label">${__("Region")}</span><select data-action="g-region">${d.regions.map((r) => `<option value="${r.id}"${r.id === gen.region ? " selected" : ""}>${esc(r.label || r.name)}</option>`).join("")}</select></label>
+          <label class="f"><span class="f-label">${__("Danger")}</span><select data-action="g-level" aria-label="${__("Danger level for this circle")}">${LEVELS.map((l, i) => `<option value="${i + 1}"${gen.level === i + 1 ? " selected" : ""}>${i + 1} ${__(l)}</option>`).join("")}</select></label>
+          <label class="f"><span class="f-label">${__("Hash")}</span><select data-action="g-hash">${HASH_BANDS.map((b, i) => `<option value="${i + 1}"${gen.hash === i + 1 ? " selected" : ""}>${__("Hash band {n} {band}", { n: i + 1, band: __(b) })}</option>`).join("")}</select></label>
+          <label class="f check"><input type="checkbox" data-action="g-danger"${gen.danger ? " checked" : ""}> <span>${__("Dangerous trip: one more encounter number on every circle (slow country, night, loud or smelly party, valuable cargo)")}</span></label>
           <div class="btn-row"><button class="btn primary" data-action="g-enc">${__("Roll an encounter (d12)")}</button><button class="btn" data-action="g-event">${__("Full event roll (d6, then d12)")}</button></div>
+          <p class="muted small">${__("Encounter on {enc}, sign on {sign}.", { enc: enc > 1 ? "1–" + enc : "1", sign: enc + 1 })}</p>
         </section>
         <section class="panel">
           <h2>${__("Rumors")}</h2>
@@ -277,9 +285,9 @@
       const entry = (n) => VW.linkDiceText(P.stripMd((region.entriesL || region.entries)[n - 1] || ""));
       if (a === "g-enc") { const n = dice.die(12); pushResult(region.label || region.name, "d12 " + n, entry(n)); }
       if (a === "g-event") {
-        const e = dice.die(6);
-        if (e === 1) { const n = dice.die(12); pushResult(__("Event: encounter"), "d6 1, d12 " + n, entry(n)); }
-        else if (e === 2) { const n = dice.die(12); pushResult(__("Event: sign or omen"), "d6 2, d12 " + n, __("A hint of: {what}", { what: entry(n) })); }
+        const e = dice.die(6), enc = eventRange();
+        if (e <= enc) { const n = dice.die(12); pushResult(__("Event: encounter"), "d6 " + e + ", d12 " + n, entry(n)); }
+        else if (e === enc + 1) { const n = dice.die(12); pushResult(__("Event: sign or omen"), "d6 " + e + ", d12 " + n, __("A hint of: {what}", { what: entry(n) })); }
         else pushResult(__("Event: nothing"), "d6 " + e, __("Quiet. Describe the scenery, or the food."));
       }
       if (a === "g-rumor") {
@@ -297,6 +305,14 @@
       if (a === "g-clear") gen.results = [];
       if (/^g-/.test(a)) app.rerender();
     },
-    onInput(el) { if (el.dataset.action === "g-region") { gen.region = el.value; app.rerender(); } }
+    onInput(el) {
+      const a = el.dataset.action;
+      if (a === "g-region") gen.region = el.value;
+      else if (a === "g-level") gen.level = +el.value;
+      else if (a === "g-hash") gen.hash = +el.value;
+      else if (a === "g-danger") gen.danger = el.checked;
+      else return;
+      app.rerender();
+    }
   });
 })();
