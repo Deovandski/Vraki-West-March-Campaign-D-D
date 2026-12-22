@@ -45,14 +45,30 @@
   });
 
   /* ================= campaign ================= */
-  const MOODS = [
-    [__("Sleepy"), __("Quiet. Doors open; a new room appears 1 in 6.")],
-    [__("Grumpy"), __("Walking Skin patrols inside. Quiet outside.")],
-    [__("Restless"), __("Walking Flesh hunt intruders; traps arm. Stragglers on the plains.")],
-    [__("Angry"), __("Rooms rearrange; a Walking Flathead wakes. Walking Skin packs raid nearby farms.")],
-    [__("Furious"), __("Two Flatheads; soul-drain fog (1 SP per hour). The embassy posts an Aquamarine quest.")],
-    [__("Rampage"), __("Everything awake. Waves of undead with five Flathead commanders. Kingdom Alert.")]
-  ];
+  // Bahyum's mood today: worked out from a date by the lore's calculator (mood.js), or the DM's own pick. The five moods
+  // and what they do come from the table in Dangerous Places.
+  const MOOD_FROM = [["vraki", N_("In-world date")], ["real", N_("Today's real date")], ["dm", N_("Your pick")]];
+  function moodNow(c) {
+    if (c.moodFrom === "dm") return { band: clamp(num(c.mood, 1), 1, 5) };
+    const calc = VW.mood.calc;
+    if (!calc) return null;
+    return c.moodFrom === "real" ? calc.today() : calc.on(c.date);
+  }
+  function moodPanel(d, c, failed) {
+    const now = moodNow(c), from = c.moodFrom;
+    const say = !now ? (failed ? __("The mood calculator couldn't load. Pick the mood yourself, or try again later.") : __("Loading…"))
+      : from === "dm" ? __("Your pick stays until you hand it back to a date.")
+      : from === "real" ? __("Today is {date} in Vraki. The same mood as the sign at husbandoutworld.com; it changes at midnight UTC.", { date: VW.calendar.fmtDate(now.date, true) })
+      : __("Worked out from {date}, and it changes with the in-world date.", { date: VW.calendar.fmtDate(now.date, true) });
+    const row = (m, i) => `<li><button data-action="mood" data-n="${i + 1}" data-focus="mood-${i + 1}" aria-pressed="${!!now && now.band === i + 1}"><b>${i + 1}</b> ${esc(m.name)}</button>
+      <span>${__("<b>Inside:</b> {inside}. <b>Outside:</b> {outside}.", { inside: esc(m.inside), outside: esc(m.outside) })}</span></li>`;
+    return `<h2>${__("Today's Castle Mood")}</h2>
+      <div class="f"><span class="f-label">${__("The mood comes from")}</span>
+        <div class="seg small" role="group" aria-label="${__("The mood comes from")}">${MOOD_FROM.map(([v, n]) => `<button data-action="mood-from" data-v="${v}" data-focus="mood-from-${v}" aria-pressed="${from === v}">${__(n)}</button>`).join("")}</div></div>
+      <p class="small" role="status">${say}${now && now.days > 1 ? " <b>" + __("Day {n} in a row of this mood.", { n: now.days }) + "</b>" : ""}</p>
+      <ol class="moods">${d.moodsL.map(row).join("")}</ol>
+      <p class="muted small">${__("Press a mood to override the date.")} <a href="${app.docHash("D&D Campaign/08 - Dangerous Places.md", "bahyum-castle-the-castle-mood")}">${__("Castle Mood rules")}</a></p>`;
+  }
 
   async function renderCampaign(m) {
     const d = await VW.content.data();
@@ -81,15 +97,10 @@
             </div></div>
           <div class="today-row"><p class="today">${VW.calendar.fmtDate(date, true)}</p><div class="watch-slot" data-watch-slot></div></div>
           <div class="btn-row"><button class="btn" data-action="day" data-d="-1">${__("Back a day")}</button><button class="btn primary" data-action="day" data-d="1">${__("Next day")}</button></div>
-          <p class="muted small">${__("Next day also rolls the Castle Mood, as the rules say to at the start of each day.")}</p>
+          <p class="muted small">${__("The Castle Mood follows this date, unless you set it another way.")}</p>
         </section>
 
-        <section class="panel mood">
-          <h2>${__("Today's Castle Mood")}</h2>
-          <ol class="moods">${MOODS.map(([n, t], i) => `<li><button data-action="mood" data-n="${i + 1}" aria-pressed="${num(c.mood, 1) === i + 1}"><b>${i + 1}</b> ${n}</button><span>${t}</span></li>`).join("")}</ol>
-          <div class="btn-row"><button class="btn" data-action="mood-roll">${__("Roll the daily change (d6)")}</button></div>
-          <p class="muted small">${__("On a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day.")} <a href="${app.docHash("D&D Campaign/08 - Dangerous Places.md", "bahyum-castle-the-castle-mood")}">${__("Castle Mood rules")}</a></p>
-          ${c.moodLog && c.moodLog.length ? `<ul class="log small">${c.moodLog.slice(0, 5).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+        <section class="panel mood" data-mood-panel>${moodPanel(d, c)}
         </section>
 
         <section class="panel">
@@ -120,17 +131,11 @@
         </section>
       </div>
     </div>`;
-  }
-
-  function moodRoll(c) {
-    const n = dice.die(6), before = num(c.mood, 1);
-    if (n === 1) c.mood = Math.max(1, before - 1);
-    if (n === 6) c.mood = Math.min(6, before + 1);
-    const msg = c.mood !== before
-      ? __("{date}: d6 {n}, mood {before} → {after} ({mood})", { date: VW.calendar.fmtDate(c.date), n, before, after: c.mood, mood: MOODS[c.mood - 1][0] })
-      : __("{date}: d6 {n}, no change ({mood})", { date: VW.calendar.fmtDate(c.date), n, mood: MOODS[c.mood - 1][0] });
-    c.moodLog = [msg].concat(c.moodLog || []).slice(0, 20);
-    return msg;
+    // The calculator loads once; until then only this panel waits, so nothing being typed elsewhere is lost.
+    if (!VW.mood.calc) VW.mood.load().then((calc) => {
+      const el = m.querySelector("[data-mood-panel]");
+      if (el && store.state.campaign === c) el.innerHTML = moodPanel(d, c, !calc);
+    });
   }
 
   app.register("campaign", {
@@ -138,9 +143,14 @@
     onAction(a, el) {
       const c = store.state.campaign;
       const done = () => { store.save(); app.rerender(); };
-      if (a === "day") { c.date = VW.calendar.addDays(c.date, num(el.dataset.d)); if (+el.dataset.d > 0) VW.toast(moodRoll(c)); return done(); }
-      if (a === "mood") { c.mood = +el.dataset.n; return done(); }
-      if (a === "mood-roll") { VW.toast(moodRoll(c)); return done(); }
+      if (a === "day") { c.date = VW.calendar.addDays(c.date, num(el.dataset.d)); return done(); }
+      if (a === "mood") { c.moodFrom = "dm"; c.mood = +el.dataset.n; return done(); }
+      if (a === "mood-from") {
+        const now = moodNow(c);   // starting to override: from the mood it is now
+        if (el.dataset.v === "dm" && now) c.mood = now.band;
+        c.moodFrom = el.dataset.v;
+        return done();
+      }
       if (a === "c-heat") { c.heat = Math.max(0, num(c.heat) + num(el.dataset.d)); return done(); }
       if (a === "c-patrol") { const n = dice.die(6); c.patrol = __("d6 {n} against Heat {h}: {what}", { n, h: num(c.heat), what: n < num(c.heat) ? __("a patrol finds them.") : __("no patrol today.") }); return done(); }
       if (a === "rep") { c.reputation = c.reputation || {}; c.reputation[el.dataset.f] = +el.dataset.n; return done(); }

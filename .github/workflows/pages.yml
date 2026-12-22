@@ -32,7 +32,7 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Take the world map and the Time Keeper from the lore site (road circles, their counts, the map, the watch)
+      - name: Take the world map, the Time Keeper and the Castle Mood from the lore site (road circles, their counts, the map, the watch, the mood calculator)
         run: |
           # The road circles' source of truth is HusbandOutWorld's content/world-map.json (issues #44, #54, #55).
           # Its circle counts go into Maps/README.md before anything is built, and the travel map page shows the
@@ -63,6 +63,10 @@ jobs:
             f=data/time-keeper${l:+.$l}.html
             get "$LORE/$f" "" "$f" "no Time Keeper in that language this deploy."
           done
+          # Today's Castle Mood: its calculator works out Bahyum's mood on the Campaign page (site/js/mood.js).
+          get "$LORE/js/castle-mood.js" "$RAW/site/js/castle-mood.js" data/castle-mood.js "the Campaign page can't work out the Castle Mood; the DM picks it."
+          get "$LORE/css/castle-mood.css" "$RAW/site/css/castle-mood.css" data/castle-mood.css "the Campaign page can't work out the Castle Mood; the DM picks it."
+          get "$LORE/data/castle-mood.html" "" data/castle-mood.html "the Campaign page can't work out the Castle Mood; the DM picks it."
 
       - name: Refresh the bundled copy of the pages
         run: node site/build-snapshot.js

@@ -147,10 +147,11 @@
     dataPromise = (async () => {
       await VW.i18n.loadDocs();
       const get = (p) => getDoc(p).catch(() => "");
-      const [beasts, fauna, people, events, quests, factions, inside, maps] = await Promise.all([
+      const [beasts, fauna, people, events, quests, factions, inside, maps, places] = await Promise.all([
         get(D + "Stat Blocks/Beasts.md"), get(D + "Stat Blocks/Fauna.md"), get(D + "Stat Blocks/People.md"),
         get(D + "07 - Events & Encounters.md"), get(D + "06 - Quest Board.md"),
-        get(D + "09 - Factions & Reputation.md"), get(D + "10 - The Inside Job (Bandit Offer).md"), get("Maps/README.md")
+        get(D + "09 - Factions & Reputation.md"), get(D + "10 - The Inside Job (Bandit Offer).md"), get("Maps/README.md"),
+        get(D + "08 - Dangerous Places.md")
       ]);
       const src = { Beast: D + "Stat Blocks/Beasts.md", Fauna: D + "Stat Blocks/Fauna.md", Person: D + "Stat Blocks/People.md" };
       const creatures = [...P.parseBeasts(beasts), ...P.parseFauna(fauna), ...P.parsePeople(people)];
@@ -166,6 +167,7 @@
         regions: enc.regions, hashBands: enc.hashBands, rumors: enc.rumors, rumorLines: enc.rumorLines, eventRoll: enc.eventRoll,
         quests: P.parseQuests(quests),
         factions: P.parseFactions(factions),
+        moods: P.parseMoods(places),
         adventurers,
         map: P.parseRoutes(maps),
         insideJob: {
@@ -229,6 +231,7 @@
     });
     d.adventurers.forEach((a) => { a.label = name(a.name); a.clsL = en ? a.cls : field(a, "Class") || nameL(a.cls); a.peopleL = en ? a.people : field(a, "People") || nameL(a.people); });
     d.factionsL = Object.fromEntries(d.factions.map((f) => [f, en ? f : plain(f)]));
+    d.moodsL = d.moods.map((m) => ({ name: plain(m.name), inside: plain(m.inside), outside: plain(m.outside) }));
     d.map.routes.forEach((r) => { r.fromL = name(r.from); r.toL = name(r.to); r.lookL = en ? r.look : plain(r.look); r.regionL = en ? r.region : plain(r.region); });
     d.map.edges.forEach((e) => { e.fromL = name(e.from); e.headingL = en ? e.heading : plain(e.heading); });
     const ij = d.insideJob;

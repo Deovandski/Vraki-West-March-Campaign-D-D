@@ -57,6 +57,10 @@ const EXTRA = [
   'data/time-keeper.css',
   'data/time-keeper.html',
   ...['zh', 'ja', 'pt', 'es', 'ar', 'ko'].map((l) => `data/time-keeper.${l}.html`),
+  // The lore site's Today's Castle Mood, also copied at deploy: the calculator behind the Campaign page's mood.
+  'data/castle-mood.js',
+  'data/castle-mood.css',
+  'data/castle-mood.html',
 ].map((p) => new URL(p, SCOPE).href);
 const MAX_SAVE = 6 * 1024 * 1024; // pictures bigger than this are never saved
 const WAIT = 4000;

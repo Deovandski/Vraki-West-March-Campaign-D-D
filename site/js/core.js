@@ -87,7 +87,7 @@
       party: [],
       campaign: {
         name: __("My West March"), date: { month: "Moacir", day: 1, year: 1042 },
-        mood: 1, moodLog: [], heat: 0, reputation: {}, log: [], notes: ""
+        moodFrom: "vraki", mood: 1, heat: 0, reputation: {}, log: [], notes: ""
       },
       player: { characters: [] },
       diceLog: []
@@ -112,10 +112,17 @@
     const b = blankState();
     if (!s || typeof s !== "object") return b;
     const out = Object.assign(b, s);
-    out.campaign = Object.assign(blankState().campaign, s.campaign || {});
+    out.campaign = Object.assign(blankState().campaign, upgradeMood(s.campaign || {}));
     out.player = Object.assign(blankState().player, s.player || {});
     out.version = VERSION;
     return out;
+  }
+
+  // Saves from before the Castle Mood calculator had six moods, moved by a daily roll. One in use (moved off 1, or
+  // rolled) stays as the DM's own pick, on the lore's five; the sixth, Rampage, is part of Furious now.
+  function upgradeMood(c) {
+    if (c.moodFrom || (num(c.mood, 1) === 1 && !(c.moodLog || []).length)) return c;
+    return Object.assign({}, c, { moodFrom: "dm", mood: clamp(num(c.mood, 1), 1, 5) });
   }
 
   function save(now) {

@@ -7,16 +7,19 @@ On the website's [travel map](../Maps/README.md), tick the **Danger types** laye
 ## Bahyum Castle — the Castle Mood
 The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **"Today's Castle Mood"** every morning.
 
-**Mood track (1–6).** At the start of each in-world day, roll a d6: on a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day they spend there.
+**The date sets the mood.** The castle has five moods, and each day has its own, worked out from its Vraki date by the same calculator as the #HusbandOutWorld website's Today's Castle Mood. It builds and fades over days, so a bad mood lingers. In DM mode, the website's **Campaign** page shows it for the in-world date, or for today's real date (the one on the sign at husbandoutworld.com).
+
+**The DM can override it.** Pick any mood on the Campaign page, and it stays until you hand it back to the date. Good reasons to: a party that fights inside makes the castle one mood worse for each day it spends there, and killing the commanders of a siege drops it to Moody.
 
 | Mood | Name | Inside the castle | Outside |
 |---|---|---|---|
-| 1 | Sleepy | Undead idle; doors open; a **new room** appears 1-in-6 | Quiet |
-| 2 | Grumpy | Patrols of Walking Skin | Quiet |
-| 3 | Restless | Walking Flesh hunt intruders; traps arm | Stragglers on the plains |
-| 4 | Angry | Rooms rearrange; a Walking Flathead wakes | Walking Skin packs raid nearby farms |
-| 5 | Furious | Two Flatheads; soul-drain fog (1 SP per hour) | Embassy posts an Aquamarine quest |
-| 6 | **Rampage** | Everything awake | Waves of undead pour out with **five commanders** (Flatheads). **Kingdom Alert**: all adventurers called. Kill the commanders to drop the mood to 3 |
+| 1 | Good Mood | Undead idle; doors open; a **new room** appears 1-in-6 | Quiet |
+| 2 | Restless | Patrols of Walking Skin | Quiet |
+| 3 | Moody | Walking Flesh hunt intruders; traps arm | Stragglers on the plains |
+| 4 | Bad Mood | Rooms rearrange; a Walking Flathead wakes | Walking Skin packs raid nearby farms; the Good Mood Inn shuts; the embassy posts an Aquamarine quest |
+| 5 | **Furious** | Everything awake; two Flatheads; soul-drain fog (1 SP per hour) | Undead spill onto the plains, the Good Mood Inn stays shut, and every adventurer is called |
+
+**Siege.** When the castle is Furious for a fifth day in a row, a wave of undead pours out with **five commanders** (Flatheads). **Kingdom Alert.** By the date alone that's about four times a year; the Campaign page counts the days.
 
 **Loot:** Buhraies research notes, Walking Heart stones (illegal), soul wood, black wood, ancient sigil rings (old-style rings are collectibles), and the occasional thing that should never leave.
 **New rooms** are a great excuse for one-shot dungeons.

@@ -63,3 +63,9 @@ The pocket watch that tells the time in half timehunks is the lore site's Time K
 - **Never edit `time-keeper.js` or `time-keeper.css` here,** and don't restyle its insides: theme it with the `--time-keeper-…` custom properties. A new need is a new option in the lore repo, so the sites stay the same.
 - **One per page:** the component keeps the first watch it sets up, and this site swaps pages without reloading, so `site/js/watch.js` loads it once and moves it into the page's `data-watch-slot` (`app.js` calls `VW.watch.place()` after every page). Add a watch to a page with that slot; never load a second one.
 - Like the map's, its files aren't linked from `index.html`: `watch.js` loads them with `VW.loadOnce`, and `sw.js` lists them in `EXTRA`.
+
+## Bahyum's Castle Mood comes from the lore site too
+The five moods and the day's mood are the lore's (Deovandski, 2026-12-22: "Use the lore five. Also use the bahyum mood calculator tied to a Vraki date or real date (but DM can override on the campaign setup)"). The Pages workflow copies `castle-mood.js`, `castle-mood.css` and `castle-mood.html` into `data/`, and `site/js/mood.js` asks that calculator for the mood on an in-world date or today's real date.
+- **Never write the calculation here,** and never edit the copied files. The names and order of the moods change in the lore repo first, then in the table in `D&D Campaign/08 - Dangerous Places.md`.
+- **What each mood does** is that table (the Campaign page reads it from there); the handouts' sign (page 10) says it in a player's words.
+- The Campaign page saves where the mood comes from (`campaign.moodFrom`: `vraki`, `real` or `dm`) and the DM's own pick (`campaign.mood`, 1 to 5).
