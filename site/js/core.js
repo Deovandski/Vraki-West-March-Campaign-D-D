@@ -98,11 +98,17 @@
   let timer = null;
   const listeners = new Set();
   let storageOk = true;
+  // Saved data that couldn't be read (cut short, say) is kept here, and the save menu can download it.
+  const OLD_KEY = KEY + ":unreadable";
+  let unreadable = null;
 
   function load() {
     try {
       const raw = localStorage.getItem(KEY);
-      if (raw) state = upgrade(JSON.parse(raw));
+      if (raw) {
+        try { state = upgrade(JSON.parse(raw)); } catch (e) { localStorage.setItem(OLD_KEY, raw); }   // before the next save writes over it
+      }
+      unreadable = localStorage.getItem(OLD_KEY);
     } catch (e) { storageOk = false; }
     return state;
   }
@@ -111,11 +117,48 @@
   function upgrade(s) {
     const b = blankState();
     if (!s || typeof s !== "object") return b;
+    const obj = (x) => (x && typeof x === "object" && !Array.isArray(x) ? x : {});
+    const objs = (x) => (Array.isArray(x) ? x.filter((y) => y && typeof y === "object" && !Array.isArray(y)) : []);
     const out = Object.assign(b, s);
-    out.campaign = Object.assign(blankState().campaign, s.campaign || {});
-    out.player = Object.assign(blankState().player, s.player || {});
+    out.campaign = Object.assign(blankState().campaign, obj(s.campaign));
+    out.campaign.date = Object.assign(blankState().campaign.date, obj(out.campaign.date));
+    out.campaign.reputation = obj(out.campaign.reputation);
+    out.campaign.log = objs(out.campaign.log);
+    out.campaign.moodLog = Array.isArray(out.campaign.moodLog) ? out.campaign.moodLog : [];
+    out.player = Object.assign(blankState().player, obj(s.player));
+    out.player.characters = objs(out.player.characters);
+    out.party = objs(out.party);
+    out.diceLog = objs(out.diceLog);
+    out.trips = objs(out.trips);
+    out.trips.forEach((t) => {
+      t.circles = objs(t.circles);
+      t.start = Object.assign(blankState().campaign.date, obj(t.start));
+      t.events = obj(t.events);
+      Object.keys(t.events).forEach((k) => {
+        const e = t.events[k];
+        if (!e || typeof e !== "object") delete t.events[k]; else e.combatants = objs(e.combatants);
+      });
+    });
     out.version = VERSION;
     return out;
+  }
+
+  // A save file can come from anyone. What people type (TEXT) is escaped wherever it's shown; everything else in a
+  // save is an id, a number or a choice, so it has no business holding a <, a > or a quote mark.
+  const TEXT = /^(name|title|text|notes|player|people|cls|conditions|cond|diedOn|from|to|label|who|what|date|patrol|source|expr|detail|roll|moodLog|ij)$/;
+  function clean(v, key, free) {
+    free = free || TEXT.test(key);
+    if (typeof v === "string") return free ? v : v.replace(/[<>"]/g, "");
+    if (Array.isArray(v)) return v.map((x) => clean(x, key, key === "moodLog"));
+    if (v && typeof v === "object") {
+      const out = {};
+      Object.keys(v).forEach((k) => {
+        if (k === "__proto__" || k === "constructor" || k === "prototype") return;
+        out[key === "reputation" ? k : k.replace(/[<>"]/g, "")] = clean(v[k], k, key === "ij");
+      });
+      return out;
+    }
+    return v;
   }
 
   function save(now) {
@@ -130,10 +173,15 @@
 
   function exportFile() {
     state.savedAt = new Date().toISOString();
-    const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+    download(JSON.stringify(state, null, 2), String(state.campaign.name || "west-march").replace(/[^\w-]+/g, "-").toLowerCase());
+  }
+  function exportUnreadable() { if (unreadable) download(unreadable, "west-march-unreadable"); }
+
+  function download(text, name) {
+    const blob = new Blob([text], { type: "application/json" });
     const a = document.createElement("a");
     const day = new Date().toISOString().slice(0, 10);
-    a.download = (state.campaign.name || "west-march").replace(/[^\w-]+/g, "-").toLowerCase() + "-" + day + ".json";
+    a.download = name + "-" + day + ".json";
     a.href = URL.createObjectURL(blob);
     document.body.appendChild(a);
     a.click();
@@ -144,7 +192,7 @@
     let data;
     try { data = JSON.parse(text); } catch (e) { throw new Error(__("That file isn't valid JSON.")); }
     if (!data || data.app !== "vraki-west-march") throw new Error(__("That file isn't a Vraki West March save."));
-    state = upgrade(data);
+    state = upgrade(clean(data, ""));
     save(true);
     return state;
   }
@@ -167,9 +215,10 @@
 
   VW.store = {
     get state() { return state; },
-    load, save, exportFile, importText, reset, getPath, setPath,
+    load, save, exportFile, exportUnreadable, importText, reset, getPath, setPath,
     onSave: (fn) => listeners.add(fn),
-    get storageOk() { return storageOk; }
+    get storageOk() { return storageOk; },
+    get unreadable() { return unreadable; }
   };
 
   /* ---------------- toast ---------------- */

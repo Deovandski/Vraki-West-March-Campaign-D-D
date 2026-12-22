@@ -85,6 +85,8 @@
     if (!docs[path]) docs[path] = { path, title, role: g.role, group: g.id };
   }));
 
+  const has = (path) => Object.prototype.hasOwnProperty.call(docs, path);
+
   // Folder links inside the Markdown point at these pages.
   const folders = {
     "D&D Campaign": D + "README.md", "World Lore": L + "README.md", "Maps": "Maps/README.md",
@@ -122,6 +124,7 @@
   const keptEnglish = (path) => path === "LICENSE.md";
 
   async function getDoc(path) {
+    if (!has(path)) throw new Error("Couldn't load " + path + ".");   // only the pages listed above, never another site's
     if (cache[path] != null) return cache[path];
     let text = null;
     if (location.protocol !== "file:") {
@@ -254,7 +257,7 @@
   }
 
   VW.content = {
-    groups, docs, folders, getDoc, getDocL, keptEnglish, data, nameL,
+    groups, docs, has, folders, getDoc, getDocL, keptEnglish, data, nameL,
     get usingSnapshot() { return usingSnapshot; },
     allPaths: () => Object.keys(docs)
   };

@@ -11,14 +11,25 @@
   const SOUND_ALIKE = "https://deovandski.github.io/HusbandOutWorld-SoundAlike/";
 
   const main = () => document.getElementById("main");
+  // Each page draws into an element of its own, so a slow page that finishes after another was opened writes into
+  // one that's no longer shown.
+  let view = null;
+  function newView() {
+    view = document.createElement("div");
+    main().replaceChildren(view);
+    return view;
+  }
   const routes = {};          // tool pages registered by tools.js, travel.js, dm.js
   let current = null;         // { route, params }
 
   /* ================= routing ================= */
+  // Split first, decode after: a search for "Q&A", "2d6+3" or "50%" keeps its &, + and %.
   function parseHash() {
-    const h = decodeURIComponent((location.hash || "#/").slice(1));
-    const [pathPart, query] = h.split("?");
-    const params = new URLSearchParams(query || "");
+    const h = (location.hash || "#/").slice(1);
+    const at = h.indexOf("?");
+    const params = new URLSearchParams(at < 0 ? "" : h.slice(at + 1));
+    let pathPart = at < 0 ? h : h.slice(0, at);
+    try { pathPart = decodeURIComponent(pathPart); } catch (e) { /* a stray %: use the address as it is */ }
     const parts = pathPart.replace(/^\/+/, "").split("/");
     if (!parts[0]) return { name: "home", params };
     if (parts[0] === "doc") return { name: "doc", path: parts.slice(1).join("/"), params };
@@ -33,9 +44,8 @@
   async function render(keepScroll) {
     const r = parseHash();
     closeNav();
-    const m = main();
     const y = window.scrollY;
-    let html = "";
+    const m = newView();
     current = r;
     document.querySelectorAll(".sidenav a").forEach((a) => a.removeAttribute("aria-current"));
     if (r.name === "home") { renderHome(m); }
@@ -52,11 +62,11 @@
         await route.render(m, r.params);
       }
     }
+    if (m !== view) return;   // another page was opened while this one loaded
     markCurrent();
     if (VW.watch) VW.watch.place(m);   // the Time Keeper, on a page with a slot for it (#58)
     if (keepScroll) window.scrollTo(0, y);
     else if (!(r.name === "doc" && r.params.get("h"))) window.scrollTo(0, 0);
-    void html;
   }
 
   // Re-draws the current tool, keeping focus and scroll (used after button clicks).
@@ -66,8 +76,10 @@
     const focusId = a && (a.id || a.getAttribute("data-focus"));
     const sel = a && "selectionStart" in a ? [a.selectionStart, a.selectionEnd] : null;
     const y = window.scrollY;
-    await current.route.render(main(), current.params);
-    if (VW.watch) VW.watch.place(main());
+    const m = view;
+    await current.route.render(m, current.params);
+    if (m !== view) return;
+    if (VW.watch) VW.watch.place(m);
     window.scrollTo(0, y);
     if (focusId) {
       const el = document.getElementById(focusId) || main().querySelector('[data-focus="' + CSS.escape(focusId) + '"]');
@@ -199,7 +211,9 @@
   }
 
   async function renderDoc(m, path, heading) {
-    const meta = C.docs[path] || { path, title: path.split("/").pop().replace(/\.md$/, ""), role: "player" };
+    // Only the site's own pages (content.js): an address can name any file, even one on another site.
+    if (!C.has(path)) { m.innerHTML = notFound(); return; }
+    const meta = C.docs[path];
     if (meta.role === "dm" && store.state.role !== "dm") { m.innerHTML = dmGate(meta.title); return; }
     m.innerHTML = '<div class="loading">' + __("Loading…") + '</div>';
     let md, en;
@@ -208,6 +222,7 @@
       m.innerHTML = `<div class="page"><h1>${__("Couldn't load this page")}</h1><p>${esc(e.message)}</p>${location.protocol === "file:" ? `<p>${__("You opened the site straight from a file. Pages load best when the site is served: open it on GitHub Pages, or run <code>python -m http.server</code> in the repo folder and visit <code>http://localhost:8000</code>.")}</p>` : ""}</div>`;
       return;
     }
+    if (m !== view) return;
     document.title = __(meta.title) + " | Vraki West March";
     const html = window.marked.parse(md, { gfm: true });
     const kept = I18N.lang !== "en" && C.keptEnglish(path) ? `<p class="kept-en" lang="${I18N.meta.html_lang}" dir="${I18N.meta.dir}">${__("This page stays in English: it's the license's legal text, and the English version is the one that counts.")}</p>` : "";
@@ -248,7 +263,8 @@
       let [target, frag] = href.split("#");
       try { target = decodeURIComponent(target); } catch (e) {}
       const full = resolve(path, target).replace(/\/$/, "");
-      if (/\.md$/i.test(full)) a.setAttribute("href", docHash(full, frag));
+      if (C.has(full)) a.setAttribute("href", docHash(full, frag));
+      else if (/\.md$/i.test(full)) { a.href = REPO + "/blob/main/" + encPath(full) + (frag ? "#" + frag : ""); a.target = "_blank"; a.rel = "noopener"; }   // not a page of the site: on GitHub
       else if (C.folders[full]) a.setAttribute("href", docHash(C.folders[full]));
       else if (full === "Handouts") a.setAttribute("href", "#/t/handouts");
       else if (full === "Handouts/images") a.setAttribute("href", "#/t/handouts");
@@ -367,6 +383,7 @@
     document.getElementById("q").value = q;
     m.innerHTML = `<div class="page"><h1>${__("Search")}</h1><div class="loading">${__("Searching…")}</div></div>`;
     const idx = await buildIndex();
+    if (m !== view) return;
     const words = q.toLowerCase().split(/\s+/).filter(Boolean);
     const role = store.state.role;
     let hidden = 0;
@@ -380,13 +397,13 @@
       hits.push({ e, score });
     });
     hits.sort((a, b) => b.score - a.score);
+    // Every word at once, in the plain text, so a short word never lands inside the marks or an &amp;.
+    const marks = new RegExp("(" + words.slice().sort((a, b) => b.length - a.length).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "gi");
     const snippet = (t) => {
       const low = t.toLowerCase();
       const i = Math.max(0, low.indexOf(words[0]) - 70);
-      let s = (i > 0 ? "…" : "") + t.slice(i, i + 220) + (t.length > i + 220 ? "…" : "");
-      s = esc(s);
-      words.forEach((w) => { s = s.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "gi"), "<mark>$1</mark>"); });
-      return s;
+      const s = (i > 0 ? "…" : "") + t.slice(i, i + 220) + (t.length > i + 220 ? "…" : "");
+      return s.split(marks).map((x, k) => (k % 2 ? "<mark>" + esc(x) + "</mark>" : esc(x))).join("");
     };
     m.innerHTML = `<div class="page search-page"><h1>${__("Search")}</h1>
       ${!words.length ? `<p>${__("Type a word in the search box, like Bagarisa, revival or Sanbi.")}</p>` :
@@ -567,6 +584,7 @@
         return;
       }
       case "data-menu": dataMenu(); return;
+      case "export-unreadable": store.exportUnreadable(); dataMenu(false); return;
       case "export": store.exportFile(); VW.toast(__("Save file downloaded.")); dataMenu(false); return;
       case "reset": {
         if (!confirm(__("Start over? This clears trips, the party, campaign tracking and characters saved in this browser. Download a save file first if you want a backup."))) return;
@@ -583,6 +601,8 @@
       let v = el.type === "checkbox" ? el.checked : el.value;
       if (el.type === "number" || el.dataset.type === "number") v = el.value === "" ? "" : VW.util.num(el.value);
       store.setPath(el.dataset.bind, v);
+      const date = /^(.+)\.(?:day|month)$/.exec(el.dataset.bind);
+      if (date && ev.type === "change") VW.calendar.fit(store.getPath(date[1]));   // Asa has no 110th
       store.save();
       if (current && current.route && current.route.onBind) current.route.onBind(el, ev);
       if (el.dataset.rerender != null && ev.type === "change") rerender();
@@ -658,6 +678,10 @@
     renderNav();
     renderLog();
     showSaved();
+    if (store.unreadable) {
+      document.querySelector('[data-action="export-unreadable"]').hidden = false;
+      VW.toast(__("What this browser had saved couldn't be read, so the site starts empty. The save menu can download the old data."), "error");
+    }
     document.addEventListener("click", onClick);
     document.addEventListener("input", onInput);
     document.addEventListener("change", onChange);
