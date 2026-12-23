@@ -175,10 +175,6 @@
   "en": "Body Paralysis",
   "t": "보디 패럴리시스"
  },
- "1a6ad10c01ca": {
-  "en": "Before the mood reaches 6",
-  "t": "기분이 6이 되기 전"
- },
  "1c2a367280d7": {
   "en": "Smoke bomb, intense",
   "t": "연막탄, 강력"
@@ -190,10 +186,6 @@
  "1d822b71ce22": {
   "en": "Pearl and up",
   "t": "펄 이상"
- },
- "1dee0689b9e7": {
-  "en": "Sleepy",
-  "t": "졸림"
  },
  "1ee4c61881ac": {
   "en": "<b>Get home:</b> start and end every session at an embassy.",
@@ -407,17 +399,9 @@
   "en": "<span>Help</span>",
   "t": "<span>도와줘</span>"
  },
- "3b5a5c60ff1e": {
-  "en": "Stay indoors. The fog drinks souls. An Aquamarine quest is posted at the embassy.",
-  "t": "집 안에 있어라. 안개가 영혼을 마신다. 대사관에 아쿠아마린 의뢰가 게시됐다."
- },
  "3c39e7786f25": {
   "en": "FORWAY NEWS",
   "t": "포웨이 뉴스"
- },
- "3cba40fc3f89": {
-  "en": "<b>KINGDOM ALERT.</b> Waves of undead led by five commanders. All adventurers report. Everyone else: run.",
-  "t": "<b>왕국 경보.</b> 지휘관 다섯이 이끄는 언데드의 물결. 모든 모험가는 출두하라. 나머지는: 도망쳐라."
  },
  "3d0f7cf85a25": {
   "en": "Mud CREATE <i>grease</i>",
@@ -426,10 +410,6 @@
  "3dbf461c00cc": {
   "en": "MONSTERS &amp; PEOPLE MET",
   "t": "만난 괴물과 사람"
- },
- "3dca6774179a": {
-  "en": "The route becomes impassable by the judgment of the nearest embassy (a Bahyum Rampage, a flooded Long Bridge, a Sand Worm season).",
-  "t": "가장 가까운 대사관의 판단으로 경로를 지날 수 없게 된 경우(바흄 폭주, 물에 잠긴 롱 브리지, 샌드 웜 철)."
  },
  "3dfd58a69681": {
   "en": "People / class / level",
@@ -486,10 +466,6 @@
  "460a3ba917ac": {
   "en": "a young Egua, a revival pot (6)",
   "t": "어린 에구아, 부활 단지(6)"
- },
- "4672c25dda89": {
-  "en": "TODAY'S<br>CASTLE<br>MOOD",
-  "t": "오늘<br>성의<br>기분"
  },
  "468812e8276c": {
   "en": "Still owed",
@@ -595,10 +571,6 @@
   "en": "25–350 p",
   "t": "25–350 p"
  },
- "585cdf11ff4a": {
-  "en": "Grumpy",
-  "t": "심술"
- },
  "58c7a0bb6721": {
   "en": "Vraki West March · Handout 05 · Forway News (sample issue)",
   "t": "Vraki West March · 배포물 05 · 포웨이 뉴스(견본호)"
@@ -615,10 +587,6 @@
   "en": "Steam / Dust / Ash CREATE <i>fog cloud</i>",
   "t": "스팀 / 더스트 / 애시 크리에이트 <i>안개 구름</i>"
  },
- "5a1025bdcf8e": {
-  "en": "FREEDAY, MOACIR 12TH, 1042 A.G.",
-  "t": "1042년 A.G. 모아시르 12일 프리데이"
- },
  "5a82cc12f854": {
   "en": "Postcard size · max weight of 4 pearl balls · killing a courier Winga is a crime",
   "t": "엽서 크기 · 최대 무게 펄 볼 4닢 · 전령 윙가를 죽이는 것은 범죄"
@@ -634,6 +602,10 @@
  "5bda726432a9": {
   "en": "500 gp",
   "t": "500 gp"
+ },
+ "5bdc7496f1a9": {
+  "en": "Today's Bahyum-meter",
+  "t": "오늘의 바흄 미터"
  },
  "5bf0ab82de86": {
   "en": "Shock CREATE, touch <i>shocking grasp</i>",
@@ -683,9 +655,13 @@
   "en": "at the",
   "t": "에서"
  },
+ "62dbe471d7fd": {
+  "en": "Vraki West March · Handout 10 · Today's Bahyum-meter",
+  "t": "Vraki West March · 배포물 10 · 오늘의 바흄 미터"
+ },
  "638c58904c17": {
   "en": "BAHYUM VILLAGE · POSTED EVERY MORNING",
-  "t": "바혐 마을 · 매일 아침 게시"
+  "t": "바흄 마을 · 매일 아침 게시"
  },
  "63c6d4505de0": {
   "en": "Misuse of official signal colors",
@@ -727,13 +703,13 @@
   "en": "Each day: <b>Graveyard · Morning · Afternoon · Night</b>. Each shift, pick one: travel, watch, rest, hunt, scout, repair, prep, socialize.",
   "t": "매일: <b>심야 · 오전 · 오후 · 밤</b>. 시간대마다 하나를 고른다: 이동, 보초, 휴식, 사냥, 정찰, 수리, 준비, 교류."
  },
- "68d5ba89ba26": {
-  "en": "Vraki West March · Handout 10 · Today's Castle Mood",
-  "t": "Vraki West March · 배포물 10 · 오늘 성의 기분"
- },
  "69aa2a497efb": {
   "en": "Winga Skin",
   "t": "윙가 스킨"
+ },
+ "69c5000e59b9": {
+  "en": "FREEDAY, MOACIR 21ST, 1042 A.G.",
+  "t": "1042년 A.G. 모아시르 21일 프리데이"
  },
  "6ac090254da1": {
   "en": "<b>FOR SALE:</b> clay ice preserver, slightly haunted. Best offer (Toleridemians need not haggle).",
@@ -746,6 +722,10 @@
  "6eee0f8e710b": {
   "en": "Required by Forway Law on the back of every contract",
   "t": "포웨이 법에 따라 모든 계약서 뒷면에 필요"
+ },
+ "6f9990d3f580": {
+  "en": "<b>ALL ADVENTURERS REPORT.</b> The fog drinks souls, and undead spill onto the plains. If it lasts five days: <b>KINGDOM ALERT</b>, a wave with five commanders. Everyone else: run.",
+  "t": "<b>모든 모험가는 출두하라.</b> 안개가 영혼을 마시고, 언데드가 평원으로 쏟아져 나온다. 닷새 동안 이어지면: <b>왕국 경보</b>, 지휘관 다섯이 이끄는 물결. 나머지는: 도망쳐라."
  },
  "6ffc6225d14d": {
   "en": "Pace:",
@@ -799,10 +779,6 @@
   "en": "The Poster <b>lied about the danger</b> of the route or the value of the cargo.",
   "t": "의뢰인이 경로의 <b>위험에 대해 거짓말을</b> 했거나 화물 가치를 속인 경우."
  },
- "790c8ec40330": {
-  "en": "Bahyum village reports Today's Castle Mood at <b>5 (Furious)</b>. Thin the undead before it reaches 6 and a Kingdom Alert is called. Bring nari stones; the fog drinks souls.",
-  "t": "바흄 마을의 보고로는 오늘 성의 기분이 <b>5(격노)</b>다. 6이 되어 왕국 경보가 내려지기 전에 언데드를 줄여라. 나리석을 챙겨라. 안개가 영혼을 마신다."
- },
  "793237bc2cfd": {
   "en": "Every Contracted Adventurer is declared <b>Soul Dead</b>.",
   "t": "모든 계약 모험가가 <b>영혼 사망</b> 판정을 받은 경우."
@@ -814,10 +790,6 @@
  "798c1a70ab95": {
   "en": "am = amethyst (50 p)",
   "t": "am = 애머시스트(50 p)"
- },
- "79b8633b6d2f": {
-  "en": "Walking Skin packs raiding nearby farms. Bar your doors. Something big is awake.",
-  "t": "워킹 스킨 무리가 근처 농장을 습격 중. 문을 걸어 잠가라. 뭔가 큰 것이 깨어 있다."
  },
  "79d6eac7ee3d": {
   "en": "Wozen Smell",
@@ -863,9 +835,9 @@
   "en": "20 p",
   "t": "20 p"
  },
- "7ed707162a6a": {
-  "en": "Mood sign at 4 or lower, signed by the village watch",
-  "t": "마을 경비대가 서명한, 4 이하의 기분 팻말"
+ "8025694c5b0e": {
+  "en": "Bahyum village reports the Bahyum-meter at <b>4 (Bad Mood)</b>. Thin the undead before it turns Furious (5) and every adventurer is called. Bring nari stones; when it's Furious, the fog drinks souls.",
+  "t": "바흄 마을의 보고로는 바흄 미터가 <b>4(나쁜 기분)</b>다. 격노(5)로 바뀌어 모든 모험가가 소집되기 전에 언데드를 줄여라. 나리석을 챙겨라. 격노하면 안개가 영혼을 마신다."
  },
  "804c738183d1": {
   "en": "6 aq",
@@ -887,6 +859,10 @@
   "en": "Black honey (jar)",
   "t": "검은 꿀(병)"
  },
+ "8272fa4c3df6": {
+  "en": "The route becomes impassable by the judgment of the nearest embassy (a Furious Bahyum, a flooded Long Bridge, a Sand Worm season).",
+  "t": "가장 가까운 대사관의 판단으로 경로를 지날 수 없게 된 경우(격노한 바흄, 물에 잠긴 롱 브리지, 샌드 웜 철)."
+ },
  "82c47debad95": {
   "en": "Last seen",
   "t": "마지막 목격"
@@ -898,10 +874,6 @@
  "84610a41263d": {
   "en": "<b>SEEKING:</b> 3–5 adventurers for Lighthouse Duty at Cliffbay. Bring a fost lamp. Leave word at the counter.",
   "t": "<b>구함:</b> 클리프베이 등대 근무, 모험가 3–5명. 포스트 램프 지참. 창구에 전갈을 남길 것."
- },
- "84640d58c1a3": {
-  "en": "Today's Castle Mood · Bahyum",
-  "t": "오늘 성의 기분 · 바흄"
  },
  "849cc321f202": {
   "en": "Level",
@@ -958,6 +930,10 @@
  "89b61c29ca4e": {
   "en": "Harm done to the cargo, passengers or Eguas <b>by the Contracted Adventurers</b> is a breach of contract and a crime under Forway Law.",
   "t": "<b>계약 모험가가</b> 화물, 승객, 에구아에 입힌 피해는 계약 위반이며 포웨이 법에 따른 범죄다."
+ },
+ "89ded25cf62c": {
+  "en": "Good Mood",
+  "t": "좋은 기분"
  },
  "8ae31954aca3": {
   "en": "Smooth Skin",
@@ -1039,10 +1015,6 @@
   "en": "Object INCREASE / DECREASE <i>enlarge/reduce</i>",
   "t": "오브젝트 인크리스 / 디크리스 <i>확대/축소</i>"
  },
- "9826815b57f9": {
-  "en": "<b>ANGRY.</b> Walking Skin packs raiding farms near Bahyum. Bar your doors. An Aquamarine quest goes up if it reaches 5.",
-  "t": "<b>분노.</b> 워킹 스킨 무리가 바흄 근처 농장을 습격 중. 문을 걸어 잠가라. 5가 되면 아쿠아마린 의뢰가 올라온다."
- },
  "99fa290e7885": {
   "en": "Vigilantes are criminals. So are adventurers who become them.",
   "t": "자경단은 범죄자다. 자경단이 된 모험가도 마찬가지다."
@@ -1082,6 +1054,10 @@
  "9c2adccbb599": {
   "en": "Posted by",
   "t": "게시자"
+ },
+ "9de846d4308d": {
+  "en": "Bad Mood",
+  "t": "나쁜 기분"
  },
  "9e6e6019d9bb": {
   "en": "155 p",
@@ -1134,6 +1110,10 @@
  "a7927893c83c": {
   "en": "Goods recovered from bandits are surrendered to Forway for investigation.",
   "t": "산적에게서 되찾은 물품은 조사를 위해 포웨이에 넘긴다."
+ },
+ "a84465d30f30": {
+  "en": "<b>BAD MOOD.</b> Walking Skin packs raiding farms near Bahyum. Bar your doors. The Good Mood Inn is shut, and an Aquamarine quest is up.",
+  "t": "<b>나쁜 기분.</b> 워킹 스킨 무리가 바흄 근처 농장을 습격 중. 문을 걸어 잠가라. 좋은 기분 여관은 문을 닫았고, 아쿠아마린 의뢰가 올라와 있다."
  },
  "a84e4c00b86a": {
   "en": "draw the criminal here",
@@ -1210,6 +1190,10 @@
  "b1e9c61f07f2": {
   "en": "<b>FOR SALE:</b> bone-wood Picker, barely chewed. 8 pearls.",
   "t": "<b>판매:</b> 뼈나무 피커, 거의 안 씹힘. 펄 8닢."
+ },
+ "b2a9480250bc": {
+  "en": "FURIOUS",
+  "t": "격노"
  },
  "b340e1534631": {
   "en": "<b>Monnalow</b> (early evening): the captain shouts the news and new quests.",
@@ -1351,10 +1335,6 @@
   "en": "Text &amp; layout AI-assisted · Art by Mitsukiven &amp; Feiourm · © Deovandski Skibinski Junior · CC-BY-NC-SA-4.0",
   "t": "글과 레이아웃은 AI의 도움을 받음 · 그림: Mitsukiven &amp; Feiourm · © Deovandski Skibinski Junior · CC-BY-NC-SA-4.0"
  },
- "c8a9d51017e9": {
-  "en": "Angry",
-  "t": "분노"
- },
  "c8d560d4e2a0": {
   "en": "Details",
   "t": "내용"
@@ -1395,6 +1375,10 @@
   "en": "DEATHS, REVIVALS &amp; DEBTS",
   "t": "죽음, 부활, 빚"
  },
+ "ce36d798755a": {
+  "en": "Moody",
+  "t": "변덕"
+ },
  "ce8e4eaf77b0": {
   "en": "DELIVERY RECEIPT (destination embassy)",
   "t": "인수증(목적지 대사관)"
@@ -1418,10 +1402,6 @@
  "d1b5b9114b00": {
   "en": "Spring",
   "t": "봄"
- },
- "d1f50b831603": {
-  "en": "RAMPAGE",
-  "t": "폭주"
  },
  "d22cc06775f4": {
   "en": "Ice CREATE, shard <i>ice knife</i>",
@@ -1475,6 +1455,10 @@
   "en": "cut out this marker, or use a paperclip:",
   "t": "이 표시를 잘라 내거나, 클립을 쓴다:"
  },
+ "db87fe65d30d": {
+  "en": "Walking Skin packs raiding nearby farms. Bar your doors. Something big is awake. The Good Mood Inn is shut, and an Aquamarine quest is posted at the embassy.",
+  "t": "워킹 스킨 무리가 근처 농장을 습격 중. 문을 걸어 잠가라. 뭔가 큰 것이 깨어 있다. 좋은 기분 여관은 문을 닫았고, 대사관에 아쿠아마린 의뢰가 붙어 있다."
+ },
  "dea2e498b351": {
   "en": "Homeegg: Sanbi Wins Again",
   "t": "홈에그: 산비가 또 이겼다"
@@ -1521,7 +1505,7 @@
  },
  "e74f6337e511": {
   "en": "AQUAMARINE QUEST · BAHYUM CONTROL",
-  "t": "아쿠아마린 의뢰 · 바혐 통제"
+  "t": "아쿠아마린 의뢰 · 바흄 통제"
  },
  "e8104ddd521c": {
   "en": "Until the debt is paid, <b>50% of every quest reward</b> goes to Forway. The debt may also be paid early, in balls, at any embassy.",
@@ -1558,6 +1542,10 @@
  "ec3805b10a3c": {
   "en": "1 aquamarine",
   "t": "1 아쿠아마린"
+ },
+ "eccac3b47487": {
+  "en": "Mood sign at 3 or lower, signed by the village watch",
+  "t": "마을 경비대가 서명한, 3 이하의 기분 팻말"
  },
  "ed4a38fe9259": {
   "en": "DM",
@@ -1639,10 +1627,6 @@
   "en": "1 Sapphire",
   "t": "사파이어 1개"
  },
- "f95ed6f5d34d": {
-  "en": "Furious",
-  "t": "격노"
- },
  "f96a2573dd0b": {
   "en": "Harm without consent",
   "t": "동의 없는 가해"
@@ -1659,6 +1643,10 @@
   "en": "Embassy",
   "t": "대사관"
  },
+ "fc246f0a8f06": {
+  "en": "Before the mood reaches 5",
+  "t": "기분이 5가 되기 전"
+ },
  "fc579a92ff12": {
   "en": "Round trip + 50%, set by the clerk",
   "t": "왕복 + 50%, 서기가 정한다"
@@ -1670,6 +1658,10 @@
  "fde8991d39b8": {
   "en": "You wake with 1 HP and one level of exhaustion. Rest. Eat something. Do not die today.",
   "t": "깨어나면 HP 1에 탈진 1단계다. 쉬어라. 뭘 좀 먹어라. 오늘은 죽지 마라."
+ },
+ "fec9440feba0": {
+  "en": "TODAY'S<br>BAHYUM-<br>METER",
+  "t": "오늘의<br>바흄<br>미터"
  },
  "ffc820385233": {
   "en": "Delivery receipt sealed by the Sanbi embassy",

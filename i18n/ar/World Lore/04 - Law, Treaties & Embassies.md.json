@@ -19,17 +19,25 @@
   "en": "**Sundeath:** **guilty until proven innocent**; public trials and executions.",
   "t": "**صنديث:** **المتهم مدان حتى تثبت براءته**؛ محاكمات وإعدامات علنية."
  },
+ "18cbdc83e73a": {
+  "en": "Last one breathing wins and **must revive the loser**, who must honor the terms or be executed (the body goes to the winner). A winner who refuses to revive the loser is executed too.",
+  "t": "يفوز آخر من يتنفس، و**عليه أن يُحيي الخاسر**، الذي يجب أن يلتزم بالشروط وإلا أُعدم (والجثة للفائز). والفائز الذي يرفض إحياء الخاسر يُعدم أيضًا."
+ },
  "19211b6ca5fe": {
   "en": "**Contracts** are binding when both sides get roughly equal value, and when both **blood signatures** are present and verifiable by badge. **Slavery is banned, but selling your own freedom by contract for comparable value is legal.** Courts decide abuse. Forcibly breaking a contract is a crime — even for Forway or a king. Adventurers are exempt from contract balance during a Forway emergency.",
   "t": "تكون **العقود** ملزمة حين ينال الطرفان قيمة متساوية تقريبًا، وحين يكون **توقيعا الدم** حاضرين ويمكن التحقق منهما بالبطاقة. **العبودية محظورة، لكن بيع حريتك بعقد مقابل قيمة مماثلة قانوني.** المحاكم تقرر إن كان ثمة استغلال. وفسخ عقد بالقوة جريمة — حتى على فورواي أو الملك. ويُعفى المغامرون من شرط تكافؤ العقد في حالات طوارئ فورواي."
+ },
+ "1b2941fc9ad6": {
+  "en": "Held in the Low, Medium or High Pit with **at least ten witnesses**. Both duelists state why they fight and what they win or lose. In **marriage duels**, the woman attacks first, and a win is a lifelong bond. So is a draw: both still standing after the agreed rounds.",
+  "t": "تُقام في الحفرة المنخفضة أو المتوسطة أو العالية بحضور **عشرة شهود على الأقل**. يعلن المتبارزان سبب قتالهما وما يربحانه أو يخسرانه. وفي **مبارزات الزواج** تهاجم المرأة أولًا، والفوز رباط مدى الحياة. وكذلك التعادل: أن يبقى الاثنان واقفين بعد الجولات المتفق عليها."
  },
  "2256adf66063": {
   "en": "**Grand:** conspiracy against Forway or the treaty.",
   "t": "**كبرى:** التآمر على فورواي أو المعاهدة."
  },
- "25e56b3a424b": {
-  "en": "A witness **checks** each duelist by smelling them and tasting the vein junction at the base of the fingers. Any mind- or body-altering effect must be declared. Fleeing or postponing = loss, punishable by death.",
-  "t": "**يفحص** أحد الشهود كل متبارز بشمّه وتذوّق ملتقى العروق عند قاعدة الأصابع. ويجب الإعلان عن أي أثر يغيّر العقل أو الجسد. والفرار أو التأجيل = خسارة عقوبتها الموت."
+ "30e8e0728603": {
+  "en": "A Kingdom Alert can't be taken back quietly: the embassy can only play it down, and whoever posted it has to announce the withdrawal in public.",
+  "t": "لا يمكن سحب إنذار مملكة بهدوء: لا تستطيع السفارة إلا التهوين منه، وعلى من نشره أن يعلن سحبه على الملأ."
  },
  "32d88e32b640": {
   "en": "**Blood:** major criminals become prey for the hunters.",
@@ -51,6 +59,10 @@
   "en": "Contracts",
   "t": "العقود"
  },
+ "46ea2d1a0d5c": {
+  "en": "A witness **checks** each duelist by smelling them and tasting the vein junction at the base of the fingers. Any mind- or body-altering effect must be declared, and both duelists and the witnesses must agree to go on. Fleeing or postponing = loss, punishable by death.",
+  "t": "**يفحص** أحد الشهود كل متبارز بشمّه وتذوّق ملتقى العروق عند قاعدة الأصابع. ويجب الإعلان عن أي أثر يغيّر العقل أو الجسد، ويجب أن يوافق المتبارزان والشهود على المتابعة. والفرار أو التأجيل = خسارة عقوبتها الموت."
+ },
  "4d2ea3ece121": {
   "en": "**Crime** = proven physical, economic or mental harm to a citizen without consent. **Innocent until proven guilty.**",
   "t": "**الجريمة** = أذى جسدي أو اقتصادي أو نفسي مثبت لمواطن دون موافقته. **المتهم بريء حتى تثبت إدانته.**"
@@ -59,17 +71,13 @@
   "en": "Judged by embassy leaders, village elders, or Forway guard captains. Detention up to **6 weeks** with preliminary proof or flight risk. **Exile to Hifuna** needs four authorities to agree.",
   "t": "يحكم فيها قادة السفارات أو شيوخ القرى أو قادة حرس فورواي. الاحتجاز حتى **6 أسابيع** مع دليل أولي أو خطر فرار. و**النفي إلى هيفونا** يحتاج إلى موافقة أربع سلطات."
  },
- "51d06b30dead": {
-  "en": "Official ID and proof of citizenship. **One badge per soul.** Made of greenish **soul wood**; four corner balls (pearl for citizens, or your adventurer rank's gem). Front: name, city, guild. A thermometer-like gauge shows your current **Soul Energy**, visible only to you (your blood and ground nari are sealed inside). Back: the Forway logo. Smells of burnt wood when new.",
-  "t": "هوية رسمية ودليل على المواطنة. **بطاقة واحدة لكل روح.** مصنوعة من **خشب الروح** المائل إلى الخضرة؛ في زواياها الأربع كرات (بيرل للمواطنين، أو حجر رتبتك كمغامر). في الوجه: الاسم والمدينة والنقابة. ويُظهر مقياس يشبه ميزان الحرارة **طاقة الروح** الحالية، ولا يراه أحد سواك (دمك وناري مطحون مختومان في داخلها). في الظهر: شعار فورواي. تفوح منها رائحة الخشب المحروق حين تكون جديدة."
- },
  "575140d6f53e": {
   "en": "**Flatland:** major criminals thrown into the Skin Peeler geyser.",
   "t": "**فلاتلاند:** يُرمى المجرمون الكبار في نبع سكين بيلر الحار."
  },
- "5bb5b04fa16c": {
-  "en": "Last one breathing wins and **must revive the loser**, who must honor the terms or be executed (the body goes to the winner).",
-  "t": "يفوز آخر من يتنفس، و**عليه أن يُحيي الخاسر**، الذي يجب أن يلتزم بالشروط وإلا أُعدم (والجثة للفائز)."
+ "5fecf856315a": {
+  "en": "Everyone born after 680 A.G. is registered as **NAME PLACE GUILD** — e.g., *Magi Blood Blue-Flower-Red-Bone*. There are no surnames: **guilds are families**. If your guild is \"CITY-GUILD\" and you live in that city, the city is dropped (*Itagiba Sanbi Royal*). No guild? Just name and place. Sanbians can change their names whenever they like.",
+  "t": "كل من وُلد بعد 680 A.G. مسجّل باسم **الاسم المكان النقابة** — مثل *ماغي بلاد بلو-فلاور-ريد-بون*. لا ألقاب عائلية: **النقابات هي العائلات**. إن كانت نقابتك «المدينة-النقابة» وتعيش في تلك المدينة، يُحذف اسم المدينة (*إيتاجيبا سانبي رويال*). بلا نقابة؟ الاسم والمكان فقط. ويستطيع أهل سانبي تغيير أسمائهم متى شاؤوا."
  },
  "606b103c1ce7": {
   "en": "**Services:** badges, Winga courier, banking, loans, revival, guild registration, contracts, storage, quests, news.",
@@ -131,17 +139,9 @@
   "en": "**Gandew:** everything is settled by **duel**.",
   "t": "**غانديو:** كل شيء يُحسم بـ**مبارزة**."
  },
- "af55a6d59306": {
-  "en": "**King-Fest:** only natural-born Darfaries; the king is healed between bouts; to take the throne you must rip out both of the dead king's tusks.",
-  "t": "**مهرجان الملك:** للدارفاريس المولودين طبيعيًا فقط؛ يُعالَج الملك بين الجولات؛ ولتعتلي العرش يجب أن تنتزع نابَي الملك الميت كليهما."
- },
  "b433dd6d212b": {
   "en": "**Tastyleaf:** major criminals must go fight beasts; survive and you're absolved.",
   "t": "**تيستي ليف:** على المجرمين الكبار أن يذهبوا لقتال الوحوش؛ إن نجوت بُرّئت."
- },
- "b82d5efdfe9f": {
-  "en": "Held in the Low, Medium or High Pit with **at least ten witnesses**. Both duelists state why they fight and what they win or lose. In **marriage duels**, the woman attacks first; win = lifelong bond.",
-  "t": "تُقام في الحفرة المنخفضة أو المتوسطة أو العالية بحضور **عشرة شهود على الأقل**. يعلن المتبارزان سبب قتالهما وما يربحانه أو يخسرانه. وفي **مبارزات الزواج** تهاجم المرأة أولًا؛ والفوز = رباط مدى الحياة."
  },
  "b9f39bc35fb9": {
   "en": "**Territory:** Forway owns all land outside the kingdoms and decides what counts as a city or village. Forway cities host an embassy and follow Forway Law. Taxes: cities 20%, villages 15%, kingdoms 10%. Embassies may call adventurers in emergencies and, with permission, kingdom guards.",
@@ -162,10 +162,6 @@
  "c642076079c7": {
   "en": "**Floor 1:** adventurer lounge and quest boards · **3–4:** administration · **5:** open roof, mail · **6:** Winga roost.",
   "t": "**الطابق 1:** صالة المغامرين ولوحات المهام · **3–4:** الإدارة · **5:** سطح مفتوح، البريد · **6:** مجثم الوينغا."
- },
- "c76164ba5f89": {
-  "en": "Everyone born after 671 A.G. is registered as **NAME PLACE GUILD** — e.g., *Magi Blood Blue-Flower-Red-Bone*. There are no surnames: **guilds are families**. If your guild is \"CITY-GUILD\" and you live in that city, the city is dropped (*Itagiba Sanbi Royal*). No guild? Just name and place. Sanbians can change their names whenever they like.",
-  "t": "كل من وُلد بعد 671 A.G. مسجّل باسم **الاسم المكان النقابة** — مثل *ماغي بلاد بلو-فلاور-ريد-بون*. لا ألقاب عائلية: **النقابات هي العائلات**. إن كانت نقابتك «المدينة-النقابة» وتعيش في تلك المدينة، يُحذف اسم المدينة (*إيتاجيبا سانبي رويال*). بلا نقابة؟ الاسم والمكان فقط. ويستطيع أهل سانبي تغيير أسمائهم متى شاؤوا."
  },
  "cb0f07098623": {
   "en": "Some legal oddities: the deadly Panita mushroom is legal because Forway uses it for punishment; harming a Nari Worm or its eggs can get you exiled to Hifuna; killing a Forway courier Winga is serious.",
@@ -219,9 +215,17 @@
   "en": "Local flavors",
   "t": "نكهات محلية"
  },
+ "ea615953baa3": {
+  "en": "Official ID and proof of citizenship. **One badge per soul.** Made of greenish **soul wood**; four corner balls (iron for citizens, or your adventurer rank's ball, starting at pearl). Front: name, city, guild. A thermometer-like gauge shows your current **Soul Energy**, visible only to you (your blood and ground nari are sealed inside). Back: the Forway logo. Smells of burnt wood when new.",
+  "t": "هوية رسمية ودليل على المواطنة. **بطاقة واحدة لكل روح.** مصنوعة من **خشب الروح** المائل إلى الخضرة؛ في زواياها الأربع كرات (حديد للمواطنين، أو كرة رتبتك كمغامر، بدءًا من بيرل). في الوجه: الاسم والمدينة والنقابة. ويُظهر مقياس يشبه ميزان الحرارة **طاقة الروح** الحالية، ولا يراه أحد سواك (دمك وناري مطحون مختومان في داخلها). في الظهر: شعار فورواي. تفوح منها رائحة الخشب المحروق حين تكون جديدة."
+ },
  "ea8ca2f765fc": {
   "en": "**Ganyrami:** nobody reports anything; you sort it out yourself.",
   "t": "**غانيرامي:** لا أحد يبلّغ عن شيء؛ تتدبر أمرك بنفسك."
+ },
+ "ed4e0ab8dd68": {
+  "en": "**King-Fest:** only natural-born Darfaries; the king is healed between bouts; to take the throne you must rip out both of the king's tusks (killing him is allowed, not required).",
+  "t": "**مهرجان الملك:** للدارفاريس المولودين طبيعيًا فقط؛ يُعالَج الملك بين الجولات؛ ولتعتلي العرش يجب أن تنتزع نابَي الملك كليهما (قتله مسموح، لا واجب)."
  },
  "f24af8ab3837": {
   "en": "Signed in **blood**, mixed with nari. To verify, press the signer's badge to the signature: the thumb spot lights up if it matches.",

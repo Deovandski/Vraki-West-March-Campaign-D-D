@@ -19,6 +19,10 @@
   "en": "Adventurers butcher kills in the field to save on hauling. Bring back a head (or the Walking Heart stone and skull) to prove an extermination.",
   "t": "冒険者は運ぶ手間を省くため、仕留めた獲物をその場で解体する。駆除の証明には頭（またはウォーキングハートの石と頭蓋骨）を持ち帰ること。"
  },
+ "1e9d26030162": {
+  "en": "**Monica Swarm** — what you get when Monica butterflies find something big that died out on the lower plains. They gather on the corpse and can devour the whole thing in a few hours, depending on how big the swarm is. Beautiful from afar, gruesome up close, and worth nothing to anyone. The swarm that warns you a storm is coming isn't them: that's the **Cinikas** (see Fauna & Flora).",
+  "t": "**モニカ・スウォーム** — 低い平原で死んだ何か大きなものをモニカの蝶が見つけるとこうなる。死骸に集まり、群れの大きさによっては数時間で丸ごと食べ尽くす。遠くからは美しく、近くではおぞましく、誰にとっても何の値打ちもない。嵐が来ると知らせてくれる群れは彼らではない：あれは**シニカ**だ（動物と植物を参照）。"
+ },
  "239c7830c1b2": {
   "en": "**White Roundies** — intelligent seal-like mammals from Whiteland that visit northern shores every winter. Play fetch, rub their bellies (they purr through neck tentacles), and trade them good food for what they find on the sea floor — gold or a half-eaten fish.",
   "t": "**ホワイトラウンディーズ** — ホワイトランドから毎冬北の海岸にやってくる、アザラシのような知性ある哺乳類。投げたものを取ってこさせて遊び、お腹をなでてやり（首の触手を通してのどを鳴らす）、おいしい食べ物と、彼らが海底で見つけたものを交換する — 金か、食べかけの魚か。"
@@ -51,6 +55,10 @@
   "en": "Defensive",
   "t": "防御的"
  },
+ "748e8c06cef9": {
+  "en": "**Big Winga** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — giant intelligent Wingas made by the Buhraies; scientists brawl over whether they're a race. Hunted almost to extinction for their meat and feathers. Families who stole eggs now get rich selling Big Winga gel. A tamed one (~1 sapphire; an egg is ~1 aquamarine, if you can find one) is a long-lived companion. They make light, sense life, and raise air shields. The \"Big Wingas\" at embassies are guards wearing gel.",
+  "t": "**ビッグウィンガ**（[絵](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)） — ブライエスが作った、知性のある巨大なウィンガ。種族と呼べるかどうかで科学者たちが殴り合う。肉と羽のためにほぼ絶滅するまで狩られた。卵を盗んだ一家は今ではビッグウィンガのジェルを売って大儲けしている。手なずけたもの（~1サファイア。卵は、見つかればの話だが、~1アクアマリン）は長生きの相棒になる。光を作り、生命を感知し、空気の盾を張る。大使館にいる「ビッグウィンガ」は、ジェルを使った衛兵だ。"
+ },
  "8c4d38b077d8": {
   "en": "Beasts",
   "t": "魔獣"
@@ -71,10 +79,6 @@
   "en": "**Trunk People** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Trunk%20People.png)) — four-armed living tree branches (technically parasites) in the south-west forests. Monkey-smart, deaf, recognize faces, talk in colored light. Their arms burn with adjustable colored flames and blinding flashes. Freeish uses them as street lights and guards; some perform in shows. Enough angry ones can burn a town down.",
   "t": "**トランクピープル**（[絵](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Trunk%20People.png)） — 南西の森にいる、四本腕の生きた木の枝（厳密には寄生生物）。サル並みに賢く、耳が聞こえず、顔を覚え、色の光で話す。腕は調節できる色つきの炎と目もくらむ閃光で燃える。フリーイッシュでは街灯や見張りとして使われ、ショーに出るものもいる。怒ったものが十分に集まれば町を焼き尽くせる。"
  },
- "cd3d211dbdb8": {
-  "en": "**Monica Swarm** — what you get when Monika butterflies find something big that died out on the lower plains. They gather on the corpse and can devour the whole thing in a few hours, depending on how big the swarm is. Beautiful from afar, gruesome up close, and worth nothing to anyone. The swarm that warns you a storm is coming isn't them: that's the **Cinikas** (see Fauna & Flora).",
-  "t": "**モニカ・スウォーム** — 低い平原で死んだ何か大きなものをモニカの蝶が見つけるとこうなる。死骸に集まり、群れの大きさによっては数時間で丸ごと食べ尽くす。遠くからは美しく、近くではおぞましく、誰にとっても何の値打ちもない。嵐が来ると知らせてくれる群れは彼らではない：あれは**シニカ**だ（動物と植物を参照）。"
- },
  "cf9e18691e3c": {
   "en": "Amicable",
   "t": "友好的"
@@ -86,10 +90,6 @@
  "d83a60c00aa1": {
   "en": "**Walking Flesh** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Walking%20Flesh.png)) — undead of any species, leftovers of Walking Heart experiments in **Bahyum**. They share a hive mind, regenerate slowly, don't rot, decompose what they touch, and steal soul energy. Away from the castle some rampage, some idle, a few are docile.",
   "t": "**ウォーキング・フレッシュ**（[絵](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Walking%20Flesh.png)） — あらゆる種のアンデッドで、**バヒュム**でのウォーキングハート実験の残りかす。集合意識を共有し、ゆっくり再生し、腐らず、触れたものを分解し、魂のエネルギーを奪う。城から離れたものは、暴れ回るもの、ぼんやりしているもの、そしてわずかにおとなしいものがいる。"
- },
- "dd39dae79705": {
-  "en": "**Big Winga** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — giant intelligent Wingas made by the Buhraies; scientists brawl over whether they're a race. Hunted almost to extinction for their meat and feathers. Families who stole eggs now get rich selling Big Winga gel. A tamed one (~1 aquamarine, if you can find one) is a long-lived companion. They make light, sense life, and raise air shields. The \"Big Wingas\" at embassies are guards wearing gel.",
-  "t": "**ビッグウィンガ**（[絵](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)） — ブライエスが作った、知性のある巨大なウィンガ。種族と呼べるかどうかで科学者たちが殴り合う。肉と羽のためにほぼ絶滅するまで狩られた。卵を盗んだ一家は今ではビッグウィンガのジェルを売って大儲けしている。手なずけたもの（見つかればの話だが、~1アクアマリン）は長生きの相棒になる。光を作り、生命を感知し、空気の盾を張る。大使館にいる「ビッグウィンガ」は、ジェルを使った衛兵だ。"
  },
  "e2213204ea50": {
   "en": "**Walking Flathead** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Walking%20Flathead.png)) — the leaders, maybe the physical will, of Bahyum Castle. Lion-smart, see soul energy, nearly impossible to kill, and they lay worms in living flesh. \"If you see one, you're fucked.\" Sell one corpse and you live like a king for a year.",

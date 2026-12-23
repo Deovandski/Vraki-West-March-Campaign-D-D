@@ -79,10 +79,6 @@
   "en": "Black Sapphire symbol scratched on a rock",
   "t": "刻在岩石上的布莱克萨菲尔标志"
  },
- "13cfb6aae192": {
-  "en": "Abandoned watchtower with a dead adventurer and a half-full water skin",
-  "t": "一座废弃的瞭望塔，里面有一个死去的冒险者和半袋水"
- },
  "1459ecfcdba9": {
   "en": "Hash band",
   "t": "哈什等级"
@@ -142,6 +138,10 @@
  "1feab6f19005": {
   "en": "**Search it.** Roll a d6 for what the camp really is (the DM rolls it when the camp appears, in secret):",
   "t": "**搜查。** 掷一个 d6 决定营地的真相（营地出现时由 DM 暗中掷）："
+ },
+ "2064950488c5": {
+  "en": "A Sunpathing tower with its fire out: inside, a dead adventurer and a half-full water skin",
+  "t": "一座火已熄灭的桑帕辛塔：里面有一个死去的冒险者和半袋水"
  },
  "20a0ab641deb": {
   "en": "Wood People bandits herding trees toward a wagon",

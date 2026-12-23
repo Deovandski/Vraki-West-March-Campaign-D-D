@@ -23,10 +23,6 @@
   "en": "**Forway**",
   "t": "**福威**"
  },
- "0cce6c42c767": {
-  "en": "**Good Mood Inn** (amethyst) — shut on any day the Moody Castle is in a bad mood.",
-  "t": "**好心情旅馆**（阿米西斯特）——凡是喜怒无常城堡心情不好的日子就关门。"
- },
  "0d31d9e7625d": {
   "en": "**Glowing Tree Hotel** (aquamarine) — the rooms face the tree, to watch it light up in the rain. The four guilds share it equally so their in-fighting can't ruin it.",
   "t": "**辉树酒店**（阿夸马林）——房间正对着那棵树，可以看它在雨中亮起来。四个公会平分所有权，免得内斗毁了它。"
@@ -139,6 +135,10 @@
   "en": "**First Steam Inn**",
   "t": "**初蒸旅馆**"
  },
+ "55c34a28d33e": {
+  "en": "**Castle Mood Hostel** (pearl) — relays \"Today's Bahyum-meter\". Only its defense preparations change with the mood.",
+  "t": "**城堡心情旅舍**（珀尔）——转播“今日巴休姆计”。随心情变化的只有它的防御准备。"
+ },
  "568f62e860ce": {
   "en": "**Sundeath**",
   "t": "**桑德斯**"
@@ -174,10 +174,6 @@
  "6c4023a0d18f": {
   "en": "**Flatland**",
   "t": "**弗拉特兰**"
- },
- "6d579dcd02d0": {
-  "en": "The road inns are marked on the [travel map](../Maps/README.md) with the towns' landmarks. Rules for a night at an inn are in [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn).",
-  "t": "路边旅馆和城镇的地标一起标在[旅行地图](../Maps/README.md)上。在旅馆过夜的规则见[按圈旅行](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn)。"
  },
  "6d6d0d297030": {
   "en": "A joke on all the To… villages.",
@@ -339,10 +335,6 @@
   "en": "**Cocona Inn** (amethyst) — the village's inn.",
   "t": "**科科纳旅馆**（阿米西斯特）——村里的旅馆。"
  },
- "aab4c47639c4": {
-  "en": "**Castle Mood Hostel** (pearl) — relays \"Today's Castle Mood\". Only its defense preparations change with the mood.",
-  "t": "**城堡心情旅舍**（珀尔）——转播“今日城堡心情”。随心情变化的只有它的防御准备。"
- },
  "aaf4ba0d2675": {
   "en": "**Broken Beak Hotel** (amethyst) — hosts adventurers off the Tastyleaf boat.",
   "t": "**断喙旅馆**（阿米西斯特）——接待从泰斯蒂利夫的船上下来的冒险者。"
@@ -362,6 +354,10 @@
  "ac7380a79020": {
   "en": "**One Way Camp** (pearl) — made by the people shipped to Hifuna. Some leave: some are never seen again, others make it back to civilization and have to wear nari gel to fake who they are.",
   "t": "**单程营地**（珀尔）——由被送到希富纳的人搭建。有些人离开了：有的再也没人见过，有的回到了文明世界，不得不涂纳里凝胶来隐瞒身份。"
+ },
+ "ad96ce73faa3": {
+  "en": "**Good Mood Inn** (amethyst) — shut on any day the Moody Castle is in a bad mood (Bad Mood or Furious).",
+  "t": "**好心情旅馆**（阿米西斯特）——凡是喜怒无常城堡心情不好的日子（坏心情或暴怒）就关门。"
  },
  "ae8107e94f1c": {
   "en": "**Life 'n' Oasis Resort** (aquamarine) — where the rich go.",
@@ -423,6 +419,10 @@
   "en": "**The Floating Egua Hotel** (amethyst) — one of the oldest hotels.",
   "t": "**漂浮埃瓜酒店**（阿米西斯特）——最古老的酒店之一。"
  },
+ "d1c3d30c8652": {
+  "en": "~10 pearls",
+  "t": "约10珀尔"
+ },
  "d2c1aa219e32": {
   "en": "~1 amethyst",
   "t": "约1阿米西斯特"
@@ -459,6 +459,10 @@
   "en": "Every town has somewhere to sleep, and the main roads have road inns. The places come in four tiers that follow the ball scale:",
   "t": "每座城镇都有睡觉的地方，主要道路上还有路边旅馆。住处按球的等级分为四档："
  },
+ "e2c3e7fe4d28": {
+  "en": "On the road, a better inn (amethyst and up) costs one and a half times the city's price. The road inns are marked on the [travel map](../Maps/README.md) with the towns' landmarks. Rules for a night at an inn are in [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn).",
+  "t": "在路上，较好的旅馆（阿米西斯特及以上）要比城里贵一半。路边旅馆和城镇的地标一起标在[旅行地图](../Maps/README.md)上。在旅馆过夜的规则见[按圈旅行](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn)。"
+ },
  "e3d70f6d9b77": {
   "en": "**Sandal Rack Hostel** (pearl) — in Low Gandew, where visitors who aren't Darfaries end up.",
   "t": "**凉鞋架旅舍**（珀尔）——在洛甘杜，不是达尔法里斯的访客最后都住到这里。"
@@ -478,10 +482,6 @@
  "eb22b0565ca6": {
   "en": "**Never Robbed Hotel** (aquamarine) — never robbed, because everyone knows its shady connections, and people who mess with it disappear in the night.",
   "t": "**从未被抢酒店**（阿夸马林）——从没被抢过，因为人人都知道它背景不干净，惹它的人会在夜里消失。"
- },
- "ec36c2959355": {
-  "en": "~5 pearls",
-  "t": "约5珀尔"
  },
  "ece1c1f225c1": {
   "en": "**Wingarest**",

@@ -35,10 +35,6 @@
   "en": "**Marriage.** Propose with a bundle of fruit in the village plaza; married in front of the village leader; locals get a free guild.",
   "t": "**婚姻。** 在村广场捧着一束水果求婚；在村长面前成婚；本地人可免费加入一个公会。"
  },
- "2c6c29d68caf": {
-  "en": "**People.** They revere the **Three Smart Ladies** (Evedyn, Everyn and Evelyn), who raised the kingdom from nothing with soul energy farming and fish-meal-plus-poop fertilizer. Being fat is a status symbol; hats show profession and wealth. Honest, blunt, loud, **never haggle** (the stated price is the fair price), do exactly what the contract says, **punctual to the minute**, and use soul energy instead of muscle whenever possible. Communal toilets (it's all fertilizer). Hours-long toasting rituals where a toastmaster raises glasses with magic. **No marriage**: adults do as they please (orgies aren't rare), but parents must raise any child together by law. Names are English and always have an **even number of letters**, usually 4 or 6.",
-  "t": "**民众。** 他们敬奉**三位聪慧女士**（伊芙丁、伊芙琳和伊芙林），她们靠灵魂能量农业和鱼粉加粪便的肥料白手起家建立了王国。胖是地位的象征；帽子显示职业和财富。诚实、直接、嗓门大，**从不讨价还价**（报的价就是公道价），合同上怎么写就怎么做，**守时到分钟**，能用灵魂能量就不用力气。厕所是公用的（全都是肥料）。会有长达几小时的敬酒仪式，由司酒人用魔法举起酒杯。**没有婚姻**：成年人想怎样就怎样（狂欢派对并不罕见），但法律规定父母必须共同抚养孩子。名字是英文名，字母数一定是**偶数**，通常是4或6个。"
- },
  "2ed24d74cb29": {
   "en": "**People.** Two village groups: the **Soil Group** (inner villages; farming and fishing; protective of Trunk People) and the **Blood Group** (outer villages; hunting; fighters; dislike Trunk People). They're warm to their own and think their village is best — and lately they've started fighting. Sprawling, flat towns where you need an Egua (or 20,000 steps a day); Trunk People light the roads from old soul-wood trees; giant scented flowers everywhere. Names sound Brazilian; people go by their village. \"Meet the darkness\" means to die. **FoodShare** couriers carry meals between villages.",
   "t": "**民众。** 村庄分两派：**土之派**（内圈村庄；务农和打鱼；保护特朗克皮普尔）和**血之派**（外圈村庄；狩猎；战士；讨厌特朗克皮普尔）。他们对自己人很热情，觉得自己的村子最好——最近还开始打起来了。城镇平坦而分散，你需要一头埃瓜（或者每天走2万步）；特朗克皮普尔用古老的灵魂木树照亮道路；到处都是巨大而芬芳的花。名字听起来像巴西名；人们以村子自称。“去见黑暗”意思是死去。**食物共享**的信差在村庄之间送饭。"
@@ -63,6 +59,10 @@
   "en": "**Law.** Forway Law. Minor crimes are repaid by replacement; major criminals are **thrown into the sea** (survive and you're absolved).",
   "t": "**法律。** 福威法。轻罪用赔偿来偿还；重罪犯会**被扔进海里**（活下来就算赦免）。"
  },
+ "5541f08c35e0": {
+  "en": "**People.** They revere the **Three Smart Ladies** (Evedyn, Everyn and Evelyn), who raised the kingdom in the 750s to 810s A.G. (adventurers had founded it centuries before) with soul energy farming and fish-meal-plus-poop fertilizer. Being fat is a status symbol; hats show profession and wealth. Honest, blunt, loud, **never haggle** (the stated price is the fair price), do exactly what the contract says, **punctual to the minute**, and use soul energy instead of muscle whenever possible. Communal toilets (it's all fertilizer). Hours-long toasting rituals where a toastmaster raises glasses with magic. **No marriage**: adults do as they please (orgies aren't rare), but parents must raise any child together by law. Names are English and always have an **even number of letters**, usually 4 or 6.",
+  "t": "**民众。** 他们敬奉**三位聪慧女士**（伊芙丁、伊芙琳和伊芙林），她们在750至810年代A.G.靠灵魂能量农业和鱼粉加粪便的肥料让王国兴起（王国早在几个世纪前就由冒险者建立）。胖是地位的象征；帽子显示职业和财富。诚实、直接、嗓门大，**从不讨价还价**（报的价就是公道价），合同上怎么写就怎么做，**守时到分钟**，能用灵魂能量就不用力气。厕所是公用的（全都是肥料）。会有长达几小时的敬酒仪式，由司酒人用魔法举起酒杯。**没有婚姻**：成年人想怎样就怎样（狂欢派对并不罕见），但法律规定父母必须共同抚养孩子。名字是英文名，字母数一定是**偶数**，通常是4或6个。"
+ },
  "5571ea8f9409": {
   "en": "*Loose federation of forest villages. ~70,000 people across the villages.*",
   "t": "*松散的森林村落联邦。各村合计约70,000人。*"
@@ -70,10 +70,6 @@
  "5c70b8a19265": {
   "en": "**Villages.** Governor State, Carbeyland (two \"originals\": both keep the name, fight over which one is really Carbeyland, and neither side will bend the knee), Farplace, Treetop, The Mill, Big Gyut, Sweet Siguash, Peaceful Life, Endland, Crossroads, Lishies Eater (oldest).",
   "t": "**村庄。** 总督州、卡贝兰（两个“元老村”：双方都不改名，为谁才是真正的卡贝兰争斗不休，谁也不肯屈膝）、法普莱斯、特里托普、磨坊村、大久特、甜西瓜什、平安村、恩德兰、克罗斯罗兹、利希斯伊特（最古老）。"
- },
- "5e4c4b4133bc": {
-  "en": "**Courtroom Scientist** — security, investigations, the guards.",
-  "t": "**宫廷科学家**——治安、调查、卫兵。"
  },
  "66f990c13abf": {
   "en": "Freeish (Freeishan) — in the south-west forests",
@@ -143,6 +139,14 @@
   "en": "**Economy.** Domar Carbey, beer, ales and spirits, fost stones, Wood People goods, Wingas.",
   "t": "**经济。** 多马尔卡贝、啤酒、麦芽酒和烈酒、福斯特石、伍德皮普尔货品、温加。"
  },
+ "a81966773828": {
+  "en": "**King-Maid** — economy, bookkeeping, the castle maids. Frugality is law.\nThe oldest child is heir by default, but the monarchy can pass over the heir. Royals have **blue strands of hair**. All royals belong to the **Sanbi Royal** guild.",
+  "t": "**金梅德**——经济、账目、城堡女仆。节俭就是法律。\n默认由最年长的孩子继承，但君主可以越过继承人。王族有**几缕蓝色头发**。所有王族都属于**桑比·罗亚尔**公会。"
+ },
+ "adf4ccf806f8": {
+  "en": "**Places.** The Castle, the Smart Ladies statue, the Courtesan House, the Alcohol School, the Redtree Processing Center (Wood People goods), the Alcohol District. Uniform ~5-story buildings made of Wood People wood. Fourteen vassal villages (Tobame, Tocame, Todame… Totame) and Broken Redtree, walled with fost-stone-paralyzed Wood People.",
+  "t": "**地点。** 城堡、聪慧女士雕像、名妓之家、酒学校、雷德特里加工中心（伍德皮普尔货品）、酒区。用伍德皮普尔木材建成、样式统一的约5层楼房。十四个附庸村（托巴梅、托卡梅、托达梅……托塔梅）和布罗肯雷德特里，以被福斯特石麻痹的伍德皮普尔为墙。"
+ },
  "ae9b4a0bc219": {
   "en": "**Law.** Set by each village; some follow Forway Law, some change it every election.",
   "t": "**法律。** 由各村自定；有的遵循福威法，有的每次选举都改。"
@@ -159,10 +163,6 @@
   "en": "Gandew (Gandewian) — a lone 6 km mountain in the western desert",
   "t": "甘杜（甘杜人）——西部沙漠中一座孤零零的6公里高山"
  },
- "bbf24c35345d": {
-  "en": "**King-Maid** — economy, bookkeeping, the castle maids. Frugality is law.\nRoyals have **blue strands of hair**. All royals belong to the **Sanbi Royal** guild.",
-  "t": "**金梅德**——经济、账目、城堡女仆。节俭就是法律。\n王族有**几缕蓝色头发**。所有王族都属于**桑比·罗亚尔**公会。"
- },
  "bd435669966e": {
   "en": "**Festivals.** **Blood & Soil** (fall; the groups exchange gifts and party), **White Roundies Arrival** (winter; play fetch, trade food for whatever they bring up from the sea), the banned Village Competition (ended in a brawl in 998 A.G.).",
   "t": "**节日。** **血与土**（秋季；两派互赠礼物、开派对）、**怀特朗迪斯到来**（冬季；陪它们玩捡东西，用食物换它们从海里带上来的东西），以及被禁止的村庄大赛（998 A.G.以一场群殴收场）。"
@@ -178,10 +178,6 @@
  "ccfd72d5f0e5": {
   "en": "**King** — foreign affairs and trade (King **Itagiba**, approachable, loves a party).",
   "t": "**国王**——外交和贸易（**伊塔吉巴**国王，平易近人，热爱派对）。"
- },
- "d023ab09d150": {
-  "en": "**Places.** The Castle, the Smart Ladies statue, the Voluptuous Sex House, the Alcohol School, the Redtree Processing Center (Wood People goods), the Alcohol District. Uniform ~5-story buildings made of Wood People wood. Fourteen vassal villages (Tobame, Tocame, Todame… Totame) and Broken Redtree, walled with fost-stone-paralyzed Wood People.",
-  "t": "**地点。** 城堡、聪慧女士雕像、肉欲之家、酒学校、雷德特里加工中心（伍德皮普尔货品）、酒区。用伍德皮普尔木材建成、样式统一的约5层楼房。十四个附庸村（托巴梅、托卡梅、托达梅……托塔梅）和布罗肯雷德特里，以被福斯特石麻痹的伍德皮普尔为墙。"
  },
  "d16b5d59ef9d": {
   "en": "**Local quests.** Wood People control, **Bahyum control**, elevator maintenance (Waterfall), **Hifuna reconnaissance**, fost stone hauling.",
@@ -234,6 +230,10 @@
  "f4f65befb079": {
   "en": "**Customs.** The ancient Darfaries who cleansed the mountain; spirits get lost in the desert without proper rites.",
   "t": "**习俗。** 净化了这座山的古代达尔法里斯；没有正确的仪式，灵魂会在沙漠中迷失。"
+ },
+ "f7ad23b578bb": {
+  "en": "**Courtroom Scientist** — security, investigations, the guards. By Sanbi law, only an apprentice can replace one.",
+  "t": "**宫廷科学家**——治安、调查、卫兵。按桑比法律，只有学徒才能接替。"
  },
  "f83597bfe915": {
   "en": "**Law.** Forway Law, but punishment is **starvation**.",

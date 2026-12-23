@@ -23,10 +23,6 @@
   "en": "**Forway**",
   "t": "**فورواي**"
  },
- "0cce6c42c767": {
-  "en": "**Good Mood Inn** (amethyst) — shut on any day the Moody Castle is in a bad mood.",
-  "t": "**نُزل المزاج الجيد** (أميثيست) — يُغلق في أي يوم تكون فيه القلعة المتقلبة المزاج في مزاج سيئ."
- },
  "0d31d9e7625d": {
   "en": "**Glowing Tree Hotel** (aquamarine) — the rooms face the tree, to watch it light up in the rain. The four guilds share it equally so their in-fighting can't ruin it.",
   "t": "**فندق الشجرة المضيئة** (أكوامارين) — تطل الغرف على الشجرة لمشاهدتها تضيء في المطر. وتتقاسمه النقابات الأربع بالتساوي حتى لا يفسده اقتتالها."
@@ -139,6 +135,10 @@
   "en": "**First Steam Inn**",
   "t": "**نُزل البخار الأول**"
  },
+ "55c34a28d33e": {
+  "en": "**Castle Mood Hostel** (pearl) — relays \"Today's Bahyum-meter\". Only its defense preparations change with the mood.",
+  "t": "**نُزل مزاج القلعة** (بيرل) — ينقل «مقياس باهيوم اليوم». ولا يتغير مع المزاج إلا استعداداته الدفاعية."
+ },
  "568f62e860ce": {
   "en": "**Sundeath**",
   "t": "**صنديث**"
@@ -174,10 +174,6 @@
  "6c4023a0d18f": {
   "en": "**Flatland**",
   "t": "**فلاتلاند**"
- },
- "6d579dcd02d0": {
-  "en": "The road inns are marked on the [travel map](../Maps/README.md) with the towns' landmarks. Rules for a night at an inn are in [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn).",
-  "t": "نُزل الطريق معلَّمة على [خريطة السفر](../Maps/README.md) مع معالم البلدات. وقواعد الليلة في نُزل موجودة في [السفر بالدوائر](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn)."
  },
  "6d6d0d297030": {
   "en": "A joke on all the To… villages.",
@@ -339,10 +335,6 @@
   "en": "**Cocona Inn** (amethyst) — the village's inn.",
   "t": "**نُزل كوكونا** (أميثيست) — نُزل القرية."
  },
- "aab4c47639c4": {
-  "en": "**Castle Mood Hostel** (pearl) — relays \"Today's Castle Mood\". Only its defense preparations change with the mood.",
-  "t": "**نُزل مزاج القلعة** (بيرل) — ينقل «مزاج القلعة اليوم». ولا يتغير مع المزاج إلا استعداداته الدفاعية."
- },
  "aaf4ba0d2675": {
   "en": "**Broken Beak Hotel** (amethyst) — hosts adventurers off the Tastyleaf boat.",
   "t": "**فندق المنقار المكسور** (أميثيست) — يستضيف المغامرين النازلين من قارب تيستي ليف."
@@ -362,6 +354,10 @@
  "ac7380a79020": {
   "en": "**One Way Camp** (pearl) — made by the people shipped to Hifuna. Some leave: some are never seen again, others make it back to civilization and have to wear nari gel to fake who they are.",
   "t": "**مخيم الاتجاه الواحد** (بيرل) — صنعه الناس الذين شُحنوا إلى هيفونا. بعضهم يغادر: منهم من لا يُرى ثانية، ومنهم من يعود إلى الحضارة ويضطر إلى وضع جل ناري ليزيّف هويته."
+ },
+ "ad96ce73faa3": {
+  "en": "**Good Mood Inn** (amethyst) — shut on any day the Moody Castle is in a bad mood (Bad Mood or Furious).",
+  "t": "**نُزل المزاج الجيد** (أميثيست) — يُغلق في أي يوم تكون فيه القلعة المتقلبة المزاج في مزاج سيئ (مزاج سيئ أو هائج)."
  },
  "ae8107e94f1c": {
   "en": "**Life 'n' Oasis Resort** (aquamarine) — where the rich go.",
@@ -423,6 +419,10 @@
   "en": "**The Floating Egua Hotel** (amethyst) — one of the oldest hotels.",
   "t": "**فندق الإيغوا العائمة** (أميثيست) — من أقدم الفنادق."
  },
+ "d1c3d30c8652": {
+  "en": "~10 pearls",
+  "t": "~10 بيرل"
+ },
  "d2c1aa219e32": {
   "en": "~1 amethyst",
   "t": "~1 أميثيست"
@@ -459,6 +459,10 @@
   "en": "Every town has somewhere to sleep, and the main roads have road inns. The places come in four tiers that follow the ball scale:",
   "t": "في كل بلدة مكان للنوم، وعلى الطرق الرئيسية نُزل طريق. والأماكن أربع درجات تتبع سلّم الكرات:"
  },
+ "e2c3e7fe4d28": {
+  "en": "On the road, a better inn (amethyst and up) costs one and a half times the city's price. The road inns are marked on the [travel map](../Maps/README.md) with the towns' landmarks. Rules for a night at an inn are in [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn).",
+  "t": "على الطريق، يكلّف النُّزل الأفضل (أميثيست فما فوق) مرة ونصفًا من سعر المدينة. ونُزل الطريق معلَّمة على [خريطة السفر](../Maps/README.md) مع معالم البلدات. وقواعد الليلة في نُزل موجودة في [السفر بالدوائر](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn)."
+ },
  "e3d70f6d9b77": {
   "en": "**Sandal Rack Hostel** (pearl) — in Low Gandew, where visitors who aren't Darfaries end up.",
   "t": "**نُزل رف الصنادل** (بيرل) — في لو غانديو، حيث ينتهي المطاف بالزوار من غير الـدارفاريس."
@@ -478,10 +482,6 @@
  "eb22b0565ca6": {
   "en": "**Never Robbed Hotel** (aquamarine) — never robbed, because everyone knows its shady connections, and people who mess with it disappear in the night.",
   "t": "**فندق لم يُسرق قط** (أكوامارين) — لم يُسرق قط، لأن الجميع يعرف صلاته المشبوهة، ومن يعبث معه يختفي ليلًا."
- },
- "ec36c2959355": {
-  "en": "~5 pearls",
-  "t": "~5 بيرل"
  },
  "ece1c1f225c1": {
   "en": "**Wingarest**",

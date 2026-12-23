@@ -35,6 +35,10 @@
   "en": "Scholars sort creatures three ways: **Races** (as smart as humans or smarter), **Beasts** (somewhat intelligent or very dangerous) and **Fauna** (animals). Several creatures sit on the line and start bar fights among scientists.",
   "t": "학자들은 생물을 세 가지로 나눈다: **종족**(인간만큼 또는 그보다 똑똑함), **마수**(어느 정도 지능이 있거나 매우 위험함), **동물**(짐승). 경계에 걸친 생물도 있어서 과학자들 사이에 술집 싸움을 일으킨다."
  },
+ "2299d47cc15b": {
+  "en": "The interface dampens a fall a bit: they take about **80% of the damage**, if they're not too heavy. Can taste/smell leftover soul energy and **neutralize soul energy with their saliva**.",
+  "t": "인터페이스가 떨어지는 충격을 조금 줄여 준다: 너무 무겁지 않다면 **피해의 약 80%** 만 받는다. 남은 영혼 에너지를 맛이나 냄새로 느끼고 **침으로 영혼 에너지를 중화할 수 있다**."
+ },
  "23b1c15a2cd4": {
   "en": "Interface",
   "t": "인터페이스"
@@ -50,6 +54,10 @@
  "2e9745a781e1": {
   "en": "Playable peoples",
   "t": "플레이할 수 있는 종족"
+ },
+ "39fa2d25f755": {
+  "en": "soften falls (~80% of the damage)",
+  "t": "떨어지는 충격을 줄인다(피해의 약 80%)"
  },
  "3fdc8fbacc22": {
   "en": "Human × Darfaries or Wozefaries children look human but carry the parent's soul energy talents. Darfaries + Wozefaries = Sorefaries. Wozefaries + Wozefaries usually = Wozefaries, sometimes Sorefaries.",
@@ -90,10 +98,6 @@
  "6b1b440b986f": {
   "en": "glide (~10 stories)",
   "t": "활공(약 10층)"
- },
- "6daadc9932a7": {
-  "en": "soften falls (~3 stories)",
-  "t": "낙하 완화(약 3층)"
  },
  "7a96eb5f7c8a": {
   "en": "Flight",
@@ -166,9 +170,5 @@
  "f577306cdea5": {
   "en": "~15-month pregnancy. Darfaries parents sometimes have Wozefaries or Sorefaries babies — which Gandew throws off the **Goodbye Cliff**.",
   "t": "임신 기간 약 15개월. 다르파리에스 부모에게서 가끔 워제파리에스나 소레파리에스 아기가 태어나는데, 간듀는 그 아이를 **작별 절벽**에서 던져 버린다."
- },
- "fe9deb7ce0c2": {
-  "en": "Can soften a fall from about **3 stories**. Can taste/smell leftover soul energy and **neutralize soul energy with their saliva**.",
-  "t": "약 **3층** 높이에서 떨어지는 충격을 줄일 수 있다. 남은 영혼 에너지를 맛이나 냄새로 느끼고 **침으로 영혼 에너지를 중화할 수 있다**."
  }
 }

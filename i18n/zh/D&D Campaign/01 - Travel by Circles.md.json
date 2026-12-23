@@ -95,6 +95,10 @@
   "en": "Pearl tier: share a room, keep your valuables close. Sapphire tier: the staff remember your name, and so do the people who matter.",
   "t": "珀尔档：与人合住，看好你的贵重物品。萨菲尔档：员工记得你的名字，重要人物也一样记得。"
  },
+ "6c2553517738": {
+  "en": "Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **10 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person; at a road inn, the better tiers cost one and a half times that.",
+  "t": "每座城镇都有四个档次的住处，主要道路上还有路边旅馆：见[住宿](../World%20Lore/18%20-%20Places%20to%20Sleep.md)。每人一晚约**10珀尔**（珀尔档）、**1阿米西斯特**、**1阿夸马林**或**1萨菲尔**；在路边旅馆，较好的档次要贵一半。"
+ },
  "6e6497e68381": {
   "en": "**Afternoon**",
   "t": "**下午**"
@@ -222,10 +226,6 @@
  "e7b27351360d": {
   "en": "**Slow**",
   "t": "**慢速**"
- },
- "eb15dfb2197b": {
-  "en": "Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **5 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person.",
-  "t": "每座城镇都有四个档次的住处，主要道路上还有路边旅馆：见[住宿](../World%20Lore/18%20-%20Places%20to%20Sleep.md)。每人一晚约**5珀尔**（珀尔档）、**1阿米西斯特**、**1阿夸马林**或**1萨菲尔**。"
  },
  "f4e589953c66": {
   "en": "1. Count circles",

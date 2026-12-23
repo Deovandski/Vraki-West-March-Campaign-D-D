@@ -19,6 +19,10 @@
   "en": "Adventurers butcher kills in the field to save on hauling. Bring back a head (or the Walking Heart stone and skull) to prove an extermination.",
   "t": "모험가들은 운반을 줄이려고 잡은 짐승을 현장에서 해체한다. 퇴치를 증명하려면 머리(또는 워킹 하트 돌과 두개골)를 가져와라."
  },
+ "1e9d26030162": {
+  "en": "**Monica Swarm** — what you get when Monica butterflies find something big that died out on the lower plains. They gather on the corpse and can devour the whole thing in a few hours, depending on how big the swarm is. Beautiful from afar, gruesome up close, and worth nothing to anyone. The swarm that warns you a storm is coming isn't them: that's the **Cinikas** (see Fauna & Flora).",
+  "t": "**모니카 무리** — 낮은 평원에서 죽은 커다란 것을 모니카 나비들이 발견하면 생기는 일. 사체에 모여들어, 무리의 크기에 따라 몇 시간 만에 통째로 먹어 치울 수 있다. 멀리서 보면 아름답고 가까이서 보면 끔찍하며, 누구에게도 아무 값어치가 없다. 폭풍이 온다고 알려 주는 떼는 이들이 아니다: 그건 **시니카**다(동물과 식물 참고)."
+ },
  "239c7830c1b2": {
   "en": "**White Roundies** — intelligent seal-like mammals from Whiteland that visit northern shores every winter. Play fetch, rub their bellies (they purr through neck tentacles), and trade them good food for what they find on the sea floor — gold or a half-eaten fish.",
   "t": "**화이트 라운디스** — 화이트랜드에서 겨울마다 북쪽 해안을 찾아오는, 물범 같은 지능 있는 포유류. 던지면 물어 오는 놀이를 하고, 배를 문질러 주고(목 촉수로 그르렁거린다), 좋은 음식을 주고 그들이 바다 밑에서 찾은 것과 바꾼다 — 금이든, 먹다 만 물고기든."
@@ -51,6 +55,10 @@
   "en": "Defensive",
   "t": "방어적"
  },
+ "748e8c06cef9": {
+  "en": "**Big Winga** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — giant intelligent Wingas made by the Buhraies; scientists brawl over whether they're a race. Hunted almost to extinction for their meat and feathers. Families who stole eggs now get rich selling Big Winga gel. A tamed one (~1 sapphire; an egg is ~1 aquamarine, if you can find one) is a long-lived companion. They make light, sense life, and raise air shields. The \"Big Wingas\" at embassies are guards wearing gel.",
+  "t": "**빅 윙가**([그림](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — 부라이에스가 만든 지능 있는 거대한 윙가. 이들이 종족인지를 두고 과학자들이 주먹다짐을 벌인다. 고기와 깃털 때문에 거의 멸종할 때까지 사냥당했다. 알을 훔친 가문들은 지금 빅 윙가 젤을 팔아 부자가 됐다. 길들인 것(~1 사파이어. 알은 찾을 수만 있다면 ~1 아쿠아마린)은 오래 사는 동반자가 된다. 빛을 만들고, 생명을 감지하고, 공기 방패를 세운다. 대사관의 ‘빅 윙가’는 젤을 쓴 경비병이다."
+ },
  "8c4d38b077d8": {
   "en": "Beasts",
   "t": "마수"
@@ -71,10 +79,6 @@
   "en": "**Trunk People** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Trunk%20People.png)) — four-armed living tree branches (technically parasites) in the south-west forests. Monkey-smart, deaf, recognize faces, talk in colored light. Their arms burn with adjustable colored flames and blinding flashes. Freeish uses them as street lights and guards; some perform in shows. Enough angry ones can burn a town down.",
   "t": "**트렁크 피플**([그림](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Trunk%20People.png)) — 남서쪽 숲에 사는, 팔이 넷 달린 살아 있는 나뭇가지(엄밀히는 기생 생물). 원숭이만큼 영리하고, 귀가 들리지 않고, 얼굴을 알아보고, 색깔 빛으로 말한다. 팔은 조절할 수 있는 색깔 불꽃과 눈부신 섬광으로 탄다. 프리이시는 이들을 가로등과 경비로 쓰고, 공연에 나서는 것도 있다. 화난 녀석들이 충분히 모이면 마을 하나를 태워 버릴 수 있다."
  },
- "cd3d211dbdb8": {
-  "en": "**Monica Swarm** — what you get when Monika butterflies find something big that died out on the lower plains. They gather on the corpse and can devour the whole thing in a few hours, depending on how big the swarm is. Beautiful from afar, gruesome up close, and worth nothing to anyone. The swarm that warns you a storm is coming isn't them: that's the **Cinikas** (see Fauna & Flora).",
-  "t": "**모니카 무리** — 낮은 평원에서 죽은 커다란 것을 모니카 나비들이 발견하면 생기는 일. 사체에 모여들어, 무리의 크기에 따라 몇 시간 만에 통째로 먹어 치울 수 있다. 멀리서 보면 아름답고 가까이서 보면 끔찍하며, 누구에게도 아무 값어치가 없다. 폭풍이 온다고 알려 주는 떼는 이들이 아니다: 그건 **시니카**다(동물과 식물 참고)."
- },
  "cf9e18691e3c": {
   "en": "Amicable",
   "t": "우호적"
@@ -86,10 +90,6 @@
  "d83a60c00aa1": {
   "en": "**Walking Flesh** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Walking%20Flesh.png)) — undead of any species, leftovers of Walking Heart experiments in **Bahyum**. They share a hive mind, regenerate slowly, don't rot, decompose what they touch, and steal soul energy. Away from the castle some rampage, some idle, a few are docile.",
   "t": "**워킹 플레시**([그림](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Walking%20Flesh.png)) — 어떤 종이든 될 수 있는 언데드로, **바흄**에서 벌인 워킹 하트 실험의 찌꺼기. 집단 의식을 공유하고, 천천히 재생하고, 썩지 않고, 닿는 것을 분해하고, 영혼 에너지를 훔친다. 성에서 멀리 떨어진 것 중에는 날뛰는 것도, 멍하니 있는 것도, 드물게 순한 것도 있다."
- },
- "dd39dae79705": {
-  "en": "**Big Winga** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — giant intelligent Wingas made by the Buhraies; scientists brawl over whether they're a race. Hunted almost to extinction for their meat and feathers. Families who stole eggs now get rich selling Big Winga gel. A tamed one (~1 aquamarine, if you can find one) is a long-lived companion. They make light, sense life, and raise air shields. The \"Big Wingas\" at embassies are guards wearing gel.",
-  "t": "**빅 윙가**([그림](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — 부라이에스가 만든 지능 있는 거대한 윙가. 이들이 종족인지를 두고 과학자들이 주먹다짐을 벌인다. 고기와 깃털 때문에 거의 멸종할 때까지 사냥당했다. 알을 훔친 가문들은 지금 빅 윙가 젤을 팔아 부자가 됐다. 길들인 것(찾을 수만 있다면 ~1 아쿠아마린)은 오래 사는 동반자가 된다. 빛을 만들고, 생명을 감지하고, 공기 방패를 세운다. 대사관의 ‘빅 윙가’는 젤을 쓴 경비병이다."
  },
  "e2213204ea50": {
   "en": "**Walking Flathead** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Walking%20Flathead.png)) — the leaders, maybe the physical will, of Bahyum Castle. Lion-smart, see soul energy, nearly impossible to kill, and they lay worms in living flesh. \"If you see one, you're fucked.\" Sell one corpse and you live like a king for a year.",

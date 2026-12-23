@@ -35,10 +35,6 @@
   "en": "**Marriage.** Propose with a bundle of fruit in the village plaza; married in front of the village leader; locals get a free guild.",
   "t": "**Matrimonio.** Se pide la mano con un manojo de fruta en la plaza de la aldea; la boda es ante el líder de la aldea; los lugareños reciben un gremio gratis."
  },
- "2c6c29d68caf": {
-  "en": "**People.** They revere the **Three Smart Ladies** (Evedyn, Everyn and Evelyn), who raised the kingdom from nothing with soul energy farming and fish-meal-plus-poop fertilizer. Being fat is a status symbol; hats show profession and wealth. Honest, blunt, loud, **never haggle** (the stated price is the fair price), do exactly what the contract says, **punctual to the minute**, and use soul energy instead of muscle whenever possible. Communal toilets (it's all fertilizer). Hours-long toasting rituals where a toastmaster raises glasses with magic. **No marriage**: adults do as they please (orgies aren't rare), but parents must raise any child together by law. Names are English and always have an **even number of letters**, usually 4 or 6.",
-  "t": "**Gente.** Veneran a las **tres Smart Ladies** (Evedyn, Everyn y Evelyn), que levantaron el reino de la nada con la agricultura de energía del alma y un abono de harina de pescado con caca. Estar gordo es símbolo de estatus; los sombreros muestran oficio y riqueza. Honrados, francos, ruidosos, **nunca regatean** (el precio que dicen es el justo), hacen exactamente lo que dice el contrato, son **puntuales al minuto** y usan la energía del alma en vez de los músculos siempre que pueden. Retretes comunales (todo es abono). Rituales de brindis de horas en los que un maestro de brindis levanta las copas con magia. **No hay matrimonio**: los adultos hacen lo que quieren (las orgías no son raras), pero la ley obliga a los padres a criar juntos a cualquier hijo. Los nombres son ingleses y siempre tienen un **número par de letras**, normalmente 4 o 6."
- },
  "2ed24d74cb29": {
   "en": "**People.** Two village groups: the **Soil Group** (inner villages; farming and fishing; protective of Trunk People) and the **Blood Group** (outer villages; hunting; fighters; dislike Trunk People). They're warm to their own and think their village is best — and lately they've started fighting. Sprawling, flat towns where you need an Egua (or 20,000 steps a day); Trunk People light the roads from old soul-wood trees; giant scented flowers everywhere. Names sound Brazilian; people go by their village. \"Meet the darkness\" means to die. **FoodShare** couriers carry meals between villages.",
   "t": "**Gente.** Dos grupos de aldeas: el **Grupo de la Tierra** (aldeas interiores; agricultura y pesca; protegen a la Trunk People) y el **Grupo de la Sangre** (aldeas exteriores; caza; guerreros; no soportan a la Trunk People). Son cálidos con los suyos y creen que su aldea es la mejor — y últimamente han empezado a pelearse. Pueblos llanos y desparramados donde necesitas un Egua (o 20.000 pasos al día); la Trunk People ilumina los caminos desde viejos árboles de madera de alma; flores gigantes y perfumadas por todas partes. Los nombres suenan brasileños; la gente se presenta por su aldea. «Encontrarse con la oscuridad» significa morir. Los mensajeros de **FoodShare** llevan comidas entre aldeas."
@@ -63,6 +59,10 @@
   "en": "**Law.** Forway Law. Minor crimes are repaid by replacement; major criminals are **thrown into the sea** (survive and you're absolved).",
   "t": "**Ley.** Ley de Forway. Los delitos menores se pagan reponiendo lo quitado; a los criminales graves los **tiran al mar** (si sobreviven, quedan absueltos)."
  },
+ "5541f08c35e0": {
+  "en": "**People.** They revere the **Three Smart Ladies** (Evedyn, Everyn and Evelyn), who raised the kingdom in the 750s to 810s A.G. (adventurers had founded it centuries before) with soul energy farming and fish-meal-plus-poop fertilizer. Being fat is a status symbol; hats show profession and wealth. Honest, blunt, loud, **never haggle** (the stated price is the fair price), do exactly what the contract says, **punctual to the minute**, and use soul energy instead of muscle whenever possible. Communal toilets (it's all fertilizer). Hours-long toasting rituals where a toastmaster raises glasses with magic. **No marriage**: adults do as they please (orgies aren't rare), but parents must raise any child together by law. Names are English and always have an **even number of letters**, usually 4 or 6.",
+  "t": "**Gente.** Veneran a las **tres Smart Ladies** (Evedyn, Everyn y Evelyn), que levantaron el reino entre las décadas de 750 y 810 A.G. (unos aventureros lo habían fundado siglos antes) con la agricultura de energía del alma y un abono de harina de pescado con caca. Estar gordo es símbolo de estatus; los sombreros muestran oficio y riqueza. Honrados, francos, ruidosos, **nunca regatean** (el precio que dicen es el justo), hacen exactamente lo que dice el contrato, son **puntuales al minuto** y usan la energía del alma en vez de los músculos siempre que pueden. Retretes comunales (todo es abono). Rituales de brindis de horas en los que un maestro de brindis levanta las copas con magia. **No hay matrimonio**: los adultos hacen lo que quieren (las orgías no son raras), pero la ley obliga a los padres a criar juntos a cualquier hijo. Los nombres son ingleses y siempre tienen un **número par de letras**, normalmente 4 o 6."
+ },
  "5571ea8f9409": {
   "en": "*Loose federation of forest villages. ~70,000 people across the villages.*",
   "t": "*Federación laxa de aldeas del bosque. ~70.000 habitantes entre todas las aldeas.*"
@@ -70,10 +70,6 @@
  "5c70b8a19265": {
   "en": "**Villages.** Governor State, Carbeyland (two \"originals\": both keep the name, fight over which one is really Carbeyland, and neither side will bend the knee), Farplace, Treetop, The Mill, Big Gyut, Sweet Siguash, Peaceful Life, Endland, Crossroads, Lishies Eater (oldest).",
   "t": "**Aldeas.** Estado del Gobernador, Carbeyland (dos «originales»: las dos conservan el nombre, se pelean por cuál es la Carbeyland de verdad, y ninguna de las dos va a doblar la rodilla), Farplace, Treetop, The Mill, Big Gyut, Sweet Siguash, Peaceful Life, Endland, Crossroads, Lishies Eater (la más antigua)."
- },
- "5e4c4b4133bc": {
-  "en": "**Courtroom Scientist** — security, investigations, the guards.",
-  "t": "**Científico de la corte**: seguridad, investigaciones, los guardias."
  },
  "66f990c13abf": {
   "en": "Freeish (Freeishan) — in the south-west forests",
@@ -143,6 +139,14 @@
   "en": "**Economy.** Domar Carbey, beer, ales and spirits, fost stones, Wood People goods, Wingas.",
   "t": "**Economía.** Domar Carbey, cerveza, ales y licores, fost stones, productos de Wood People, Wingas."
  },
+ "a81966773828": {
+  "en": "**King-Maid** — economy, bookkeeping, the castle maids. Frugality is law.\nThe oldest child is heir by default, but the monarchy can pass over the heir. Royals have **blue strands of hair**. All royals belong to the **Sanbi Royal** guild.",
+  "t": "**King-Maid**: economía, contabilidad, las doncellas del castillo. El ahorro es ley.\nPor defecto hereda quien nació primero, pero la monarquía puede pasar por encima de quien heredaría. La realeza tiene **mechones de pelo azul**. Toda la realeza pertenece al gremio **Sanbi Royal**."
+ },
+ "adf4ccf806f8": {
+  "en": "**Places.** The Castle, the Smart Ladies statue, the Courtesan House, the Alcohol School, the Redtree Processing Center (Wood People goods), the Alcohol District. Uniform ~5-story buildings made of Wood People wood. Fourteen vassal villages (Tobame, Tocame, Todame… Totame) and Broken Redtree, walled with fost-stone-paralyzed Wood People.",
+  "t": "**Lugares.** El castillo, la estatua de las Smart Ladies, la Casa de Cortesanas, la Escuela del Alcohol, el centro de procesado Redtree (productos de Wood People), el Distrito del Alcohol. Edificios uniformes de ~5 pisos hechos con madera de Wood People. Catorce aldeas vasallas (Tobame, Tocame, Todame… Totame) y Broken Redtree, amuralladas con Wood People paralizados con fost stones."
+ },
  "ae9b4a0bc219": {
   "en": "**Law.** Set by each village; some follow Forway Law, some change it every election.",
   "t": "**Ley.** La fija cada aldea; algunas siguen la Ley de Forway y otras la cambian en cada elección."
@@ -159,10 +163,6 @@
   "en": "Gandew (Gandewian) — a lone 6 km mountain in the western desert",
   "t": "Gandew (gandewiano): una montaña solitaria de 6 km en el desierto occidental"
  },
- "bbf24c35345d": {
-  "en": "**King-Maid** — economy, bookkeeping, the castle maids. Frugality is law.\nRoyals have **blue strands of hair**. All royals belong to the **Sanbi Royal** guild.",
-  "t": "**King-Maid**: economía, contabilidad, las doncellas del castillo. El ahorro es ley.\nLa realeza tiene **mechones de pelo azul**. Toda la realeza pertenece al gremio **Sanbi Royal**."
- },
  "bd435669966e": {
   "en": "**Festivals.** **Blood & Soil** (fall; the groups exchange gifts and party), **White Roundies Arrival** (winter; play fetch, trade food for whatever they bring up from the sea), the banned Village Competition (ended in a brawl in 998 A.G.).",
   "t": "**Festivales.** **Sangre y Tierra** (otoño; los grupos se intercambian regalos y hacen fiesta), **Llegada de los White Roundies** (invierno; juega a lanzarles cosas y cambia comida por lo que suban del mar), y la prohibida Competición de Aldeas (terminó en una pelea multitudinaria en 998 A.G.)."
@@ -178,10 +178,6 @@
  "ccfd72d5f0e5": {
   "en": "**King** — foreign affairs and trade (King **Itagiba**, approachable, loves a party).",
   "t": "**Rey**: asuntos exteriores y comercio (el rey **Itagiba**, accesible, le encanta una fiesta)."
- },
- "d023ab09d150": {
-  "en": "**Places.** The Castle, the Smart Ladies statue, the Voluptuous Sex House, the Alcohol School, the Redtree Processing Center (Wood People goods), the Alcohol District. Uniform ~5-story buildings made of Wood People wood. Fourteen vassal villages (Tobame, Tocame, Todame… Totame) and Broken Redtree, walled with fost-stone-paralyzed Wood People.",
-  "t": "**Lugares.** El castillo, la estatua de las Smart Ladies, la Voluptuous Sex House, la Escuela del Alcohol, el centro de procesado Redtree (productos de Wood People), el Distrito del Alcohol. Edificios uniformes de ~5 pisos hechos con madera de Wood People. Catorce aldeas vasallas (Tobame, Tocame, Todame… Totame) y Broken Redtree, amuralladas con Wood People paralizados con fost stones."
  },
  "d16b5d59ef9d": {
   "en": "**Local quests.** Wood People control, **Bahyum control**, elevator maintenance (Waterfall), **Hifuna reconnaissance**, fost stone hauling.",
@@ -234,6 +230,10 @@
  "f4f65befb079": {
   "en": "**Customs.** The ancient Darfaries who cleansed the mountain; spirits get lost in the desert without proper rites.",
   "t": "**Costumbres.** Los antiguos Darfaries que limpiaron la montaña; los espíritus se pierden en el desierto sin los ritos adecuados."
+ },
+ "f7ad23b578bb": {
+  "en": "**Courtroom Scientist** — security, investigations, the guards. By Sanbi law, only an apprentice can replace one.",
+  "t": "**Científico de la corte**: seguridad, investigaciones, los guardias. Por ley de Sanbi, solo un aprendiz puede sustituirlo."
  },
  "f83597bfe915": {
   "en": "**Law.** Forway Law, but punishment is **starvation**.",

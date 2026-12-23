@@ -67,6 +67,10 @@
   "en": "Tribal, competitive, welcoming to anyone who doesn't look like authority. Hunting **totems** of bone, stone and fost stone around town; they eat bone meal to keep the soul strong. Some families refuse embassy services and \"wood-school\" their kids.",
   "t": "部落式、好胜，欢迎任何看起来不像官方的人。城里到处是用骨头、石头和福斯特石做的狩猎**图腾**；他们吃骨粉来保持灵魂强健。有些家庭拒绝大使馆的服务，让孩子上“林间学校”。"
  },
+ "540f846c55c2": {
+  "en": "**Places:** the Palace; *Forway and You*, the weekly journal; **Emelia's Flowery Paradise** (south-west district, next to a bakery); **Broken Knuckle** tavern; **The Wood People Picker** (Yosuke's restaurant outside the gates); the specialized schools; **End Lake**, a.k.a. \"the Shitter\" (man-made sewage lake to the south; on a bad wind the smell covers the south roads; fish it and nearly everything is junk, but now and then a lost ring, a pearl, even a bag with balls still inside); **Lonida Stadium**.",
+  "t": "**地点：** 宫殿；周刊《福威与你》；**艾米莉娅的花之乐园**（西南区，挨着一家面包店）；**断指节**酒馆；**伍德皮普尔采摘者**（洋介在城门外开的餐馆）；各类专科学校；**恩德湖**，又名“茅坑”（南边的人造污水湖；风向不对时，臭味会笼罩南边的道路；在那里钓鱼，钓上来的几乎全是垃圾，但偶尔会有一枚丢失的戒指、一颗珀尔，甚至一个里面还装着球的袋子）；**洛尼达体育场**。"
+ },
  "5475a939ba73": {
   "en": "Blood",
   "t": "布拉德"
@@ -79,10 +83,6 @@
   "en": "**Visitor advice:** bring a friend, watch for pickpockets and smooth talkers in the rough districts, and don't go near End Lake.",
   "t": "**给游客的建议：** 带个朋友，在混乱的街区小心扒手和花言巧语的人，别靠近恩德湖。"
  },
- "5ebddcc24ec1": {
-  "en": "*~36,000. An island cult city.* \"The Triangle Way\" rules everything, down to synchronized bathroom schedules (public toilets everywhere; enemas at the **Cleansing Fountain**). Three royal guilds with triangle forehead marks run the island (**Ronaldo Lazyeye** — yellow, **Purple-Magina**, **Angry-Jin** — red). Only humans may live here; everyone else wears a triangle amulet. The Triangle Cathedral holds the original rock triangle, said to cure what soul energy can't. Quick Cake (~5) passes through you fast. Triangle Fest (Moacir). The **Triangle Lovers** faction enforces it all.",
-  "t": "*约36,000人。一座邪教岛城。* “三角之道”支配一切，连上厕所的时间都要统一（公共厕所遍地都是；在**净化之泉**灌肠）。三个额头有三角印记的王族公会统治着这座岛（**罗纳尔多·莱齐艾**——黄色，**珀普尔-玛吉纳**，**安格里-金**——红色）。只有人类可以住在这里；其他人都要戴三角护身符。三角大教堂里供奉着原始的岩石三角，据说能治好灵魂能量治不好的病。快蛋糕（约5）会飞快地穿肠而过。三角节（莫阿西尔月）。**特赖安格尔洛弗斯**派系负责让这一切得到执行。"
- },
  "60f0853dfedc": {
   "en": "Waterfall",
   "t": "沃特福尔"
@@ -90,6 +90,10 @@
  "61b52938a70f": {
   "en": "*~33,000. A hunters' city in the mountains of the Freeish region.*",
   "t": "*约33,000人。弗里伊什地区山中的一座猎人之城。*"
+ },
+ "676a066eb4ad": {
+  "en": "*~36,000. An island city of strict tradition.* \"The Triangle Way\" rules everything, down to synchronized bathroom schedules (public toilets everywhere; enemas at the **Cleansing Fountain**). Three royal guilds with triangle forehead marks run the island (**Ronaldo Lazyeye** — yellow, **Purple-Magina**, **Angry-Jin** — red). Only humans may live here; everyone else wears a triangle amulet. The Triangle Hall holds the original rock triangle, said to cure what soul energy can't. Quick Cake (~5) passes through you fast. Triangle Fest (Moacir). The **Triangle Lovers** faction enforces it all.",
+  "t": "*约36,000人。一座恪守传统的岛城。* “三角之道”支配一切，连上厕所的时间都要统一（公共厕所遍地都是；在**净化之泉**灌肠）。三个额头有三角印记的王族公会统治着这座岛（**罗纳尔多·莱齐艾**——黄色，**珀普尔-玛吉纳**，**安格里-金**——红色）。只有人类可以住在这里；其他人都要戴三角护身符。三角堂里供奉着原始的岩石三角，据说能治好灵魂能量治不好的病。快蛋糕（约5）会飞快地穿肠而过。三角节（莫阿西尔月）。**特赖安格尔洛弗斯**派系负责让这一切得到执行。"
  },
  "69dfe6db8350": {
   "en": "**Places:** four rival quarries, the **Nari Extraction Coordination Office** (prosecutes anyone who harms Nari Worms), the **Animal Part Extraction Facility** (Forway keeps prize specimens \"freshly dead\" with healing spells), the **Nari Caverns** below.",
@@ -122,10 +126,6 @@
  "87e1aa2e5a91": {
   "en": "**Festivals:** Hot in the Cold (Asa), **Second Life** (Moacir; celebrates everyone who \"landed\" this year), **Companion Meetup** (Adrian; adventurers meet Sorefaries and pay a fee to take one as a companion).",
   "t": "**节日：** 寒中之热（阿萨月）、**第二人生**（莫阿西尔月；庆祝今年所有“着陆”的人）、**伙伴见面会**（阿德里安月；冒险者与索雷法里斯见面，付一笔费用带一位作为伙伴）。"
- },
- "8b1f523691c1": {
-  "en": "**Places:** the Palace; *Forway and You*, the weekly journal; **Emelia's Flowery Paradise** (south-west district, next to a bakery); **Broken Knuckle** tavern; **The Wood People Picker** (Yosuke's restaurant outside the gates); the specialized schools; **End Lake**, a.k.a. \"the Shitter\" (sewage lake to the south; on a bad wind the smell covers the south roads); **Lonida Stadium**.",
-  "t": "**地点：** 宫殿；周刊《福威与你》；**艾米莉娅的花之乐园**（西南区，挨着一家面包店）；**断指节**酒馆；**伍德皮普尔采摘者**（洋介在城门外开的餐馆）；各类专科学校；**恩德湖**，又名“茅坑”（南边的污水湖；风向不对时，臭味会笼罩南边的道路）；**洛尼达体育场**。"
  },
  "8d929d322dda": {
   "en": "Shy, very clean, drenched in perfume; gold jewelry for the rich. Mud statues of beasts with fost-stone eyes; **Saynas** are sacred. Outsiders may use only the two great **Pathway** tunnels.",

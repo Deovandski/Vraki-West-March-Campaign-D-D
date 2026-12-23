@@ -23,10 +23,6 @@
   "en": "**Forway**",
   "t": "**포웨이**"
  },
- "0cce6c42c767": {
-  "en": "**Good Mood Inn** (amethyst) — shut on any day the Moody Castle is in a bad mood.",
-  "t": "**좋은 기분 여관** (애머시스트) — 변덕스러운 성의 기분이 나쁜 날에는 무조건 닫는다."
- },
  "0d31d9e7625d": {
   "en": "**Glowing Tree Hotel** (aquamarine) — the rooms face the tree, to watch it light up in the rain. The four guilds share it equally so their in-fighting can't ruin it.",
   "t": "**빛나는 나무 호텔** (아쿠아마린) — 방들이 나무를 마주 보고 있어 비가 올 때 빛나는 모습을 볼 수 있다. 내분으로 망치지 않도록 네 길드가 똑같이 나눠 가졌다."
@@ -139,6 +135,10 @@
   "en": "**First Steam Inn**",
   "t": "**첫 김 여관**"
  },
+ "55c34a28d33e": {
+  "en": "**Castle Mood Hostel** (pearl) — relays \"Today's Bahyum-meter\". Only its defense preparations change with the mood.",
+  "t": "**성 기분 호스텔** (펄) — ‘오늘의 바흄 미터’을 전한다. 기분에 따라 바뀌는 것은 방어 준비뿐이다."
+ },
  "568f62e860ce": {
   "en": "**Sundeath**",
   "t": "**선데스**"
@@ -174,10 +174,6 @@
  "6c4023a0d18f": {
   "en": "**Flatland**",
   "t": "**플랫랜드**"
- },
- "6d579dcd02d0": {
-  "en": "The road inns are marked on the [travel map](../Maps/README.md) with the towns' landmarks. Rules for a night at an inn are in [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn).",
-  "t": "길가 여관은 마을의 명소와 함께 [여행 지도](../Maps/README.md)에 표시되어 있다. 여관에서 보내는 밤의 규칙은 [서클로 여행하기](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn)에 있다."
  },
  "6d6d0d297030": {
   "en": "A joke on all the To… villages.",
@@ -339,10 +335,6 @@
   "en": "**Cocona Inn** (amethyst) — the village's inn.",
   "t": "**코코나 여관** (애머시스트) — 마을의 여관."
  },
- "aab4c47639c4": {
-  "en": "**Castle Mood Hostel** (pearl) — relays \"Today's Castle Mood\". Only its defense preparations change with the mood.",
-  "t": "**성 기분 호스텔** (펄) — ‘오늘 성의 기분’을 전한다. 기분에 따라 바뀌는 것은 방어 준비뿐이다."
- },
  "aaf4ba0d2675": {
   "en": "**Broken Beak Hotel** (amethyst) — hosts adventurers off the Tastyleaf boat.",
   "t": "**부러진 부리 호텔** (애머시스트) — 테이스티리프 배에서 내린 모험가를 맞는다."
@@ -362,6 +354,10 @@
  "ac7380a79020": {
   "en": "**One Way Camp** (pearl) — made by the people shipped to Hifuna. Some leave: some are never seen again, others make it back to civilization and have to wear nari gel to fake who they are.",
   "t": "**일방통행 야영지** (펄) — 히푸나로 보내진 사람들이 만들었다. 떠나는 사람도 있다: 다시는 보이지 않는 사람도 있고, 문명으로 돌아가 나리 젤을 바르고 신분을 속여야 하는 사람도 있다."
+ },
+ "ad96ce73faa3": {
+  "en": "**Good Mood Inn** (amethyst) — shut on any day the Moody Castle is in a bad mood (Bad Mood or Furious).",
+  "t": "**좋은 기분 여관** (애머시스트) — 변덕스러운 성의 기분이 나쁜 날(나쁜 기분이나 격노)에는 무조건 닫는다."
  },
  "ae8107e94f1c": {
   "en": "**Life 'n' Oasis Resort** (aquamarine) — where the rich go.",
@@ -423,6 +419,10 @@
   "en": "**The Floating Egua Hotel** (amethyst) — one of the oldest hotels.",
   "t": "**떠다니는 에구아 호텔** (애머시스트) — 가장 오래된 호텔 가운데 하나."
  },
+ "d1c3d30c8652": {
+  "en": "~10 pearls",
+  "t": "~10 펄"
+ },
  "d2c1aa219e32": {
   "en": "~1 amethyst",
   "t": "~1 애머시스트"
@@ -459,6 +459,10 @@
   "en": "Every town has somewhere to sleep, and the main roads have road inns. The places come in four tiers that follow the ball scale:",
   "t": "모든 마을에는 잘 곳이 있고, 주요 도로에는 길가 여관이 있다. 볼의 등급을 따라 네 등급으로 나뉜다:"
  },
+ "e2c3e7fe4d28": {
+  "en": "On the road, a better inn (amethyst and up) costs one and a half times the city's price. The road inns are marked on the [travel map](../Maps/README.md) with the towns' landmarks. Rules for a night at an inn are in [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn).",
+  "t": "길에서는 더 좋은 여관(애머시스트 이상)이 도시 값의 한 배 반이다. 길가 여관은 마을의 명소와 함께 [여행 지도](../Maps/README.md)에 표시되어 있다. 여관에서 보내는 밤의 규칙은 [서클로 여행하기](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn)에 있다."
+ },
  "e3d70f6d9b77": {
   "en": "**Sandal Rack Hostel** (pearl) — in Low Gandew, where visitors who aren't Darfaries end up.",
   "t": "**샌들 걸이 호스텔** (펄) — 로 간듀에 있으며, 다르파리에스가 아닌 방문객이 결국 묵게 되는 곳."
@@ -478,10 +482,6 @@
  "eb22b0565ca6": {
   "en": "**Never Robbed Hotel** (aquamarine) — never robbed, because everyone knows its shady connections, and people who mess with it disappear in the night.",
   "t": "**털린 적 없는 호텔** (아쿠아마린) — 한 번도 털린 적이 없다. 수상한 연줄이 있다는 걸 모두가 알고, 건드린 사람은 밤사이 사라지기 때문이다."
- },
- "ec36c2959355": {
-  "en": "~5 pearls",
-  "t": "~5 펄"
  },
  "ece1c1f225c1": {
   "en": "**Wingarest**",

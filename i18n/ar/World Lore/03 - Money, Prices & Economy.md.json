@@ -3,10 +3,6 @@
   "en": "Taxes",
   "t": "الضرائب"
  },
- "017264cd974e": {
-  "en": "**Tolerideme region** (Tolerideme, Waterfall, Wingarest; it ends right at the cliff, so not Tastyleaf): Domar Carbey, Wood People goods, Wingas, booze.",
-  "t": "**منطقة توليريديمي** (توليريديمي، ووترفول، وينغاريست؛ وتنتهي عند الجرف تمامًا، فلا تشمل تيستي ليف): دومار كاربي، بضائع الوود بيبول، الوينغا، الخمور."
- },
  "041b46bb9c49": {
   "en": "base unit",
   "t": "الوحدة الأساسية"
@@ -39,6 +35,10 @@
   "en": "Ice preserver (fridge): 1 amethyst (wood/clay) or 1 aquamarine (iron)",
   "t": "حافظة ثلج (ثلاجة): 1 أميثيست (خشب/طين) أو 1 أكوامارين (حديد)"
  },
+ "16dcf2b5ad89": {
+  "en": "**Late?** They go after your family, and hold them until every shark is paid.",
+  "t": "**تأخرت؟** يلاحقون عائلتك ويحتجزونها حتى يُسدَّد لكل مرابٍ."
+ },
  "1978800c25f3": {
   "en": "Deltacross ferry: 2 per person, and 15 per wagon on a private wagon (a shared wagon's fare covers its crossing; Deovandski, 2026-12-22) · Waterfall elevator: 20 per person (double for Darfaries and the very fat, Sorefaries ride free), 1 per 3 kg cargo",
   "t": "عبّارة دلتاكروس: 2 لكل شخص، و15 لكل عربة على عربة خاصة (أجرة العربة المشتركة تشمل عبورها؛ Deovandski، 2026-12-22) · مصعد ووترفول: 20 لكل شخص (الضعف للدارفاريس والبدناء جدًا، والسوريفاريس مجانًا)، 1 لكل 3 كغ من الحمولة"
@@ -51,10 +51,6 @@
   "en": "Ink: black 5, yellow 11, red 11, white (Cruro coral) 10, pink (Wood People sap) 15, blue (lapis) 28",
   "t": "حبر: أسود 5، أصفر 11، أحمر 11، أبيض (مرجان الكرورو) 10، وردي (نسغ الوود بيبول) 15، أزرق (لازورد) 28"
  },
- "249069b6442a": {
-  "en": "Custom/good gear, a young tamed Egua, a tamed Big Winga, guarded travel, fancy hotels, fundamental school, some people's life savings",
-  "t": "عتاد جيد أو مصنوع حسب الطلب، إيغوا صغير مروّض، بيغ وينغا مروّض، سفر بحراسة، فنادق فاخرة، مدرسة أساسية، مدخرات العمر لبعض الناس"
- },
  "2a9913e65d85": {
   "en": "Trade regions",
   "t": "مناطق التجارة"
@@ -63,9 +59,9 @@
   "en": "50 pearls",
   "t": "50 بيرل"
  },
- "4143da8a7d88": {
-  "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, but interest is added daily: about 7% a day around Sanbi, more the farther you go. Deadlines are short, and the debt is paid to a shark in the region it was taken in.",
-  "t": "المرابون مُقرضون خاصون يوجدون حيثما وُجد سوق (وكثيرًا ما يكونون من أهل الفصائل). يُقرضون أكثر من فورواي ولا يطرحون أسئلة، لكن الفائدة تُضاف كل يوم: نحو 7% في اليوم حول سانبي، وأكثر كلما ابتعدت. المهل قصيرة، ويُسدَّد الدين إلى مرابٍ في المنطقة التي أُخذ فيها."
+ "33352ae80fa5": {
+  "en": "**What a day looks like:** a Gyut berry picker earns about **1 pearl per kg** (30–60 minutes of work). A newcomer working a 12-hour day might spend 5 pearls on dinner and cheap beer and save the rest: a hostel bed (about 10) takes nearly a whole day's pay. **Gyut** is what the pearl is anchored to: 1 pearl a kg.",
+  "t": "**كيف يبدو اليوم:** يكسب جامع توت الغيوت نحو **1 بيرل لكل كغ** (30–60 دقيقة من العمل). قد ينفق قادم جديد يعمل 12 ساعة 5 بيرل على العشاء والجعة الرخيصة ويدّخر الباقي: فسرير في نُزُل (نحو 10) يلتهم أجر يوم كامل تقريبًا. و**الغيوت** هو ما تستند إليه قيمة البيرل: 1 بيرل لكل كغ."
  },
  "41defc8c87ed": {
   "en": "**Writing**",
@@ -74,14 +70,6 @@
  "444008bcfcc9": {
   "en": "Beer mug: 15 / 20 / 28 / 35 / 3 amethysts / 5 aquamarines",
   "t": "كوب جعة: 15 / 20 / 28 / 35 / 3 أميثيست / 5 أكوامارين"
- },
- "48f286b4e8d5": {
-  "en": "**What a day looks like:** a Gyut berry picker earns about **1 pearl per kg** (30–60 minutes of work). A newcomer working a 12-hour day might spend 5 pearls on dinner and cheap beer, 5 on a hostel bed, and save 2. **Carbey** grass sets the base value of a pearl.",
-  "t": "**كيف يبدو اليوم:** يكسب جامع توت الغيوت نحو **1 بيرل لكل كغ** (30–60 دقيقة من العمل). قد ينفق قادم جديد يعمل 12 ساعة 5 بيرل على العشاء والجعة الرخيصة، و5 على سرير في نُزُل، ويدّخر 2. عشب **كاربي** هو ما يحدد القيمة الأساسية للبيرل."
- },
- "49fa995e836d": {
-  "en": "An adult tamed Egua, property, founding a guild, lifelong contracts, specialized school",
-  "t": "إيغوا بالغ مروّض، عقار، تأسيس نقابة، عقود مدى الحياة، مدرسة متخصصة"
  },
  "4c94f74f53b2": {
   "en": "Balls (the common currency)",
@@ -103,17 +91,9 @@
   "en": "What it buys",
   "t": "ما تشتريه"
  },
- "5881861724d4": {
-  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds). Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
-  "t": "أي سفارة تصلح مصرفًا لك. تدفع فورواي نحو نصف بالمئة شهريًا على الكرات المودعة لديها، بلا رسوم ولا حدّ (كرات أقل معك ليسرقها قطّاع الطرق)؛ والمال المسحوب يصير جاهزًا في تلك السفارة بعد نحو يومين. والقروض متاحة (تختلف النسب للأفراد والنقابات). و**التخزين** في السفارة يوصل إلى أي سفارة أخرى — بطيء، لكنه آمن مكان لحفظ أغراضك."
- },
  "59436f85e4e6": {
   "en": "Tibou soap ~5 · Bagarisa-fur toothbrush ~12 · Toothpaste ~9 · Water pull-gate handle ~20",
   "t": "صابون تيبو ~5 · فرشاة أسنان من فرو الباغاريسا ~12 · معجون أسنان ~9 · مقبض بوابة سحب الماء ~20"
- },
- "5ec91c2ba6f6": {
-  "en": "**Gandew region** (Gandew, Flatland, Sundeath): minerals, Wooly products, chitin.",
-  "t": "**منطقة غانديو** (غانديو، فلاتلاند، صنديث): المعادن، منتجات الوولي، الكيتين."
  },
  "5ee4372b72cb": {
   "en": "**Aquamarine**",
@@ -163,9 +143,9 @@
   "en": "Lunar mapping: 20",
   "t": "الخريطة القمرية: 20"
  },
- "942f15116991": {
-  "en": "Hostel bed: ~5 · Cheap meal + beer: ~5 · Bread bowl (eat it, then give it to the poor): 0–2",
-  "t": "سرير في نُزُل: ~5 · وجبة رخيصة + جعة: ~5 · وعاء خبز (كُله ثم أعطه للفقراء): 0–2"
+ "98bc66231a79": {
+  "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath, Ganyrami, Cocona Island, Midridge): flora and fauna.",
+  "t": "**منطقة فريئيش** (فريئيش، بلاد، سويت ليك، دلتاكروس، ترايانغل، صنديث، غانيرامي، جزيرة كوكونا، ميدريدج): النباتات والحيوانات."
  },
  "9be133ff5aa9": {
   "en": "The treaty bans mass production of goods unless a region holds a **comparative advantage** granted by Forway (renewed every 5 years, with price ceilings and quotas). Forway sits in every region.",
@@ -175,6 +155,10 @@
   "en": "Nari bombs: 10–30 per ~100 g · Nari gels: 25–750 per ~200 g (see Nari Gels)",
   "t": "قنابل ناري: 10–30 لكل ~100 غ · جل ناري: 25–750 لكل ~200 غ (انظر جل ناري)"
  },
+ "9fc3809b0dd3": {
+  "en": "**Buying a month:** pay a fifth of what you owe and the deadline moves a month. The next time it's two fifths, then three, then four, and the rest keeps growing.",
+  "t": "**شراء شهر:** ادفع خُمس ما عليك فتتأخر المهلة شهرًا. وفي المرة التالية خُمسان، ثم ثلاثة، ثم أربعة، والباقي يواصل النمو."
+ },
  "a1664832d9a8": {
   "en": "Introduced by the Prosperity Treaty (Section 3). **Bartering between treaty citizens is illegal**; haggling is fine if the seller agrees (Toleridemians never agree). Coins are marble-sized gemstone **balls** (~2 cm) wrapped in golden metal filigree that protects the stone and stops counterfeits. Forway mints every ball; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint, and Flatland mines Amethysts.",
   "t": "أدخلتها معاهدة الرخاء (البند 3). **المقايضة بين مواطني المعاهدة غير قانونية**؛ والمساومة مقبولة إن وافق البائع (أهل توليريديمي لا يوافقون أبدًا). العملات **كرات** من الأحجار الكريمة بحجم البِلْية (~2 سم) ملفوفة بتخريم من معدن ذهبي يحمي الحجر ويمنع التزوير. تسكّ فورواي كل الكرات؛ وغانديو تقطع فقط كرات السافاير والأكوامارين لدار سكّ فورواي، وتستخرج فلاتلاند الأميثيست."
@@ -183,9 +167,21 @@
   "en": "The farther goods travel, the more they cost. Goods are grouped by how much distance raises their price:",
   "t": "كلما سافرت البضائع أبعد، ارتفع ثمنها. تُجمَّع البضائع بحسب مقدار ما ترفعه المسافة من سعرها:"
  },
+ "a6224cb54929": {
+  "en": "An adult tamed Egua, an adult tamed Big Winga, property, founding a guild, lifelong contracts, specialized school",
+  "t": "إيغوا بالغ مروّض، بيغ وينغا بالغ مروّض، عقار، تأسيس نقابة، عقود مدى الحياة، مدرسة متخصصة"
+ },
  "ae29a4aea1aa": {
   "en": "Guild registration: **1 sapphire**",
   "t": "تسجيل نقابة: **1 سافاير**"
+ },
+ "b2b7c51a7ce0": {
+  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds): roughly 3% interest a day on 50 to 200 pearls, with Forway taking 70% of whatever you sell until it's paid. Let one go bad and your badge is flagged, your belongings are seized, and Forway takes 90% of everything you earn. Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
+  "t": "أي سفارة تصلح مصرفًا لك. تدفع فورواي نحو نصف بالمئة شهريًا على الكرات المودعة لديها، بلا رسوم ولا حدّ (كرات أقل معك ليسرقها قطّاع الطرق)؛ والمال المسحوب يصير جاهزًا في تلك السفارة بعد نحو يومين. والقروض متاحة (تختلف النسب للأفراد والنقابات): نحو 3% فائدة في اليوم على 50 إلى 200 بيرل، وتأخذ فورواي 70% من كل ما تبيعه حتى يُسدَّد القرض. وإن تعثّرت في السداد، وُضعت علامة على بطاقتك وصودرت ممتلكاتك وأخذت فورواي 90% من كل ما تكسبه. و**التخزين** في السفارة يوصل إلى أي سفارة أخرى — بطيء، لكنه آمن مكان لحفظ أغراضك."
+ },
+ "b6c7534c4d65": {
+  "en": "Hostel bed: ~10 · Cheap meal + beer: ~5 · Bread bowl (eat it, then give it to the poor): 0–2",
+  "t": "سرير في نُزُل: ~10 · وجبة رخيصة + جعة: ~5 · وعاء خبز (كُله ثم أعطه للفقراء): 0–2"
  },
  "b9235bd6b8fc": {
   "en": "**Sanbi region** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, Endlessboil, Sandwich, Cruro, Aldemeri): Sanbi fish, fish meal, fish oil, salt.",
@@ -195,6 +191,10 @@
   "en": "Worth",
   "t": "القيمة"
  },
+ "bc5308a4da1b": {
+  "en": "**Begging by Winga mail:** a shark is tolerant at the start, but a yes only gives about 5 days, adds 10% to the debt (20% the second time, and so on), and gets harder to get.",
+  "t": "**التوسّل ببريد الوينغا:** يكون المرابي متسامحًا في البداية، لكن الموافقة لا تمنحك إلا نحو 5 أيام، وتضيف 10% إلى الدين (20% في المرة الثانية، وهكذا)، ويصعب نيلها أكثر فأكثر."
+ },
  "c16544d2d14b": {
   "en": "Food and beer, a hostel bed, a wagon ride, used clothes, paper and ink, cheap gear, weak nari gels",
   "t": "طعام وجعة، سرير في نُزُل، ركوب عربة، ملابس مستعملة، ورق وحبر، عتاد رخيص، جل ناري ضعيف"
@@ -202,6 +202,10 @@
  "c20e7dd4b491": {
   "en": "Banking",
   "t": "المصارف"
+ },
+ "c44e7bb03f50": {
+  "en": "**Gandew region** (Gandew, Flatland, Sundeath, Fuhrair, Old Fuhrair): minerals, Wooly products, chitin.",
+  "t": "**منطقة غانديو** (غانديو، فلاتلاند، صنديث، فورير، أولد فورير): المعادن، منتجات الوولي، الكيتين."
  },
  "cad643bab0a2": {
   "en": "Fundamental school: ~1 aquamarine · Specialized school (4 years, Forway): 5 sapphires",
@@ -227,17 +231,25 @@
   "en": "Paper (10 sheets) ~1 · Wood People paper ~2 · Winga quill ~2 · Charcoal stick 0–2 / ~7 / refined ~30 · Journal (50 pages) ~35",
   "t": "ورق (10 أوراق) ~1 · ورق الوود بيبول ~2 · ريشة وينغا ~2 · قلم فحم 0–2 / ~7 / مكرّر ~30 · دفتر يوميات (50 صفحة) ~35"
  },
- "e636d6e584c3": {
-  "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath): flora and fauna.",
-  "t": "**منطقة فريئيش** (فريئيش، بلاد، سويت ليك، دلتاكروس، ترايانغل، صنديث): النباتات والحيوانات."
+ "e1851a410692": {
+  "en": "**Another shark** may take the debt over at a discount. Do that a few times and the sharks start to talk: it all becomes one debt that any of them collects.",
+  "t": "قد يأخذ **مرابٍ آخر** الدين بخصم. افعل ذلك بضع مرات ويبدأ المرابون بالحديث فيما بينهم: فيصير كله دينًا واحدًا يحصّله أي منهم."
  },
  "e99fbccadfb0": {
   "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies there in about half the days of the road",
   "t": "بريد الوينغا إلى أي سفارة: **1 بيرل** (بحجم بطاقة بريدية، وأقصى وزن 4 كرات بيرل)؛ ويطير إلى هناك في نحو نصف أيام الطريق"
  },
+ "eef38c7fb2a7": {
+  "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, and make it sound like no problem: 100 to 500 pearls, due in 30 days, at 4% a day around Sanbi, 4.5% around Tolerideme, 5% around Freeish and 5.5% around Gandew. It compounds. The debt is paid to a shark in the region it was taken in.",
+  "t": "المرابون مُقرضون خاصون يوجدون حيثما وُجد سوق (وكثيرًا ما يكونون من أهل الفصائل). يُقرضون أكثر من فورواي ولا يطرحون أسئلة، ويجعلون الأمر يبدو بلا مشكلة: من 100 إلى 500 بيرل، تُسدَّد خلال 30 يومًا، بفائدة 4% في اليوم حول سانبي، و4.5% حول توليريديمي، و5% حول فريئيش، و5.5% حول غانديو. والفائدة مركّبة. ويُسدَّد الدين إلى مرابٍ في المنطقة التي أُخذ فيها."
+ },
  "f0124f44434c": {
   "en": "Sanbi kingdom post: 1 pearl flat",
   "t": "بريد مملكة سانبي: 1 بيرل سعرًا ثابتًا"
+ },
+ "f36a6652c0ca": {
+  "en": "Custom/good gear, a young tamed Egua, a Big Winga egg, guarded travel, fancy hotels, fundamental school, some people's life savings",
+  "t": "عتاد جيد أو مصنوع حسب الطلب، إيغوا صغير مروّض، بيضة بيغ وينغا، سفر بحراسة، فنادق فاخرة، مدرسة أساسية، مدخرات العمر لبعض الناس"
  },
  "f66d6e6ccbf6": {
   "en": "Fost lamp (glows for ~a year in salt water): ~20",
@@ -246,5 +258,9 @@
  "f75c2441d72b": {
   "en": "Distance cost tiers",
   "t": "مستويات الكلفة حسب المسافة"
+ },
+ "fabff27f3f96": {
+  "en": "**Tolerideme region** (Tolerideme, Waterfall, Wingarest, Bahyum; it ends right at the cliff, so not Tastyleaf): Domar Carbey, Wood People goods, Wingas, booze. Tolerideme holds the advantage on beer, but Forway gave Sanbi an exemption for its own **Sanbi Beer**, for its uniqueness.",
+  "t": "**منطقة توليريديمي** (توليريديمي، ووترفول، وينغاريست، باهيوم؛ وتنتهي عند الجرف تمامًا، فلا تشمل تيستي ليف): دومار كاربي، بضائع الوود بيبول، الوينغا، الخمور. لتوليريديمي الأفضلية في الجعة، لكن فورواي منحت سانبي إعفاءً لجعتها الخاصة، **جعة سانبي**، لتفرّدها."
  }
 }

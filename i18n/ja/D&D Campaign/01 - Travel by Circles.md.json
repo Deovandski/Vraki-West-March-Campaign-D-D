@@ -95,6 +95,10 @@
   "en": "Pearl tier: share a room, keep your valuables close. Sapphire tier: the staff remember your name, and so do the people who matter.",
   "t": "パール級：相部屋なので、貴重品は手元に。サファイア級：従業員が君の名前を覚えていて、大事な人たちも覚えている。"
  },
+ "6c2553517738": {
+  "en": "Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **10 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person; at a road inn, the better tiers cost one and a half times that.",
+  "t": "どの町にも四つのランクの泊まる場所があり、主要な街道には街道宿がある：[泊まる場所](../World%20Lore/18%20-%20Places%20to%20Sleep.md)を参照。一泊は1人およそ**10パール**（パール級）、**1アメジスト**、**1アクアマリン**、または**1サファイア**。街道宿では、上のランクは一倍半の値段になる。"
+ },
  "6e6497e68381": {
   "en": "**Afternoon**",
   "t": "**午後**"
@@ -222,10 +226,6 @@
  "e7b27351360d": {
   "en": "**Slow**",
   "t": "**遅い**"
- },
- "eb15dfb2197b": {
-  "en": "Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **5 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person.",
-  "t": "どの町にも四つのランクの泊まる場所があり、主要な街道には街道宿がある：[泊まる場所](../World%20Lore/18%20-%20Places%20to%20Sleep.md)を参照。一泊は1人およそ**5パール**（パール級）、**1アメジスト**、**1アクアマリン**、または**1サファイア**。"
  },
  "f4e589953c66": {
   "en": "1. Count circles",

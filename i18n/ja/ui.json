@@ -111,10 +111,6 @@
   "en": "Learn what's different from normal 5e",
   "t": "通常の5eとの違いを知る"
  },
- "0894c05a1f05": {
-  "en": "On the <b>Campaign</b> page: name it, set the in-world date, and start the Castle Mood, Heat and faction reputation.",
-  "t": "<b>キャンペーン</b>のページで、名前を付け、世界の日付を決め、城の機嫌、警戒度、派閥との評判を始める。"
- },
  "08d6a22c2bcb": {
   "en": "{n} on this trip · average level {avg} · {owe} owe revival debt",
   "t": "今回の旅に{n}人 · 平均レベル{avg} · 蘇生の借金あり{owe}人"
@@ -175,10 +171,6 @@
   "en": "d6 {n} against Heat {h}: {what}",
   "t": "d6 {n} 対 警戒度 {h}:{what}"
  },
- "0d47958f568d": {
-  "en": "Walking Flesh hunt intruders; traps arm. Stragglers on the plains.",
-  "t": "ウォーキング・フレッシュが侵入者を狩る。罠が作動する。平原にはぐれ者。"
- },
  "0d798d801b5a": {
   "en": "the Inside Job offer",
   "t": "内部の手引きの申し出"
@@ -190,10 +182,6 @@
  "0df5a124f1dc": {
   "en": "<b>Travel by circles:</b> count the circles on the travel map (Forway to Sanbi is 6); each is 1, 2 or 3 days.",
   "t": "<b>サークルで旅をする:</b>旅の地図のサークルを数える(フォーウェイからサンビまでは6)。1サークルは1日、2日、3日のいずれか。"
- },
- "0ee02ad23516": {
-  "en": "Two Flatheads; soul-drain fog (1 SP per hour). The embassy posts an Aquamarine quest.",
-  "t": "フラットヘッド2体。魂を吸う霧(1時間ごとにSP1)。大使館がアクアマリンの依頼を出す。"
  },
  "0fd9acf1a8ab": {
   "en": "See where Vraki started",
@@ -311,6 +299,10 @@
   "en": "Search rules, lore, creatures",
   "t": "ルール、世界観、クリーチャーを検索"
  },
+ "1d0b0dcd4d4c": {
+  "en": "On the <b>Campaign</b> page: name it, set the in-world date, choose what sets the Castle Mood (the in-world date, the real date or you), and start the Heat and faction reputation.",
+  "t": "<b>キャンペーン</b>のページで、名前を付け、世界の日付を決め、城の機嫌を何で決めるか（世界の日付、現実の日付、または自分）を選び、警戒度と派閥との評判を始める。"
+ },
  "1d8ba5b7ff76": {
   "en": "Roll an offer",
   "t": "申し出を振る"
@@ -318,10 +310,6 @@
  "1de62b5a22af": {
   "en": "You're ready. Put the quest board out and let the players choose.",
   "t": "準備完了です。依頼掲示板を出して、プレイヤーに選ばせましょう。"
- },
- "1dee0689b9e7": {
-  "en": "Sleepy",
-  "t": "眠たげ"
  },
  "1e5488ca3603": {
   "en": "Not on this trip",
@@ -430,6 +418,10 @@
  "26f37199db62": {
   "en": "Dangerous places",
   "t": "危険な場所"
+ },
+ "2740cc78c9ab": {
+  "en": "Worked out from {date}, and it changes with the in-world date.",
+  "t": "{date}から計算したもので、世界の日付に合わせて変わります。"
  },
  "2765e1ff99a2": {
   "en": "Soul energy & sigil rings",
@@ -675,10 +667,6 @@
   "en": "Learn the secrets and the dangers",
   "t": "秘密と危険を知る"
  },
- "374ad2f3a516": {
-  "en": "Next day also rolls the Castle Mood, as the rules say to at the start of each day.",
-  "t": "「翌日」を押すと、各日の始めに行うルールどおり城の機嫌も振ります。"
- },
  "37b861c042a9": {
   "en": "<b>{days}</b> one way · {start} to {end} · deadline <b>{deadline}</b> if they come back the same way · <b>{rations}</b> rations for {people} people",
   "t": "片道<b>{days}</b> · {start}〜{end} · 同じ道で戻るなら期限は<b>{deadline}</b> · {people}人分の食料<b>{rations}</b>"
@@ -775,6 +763,10 @@
   "en": "Player",
   "t": "プレイヤー"
  },
+ "3eda1a90e022": {
+  "en": "The Castle Mood follows this date, unless you set it another way.",
+  "t": "城の機嫌は、別の決め方にしない限り、この日付に従います。"
+ },
  "3f22bdc32c96": {
   "en": "Count the circles between two places. Each circle is 1, 2 or 3 days of travel, and the DM picks which.",
   "t": "2つの場所の間のサークルを数えます。1サークルは旅の1日、2日、3日のいずれかで、どれにするかはDMが決めます。"
@@ -855,10 +847,6 @@
   "en": "Six steps from never heard of it to sitting at the table with an adventurer. Each one takes a few minutes; open the links when you need the details.",
   "t": "聞いたこともない状態から、冒険者を連れて卓に着くまでの6ステップ。どれも数分で済みます。詳しく知りたいときはリンクを開いてください。"
  },
- "484e1850fd63": {
-  "en": "Roll the daily change (d6)",
-  "t": "毎日の変化を振る(d6)"
- },
  "48784c341c87": {
   "en": "On the water: boats fit Fast. Passage is about {pearls} pearls a person on a merchant boat.",
   "t": "水の上：船には「速い」ペースが合う。商船の船賃は1人約{pearls}パール。"
@@ -895,10 +883,6 @@
   "en": "Law, treaties & embassies",
   "t": "法、条約、大使館"
  },
- "4b2c4f63ca40": {
-  "en": "On a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day.",
-  "t": "1が出たら機嫌が1下がり、6が出たら1上がる。城内で戦うパーティーがいると毎日1上がる。"
- },
  "4c1d75c48db2": {
   "en": "Money, prices & economy",
   "t": "お金、物価、経済"
@@ -930,6 +914,10 @@
  "4d8e3b8b674d": {
   "en": "“{text}”",
   "t": "「{text}」"
+ },
+ "4d949ecaf321": {
+  "en": "Download the old data that couldn't be read",
+  "t": "読み込めなかった古いデータをダウンロード"
  },
  "4d999db4f9eb": {
   "en": "Next turn",
@@ -1022,6 +1010,10 @@
  "5297a254825f": {
   "en": "<b>Hash:</b> double HP, +2 to attack and damage, special abilities +1d6 damage and +2 save DCs, always hostile. Eating its meat gives 1 Exposure.",
   "t": "<b>ハッシュ:</b>HPが2倍、攻撃とダメージに+2、特殊能力のダメージ+1d6とセーヴのDC+2、常に敵対的。その肉を食べると曝露が1たまる。"
+ },
+ "52e1cf752c74": {
+  "en": "What this browser had saved couldn't be read, so the site starts empty. The save menu can download the old data.",
+  "t": "このブラウザに保存されていた内容を読み込めなかったので、サイトは空の状態から始まります。古いデータは保存メニューからダウンロードできます。"
  },
  "532e85bae056": {
   "en": "Track your character between and during sessions: HP, Soul Points, exhaustion, balls and revival debt. It saves in this browser as you type.",
@@ -1123,10 +1115,6 @@
   "en": "New foe",
   "t": "新しい敵"
  },
- "585cdf11ff4a": {
-  "en": "Grumpy",
-  "t": "不機嫌"
- },
  "58694b0bf153": {
   "en": "{n} foes",
   "t": "敵{n}体"
@@ -1190,6 +1178,10 @@
  "5bd15f9645ff": {
   "en": "Off the edge of the map",
   "t": "地図の端の向こう"
+ },
+ "5bdc7496f1a9": {
+  "en": "Today's Bahyum-meter",
+  "t": "今日のバヒュムメーター"
  },
  "5be4575a0bff": {
   "en": "No road or sea lane on the map joins these. The DM decides how many circles it's worth.",
@@ -1351,6 +1343,10 @@
   "en": "Lay out a trip circle by circle, the way the <a href=\"#/t/map\">travel map</a> draws it. Pick how many days each circle takes, roll the events the rules call for (or set them yourself), then run each shift: monsters, HP, initiative and notes.",
   "t": "<a href=\"#/t/map\">旅の地図</a>の描き方どおり、サークルごとに旅を組み立てます。各サークルにかかる日数を選び、ルールが求めるイベントを振り(または自分で決め)、各シフトを進行します:モンスター、HP、イニシアチブ、メモ。"
  },
+ "690e0e809560": {
+  "en": "Your pick",
+  "t": "自分で選ぶ"
+ },
  "6927a7ee15e0": {
   "en": "Download save file (.json)",
   "t": "保存ファイルをダウンロード(.json)"
@@ -1459,6 +1455,10 @@
   "en": "the offer comes before they leave",
   "t": "出発前に申し出が来る"
  },
+ "719c53b3b1e9": {
+  "en": "<b>Inside:</b> {inside}. <b>Outside:</b> {outside}.",
+  "t": "<b>城内：</b>{inside}。<b>城外：</b>{outside}。"
+ },
  "71d91b99236f": {
   "en": "Set up the campaign",
   "t": "キャンペーンを準備する"
@@ -1482,10 +1482,6 @@
  "7266efb63925": {
   "en": "Posaqui",
   "t": "ポサキ"
- },
- "72a027dd7c1b": {
-  "en": "Rooms rearrange; a Walking Flathead wakes. Walking Skin packs raid nearby farms.",
-  "t": "部屋が並び替わる。ウォーキング・フラットヘッドが1体目覚める。ウォーキング・スキンの群れが近くの農場を襲う。"
  },
  "72ff867cb9bd": {
   "en": "DM notes",
@@ -1566,6 +1562,10 @@
  "79e1accfb338": {
   "en": "Fill a board (4 quests)",
   "t": "掲示板を埋める(依頼4件)"
+ },
+ "7a1a04c333d5": {
+  "en": "The mood comes from",
+  "t": "機嫌の決め方"
  },
  "7a7f4479f2d2": {
   "en": "Heat",
@@ -1891,6 +1891,10 @@
   "en": "Bandits",
   "t": "盗賊"
  },
+ "91ffc9e01195": {
+  "en": "Today's real date",
+  "t": "現実の今日の日付"
+ },
  "9284be5ac4ed": {
   "en": "By boat",
   "t": "船で"
@@ -1971,10 +1975,6 @@
   "en": "Plan this trip in the travel planner",
   "t": "この旅を旅のプランナーで計画する"
  },
- "9662a9f7be46": {
-  "en": "Walking Skin patrols inside. Quiet outside.",
-  "t": "城内をウォーキング・スキンが巡回。外は静か。"
- },
  "973dd791b9ed": {
   "en": "<b>Soul Points</b> = proficiency bonus + Constitution modifier. Sigil rings and nari gels spend them.",
   "t": "<b>ソウルポイント</b>=習熟ボーナス+【耐久力】修正値。シジルリングとナリジェルがこれを消費する。"
@@ -2034,10 +2034,6 @@
  "9edeb5a94c95": {
   "en": "{month} {day}, {year} A.G.",
   "t": "{year} A.G. {month} {day}日"
- },
- "9f44d7396279": {
-  "en": "{date}: d6 {n}, no change ({mood})",
-  "t": "{date}:d6 {n}、変化なし({mood})"
  },
  "9f6869c21c40": {
   "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
@@ -2291,10 +2287,6 @@
   "en": "Days for this circle",
   "t": "このサークルの日数"
  },
- "aee2c911a6f4": {
-  "en": "Everything awake. Waves of undead with five Flathead commanders. Kingdom Alert.",
-  "t": "すべてが目覚める。5体のフラットヘッドの指揮官が率いる不死者の波。王国警報。"
- },
  "aef2c6539d60": {
   "en": "New adventurer",
   "t": "新しい冒険者"
@@ -2475,6 +2467,10 @@
   "en": "Set up",
   "t": "準備"
  },
+ "bea7db544b93": {
+  "en": "Press a mood to override the date.",
+  "t": "機嫌を押すと、日付の結果を上書きできます。"
+ },
  "bed662ce9fc5": {
   "en": "Watch out",
   "t": "要注意"
@@ -2647,10 +2643,6 @@
   "en": "What's really going on:",
   "t": "本当に起きていること:"
  },
- "c8a9d51017e9": {
-  "en": "Angry",
-  "t": "怒り"
- },
  "c8ba866b7726": {
   "en": "Day {n}, {shift}",
   "t": "{n}日目、{shift}"
@@ -2674,10 +2666,6 @@
  "c97caad6b232": {
   "en": "Fauna & flora",
   "t": "動物と植物"
- },
- "c99b50cb40d4": {
-  "en": "Restless",
-  "t": "落ち着かない"
  },
  "c9ef17fc0370": {
   "en": "Magi",
@@ -2759,6 +2747,10 @@
   "en": "One circle fewer",
   "t": "サークルを1つ減らす"
  },
+ "d04460b55c1b": {
+  "en": "Day {n} in a row of this mood.",
+  "t": "この機嫌が続いて{n}日目です。"
+ },
  "d0813c1bbad9": {
   "en": "Get ready to play",
   "t": "プレイの準備"
@@ -2778,6 +2770,10 @@
  "d28e8d65bb50": {
   "en": "Character level",
   "t": "キャラクターのレベル"
+ },
+ "d28fca5d33cf": {
+  "en": "The mood calculator couldn't load. Pick the mood yourself, or try again later.",
+  "t": "機嫌の計算機を読み込めませんでした。機嫌を自分で選ぶか、あとでもう一度お試しください。"
  },
  "d3203205f15c": {
   "en": "Regain 1 Soul Point",
@@ -2866,10 +2862,6 @@
  "da444c4ea594": {
   "en": "Advantage",
   "t": "有利"
- },
- "da5664ae21f9": {
-  "en": "Rampage",
-  "t": "大暴れ"
  },
  "da621eb881b1": {
   "en": "Dark",
@@ -3007,10 +2999,6 @@
   "en": "One roll per circle",
   "t": "サークルごとに1回"
  },
- "e5d3567a4cb3": {
-  "en": "Quiet. Doors open; a new room appears 1 in 6.",
-  "t": "静か。扉は開いている。1/6の確率で新しい部屋が現れる。"
- },
  "e5d5ea0476fc": {
   "en": "{n} circles marked as traveled",
   "t": "旅したサークル {n}個"
@@ -3026,6 +3014,10 @@
  "e75220723f0c": {
   "en": "standard",
   "t": "普通"
+ },
+ "e762cb4f42a0": {
+  "en": "Today is {date} in Vraki. The same mood as the sign at husbandoutworld.com; it changes at midnight UTC.",
+  "t": "ヴラキの今日は{date}です。husbandoutworld.com の掲示と同じ機嫌で、UTCの午前0時に変わります。"
  },
  "e7b81ef0f33e": {
   "en": "Back a day",
@@ -3046,10 +3038,6 @@
  "e919dd6891e5": {
   "en": "{start} to {end}",
   "t": "{start}〜{end}"
- },
- "e98e9776f7f3": {
-  "en": "Today's Castle Mood",
-  "t": "今日の城の機嫌"
  },
  "e992f20bdf71": {
   "en": "Remove {name}?",
@@ -3183,9 +3171,9 @@
   "en": "To",
   "t": "目的地"
  },
- "f605103556c3": {
-  "en": "{date}: d6 {n}, mood {before} → {after} ({mood})",
-  "t": "{date}:d6 {n}、機嫌 {before} → {after}({mood})"
+ "f61f4bfd5f1c": {
+  "en": "Your pick stays until you hand it back to a date.",
+  "t": "選んだ機嫌は、日付に任せ直すまでそのままです。"
  },
  "f635a4e7a3ae": {
   "en": "At the table",
@@ -3218,10 +3206,6 @@
  "f8a5de5d3b0e": {
   "en": "Save and load",
   "t": "保存と読み込み"
- },
- "f95ed6f5d34d": {
-  "en": "Furious",
-  "t": "激怒"
  },
  "f989f6cb1446": {
   "en": "Soul Points and tiers",

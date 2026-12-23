@@ -35,10 +35,6 @@
   "en": "**Marriage.** Propose with a bundle of fruit in the village plaza; married in front of the village leader; locals get a free guild.",
   "t": "**結婚。** 村の広場で果物の束を差し出して求婚し、村長の前で結婚する。地元民はギルドに無料で入れる。"
  },
- "2c6c29d68caf": {
-  "en": "**People.** They revere the **Three Smart Ladies** (Evedyn, Everyn and Evelyn), who raised the kingdom from nothing with soul energy farming and fish-meal-plus-poop fertilizer. Being fat is a status symbol; hats show profession and wealth. Honest, blunt, loud, **never haggle** (the stated price is the fair price), do exactly what the contract says, **punctual to the minute**, and use soul energy instead of muscle whenever possible. Communal toilets (it's all fertilizer). Hours-long toasting rituals where a toastmaster raises glasses with magic. **No marriage**: adults do as they please (orgies aren't rare), but parents must raise any child together by law. Names are English and always have an **even number of letters**, usually 4 or 6.",
-  "t": "**人々。** 魂のエネルギーによる農業と、魚粉に糞を混ぜた肥料で国を無から築いた**三人のスマートレディーズ**(エヴェディン、エヴリン、エヴェリン)を敬っている。太っていることはステータスで、帽子が職業と富を表す。正直で、ぶっきらぼうで、声が大きく、**決して値切らない**(言い値が適正価格)。契約書のとおりにきっちり動き、**分単位で時間に正確**で、できる限り筋肉の代わりに魂のエネルギーを使う。トイレは共同(すべて肥料になる)。乾杯役が魔法で杯を掲げる、何時間も続く乾杯の儀式がある。**結婚はない**:大人は好きにする(乱交も珍しくない)が、子どもができたら両親が一緒に育てることが法で決まっている。名前は英語風で、文字数は必ず**偶数**、たいてい4文字か6文字。"
- },
  "2ed24d74cb29": {
   "en": "**People.** Two village groups: the **Soil Group** (inner villages; farming and fishing; protective of Trunk People) and the **Blood Group** (outer villages; hunting; fighters; dislike Trunk People). They're warm to their own and think their village is best — and lately they've started fighting. Sprawling, flat towns where you need an Egua (or 20,000 steps a day); Trunk People light the roads from old soul-wood trees; giant scented flowers everywhere. Names sound Brazilian; people go by their village. \"Meet the darkness\" means to die. **FoodShare** couriers carry meals between villages.",
   "t": "**人々。** 村は二つのグループに分かれる。**土のグループ**（内側の村々。農業と漁業。トランクピープルを守る）と**血のグループ**（外側の村々。狩猟。戦士。トランクピープルを嫌う）だ。身内には温かく、自分の村が一番だと思っている — そして最近は争い始めた。平らに広がった町で、エグア（または一日2万歩）が欠かせない。トランクピープルが古いソウルウッドの木から道を照らし、巨大で香り高い花があちこちに咲く。名前はブラジル風で、人は村の名で名乗る。「闇に会う」は死ぬという意味。**フードシェア**の配達人が村から村へ食事を運ぶ。"
@@ -63,6 +59,10 @@
   "en": "**Law.** Forway Law. Minor crimes are repaid by replacement; major criminals are **thrown into the sea** (survive and you're absolved).",
   "t": "**法。** フォーウェイ法。軽罪は取ったものを返して償う。重罪人は**海に放り込まれる**(生き延びれば無罪)。"
  },
+ "5541f08c35e0": {
+  "en": "**People.** They revere the **Three Smart Ladies** (Evedyn, Everyn and Evelyn), who raised the kingdom in the 750s to 810s A.G. (adventurers had founded it centuries before) with soul energy farming and fish-meal-plus-poop fertilizer. Being fat is a status symbol; hats show profession and wealth. Honest, blunt, loud, **never haggle** (the stated price is the fair price), do exactly what the contract says, **punctual to the minute**, and use soul energy instead of muscle whenever possible. Communal toilets (it's all fertilizer). Hours-long toasting rituals where a toastmaster raises glasses with magic. **No marriage**: adults do as they please (orgies aren't rare), but parents must raise any child together by law. Names are English and always have an **even number of letters**, usually 4 or 6.",
+  "t": "**人々。** 魂のエネルギーによる農業と、魚粉に糞を混ぜた肥料で、750年代から810年代A.G.にかけて国を興した(国そのものは、その何世紀も前に冒険者たちが築いていた)**三人のスマートレディーズ**(エヴェディン、エヴリン、エヴェリン)を敬っている。太っていることはステータスで、帽子が職業と富を表す。正直で、ぶっきらぼうで、声が大きく、**決して値切らない**(言い値が適正価格)。契約書のとおりにきっちり動き、**分単位で時間に正確**で、できる限り筋肉の代わりに魂のエネルギーを使う。トイレは共同(すべて肥料になる)。乾杯役が魔法で杯を掲げる、何時間も続く乾杯の儀式がある。**結婚はない**:大人は好きにする(乱交も珍しくない)が、子どもができたら両親が一緒に育てることが法で決まっている。名前は英語風で、文字数は必ず**偶数**、たいてい4文字か6文字。"
+ },
  "5571ea8f9409": {
   "en": "*Loose federation of forest villages. ~70,000 people across the villages.*",
   "t": "*森の村々のゆるい連合。村全体で人口約70,000人。*"
@@ -70,10 +70,6 @@
  "5c70b8a19265": {
   "en": "**Villages.** Governor State, Carbeyland (two \"originals\": both keep the name, fight over which one is really Carbeyland, and neither side will bend the knee), Farplace, Treetop, The Mill, Big Gyut, Sweet Siguash, Peaceful Life, Endland, Crossroads, Lishies Eater (oldest).",
   "t": "**村。** 総督州、カーベイランド（「元祖」が二つ：どちらも名前を譲らず、どちらが本物のカーベイランドかで争い、どちらも膝を屈しない）、ファープレイス、ツリートップ、ザ・ミル、ビッグ・ギュット、スイート・シグアッシュ、ピースフル・ライフ、エンドランド、クロスロード、リシエス・イーター（最古）。"
- },
- "5e4c4b4133bc": {
-  "en": "**Courtroom Scientist** — security, investigations, the guards.",
-  "t": "**宮廷科学者**――治安、捜査、衛兵。"
  },
  "66f990c13abf": {
   "en": "Freeish (Freeishan) — in the south-west forests",
@@ -143,6 +139,14 @@
   "en": "**Economy.** Domar Carbey, beer, ales and spirits, fost stones, Wood People goods, Wingas.",
   "t": "**経済。** ドマー・カーベイ、ビール、エールと蒸留酒、フォストストーン、ウッドピープルの品、ウィンガ。"
  },
+ "a81966773828": {
+  "en": "**King-Maid** — economy, bookkeeping, the castle maids. Frugality is law.\nThe oldest child is heir by default, but the monarchy can pass over the heir. Royals have **blue strands of hair**. All royals belong to the **Sanbi Royal** guild.",
+  "t": "**キングメイド**――経済、帳簿、城のメイドたち。倹約は法である。\n世継ぎは原則としていちばん年上の子だが、王家は世継ぎを飛ばすこともできる。王族の髪には**青い筋**がある。王族は全員**サンビ・ロイヤル**ギルドに属している。"
+ },
+ "adf4ccf806f8": {
+  "en": "**Places.** The Castle, the Smart Ladies statue, the Courtesan House, the Alcohol School, the Redtree Processing Center (Wood People goods), the Alcohol District. Uniform ~5-story buildings made of Wood People wood. Fourteen vassal villages (Tobame, Tocame, Todame… Totame) and Broken Redtree, walled with fost-stone-paralyzed Wood People.",
+  "t": "**名所。** 城、スマートレディーズの像、遊女の館、酒の学校、レッドツリー加工センター(ウッドピープルの品)、酒の地区。ウッドピープルの木材で建てた、そろいの約5階建ての建物。十四の従属村(トバメ、トカメ、トダメ……トタメ)とブロークン・レッドツリーは、フォストストーンで麻痺させたウッドピープルを壁にしている。"
+ },
  "ae9b4a0bc219": {
   "en": "**Law.** Set by each village; some follow Forway Law, some change it every election.",
   "t": "**法。** 村ごとに決める。フォーウェイ法に従う村もあれば、選挙のたびに変える村もある。"
@@ -159,10 +163,6 @@
   "en": "Gandew (Gandewian) — a lone 6 km mountain in the western desert",
   "t": "ガンデュー(ガンデュー人)――西の砂漠にぽつんとそびえる標高6kmの山"
  },
- "bbf24c35345d": {
-  "en": "**King-Maid** — economy, bookkeeping, the castle maids. Frugality is law.\nRoyals have **blue strands of hair**. All royals belong to the **Sanbi Royal** guild.",
-  "t": "**キングメイド**――経済、帳簿、城のメイドたち。倹約は法である。\n王族の髪には**青い筋**がある。王族は全員**サンビ・ロイヤル**ギルドに属している。"
- },
  "bd435669966e": {
   "en": "**Festivals.** **Blood & Soil** (fall; the groups exchange gifts and party), **White Roundies Arrival** (winter; play fetch, trade food for whatever they bring up from the sea), the banned Village Competition (ended in a brawl in 998 A.G.).",
   "t": "**祭り。** **血と土**（秋。両グループが贈り物を交換して宴を開く）、**ホワイトラウンディーズの到来**（冬。投げたものを取ってこさせて遊び、海から持ってきたものと食べ物を交換する）、禁止された村対抗競技会（998 A.G.に大乱闘で終わった）。"
@@ -178,10 +178,6 @@
  "ccfd72d5f0e5": {
   "en": "**King** — foreign affairs and trade (King **Itagiba**, approachable, loves a party).",
   "t": "**王**――外交と交易(**イタジバ**王。気さくで、宴が大好き)。"
- },
- "d023ab09d150": {
-  "en": "**Places.** The Castle, the Smart Ladies statue, the Voluptuous Sex House, the Alcohol School, the Redtree Processing Center (Wood People goods), the Alcohol District. Uniform ~5-story buildings made of Wood People wood. Fourteen vassal villages (Tobame, Tocame, Todame… Totame) and Broken Redtree, walled with fost-stone-paralyzed Wood People.",
-  "t": "**名所。** 城、スマートレディーズの像、ヴォラプチュアス・セックス・ハウス、酒の学校、レッドツリー加工センター(ウッドピープルの品)、酒の地区。ウッドピープルの木材で建てた、そろいの約5階建ての建物。十四の従属村(トバメ、トカメ、トダメ……トタメ)とブロークン・レッドツリーは、フォストストーンで麻痺させたウッドピープルを壁にしている。"
  },
  "d16b5d59ef9d": {
   "en": "**Local quests.** Wood People control, **Bahyum control**, elevator maintenance (Waterfall), **Hifuna reconnaissance**, fost stone hauling.",
@@ -234,6 +230,10 @@
  "f4f65befb079": {
   "en": "**Customs.** The ancient Darfaries who cleansed the mountain; spirits get lost in the desert without proper rites.",
   "t": "**風習。** 山を清めた古代のダルファリエス。正しい儀式をしないと、魂は砂漠で迷う。"
+ },
+ "f7ad23b578bb": {
+  "en": "**Courtroom Scientist** — security, investigations, the guards. By Sanbi law, only an apprentice can replace one.",
+  "t": "**宮廷科学者**――治安、捜査、衛兵。サンビの法では、後を継げるのは見習いだけ。"
  },
  "f83597bfe915": {
   "en": "**Law.** Forway Law, but punishment is **starvation**.",

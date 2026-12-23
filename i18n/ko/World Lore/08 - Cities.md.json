@@ -67,6 +67,10 @@
   "en": "Tribal, competitive, welcoming to anyone who doesn't look like authority. Hunting **totems** of bone, stone and fost stone around town; they eat bone meal to keep the soul strong. Some families refuse embassy services and \"wood-school\" their kids.",
   "t": "부족적이고 경쟁심이 강하며, 권력자처럼 보이지 않는 사람이면 누구든 반긴다. 마을 곳곳에 뼈와 돌과 포스트석으로 만든 사냥 **토템**이 서 있고, 영혼을 튼튼하게 하려고 뼛가루를 먹는다. 대사관 서비스를 거부하고 아이들을 ‘숲 학교’에서 가르치는 가족도 있다."
  },
+ "540f846c55c2": {
+  "en": "**Places:** the Palace; *Forway and You*, the weekly journal; **Emelia's Flowery Paradise** (south-west district, next to a bakery); **Broken Knuckle** tavern; **The Wood People Picker** (Yosuke's restaurant outside the gates); the specialized schools; **End Lake**, a.k.a. \"the Shitter\" (man-made sewage lake to the south; on a bad wind the smell covers the south roads; fish it and nearly everything is junk, but now and then a lost ring, a pearl, even a bag with balls still inside); **Lonida Stadium**.",
+  "t": "**명소:** 궁전, 주간지 『포웨이와 당신』, **에멜리아의 꽃 낙원**(남서쪽 구역, 빵집 옆), 선술집 **부러진 주먹**, **우드 피플 피커**(성문 밖 요스케의 식당), 전문 학교들, **엔드 호수**, 일명 ‘변소’(남쪽의 인공 하수 호수. 바람이 나쁘면 냄새가 남쪽 길을 뒤덮는다. 낚시를 하면 거의 다 쓰레기지만, 가끔 잃어버린 반지나 펄, 심지어 볼이 그대로 든 주머니가 나온다), **로니다 경기장**."
+ },
  "5475a939ba73": {
   "en": "Blood",
   "t": "블러드"
@@ -79,10 +83,6 @@
   "en": "**Visitor advice:** bring a friend, watch for pickpockets and smooth talkers in the rough districts, and don't go near End Lake.",
   "t": "**방문객을 위한 조언:** 친구와 함께 가고, 험한 구역에서는 소매치기와 말솜씨 좋은 사기꾼을 조심하고, 엔드 호수에는 가까이 가지 마라."
  },
- "5ebddcc24ec1": {
-  "en": "*~36,000. An island cult city.* \"The Triangle Way\" rules everything, down to synchronized bathroom schedules (public toilets everywhere; enemas at the **Cleansing Fountain**). Three royal guilds with triangle forehead marks run the island (**Ronaldo Lazyeye** — yellow, **Purple-Magina**, **Angry-Jin** — red). Only humans may live here; everyone else wears a triangle amulet. The Triangle Cathedral holds the original rock triangle, said to cure what soul energy can't. Quick Cake (~5) passes through you fast. Triangle Fest (Moacir). The **Triangle Lovers** faction enforces it all.",
-  "t": "*~36,000명. 사이비 종교의 섬 도시.* ‘트라이앵글의 길’이 모든 것을 지배한다. 화장실 가는 시간까지 맞춘다(공중화장실이 어디에나 있고, **정화의 샘**에서 관장을 한다). 이마에 삼각형 표식이 있는 세 왕가 길드가 섬을 다스린다(**호날두 레이지아이** — 노랑, **퍼플-마지나**, **앵그리-진** — 빨강). 인간만 살 수 있고, 나머지는 모두 삼각형 부적을 단다. 트라이앵글 대성당에는 원조 바위 삼각형이 있는데, 영혼 에너지로도 못 고치는 것을 고친다고 한다. 퀵 케이크(~5)는 몸을 순식간에 통과한다. 트라이앵글 축제(모아시르). 이 모든 것을 단속하는 것은 **트라이앵글 러버스** 파벌이다."
- },
  "60f0853dfedc": {
   "en": "Waterfall",
   "t": "워터폴"
@@ -90,6 +90,10 @@
  "61b52938a70f": {
   "en": "*~33,000. A hunters' city in the mountains of the Freeish region.*",
   "t": "*~33,000명. 프리이시 지역 산속의 사냥꾼 도시.*"
+ },
+ "676a066eb4ad": {
+  "en": "*~36,000. An island city of strict tradition.* \"The Triangle Way\" rules everything, down to synchronized bathroom schedules (public toilets everywhere; enemas at the **Cleansing Fountain**). Three royal guilds with triangle forehead marks run the island (**Ronaldo Lazyeye** — yellow, **Purple-Magina**, **Angry-Jin** — red). Only humans may live here; everyone else wears a triangle amulet. The Triangle Hall holds the original rock triangle, said to cure what soul energy can't. Quick Cake (~5) passes through you fast. Triangle Fest (Moacir). The **Triangle Lovers** faction enforces it all.",
+  "t": "*~36,000명. 엄격한 전통의 섬 도시.* ‘트라이앵글의 길’이 모든 것을 지배한다. 화장실 가는 시간까지 맞춘다(공중화장실이 어디에나 있고, **정화의 샘**에서 관장을 한다). 이마에 삼각형 표식이 있는 세 왕가 길드가 섬을 다스린다(**호날두 레이지아이** — 노랑, **퍼플-마지나**, **앵그리-진** — 빨강). 인간만 살 수 있고, 나머지는 모두 삼각형 부적을 단다. 트라이앵글 홀에는 원조 바위 삼각형이 있는데, 영혼 에너지로도 못 고치는 것을 고친다고 한다. 퀵 케이크(~5)는 몸을 순식간에 통과한다. 트라이앵글 축제(모아시르). 이 모든 것을 단속하는 것은 **트라이앵글 러버스** 파벌이다."
  },
  "69dfe6db8350": {
   "en": "**Places:** four rival quarries, the **Nari Extraction Coordination Office** (prosecutes anyone who harms Nari Worms), the **Animal Part Extraction Facility** (Forway keeps prize specimens \"freshly dead\" with healing spells), the **Nari Caverns** below.",
@@ -122,10 +126,6 @@
  "87e1aa2e5a91": {
   "en": "**Festivals:** Hot in the Cold (Asa), **Second Life** (Moacir; celebrates everyone who \"landed\" this year), **Companion Meetup** (Adrian; adventurers meet Sorefaries and pay a fee to take one as a companion).",
   "t": "**축제:** 추위 속의 열기(아사), **세컨드 라이프**(모아시르. 올해 ‘착지’한 모두를 축하한다), **동료 만남의 날**(아드리안. 모험가들이 소레파리에스를 만나고, 요금을 내고 한 명을 동료로 데려간다)."
- },
- "8b1f523691c1": {
-  "en": "**Places:** the Palace; *Forway and You*, the weekly journal; **Emelia's Flowery Paradise** (south-west district, next to a bakery); **Broken Knuckle** tavern; **The Wood People Picker** (Yosuke's restaurant outside the gates); the specialized schools; **End Lake**, a.k.a. \"the Shitter\" (sewage lake to the south; on a bad wind the smell covers the south roads); **Lonida Stadium**.",
-  "t": "**명소:** 궁전, 주간지 『포웨이와 당신』, **에멜리아의 꽃 낙원**(남서쪽 구역, 빵집 옆), 선술집 **부러진 주먹**, **우드 피플 피커**(성문 밖 요스케의 식당), 전문 학교들, **엔드 호수**, 일명 ‘변소’(남쪽의 하수 호수. 바람이 나쁘면 냄새가 남쪽 길을 뒤덮는다), **로니다 경기장**."
  },
  "8d929d322dda": {
   "en": "Shy, very clean, drenched in perfume; gold jewelry for the rich. Mud statues of beasts with fost-stone eyes; **Saynas** are sacred. Outsiders may use only the two great **Pathway** tunnels.",

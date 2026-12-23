@@ -23,10 +23,6 @@
   "en": "**Forway**",
   "t": "**Forway**"
  },
- "0cce6c42c767": {
-  "en": "**Good Mood Inn** (amethyst) — shut on any day the Moody Castle is in a bad mood.",
-  "t": "**Good Mood Inn** (amethyst) — cierra cualquier día en que el Castillo Temperamental esté de mal humor."
- },
  "0d31d9e7625d": {
   "en": "**Glowing Tree Hotel** (aquamarine) — the rooms face the tree, to watch it light up in the rain. The four guilds share it equally so their in-fighting can't ruin it.",
   "t": "**Glowing Tree Hotel** (aquamarine) — las habitaciones dan al árbol, para verlo encenderse bajo la lluvia. Los cuatro gremios lo comparten a partes iguales para que sus peleas no lo echen a perder."
@@ -139,6 +135,10 @@
   "en": "**First Steam Inn**",
   "t": "**First Steam Inn**"
  },
+ "55c34a28d33e": {
+  "en": "**Castle Mood Hostel** (pearl) — relays \"Today's Bahyum-meter\". Only its defense preparations change with the mood.",
+  "t": "**Castle Mood Hostel** (pearl) — transmite «El Bahyumómetro de hoy». Solo sus preparativos de defensa cambian con el humor."
+ },
  "568f62e860ce": {
   "en": "**Sundeath**",
   "t": "**Sundeath**"
@@ -174,10 +174,6 @@
  "6c4023a0d18f": {
   "en": "**Flatland**",
   "t": "**Flatland**"
- },
- "6d579dcd02d0": {
-  "en": "The road inns are marked on the [travel map](../Maps/README.md) with the towns' landmarks. Rules for a night at an inn are in [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn).",
-  "t": "Las posadas de camino están marcadas en el [mapa de viaje](../Maps/README.md) con los puntos de referencia de los pueblos. Las reglas para una noche en una posada están en [Viajar por círculos](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn)."
  },
  "6d6d0d297030": {
   "en": "A joke on all the To… villages.",
@@ -339,10 +335,6 @@
   "en": "**Cocona Inn** (amethyst) — the village's inn.",
   "t": "**Cocona Inn** (amethyst) — la posada de la aldea."
  },
- "aab4c47639c4": {
-  "en": "**Castle Mood Hostel** (pearl) — relays \"Today's Castle Mood\". Only its defense preparations change with the mood.",
-  "t": "**Castle Mood Hostel** (pearl) — transmite «El Humor del Castillo de Hoy». Solo sus preparativos de defensa cambian con el humor."
- },
  "aaf4ba0d2675": {
   "en": "**Broken Beak Hotel** (amethyst) — hosts adventurers off the Tastyleaf boat.",
   "t": "**Broken Beak Hotel** (amethyst) — aloja a los aventureros que bajan del barco de Tastyleaf."
@@ -362,6 +354,10 @@
  "ac7380a79020": {
   "en": "**One Way Camp** (pearl) — made by the people shipped to Hifuna. Some leave: some are never seen again, others make it back to civilization and have to wear nari gel to fake who they are.",
   "t": "**One Way Camp** (pearl) — hecho por la gente enviada a Hifuna. Algunos se van: a unos no se los vuelve a ver, otros logran volver a la civilización y tienen que ponerse gel de nari para fingir quiénes son."
+ },
+ "ad96ce73faa3": {
+  "en": "**Good Mood Inn** (amethyst) — shut on any day the Moody Castle is in a bad mood (Bad Mood or Furious).",
+  "t": "**Good Mood Inn** (amethyst) — cierra cualquier día en que el Castillo Temperamental esté de mal humor (Mal humor o Furioso)."
  },
  "ae8107e94f1c": {
   "en": "**Life 'n' Oasis Resort** (aquamarine) — where the rich go.",
@@ -423,6 +419,10 @@
   "en": "**The Floating Egua Hotel** (amethyst) — one of the oldest hotels.",
   "t": "**The Floating Egua Hotel** (amethyst) — uno de los hoteles más antiguos."
  },
+ "d1c3d30c8652": {
+  "en": "~10 pearls",
+  "t": "~10 pearls"
+ },
  "d2c1aa219e32": {
   "en": "~1 amethyst",
   "t": "~1 amethyst"
@@ -459,6 +459,10 @@
   "en": "Every town has somewhere to sleep, and the main roads have road inns. The places come in four tiers that follow the ball scale:",
   "t": "En todos los pueblos hay dónde dormir, y los caminos principales tienen posadas de camino. Los sitios vienen en cuatro niveles que siguen la escala de las bolas:"
  },
+ "e2c3e7fe4d28": {
+  "en": "On the road, a better inn (amethyst and up) costs one and a half times the city's price. The road inns are marked on the [travel map](../Maps/README.md) with the towns' landmarks. Rules for a night at an inn are in [Travel by Circles](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn).",
+  "t": "En el camino, una posada mejor (de amethyst en adelante) cuesta una vez y media el precio de la ciudad. Las posadas de camino están marcadas en el [mapa de viaje](../Maps/README.md) con los puntos de referencia de los pueblos. Las reglas para una noche en una posada están en [Viajar por círculos](../D&D%20Campaign/01%20-%20Travel%20by%20Circles.md#sleeping-at-an-inn)."
+ },
  "e3d70f6d9b77": {
   "en": "**Sandal Rack Hostel** (pearl) — in Low Gandew, where visitors who aren't Darfaries end up.",
   "t": "**Sandal Rack Hostel** (pearl) — en Low Gandew, donde acaban los visitantes que no son Darfaries."
@@ -478,10 +482,6 @@
  "eb22b0565ca6": {
   "en": "**Never Robbed Hotel** (aquamarine) — never robbed, because everyone knows its shady connections, and people who mess with it disappear in the night.",
   "t": "**Never Robbed Hotel** (aquamarine) — nunca lo han robado, porque todo el mundo conoce sus contactos turbios, y quien se mete con él desaparece en plena noche."
- },
- "ec36c2959355": {
-  "en": "~5 pearls",
-  "t": "~5 pearls"
  },
  "ece1c1f225c1": {
   "en": "**Wingarest**",

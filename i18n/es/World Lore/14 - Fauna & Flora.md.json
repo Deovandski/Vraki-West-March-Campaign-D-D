@@ -19,6 +19,10 @@
   "en": "**Lehuj** — hangover and toxin cure; a heavy dose kills.",
   "t": "**Lehuj** — cura la resaca y las toxinas; una dosis fuerte mata."
  },
+ "1726c69635ce": {
+  "en": "**Gyut** — cherry-cranberry berry; the pearl's anchor (1 pearl a kg), and picking it sets wages; sweetens livestock.",
+  "t": "**Gyut** — baya entre cereza y arándano rojo; el ancla de la pearl (1 pearl por kg), y su recogida fija los salarios; endulza al ganado."
+ },
  "174f788d6281": {
   "en": "Carnivores",
   "t": "Carnívoros"
@@ -27,17 +31,21 @@
   "en": "Herbivores",
   "t": "Herbívoros"
  },
+ "26034180a350": {
+  "en": "**Carbey** — the staple grass; Egua fodder.",
+  "t": "**Carbey** — la hierba básica; forraje de Egua."
+ },
  "28b26b2ade38": {
   "en": "Flora",
   "t": "Flora"
  },
- "34c837f44523": {
-  "en": "**Gyut** — cherry-cranberry berry; picking it sets wages; sweetens livestock.",
-  "t": "**Gyut** — baya entre cereza y arándano rojo; su recogida fija los salarios; endulza al ganado."
- },
  "38353fb6b15f": {
   "en": "**Egua** — hippo-headed heavy horse; the pack animal of the kingdoms. Walks on water, shrugs off mud, resizes its legs, and ejects its intestines at predators. Loved, petted, given human burials; only old ones get eaten. Tamed adult ~1 sapphire; tamed foal ~1 aquamarine (carries lighter loads; adventurers walk alongside).",
   "t": "**Egua** — caballo pesado con cabeza de hipopótamo; el animal de carga de los reinos. Camina sobre el agua, se sacude el barro, cambia el tamaño de sus patas y expulsa los intestinos contra los depredadores. Querido, mimado y enterrado como una persona; solo se comen los viejos. Adulto domado ~1 sapphire; potro domado ~1 aquamarine (lleva cargas más ligeras; los aventureros caminan a su lado)."
+ },
+ "3adf7a82cb0b": {
+  "en": "**Monica** (or **Monika**, the scientific spelling) — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.",
+  "t": "**Monica** (o **Monika**, la grafía científica) — mariposas solitarias de antenas azules atraídas por cadáveres con mucha energía del alma. Síguelas hasta aventureros muertos (o hasta el depredador cercano). Gel Monika Sight."
  },
  "3b01838abc21": {
   "en": "**Panita** — citrus-scented mushroom, extremely toxic; legal because Forway uses it to punish.",
@@ -175,10 +183,6 @@
   "en": "**Nica** — pepper; insect-repellent gels (but you'll smell).",
   "t": "**Nica** — pimienta; geles repelentes de insectos (pero olerás)."
  },
- "b9d42d5b4bea": {
-  "en": "**Monika** — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.",
-  "t": "**Monika** — mariposas solitarias de antenas azules atraídas por cadáveres con mucha energía del alma. Síguelas hasta aventureros muertos (o hasta el depredador cercano). Gel Monika Sight."
- },
  "c83071ffa015": {
   "en": "**Cadioca** — cassava-like root, poisonous raw; soaked, dried and fried. Farmed in Freeish.",
   "t": "**Cadioca** — raíz parecida a la yuca, venenosa en crudo; se remoja, se seca y se fríe. Se cultiva en Freeish."
@@ -222,9 +226,5 @@
  "f4bb5278a593": {
   "en": "Omnivores",
   "t": "Omnívoros"
- },
- "fc958d147bac": {
-  "en": "**Carbey** — the staple grass; sets the base value of a pearl; Egua fodder.",
-  "t": "**Carbey** — la hierba básica; fija el valor base de una pearl; forraje de Egua."
  }
 }

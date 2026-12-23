@@ -23,10 +23,6 @@
   "en": "Place",
   "t": "場所"
  },
- "0cda73ce347a": {
-  "en": "**Gandew Duels** (no soul energy) vs. **Forway Duels** (soul energy and gels encouraged; held in theaters and arenas)",
-  "t": "**ガンデュー式決闘**（魂のエネルギーなし）と**フォーウェイ式決闘**（魂のエネルギーとジェルの使用を推奨。劇場や闘技場で開催）"
- },
  "10dbc680fc3b": {
   "en": "30/L",
   "t": "30/L"
@@ -138,6 +134,10 @@
  "66774a952018": {
   "en": "**Weekly:** Sundeath's Protector Celebration (Forrday) · **Monthly:** Forway fashion show · **Daily:** Sanbi's Safe Fishing Prayer",
   "t": "**毎週：** サンデスの守護者祭（フォーデイ） · **毎月：** フォーウェイのファッションショー · **毎日：** サンビの安全な漁の祈り"
+ },
+ "6ca772d6233c": {
+  "en": "**Keeping fish** — live fish at home, just to look at: a barrel of water at first, then a glass tank or a pond for those who can afford one.",
+  "t": "**魚を飼う** — 生きた魚を家で、ただ眺めるために飼う。最初は水を張った樽で、余裕のある人はやがてガラスの水槽や池にする。"
  },
  "6d2f94fb16e1": {
   "en": "Varies; contract marriages are trendy",
@@ -258,6 +258,10 @@
  "b07fc104d56c": {
   "en": "Declare it in a descending elevator",
   "t": "下りの昇降機の中で告白する"
+ },
+ "b15420d0e9cf": {
+  "en": "**Gandew Duels** (nothing hidden: any soul energy or gel in effect is revealed and agreed on first, and most formal duels agree to none) vs. **Forway Duels** (soul energy and gels encouraged; held in theaters and arenas)",
+  "t": "**ガンデュー式決闘**（隠し事はなし：効いている魂のエネルギーやジェルはすべて先に明かして同意を取り、正式な決闘ではたいてい一切使わないと取り決める）と**フォーウェイ式決闘**（魂のエネルギーとジェルの使用を推奨。劇場や闘技場で開催）"
  },
  "b341849b984f": {
   "en": "**Territory Snipping** — darts thrown at once at a board of territories (some colors worth more).",

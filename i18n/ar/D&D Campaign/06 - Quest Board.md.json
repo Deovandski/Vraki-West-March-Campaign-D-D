@@ -111,10 +111,6 @@
   "en": "**Sweetlake Blood-Tribe** — The lunatic last member says he's found where his guild vanished to. 3 aquamarines.",
   "t": "**سويت ليك بلود-ترايب** — يقول العضو الأخير المخبول إنه وجد إلى أين اختفت نقابته. 3 أكوامارين."
  },
- "4358c3994478": {
-  "en": "**Bahyum: Mood Rising** — The Castle Mood hit 5. Thin the undead before it reaches 6. 4 aquamarines.",
-  "t": "**باهيوم: المزاج يرتفع** — بلغ مزاج القلعة 5. قلّل الموتى الأحياء قبل أن يبلغ 6. 4 أكوامارين."
- },
  "4474716fd65a": {
   "en": "Add loot: Bagarisa meat and hides, Wood People vines and wood, chitin, rare nari gel ingredients (Koalin parts are illegal!), bandit stashes (surrender them to Forway for investigation… or don't).",
   "t": "أضف الغنائم: لحم الباغاريسا وجلوده، وكروم الوود بيبول وخشبهم، والكيتين، ومكونات نادرة لجل ناري (أجزاء الكوالين غير قانونية!)، ومخابئ قطّاع الطرق (سلّمها لفورواي للتحقيق… أو لا)."
@@ -210,6 +206,10 @@
  "8b15338336a8": {
   "en": "4–8 aquamarines",
   "t": "4–8 أكوامارين"
+ },
+ "8c39b83c86a7": {
+  "en": "**Embassy Errand** — Carry nari stone sticks to Deltacross (Forway subsidizes the transport; theft = Forway's very unhappy). 1 amethyst.",
+  "t": "**مهمة للسفارة** — احمل عصيّ أحجار ناري إلى دلتاكروس (فورواي تدعم النقل؛ والسرقة = فورواي غاضبة جدًا). 1 أميثيست."
  },
  "8fe025a79646": {
   "en": "**Embassy cut:** posting a quest costs the poster 1 amethyst; that's not your problem.",
@@ -343,6 +343,10 @@
   "en": "**Wagon to Sanbi** — Escort a merchant wagon from Forway to Sanbi. Blue Wozens \"tax\" this road. 5 amethysts.",
   "t": "**عربة إلى سانبي** — رافق عربة تاجر من فورواي إلى سانبي. والبلو ووزنز «تجبي الضرائب» على هذا الطريق. 5 أميثيست."
  },
+ "d62b928f6a93": {
+  "en": "**Bahyum: Mood Rising** — The Castle Mood hit 4 (Bad Mood). Thin the undead before it turns Furious. 4 aquamarines.",
+  "t": "**باهيوم: المزاج يرتفع** — بلغ مزاج القلعة 4 (مزاج سيئ). قلّل الموتى الأحياء قبل أن يصير هائجًا. 4 أكوامارين."
+ },
  "d6ae25ae8ff2": {
   "en": "**Search Party** — A Pearl party missed its deadline near Ganyrami. Bodies, alive or dead. 3 aquamarines.",
   "t": "**فريق بحث** — فاتَ فريقًا من البيرل موعدُه قرب غانيرامي. أجساد، أحياءً أو أمواتًا. 3 أكوامارين."
@@ -362,10 +366,6 @@
  "dc4441201127": {
   "en": "6–10 amethysts",
   "t": "6–10 أميثيست"
- },
- "dd67590636ac": {
-  "en": "**Embassy Errand** — Carry nari stone sticks to Deltacross (transport-free; theft = Forway's very unhappy). 1 amethyst.",
-  "t": "**مهمة للسفارة** — احمل عصيّ أحجار ناري إلى دلتاكروس (بلا أجرة نقل؛ والسرقة = فورواي غاضبة جدًا). 1 أميثيست."
  },
  "e05439939503": {
   "en": "**Fihi Fishing** — Lukewarm Lake's Fihi ate a fisher. Get the fisher's badge back. 6 amethysts.",

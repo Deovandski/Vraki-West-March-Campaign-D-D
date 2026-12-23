@@ -19,6 +19,10 @@
   "en": "**Lehuj** — hangover and toxin cure; a heavy dose kills.",
   "t": "**레후지** — 숙취와 독을 치료한다. 많이 먹으면 죽는다."
  },
+ "1726c69635ce": {
+  "en": "**Gyut** — cherry-cranberry berry; the pearl's anchor (1 pearl a kg), and picking it sets wages; sweetens livestock.",
+  "t": "**귯** — 체리와 크랜베리 사이 같은 열매. 펄의 가치를 정하는 기준이고(1kg에 1 펄), 따는 일로 품삯이 정해지며, 가축의 고기를 달게 한다."
+ },
  "174f788d6281": {
   "en": "Carnivores",
   "t": "육식 동물"
@@ -27,17 +31,21 @@
   "en": "Herbivores",
   "t": "초식 동물"
  },
+ "26034180a350": {
+  "en": "**Carbey** — the staple grass; Egua fodder.",
+  "t": "**카베이** — 주식이 되는 풀. 에구아의 사료가 된다."
+ },
  "28b26b2ade38": {
   "en": "Flora",
   "t": "식물"
  },
- "34c837f44523": {
-  "en": "**Gyut** — cherry-cranberry berry; picking it sets wages; sweetens livestock.",
-  "t": "**귯** — 체리와 크랜베리 사이 같은 열매. 따는 양으로 품삯이 정해지고, 가축의 고기를 달게 한다."
- },
  "38353fb6b15f": {
   "en": "**Egua** — hippo-headed heavy horse; the pack animal of the kingdoms. Walks on water, shrugs off mud, resizes its legs, and ejects its intestines at predators. Loved, petted, given human burials; only old ones get eaten. Tamed adult ~1 sapphire; tamed foal ~1 aquamarine (carries lighter loads; adventurers walk alongside).",
   "t": "**에구아** — 하마 머리를 한 육중한 말로, 왕국의 짐 운반 동물. 물 위를 걷고, 진흙을 아랑곳하지 않고, 다리 크기를 바꾸고, 포식자에게 내장을 쏘아 낸다. 사랑받고 쓰다듬어지며, 사람처럼 장례를 치러 준다. 늙은 것만 먹는다. 길들인 성체 ~1 사파이어, 길들인 망아지 ~1 아쿠아마린(짐은 가볍게. 모험가는 옆에서 걷는다)."
+ },
+ "3adf7a82cb0b": {
+  "en": "**Monica** (or **Monika**, the scientific spelling) — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.",
+  "t": "**모니카**(Monica, 학명 표기는 **Monika**) — 영혼 에너지가 높은 시체에 끌리는, 푸른 더듬이를 단 외톨이 나비. 따라가면 죽은 모험가(아니면 근처의 포식자)를 찾게 된다. 모니카 사이트 젤."
  },
  "3b01838abc21": {
   "en": "**Panita** — citrus-scented mushroom, extremely toxic; legal because Forway uses it to punish.",
@@ -175,10 +183,6 @@
   "en": "**Nica** — pepper; insect-repellent gels (but you'll smell).",
   "t": "**니카** — 후추. 벌레 쫓는 젤이 된다(하지만 냄새가 밴다)."
  },
- "b9d42d5b4bea": {
-  "en": "**Monika** — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.",
-  "t": "**모니카** — 영혼 에너지가 높은 시체에 끌리는, 푸른 더듬이를 단 외톨이 나비. 따라가면 죽은 모험가(아니면 근처의 포식자)를 찾게 된다. 모니카 사이트 젤."
- },
  "c83071ffa015": {
   "en": "**Cadioca** — cassava-like root, poisonous raw; soaked, dried and fried. Farmed in Freeish.",
   "t": "**카디오카** — 카사바 같은 뿌리로, 날것은 독이 있다. 물에 담갔다가 말려서 튀긴다. 프리이시에서 재배한다."
@@ -222,9 +226,5 @@
  "f4bb5278a593": {
   "en": "Omnivores",
   "t": "잡식 동물"
- },
- "fc958d147bac": {
-  "en": "**Carbey** — the staple grass; sets the base value of a pearl; Egua fodder.",
-  "t": "**카베이** — 주식이 되는 풀. 펄의 기본 가치를 정하고, 에구아의 사료가 된다."
  }
 }

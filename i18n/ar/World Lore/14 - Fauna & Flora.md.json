@@ -19,6 +19,10 @@
   "en": "**Lehuj** — hangover and toxin cure; a heavy dose kills.",
   "t": "**ليهوج** — علاج لآثار السُّكر والسموم؛ والجرعة الكبيرة تقتل."
  },
+ "1726c69635ce": {
+  "en": "**Gyut** — cherry-cranberry berry; the pearl's anchor (1 pearl a kg), and picking it sets wages; sweetens livestock.",
+  "t": "**غيوت** — توتة بين الكرز والتوت البري؛ إليها تستند قيمة البيرل (1 بيرل لكل كغ)، وقطافها يحدد الأجور؛ ويحلّي لحم الماشية."
+ },
  "174f788d6281": {
   "en": "Carnivores",
   "t": "آكلات اللحوم"
@@ -27,17 +31,21 @@
   "en": "Herbivores",
   "t": "آكلات العشب"
  },
+ "26034180a350": {
+  "en": "**Carbey** — the staple grass; Egua fodder.",
+  "t": "**كاربي** — العشب الأساسي؛ علف الإيغوا."
+ },
  "28b26b2ade38": {
   "en": "Flora",
   "t": "النبات"
  },
- "34c837f44523": {
-  "en": "**Gyut** — cherry-cranberry berry; picking it sets wages; sweetens livestock.",
-  "t": "**غيوت** — توتة بين الكرز والتوت البري؛ قطافها يحدد الأجور؛ ويحلّي لحم الماشية."
- },
  "38353fb6b15f": {
   "en": "**Egua** — hippo-headed heavy horse; the pack animal of the kingdoms. Walks on water, shrugs off mud, resizes its legs, and ejects its intestines at predators. Loved, petted, given human burials; only old ones get eaten. Tamed adult ~1 sapphire; tamed foal ~1 aquamarine (carries lighter loads; adventurers walk alongside).",
   "t": "**إيغوا** — حصان ثقيل برأس فرس النهر؛ دابة الحمل في الممالك. يمشي على الماء، ولا يبالي بالطين، ويغيّر حجم ساقيه، ويقذف أمعاءه على المفترسين. محبوب، يُربَّت عليه، ويُدفن كالبشر؛ ولا يُؤكل إلا المسنّ منه. البالغ المروّض ~1 سافاير؛ والمهر المروّض ~1 أكوامارين (يحمل أحمالًا أخف؛ ويمشي المغامرون بجانبه)."
+ },
+ "3adf7a82cb0b": {
+  "en": "**Monica** (or **Monika**, the scientific spelling) — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.",
+  "t": "**مونيكا** (Monica، وتُكتب علميًا **Monika**) — فراشات منفردة بقرون استشعار زرقاء تنجذب إلى الجثث ذات طاقة الروح العالية. اتبعها إلى المغامرين الموتى (أو إلى المفترس القريب). جل مونيكا سايت."
  },
  "3b01838abc21": {
   "en": "**Panita** — citrus-scented mushroom, extremely toxic; legal because Forway uses it to punish.",
@@ -175,10 +183,6 @@
   "en": "**Nica** — pepper; insect-repellent gels (but you'll smell).",
   "t": "**نيكا** — فلفل؛ يُصنع منه جل طارد للحشرات (لكنك ستفوح برائحته)."
  },
- "b9d42d5b4bea": {
-  "en": "**Monika** — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.",
-  "t": "**مونيكا** — فراشات منفردة بقرون استشعار زرقاء تنجذب إلى الجثث ذات طاقة الروح العالية. اتبعها إلى المغامرين الموتى (أو إلى المفترس القريب). جل مونيكا سايت."
- },
  "c83071ffa015": {
   "en": "**Cadioca** — cassava-like root, poisonous raw; soaked, dried and fried. Farmed in Freeish.",
   "t": "**كاديوكا** — جذر يشبه الكسافا، سامّ نيئًا؛ يُنقع ويُجفف ويُقلى. يُزرع في فريئيش."
@@ -222,9 +226,5 @@
  "f4bb5278a593": {
   "en": "Omnivores",
   "t": "القوارت"
- },
- "fc958d147bac": {
-  "en": "**Carbey** — the staple grass; sets the base value of a pearl; Egua fodder.",
-  "t": "**كاربي** — العشب الأساسي؛ يحدد القيمة الأساسية للبيرل؛ وعلف الإيغوا."
  }
 }

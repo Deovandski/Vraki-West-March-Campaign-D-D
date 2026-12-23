@@ -11,10 +11,6 @@
   "en": "**Kaiana Forway Cliff-Jumper** (1014) — calls herself the \"Quick-Witted White Caster\" (QWWC is sewn on her uniform); everyone else calls her the \"Angry White Caster with Double D\". Loud, drunk, punctual, reliable; parties tend to disband around her.",
   "t": "**كايانا فورواي كليف جامبر** (1014) — تسمّي نفسها «الساحرة البيضاء سريعة البديهة» (QWWC مخيط على زيّها)؛ والجميع يسمّونها «الساحرة البيضاء الغاضبة ذات الـDouble D». صاخبة، سكّيرة، دقيقة المواعيد، يُعتمد عليها؛ والفرق تميل إلى التفكك من حولها."
  },
- "1d594ae5f462": {
-  "en": "**Maicon Crossroads Black-Dove** (1011) — frequents every illegal establishment and holds blackmail on everyone. Ruffle him and the dirt flies all the way to Newland.",
-  "t": "**مايكون كروسرودز بلاك دوف** (1011) — يرتاد كل مكان غير قانوني ويملك ما يبتزّ به الجميع. أزعِجه فتتطاير الفضائح حتى نيولاند."
- },
  "1ec59d42d7b9": {
   "en": "Sundeath",
   "t": "صنديث"
@@ -79,10 +75,6 @@
   "en": "**King Itagiba Sanbi Royal** (994) — approachable king who stops to drink with anyone having fun. Explored the world in his youth (maybe left a few kids). Do not mess with his daughters.",
   "t": "**الملك إيتاجيبا سانبي رويال** (994) — ملك قريب من الناس يتوقف ليشرب مع أي أحد يستمتع بوقته. استكشف العالم في شبابه (وربما ترك بضعة أطفال). لا تعبث مع بناته."
  },
- "6087bc06f7d5": {
-  "en": "**Kiko Sanbi Half-Cruro** (1018) — Cruro entrepreneur who founded the Half-Cruro guild. His assistant **Zico** (1023) walks Sanbi every day scribbling in a journal to chat; \"you haven't been to Sanbi until you've said hi to Zico\".",
-  "t": "**كيكو سانبي هاف كرورو** (1018) — رائد أعمال من الكرورو أسس نقابة هاف كرورو. مساعده **زيكو** (1023) يجوب سانبي كل يوم يخربش في دفتر يومياته ليتبادل الحديث؛ «لم تزر سانبي حقًا حتى تُلقي التحية على زيكو»."
- },
  "726b661388fa": {
   "en": "**Francisco Forway Tea-Drinkers** (857) — Darfaries who lost his family in a Gandew dungeon party, hit bottom, and found a family in the Tea-Drinkers guild. Father of **Takeo** (969), a curt, quiet giant (human, though he looks Darfaries). He's polite up to a point, but he has a dark side: he \"questions\" suspects with a finger-clipping tool.",
   "t": "**فرانسيسكو فورواي تي درينكرز** (857) — دارفاريسي فقد عائلته في حفلة زنزانة في غانديو، وبلغ القاع، ثم وجد عائلة في نقابة تي درينكرز. أبو **تاكيو** (969)، عملاق مقتضب صامت (بشري، وإن بدا دارفاريسيًا). مهذّب إلى حدّ ما، لكن له جانبًا مظلمًا: «يستجوب» المشتبه بهم بأداة لقصّ الأصابع."
@@ -111,6 +103,10 @@
   "en": "**Jimmie Tolerideme Whoop-Ass** (997) — the Booze King: decisive, well connected, always reeking of booze, often found in a pile of big women. His recipe made his family rich. Partners **Kianna** (1004; ambitious, gullible to flattery) and **Isabel** (1011; the one who fixes their messes); kids **Ariana** (1034; hothead), **Amelia** (1036; laid-back, many friends) and **Brandi** (1039).",
   "t": "**جيمي توليريديمي هوب آس** (997) — ملك الخمر: حازم، واسع العلاقات، تفوح منه رائحة الخمر دائمًا، وكثيرًا ما يُعثر عليه تحت كومة من النساء الضخمات. وصفته جعلت عائلته غنية. شريكتاه **كيانا** (1004؛ طموحة، يسهل خداعها بالإطراء) و**إيزابيل** (1011؛ التي تصلح فوضاهما)؛ وأولاده **أريانا** (1034؛ متهورة)، و**أميليا** (1036؛ هادئة، كثيرة الأصدقاء)، و**براندي** (1039)."
  },
+ "95b31ff3b8db": {
+  "en": "**Maicon Forway Black-Dove** (1011) — frequents every illegal establishment and holds blackmail on everyone. Ruffle him and the dirt flies all the way to Newland.",
+  "t": "**مايكون فورواي بلاك دوف** (1011) — يرتاد كل مكان غير قانوني ويملك ما يبتزّ به الجميع. أزعِجه فتتطاير الفضائح حتى نيولاند."
+ },
  "96f4b2f66f2b": {
   "en": "Tolerideme",
   "t": "توليريديمي"
@@ -138,6 +134,10 @@
  "d1aba74e4330": {
   "en": "**Ryo Flatland Long-Blue** (974) — wealthy Wozefaries merchant drowning in debt: \"Gotta spend someone else's balls to make yourself some balls!\"",
   "t": "**ريو فلاتلاند لونغ بلو** (974) — تاجر ووزيفاريسي ثري غارق في الديون: «عليك أن تنفق كرات غيرك لتصنع لنفسك بعض الكرات!»"
+ },
+ "d5711be0d009": {
+  "en": "**Kiko Sanbi Half-Cruro** (995) — Cruro entrepreneur who founded the Half-Cruro guild. His assistant **Zico** (1000) walks Sanbi every day scribbling in a journal to chat; \"you haven't been to Sanbi until you've said hi to Zico\".",
+  "t": "**كيكو سانبي هاف كرورو** (995) — رائد أعمال من الكرورو أسس نقابة هاف كرورو. مساعده **زيكو** (1000) يجوب سانبي كل يوم يخربش في دفتر يومياته ليتبادل الحديث؛ «لم تزر سانبي حقًا حتى تُلقي التحية على زيكو»."
  },
  "d9874cbb84e1": {
   "en": "**Rebula village** — wood carver **Nailah** (1015), stern elder **Severino** (1007), dreamy son **Vitor** (1025).",

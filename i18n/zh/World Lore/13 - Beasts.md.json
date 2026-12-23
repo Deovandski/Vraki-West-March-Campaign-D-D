@@ -19,6 +19,10 @@
   "en": "Adventurers butcher kills in the field to save on hauling. Bring back a head (or the Walking Heart stone and skull) to prove an extermination.",
   "t": "冒险者会在野外就地肢解猎物，省得搬运。带回一个头（或沃金哈特石和头骨）来证明完成了清剿。"
  },
+ "1e9d26030162": {
+  "en": "**Monica Swarm** — what you get when Monica butterflies find something big that died out on the lower plains. They gather on the corpse and can devour the whole thing in a few hours, depending on how big the swarm is. Beautiful from afar, gruesome up close, and worth nothing to anyone. The swarm that warns you a storm is coming isn't them: that's the **Cinikas** (see Fauna & Flora).",
+  "t": "**莫妮卡蝶群**——莫妮卡蝴蝶在低地平原上发现死掉的大家伙时就会这样。它们聚在尸体上，视蝶群大小而定，几小时内就能把整具尸体吃光。远看很美，近看骇人，对谁都一文不值。提醒你暴风雨要来的那种蝶群不是它们：那是**西尼卡**（见动物与植物）。"
+ },
  "239c7830c1b2": {
   "en": "**White Roundies** — intelligent seal-like mammals from Whiteland that visit northern shores every winter. Play fetch, rub their bellies (they purr through neck tentacles), and trade them good food for what they find on the sea floor — gold or a half-eaten fish.",
   "t": "**怀特朗迪斯**——来自怀特兰、像海豹的有智慧的哺乳动物，每年冬天都会造访北方的海岸。陪它们玩捡东西，摸摸它们的肚子（它们会通过脖子上的触手发出呼噜声），用好吃的换它们在海底找到的东西——金子，或者一条吃了一半的鱼。"
@@ -51,6 +55,10 @@
   "en": "Defensive",
   "t": "防御性"
  },
+ "748e8c06cef9": {
+  "en": "**Big Winga** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — giant intelligent Wingas made by the Buhraies; scientists brawl over whether they're a race. Hunted almost to extinction for their meat and feathers. Families who stole eggs now get rich selling Big Winga gel. A tamed one (~1 sapphire; an egg is ~1 aquamarine, if you can find one) is a long-lived companion. They make light, sense life, and raise air shields. The \"Big Wingas\" at embassies are guards wearing gel.",
+  "t": "**大温加**（[图](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)）——布莱斯制造的有智慧的巨型温加；科学家们为它们算不算一个种族吵得大打出手。为了肉和羽毛几乎被猎杀殆尽。偷过蛋的家族如今靠卖大温加凝胶发了财。驯服的一只（约1萨菲尔；一颗蛋约1阿夸马林，前提是你找得到）是长寿的伙伴。它们能发光、感知生命、升起空气护盾。大使馆里的“大温加”是用了凝胶的卫兵。"
+ },
  "8c4d38b077d8": {
   "en": "Beasts",
   "t": "魔兽"
@@ -71,10 +79,6 @@
   "en": "**Trunk People** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Trunk%20People.png)) — four-armed living tree branches (technically parasites) in the south-west forests. Monkey-smart, deaf, recognize faces, talk in colored light. Their arms burn with adjustable colored flames and blinding flashes. Freeish uses them as street lights and guards; some perform in shows. Enough angry ones can burn a town down.",
   "t": "**特朗克皮普尔**（[图](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Trunk%20People.png)）——西南森林里有四条手臂的活树枝（严格说是寄生生物）。像猴子一样聪明，耳聋，能认脸，用彩色的光交谈。手臂会燃起可调节的彩色火焰和令人目盲的闪光。弗里伊什把它们当作路灯和守卫；有的还上台表演。足够多发怒的特朗克皮普尔能把一个镇子烧光。"
  },
- "cd3d211dbdb8": {
-  "en": "**Monica Swarm** — what you get when Monika butterflies find something big that died out on the lower plains. They gather on the corpse and can devour the whole thing in a few hours, depending on how big the swarm is. Beautiful from afar, gruesome up close, and worth nothing to anyone. The swarm that warns you a storm is coming isn't them: that's the **Cinikas** (see Fauna & Flora).",
-  "t": "**莫妮卡蝶群**——莫妮卡蝴蝶在低地平原上发现死掉的大家伙时就会这样。它们聚在尸体上，视蝶群大小而定，几小时内就能把整具尸体吃光。远看很美，近看骇人，对谁都一文不值。提醒你暴风雨要来的那种蝶群不是它们：那是**西尼卡**（见动物与植物）。"
- },
  "cf9e18691e3c": {
   "en": "Amicable",
   "t": "友善"
@@ -86,10 +90,6 @@
  "d83a60c00aa1": {
   "en": "**Walking Flesh** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Walking%20Flesh.png)) — undead of any species, leftovers of Walking Heart experiments in **Bahyum**. They share a hive mind, regenerate slowly, don't rot, decompose what they touch, and steal soul energy. Away from the castle some rampage, some idle, a few are docile.",
   "t": "**沃金弗莱什**（[图](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Walking%20Flesh.png)）——任何物种的亡灵，是**巴休姆**沃金哈特实验的残余。它们共享蜂巢意识，缓慢再生，不会腐烂，会分解碰到的东西，还会偷取灵魂能量。离开城堡后，有的横冲直撞，有的四处游荡，少数很温顺。"
- },
- "dd39dae79705": {
-  "en": "**Big Winga** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — giant intelligent Wingas made by the Buhraies; scientists brawl over whether they're a race. Hunted almost to extinction for their meat and feathers. Families who stole eggs now get rich selling Big Winga gel. A tamed one (~1 aquamarine, if you can find one) is a long-lived companion. They make light, sense life, and raise air shields. The \"Big Wingas\" at embassies are guards wearing gel.",
-  "t": "**大温加**（[图](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)）——布莱斯制造的有智慧的巨型温加；科学家们为它们算不算一个种族吵得大打出手。为了肉和羽毛几乎被猎杀殆尽。偷过蛋的家族如今靠卖大温加凝胶发了财。驯服的一只（约1阿夸马林，前提是你找得到）是长寿的伙伴。它们能发光、感知生命、升起空气护盾。大使馆里的“大温加”是用了凝胶的卫兵。"
  },
  "e2213204ea50": {
   "en": "**Walking Flathead** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Walking%20Flathead.png)) — the leaders, maybe the physical will, of Bahyum Castle. Lion-smart, see soul energy, nearly impossible to kill, and they lay worms in living flesh. \"If you see one, you're fucked.\" Sell one corpse and you live like a king for a year.",

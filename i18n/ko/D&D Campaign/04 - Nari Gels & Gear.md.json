@@ -259,6 +259,10 @@
   "en": "**Eat (coarse grade):** action. Effects start at the end of your next turn. Lasts **1d4 days**.",
   "t": "**먹기(거친 등급):** 행동. 효과는 다음 턴이 끝날 때 시작된다. **1d4일** 지속."
  },
+ "3e8ee0db349a": {
+  "en": "egg 1 aquamarine, tamed adult 1 sapphire, if you can find one",
+  "t": "알은 1 아쿠아마린, 길들인 다 자란 것은 1 사파이어, 찾을 수만 있다면"
+ },
  "3f29b5521112": {
   "en": "4d6 acid; disfigurement",
   "t": "4d6 산성. 외모 손상"
@@ -627,6 +631,10 @@
   "en": "**Wood People vines**: as hempen rope but elastic (50 ft for 5 pearls in Tolerideme, 15 elsewhere).",
   "t": "**우드 피플 덩굴**: 삼 밧줄과 같지만 늘어난다(톨레리데메에서는 50피트에 5 펄, 다른 곳에서는 15)."
  },
+ "b0b9deb6b7f5": {
+  "en": "Big Winga",
+  "t": "빅 윙가"
+ },
  "b1d38f00e126": {
   "en": "You're a slime (DM provides ooze stats)",
   "t": "슬라임이 된다(DM이 점액체 수치를 준다)"
@@ -871,10 +879,6 @@
   "en": "**Nari Gel shops.** Every kingdom (Freeish, Gandew, Sanbi and Tolerideme) and Forway has Nari Gel shops. A shop sells its gels at full price, and makes one for less when you bring its ingredient (a Rakuja vine for Rakuja Gel, Hotasol glow for Lure Glow Gel, Zanfuku eyes for a night-sight gel): take a quarter off, or the DM's price. Making a gel is the shop's craft, not a fisher's.",
   "t": "**나리 젤 가게.** 모든 왕국(프리이시, 간듀, 산비, 톨레리데메)과 포웨이에 나리 젤 가게가 있다. 가게는 젤을 제값에 팔고, 재료를 가져오면(라쿠자 젤에는 라쿠자 덩굴, 루어 글로 젤에는 호타솔 빛, 야간 시야 젤에는 잔후쿠 눈) 더 싸게 만들어 준다: 4분의 1을 깎거나 DM이 정한 값으로. 젤을 만드는 것은 가게의 기술이지 어부의 일이 아니다."
  },
- "f0e43fbf33e4": {
-  "en": "Big Winga (egg or adult)",
-  "t": "빅 윙가(알 또는 성체)"
- },
  "f140c1f2f283": {
   "en": "Covered: disadv. on Perception (sight) and Dex checks",
   "t": "온몸이 덮임: 감지(시각)와 민첩 판정에 불리점"
@@ -882,10 +886,6 @@
  "f5597f5ff52d": {
   "en": "Tier III",
   "t": "III등급"
- },
- "f66361c79319": {
-  "en": "1+ aquamarine, if you can find one",
-  "t": "1 아쿠아마린 이상, 찾을 수만 있다면"
  },
  "f6739e0b4ab2": {
   "en": "Tier II",

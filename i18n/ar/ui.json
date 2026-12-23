@@ -111,10 +111,6 @@
   "en": "Learn what's different from normal 5e",
   "t": "تعلّم ما يختلف عن 5e العادية"
  },
- "0894c05a1f05": {
-  "en": "On the <b>Campaign</b> page: name it, set the in-world date, and start the Castle Mood, Heat and faction reputation.",
-  "t": "في صفحة <b>الحملة</b>: سمّها، وحدّد التاريخ داخل العالم، وابدأ مزاج القلعة ودرجة الملاحقة والسمعة لدى الفصائل."
- },
  "08d6a22c2bcb": {
   "en": "{n} on this trip · average level {avg} · {owe} owe revival debt",
   "t": "{n} في هذه الرحلة · متوسط المستوى {avg} · {owe} عليهم دين إحياء"
@@ -175,10 +171,6 @@
   "en": "d6 {n} against Heat {h}: {what}",
   "t": "d6 {n} مقابل درجة الملاحقة {h}: {what}"
  },
- "0d47958f568d": {
-  "en": "Walking Flesh hunt intruders; traps arm. Stragglers on the plains.",
-  "t": "ووكينغ فليش تطارد الدخلاء؛ تتفعّل الفخاخ. متخلّفون في السهول."
- },
  "0d798d801b5a": {
   "en": "the Inside Job offer",
   "t": "عرض العمل من الداخل"
@@ -190,10 +182,6 @@
  "0df5a124f1dc": {
   "en": "<b>Travel by circles:</b> count the circles on the travel map (Forway to Sanbi is 6); each is 1, 2 or 3 days.",
   "t": "<b>السفر بالدوائر:</b> عُدّ الدوائر على خريطة السفر (من فورواي إلى سانبي 6)؛ كل دائرة 1 أو 2 أو 3 أيام."
- },
- "0ee02ad23516": {
-  "en": "Two Flatheads; soul-drain fog (1 SP per hour). The embassy posts an Aquamarine quest.",
-  "t": "اثنان من الفلاتهيد؛ ضباب يمتص الروح (1 SP كل ساعة). تنشر السفارة مهمة أكوامارين."
  },
  "0fd9acf1a8ab": {
   "en": "See where Vraki started",
@@ -311,6 +299,10 @@
   "en": "Search rules, lore, creatures",
   "t": "ابحث في القواعد وعالم القصة والمخلوقات"
  },
+ "1d0b0dcd4d4c": {
+  "en": "On the <b>Campaign</b> page: name it, set the in-world date, choose what sets the Castle Mood (the in-world date, the real date or you), and start the Heat and faction reputation.",
+  "t": "في صفحة <b>الحملة</b>: سمّها، وحدّد التاريخ داخل العالم، واختر ما يحدد مزاج القلعة (التاريخ داخل العالم أو التاريخ الحقيقي أو أنت)، وابدأ درجة الملاحقة والسمعة لدى الفصائل."
+ },
  "1d8ba5b7ff76": {
   "en": "Roll an offer",
   "t": "ارمِ عرضًا"
@@ -318,10 +310,6 @@
  "1de62b5a22af": {
   "en": "You're ready. Put the quest board out and let the players choose.",
   "t": "أنت جاهز. ضع لوحة المهام ودع اللاعبين يختارون."
- },
- "1dee0689b9e7": {
-  "en": "Sleepy",
-  "t": "ناعس"
  },
  "1e5488ca3603": {
   "en": "Not on this trip",
@@ -430,6 +418,10 @@
  "26f37199db62": {
   "en": "Dangerous places",
   "t": "الأماكن الخطرة"
+ },
+ "2740cc78c9ab": {
+  "en": "Worked out from {date}, and it changes with the in-world date.",
+  "t": "محسوب من {date}، ويتغير مع التاريخ داخل العالم."
  },
  "2765e1ff99a2": {
   "en": "Soul energy & sigil rings",
@@ -675,10 +667,6 @@
   "en": "Learn the secrets and the dangers",
   "t": "تعلّم الأسرار والمخاطر"
  },
- "374ad2f3a516": {
-  "en": "Next day also rolls the Castle Mood, as the rules say to at the start of each day.",
-  "t": "«اليوم التالي» يرمي أيضًا مزاج القلعة، كما تقول القواعد في بداية كل يوم."
- },
  "37b861c042a9": {
   "en": "<b>{days}</b> one way · {start} to {end} · deadline <b>{deadline}</b> if they come back the same way · <b>{rations}</b> rations for {people} people",
   "t": "<b>{days}</b> ذهابًا · من {start} إلى {end} · المهلة <b>{deadline}</b> إن عادوا من الطريق نفسه · <b>{rations}</b> حصة مؤن لـ{people} أشخاص"
@@ -775,6 +763,10 @@
   "en": "Player",
   "t": "لاعب"
  },
+ "3eda1a90e022": {
+  "en": "The Castle Mood follows this date, unless you set it another way.",
+  "t": "يتبع مزاج القلعة هذا التاريخ، ما لم تحدده بطريقة أخرى."
+ },
  "3f22bdc32c96": {
   "en": "Count the circles between two places. Each circle is 1, 2 or 3 days of travel, and the DM picks which.",
   "t": "عُدّ الدوائر بين مكانين. كل دائرة تساوي 1 أو 2 أو 3 أيام من السفر، ومدير اللعبة يختار."
@@ -855,10 +847,6 @@
   "en": "Six steps from never heard of it to sitting at the table with an adventurer. Each one takes a few minutes; open the links when you need the details.",
   "t": "ست خطوات من «لم أسمع به قط» إلى الجلوس على الطاولة مع مغامر. كل خطوة تستغرق بضع دقائق؛ افتح الروابط حين تحتاج إلى التفاصيل."
  },
- "484e1850fd63": {
-  "en": "Roll the daily change (d6)",
-  "t": "ارمِ التغيّر اليومي (d6)"
- },
  "48784c341c87": {
   "en": "On the water: boats fit Fast. Passage is about {pearls} pearls a person on a merchant boat.",
   "t": "على الماء: القوارب تناسبها السريعة. الأجرة نحو {pearls} بيرل للشخص على قارب تجاري."
@@ -895,10 +883,6 @@
   "en": "Law, treaties & embassies",
   "t": "القانون والمعاهدات والسفارات"
  },
- "4b2c4f63ca40": {
-  "en": "On a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day.",
-  "t": "على 1 ينخفض المزاج 1؛ وعلى 6 يرتفع 1. المجموعات التي تقاتل في الداخل ترفعه 1 كل يوم."
- },
  "4c1d75c48db2": {
   "en": "Money, prices & economy",
   "t": "المال والأسعار والاقتصاد"
@@ -930,6 +914,10 @@
  "4d8e3b8b674d": {
   "en": "“{text}”",
   "t": "«{text}»"
+ },
+ "4d949ecaf321": {
+  "en": "Download the old data that couldn't be read",
+  "t": "تنزيل البيانات القديمة التي تعذّرت قراءتها"
  },
  "4d999db4f9eb": {
   "en": "Next turn",
@@ -1022,6 +1010,10 @@
  "5297a254825f": {
   "en": "<b>Hash:</b> double HP, +2 to attack and damage, special abilities +1d6 damage and +2 save DCs, always hostile. Eating its meat gives 1 Exposure.",
   "t": "<b>هاش:</b> ضعف HP، و+2 للهجوم والضرر، والقدرات الخاصة +1d6 ضررًا و+2 لـDC الإنقاذ، وعدائي دائمًا. أكل لحمه يمنح 1 من التعرّض."
+ },
+ "52e1cf752c74": {
+  "en": "What this browser had saved couldn't be read, so the site starts empty. The save menu can download the old data.",
+  "t": "تعذّرت قراءة ما حفظه هذا المتصفح، لذا يبدأ الموقع فارغًا. يمكن تنزيل البيانات القديمة من قائمة الحفظ."
  },
  "532e85bae056": {
   "en": "Track your character between and during sessions: HP, Soul Points, exhaustion, balls and revival debt. It saves in this browser as you type.",
@@ -1123,10 +1115,6 @@
   "en": "New foe",
   "t": "عدو جديد"
  },
- "585cdf11ff4a": {
-  "en": "Grumpy",
-  "t": "متجهّم"
- },
  "58694b0bf153": {
   "en": "{n} foes",
   "t": "{n} أعداء"
@@ -1190,6 +1178,10 @@
  "5bd15f9645ff": {
   "en": "Off the edge of the map",
   "t": "ما وراء حافة الخريطة"
+ },
+ "5bdc7496f1a9": {
+  "en": "Today's Bahyum-meter",
+  "t": "مقياس باهيوم اليوم"
  },
  "5be4575a0bff": {
   "en": "No road or sea lane on the map joins these. The DM decides how many circles it's worth.",
@@ -1351,6 +1343,10 @@
   "en": "Lay out a trip circle by circle, the way the <a href=\"#/t/map\">travel map</a> draws it. Pick how many days each circle takes, roll the events the rules call for (or set them yourself), then run each shift: monsters, HP, initiative and notes.",
   "t": "رتّب رحلة دائرة بدائرة، كما ترسمها <a href=\"#/t/map\">خريطة السفر</a>. اختر كم يومًا تستغرق كل دائرة، وارمِ الأحداث التي تطلبها القواعد (أو حدّدها بنفسك)، ثم أدِر كل وردية: الوحوش ونقاط HP والمبادرة والملاحظات."
  },
+ "690e0e809560": {
+  "en": "Your pick",
+  "t": "اختيارك"
+ },
  "6927a7ee15e0": {
   "en": "Download save file (.json)",
   "t": "نزّل ملف الحفظ (.json)"
@@ -1459,6 +1455,10 @@
   "en": "the offer comes before they leave",
   "t": "يأتي العرض قبل أن يغادروا"
  },
+ "719c53b3b1e9": {
+  "en": "<b>Inside:</b> {inside}. <b>Outside:</b> {outside}.",
+  "t": "<b>في الداخل:</b> {inside}. <b>في الخارج:</b> {outside}."
+ },
  "71d91b99236f": {
   "en": "Set up the campaign",
   "t": "جهّز الحملة"
@@ -1482,10 +1482,6 @@
  "7266efb63925": {
   "en": "Posaqui",
   "t": "بوساكي"
- },
- "72a027dd7c1b": {
-  "en": "Rooms rearrange; a Walking Flathead wakes. Walking Skin packs raid nearby farms.",
-  "t": "تُعاد ترتيب الغرف؛ يستيقظ ووكينغ فلاتهيد. قطعان ووكينغ سكين تغزو المزارع القريبة."
  },
  "72ff867cb9bd": {
   "en": "DM notes",
@@ -1566,6 +1562,10 @@
  "79e1accfb338": {
   "en": "Fill a board (4 quests)",
   "t": "املأ لوحة (4 مهام)"
+ },
+ "7a1a04c333d5": {
+  "en": "The mood comes from",
+  "t": "مصدر المزاج"
  },
  "7a7f4479f2d2": {
   "en": "Heat",
@@ -1891,6 +1891,10 @@
   "en": "Bandits",
   "t": "قطّاع الطرق"
  },
+ "91ffc9e01195": {
+  "en": "Today's real date",
+  "t": "تاريخ اليوم الحقيقي"
+ },
  "9284be5ac4ed": {
   "en": "By boat",
   "t": "بالقارب"
@@ -1971,10 +1975,6 @@
   "en": "Plan this trip in the travel planner",
   "t": "خطّط هذه الرحلة في مخطط السفر"
  },
- "9662a9f7be46": {
-  "en": "Walking Skin patrols inside. Quiet outside.",
-  "t": "دوريات ووكينغ سكين في الداخل. الخارج هادئ."
- },
  "973dd791b9ed": {
   "en": "<b>Soul Points</b> = proficiency bonus + Constitution modifier. Sigil rings and nari gels spend them.",
   "t": "<b>نقاط الروح</b> = مكافأة الإتقان + معدِّل البنية. خواتم سيجيل وجل ناري تستهلكها."
@@ -2034,10 +2034,6 @@
  "9edeb5a94c95": {
   "en": "{month} {day}, {year} A.G.",
   "t": "{day} {month}، {year} A.G."
- },
- "9f44d7396279": {
-  "en": "{date}: d6 {n}, no change ({mood})",
-  "t": "{date}: d6 {n}، بلا تغيير ({mood})"
  },
  "9f6869c21c40": {
   "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
@@ -2291,10 +2287,6 @@
   "en": "Days for this circle",
   "t": "أيام هذه الدائرة"
  },
- "aee2c911a6f4": {
-  "en": "Everything awake. Waves of undead with five Flathead commanders. Kingdom Alert.",
-  "t": "كل شيء مستيقظ. موجات من الموتى الأحياء بقيادة خمسة قادة من الفلاتهيد. إنذار المملكة."
- },
  "aef2c6539d60": {
   "en": "New adventurer",
   "t": "مغامر جديد"
@@ -2475,6 +2467,10 @@
   "en": "Set up",
   "t": "التجهيز"
  },
+ "bea7db544b93": {
+  "en": "Press a mood to override the date.",
+  "t": "اضغط مزاجًا ليحلّ محلّ مزاج التاريخ."
+ },
  "bed662ce9fc5": {
   "en": "Watch out",
   "t": "احذر"
@@ -2647,10 +2643,6 @@
   "en": "What's really going on:",
   "t": "ما يجري حقًا:"
  },
- "c8a9d51017e9": {
-  "en": "Angry",
-  "t": "غاضب"
- },
  "c8ba866b7726": {
   "en": "Day {n}, {shift}",
   "t": "اليوم {n}، {shift}"
@@ -2674,10 +2666,6 @@
  "c97caad6b232": {
   "en": "Fauna & flora",
   "t": "الحيوانات والنباتات"
- },
- "c99b50cb40d4": {
-  "en": "Restless",
-  "t": "قلِق"
  },
  "c9ef17fc0370": {
   "en": "Magi",
@@ -2759,6 +2747,10 @@
   "en": "One circle fewer",
   "t": "دائرة واحدة أقل"
  },
+ "d04460b55c1b": {
+  "en": "Day {n} in a row of this mood.",
+  "t": "اليوم {n} على التوالي بهذا المزاج."
+ },
  "d0813c1bbad9": {
   "en": "Get ready to play",
   "t": "استعد للعب"
@@ -2778,6 +2770,10 @@
  "d28e8d65bb50": {
   "en": "Character level",
   "t": "مستوى الشخصية"
+ },
+ "d28fca5d33cf": {
+  "en": "The mood calculator couldn't load. Pick the mood yourself, or try again later.",
+  "t": "تعذّر تحميل حاسبة المزاج. اختر المزاج بنفسك، أو حاول مجددًا لاحقًا."
  },
  "d3203205f15c": {
   "en": "Regain 1 Soul Point",
@@ -2866,10 +2862,6 @@
  "da444c4ea594": {
   "en": "Advantage",
   "t": "أفضلية"
- },
- "da5664ae21f9": {
-  "en": "Rampage",
-  "t": "هيجان"
  },
  "da621eb881b1": {
   "en": "Dark",
@@ -3007,10 +2999,6 @@
   "en": "One roll per circle",
   "t": "رمية واحدة لكل دائرة"
  },
- "e5d3567a4cb3": {
-  "en": "Quiet. Doors open; a new room appears 1 in 6.",
-  "t": "هادئ. الأبواب مفتوحة؛ تظهر غرفة جديدة باحتمال 1 من 6."
- },
  "e5d5ea0476fc": {
   "en": "{n} circles marked as traveled",
   "t": "الدوائر المعلَّمة كأنها قُطعت: {n}"
@@ -3026,6 +3014,10 @@
  "e75220723f0c": {
   "en": "standard",
   "t": "عادية"
+ },
+ "e762cb4f42a0": {
+  "en": "Today is {date} in Vraki. The same mood as the sign at husbandoutworld.com; it changes at midnight UTC.",
+  "t": "اليوم هو {date} في فراكي. المزاج نفسه الذي تعرضه اللافتة على husbandoutworld.com؛ ويتغير عند منتصف الليل بتوقيت UTC."
  },
  "e7b81ef0f33e": {
   "en": "Back a day",
@@ -3046,10 +3038,6 @@
  "e919dd6891e5": {
   "en": "{start} to {end}",
   "t": "من {start} إلى {end}"
- },
- "e98e9776f7f3": {
-  "en": "Today's Castle Mood",
-  "t": "مزاج القلعة اليوم"
  },
  "e992f20bdf71": {
   "en": "Remove {name}?",
@@ -3183,9 +3171,9 @@
   "en": "To",
   "t": "إلى"
  },
- "f605103556c3": {
-  "en": "{date}: d6 {n}, mood {before} → {after} ({mood})",
-  "t": "{date}: d6 {n}، المزاج {before} ← {after} ({mood})"
+ "f61f4bfd5f1c": {
+  "en": "Your pick stays until you hand it back to a date.",
+  "t": "يبقى اختيارك إلى أن تعيد الأمر إلى تاريخ."
  },
  "f635a4e7a3ae": {
   "en": "At the table",
@@ -3218,10 +3206,6 @@
  "f8a5de5d3b0e": {
   "en": "Save and load",
   "t": "الحفظ والتحميل"
- },
- "f95ed6f5d34d": {
-  "en": "Furious",
-  "t": "هائج"
  },
  "f989f6cb1446": {
   "en": "Soul Points and tiers",

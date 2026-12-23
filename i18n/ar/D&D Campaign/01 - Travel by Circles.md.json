@@ -95,6 +95,10 @@
   "en": "Pearl tier: share a room, keep your valuables close. Sapphire tier: the staff remember your name, and so do the people who matter.",
   "t": "درجة بيرل: شارك الغرفة وأبقِ نفائسك قريبة. درجة سافاير: يتذكر العاملون اسمك، ويتذكره كذلك من يهمّ أمرهم."
  },
+ "6c2553517738": {
+  "en": "Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **10 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person; at a road inn, the better tiers cost one and a half times that.",
+  "t": "في كل بلدة أماكن للنوم بأربع درجات، وعلى الطرق الرئيسية نُزل طريق: انظر [أماكن للنوم](../World%20Lore/18%20-%20Places%20to%20Sleep.md). تكلّف الليلة نحو **10 بيرل** (درجة بيرل)، أو **1 أميثيست**، أو **1 أكوامارين**، أو **1 سافاير** للشخص؛ وفي نُزل الطريق تكلّف الدرجات الأفضل مرة ونصفًا من ذلك."
+ },
  "6e6497e68381": {
   "en": "**Afternoon**",
   "t": "**بعد الظهر**"
@@ -222,10 +226,6 @@
  "e7b27351360d": {
   "en": "**Slow**",
   "t": "**بطيئة**"
- },
- "eb15dfb2197b": {
-  "en": "Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **5 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person.",
-  "t": "في كل بلدة أماكن للنوم بأربع درجات، وعلى الطرق الرئيسية نُزل طريق: انظر [أماكن للنوم](../World%20Lore/18%20-%20Places%20to%20Sleep.md). تكلّف الليلة نحو **5 بيرل** (درجة بيرل)، أو **1 أميثيست**، أو **1 أكوامارين**، أو **1 سافاير** للشخص."
  },
  "f4e589953c66": {
   "en": "1. Count circles",

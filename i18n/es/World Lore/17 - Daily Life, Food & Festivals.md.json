@@ -23,10 +23,6 @@
   "en": "Place",
   "t": "Lugar"
  },
- "0cda73ce347a": {
-  "en": "**Gandew Duels** (no soul energy) vs. **Forway Duels** (soul energy and gels encouraged; held in theaters and arenas)",
-  "t": "**Duelos de Gandew** (sin energía del alma) frente a **Duelos de Forway** (se anima a usar energía del alma y geles; se celebran en teatros y arenas)"
- },
  "10dbc680fc3b": {
   "en": "30/L",
   "t": "30/L"
@@ -138,6 +134,10 @@
  "66774a952018": {
   "en": "**Weekly:** Sundeath's Protector Celebration (Forrday) · **Monthly:** Forway fashion show · **Daily:** Sanbi's Safe Fishing Prayer",
   "t": "**Semanal:** Celebración del Protector de Sundeath (Forrday) · **Mensual:** desfile de moda de Forway · **Diario:** Oración por la Pesca Segura de Sanbi"
+ },
+ "6ca772d6233c": {
+  "en": "**Keeping fish** — live fish at home, just to look at: a barrel of water at first, then a glass tank or a pond for those who can afford one.",
+  "t": "**Tener peces** — peces vivos en casa, solo para mirarlos: primero un barril de agua, y luego una pecera de cristal o un estanque para quien pueda permitírselo."
  },
  "6d2f94fb16e1": {
   "en": "Varies; contract marriages are trendy",
@@ -258,6 +258,10 @@
  "b07fc104d56c": {
   "en": "Declare it in a descending elevator",
   "t": "Decláralo en un ascensor que baja"
+ },
+ "b15420d0e9cf": {
+  "en": "**Gandew Duels** (nothing hidden: any soul energy or gel in effect is revealed and agreed on first, and most formal duels agree to none) vs. **Forway Duels** (soul energy and gels encouraged; held in theaters and arenas)",
+  "t": "**Duelos de Gandew** (nada oculto: toda energía del alma o gel en efecto se revela y se acepta antes, y la mayoría de los duelos formales acuerdan no usar ninguno) frente a **Duelos de Forway** (se anima a usar energía del alma y geles; se celebran en teatros y arenas)"
  },
  "b341849b984f": {
   "en": "**Territory Snipping** — darts thrown at once at a board of territories (some colors worth more).",

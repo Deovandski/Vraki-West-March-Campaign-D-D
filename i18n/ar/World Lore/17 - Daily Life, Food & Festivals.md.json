@@ -23,10 +23,6 @@
   "en": "Place",
   "t": "المكان"
  },
- "0cda73ce347a": {
-  "en": "**Gandew Duels** (no soul energy) vs. **Forway Duels** (soul energy and gels encouraged; held in theaters and arenas)",
-  "t": "**مبارزات غانديو** (بلا طاقة روح) مقابل **مبارزات فورواي** (يُشجَّع فيها على طاقة الروح والجل؛ تُقام في المسارح والساحات)"
- },
  "10dbc680fc3b": {
   "en": "30/L",
   "t": "30/لتر"
@@ -138,6 +134,10 @@
  "66774a952018": {
   "en": "**Weekly:** Sundeath's Protector Celebration (Forrday) · **Monthly:** Forway fashion show · **Daily:** Sanbi's Safe Fishing Prayer",
   "t": "**أسبوعيًا:** احتفال الحامي في صنديث (فورداي) · **شهريًا:** عرض الأزياء في فورواي · **يوميًا:** صلاة الصيد الآمن في سانبي"
+ },
+ "6ca772d6233c": {
+  "en": "**Keeping fish** — live fish at home, just to look at: a barrel of water at first, then a glass tank or a pond for those who can afford one.",
+  "t": "**تربية السمك** — سمك حيّ في البيت، لمجرد الفرجة: برميل ماء في البداية، ثم حوض زجاجي أو بركة لمن يقدر على ثمنها."
  },
  "6d2f94fb16e1": {
   "en": "Varies; contract marriages are trendy",
@@ -258,6 +258,10 @@
  "b07fc104d56c": {
   "en": "Declare it in a descending elevator",
   "t": "أعلنه في مصعد هابط"
+ },
+ "b15420d0e9cf": {
+  "en": "**Gandew Duels** (nothing hidden: any soul energy or gel in effect is revealed and agreed on first, and most formal duels agree to none) vs. **Forway Duels** (soul energy and gels encouraged; held in theaters and arenas)",
+  "t": "**مبارزات غانديو** (لا شيء مخفي: أي طاقة روح أو جل ساري المفعول يُكشف ويُتفق عليه أولًا، ومعظم المبارزات الرسمية تتفق على عدم استخدام أي منها) مقابل **مبارزات فورواي** (يُشجَّع فيها على طاقة الروح والجل؛ تُقام في المسارح والساحات)"
  },
  "b341849b984f": {
   "en": "**Territory Snipping** — darts thrown at once at a board of territories (some colors worth more).",

@@ -19,17 +19,25 @@
   "en": "**Sundeath:** **guilty until proven innocent**; public trials and executions.",
   "t": "**선데스:** **무죄가 입증되기 전까지는 유죄.** 공개 재판과 공개 처형."
  },
+ "18cbdc83e73a": {
+  "en": "Last one breathing wins and **must revive the loser**, who must honor the terms or be executed (the body goes to the winner). A winner who refuses to revive the loser is executed too.",
+  "t": "마지막까지 숨 쉬는 사람이 이기고, **진 사람을 부활시켜야 한다**. 진 사람은 조건을 지켜야 하며, 아니면 처형된다(시신은 승자의 것). 진 사람을 부활시키기를 거부하는 승자도 처형된다."
+ },
  "19211b6ca5fe": {
   "en": "**Contracts** are binding when both sides get roughly equal value, and when both **blood signatures** are present and verifiable by badge. **Slavery is banned, but selling your own freedom by contract for comparable value is legal.** Courts decide abuse. Forcibly breaking a contract is a crime — even for Forway or a king. Adventurers are exempt from contract balance during a Forway emergency.",
   "t": "**계약**은 양쪽이 대략 같은 가치를 얻고, 양쪽의 **피의 서명**이 있으며 신분패로 확인할 수 있을 때 구속력이 있다. **노예제는 금지지만, 비슷한 가치를 받고 계약으로 자기 자유를 파는 것은 합법이다.** 남용 여부는 법원이 정한다. 계약을 억지로 깨는 것은 범죄다 — 포웨이나 왕이라도. 포웨이 비상시에는 모험가가 계약 균형에서 면제된다."
+ },
+ "1b2941fc9ad6": {
+  "en": "Held in the Low, Medium or High Pit with **at least ten witnesses**. Both duelists state why they fight and what they win or lose. In **marriage duels**, the woman attacks first, and a win is a lifelong bond. So is a draw: both still standing after the agreed rounds.",
+  "t": "하층, 중층, 상층 결투 구덩이 중 한 곳에서 **최소 열 명의 증인** 앞에서 치른다. 두 결투자는 왜 싸우는지, 무엇을 얻고 잃는지 밝힌다. **결혼 결투**에서는 여자가 먼저 공격하며, 이기면 평생의 인연이 된다. 무승부도 마찬가지다: 정한 라운드가 끝난 뒤에도 둘 다 서 있으면 무승부다."
  },
  "2256adf66063": {
   "en": "**Grand:** conspiracy against Forway or the treaty.",
   "t": "**대역죄:** 포웨이나 조약에 대한 음모."
  },
- "25e56b3a424b": {
-  "en": "A witness **checks** each duelist by smelling them and tasting the vein junction at the base of the fingers. Any mind- or body-altering effect must be declared. Fleeing or postponing = loss, punishable by death.",
-  "t": "증인 한 명이 각 결투자의 냄새를 맡고 손가락 뿌리의 혈관이 만나는 곳을 맛봐서 **확인한다**. 정신이나 몸을 바꾸는 효과는 모두 밝혀야 한다. 도망치거나 미루면 = 패배, 사형에 처할 수 있다."
+ "30e8e0728603": {
+  "en": "A Kingdom Alert can't be taken back quietly: the embassy can only play it down, and whoever posted it has to announce the withdrawal in public.",
+  "t": "왕국 경보는 조용히 거둘 수 없다: 대사관은 대수롭지 않은 일로 넘길 수 있을 뿐이고, 경보를 낸 사람이 공개적으로 철회를 알려야 한다."
  },
  "32d88e32b640": {
   "en": "**Blood:** major criminals become prey for the hunters.",
@@ -51,6 +59,10 @@
   "en": "Contracts",
   "t": "계약"
  },
+ "46ea2d1a0d5c": {
+  "en": "A witness **checks** each duelist by smelling them and tasting the vein junction at the base of the fingers. Any mind- or body-altering effect must be declared, and both duelists and the witnesses must agree to go on. Fleeing or postponing = loss, punishable by death.",
+  "t": "증인 한 명이 각 결투자의 냄새를 맡고 손가락 뿌리의 혈관이 만나는 곳을 맛봐서 **확인한다**. 정신이나 몸을 바꾸는 효과는 모두 밝혀야 하며, 두 결투자와 증인들이 계속하는 데 동의해야 한다. 도망치거나 미루면 = 패배, 사형에 처할 수 있다."
+ },
  "4d2ea3ece121": {
   "en": "**Crime** = proven physical, economic or mental harm to a citizen without consent. **Innocent until proven guilty.**",
   "t": "**범죄** = 동의 없이 시민에게 입힌, 입증된 신체적·경제적·정신적 피해. **유죄가 입증되기 전까지는 무죄.**"
@@ -59,17 +71,13 @@
   "en": "Judged by embassy leaders, village elders, or Forway guard captains. Detention up to **6 weeks** with preliminary proof or flight risk. **Exile to Hifuna** needs four authorities to agree.",
   "t": "재판은 대사관장, 마을 원로, 포웨이 경비대 대장이 한다. 예비 증거나 도주 우려가 있으면 최대 **6주** 구금. **히푸나 추방**에는 네 권위자의 동의가 필요하다."
  },
- "51d06b30dead": {
-  "en": "Official ID and proof of citizenship. **One badge per soul.** Made of greenish **soul wood**; four corner balls (pearl for citizens, or your adventurer rank's gem). Front: name, city, guild. A thermometer-like gauge shows your current **Soul Energy**, visible only to you (your blood and ground nari are sealed inside). Back: the Forway logo. Smells of burnt wood when new.",
-  "t": "공식 신분증이자 시민권의 증명. **영혼 하나에 신분패 하나.** 초록빛이 도는 **영혼나무**로 만들며, 네 귀퉁이에 볼이 박혀 있다(시민은 펄, 모험가는 등급의 보석). 앞면: 이름, 도시, 길드. 온도계 같은 눈금이 현재 **영혼 에너지**를 보여 주는데, 본인에게만 보인다(본인의 피와 간 나리가 안에 봉인되어 있다). 뒷면: 포웨이 로고. 새것일 때는 탄 나무 냄새가 난다."
- },
  "575140d6f53e": {
   "en": "**Flatland:** major criminals thrown into the Skin Peeler geyser.",
   "t": "**플랫랜드:** 중범죄자는 스킨 필러 간헐천에 던져진다."
  },
- "5bb5b04fa16c": {
-  "en": "Last one breathing wins and **must revive the loser**, who must honor the terms or be executed (the body goes to the winner).",
-  "t": "마지막까지 숨 쉬는 사람이 이기고, **진 사람을 부활시켜야 한다**. 진 사람은 조건을 지켜야 하며, 아니면 처형된다(시신은 승자의 것)."
+ "5fecf856315a": {
+  "en": "Everyone born after 680 A.G. is registered as **NAME PLACE GUILD** — e.g., *Magi Blood Blue-Flower-Red-Bone*. There are no surnames: **guilds are families**. If your guild is \"CITY-GUILD\" and you live in that city, the city is dropped (*Itagiba Sanbi Royal*). No guild? Just name and place. Sanbians can change their names whenever they like.",
+  "t": "680 A.G. 이후에 태어난 사람은 모두 **이름 장소 길드** 형식으로 등록된다 — 예: *마기 블러드 블루-플라워-레드-본*. 성은 없다. **길드가 곧 가족이다.** 길드가 ‘도시-길드’ 형식이고 그 도시에 살면 도시는 뺀다(*이타지바 산비 로열*). 길드가 없다면? 이름과 장소만. 산비 사람은 원할 때 언제든 이름을 바꿀 수 있다."
  },
  "606b103c1ce7": {
   "en": "**Services:** badges, Winga courier, banking, loans, revival, guild registration, contracts, storage, quests, news.",
@@ -131,17 +139,9 @@
   "en": "**Gandew:** everything is settled by **duel**.",
   "t": "**간듀:** 모든 것을 **결투**로 해결한다."
  },
- "af55a6d59306": {
-  "en": "**King-Fest:** only natural-born Darfaries; the king is healed between bouts; to take the throne you must rip out both of the dead king's tusks.",
-  "t": "**킹 페스트:** 태생이 다르파리에스인 자만 참가한다. 왕은 시합 사이에 치료받는다. 왕좌를 차지하려면 죽은 왕의 엄니 두 개를 모두 뽑아야 한다."
- },
  "b433dd6d212b": {
   "en": "**Tastyleaf:** major criminals must go fight beasts; survive and you're absolved.",
   "t": "**테이스티리프:** 중범죄자는 마수와 싸우러 가야 한다. 살아남으면 무죄."
- },
- "b82d5efdfe9f": {
-  "en": "Held in the Low, Medium or High Pit with **at least ten witnesses**. Both duelists state why they fight and what they win or lose. In **marriage duels**, the woman attacks first; win = lifelong bond.",
-  "t": "하층, 중층, 상층 결투 구덩이 중 한 곳에서 **최소 열 명의 증인** 앞에서 치른다. 두 결투자는 왜 싸우는지, 무엇을 얻고 잃는지 밝힌다. **결혼 결투**에서는 여자가 먼저 공격한다. 이기면 = 평생의 인연."
  },
  "b9f39bc35fb9": {
   "en": "**Territory:** Forway owns all land outside the kingdoms and decides what counts as a city or village. Forway cities host an embassy and follow Forway Law. Taxes: cities 20%, villages 15%, kingdoms 10%. Embassies may call adventurers in emergencies and, with permission, kingdom guards.",
@@ -162,10 +162,6 @@
  "c642076079c7": {
   "en": "**Floor 1:** adventurer lounge and quest boards · **3–4:** administration · **5:** open roof, mail · **6:** Winga roost.",
   "t": "**1층:** 모험가 라운지와 의뢰 게시판 · **3–4층:** 행정 · **5층:** 열린 옥상, 우편 · **6층:** 윙가 둥지."
- },
- "c76164ba5f89": {
-  "en": "Everyone born after 671 A.G. is registered as **NAME PLACE GUILD** — e.g., *Magi Blood Blue-Flower-Red-Bone*. There are no surnames: **guilds are families**. If your guild is \"CITY-GUILD\" and you live in that city, the city is dropped (*Itagiba Sanbi Royal*). No guild? Just name and place. Sanbians can change their names whenever they like.",
-  "t": "671 A.G. 이후에 태어난 사람은 모두 **이름 장소 길드** 형식으로 등록된다 — 예: *마기 블러드 블루-플라워-레드-본*. 성은 없다. **길드가 곧 가족이다.** 길드가 ‘도시-길드’ 형식이고 그 도시에 살면 도시는 뺀다(*이타지바 산비 로열*). 길드가 없다면? 이름과 장소만. 산비 사람은 원할 때 언제든 이름을 바꿀 수 있다."
  },
  "cb0f07098623": {
   "en": "Some legal oddities: the deadly Panita mushroom is legal because Forway uses it for punishment; harming a Nari Worm or its eggs can get you exiled to Hifuna; killing a Forway courier Winga is serious.",
@@ -219,9 +215,17 @@
   "en": "Local flavors",
   "t": "지역별 특색"
  },
+ "ea615953baa3": {
+  "en": "Official ID and proof of citizenship. **One badge per soul.** Made of greenish **soul wood**; four corner balls (iron for citizens, or your adventurer rank's ball, starting at pearl). Front: name, city, guild. A thermometer-like gauge shows your current **Soul Energy**, visible only to you (your blood and ground nari are sealed inside). Back: the Forway logo. Smells of burnt wood when new.",
+  "t": "공식 신분증이자 시민권의 증명. **영혼 하나에 신분패 하나.** 초록빛이 도는 **영혼나무**로 만들며, 네 귀퉁이에 볼이 박혀 있다(시민은 철, 모험가는 자기 등급의 볼로 펄부터 시작). 앞면: 이름, 도시, 길드. 온도계 같은 눈금이 현재 **영혼 에너지**를 보여 주는데, 본인에게만 보인다(본인의 피와 간 나리가 안에 봉인되어 있다). 뒷면: 포웨이 로고. 새것일 때는 탄 나무 냄새가 난다."
+ },
  "ea8ca2f765fc": {
   "en": "**Ganyrami:** nobody reports anything; you sort it out yourself.",
   "t": "**가니라미:** 아무도 신고하지 않는다. 알아서 해결한다."
+ },
+ "ed4e0ab8dd68": {
+  "en": "**King-Fest:** only natural-born Darfaries; the king is healed between bouts; to take the throne you must rip out both of the king's tusks (killing him is allowed, not required).",
+  "t": "**킹 페스트:** 태생이 다르파리에스인 자만 참가한다. 왕은 시합 사이에 치료받는다. 왕좌를 차지하려면 왕의 엄니 두 개를 모두 뽑아야 한다(죽여도 되지만 꼭 그럴 필요는 없다)."
  },
  "f24af8ab3837": {
   "en": "Signed in **blood**, mixed with nari. To verify, press the signer's badge to the signature: the thumb spot lights up if it matches.",

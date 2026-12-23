@@ -19,6 +19,10 @@
   "en": "Adventurers butcher kills in the field to save on hauling. Bring back a head (or the Walking Heart stone and skull) to prove an extermination.",
   "t": "Aventureiros carneiam as presas no campo para economizar no transporte. Traga uma cabeça (ou a pedra Walking Heart e o crânio) para provar um extermínio."
  },
+ "1e9d26030162": {
+  "en": "**Monica Swarm** — what you get when Monica butterflies find something big that died out on the lower plains. They gather on the corpse and can devour the whole thing in a few hours, depending on how big the swarm is. Beautiful from afar, gruesome up close, and worth nothing to anyone. The swarm that warns you a storm is coming isn't them: that's the **Cinikas** (see Fauna & Flora).",
+  "t": "**Monica Swarm** — o que acontece quando borboletas Monica acham algo grande que morreu nas planícies baixas. Elas se juntam no cadáver e podem devorar a coisa toda em poucas horas, dependendo do tamanho do enxame. Lindo de longe, medonho de perto, e não vale nada para ninguém. O enxame que avisa que vem tempestade não são elas: são os **Cinikas** (veja Fauna e flora)."
+ },
  "239c7830c1b2": {
   "en": "**White Roundies** — intelligent seal-like mammals from Whiteland that visit northern shores every winter. Play fetch, rub their bellies (they purr through neck tentacles), and trade them good food for what they find on the sea floor — gold or a half-eaten fish.",
   "t": "**White Roundies** — mamíferos inteligentes parecidos com focas, de Whiteland, que visitam as costas do norte todo inverno. Brinque de buscar, faça carinho na barriga deles (eles ronronam pelos tentáculos do pescoço) e troque boa comida pelo que eles acharem no fundo do mar — ouro ou um peixe meio comido."
@@ -51,6 +55,10 @@
   "en": "Defensive",
   "t": "Defensivas"
  },
+ "748e8c06cef9": {
+  "en": "**Big Winga** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — giant intelligent Wingas made by the Buhraies; scientists brawl over whether they're a race. Hunted almost to extinction for their meat and feathers. Families who stole eggs now get rich selling Big Winga gel. A tamed one (~1 sapphire; an egg is ~1 aquamarine, if you can find one) is a long-lived companion. They make light, sense life, and raise air shields. The \"Big Wingas\" at embassies are guards wearing gel.",
+  "t": "**Big Winga** ([arte](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — Wingas gigantes e inteligentes criados pelos buhraies; cientistas brigam para decidir se são uma raça. Caçados quase até a extinção pela carne e pelas penas. Famílias que roubaram ovos agora enriquecem vendendo gel de Big Winga. Um domado (~1 sapphire; um ovo custa ~1 aquamarine, se você achar um) é um companheiro de vida longa. Produzem luz, sentem a vida e erguem escudos de ar. Os «Big Wingas» das embaixadas são guardas usando gel."
+ },
  "8c4d38b077d8": {
   "en": "Beasts",
   "t": "Bestas"
@@ -71,10 +79,6 @@
   "en": "**Trunk People** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Trunk%20People.png)) — four-armed living tree branches (technically parasites) in the south-west forests. Monkey-smart, deaf, recognize faces, talk in colored light. Their arms burn with adjustable colored flames and blinding flashes. Freeish uses them as street lights and guards; some perform in shows. Enough angry ones can burn a town down.",
   "t": "**Trunk People** ([arte](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Trunk%20People.png)) — galhos de árvore vivos de quatro braços (tecnicamente parasitas) nas florestas do sudoeste. Espertos como macacos, surdos, reconhecem rostos e falam com luz colorida. Os braços ardem com chamas coloridas ajustáveis e clarões ofuscantes. Freeish os usa como postes de luz e guardas; alguns se apresentam em shows. Uma quantidade suficiente deles irritada pode queimar uma cidade inteira."
  },
- "cd3d211dbdb8": {
-  "en": "**Monica Swarm** — what you get when Monika butterflies find something big that died out on the lower plains. They gather on the corpse and can devour the whole thing in a few hours, depending on how big the swarm is. Beautiful from afar, gruesome up close, and worth nothing to anyone. The swarm that warns you a storm is coming isn't them: that's the **Cinikas** (see Fauna & Flora).",
-  "t": "**Monica Swarm** — o que acontece quando borboletas Monika acham algo grande que morreu nas planícies baixas. Elas se juntam no cadáver e podem devorar a coisa toda em poucas horas, dependendo do tamanho do enxame. Lindo de longe, medonho de perto, e não vale nada para ninguém. O enxame que avisa que vem tempestade não são elas: são os **Cinikas** (veja Fauna e flora)."
- },
  "cf9e18691e3c": {
   "en": "Amicable",
   "t": "Amigáveis"
@@ -86,10 +90,6 @@
  "d83a60c00aa1": {
   "en": "**Walking Flesh** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Walking%20Flesh.png)) — undead of any species, leftovers of Walking Heart experiments in **Bahyum**. They share a hive mind, regenerate slowly, don't rot, decompose what they touch, and steal soul energy. Away from the castle some rampage, some idle, a few are docile.",
   "t": "**Walking Flesh** ([arte](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Walking%20Flesh.png)) — mortos-vivos de qualquer espécie, restos dos experimentos com Walking Heart em **Bahyum**. Compartilham uma mente coletiva, regeneram devagar, não apodrecem, decompõem o que tocam e roubam energia da alma. Longe do castelo, alguns saem destruindo tudo, outros ficam parados, e uns poucos são dóceis."
- },
- "dd39dae79705": {
-  "en": "**Big Winga** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — giant intelligent Wingas made by the Buhraies; scientists brawl over whether they're a race. Hunted almost to extinction for their meat and feathers. Families who stole eggs now get rich selling Big Winga gel. A tamed one (~1 aquamarine, if you can find one) is a long-lived companion. They make light, sense life, and raise air shields. The \"Big Wingas\" at embassies are guards wearing gel.",
-  "t": "**Big Winga** ([arte](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — Wingas gigantes e inteligentes criados pelos buhraies; cientistas brigam para decidir se são uma raça. Caçados quase até a extinção pela carne e pelas penas. Famílias que roubaram ovos agora enriquecem vendendo gel de Big Winga. Um domado (~1 aquamarine, se você achar um) é um companheiro de vida longa. Produzem luz, sentem a vida e erguem escudos de ar. Os «Big Wingas» das embaixadas são guardas usando gel."
  },
  "e2213204ea50": {
   "en": "**Walking Flathead** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Walking%20Flathead.png)) — the leaders, maybe the physical will, of Bahyum Castle. Lion-smart, see soul energy, nearly impossible to kill, and they lay worms in living flesh. \"If you see one, you're fucked.\" Sell one corpse and you live like a king for a year.",
