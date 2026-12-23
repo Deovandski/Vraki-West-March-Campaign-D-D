@@ -62,7 +62,7 @@
       : __("Worked out from {date}, and it changes with the in-world date.", { date: VW.calendar.fmtDate(now.date, true) });
     const row = (m, i) => `<li><button data-action="mood" data-n="${i + 1}" data-focus="mood-${i + 1}" aria-pressed="${!!now && now.band === i + 1}"><b>${i + 1}</b> ${esc(m.name)}</button>
       <span>${__("<b>Inside:</b> {inside}. <b>Outside:</b> {outside}.", { inside: esc(m.inside), outside: esc(m.outside) })}</span></li>`;
-    return `<h2>${__("Today's Castle Mood")}</h2>
+    return `<h2>${__("Today's Bahyum-meter")}</h2>
       <div class="f"><span class="f-label">${__("The mood comes from")}</span>
         <div class="seg small" role="group" aria-label="${__("The mood comes from")}">${MOOD_FROM.map(([v, n]) => `<button data-action="mood-from" data-v="${v}" data-focus="mood-from-${v}" aria-pressed="${from === v}">${__(n)}</button>`).join("")}</div></div>
       <p class="small" role="status">${say}${now && now.days > 1 ? " <b>" + __("Day {n} in a row of this mood.", { n: now.days }) + "</b>" : ""}</p>

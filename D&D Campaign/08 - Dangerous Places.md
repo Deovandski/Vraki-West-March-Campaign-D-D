@@ -5,9 +5,9 @@ Special rules for the places that make West March parties famous — or dead.
 On the website's [travel map](../Maps/README.md), tick the **Danger types** layer in the map's Layers list to see where bandits or nature are the danger along each road, and how often Hash shows (its bands, 1 Most to 5 Rarest); a road circle's notes show its danger too.
 
 ## Bahyum Castle — the Castle Mood
-The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **"Today's Castle Mood"** every morning.
+The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **"Today's Bahyum-meter"** every morning.
 
-**The date sets the mood.** The castle has five moods, and each day has its own, worked out from its Vraki date by the same calculator as the #HusbandOutWorld website's Today's Castle Mood. It builds and fades over days, so a bad mood lingers. In DM mode, the website's **Campaign** page shows it for the in-world date, or for today's real date (the one on the sign at husbandoutworld.com).
+**The date sets the mood.** The castle has five moods, and each day has its own, worked out from its Vraki date by the same calculator as the #HusbandOutWorld website's Today's Bahyum-meter. It builds and fades over days, so a bad mood lingers. In DM mode, the website's **Campaign** page shows it for the in-world date, or for today's real date (the one on the sign at husbandoutworld.com).
 
 **The DM can override it.** Pick any mood on the Campaign page, and it stays until you hand it back to the date. Good reasons to: a party that fights inside makes the castle one mood worse for each day it spends there, and killing the commanders of a siege drops it to Moody.
 
