@@ -23,6 +23,10 @@
   "en": "**Endlessboil** — a forever-boiling lake on Endlessfog's mountain, made by the Buhraies to change the island's climate.",
   "t": "**エンドレスボイル** — エンドレスフォグの山にある永遠に沸き立つ湖。島の気候を変えるためにブライエスが作った。"
  },
+ "26b906f92352": {
+  "en": "**Not villages, but on the map:** Bagarisa Hut (a simple, forgotten place in the wilds), Magina Farm (don't ask) and Forway's Lighthouse (Forway's own fishing shore, on Midwater).",
+  "t": "**村ではないが、地図にはある場所：** バガリサ・ハット（荒野にある、質素で忘れられた場所）、マジナ・ファーム（聞かないこと）、フォーウェイの灯台（中の水に面した、フォーウェイ自身の釣り場の岸）。"
+ },
  "301d35755c53": {
   "en": "**Aldemeri** — once the biggest livestock and farm region of the ancients; now ruined plains with bandits, Cruros and small farming villages.",
   "t": "**アルデメリ** — かつては古代種族最大の牧畜と農業の地。今は盗賊、クルロ、小さな農村が点在する荒れた平原。"
@@ -34,10 +38,6 @@
  "3cb35e966e94": {
   "en": "**Nari Caverns** (under Blood) — home of the protected **Nari Worms**. Noise causes tremors. The **Deep Hole Chamber** is rumored to hold the Queen Nari Worm and chunks of every mineral.",
   "t": "**ナリ・カヴァーンズ**（ブラッドの地下） — 保護されている**ナリワーム**のすみか。物音で揺れが起きる。**ディープホールの間**には女王ナリワームとあらゆる鉱物の塊があるという噂だ。"
- },
- "5256fdafd57e": {
-  "en": "**Forway villages:** Lakeeye (south-east of Forway, near Likenia), Likenia (west of Northpoint; a lighthouse), Long Bridge (a very long bridge on the Forway road; elder Tomanius), **Rebula** (walled village deep in the forest; wood carver Nailah and elder Severino).\n**Freeish region:** Banhia (to-go food stalls on the Deltacross road), Fiera's Hut (an old lady's tradition of caring for every traveler; famous pies), Fork Point (river confluence), Jack Wood (earlier residents blocked roads with trees to rob wagons), Minala and New Freeish (flood every spring; houses on stilts), Old Village (very old, very inbred), Cliffbay, Cocona Island, Ganyrami Bay and Winga Beak (lighthouses), Bagarisa Hut, Magina Farm (don't ask).\n**By Sweetlake:** Byblood and Bysun, Sweetlake's two shore villages, the connecting points between the road and the lake's islands (Byblood toward Blood, where the road to Blood crosses the lake; Bysun on the other side, toward Sundeath; see Cities).\n**Gandew region:** Broken Tip (near Flatland; once a bandit nest flattened by adventurers. Its bandits weren't special or big, and worked Flatland, Sundeath and the roads into Forway, but adventurers still gloat about it).\n**Tolerideme region:** Bahyum village (castle mood tracker), Broken Redtree (north; walled with fost-stone-paralyzed Wood People), and fourteen vassal villages that act as extensions of the kingdom: Tobame, Tocame, Todame, Tofame, Togame, Tohame, Tojame, Tolame, Tomame, Toname, Topame, Torame, Tosame, Totame. Totame was the Fallen Tree's HQ until Forway took it over.\n**Sanbi region:** Fostwater (harbor water glows when salt and fresh water mix), Fastwater, Northpoint, Saltwater, Rich Island and Foggy Point (lighthouses), Fishing Tree, Dead Fish, Sanbi East (the Smith father and son are terrible at their job), Green Sea (chief Tupinamba, old and blunt: if he says it's shit, it is), Depoint (chief Manbola, chill old lady), Otherside (on the island across the bay), Sandwich (nobody knows why it's called that).",
-  "t": "**フォーウェイの村：** レイクアイ（フォーウェイの南東、リケニアの近く）、リケニア（ノースポイントの西。灯台がある）、ロング・ブリッジ（フォーウェイ街道にあるとても長い橋。長老トマニウス）、**レブラ**（森の奥にある壁に囲まれた村。木彫り職人のナイラと長老のセヴェリーノ）。\n**フリーイッシュ地方：** バニア（デルタクロス街道沿いの持ち帰り屋台）、フィエラズ・ハット（旅人みんなの世話をする老婦人の伝統。パイが有名）、フォーク・ポイント（川の合流点）、ジャック・ウッド（昔の住人が木で道をふさいで荷馬車を襲った）、ミナラとニュー・フリーイッシュ（毎年春に水没する。高床式の家）、オールド・ヴィレッジ（とても古く、とても近親婚が多い）、クリフベイ、ココナ島、ガニラミ湾とウィンガ・ビーク（灯台）、バガリサ・ハット、マジナ・ファーム（聞かないこと）。\n**スイートレイクのそば：** バイブラッドとバイサン。スイートレイクの岸にある二つの村で、道と湖の島々を結ぶ（バイブラッドはブラッド側で、ブラッドへの道がここで湖を渡る。バイサンは反対側、サンデス寄り。都市を参照）。\n**ガンデュー地方：** ブロークン・ティップ（フラットランドの近く。かつての盗賊の巣で、冒険者に潰された。盗賊たちは特別でも大きくもなく、フラットランド、サンデス、フォーウェイへの道で活動していたが、冒険者は今も自慢している）。\n**トレリデメ地方：** バヒュム村（城の機嫌の掲示板）、ブロークン・レッドツリー（北。フォストストーンで麻痺させたウッドピープルを壁にしている）、そして王国の延長として働く十四の属村：トバメ、トカメ、トダメ、トファメ、トガメ、トハメ、トジャメ、トラメ、トマメ、トナメ、トパメ、トラーメ、トサメ、トタメ。トタメはフォーウェイに奪われるまでフォールンツリーの本拠地だった。\n**サンビ地方：** フォストウォーター（海水と淡水が混ざると港の水が光る）、ファストウォーター、ノースポイント、ソルトウォーター、リッチ島とフォギー・ポイント（灯台）、フィッシング・ツリー、デッド・フィッシュ、サンビ・イースト（スミス親子は仕事がひどく下手）、グリーン・シー（族長トゥピナンバ。年寄りで歯に衣着せない。彼がクソだと言えばクソだ）、デポイント（族長マンボラ。のんびりした老婦人）、アザーサイド（湾の向こうの島）、サンドイッチ（なぜそう呼ばれるのか誰も知らない）。"
  },
  "5ed08b267d5f": {
   "en": "Villages",
@@ -51,6 +51,10 @@
   "en": "**Lishin** — the old Lishies city under Forway: an ancient four-story building, an ancient plaza, fighting pits (some flooded, some still used \"the Lishin way\").",
   "t": "**リシン** — フォーウェイの地下にある古いリシエスの都市。古代の四階建ての建物、古代の広場、闘技の穴（水没したものもあれば、今も「リシン流」で使われているものもある）。"
  },
+ "77d3f926985b": {
+  "en": "**Bahyum Castle** — the Buhraies' greatest research station, built to be an automated army factory. It never stopped working. A \"moody\" ruin full of undead (Walking Flesh, Walking Skin, Walking Flatheads); new rooms appear now and then, as if the castle were alive. The village of **Bahyum** next door posts a daily **\"Today's Bahyum-meter\"** tracker, from Good Mood through Restless, Moody and Bad Mood to Furious. When the mood maxes out, undead spill onto the plains and every adventurer is called. Favorite site for adventurers, bandits and researchers. Also called **Moody Castle**; its bandits are Wood People bandits (see Factions).",
+  "t": "**バヒュム城** — ブライエス最大の研究施設で、自動で軍隊を作る工場として建てられた。一度も止まったことがない。アンデッド（ウォーキング・フレッシュ、ウォーキング・スキン、ウォーキング・フラットヘッズ）だらけの「気分屋」の遺跡で、ときどき新しい部屋が現れる。まるで城が生きているかのように。隣の**バヒュム**村は毎日 **「今日のバヒュムメーター」** を掲示し、上機嫌から、落ち着かない、不機嫌、機嫌が悪い、そして激怒までを示す。機嫌が最大になるとアンデッドが平原にあふれ出し、すべての冒険者が招集される。冒険者、盗賊、研究者に人気の場所。**気分屋の城**とも呼ばれ、ここの盗賊はウッドピープルの盗賊団だ（派閥を参照）。"
+ },
  "7c90c0b81cdf": {
   "en": "**Buhraies Plains** (the plateau north-east of Forway) — a 2 km-high cliff-plateau raised by the Buhraies; erosion doesn't touch it, soul energy does. Covered in pink-red **Wood People** forests. The **East Dip** collapsed long ago (how humans escaped); the **South Dip** road was blown up in 572 A.G. New roads were built into the cliff side near the old ones; the Forway to Bahyum road climbs it.",
   "t": "**ブライエス平原**（フォーウェイの北東の台地） — ブライエスが持ち上げた高さ2 kmの断崖台地。浸食は受けないが、魂のエネルギーは効く。ピンクがかった赤の**ウッドピープル**の森に覆われている。**イースト・ディップ**はずっと昔に崩れた（人間が逃げた道だ）。**サウス・ディップ**の道は572 A.G.に爆破された。古い道の近くの崖に新しい道が造られ、フォーウェイからバヒュムへの道はそこを登る。"
@@ -58,6 +62,10 @@
  "82583182a1a4": {
   "en": "Roads",
   "t": "街道"
+ },
+ "90ede165a9f0": {
+  "en": "**Sunpathing** — the way stations on the desert roads between Gandew, Flatland and Sundeath: seven towers. You reach one, see the next one's signal fire by night or mirror flash by day, and push on. The long last leg to Flatland has no tower, and it's the dangerous one.",
+  "t": "**サンパシング** — ガンデュー、フラットランド、サンデスを結ぶ砂漠の道の中継所で、七つの塔からなる。ひとつにたどり着いたら、夜は次の塔の合図の火、昼は鏡のきらめきを見つけて、先へ進む。フラットランドへの長い最後の区間には塔がなく、そこが危険な道のりだ。"
  },
  "945bc115b0ea": {
   "en": "**Sweetlake Sweet Sting Nest** — an island of giant bee nests and huge flowers. Deadly unless you wear a Sweet Sting costume.",
@@ -71,6 +79,10 @@
   "en": "Main roads link Forway to Sanbi (via Long Bridge), to Deltacross and Freeish, to Flatland and the desert, and up the plateau to Tolerideme. Off-road travel through forests, swamps, desert and the plateau is slower and far more dangerous. The **Blue Wozens** rob travelers on the Forway–Sanbi road; the **Wood People** bandits block roads around Tolerideme with herded trees.",
   "t": "主要な街道はフォーウェイとサンビ（ロング・ブリッジ経由）、デルタクロスとフリーイッシュ、フラットランドと砂漠を結び、台地を登ってトレリデメへ通じる。森、沼、砂漠、台地を街道から外れて進むのは遅く、はるかに危険だ。**ブルーウォゼンズ**はフォーウェイ～サンビ街道で旅人を襲い、盗賊団**ウッドピープル**は追い立てた木でトレリデメ周辺の道をふさぐ。"
  },
+ "acefae235076": {
+  "en": "**Forway villages:** Lakeeye (south-east of Forway, near Likenia), Likenia (west of Northpoint; a lighthouse), Long Bridge (a very long bridge on the Forway road; elder Tomanius), **Rebula** (walled village deep in the forest; wood carver Nailah and elder Severino).\n**Freeish region:** Banhia (to-go food stalls on the Deltacross road), Fiera's Hut (an old lady's tradition of caring for every traveler; famous pies), Fork Point (river confluence), Jack Wood (earlier residents blocked roads with trees to rob wagons), Minala and New Freeish (flood every spring; houses on stilts), Old Village (very old, very inbred), Cliffbay, Cocona Island, Ganyrami Bay and Winga Beak (lighthouses), Midridge (north-west of Freeish; nothing special, but a good place for fishing enthusiasts).\n**By Sweetlake:** Byblood and Bysun, Sweetlake's two shore villages, the connecting points between the road and the lake's islands (Byblood toward Blood, where the road to Blood crosses the lake; Bysun on the other side, toward Sundeath; see Cities).\n**Gandew region:** Broken Tip (near Flatland; once a bandit nest flattened by adventurers. Its bandits weren't special or big, and worked Flatland, Sundeath and the roads into Forway, but adventurers still gloat about it).\n**Tolerideme region:** Bahyum village (castle mood tracker), Broken Redtree (north; walled with fost-stone-paralyzed Wood People), and fourteen vassal villages that act as extensions of the kingdom: Tobame, Tocame, Todame, Tofame, Togame, Tohame, Tojame, Tolame, Tomame, Toname, Topame, Torame, Tosame, Totame. Totame was the Fallen Tree's HQ until Forway took it over.\n**Sanbi region:** Fostwater (harbor water glows when salt and fresh water mix), Fastwater, Northpoint, Saltwater, Rich Island and Foggy Point (lighthouses), Fishing Tree, Dead Fish, Sanbi East (the Smith father and son are terrible at their job), Green Sea (chief Tupinamba, old and blunt: if he says it's shit, it is), Depoint (chief Manbola, chill old lady), Otherside (on the island across the bay), Sandwich (nobody knows why it's called that), River Court (east of Sanbi; a courtyard so famous nobody remembers the village's own name).",
+  "t": "**フォーウェイの村：** レイクアイ（フォーウェイの南東、リケニアの近く）、リケニア（ノースポイントの西。灯台がある）、ロング・ブリッジ（フォーウェイ街道にあるとても長い橋。長老トマニウス）、**レブラ**（森の奥にある壁に囲まれた村。木彫り職人のナイラと長老のセヴェリーノ）。\n**フリーイッシュ地方：** バニア（デルタクロス街道沿いの持ち帰り屋台）、フィエラズ・ハット（旅人みんなの世話をする老婦人の伝統。パイが有名）、フォーク・ポイント（川の合流点）、ジャック・ウッド（昔の住人が木で道をふさいで荷馬車を襲った）、ミナラとニュー・フリーイッシュ（毎年春に水没する。高床式の家）、オールド・ヴィレッジ（とても古く、とても近親婚が多い）、クリフベイ、ココナ島、ガニラミ湾とウィンガ・ビーク（灯台）、ミッドリッジ（フリーイッシュの北西。特別なものはないが、釣り好きにはいい場所）。\n**スイートレイクのそば：** バイブラッドとバイサン。スイートレイクの岸にある二つの村で、道と湖の島々を結ぶ（バイブラッドはブラッド側で、ブラッドへの道がここで湖を渡る。バイサンは反対側、サンデス寄り。都市を参照）。\n**ガンデュー地方：** ブロークン・ティップ（フラットランドの近く。かつての盗賊の巣で、冒険者に潰された。盗賊たちは特別でも大きくもなく、フラットランド、サンデス、フォーウェイへの道で活動していたが、冒険者は今も自慢している）。\n**トレリデメ地方：** バヒュム村（城の機嫌の掲示板）、ブロークン・レッドツリー（北。フォストストーンで麻痺させたウッドピープルを壁にしている）、そして王国の延長として働く十四の属村：トバメ、トカメ、トダメ、トファメ、トガメ、トハメ、トジャメ、トラメ、トマメ、トナメ、トパメ、トラーメ、トサメ、トタメ。トタメはフォーウェイに奪われるまでフォールンツリーの本拠地だった。\n**サンビ地方：** フォストウォーター（海水と淡水が混ざると港の水が光る）、ファストウォーター、ノースポイント、ソルトウォーター、リッチ島とフォギー・ポイント（灯台）、フィッシング・ツリー、デッド・フィッシュ、サンビ・イースト（スミス親子は仕事がひどく下手）、グリーン・シー（族長トゥピナンバ。年寄りで歯に衣着せない。彼がクソだと言えばクソだ）、デポイント（族長マンボラ。のんびりした老婦人）、アザーサイド（湾の向こうの島）、サンドイッチ（なぜそう呼ばれるのか誰も知らない）、リバー・コート（サンビの東。中庭があまりに有名で、村の本当の名前を誰も覚えていない）。"
+ },
  "ad37b82c14d9": {
   "en": "**Old Fuhrair ruins** (under the mining town) — old Fuhraies traps still trigger.",
   "t": "**オールド・フライアの遺跡**（鉱山町の地下） — 古いフライエスの罠が今も作動する。"
@@ -78,10 +90,6 @@
  "ae3e04f9b2ea": {
   "en": "Every coast is dotted with fost-stone lighthouses (pump salt water onto the stone and it glows). Keeping them is classic Pearl work — boring, and every so often dangerous.",
   "t": "どの海岸にもフォストストーンの灯台が点在している（石に海水をくみ上げると光る）。その管理はパールの定番の仕事 — 退屈で、ときどき危険だ。"
- },
- "be613a2133cc": {
-  "en": "**Bahyum Castle** — the Buhraies' greatest research station, built to be an automated army factory. It never stopped working. A \"moody\" ruin full of undead (Walking Flesh, Walking Skin, Walking Flatheads); new rooms appear now and then, as if the castle were alive. The village of **Bahyum** next door posts a daily **\"Today's Castle Mood\"** tracker. When the mood maxes out, undead spill onto the plains and every adventurer is called. Favorite site for adventurers, bandits and researchers. Also called **Moody Castle**; its bandits are Wood People bandits (see Factions).",
-  "t": "**バヒュム城** — ブライエス最大の研究施設で、自動で軍隊を作る工場として建てられた。一度も止まったことがない。アンデッド（ウォーキング・フレッシュ、ウォーキング・スキン、ウォーキング・フラットヘッズ）だらけの「気分屋」の遺跡で、ときどき新しい部屋が現れる。まるで城が生きているかのように。隣の**バヒュム**村は毎日 **「今日の城の機嫌」** を掲示している。機嫌が最大になるとアンデッドが平原にあふれ出し、すべての冒険者が招集される。冒険者、盗賊、研究者に人気の場所。**気分屋の城**とも呼ばれ、ここの盗賊はウッドピープルの盗賊団だ（派閥を参照）。"
  },
  "ca7e68d3c8ef": {
   "en": "**Hifuna** (row 1–2 across the north) — an irradiated wasteland made by Finaies meteors. Everything that lives there mutates into a bigger, nastier \"Hash\" version, and nothing there is safe to eat. The radiation also leeched into the ocean, mostly east of Hifuna, and spread through the ecosystem; with nobody controlling who goes in or out, Hash animals and plants turn up far from it, more rarely the farther away. **Walking Heart** stones grow here. Exile destination for the worst criminals.",
@@ -98,10 +106,6 @@
  "f033133bd5eb": {
   "en": "**Fuhrair** — the largest Fuhraies city, basically abandoned and bitterly cold, though about 2,500 people still live there. Doorless snow houses linked by tunnels; Forway science stations hidden around. Valuables and dangers for those who climb. Its beasts keep to the cold, as if guarding something, and Hash develops more in this strange land.",
   "t": "**フライア** — フライエス最大の都市。ほぼ打ち捨てられ、ひどく寒いが、今も約2,500人が住んでいる。扉のない雪の家々がトンネルでつながり、フォーウェイの科学観測所があちこちに隠されている。登る者を宝と危険が待つ。魔獣は何かを守るように寒さの中にとどまり、この奇妙な土地ではハッシュがより育ちやすい。"
- },
- "f0fa842243cd": {
-  "en": "**Desert outposts** — the abandoned watchtowers dotting the desert between Gandew, Flatland and Sundeath.",
-  "t": "**砂漠の前哨地** — ガンデュー、フラットランド、サンデスの間の砂漠に点在する、打ち捨てられた見張り塔。"
  },
  "f27bf2412741": {
   "en": "**Whiteland** (south pole) — home of the White Roundies. Nobody goes unless they're running from everyone.",

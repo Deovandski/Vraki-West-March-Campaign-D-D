@@ -11,10 +11,6 @@
   "en": "**Kaiana Forway Cliff-Jumper** (1014) — calls herself the \"Quick-Witted White Caster\" (QWWC is sewn on her uniform); everyone else calls her the \"Angry White Caster with Double D\". Loud, drunk, punctual, reliable; parties tend to disband around her.",
   "t": "**カイアナ・フォーウェイ・クリフ・ジャンパー**（1014） — 自称「クイック・ウィッテッド・ホワイト・キャスター」（制服にQWWCと縫いつけてある）。ほかの皆からは「アングリー・ホワイト・キャスター・ウィズ・ダブルD」と呼ばれている。うるさくて酔っぱらいだが、時間に正確で頼りになる。彼女の周りではパーティーが解散しがちだ。"
  },
- "1d594ae5f462": {
-  "en": "**Maicon Crossroads Black-Dove** (1011) — frequents every illegal establishment and holds blackmail on everyone. Ruffle him and the dirt flies all the way to Newland.",
-  "t": "**マイコン・クロスロード・ブラック・ダヴ**（1011） — あらゆる違法な店に出入りし、全員の弱みを握っている。怒らせれば、汚い話がニューランドまで飛び散る。"
- },
  "1ec59d42d7b9": {
   "en": "Sundeath",
   "t": "サンデス"
@@ -79,10 +75,6 @@
   "en": "**King Itagiba Sanbi Royal** (994) — approachable king who stops to drink with anyone having fun. Explored the world in his youth (maybe left a few kids). Do not mess with his daughters.",
   "t": "**イタジバ・サンビ・ロイヤル王**（994） — 楽しんでいる人がいれば誰とでも足を止めて飲む、気さくな王。若い頃に世界を旅した（子どもを何人か残してきたかもしれない）。娘たちに手を出してはいけない。"
  },
- "6087bc06f7d5": {
-  "en": "**Kiko Sanbi Half-Cruro** (1018) — Cruro entrepreneur who founded the Half-Cruro guild. His assistant **Zico** (1023) walks Sanbi every day scribbling in a journal to chat; \"you haven't been to Sanbi until you've said hi to Zico\".",
-  "t": "**キコ・サンビ・ハーフ・クルロ**（1018） — ハーフ・クルロギルドを創設したクルロの起業家。助手の**ジコ**（1023）は毎日サンビを歩き回り、人と話すために日誌に書き込みをしている。「ジコに挨拶するまではサンビに行ったとは言えない」。"
- },
  "726b661388fa": {
   "en": "**Francisco Forway Tea-Drinkers** (857) — Darfaries who lost his family in a Gandew dungeon party, hit bottom, and found a family in the Tea-Drinkers guild. Father of **Takeo** (969), a curt, quiet giant (human, though he looks Darfaries). He's polite up to a point, but he has a dark side: he \"questions\" suspects with a finger-clipping tool.",
   "t": "**フランシスコ・フォーウェイ・ティー・ドリンカーズ**（857） — ガンデューのダンジョン・パーティーで家族を失い、どん底に落ち、ティー・ドリンカーズギルドに新しい家族を見つけたダルファリエス。**タケオ**（969）の父。タケオは無愛想で無口な大男（ダルファリエスに見えるが人間）。ある程度までは礼儀正しいが、暗い一面がある。容疑者を指を切る道具で「尋問」するのだ。"
@@ -111,6 +103,10 @@
   "en": "**Jimmie Tolerideme Whoop-Ass** (997) — the Booze King: decisive, well connected, always reeking of booze, often found in a pile of big women. His recipe made his family rich. Partners **Kianna** (1004; ambitious, gullible to flattery) and **Isabel** (1011; the one who fixes their messes); kids **Ariana** (1034; hothead), **Amelia** (1036; laid-back, many friends) and **Brandi** (1039).",
   "t": "**ジミー・トレリデメ・フープアス**（997） — 酒の王。決断力があり、顔が広く、いつも酒臭く、大柄な女たちの山に埋もれているのをよく見かける。彼のレシピが一族を金持ちにした。パートナーは**キアナ**（1004。野心家で、お世辞にころりと乗せられる）と**イサベル**（1011。二人の尻ぬぐいをする役）。子どもは**アリアナ**（1034。かっとなりやすい）、**アメリア**（1036。のんびり屋で友達が多い）、**ブランディ**（1039）。"
  },
+ "95b31ff3b8db": {
+  "en": "**Maicon Forway Black-Dove** (1011) — frequents every illegal establishment and holds blackmail on everyone. Ruffle him and the dirt flies all the way to Newland.",
+  "t": "**マイコン・フォーウェイ・ブラック・ダヴ**（1011） — あらゆる違法な店に出入りし、全員の弱みを握っている。怒らせれば、汚い話がニューランドまで飛び散る。"
+ },
  "96f4b2f66f2b": {
   "en": "Tolerideme",
   "t": "トレリデメ"
@@ -138,6 +134,10 @@
  "d1aba74e4330": {
   "en": "**Ryo Flatland Long-Blue** (974) — wealthy Wozefaries merchant drowning in debt: \"Gotta spend someone else's balls to make yourself some balls!\"",
   "t": "**リョウ・フラットランド・ロング・ブルー**（974） — 借金に溺れている裕福なウォゼファリエスの商人。「自分のボールを稼ぐには、他人のボールを使わなきゃな！」"
+ },
+ "d5711be0d009": {
+  "en": "**Kiko Sanbi Half-Cruro** (995) — Cruro entrepreneur who founded the Half-Cruro guild. His assistant **Zico** (1000) walks Sanbi every day scribbling in a journal to chat; \"you haven't been to Sanbi until you've said hi to Zico\".",
+  "t": "**キコ・サンビ・ハーフ・クルロ**（995） — ハーフ・クルロギルドを創設したクルロの起業家。助手の**ジコ**（1000）は毎日サンビを歩き回り、人と話すために日誌に書き込みをしている。「ジコに挨拶するまではサンビに行ったとは言えない」。"
  },
  "d9874cbb84e1": {
   "en": "**Rebula village** — wood carver **Nailah** (1015), stern elder **Severino** (1007), dreamy son **Vitor** (1025).",

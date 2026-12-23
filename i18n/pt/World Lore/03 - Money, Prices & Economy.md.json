@@ -3,10 +3,6 @@
   "en": "Taxes",
   "t": "Impostos"
  },
- "017264cd974e": {
-  "en": "**Tolerideme region** (Tolerideme, Waterfall, Wingarest; it ends right at the cliff, so not Tastyleaf): Domar Carbey, Wood People goods, Wingas, booze.",
-  "t": "**Região de Tolerideme** (Tolerideme, Waterfall, Wingarest; termina bem no penhasco, então Tastyleaf não): Domar Carbey, produtos de Wood People, Wingas, bebida."
- },
  "041b46bb9c49": {
   "en": "base unit",
   "t": "unidade base"
@@ -39,6 +35,10 @@
   "en": "Ice preserver (fridge): 1 amethyst (wood/clay) or 1 aquamarine (iron)",
   "t": "Conservador de gelo (geladeira): 1 amethyst (madeira/argila) ou 1 aquamarine (ferro)"
  },
+ "16dcf2b5ad89": {
+  "en": "**Late?** They go after your family, and hold them until every shark is paid.",
+  "t": "**Atrasou?** Eles vão atrás da sua família e ficam com ela até todos os agiotas serem pagos."
+ },
  "1978800c25f3": {
   "en": "Deltacross ferry: 2 per person, and 15 per wagon on a private wagon (a shared wagon's fare covers its crossing; Deovandski, 2026-12-22) · Waterfall elevator: 20 per person (double for Darfaries and the very fat, Sorefaries ride free), 1 per 3 kg cargo",
   "t": "Balsa de Deltacross: 2 por pessoa, e 15 por carroça numa carroça particular (a tarifa de uma carroça compartilhada já cobre a travessia; Deovandski, 2026-12-22) · Elevador de Waterfall: 20 por pessoa (o dobro para Darfaries e os muito gordos; Sorefaries sobem de graça), 1 a cada 3 kg de carga"
@@ -51,10 +51,6 @@
   "en": "Ink: black 5, yellow 11, red 11, white (Cruro coral) 10, pink (Wood People sap) 15, blue (lapis) 28",
   "t": "Tinta: preta 5, amarela 11, vermelha 11, branca (coral de Cruro) 10, rosa (seiva de Wood People) 15, azul (lápis-lazúli) 28"
  },
- "249069b6442a": {
-  "en": "Custom/good gear, a young tamed Egua, a tamed Big Winga, guarded travel, fancy hotels, fundamental school, some people's life savings",
-  "t": "Equipamento bom ou sob medida, um Egua jovem domado, um Big Winga domado, viagem com escolta, hotéis chiques, escola fundamental, as economias de uma vida de algumas pessoas"
- },
  "2a9913e65d85": {
   "en": "Trade regions",
   "t": "Regiões comerciais"
@@ -63,9 +59,9 @@
   "en": "50 pearls",
   "t": "50 pearls"
  },
- "4143da8a7d88": {
-  "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, but interest is added daily: about 7% a day around Sanbi, more the farther you go. Deadlines are short, and the debt is paid to a shark in the region it was taken in.",
-  "t": "Agiotas são credores particulares que se acham onde quer que haja um mercado (muitas vezes gente de facções). Emprestam mais que Forway e não fazem perguntas, mas os juros são somados todo dia: cerca de 7% ao dia nos arredores de Sanbi, mais quanto mais longe você for. Os prazos são curtos, e a dívida é paga a um agiota da região onde foi feita."
+ "33352ae80fa5": {
+  "en": "**What a day looks like:** a Gyut berry picker earns about **1 pearl per kg** (30–60 minutes of work). A newcomer working a 12-hour day might spend 5 pearls on dinner and cheap beer and save the rest: a hostel bed (about 10) takes nearly a whole day's pay. **Gyut** is what the pearl is anchored to: 1 pearl a kg.",
+  "t": "**Como é um dia:** um colhedor de frutinhas Gyut ganha cerca de **1 pearl por kg** (30–60 minutos de trabalho). Um recém-chegado que trabalha 12 horas pode gastar 5 pearls com jantar e cerveja barata e guardar o resto: uma cama de albergue (cerca de 10) leva quase o pagamento de um dia inteiro. O **Gyut** é a âncora da pearl: 1 pearl por kg."
  },
  "41defc8c87ed": {
   "en": "**Writing**",
@@ -74,14 +70,6 @@
  "444008bcfcc9": {
   "en": "Beer mug: 15 / 20 / 28 / 35 / 3 amethysts / 5 aquamarines",
   "t": "Caneca de cerveja: 15 / 20 / 28 / 35 / 3 amethysts / 5 aquamarines"
- },
- "48f286b4e8d5": {
-  "en": "**What a day looks like:** a Gyut berry picker earns about **1 pearl per kg** (30–60 minutes of work). A newcomer working a 12-hour day might spend 5 pearls on dinner and cheap beer, 5 on a hostel bed, and save 2. **Carbey** grass sets the base value of a pearl.",
-  "t": "**Como é um dia:** um colhedor de frutinhas Gyut ganha cerca de **1 pearl por kg** (30–60 minutos de trabalho). Um recém-chegado que trabalha 12 horas pode gastar 5 pearls com jantar e cerveja barata, 5 com uma cama de albergue e guardar 2. O capim **Carbey** define o valor base de uma pearl."
- },
- "49fa995e836d": {
-  "en": "An adult tamed Egua, property, founding a guild, lifelong contracts, specialized school",
-  "t": "Um Egua adulto domado, um imóvel, fundar uma guilda, contratos vitalícios, escola especializada"
  },
  "4c94f74f53b2": {
   "en": "Balls (the common currency)",
@@ -103,17 +91,9 @@
   "en": "What it buys",
   "t": "O que compra"
  },
- "5881861724d4": {
-  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds). Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
-  "t": "Qualquer embaixada serve de banco. Forway paga mais ou menos meio por cento ao mês sobre as bolas guardadas nela, sem taxa e sem limite (menos bolas com você para os bandidos roubarem); o dinheiro sacado fica pronto naquela embaixada cerca de dois dias depois. Há empréstimos (as taxas variam para indivíduos e guildas). O **depósito** da embaixada entrega em qualquer outra embaixada — devagar, mas é o lugar mais seguro para guardar suas coisas."
- },
  "59436f85e4e6": {
   "en": "Tibou soap ~5 · Bagarisa-fur toothbrush ~12 · Toothpaste ~9 · Water pull-gate handle ~20",
   "t": "Sabão Tibou ~5 · Escova de dentes de pelo de Bagarisa ~12 · Pasta de dentes ~9 · Puxador de comporta de água ~20"
- },
- "5ec91c2ba6f6": {
-  "en": "**Gandew region** (Gandew, Flatland, Sundeath): minerals, Wooly products, chitin.",
-  "t": "**Região de Gandew** (Gandew, Flatland, Sundeath): minérios, produtos de Wooly, quitina."
  },
  "5ee4372b72cb": {
   "en": "**Aquamarine**",
@@ -163,9 +143,9 @@
   "en": "Lunar mapping: 20",
   "t": "Mapeamento lunar: 20"
  },
- "942f15116991": {
-  "en": "Hostel bed: ~5 · Cheap meal + beer: ~5 · Bread bowl (eat it, then give it to the poor): 0–2",
-  "t": "Cama de albergue: ~5 · Refeição barata + cerveja: ~5 · Tigela de pão (coma, depois dê aos pobres): 0–2"
+ "98bc66231a79": {
+  "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath, Ganyrami, Cocona Island, Midridge): flora and fauna.",
+  "t": "**Região de Freeish** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath, Ganyrami, Cocona Island, Midridge): flora e fauna."
  },
  "9be133ff5aa9": {
   "en": "The treaty bans mass production of goods unless a region holds a **comparative advantage** granted by Forway (renewed every 5 years, with price ceilings and quotas). Forway sits in every region.",
@@ -175,6 +155,10 @@
   "en": "Nari bombs: 10–30 per ~100 g · Nari gels: 25–750 per ~200 g (see Nari Gels)",
   "t": "Bombas nari: 10–30 por ~100 g · Nari gels: 25–750 por ~200 g (veja Nari gels)"
  },
+ "9fc3809b0dd3": {
+  "en": "**Buying a month:** pay a fifth of what you owe and the deadline moves a month. The next time it's two fifths, then three, then four, and the rest keeps growing.",
+  "t": "**Comprar um mês:** pague um quinto do que você deve e o prazo anda um mês. Da próxima vez são dois quintos, depois três, depois quatro, e o resto continua crescendo."
+ },
  "a1664832d9a8": {
   "en": "Introduced by the Prosperity Treaty (Section 3). **Bartering between treaty citizens is illegal**; haggling is fine if the seller agrees (Toleridemians never agree). Coins are marble-sized gemstone **balls** (~2 cm) wrapped in golden metal filigree that protects the stone and stops counterfeits. Forway mints every ball; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint, and Flatland mines Amethysts.",
   "t": "Introduzidas pelo Tratado da Prosperidade (Seção 3). **O escambo entre cidadãos do tratado é ilegal**; pechinchar pode, se o vendedor topar (o povo de Tolerideme nunca topa). As moedas são **bolas** de pedra preciosa do tamanho de uma bolinha de gude (~2 cm), envoltas numa filigrana de metal dourado que protege a pedra e impede falsificações. Forway cunha todas as bolas; Gandew só lapida as bolas Sapphire e Aquamarine para a casa da moeda de Forway, e Flatland extrai Amethysts."
@@ -183,9 +167,21 @@
   "en": "The farther goods travel, the more they cost. Goods are grouped by how much distance raises their price:",
   "t": "Quanto mais longe uma mercadoria viaja, mais ela custa. As mercadorias são agrupadas pelo quanto a distância aumenta o preço:"
  },
+ "a6224cb54929": {
+  "en": "An adult tamed Egua, an adult tamed Big Winga, property, founding a guild, lifelong contracts, specialized school",
+  "t": "Um Egua adulto domado, um Big Winga adulto domado, um imóvel, fundar uma guilda, contratos vitalícios, escola especializada"
+ },
  "ae29a4aea1aa": {
   "en": "Guild registration: **1 sapphire**",
   "t": "Registro de guilda: **1 sapphire**"
+ },
+ "b2b7c51a7ce0": {
+  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds): roughly 3% interest a day on 50 to 200 pearls, with Forway taking 70% of whatever you sell until it's paid. Let one go bad and your badge is flagged, your belongings are seized, and Forway takes 90% of everything you earn. Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
+  "t": "Qualquer embaixada serve de banco. Forway paga mais ou menos meio por cento ao mês sobre as bolas guardadas nela, sem taxa e sem limite (menos bolas com você para os bandidos roubarem); o dinheiro sacado fica pronto naquela embaixada cerca de dois dias depois. Há empréstimos (as taxas variam para indivíduos e guildas): cerca de 3% de juros ao dia sobre 50 a 200 pearls, com Forway ficando com 70% de tudo o que você vender até a dívida ser paga. Se você der calote, seu distintivo é marcado, seus pertences são apreendidos e Forway fica com 90% de tudo o que você ganhar. O **depósito** da embaixada entrega em qualquer outra embaixada — devagar, mas é o lugar mais seguro para guardar suas coisas."
+ },
+ "b6c7534c4d65": {
+  "en": "Hostel bed: ~10 · Cheap meal + beer: ~5 · Bread bowl (eat it, then give it to the poor): 0–2",
+  "t": "Cama de albergue: ~10 · Refeição barata + cerveja: ~5 · Tigela de pão (coma, depois dê aos pobres): 0–2"
  },
  "b9235bd6b8fc": {
   "en": "**Sanbi region** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, Endlessboil, Sandwich, Cruro, Aldemeri): Sanbi fish, fish meal, fish oil, salt.",
@@ -195,6 +191,10 @@
   "en": "Worth",
   "t": "Valor"
  },
+ "bc5308a4da1b": {
+  "en": "**Begging by Winga mail:** a shark is tolerant at the start, but a yes only gives about 5 days, adds 10% to the debt (20% the second time, and so on), and gets harder to get.",
+  "t": "**Implorar por correio Winga:** um agiota é tolerante no começo, mas um sim só dá uns 5 dias, soma 10% à dívida (20% na segunda vez, e assim por diante) e fica cada vez mais difícil de conseguir."
+ },
  "c16544d2d14b": {
   "en": "Food and beer, a hostel bed, a wagon ride, used clothes, paper and ink, cheap gear, weak nari gels",
   "t": "Comida e cerveja, uma cama de albergue, uma viagem de carroça, roupas usadas, papel e tinta, equipamento barato, nari gels fracos"
@@ -202,6 +202,10 @@
  "c20e7dd4b491": {
   "en": "Banking",
   "t": "Bancos"
+ },
+ "c44e7bb03f50": {
+  "en": "**Gandew region** (Gandew, Flatland, Sundeath, Fuhrair, Old Fuhrair): minerals, Wooly products, chitin.",
+  "t": "**Região de Gandew** (Gandew, Flatland, Sundeath, Fuhrair, Old Fuhrair): minérios, produtos de Wooly, quitina."
  },
  "cad643bab0a2": {
   "en": "Fundamental school: ~1 aquamarine · Specialized school (4 years, Forway): 5 sapphires",
@@ -227,17 +231,25 @@
   "en": "Paper (10 sheets) ~1 · Wood People paper ~2 · Winga quill ~2 · Charcoal stick 0–2 / ~7 / refined ~30 · Journal (50 pages) ~35",
   "t": "Papel (10 folhas) ~1 · Papel de Wood People ~2 · Pena de Winga ~2 · Bastão de carvão 0–2 / ~7 / refinado ~30 · Diário (50 páginas) ~35"
  },
- "e636d6e584c3": {
-  "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath): flora and fauna.",
-  "t": "**Região de Freeish** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath): flora e fauna."
+ "e1851a410692": {
+  "en": "**Another shark** may take the debt over at a discount. Do that a few times and the sharks start to talk: it all becomes one debt that any of them collects.",
+  "t": "**Outro agiota** pode assumir a dívida com desconto. Faça isso algumas vezes e os agiotas começam a conversar: tudo vira uma dívida só, que qualquer um deles cobra."
  },
  "e99fbccadfb0": {
   "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies there in about half the days of the road",
   "t": "Correio winga para qualquer embaixada: **1 pearl** (tamanho de cartão-postal, peso máximo de 4 bolas pearl); ele voa até lá em cerca de metade dos dias da estrada"
  },
+ "eef38c7fb2a7": {
+  "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, and make it sound like no problem: 100 to 500 pearls, due in 30 days, at 4% a day around Sanbi, 4.5% around Tolerideme, 5% around Freeish and 5.5% around Gandew. It compounds. The debt is paid to a shark in the region it was taken in.",
+  "t": "Agiotas são credores particulares que se acham onde quer que haja um mercado (muitas vezes gente de facções). Emprestam mais que Forway e não fazem perguntas, e fazem parecer que não tem problema nenhum: 100 a 500 pearls, com prazo de 30 dias, a 4% ao dia nos arredores de Sanbi, 4,5% nos de Tolerideme, 5% nos de Freeish e 5,5% nos de Gandew. São juros compostos. A dívida é paga a um agiota da região onde foi feita."
+ },
  "f0124f44434c": {
   "en": "Sanbi kingdom post: 1 pearl flat",
   "t": "Correio do reino de Sanbi: 1 pearl, preço único"
+ },
+ "f36a6652c0ca": {
+  "en": "Custom/good gear, a young tamed Egua, a Big Winga egg, guarded travel, fancy hotels, fundamental school, some people's life savings",
+  "t": "Equipamento bom ou sob medida, um Egua jovem domado, um ovo de Big Winga, viagem com escolta, hotéis chiques, escola fundamental, as economias de uma vida de algumas pessoas"
  },
  "f66d6e6ccbf6": {
   "en": "Fost lamp (glows for ~a year in salt water): ~20",
@@ -246,5 +258,9 @@
  "f75c2441d72b": {
   "en": "Distance cost tiers",
   "t": "Níveis de custo por distância"
+ },
+ "fabff27f3f96": {
+  "en": "**Tolerideme region** (Tolerideme, Waterfall, Wingarest, Bahyum; it ends right at the cliff, so not Tastyleaf): Domar Carbey, Wood People goods, Wingas, booze. Tolerideme holds the advantage on beer, but Forway gave Sanbi an exemption for its own **Sanbi Beer**, for its uniqueness.",
+  "t": "**Região de Tolerideme** (Tolerideme, Waterfall, Wingarest, Bahyum; termina bem no penhasco, então Tastyleaf não): Domar Carbey, produtos de Wood People, Wingas, bebida. Tolerideme leva vantagem na cerveja, mas Forway deu a Sanbi uma isenção para a sua **Sanbi Beer**, por ela ser única."
  }
 }

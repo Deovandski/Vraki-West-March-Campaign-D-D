@@ -43,10 +43,6 @@
   "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner.",
   "t": "**旅の地図：** 拡大・移動できるウェストマーチの地図（ドラッグ、ピンチ、Ctrl＋スクロール、キーボード、全画面）、任意の二地点間のサークルを足し合わせる「どのくらい遠い？」検索、そして全ルートの表。DMモードでは、**この旅を旅のプランナーで計画する**でそのルートを旅のプランナーで開ける。"
  },
- "239d23dc7c58": {
-  "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (with the daily roll), the Inside Job Heat, faction reputation and a session log.",
-  "t": "**キャンペーン。** 作中の日付、バヒュムの城の機嫌（毎日のロールつき）、内部の手引きの警戒度、派閥ごとの評判、セッション記録。"
- },
  "240c0ac4564f": {
   "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
   "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
@@ -114,6 +110,10 @@
  "4df7a2e30816": {
   "en": "Files",
   "t": "ファイル"
+ },
+ "501446e4829f": {
+  "en": "`tools/check-site.js` — run by the **Check** workflow on every pull request: every script's syntax, every page in `content.js` and the links inside them, the files `index.html` loads, and that no page outside that list can be loaded. It fails when one is broken",
+  "t": "`tools/check-site.js` — すべてのプルリクエストで**Check**ワークフローが実行する。各スクリプトの構文、`content.js`にあるすべてのページとその中のリンク、`index.html`が読み込むファイル、そしてその一覧にないページは読み込めないことを確かめる。どれかひとつでも壊れていれば失敗する"
  },
  "530e0f040f7f": {
   "en": "`site/css/site.css` — the look",
@@ -183,10 +183,6 @@
   "en": "**Try it on your computer:** run `node site/build-llms.js` in the repo folder (it writes the three files there; git ignores them), start the local server below, and open http://localhost:8000/llms.txt. To see what a reader without JavaScript gets, turn JavaScript off for the page (in Chrome: DevTools → ⋮ → Run command → \"Disable JavaScript\") and reload. The script also lists any `.md` file that isn't in `site/js/content.js`.",
   "t": "**手元で試す：** リポジトリのフォルダーで`node site/build-llms.js`を実行し（三つのファイルがそこに書き出される。gitは無視する）、下のローカルサーバーを起動して、http://localhost:8000/llms.txt を開く。JavaScriptなしの読み手に何が見えるかを確かめるには、そのページでJavaScriptを切って（Chromeなら：DevTools → ⋮ → Run command → 「Disable JavaScript」）再読み込みする。スクリプトは、`site/js/content.js`に載っていない`.md`ファイルも一覧にする。"
  },
- "7b23d280e4fd": {
-  "en": "The workflow in `.github/workflows/pages.yml` publishes the site on every push to `main`: it refreshes `site/snapshot.js`, gathers the site and the Markdown it reads, and deploys them to GitHub Pages. You can also run it by hand from the Actions tab (**Website → Run workflow**).",
-  "t": "`.github/workflows/pages.yml`のワークフローが、`main`へのpushのたびにサイトを公開する：`site/snapshot.js`を更新し、サイトとそれが読むMarkdownを集めて、GitHub Pagesにデプロイする。Actionsタブから手動でも実行できる（**Website → Run workflow**）。"
- },
  "7c22248ab66f": {
   "en": "**Player mode:** the rules, the world lore, the pre-made adventurers, the handout gallery, calculators (balls and change, travel time and quest deadlines, revival window and debt, splitting quest pay, Soul Points and tiers) and a tracker for your own adventurers.",
   "t": "**プレイヤーモード：** ルール、世界設定、作成済みの冒険者、配布物のギャラリー、計算ツール（ボールとおつり、旅の日数と依頼の期限、蘇生の猶予と借金、依頼の報酬の分け方、ソウルポイントとティア）、自分の冒険者の記録。"
@@ -194,6 +190,10 @@
  "7cff1b5a568b": {
   "en": "**Once, by hand:** submit `https://deovandski.github.io/Vraki-West-March-Campaign-D-D/sitemap.xml` in [Bing Webmaster Tools](https://www.bing.com/webmasters) and [Google Search Console](https://search.google.com/search-console). A project site can't name its sitemap in a `robots.txt`, because that file only counts at the top of `deovandski.github.io`.",
   "t": "**一度だけ手作業で：** `https://deovandski.github.io/Vraki-West-March-Campaign-D-D/sitemap.xml`を[Bing Webmaster Tools](https://www.bing.com/webmasters)と[Google Search Console](https://search.google.com/search-console)に登録する。プロジェクトのサイトは`robots.txt`でサイトマップを指定できない：そのファイルは`deovandski.github.io`の最上位にあるときしか効かないからだ。"
+ },
+ "802718ba03f8": {
+  "en": "The workflow in `.github/workflows/pages.yml` publishes the site on every push to `main`, and once a day so changes on the lore site (the map, the travel planner, the Time Keeper) show up here too: it refreshes `site/snapshot.js`, gathers the site and the Markdown it reads, and deploys them to GitHub Pages. You can also run it by hand from the Actions tab (**Website → Run workflow**).",
+  "t": "`.github/workflows/pages.yml`のワークフローが、`main`へのpushのたびにサイトを公開する。世界観サイトの変更（地図、旅のプランナー、時計）がここにも現れるよう、1日1回も公開する：`site/snapshot.js`を更新し、サイトとそれが読むMarkdownを集めて、GitHub Pagesにデプロイする。Actionsタブから手動でも実行できる（**Website → Run workflow**）。"
  },
  "80cb266b2c6d": {
   "en": "The site's code and text are AI-assisted; see the [AI Disclosure](../AI-DISCLOSURE.md).",
@@ -358,6 +358,10 @@
  "f164e463e3f4": {
   "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",
   "t": "`site/js/side-drawer.js` と `site/css/side-drawer.css` — 幅900px以下でサイドメニューを引き出しにする（再利用できるコンポーネント）"
+ },
+ "f2de4b10ebd5": {
+  "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (worked out from the in-world date or today's real date, or picked by the DM), the Inside Job Heat, faction reputation and a session log.",
+  "t": "**キャンペーン。** 世界の日付、バヒュムの城の機嫌（世界の日付か現実の今日の日付から計算、またはDMが選ぶ）、内部の手引きの警戒度、派閥ごとの評判、セッション記録。"
  },
  "fe7c0b8f9905": {
   "en": "`site/js/lang-picker.js` and `site/css/lang-picker.css` — the language list in Settings (a reusable component)",

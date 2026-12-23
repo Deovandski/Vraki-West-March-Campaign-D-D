@@ -175,10 +175,6 @@
   "en": "Body Paralysis",
   "t": "بودي باراليسيس"
  },
- "1a6ad10c01ca": {
-  "en": "Before the mood reaches 6",
-  "t": "قبل أن يبلغ المزاج 6"
- },
  "1c2a367280d7": {
   "en": "Smoke bomb, intense",
   "t": "قنبلة دخان، كثيفة"
@@ -190,10 +186,6 @@
  "1d822b71ce22": {
   "en": "Pearl and up",
   "t": "بيرل فما فوق"
- },
- "1dee0689b9e7": {
-  "en": "Sleepy",
-  "t": "ناعس"
  },
  "1ee4c61881ac": {
   "en": "<b>Get home:</b> start and end every session at an embassy.",
@@ -407,17 +399,9 @@
   "en": "<span>Help</span>",
   "t": "<span>النجدة</span>"
  },
- "3b5a5c60ff1e": {
-  "en": "Stay indoors. The fog drinks souls. An Aquamarine quest is posted at the embassy.",
-  "t": "ابقوا في البيوت. الضباب يشرب الأرواح. نُشرت مهمة أكوامارين في السفارة."
- },
  "3c39e7786f25": {
   "en": "FORWAY NEWS",
   "t": "أخبار فورواي"
- },
- "3cba40fc3f89": {
-  "en": "<b>KINGDOM ALERT.</b> Waves of undead led by five commanders. All adventurers report. Everyone else: run.",
-  "t": "<b>إنذار مملكة.</b> موجات من الموتى الأحياء يقودها خمسة قادة. على كل المغامرين الحضور. وعلى الباقين: الهرب."
  },
  "3d0f7cf85a25": {
   "en": "Mud CREATE <i>grease</i>",
@@ -426,10 +410,6 @@
  "3dbf461c00cc": {
   "en": "MONSTERS &amp; PEOPLE MET",
   "t": "الوحوش والناس الذين قابلناهم"
- },
- "3dca6774179a": {
-  "en": "The route becomes impassable by the judgment of the nearest embassy (a Bahyum Rampage, a flooded Long Bridge, a Sand Worm season).",
-  "t": "صار الطريق غير سالك بتقدير أقرب سفارة (هيجان باهيوم، أو غرق لونغ بريدج، أو موسم الساند وورم)."
  },
  "3dfd58a69681": {
   "en": "People / class / level",
@@ -486,10 +466,6 @@
  "460a3ba917ac": {
   "en": "a young Egua, a revival pot (6)",
   "t": "إيغوا صغيرة، جرة إحياء (6)"
- },
- "4672c25dda89": {
-  "en": "TODAY'S<br>CASTLE<br>MOOD",
-  "t": "مزاج<br>القلعة<br>اليوم"
  },
  "468812e8276c": {
   "en": "Still owed",
@@ -595,10 +571,6 @@
   "en": "25–350 p",
   "t": "25–350 p"
  },
- "585cdf11ff4a": {
-  "en": "Grumpy",
-  "t": "متجهّم"
- },
  "58c7a0bb6721": {
   "en": "Vraki West March · Handout 05 · Forway News (sample issue)",
   "t": "Vraki West March · المطبوعة 05 · أخبار فورواي (عدد نموذجي)"
@@ -615,10 +587,6 @@
   "en": "Steam / Dust / Ash CREATE <i>fog cloud</i>",
   "t": "ستيم / داست / آش كرييت <i>سحابة الضباب</i>"
  },
- "5a1025bdcf8e": {
-  "en": "FREEDAY, MOACIR 12TH, 1042 A.G.",
-  "t": "فريداي، 12 مواسير 1042 A.G."
- },
  "5a82cc12f854": {
   "en": "Postcard size · max weight of 4 pearl balls · killing a courier Winga is a crime",
   "t": "بحجم بطاقة بريدية · أقصى وزن 4 كرات بيرل · قتل وينغا البريد جريمة"
@@ -634,6 +602,10 @@
  "5bda726432a9": {
   "en": "500 gp",
   "t": "500 gp"
+ },
+ "5bdc7496f1a9": {
+  "en": "Today's Bahyum-meter",
+  "t": "مقياس باهيوم اليوم"
  },
  "5bf0ab82de86": {
   "en": "Shock CREATE, touch <i>shocking grasp</i>",
@@ -683,6 +655,10 @@
   "en": "at the",
   "t": "في"
  },
+ "62dbe471d7fd": {
+  "en": "Vraki West March · Handout 10 · Today's Bahyum-meter",
+  "t": "Vraki West March · المطبوعة 10 · مقياس باهيوم اليوم"
+ },
  "638c58904c17": {
   "en": "BAHYUM VILLAGE · POSTED EVERY MORNING",
   "t": "قرية باهيوم · تُعلَّق كل صباح"
@@ -727,13 +703,13 @@
   "en": "Each day: <b>Graveyard · Morning · Afternoon · Night</b>. Each shift, pick one: travel, watch, rest, hunt, scout, repair, prep, socialize.",
   "t": "كل يوم: <b>آخر الليل · الصباح · بعد الظهر · الليل</b>. في كل نوبة، اختر واحدًا: السفر، أو الحراسة، أو الراحة، أو الصيد، أو الاستطلاع، أو الإصلاح، أو التحضير، أو التواصل."
  },
- "68d5ba89ba26": {
-  "en": "Vraki West March · Handout 10 · Today's Castle Mood",
-  "t": "Vraki West March · المطبوعة 10 · مزاج القلعة اليوم"
- },
  "69aa2a497efb": {
   "en": "Winga Skin",
   "t": "وينغا سكين"
+ },
+ "69c5000e59b9": {
+  "en": "FREEDAY, MOACIR 21ST, 1042 A.G.",
+  "t": "فريداي، 21 مواسير 1042 A.G."
  },
  "6ac090254da1": {
   "en": "<b>FOR SALE:</b> clay ice preserver, slightly haunted. Best offer (Toleridemians need not haggle).",
@@ -746,6 +722,10 @@
  "6eee0f8e710b": {
   "en": "Required by Forway Law on the back of every contract",
   "t": "يفرضها قانون فورواي على ظهر كل عقد"
+ },
+ "6f9990d3f580": {
+  "en": "<b>ALL ADVENTURERS REPORT.</b> The fog drinks souls, and undead spill onto the plains. If it lasts five days: <b>KINGDOM ALERT</b>, a wave with five commanders. Everyone else: run.",
+  "t": "<b>على كل المغامرين الحضور.</b> الضباب يشرب الأرواح، والموتى الأحياء يتدفقون على السهول. إن دام ذلك خمسة أيام: <b>إنذار مملكة</b>، وموجة يقودها خمسة قادة. أما البقية: اهربوا."
  },
  "6ffc6225d14d": {
   "en": "Pace:",
@@ -799,10 +779,6 @@
   "en": "The Poster <b>lied about the danger</b> of the route or the value of the cargo.",
   "t": "<b>كذب صاحب الإعلان بشأن خطر</b> الطريق أو قيمة البضاعة."
  },
- "790c8ec40330": {
-  "en": "Bahyum village reports Today's Castle Mood at <b>5 (Furious)</b>. Thin the undead before it reaches 6 and a Kingdom Alert is called. Bring nari stones; the fog drinks souls.",
-  "t": "تبلغ قرية باهيوم أن مزاج القلعة اليوم عند <b>5 (هائج)</b>. قلّل عدد الموتى الأحياء قبل أن يبلغ 6 ويُعلن إنذار مملكة. أحضر أحجار ناري؛ فالضباب يشرب الأرواح."
- },
  "793237bc2cfd": {
   "en": "Every Contracted Adventurer is declared <b>Soul Dead</b>.",
   "t": "أُعلن كل المغامرين المتعاقدين <b>موتى الروح</b>."
@@ -814,10 +790,6 @@
  "798c1a70ab95": {
   "en": "am = amethyst (50 p)",
   "t": "am = أميثيست (50 p)"
- },
- "79b8633b6d2f": {
-  "en": "Walking Skin packs raiding nearby farms. Bar your doors. Something big is awake.",
-  "t": "قطعان الووكينغ سكين تغير على المزارع القريبة. أوصدوا أبوابكم. شيء كبير مستيقظ."
  },
  "79d6eac7ee3d": {
   "en": "Wozen Smell",
@@ -863,9 +835,9 @@
   "en": "20 p",
   "t": "20 p"
  },
- "7ed707162a6a": {
-  "en": "Mood sign at 4 or lower, signed by the village watch",
-  "t": "لافتة مزاج عند 4 أو أقل، موقّعة من حرس القرية"
+ "8025694c5b0e": {
+  "en": "Bahyum village reports the Bahyum-meter at <b>4 (Bad Mood)</b>. Thin the undead before it turns Furious (5) and every adventurer is called. Bring nari stones; when it's Furious, the fog drinks souls.",
+  "t": "تبلغ قرية باهيوم أن مقياس باهيوم عند <b>4 (مزاج سيئ)</b>. قلّل عدد الموتى الأحياء قبل أن يصير هائجًا (5) ويُستدعى كل المغامرين. أحضر أحجار ناري؛ فحين يكون هائجًا يشرب الضباب الأرواح."
  },
  "804c738183d1": {
   "en": "6 aq",
@@ -887,6 +859,10 @@
   "en": "Black honey (jar)",
   "t": "عسل أسود (جرّة)"
  },
+ "8272fa4c3df6": {
+  "en": "The route becomes impassable by the judgment of the nearest embassy (a Furious Bahyum, a flooded Long Bridge, a Sand Worm season).",
+  "t": "صار الطريق غير سالك بتقدير أقرب سفارة (باهيوم هائجة، أو غرق لونغ بريدج، أو موسم الساند وورم)."
+ },
  "82c47debad95": {
   "en": "Last seen",
   "t": "آخر مرة شوهد فيها"
@@ -898,10 +874,6 @@
  "84610a41263d": {
   "en": "<b>SEEKING:</b> 3–5 adventurers for Lighthouse Duty at Cliffbay. Bring a fost lamp. Leave word at the counter.",
   "t": "<b>مطلوب:</b> 3–5 مغامرين لخدمة المنارة في كليفباي. أحضروا مصباح فوست. اتركوا خبرًا عند المكتب."
- },
- "84640d58c1a3": {
-  "en": "Today's Castle Mood · Bahyum",
-  "t": "مزاج القلعة اليوم · باهيوم"
  },
  "849cc321f202": {
   "en": "Level",
@@ -958,6 +930,10 @@
  "89b61c29ca4e": {
   "en": "Harm done to the cargo, passengers or Eguas <b>by the Contracted Adventurers</b> is a breach of contract and a crime under Forway Law.",
   "t": "الضرر الذي يلحقه <b>المغامرون المتعاقدون</b> بالبضاعة أو الركاب أو الإيغوا إخلال بالعقد وجريمة بموجب قانون فورواي."
+ },
+ "89ded25cf62c": {
+  "en": "Good Mood",
+  "t": "مزاج جيد"
  },
  "8ae31954aca3": {
   "en": "Smooth Skin",
@@ -1039,10 +1015,6 @@
   "en": "Object INCREASE / DECREASE <i>enlarge/reduce</i>",
   "t": "أوبجكت إنكريس / ديكريس <i>تكبير/تصغير</i>"
  },
- "9826815b57f9": {
-  "en": "<b>ANGRY.</b> Walking Skin packs raiding farms near Bahyum. Bar your doors. An Aquamarine quest goes up if it reaches 5.",
-  "t": "<b>غاضب.</b> قطعان الووكينغ سكين تغير على المزارع قرب باهيوم. أوصدوا أبوابكم. وتُنشر مهمة أكوامارين إن بلغ 5."
- },
  "99fa290e7885": {
   "en": "Vigilantes are criminals. So are adventurers who become them.",
   "t": "أفراد الجماعات الأهلية مجرمون. وكذلك المغامرون الذين يصيرون منهم."
@@ -1082,6 +1054,10 @@
  "9c2adccbb599": {
   "en": "Posted by",
   "t": "نشرها"
+ },
+ "9de846d4308d": {
+  "en": "Bad Mood",
+  "t": "مزاج سيئ"
  },
  "9e6e6019d9bb": {
   "en": "155 p",
@@ -1134,6 +1110,10 @@
  "a7927893c83c": {
   "en": "Goods recovered from bandits are surrendered to Forway for investigation.",
   "t": "البضائع المستردّة من قطّاع الطرق تُسلَّم إلى فورواي للتحقيق."
+ },
+ "a84465d30f30": {
+  "en": "<b>BAD MOOD.</b> Walking Skin packs raiding farms near Bahyum. Bar your doors. The Good Mood Inn is shut, and an Aquamarine quest is up.",
+  "t": "<b>مزاج سيئ.</b> قطعان الووكينغ سكين تغير على المزارع قرب باهيوم. أوصدوا أبوابكم. نُزل المزاج الجيد مغلق، ونُشرت مهمة أكوامارين."
  },
  "a84e4c00b86a": {
   "en": "draw the criminal here",
@@ -1210,6 +1190,10 @@
  "b1e9c61f07f2": {
   "en": "<b>FOR SALE:</b> bone-wood Picker, barely chewed. 8 pearls.",
   "t": "<b>للبيع:</b> بيكر من العظم-الخشب، بالكاد مقضوم. 8 بيرل."
+ },
+ "b2a9480250bc": {
+  "en": "FURIOUS",
+  "t": "هائج"
  },
  "b340e1534631": {
   "en": "<b>Monnalow</b> (early evening): the captain shouts the news and new quests.",
@@ -1351,10 +1335,6 @@
   "en": "Text &amp; layout AI-assisted · Art by Mitsukiven &amp; Feiourm · © Deovandski Skibinski Junior · CC-BY-NC-SA-4.0",
   "t": "النص والتخطيط بمساعدة الذكاء الاصطناعي · الفن لـMitsukiven &amp; Feiourm · © Deovandski Skibinski Junior · CC-BY-NC-SA-4.0"
  },
- "c8a9d51017e9": {
-  "en": "Angry",
-  "t": "غاضب"
- },
  "c8d560d4e2a0": {
   "en": "Details",
   "t": "التفاصيل"
@@ -1395,6 +1375,10 @@
   "en": "DEATHS, REVIVALS &amp; DEBTS",
   "t": "الوفيات والإحياء والديون"
  },
+ "ce36d798755a": {
+  "en": "Moody",
+  "t": "متقلب المزاج"
+ },
  "ce8e4eaf77b0": {
   "en": "DELIVERY RECEIPT (destination embassy)",
   "t": "إيصال التسليم (سفارة الوجهة)"
@@ -1418,10 +1402,6 @@
  "d1b5b9114b00": {
   "en": "Spring",
   "t": "الربيع"
- },
- "d1f50b831603": {
-  "en": "RAMPAGE",
-  "t": "الهيجان"
  },
  "d22cc06775f4": {
   "en": "Ice CREATE, shard <i>ice knife</i>",
@@ -1474,6 +1454,10 @@
  "db86f5d8e66f": {
   "en": "cut out this marker, or use a paperclip:",
   "t": "قُصّ هذه العلامة، أو استخدم مشبك ورق:"
+ },
+ "db87fe65d30d": {
+  "en": "Walking Skin packs raiding nearby farms. Bar your doors. Something big is awake. The Good Mood Inn is shut, and an Aquamarine quest is posted at the embassy.",
+  "t": "قطعان الووكينغ سكين تغير على المزارع القريبة. أوصدوا أبوابكم. شيء كبير مستيقظ. نُزل المزاج الجيد مغلق، ومهمة أكوامارين معلّقة في السفارة."
  },
  "dea2e498b351": {
   "en": "Homeegg: Sanbi Wins Again",
@@ -1559,6 +1543,10 @@
   "en": "1 aquamarine",
   "t": "1 أكوامارين"
  },
+ "eccac3b47487": {
+  "en": "Mood sign at 3 or lower, signed by the village watch",
+  "t": "لافتة مزاج عند 3 أو أقل، موقّعة من حرس القرية"
+ },
  "ed4a38fe9259": {
   "en": "DM",
   "t": "مدير اللعبة"
@@ -1639,10 +1627,6 @@
   "en": "1 Sapphire",
   "t": "1 سافاير"
  },
- "f95ed6f5d34d": {
-  "en": "Furious",
-  "t": "هائج"
- },
  "f96a2573dd0b": {
   "en": "Harm without consent",
   "t": "الإيذاء دون موافقة"
@@ -1659,6 +1643,10 @@
   "en": "Embassy",
   "t": "السفارة"
  },
+ "fc246f0a8f06": {
+  "en": "Before the mood reaches 5",
+  "t": "قبل أن يبلغ المزاج 5"
+ },
  "fc579a92ff12": {
   "en": "Round trip + 50%, set by the clerk",
   "t": "ذهابًا وإيابًا + 50%، يحددها الكاتب"
@@ -1670,6 +1658,10 @@
  "fde8991d39b8": {
   "en": "You wake with 1 HP and one level of exhaustion. Rest. Eat something. Do not die today.",
   "t": "تستيقظ بـ1 HP ومستوى واحد من الإنهاك. استرح. كُل شيئًا. لا تمت اليوم."
+ },
+ "fec9440feba0": {
+  "en": "TODAY'S<br>BAHYUM-<br>METER",
+  "t": "مقياس<br>باهيوم<br>اليوم"
  },
  "ffc820385233": {
   "en": "Delivery receipt sealed by the Sanbi embassy",

@@ -19,6 +19,10 @@
   "en": "Adventurers butcher kills in the field to save on hauling. Bring back a head (or the Walking Heart stone and skull) to prove an extermination.",
   "t": "يقطّع المغامرون صيدهم في الميدان توفيرًا للحمل. أحضِر رأسًا (أو حجر ووكينغ هارت والجمجمة) لتثبت الإبادة."
  },
+ "1e9d26030162": {
+  "en": "**Monica Swarm** — what you get when Monica butterflies find something big that died out on the lower plains. They gather on the corpse and can devour the whole thing in a few hours, depending on how big the swarm is. Beautiful from afar, gruesome up close, and worth nothing to anyone. The swarm that warns you a storm is coming isn't them: that's the **Cinikas** (see Fauna & Flora).",
+  "t": "**سرب المونيكا** — ما يحدث حين تجد فراشات المونيكا شيئًا كبيرًا مات في السهول المنخفضة. تتجمع على الجثة وقد تلتهمها كلها في بضع ساعات، بحسب حجم السرب. جميل من بعيد، ومروّع من قريب، ولا يساوي شيئًا عند أحد. والسرب الذي ينذرك بقدوم عاصفة ليس منها: ذاك هو **الـسينيكا** (انظر الحيوانات والنباتات)."
+ },
  "239c7830c1b2": {
   "en": "**White Roundies** — intelligent seal-like mammals from Whiteland that visit northern shores every winter. Play fetch, rub their bellies (they purr through neck tentacles), and trade them good food for what they find on the sea floor — gold or a half-eaten fish.",
   "t": "**وايت راونديز** — ثدييات ذكية تشبه الفقمة من وايتلاند تزور الشواطئ الشمالية كل شتاء. العب معها لعبة الإحضار، وافرك بطونها (تخرخر عبر مجسّات أعناقها)، وبادلها طعامًا جيدًا بما تجده في قاع البحر — ذهبًا أو سمكة نصف مأكولة."
@@ -51,6 +55,10 @@
   "en": "Defensive",
   "t": "دفاعية"
  },
+ "748e8c06cef9": {
+  "en": "**Big Winga** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — giant intelligent Wingas made by the Buhraies; scientists brawl over whether they're a race. Hunted almost to extinction for their meat and feathers. Families who stole eggs now get rich selling Big Winga gel. A tamed one (~1 sapphire; an egg is ~1 aquamarine, if you can find one) is a long-lived companion. They make light, sense life, and raise air shields. The \"Big Wingas\" at embassies are guards wearing gel.",
+  "t": "**بيغ وينغا** ([رسم](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — وينغا عملاقة ذكية صنعها البورايس؛ ويتعارك العلماء حول ما إذا كانت عرقًا. صيدت حتى كادت تنقرض من أجل لحمها وريشها. والعائلات التي سرقت البيض تغتني الآن ببيع جل بيغ وينغا. والمروّض منها (~1 سافاير؛ والبيضة ~1 أكوامارين، إن وجدت واحدة) رفيق طويل العمر. تصنع الضوء، وتستشعر الحياة، وترفع دروعًا هوائية. و«البيغ وينغا» في السفارات حراس يستخدمون الجل."
+ },
  "8c4d38b077d8": {
   "en": "Beasts",
   "t": "الوحوش"
@@ -71,10 +79,6 @@
   "en": "**Trunk People** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Trunk%20People.png)) — four-armed living tree branches (technically parasites) in the south-west forests. Monkey-smart, deaf, recognize faces, talk in colored light. Their arms burn with adjustable colored flames and blinding flashes. Freeish uses them as street lights and guards; some perform in shows. Enough angry ones can burn a town down.",
   "t": "**ترانك بيبول** ([رسم](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Trunk%20People.png)) — أغصان أشجار حية بأربع أذرع (طفيليات من الناحية العلمية) في غابات الجنوب الغربي. أذكياء كالقرود، صمّ، يتعرفون على الوجوه، ويتكلمون بضوء ملوّن. تشتعل أذرعهم بلهب ملوّن قابل للضبط وومضات تُعمي. تستخدمهم فريئيش مصابيح شوارع وحراسًا؛ وبعضهم يقدّم عروضًا. وعدد كافٍ منهم غاضبًا يستطيع إحراق بلدة."
  },
- "cd3d211dbdb8": {
-  "en": "**Monica Swarm** — what you get when Monika butterflies find something big that died out on the lower plains. They gather on the corpse and can devour the whole thing in a few hours, depending on how big the swarm is. Beautiful from afar, gruesome up close, and worth nothing to anyone. The swarm that warns you a storm is coming isn't them: that's the **Cinikas** (see Fauna & Flora).",
-  "t": "**سرب المونيكا** — ما يحدث حين تجد فراشات المونيكا شيئًا كبيرًا مات في السهول المنخفضة. تتجمع على الجثة وقد تلتهمها كلها في بضع ساعات، بحسب حجم السرب. جميل من بعيد، ومروّع من قريب، ولا يساوي شيئًا عند أحد. والسرب الذي ينذرك بقدوم عاصفة ليس منها: ذاك هو **الـسينيكا** (انظر الحيوانات والنباتات)."
- },
  "cf9e18691e3c": {
   "en": "Amicable",
   "t": "ودودة"
@@ -86,10 +90,6 @@
  "d83a60c00aa1": {
   "en": "**Walking Flesh** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Walking%20Flesh.png)) — undead of any species, leftovers of Walking Heart experiments in **Bahyum**. They share a hive mind, regenerate slowly, don't rot, decompose what they touch, and steal soul energy. Away from the castle some rampage, some idle, a few are docile.",
   "t": "**ووكينغ فليش** ([رسم](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Walking%20Flesh.png)) — موتى أحياء من أي نوع، بقايا تجارب ووكينغ هارت في **باهيوم**. يتشاركون عقلًا جماعيًا، ويتجددون ببطء، ولا يتعفنون، ويحلّلون ما يلمسونه، ويسرقون طاقة الروح. بعيدًا عن القلعة يهيج بعضهم، ويتسكع بعضهم، وقلّة منهم وديعة."
- },
- "dd39dae79705": {
-  "en": "**Big Winga** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — giant intelligent Wingas made by the Buhraies; scientists brawl over whether they're a race. Hunted almost to extinction for their meat and feathers. Families who stole eggs now get rich selling Big Winga gel. A tamed one (~1 aquamarine, if you can find one) is a long-lived companion. They make light, sense life, and raise air shields. The \"Big Wingas\" at embassies are guards wearing gel.",
-  "t": "**بيغ وينغا** ([رسم](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Big%20Winga.png)) — وينغا عملاقة ذكية صنعها البورايس؛ ويتعارك العلماء حول ما إذا كانت عرقًا. صيدت حتى كادت تنقرض من أجل لحمها وريشها. والعائلات التي سرقت البيض تغتني الآن ببيع جل بيغ وينغا. والمروّض منها (~1 أكوامارين، إن وجدت واحدًا) رفيق طويل العمر. تصنع الضوء، وتستشعر الحياة، وترفع دروعًا هوائية. و«البيغ وينغا» في السفارات حراس يستخدمون الجل."
  },
  "e2213204ea50": {
   "en": "**Walking Flathead** ([art](https://github.com/Deovandski/HusbandOutWorld/blob/main/Legacy/Behind%20The%20Scenes/Illustrations/Beasts/Walking%20Flathead.png)) — the leaders, maybe the physical will, of Bahyum Castle. Lion-smart, see soul energy, nearly impossible to kill, and they lay worms in living flesh. \"If you see one, you're fucked.\" Sell one corpse and you live like a king for a year.",

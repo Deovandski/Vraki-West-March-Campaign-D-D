@@ -3,10 +3,6 @@
   "en": "Slow pace; Crocus invisible in still water (DC 14 Perception).",
   "t": "Ritmo Lento; os Crocuses ficam invisíveis em água parada (Percepção DC 14)."
  },
- "06e50bc6a491": {
-  "en": "**Mood track (1–6).** At the start of each in-world day, roll a d6: on a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day they spend there.",
-  "t": "**Medidor de humor (1–6).** No início de cada dia no mundo, role um d6: num 1 o humor cai 1; num 6 sobe 1. Grupos lutando lá dentro o aumentam em 1 a cada dia que passam ali."
- },
  "0ba60257ad48": {
   "en": "Its beasts keep to the cold, as if guarding something. Leftover experiments and the lack of people make it a strange land where Hash develops more.",
   "t": "Suas feras ficam no frio, como se guardassem algo. Os restos de experimentos e a falta de gente fazem dela uma terra estranha onde o Hash se desenvolve mais."
@@ -23,13 +19,17 @@
   "en": "Altitude ~9 km: −20 °C or colder. Without cold-weather gear, DC 13 Con save each hour or 1 exhaustion. Winga Skin and Wooly Skin gels help a lot.",
   "t": "Altitude ~9 km: −20 °C ou mais frio. Sem roupa de frio, teste de resistência de Con DC 13 a cada hora ou 1 nível de exaustão. Os géis Winga Skin e Wooly Skin ajudam muito."
  },
+ "15d7c4cf4f18": {
+  "en": "The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **\"Today's Bahyum-meter\"** every morning.",
+  "t": "O castelo (também chamado de **Castelo Temperamental**) está vivo, é temperamental e continua rodando experimentos buhraies. Os bandidos que agem em volta dele são bandidos Wood People. A aldeia de Bahyum publica **«O Bahyumômetro de Hoje»** toda manhã."
+ },
  "181199f11e9e": {
   "en": "Special rules for the places that make West March parties famous — or dead.",
   "t": "Regras especiais para os lugares que deixam os grupos de West March famosos — ou mortos."
  },
- "1dee0689b9e7": {
-  "en": "Sleepy",
-  "t": "Sonolento"
+ "2a62f1201a86": {
+  "en": "Undead spill onto the plains, the Good Mood Inn stays shut, and every adventurer is called",
+  "t": "Mortos-vivos se espalham pelas planícies, a Good Mood Inn continua fechada, e todos os aventureiros são convocados"
  },
  "2bb785b5d192": {
   "en": "Hifuna — exposure",
@@ -47,17 +47,9 @@
   "en": "Rooms rearrange; a Walking Flathead wakes",
   "t": "As salas se rearranjam; um Walking Flathead acorda"
  },
- "37bf7b183ebf": {
-  "en": "Everything awake",
-  "t": "Tudo acordado"
- },
- "3d2f3ffa2d82": {
-  "en": "Waves of undead pour out with **five commanders** (Flatheads). **Kingdom Alert**: all adventurers called. Kill the commanders to drop the mood to 3",
-  "t": "Ondas de mortos-vivos saem com **cinco comandantes** (Flatheads). **Alerta do reino**: todos os aventureiros são convocados. Mate os comandantes para baixar o humor para 3"
- },
- "3e05721d8a69": {
-  "en": "**Rampage**",
-  "t": "**Fúria**"
+ "3e4af89ff70f": {
+  "en": "Everything awake; two Flatheads; soul-drain fog (1 SP per hour)",
+  "t": "Tudo acordado; dois Flatheads; névoa que drena a alma (1 SP por hora)"
  },
  "3ee3ebe0f1ef": {
   "en": "Wood People groves wander. A **fost stone** jammed into a crown (melee attack vs AC 14, or automatic against a grappled tree) paralyzes one.",
@@ -75,6 +67,10 @@
   "en": "**Noise:** every loud action (combat, explosions, shouting) — roll a d6; on a 1 the worms stir and the cavern **quakes** (DC 13 Dex save or 2d6 bludgeoning and knocked prone).",
   "t": "**Barulho:** a cada ação barulhenta (combate, explosões, gritos), role um d6; num 1 os vermes se agitam e a caverna **treme** (teste de resistência de Des DC 13 ou 2d6 de concussão e caído)."
  },
+ "515e8f8914a0": {
+  "en": "**The date sets the mood.** The castle has five moods, and each day has its own, worked out from its Vraki date by the same calculator as the #HusbandOutWorld website's Today's Bahyum-meter. It builds and fades over days, so a bad mood lingers. In DM mode, the website's **Campaign** page shows it for the in-world date, or for today's real date (the one on the sign at husbandoutworld.com).",
+  "t": "**A data define o humor.** O castelo tem cinco humores, e cada dia tem o seu, calculado a partir da data de Vraki pela mesma calculadora do Bahyumômetro de Hoje do site do #HusbandOutWorld. Ele cresce e diminui ao longo de dias, então um mau humor demora a passar. No modo Mestre, a página **Campanha** do site mostra o humor da data no mundo ou da data real de hoje (o da placa em husbandoutworld.com)."
+ },
  "520a8784ad31": {
   "en": "The plateau edge is a 2 km cliff. Waterfall's elevators are the safe way up.",
   "t": "A borda do planalto é um penhasco de 2 km. Os elevadores de Waterfall são o jeito seguro de subir."
@@ -82,14 +78,6 @@
  "5661b5bd8aaa": {
   "en": "Dangerous Places",
   "t": "Lugares perigosos"
- },
- "585cdf11ff4a": {
-  "en": "Grumpy",
-  "t": "Rabugento"
- },
- "5bfd035cdadf": {
-  "en": "The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **\"Today's Castle Mood\"** every morning.",
-  "t": "O castelo (também chamado de **Castelo Temperamental**) está vivo, é temperamental e continua rodando experimentos buhraies. Os bandidos que agem em volta dele são bandidos Wood People. A aldeia de Bahyum publica **«O Humor do Castelo Hoje»** toda manhã."
  },
  "5f63c7cf5839": {
   "en": "Walking Flesh hunt intruders; traps arm",
@@ -127,6 +115,18 @@
   "en": "**Long rest outside Hifuna** removes 1 Exposure. A Tier III Nari Refresher or Body RESTORE (Tier III) removes all but the Hash change at 3+.",
   "t": "Um **descanso longo fora de Hifuna** remove 1 de Exposição. Um Nari Refresher de Nível III ou Body RESTORE (Nível III) remove tudo, exceto a mudança Hash a partir de 3."
  },
+ "864b4414cfcb": {
+  "en": "**Furious**",
+  "t": "**Furioso**"
+ },
+ "86f0a5eaafc0": {
+  "en": "Walking Skin packs raid nearby farms; the Good Mood Inn shuts; the embassy posts an Aquamarine quest",
+  "t": "Bandos de Walking Skin atacam fazendas próximas; a Good Mood Inn fecha; a embaixada publica uma missão Aquamarine"
+ },
+ "89ded25cf62c": {
+  "en": "Good Mood",
+  "t": "Bom Humor"
+ },
  "90ca40f2552d": {
   "en": "**Walking Heart stones** grow here. A character who implants one (via a scientist willing to do it) becomes undead: no eating/breathing/sleep, recovers SP only through strong emotion or stabbing nari stones into the chest, takes the stone's color powers (+2 to one ability, −2 to another, per the color table in the World Lore) and its emotional flaw. **Can't be revived.** Forway treats them as soul dead and wanted.",
   "t": "As **pedras Walking Heart** crescem aqui. Um personagem que implanta uma (com um cientista disposto a fazer isso) vira morto-vivo: não come, não respira nem dorme, recupera SP só com emoções fortes ou cravando pedras de nari no peito, ganha os poderes da cor da pedra (+2 num atributo, −2 em outro, conforme a tabela de cores do World Lore) e o defeito emocional dela. **Não pode ser reanimado.** Forway o trata como morto da alma e procurado."
@@ -147,10 +147,6 @@
   "en": "Bahyum Castle — the Castle Mood",
   "t": "Castelo de Bahyum — o Humor do Castelo"
  },
- "9691b2d01805": {
-  "en": "Two Flatheads; soul-drain fog (1 SP per hour)",
-  "t": "Dois Flatheads; névoa que drena a alma (1 SP por hora)"
- },
  "976c9f90c7b2": {
   "en": "Sweetlake Nest",
   "t": "O ninho de Sweetlake"
@@ -158,6 +154,10 @@
  "9cec11d2ea5a": {
   "en": "**Harming a Nari Worm or its eggs** is a crime punishable by exile to Hifuna. The Nari Extraction Coordination Office in Blood investigates every death.",
   "t": "**Ferir um Nari Worm ou seus ovos** é crime punido com exílio em Hifuna. O Escritório de Coordenação da Extração de Nari, em Blood, investiga cada morte."
+ },
+ "9de846d4308d": {
+  "en": "Bad Mood",
+  "t": "Mau Humor"
  },
  "a68db4d6a1f1": {
   "en": "On the website's [travel map](../Maps/README.md), tick the **Danger types** layer in the map's Layers list to see where bandits or nature are the danger along each road, and how often Hash shows (its bands, 1 Most to 5 Rarest); a road circle's notes show its danger too.",
@@ -183,13 +183,17 @@
   "en": "Triangle City",
   "t": "Triangle"
  },
+ "c43b7d2f41b5": {
+  "en": "**The DM can override it.** Pick any mood on the Campaign page, and it stays until you hand it back to the date. Good reasons to: a party that fights inside makes the castle one mood worse for each day it spends there, and killing the commanders of a siege drops it to Moody.",
+  "t": "**O Mestre pode substituí-lo.** Escolha qualquer humor na página Campanha, e ele vale até você devolver a decisão à data. Bons motivos: um grupo que luta lá dentro deixa o castelo um humor pior a cada dia que passa ali, e matar os comandantes de um cerco faz o humor cair para Temperamental."
+ },
  "c699d767b83d": {
   "en": "Stragglers on the plains",
   "t": "Retardatários nas planícies"
  },
- "c8a9d51017e9": {
-  "en": "Angry",
-  "t": "Irritado"
+ "c8b6153eb68e": {
+  "en": "**Siege.** When the castle is Furious for a fifth day in a row, a wave of undead pours out with **five commanders** (Flatheads). **Kingdom Alert.** By the date alone that's about four times a year; the Campaign page counts the days.",
+  "t": "**Cerco.** Quando o castelo fica Furioso pelo quinto dia seguido, uma onda de mortos-vivos sai com **cinco comandantes** (Flatheads). **Alerta do reino.** Só pela data, isso acontece umas quatro vezes por ano; a página Campanha conta os dias."
  },
  "c99b50cb40d4": {
   "en": "Restless",
@@ -202,6 +206,10 @@
  "cb16d93bb653": {
   "en": "**Loot:** Buhraies research notes, Walking Heart stones (illegal), soul wood, black wood, ancient sigil rings (old-style rings are collectibles), and the occasional thing that should never leave.\n**New rooms** are a great excuse for one-shot dungeons.",
   "t": "**Saque:** anotações de pesquisa buhraies, pedras Walking Heart (ilegais), madeira de alma, madeira negra, anéis de sigilo antigos (anéis no estilo antigo são itens de colecionador) e, de vez em quando, algo que nunca deveria sair dali.\n**Salas novas** são uma ótima desculpa para masmorras de uma sessão só."
+ },
+ "ce36d798755a": {
+  "en": "Moody",
+  "t": "Temperamental"
  },
  "cea2b18d5c7f": {
   "en": "Name",
@@ -231,14 +239,6 @@
   "en": "Inside the castle",
   "t": "Dentro do castelo"
  },
- "e84dd92bd631": {
-  "en": "Walking Skin packs raid nearby farms",
-  "t": "Bandos de Walking Skin atacam fazendas próximas"
- },
- "e92163beb8b7": {
-  "en": "Embassy posts an Aquamarine quest",
-  "t": "A embaixada publica uma missão Aquamarine"
- },
  "ea35a827a767": {
   "en": "Asking about anyone's past: DC 15 Persuasion or the conversation (and maybe the welcome) ends.",
   "t": "Perguntar sobre o passado de alguém: Persuasão DC 15 ou a conversa (e talvez a hospitalidade) acaba."
@@ -262,10 +262,6 @@
  "f85783fbd253": {
   "en": "**Each day** in Hifuna (or each hour near a Walking Heart deposit), make a **DC 12 Constitution save** (DC 15 deep inside). On a failure, gain 1 **Exposure**.",
   "t": "**A cada dia** em Hifuna (ou a cada hora perto de um depósito de Walking Hearts), faça um **teste de resistência de Constituição DC 12** (DC 15 lá no fundo). Se falhar, ganhe 1 de **Exposição**."
- },
- "f95ed6f5d34d": {
-  "en": "Furious",
-  "t": "Furioso"
  },
  "fe69f763ecb7": {
   "en": "Swamps (Cruro lands, Sanbi–Tastyleaf)",

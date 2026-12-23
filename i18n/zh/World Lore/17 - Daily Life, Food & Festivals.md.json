@@ -23,10 +23,6 @@
   "en": "Place",
   "t": "地点"
  },
- "0cda73ce347a": {
-  "en": "**Gandew Duels** (no soul energy) vs. **Forway Duels** (soul energy and gels encouraged; held in theaters and arenas)",
-  "t": "**甘杜决斗**（不准用灵魂能量）对比**福威决斗**（鼓励使用灵魂能量和凝胶；在剧院和竞技场举行）"
- },
  "10dbc680fc3b": {
   "en": "30/L",
   "t": "30/升"
@@ -138,6 +134,10 @@
  "66774a952018": {
   "en": "**Weekly:** Sundeath's Protector Celebration (Forrday) · **Monthly:** Forway fashion show · **Daily:** Sanbi's Safe Fishing Prayer",
   "t": "**每周：** 桑德斯的守护者庆典（福日）· **每月：** 福威时装秀 · **每天：** 桑比的平安捕鱼祈祷"
+ },
+ "6ca772d6233c": {
+  "en": "**Keeping fish** — live fish at home, just to look at: a barrel of water at first, then a glass tank or a pond for those who can afford one.",
+  "t": "**养鱼**——把活鱼养在家里，只为观赏：起初用一桶水，后来负担得起的人会换成玻璃鱼缸或池塘。"
  },
  "6d2f94fb16e1": {
   "en": "Varies; contract marriages are trendy",
@@ -258,6 +258,10 @@
  "b07fc104d56c": {
   "en": "Declare it in a descending elevator",
   "t": "在下降的升降机里表白"
+ },
+ "b15420d0e9cf": {
+  "en": "**Gandew Duels** (nothing hidden: any soul energy or gel in effect is revealed and agreed on first, and most formal duels agree to none) vs. **Forway Duels** (soul energy and gels encouraged; held in theaters and arenas)",
+  "t": "**甘杜决斗**（毫无隐瞒：任何正在生效的灵魂能量或凝胶都要先公开并取得同意，大多数正式决斗约定一概不用）对比**福威决斗**（鼓励使用灵魂能量和凝胶；在剧院和竞技场举行）"
  },
  "b341849b984f": {
   "en": "**Territory Snipping** — darts thrown at once at a board of territories (some colors worth more).",

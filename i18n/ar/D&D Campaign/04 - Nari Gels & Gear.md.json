@@ -259,6 +259,10 @@
   "en": "**Eat (coarse grade):** action. Effects start at the end of your next turn. Lasts **1d4 days**.",
   "t": "**الأكل (درجة خشنة):** فعل. تبدأ التأثيرات في نهاية دورك التالي. وتدوم **1d4 أيام**."
  },
+ "3e8ee0db349a": {
+  "en": "egg 1 aquamarine, tamed adult 1 sapphire, if you can find one",
+  "t": "البيضة 1 أكوامارين، والبالغ المروّض 1 سافاير، إن وجدت واحدًا"
+ },
  "3f29b5521112": {
   "en": "4d6 acid; disfigurement",
   "t": "4d6 حمض؛ تشوّه"
@@ -627,6 +631,10 @@
   "en": "**Wood People vines**: as hempen rope but elastic (50 ft for 5 pearls in Tolerideme, 15 elsewhere).",
   "t": "**كروم الوود بيبول**: كحبل القنب لكنها مرنة (50 قدمًا بـ5 بيرل في توليريديمي، و15 في غيرها)."
  },
+ "b0b9deb6b7f5": {
+  "en": "Big Winga",
+  "t": "بيغ وينغا"
+ },
  "b1d38f00e126": {
   "en": "You're a slime (DM provides ooze stats)",
   "t": "أنت هلام (يقدّم مدير اللعبة إحصاءات الوحل)"
@@ -871,10 +879,6 @@
   "en": "**Nari Gel shops.** Every kingdom (Freeish, Gandew, Sanbi and Tolerideme) and Forway has Nari Gel shops. A shop sells its gels at full price, and makes one for less when you bring its ingredient (a Rakuja vine for Rakuja Gel, Hotasol glow for Lure Glow Gel, Zanfuku eyes for a night-sight gel): take a quarter off, or the DM's price. Making a gel is the shop's craft, not a fisher's.",
   "t": "**متاجر جل ناري.** في كل مملكة (فريئيش وغانديو وسانبي وتوليريديمي) وفي فورواي متاجر لجل ناري. يبيع المتجر الجل بالسعر الكامل، ويصنعه لك بأقل إن أحضرت مكوّنه (كرمة راكوجا لـهلام راكوجا، ووهج هوتاسول لـهلام لور غلو، وعيون زانفوكو لجل الرؤية الليلية): اخصم الربع، أو خذ بسعر مدير اللعبة. وصنع الجل حرفة المتجر، لا حرفة الصياد."
  },
- "f0e43fbf33e4": {
-  "en": "Big Winga (egg or adult)",
-  "t": "بيغ وينغا (بيضة أو بالغ)"
- },
  "f140c1f2f283": {
   "en": "Covered: disadv. on Perception (sight) and Dex checks",
   "t": "مكسو بالكامل: عيب في الإدراك (البصر) واختبارات البراعة"
@@ -882,10 +886,6 @@
  "f5597f5ff52d": {
   "en": "Tier III",
   "t": "المستوى III"
- },
- "f66361c79319": {
-  "en": "1+ aquamarine, if you can find one",
-  "t": "1+ أكوامارين، إن وجدت واحدًا"
  },
  "f6739e0b4ab2": {
   "en": "Tier II",

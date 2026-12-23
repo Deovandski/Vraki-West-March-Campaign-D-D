@@ -11,6 +11,10 @@
   "en": "The website: Player and DM sections, dice, calculators, the travel planner and trackers",
   "t": "ウェブサイト：プレイヤーとDMのセクション、ダイス、計算ツール、旅のプランナーと記録"
  },
+ "022e9bdfdc24": {
+  "en": "Printable props: quest board, wanted posters, Forway News, blood contract, badge cards, Winga mail, Bahyum-meter sign, revival debt certificate, shop price list, expedition reports and a player reference card",
+  "t": "印刷できる小道具：依頼掲示板、手配書、フォーウェイ・ニュース、血の契約書、身分証カード、ウィンガ便、バヒュムメーターの掲示、蘇生の借金の証書、店の価格表、遠征報告書、プレイヤー用の早見表"
+ },
  "04c92d39e690": {
   "en": "An open table! Instead of one fixed party, a pool of players schedule their own sessions, form whatever party shows up that day, and head out from a shared home base into a dangerous, persistent world. Whatever one party discovers, maps, kills, or pisses off stays that way for everyone else.",
   "t": "開かれた卓だ！ 決まった一行の代わりに、プレイヤーの集まりが自分たちでセッションの日程を決め、その日に来た顔ぶれで一行を組み、共有の拠点から危険で持続する世界へ出ていく。ある一行が見つけたもの、地図にしたもの、倒したもの、怒らせたものは、ほかの全員にとってもそのままだ。"
@@ -67,10 +71,6 @@
   "en": "The 404 page and a wrong route inside the site (both from [site/js/lost.js](site/js/lost.js))",
   "t": "404ページと、サイト内の間違った行き先（どちらも[site/js/lost.js](site/js/lost.js)から）"
  },
- "224f2cccc328": {
-  "en": "Printable props: quest board, wanted posters, Forway News, blood contract, badge cards, Winga mail, Castle Mood sign, revival debt certificate, shop price list, expedition reports and a player reference card",
-  "t": "印刷できる小道具：依頼掲示板、手配書、フォーウェイ・ニュース、血の契約書、身分証カード、ウィンガ便、城の機嫌の札、蘇生の借金の証書、店の価格表、遠征報告書、プレイヤー用の早見表"
- },
  "225f3cd49665": {
   "en": "[site/js/shrug-deo.js](site/js/shrug-deo.js), [site/css/shrug-deo.css](site/css/shrug-deo.css)",
   "t": "[site/js/shrug-deo.js](site/js/shrug-deo.js)、[site/css/shrug-deo.css](site/css/shrug-deo.css)"
@@ -115,6 +115,10 @@
   "en": "Travel without math",
   "t": "計算いらずの旅"
  },
+ "3e2694f5e4db": {
+  "en": "Today's Bahyum-meter *(from HusbandOutWorld)*",
+  "t": "今日のバヒュムメーター *(HusbandOutWorld より)*"
+ },
  "3e5affaa407b": {
   "en": "The world, its lore, characters and the Vraki font are human-made by Deovandski Skibinski Junior, and all the art is by the series' illustrators, Mitsukiven and Feiourm; there are no AI-generated images. Much of the West March writing (the World Lore summary, most rules, new stat blocks and the handouts) and the website were made with an AI assistant from that material. The [AI Disclosure](AI-DISCLOSURE.md) lists exactly what came from where, file by file.",
   "t": "世界、その設定、キャラクター、Vrakiフォントは、Deovandski Skibinski Juniorによる人の手の作品で、絵はすべてシリーズのイラストレーター、MitsukivenとFeiourmによるもの。AIが生成した画像はない。ウェストマーチの文章の多く（世界設定のまとめ、ほとんどのルール、新しいデータ、配布物）とウェブサイトは、その素材をもとにAIアシスタントと作った。[AIの使用についての説明](AI-DISCLOSURE.md)に、何がどこから来たのかをファイルごとに正確に載せている。"
@@ -130,6 +134,10 @@
  "41211c3fa4c4": {
   "en": "DM guide, travel by circles, character creation, soul energy rules, nari gels, revival debt, quest board, encounters, the bandits' \"Inside Job\" offer, dangerous places, factions, stat blocks, pre-gens, DM secrets",
   "t": "DMガイド、サークルで旅する、キャラクター作成、魂のエネルギーのルール、ナリジェル、蘇生の借金、依頼掲示板、遭遇、盗賊の「内部の手引き」の持ちかけ、危険な場所、派閥、データ、作成済みキャラクター、DMの秘密"
+ },
+ "45c2e5aba8f1": {
+  "en": "The lore site's calculator for the mood of Bahyum's castle: a real date to a Vraki date to one of five moods. **Not kept here:** the Pages workflow copies `castle-mood.js`, `castle-mood.css` and `castle-mood.html` from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo. [mood.js](site/js/mood.js) asks it for the mood on any in-world date or today's real date (`VW.mood.load()`, `.on(date)`, `.today()`); the sign itself isn't shown, because it only shows today's real date.",
+  "t": "バヒュムの城の機嫌を出す、世界観サイトの計算機。現実の日付からヴラキの日付へ、そこから五つの機嫌のどれかへ。**ここには置いていない：** Pages のワークフローがデプロイのたびに、www.husbandoutworld.com から `castle-mood.js`、`castle-mood.css`、`castle-mood.html` を `data/` にコピーする。ここでは決して編集しないこと。必要なことが増えたら、HusbandOutWorld リポジトリに新しいオプションを足す。[mood.js](site/js/mood.js) が、世界の日付や現実の今日の日付の機嫌をそれに尋ねる（`VW.mood.load()`、`.on(date)`、`.today()`）。掲示そのものは現実の今日の日付しか示せないので、表示しない。"
  },
  "4d654f0b4c21": {
   "en": "Time, Calendar & Units; Campaign; Travel planner",
@@ -178,6 +186,10 @@
  "6243e12dcf21": {
   "en": "Used on",
   "t": "使われている場所"
+ },
+ "626fb1b1b1ff": {
+  "en": "[castle-mood.js](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/js/castle-mood.js), [castle-mood.css](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/css/castle-mood.css) (in HusbandOutWorld), [mood.js](site/js/mood.js)",
+  "t": "[castle-mood.js](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/js/castle-mood.js)、[castle-mood.css](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/css/castle-mood.css)（HusbandOutWorld 内）、[mood.js](site/js/mood.js)"
  },
  "65130f580db8": {
   "en": "Are you an artist, illustrator, etc?",
@@ -270,6 +282,10 @@
  "9d4016f0678c": {
   "en": "Every visit to the site (the Forway emblem spins under \"Please wait a sec\")",
   "t": "サイトを開くたび（フォーウェイの紋章が「ちょっと待ってね」の下で回る）"
+ },
+ "9e4b175156de": {
+  "en": "The Campaign page",
+  "t": "キャンペーンのページ"
  },
  "a0ae90bcaaa5": {
   "en": "[pwa.js](site/js/pwa.js), [sw.js](sw.js), [manifest](site/manifest.webmanifest)",

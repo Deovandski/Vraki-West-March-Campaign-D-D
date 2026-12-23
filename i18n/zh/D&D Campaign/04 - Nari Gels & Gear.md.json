@@ -259,6 +259,10 @@
   "en": "**Eat (coarse grade):** action. Effects start at the end of your next turn. Lasts **1d4 days**.",
   "t": "**吃（粗制）：** 动作。效果在你下个回合结束时开始。持续**1d4天**。"
  },
+ "3e8ee0db349a": {
+  "en": "egg 1 aquamarine, tamed adult 1 sapphire, if you can find one",
+  "t": "蛋1阿夸马林，驯服的成年个体1萨菲尔，前提是你找得到"
+ },
  "3f29b5521112": {
   "en": "4d6 acid; disfigurement",
   "t": "4d6强酸伤害；毁容"
@@ -627,6 +631,10 @@
   "en": "**Wood People vines**: as hempen rope but elastic (50 ft for 5 pearls in Tolerideme, 15 elsewhere).",
   "t": "**伍德皮普尔藤蔓**：相当于麻绳，但有弹性（托勒里德梅50尺卖5珀尔，其他地方15）。"
  },
+ "b0b9deb6b7f5": {
+  "en": "Big Winga",
+  "t": "大温加"
+ },
  "b1d38f00e126": {
   "en": "You're a slime (DM provides ooze stats)",
   "t": "你变成了史莱姆（DM提供泥怪的数据）"
@@ -871,10 +879,6 @@
   "en": "**Nari Gel shops.** Every kingdom (Freeish, Gandew, Sanbi and Tolerideme) and Forway has Nari Gel shops. A shop sells its gels at full price, and makes one for less when you bring its ingredient (a Rakuja vine for Rakuja Gel, Hotasol glow for Lure Glow Gel, Zanfuku eyes for a night-sight gel): take a quarter off, or the DM's price. Making a gel is the shop's craft, not a fisher's.",
   "t": "**纳里凝胶店。** 每个王国（弗里伊什、甘杜、桑比和托勒里德梅）以及福威都有纳里凝胶店。店里按全价出售凝胶，如果你带来原料（做拉库贾凝胶的拉库贾藤、做卢尔格洛凝胶的霍塔索尔光浆、做夜视凝胶的赞福库眼睛），就能更便宜地替你做一份：减去四分之一，或按DM定的价。制作凝胶是店家的手艺，不是渔夫的。"
  },
- "f0e43fbf33e4": {
-  "en": "Big Winga (egg or adult)",
-  "t": "大温加（蛋或成鸟）"
- },
  "f140c1f2f283": {
   "en": "Covered: disadv. on Perception (sight) and Dex checks",
   "t": "全身被覆盖：察觉（视觉）和敏捷检定具有劣势"
@@ -882,10 +886,6 @@
  "f5597f5ff52d": {
   "en": "Tier III",
   "t": "第III级"
- },
- "f66361c79319": {
-  "en": "1+ aquamarine, if you can find one",
-  "t": "1阿夸马林以上，前提是你找得到"
  },
  "f6739e0b4ab2": {
   "en": "Tier II",

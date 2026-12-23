@@ -43,10 +43,6 @@
   "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner.",
   "t": "**旅行地图：** 可缩放和平移的西境地图（拖动、双指缩放、Ctrl + 滚轮、键盘、全屏），一个能把任意两地之间的圈数加起来的“有多远？”查询，以及所有路线的表格。在DM模式下，**在旅行计划中规划这次旅程**会把它打开到旅行计划里。"
  },
- "239d23dc7c58": {
-  "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (with the daily roll), the Inside Job Heat, faction reputation and a session log.",
-  "t": "**战役。** 游戏内日期、巴休姆的城堡心情（含每日掷骰）、内应计划的热度、派系声望和跑团日志。"
- },
  "240c0ac4564f": {
   "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
   "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
@@ -114,6 +110,10 @@
  "4df7a2e30816": {
   "en": "Files",
   "t": "文件"
+ },
+ "501446e4829f": {
+  "en": "`tools/check-site.js` — run by the **Check** workflow on every pull request: every script's syntax, every page in `content.js` and the links inside them, the files `index.html` loads, and that no page outside that list can be loaded. It fails when one is broken",
+  "t": "`tools/check-site.js`——由**Check**工作流在每个拉取请求上运行：检查每个脚本的语法、`content.js`中的每个页面及其中的链接、`index.html`加载的文件，以及不在该列表中的页面都无法被加载。只要有一项出错就会失败"
  },
  "530e0f040f7f": {
   "en": "`site/css/site.css` — the look",
@@ -183,10 +183,6 @@
   "en": "**Try it on your computer:** run `node site/build-llms.js` in the repo folder (it writes the three files there; git ignores them), start the local server below, and open http://localhost:8000/llms.txt. To see what a reader without JavaScript gets, turn JavaScript off for the page (in Chrome: DevTools → ⋮ → Run command → \"Disable JavaScript\") and reload. The script also lists any `.md` file that isn't in `site/js/content.js`.",
   "t": "**在你的电脑上试试：** 在仓库文件夹里运行`node site/build-llms.js`（它会把三个文件写在那里；git会忽略它们），启动下面的本地服务器，然后打开 http://localhost:8000/llms.txt 。想看看没有JavaScript的读者看到什么，就为该页面关闭JavaScript（在Chrome中：DevTools → ⋮ → Run command → “Disable JavaScript”）并刷新。脚本还会列出所有不在`site/js/content.js`里的`.md`文件。"
  },
- "7b23d280e4fd": {
-  "en": "The workflow in `.github/workflows/pages.yml` publishes the site on every push to `main`: it refreshes `site/snapshot.js`, gathers the site and the Markdown it reads, and deploys them to GitHub Pages. You can also run it by hand from the Actions tab (**Website → Run workflow**).",
-  "t": "`.github/workflows/pages.yml`中的工作流会在每次推送到`main`时发布网站：它会刷新`site/snapshot.js`，收集网站及其读取的Markdown，并部署到GitHub Pages。你也可以在Actions标签页手动运行它（**Website → Run workflow**）。"
- },
  "7c22248ab66f": {
   "en": "**Player mode:** the rules, the world lore, the pre-made adventurers, the handout gallery, calculators (balls and change, travel time and quest deadlines, revival window and debt, splitting quest pay, Soul Points and tiers) and a tracker for your own adventurers.",
   "t": "**玩家模式：** 规则、世界设定、预制冒险者、道具图库、计算器（球与找零、旅行时间与委托期限、复活时限与债务、分配委托报酬、灵魂点数与级别），以及你自己的冒险者记录。"
@@ -194,6 +190,10 @@
  "7cff1b5a568b": {
   "en": "**Once, by hand:** submit `https://deovandski.github.io/Vraki-West-March-Campaign-D-D/sitemap.xml` in [Bing Webmaster Tools](https://www.bing.com/webmasters) and [Google Search Console](https://search.google.com/search-console). A project site can't name its sitemap in a `robots.txt`, because that file only counts at the top of `deovandski.github.io`.",
   "t": "**手动做一次：** 在[Bing Webmaster Tools](https://www.bing.com/webmasters)和[Google Search Console](https://search.google.com/search-console)提交`https://deovandski.github.io/Vraki-West-March-Campaign-D-D/sitemap.xml`。项目网站不能在`robots.txt`里写明自己的站点地图，因为那个文件只有放在`deovandski.github.io`的根目录才有效。"
+ },
+ "802718ba03f8": {
+  "en": "The workflow in `.github/workflows/pages.yml` publishes the site on every push to `main`, and once a day so changes on the lore site (the map, the travel planner, the Time Keeper) show up here too: it refreshes `site/snapshot.js`, gathers the site and the Markdown it reads, and deploys them to GitHub Pages. You can also run it by hand from the Actions tab (**Website → Run workflow**).",
+  "t": "`.github/workflows/pages.yml`中的工作流会在每次推送到`main`时发布网站，并且每天发布一次，好让世界观网站上的改动（地图、旅行计划、时计）也出现在这里：它会刷新`site/snapshot.js`，收集网站及其读取的Markdown，并部署到GitHub Pages。你也可以在Actions标签页手动运行它（**Website → Run workflow**）。"
  },
  "80cb266b2c6d": {
   "en": "The site's code and text are AI-assisted; see the [AI Disclosure](../AI-DISCLOSURE.md).",
@@ -358,6 +358,10 @@
  "f164e463e3f4": {
   "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",
   "t": "`site/js/side-drawer.js` 和 `site/css/side-drawer.css` — 在900px及以下把侧边菜单变成抽屉（一个可复用组件）"
+ },
+ "f2de4b10ebd5": {
+  "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (worked out from the in-world date or today's real date, or picked by the DM), the Inside Job Heat, faction reputation and a session log.",
+  "t": "**战役。** 世界内日期、巴休姆的城堡心情（由世界内日期或今天的现实日期推算，或由DM选择）、内应计划的热度、派系声望和跑团日志。"
  },
  "fe7c0b8f9905": {
   "en": "`site/js/lang-picker.js` and `site/css/lang-picker.css` — the language list in Settings (a reusable component)",

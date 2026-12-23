@@ -111,10 +111,6 @@
   "en": "**Sweetlake Blood-Tribe** — The lunatic last member says he's found where his guild vanished to. 3 aquamarines.",
   "t": "**斯威特莱克血之部族**——那个疯疯癫癫的最后一名成员说，他找到了公会消失的去处。3阿夸马林。"
  },
- "4358c3994478": {
-  "en": "**Bahyum: Mood Rising** — The Castle Mood hit 5. Thin the undead before it reaches 6. 4 aquamarines.",
-  "t": "**巴休姆：心情上升**——城堡心情到了5。在它升到6之前削减亡灵的数量。4阿夸马林。"
- },
  "4474716fd65a": {
   "en": "Add loot: Bagarisa meat and hides, Wood People vines and wood, chitin, rare nari gel ingredients (Koalin parts are illegal!), bandit stashes (surrender them to Forway for investigation… or don't).",
   "t": "再加上战利品：巴加里萨的肉和皮、伍德皮普尔的藤蔓和木材、甲壳质、稀有的纳里凝胶原料（科阿林的部位是违禁品！）、强盗的藏货（上交福威接受调查……或者不交）。"
@@ -210,6 +206,10 @@
  "8b15338336a8": {
   "en": "4–8 aquamarines",
   "t": "4–8阿夸马林"
+ },
+ "8c39b83c86a7": {
+  "en": "**Embassy Errand** — Carry nari stone sticks to Deltacross (Forway subsidizes the transport; theft = Forway's very unhappy). 1 amethyst.",
+  "t": "**大使馆差事**——把纳里石棒送到德尔塔克罗斯（福威补贴运输；被偷 = 福威会非常非常不高兴）。1阿米西斯特。"
  },
  "8fe025a79646": {
   "en": "**Embassy cut:** posting a quest costs the poster 1 amethyst; that's not your problem.",
@@ -343,6 +343,10 @@
   "en": "**Wagon to Sanbi** — Escort a merchant wagon from Forway to Sanbi. Blue Wozens \"tax\" this road. 5 amethysts.",
   "t": "**去桑比的货车**——护送一辆商人的货车从福威到桑比。布卢沃增斯会在这条路上“收税”。5阿米西斯特。"
  },
+ "d62b928f6a93": {
+  "en": "**Bahyum: Mood Rising** — The Castle Mood hit 4 (Bad Mood). Thin the undead before it turns Furious. 4 aquamarines.",
+  "t": "**巴休姆：心情上升**——城堡心情到了4（坏心情）。在它变成暴怒之前削减亡灵的数量。4阿夸马林。"
+ },
  "d6ae25ae8ff2": {
   "en": "**Search Party** — A Pearl party missed its deadline near Ganyrami. Bodies, alive or dead. 3 aquamarines.",
   "t": "**搜救队**——一支珀尔队伍在加尼拉米附近错过了期限。人，不论死活。3阿夸马林。"
@@ -362,10 +366,6 @@
  "dc4441201127": {
   "en": "6–10 amethysts",
   "t": "6–10阿米西斯特"
- },
- "dd67590636ac": {
-  "en": "**Embassy Errand** — Carry nari stone sticks to Deltacross (transport-free; theft = Forway's very unhappy). 1 amethyst.",
-  "t": "**大使馆差事**——把纳里石棒送到德尔塔克罗斯（免交通费；被偷 = 福威会非常非常不高兴）。1阿米西斯特。"
  },
  "e05439939503": {
   "en": "**Fihi Fishing** — Lukewarm Lake's Fihi ate a fisher. Get the fisher's badge back. 6 amethysts.",

@@ -23,10 +23,6 @@
   "en": "Place",
   "t": "장소"
  },
- "0cda73ce347a": {
-  "en": "**Gandew Duels** (no soul energy) vs. **Forway Duels** (soul energy and gels encouraged; held in theaters and arenas)",
-  "t": "**간듀 결투**(영혼 에너지 금지) 대 **포웨이 결투**(영혼 에너지와 젤 권장. 극장과 투기장에서 열린다)"
- },
  "10dbc680fc3b": {
   "en": "30/L",
   "t": "30/L"
@@ -138,6 +134,10 @@
  "66774a952018": {
   "en": "**Weekly:** Sundeath's Protector Celebration (Forrday) · **Monthly:** Forway fashion show · **Daily:** Sanbi's Safe Fishing Prayer",
   "t": "**매주:** 선데스의 수호자 축제(포데이) · **매달:** 포웨이 패션쇼 · **매일:** 산비의 안전 조업 기원"
+ },
+ "6ca772d6233c": {
+  "en": "**Keeping fish** — live fish at home, just to look at: a barrel of water at first, then a glass tank or a pond for those who can afford one.",
+  "t": "**물고기 기르기** — 살아 있는 물고기를 집에서 그저 바라보려고 기른다. 처음에는 물통 하나, 그다음에는 형편이 되는 사람이라면 유리 수조나 연못."
  },
  "6d2f94fb16e1": {
   "en": "Varies; contract marriages are trendy",
@@ -258,6 +258,10 @@
  "b07fc104d56c": {
   "en": "Declare it in a descending elevator",
   "t": "내려가는 승강기 안에서 고백한다"
+ },
+ "b15420d0e9cf": {
+  "en": "**Gandew Duels** (nothing hidden: any soul energy or gel in effect is revealed and agreed on first, and most formal duels agree to none) vs. **Forway Duels** (soul energy and gels encouraged; held in theaters and arenas)",
+  "t": "**간듀 결투**(숨기는 것 없음: 효과가 남아 있는 영혼 에너지나 젤은 모두 먼저 밝히고 합의하며, 정식 결투는 대부분 아무것도 쓰지 않기로 한다) 대 **포웨이 결투**(영혼 에너지와 젤 권장. 극장과 투기장에서 열린다)"
  },
  "b341849b984f": {
   "en": "**Territory Snipping** — darts thrown at once at a board of territories (some colors worth more).",

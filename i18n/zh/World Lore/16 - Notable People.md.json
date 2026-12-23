@@ -11,10 +11,6 @@
   "en": "**Kaiana Forway Cliff-Jumper** (1014) — calls herself the \"Quick-Witted White Caster\" (QWWC is sewn on her uniform); everyone else calls her the \"Angry White Caster with Double D\". Loud, drunk, punctual, reliable; parties tend to disband around her.",
   "t": "**凯阿娜·福威·克利夫贾珀**（1014）——自称“机智的白色施法者”（制服上缝着QWWC）；其他人都叫她“带双D的暴躁白色施法者”。吵闹、爱喝酒、守时、可靠；队伍往往在她身边解散。"
  },
- "1d594ae5f462": {
-  "en": "**Maicon Crossroads Black-Dove** (1011) — frequents every illegal establishment and holds blackmail on everyone. Ruffle him and the dirt flies all the way to Newland.",
-  "t": "**迈孔·克罗斯罗兹·布莱克达夫**（1011）——出入每一家非法场所，手里握着所有人的把柄。惹毛了他，黑料会一路飞到纽兰。"
- },
  "1ec59d42d7b9": {
   "en": "Sundeath",
   "t": "桑德斯"
@@ -79,10 +75,6 @@
   "en": "**King Itagiba Sanbi Royal** (994) — approachable king who stops to drink with anyone having fun. Explored the world in his youth (maybe left a few kids). Do not mess with his daughters.",
   "t": "**伊塔吉巴·桑比·罗亚尔国王**（994）——平易近人的国王，看到有人玩得开心就会停下来一起喝。年轻时周游过世界（也许留下了几个孩子）。别招惹他的女儿们。"
  },
- "6087bc06f7d5": {
-  "en": "**Kiko Sanbi Half-Cruro** (1018) — Cruro entrepreneur who founded the Half-Cruro guild. His assistant **Zico** (1023) walks Sanbi every day scribbling in a journal to chat; \"you haven't been to Sanbi until you've said hi to Zico\".",
-  "t": "**基科·桑比·哈夫·克鲁罗**（1018）——创立哈夫·克鲁罗公会的克鲁罗企业家。他的助手**济科**（1023）每天在桑比四处走动，在日记本上涂涂写写来找人聊天；“没跟济科打过招呼，就不算来过桑比”。"
- },
  "726b661388fa": {
   "en": "**Francisco Forway Tea-Drinkers** (857) — Darfaries who lost his family in a Gandew dungeon party, hit bottom, and found a family in the Tea-Drinkers guild. Father of **Takeo** (969), a curt, quiet giant (human, though he looks Darfaries). He's polite up to a point, but he has a dark side: he \"questions\" suspects with a finger-clipping tool.",
   "t": "**弗朗西斯科·福威·蒂德林克斯**（857）——在甘杜的一场地牢派对中失去家人的达尔法里斯，跌入谷底后，在蒂德林克斯公会找到了新的家庭。他是**武雄**（969）的父亲，武雄是个寡言少语的大个子（是人类，虽然看起来像达尔法里斯）。他在一定程度上很有礼貌，但有黑暗的一面：他会用一把剪手指的工具“审问”嫌疑人。"
@@ -111,6 +103,10 @@
   "en": "**Jimmie Tolerideme Whoop-Ass** (997) — the Booze King: decisive, well connected, always reeking of booze, often found in a pile of big women. His recipe made his family rich. Partners **Kianna** (1004; ambitious, gullible to flattery) and **Isabel** (1011; the one who fixes their messes); kids **Ariana** (1034; hothead), **Amelia** (1036; laid-back, many friends) and **Brandi** (1039).",
   "t": "**吉米·托勒里德梅·胡普阿斯**（997）——酒之王：果断、人脉广，总是一身酒气，常被人发现埋在一堆大块头女人中间。他的配方让家族发了财。伴侣是**琪安娜**（1004；有野心，一被奉承就上当）和**伊莎贝尔**（1011；专门收拾他们的烂摊子）；孩子是**阿丽亚娜**（1034；急脾气）、**阿米莉娅**（1036；随和，朋友多）和**布兰迪**（1039）。"
  },
+ "95b31ff3b8db": {
+  "en": "**Maicon Forway Black-Dove** (1011) — frequents every illegal establishment and holds blackmail on everyone. Ruffle him and the dirt flies all the way to Newland.",
+  "t": "**迈孔·福威·布莱克达夫**（1011）——出入每一家非法场所，手里握着所有人的把柄。惹毛了他，黑料会一路飞到纽兰。"
+ },
  "96f4b2f66f2b": {
   "en": "Tolerideme",
   "t": "托勒里德梅"
@@ -138,6 +134,10 @@
  "d1aba74e4330": {
   "en": "**Ryo Flatland Long-Blue** (974) — wealthy Wozefaries merchant drowning in debt: \"Gotta spend someone else's balls to make yourself some balls!\"",
   "t": "**亮·弗拉特兰·朗布卢**（974）——深陷债务的富有沃泽法里斯商人：“得花别人的球，才能给自己赚到球！”"
+ },
+ "d5711be0d009": {
+  "en": "**Kiko Sanbi Half-Cruro** (995) — Cruro entrepreneur who founded the Half-Cruro guild. His assistant **Zico** (1000) walks Sanbi every day scribbling in a journal to chat; \"you haven't been to Sanbi until you've said hi to Zico\".",
+  "t": "**基科·桑比·哈夫·克鲁罗**（995）——创立哈夫·克鲁罗公会的克鲁罗企业家。他的助手**济科**（1000）每天在桑比四处走动，在日记本上涂涂写写来找人聊天；“没跟济科打过招呼，就不算来过桑比”。"
  },
  "d9874cbb84e1": {
   "en": "**Rebula village** — wood carver **Nailah** (1015), stern elder **Severino** (1007), dreamy son **Vitor** (1025).",

@@ -19,6 +19,10 @@
   "en": "**Lehuj** — hangover and toxin cure; a heavy dose kills.",
   "t": "**レフジ** — 二日酔いと毒の薬。多く飲むと死ぬ。"
  },
+ "1726c69635ce": {
+  "en": "**Gyut** — cherry-cranberry berry; the pearl's anchor (1 pearl a kg), and picking it sets wages; sweetens livestock.",
+  "t": "**ギュット** — サクランボとクランベリーの中間のような実。パールの価値の基準（1kgにつき1パール）で、摘み取りが賃金を決め、家畜の味を甘くする。"
+ },
  "174f788d6281": {
   "en": "Carnivores",
   "t": "肉食動物"
@@ -27,17 +31,21 @@
   "en": "Herbivores",
   "t": "草食動物"
  },
+ "26034180a350": {
+  "en": "**Carbey** — the staple grass; Egua fodder.",
+  "t": "**カーベイ** — 主食の草。エグアの飼料になる。"
+ },
  "28b26b2ade38": {
   "en": "Flora",
   "t": "植物"
  },
- "34c837f44523": {
-  "en": "**Gyut** — cherry-cranberry berry; picking it sets wages; sweetens livestock.",
-  "t": "**ギュット** — サクランボとクランベリーの中間のような実。摘み取りの量で賃金が決まり、家畜の味を甘くする。"
- },
  "38353fb6b15f": {
   "en": "**Egua** — hippo-headed heavy horse; the pack animal of the kingdoms. Walks on water, shrugs off mud, resizes its legs, and ejects its intestines at predators. Loved, petted, given human burials; only old ones get eaten. Tamed adult ~1 sapphire; tamed foal ~1 aquamarine (carries lighter loads; adventurers walk alongside).",
   "t": "**エグア** — カバの頭を持つ重い馬で、王国の荷役動物。水の上を歩き、泥をものともせず、脚の大きさを変え、捕食者に向けて腸を吐き出す。愛され、なでられ、人間と同じように埋葬される。食べられるのは年老いたものだけ。手なずけた成獣は~1サファイア、手なずけた子馬は~1アクアマリン（荷は軽め。冒険者は横を歩く）。"
+ },
+ "3adf7a82cb0b": {
+  "en": "**Monica** (or **Monika**, the scientific spelling) — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.",
+  "t": "**モニカ**（Monica、学名のつづりは **Monika**） — 魂のエネルギーの多い死体に引き寄せられる、青い触角を持つ単独行動の蝶。たどれば死んだ冒険者（あるいは近くの捕食者）が見つかる。モニカ・サイトのジェル。"
  },
  "3b01838abc21": {
   "en": "**Panita** — citrus-scented mushroom, extremely toxic; legal because Forway uses it to punish.",
@@ -175,10 +183,6 @@
   "en": "**Nica** — pepper; insect-repellent gels (but you'll smell).",
   "t": "**ニカ** — コショウ。虫よけのジェルになる（ただし臭くなる）。"
  },
- "b9d42d5b4bea": {
-  "en": "**Monika** — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.",
-  "t": "**モニカ** — 魂のエネルギーの多い死体に引き寄せられる、青い触角を持つ単独行動の蝶。たどれば死んだ冒険者（あるいは近くの捕食者）が見つかる。モニカ・サイトのジェル。"
- },
  "c83071ffa015": {
   "en": "**Cadioca** — cassava-like root, poisonous raw; soaked, dried and fried. Farmed in Freeish.",
   "t": "**カジオカ** — キャッサバのような根菜で、生では有毒。水にさらし、干してから揚げる。フリーイッシュで栽培される。"
@@ -222,9 +226,5 @@
  "f4bb5278a593": {
   "en": "Omnivores",
   "t": "雑食動物"
- },
- "fc958d147bac": {
-  "en": "**Carbey** — the staple grass; sets the base value of a pearl; Egua fodder.",
-  "t": "**カーベイ** — 主食の草。パールの基本価値を決め、エグアの飼料になる。"
  }
 }

@@ -111,10 +111,6 @@
   "en": "**Sweetlake Blood-Tribe** — The lunatic last member says he's found where his guild vanished to. 3 aquamarines.",
   "t": "**スイートレイク・ブラッドトライブ** — 正気を失った最後の一人が、ギルドが消えた先を見つけたと言っている。3アクアマリン。"
  },
- "4358c3994478": {
-  "en": "**Bahyum: Mood Rising** — The Castle Mood hit 5. Thin the undead before it reaches 6. 4 aquamarines.",
-  "t": "**バヒュム：機嫌が上昇中** — 城の機嫌が5になった。6になる前にアンデッドを減らせ。4アクアマリン。"
- },
  "4474716fd65a": {
   "en": "Add loot: Bagarisa meat and hides, Wood People vines and wood, chitin, rare nari gel ingredients (Koalin parts are illegal!), bandit stashes (surrender them to Forway for investigation… or don't).",
   "t": "戦利品も加えよう：バガリサの肉と皮、ウッドピープルのつると木材、キチン、ナリジェルの珍しい材料（コアリンの部位は違法！）、盗賊の隠し財産（捜査のためフォーウェイに引き渡す…か、渡さないか）。"
@@ -210,6 +206,10 @@
  "8b15338336a8": {
   "en": "4–8 aquamarines",
   "t": "4–8アクアマリン"
+ },
+ "8c39b83c86a7": {
+  "en": "**Embassy Errand** — Carry nari stone sticks to Deltacross (Forway subsidizes the transport; theft = Forway's very unhappy). 1 amethyst.",
+  "t": "**大使館の使い** — ナリストーン・スティックをデルタクロスへ運ぶ（運搬はフォーウェイが補助。盗まれたら＝フォーウェイが心底怒る）。1アメジスト。"
  },
  "8fe025a79646": {
   "en": "**Embassy cut:** posting a quest costs the poster 1 amethyst; that's not your problem.",
@@ -343,6 +343,10 @@
   "en": "**Wagon to Sanbi** — Escort a merchant wagon from Forway to Sanbi. Blue Wozens \"tax\" this road. 5 amethysts.",
   "t": "**サンビ行きの荷馬車** — 商人の荷馬車をフォーウェイからサンビまで護衛する。この道ではブルーウォゼンズが「税」を取る。5アメジスト。"
  },
+ "d62b928f6a93": {
+  "en": "**Bahyum: Mood Rising** — The Castle Mood hit 4 (Bad Mood). Thin the undead before it turns Furious. 4 aquamarines.",
+  "t": "**バヒュム：機嫌が上昇中** — 城の機嫌が4（機嫌が悪い）になった。激怒に変わる前にアンデッドを減らせ。4アクアマリン。"
+ },
  "d6ae25ae8ff2": {
   "en": "**Search Party** — A Pearl party missed its deadline near Ganyrami. Bodies, alive or dead. 3 aquamarines.",
   "t": "**捜索隊** — パールの一行がガニラミ近くで期限を過ぎた。体を、生死を問わず。3アクアマリン。"
@@ -362,10 +366,6 @@
  "dc4441201127": {
   "en": "6–10 amethysts",
   "t": "6–10アメジスト"
- },
- "dd67590636ac": {
-  "en": "**Embassy Errand** — Carry nari stone sticks to Deltacross (transport-free; theft = Forway's very unhappy). 1 amethyst.",
-  "t": "**大使館の使い** — ナリストーン・スティックをデルタクロスへ運ぶ（交通費なし。盗まれたら＝フォーウェイが心底怒る）。1アメジスト。"
  },
  "e05439939503": {
   "en": "**Fihi Fishing** — Lukewarm Lake's Fihi ate a fisher. Get the fisher's badge back. 6 amethysts.",

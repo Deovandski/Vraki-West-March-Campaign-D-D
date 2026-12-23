@@ -95,6 +95,10 @@
   "en": "Pearl tier: share a room, keep your valuables close. Sapphire tier: the staff remember your name, and so do the people who matter.",
   "t": "Nivel pearl: compartid habitación y tened los objetos de valor cerca. Nivel sapphire: el personal recuerda tu nombre, y también la gente que importa."
  },
+ "6c2553517738": {
+  "en": "Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **10 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person; at a road inn, the better tiers cost one and a half times that.",
+  "t": "Todos los pueblos tienen sitios para dormir de cuatro niveles, y los caminos principales tienen posadas de camino: mira [Sitios para dormir](../World%20Lore/18%20-%20Places%20to%20Sleep.md). Una noche cuesta unas **10 pearls** (nivel pearl), **1 amethyst**, **1 aquamarine** o **1 sapphire** por persona; en una posada de camino, los niveles mejores cuestan una vez y media eso."
+ },
  "6e6497e68381": {
   "en": "**Afternoon**",
   "t": "**Tarde**"
@@ -222,10 +226,6 @@
  "e7b27351360d": {
   "en": "**Slow**",
   "t": "**Lento**"
- },
- "eb15dfb2197b": {
-  "en": "Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **5 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person.",
-  "t": "Todos los pueblos tienen sitios para dormir de cuatro niveles, y los caminos principales tienen posadas de camino: mira [Sitios para dormir](../World%20Lore/18%20-%20Places%20to%20Sleep.md). Una noche cuesta unas **5 pearls** (nivel pearl), **1 amethyst**, **1 aquamarine** o **1 sapphire** por persona."
  },
  "f4e589953c66": {
   "en": "1. Count circles",

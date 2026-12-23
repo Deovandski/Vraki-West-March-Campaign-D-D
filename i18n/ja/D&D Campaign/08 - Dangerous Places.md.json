@@ -3,10 +3,6 @@
   "en": "Slow pace; Crocus invisible in still water (DC 14 Perception).",
   "t": "遅いペース。静かな水の中ではクロッカスは見えない（DC 14の〈知覚〉）。"
  },
- "06e50bc6a491": {
-  "en": "**Mood track (1–6).** At the start of each in-world day, roll a d6: on a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day they spend there.",
-  "t": "**機嫌の段階（1–6）。** 作中の毎日のはじめにd6を振る：1なら機嫌が1下がり、6なら1上がる。城の中で戦う一行がいると、そこで過ごした日ごとに1上がる。"
- },
  "0ba60257ad48": {
   "en": "Its beasts keep to the cold, as if guarding something. Leftover experiments and the lack of people make it a strange land where Hash develops more.",
   "t": "魔獣は何かを守るように寒さの中にとどまっている。実験の名残と人の少なさが、ハッシュの育ちやすい奇妙な土地にしている。"
@@ -23,13 +19,17 @@
   "en": "Altitude ~9 km: −20 °C or colder. Without cold-weather gear, DC 13 Con save each hour or 1 exhaustion. Winga Skin and Wooly Skin gels help a lot.",
   "t": "標高~9 km：−20 °C以下。防寒具がなければ、1時間ごとにDC 13の【耐久力】セーヴに失敗すると消耗1。ウィンガ・スキンとウーリー・スキンのジェルが大いに役立つ。"
  },
+ "15d7c4cf4f18": {
+  "en": "The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **\"Today's Bahyum-meter\"** every morning.",
+  "t": "城（**気分屋の城**とも呼ばれる）は生きていて、気分屋で、今もブライエスの実験を続けている。周りで活動する盗賊はウッドピープルの盗賊団だ。バヒュム村は毎朝 **「今日のバヒュムメーター」** を掲示する。"
+ },
  "181199f11e9e": {
   "en": "Special rules for the places that make West March parties famous — or dead.",
   "t": "ウェストマーチの一行を有名にする — あるいは死なせる — 場所のための特別ルール。"
  },
- "1dee0689b9e7": {
-  "en": "Sleepy",
-  "t": "眠たげ"
+ "2a62f1201a86": {
+  "en": "Undead spill onto the plains, the Good Mood Inn stays shut, and every adventurer is called",
+  "t": "アンデッドが平原にあふれ出し、上機嫌の宿は閉まったまま、すべての冒険者が招集される"
  },
  "2bb785b5d192": {
   "en": "Hifuna — exposure",
@@ -47,17 +47,9 @@
   "en": "Rooms rearrange; a Walking Flathead wakes",
   "t": "部屋が組み変わる。ウォーキング・フラットヘッドが目を覚ます"
  },
- "37bf7b183ebf": {
-  "en": "Everything awake",
-  "t": "すべてが目覚めている"
- },
- "3d2f3ffa2d82": {
-  "en": "Waves of undead pour out with **five commanders** (Flatheads). **Kingdom Alert**: all adventurers called. Kill the commanders to drop the mood to 3",
-  "t": "**5体の指揮官**（フラットヘッド）に率いられたアンデッドの波があふれ出す。**王国警報**：すべての冒険者が招集される。指揮官を倒せば機嫌は3まで下がる"
- },
- "3e05721d8a69": {
-  "en": "**Rampage**",
-  "t": "**暴走**"
+ "3e4af89ff70f": {
+  "en": "Everything awake; two Flatheads; soul-drain fog (1 SP per hour)",
+  "t": "すべてが目覚める。フラットヘッドが2体。魂を吸う霧（1時間に1 SP）"
  },
  "3ee3ebe0f1ef": {
   "en": "Wood People groves wander. A **fost stone** jammed into a crown (melee attack vs AC 14, or automatic against a grappled tree) paralyzes one.",
@@ -75,6 +67,10 @@
   "en": "**Noise:** every loud action (combat, explosions, shouting) — roll a d6; on a 1 the worms stir and the cavern **quakes** (DC 13 Dex save or 2d6 bludgeoning and knocked prone).",
   "t": "**物音：** 大きな音を立てる行動（戦闘、爆発、叫び声）のたびにd6を振る。1が出ると虫たちが身じろぎし、洞窟が**揺れる**（DC 13の【敏捷力】セーヴに失敗すると2d6の殴打を受け、伏せ状態になる）。"
  },
+ "515e8f8914a0": {
+  "en": "**The date sets the mood.** The castle has five moods, and each day has its own, worked out from its Vraki date by the same calculator as the #HusbandOutWorld website's Today's Bahyum-meter. It builds and fades over days, so a bad mood lingers. In DM mode, the website's **Campaign** page shows it for the in-world date, or for today's real date (the one on the sign at husbandoutworld.com).",
+  "t": "**日付が機嫌を決める。** 城には五つの機嫌があり、毎日それぞれの機嫌がある。#HusbandOutWorld のサイトの「今日のバヒュムメーター」と同じ計算機で、ヴラキの日付から計算する。何日もかけて高まり、何日もかけて引いていくので、悪い機嫌は長引く。DMモードでは、サイトの**キャンペーン**のページに、世界の日付の機嫌か、現実の今日の日付の機嫌（husbandoutworld.com の掲示にあるもの）が表示される。"
+ },
  "520a8784ad31": {
   "en": "The plateau edge is a 2 km cliff. Waterfall's elevators are the safe way up.",
   "t": "台地の縁は高さ2 kmの断崖だ。ウォーターフォールの昇降機が安全に登る手段だ。"
@@ -82,14 +78,6 @@
  "5661b5bd8aaa": {
   "en": "Dangerous Places",
   "t": "危険な場所"
- },
- "585cdf11ff4a": {
-  "en": "Grumpy",
-  "t": "不機嫌"
- },
- "5bfd035cdadf": {
-  "en": "The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **\"Today's Castle Mood\"** every morning.",
-  "t": "城（**気分屋の城**とも呼ばれる）は生きていて、気分屋で、今もブライエスの実験を続けている。周りで活動する盗賊はウッドピープルの盗賊団だ。バヒュム村は毎朝 **「今日の城の機嫌」** を掲示する。"
  },
  "5f63c7cf5839": {
   "en": "Walking Flesh hunt intruders; traps arm",
@@ -127,6 +115,18 @@
   "en": "**Long rest outside Hifuna** removes 1 Exposure. A Tier III Nari Refresher or Body RESTORE (Tier III) removes all but the Hash change at 3+.",
   "t": "**ヒフナの外での大休憩**で被曝が1減る。ティアIIIのナリ・リフレッシャーかボディ・リストア（ティアIII）なら、3以上でのハッシュの変化以外はすべて取り除ける。"
  },
+ "864b4414cfcb": {
+  "en": "**Furious**",
+  "t": "**激怒**"
+ },
+ "86f0a5eaafc0": {
+  "en": "Walking Skin packs raid nearby farms; the Good Mood Inn shuts; the embassy posts an Aquamarine quest",
+  "t": "ウォーキング・スキンの群れが近くの農場を襲う。上機嫌の宿が閉まる。大使館がアクアマリンの依頼を出す"
+ },
+ "89ded25cf62c": {
+  "en": "Good Mood",
+  "t": "上機嫌"
+ },
  "90ca40f2552d": {
   "en": "**Walking Heart stones** grow here. A character who implants one (via a scientist willing to do it) becomes undead: no eating/breathing/sleep, recovers SP only through strong emotion or stabbing nari stones into the chest, takes the stone's color powers (+2 to one ability, −2 to another, per the color table in the World Lore) and its emotional flaw. **Can't be revived.** Forway treats them as soul dead and wanted.",
   "t": "**ウォーキングハートの石**はここで育つ。（引き受けてくれる科学者の手で）それを埋め込んだキャラクターはアンデッドになる：食べず、息をせず、眠らず、SPは強い感情か、ナリストーンを胸に突き刺すことでしか回復しない。石の色の力（World Loreの色の表に従い、ある能力値に+2、別の能力値に−2）と、その感情の欠点を得る。**蘇生できない。** フォーウェイは魂の死を迎えた指名手配者として扱う。"
@@ -147,10 +147,6 @@
   "en": "Bahyum Castle — the Castle Mood",
   "t": "バヒュム城 — 城の機嫌"
  },
- "9691b2d01805": {
-  "en": "Two Flatheads; soul-drain fog (1 SP per hour)",
-  "t": "フラットヘッドが2体。魂を吸う霧（1時間に1 SP）"
- },
  "976c9f90c7b2": {
   "en": "Sweetlake Nest",
   "t": "スイートレイクの巣"
@@ -158,6 +154,10 @@
  "9cec11d2ea5a": {
   "en": "**Harming a Nari Worm or its eggs** is a crime punishable by exile to Hifuna. The Nari Extraction Coordination Office in Blood investigates every death.",
   "t": "**ナリワームやその卵を傷つける**ことは、ヒフナへの追放で罰せられる犯罪だ。ブラッドのナリ採掘調整局がすべての死を調べる。"
+ },
+ "9de846d4308d": {
+  "en": "Bad Mood",
+  "t": "機嫌が悪い"
  },
  "a68db4d6a1f1": {
   "en": "On the website's [travel map](../Maps/README.md), tick the **Danger types** layer in the map's Layers list to see where bandits or nature are the danger along each road, and how often Hash shows (its bands, 1 Most to 5 Rarest); a road circle's notes show its danger too.",
@@ -183,13 +183,17 @@
   "en": "Triangle City",
   "t": "トライアングルの街"
  },
+ "c43b7d2f41b5": {
+  "en": "**The DM can override it.** Pick any mood on the Campaign page, and it stays until you hand it back to the date. Good reasons to: a party that fights inside makes the castle one mood worse for each day it spends there, and killing the commanders of a siege drops it to Moody.",
+  "t": "**DMは上書きできる。** キャンペーンのページで好きな機嫌を選べば、日付に任せ直すまでそのまま続く。上書きするとよいのは、たとえばこんなとき：城の中で戦うパーティーは、そこで過ごす一日ごとに城の機嫌を一段階悪くする。包囲の指揮官たちを倒せば、機嫌は「不機嫌」まで下がる。"
+ },
  "c699d767b83d": {
   "en": "Stragglers on the plains",
   "t": "平原にはぐれた者"
  },
- "c8a9d51017e9": {
-  "en": "Angry",
-  "t": "怒り"
+ "c8b6153eb68e": {
+  "en": "**Siege.** When the castle is Furious for a fifth day in a row, a wave of undead pours out with **five commanders** (Flatheads). **Kingdom Alert.** By the date alone that's about four times a year; the Campaign page counts the days.",
+  "t": "**包囲。** 城の激怒が五日続くと、**5体の指揮官**（フラットヘッド）に率いられたアンデッドの波があふれ出す。**王国警報。** 日付だけに任せると年に四回ほど起こる。日数はキャンペーンのページが数えてくれる。"
  },
  "c99b50cb40d4": {
   "en": "Restless",
@@ -202,6 +206,10 @@
  "cb16d93bb653": {
   "en": "**Loot:** Buhraies research notes, Walking Heart stones (illegal), soul wood, black wood, ancient sigil rings (old-style rings are collectibles), and the occasional thing that should never leave.\n**New rooms** are a great excuse for one-shot dungeons.",
   "t": "**戦利品：** ブライエスの研究ノート、ウォーキングハートの石（違法）、ソウルウッド、黒い木、古代のシジルリング（古い型の指輪は収集品だ）、そしてときどき、決して外に出してはいけないもの。\n**新しい部屋**は単発のダンジョンをやるのにうってつけの口実だ。"
+ },
+ "ce36d798755a": {
+  "en": "Moody",
+  "t": "不機嫌"
  },
  "cea2b18d5c7f": {
   "en": "Name",
@@ -231,14 +239,6 @@
   "en": "Inside the castle",
   "t": "城の中"
  },
- "e84dd92bd631": {
-  "en": "Walking Skin packs raid nearby farms",
-  "t": "ウォーキング・スキンの群れが近くの農場を襲う"
- },
- "e92163beb8b7": {
-  "en": "Embassy posts an Aquamarine quest",
-  "t": "大使館がアクアマリンの依頼を出す"
- },
  "ea35a827a767": {
   "en": "Asking about anyone's past: DC 15 Persuasion or the conversation (and maybe the welcome) ends.",
   "t": "誰かの過去について尋ねる：DC 15の〈説得〉に失敗すると会話は（そしてたぶん歓迎も）終わる。"
@@ -262,10 +262,6 @@
  "f85783fbd253": {
   "en": "**Each day** in Hifuna (or each hour near a Walking Heart deposit), make a **DC 12 Constitution save** (DC 15 deep inside). On a failure, gain 1 **Exposure**.",
   "t": "ヒフナでは**毎日**（ウォーキングハートの鉱床の近くでは毎時間）、**DC 12の【耐久力】セーヴィング・スロー**を行う（奥地ではDC 15）。失敗すると**被曝**を1得る。"
- },
- "f95ed6f5d34d": {
-  "en": "Furious",
-  "t": "激怒"
  },
  "fe69f763ecb7": {
   "en": "Swamps (Cruro lands, Sanbi–Tastyleaf)",

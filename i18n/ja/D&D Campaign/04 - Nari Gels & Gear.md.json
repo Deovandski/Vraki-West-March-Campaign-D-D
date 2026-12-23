@@ -259,6 +259,10 @@
   "en": "**Eat (coarse grade):** action. Effects start at the end of your next turn. Lasts **1d4 days**.",
   "t": "**食べる（粗いもの）：** アクション。効果はあなたの次のターンの終わりに始まる。持続は**1d4日**。"
  },
+ "3e8ee0db349a": {
+  "en": "egg 1 aquamarine, tamed adult 1 sapphire, if you can find one",
+  "t": "卵は1アクアマリン、飼いならした成獣は1サファイア、見つかればの話"
+ },
  "3f29b5521112": {
   "en": "4d6 acid; disfigurement",
   "t": "4d6の酸ダメージ。外見が損なわれる"
@@ -627,6 +631,10 @@
   "en": "**Wood People vines**: as hempen rope but elastic (50 ft for 5 pearls in Tolerideme, 15 elsewhere).",
   "t": "**ウッドピープルのつる**：麻のロープと同じだが伸び縮みする（トレリデメでは50フィートで5パール、ほかでは15）。"
  },
+ "b0b9deb6b7f5": {
+  "en": "Big Winga",
+  "t": "ビッグウィンガ"
+ },
  "b1d38f00e126": {
   "en": "You're a slime (DM provides ooze stats)",
   "t": "スライムになる（DMが粘体のデータを用意する）"
@@ -871,10 +879,6 @@
   "en": "**Nari Gel shops.** Every kingdom (Freeish, Gandew, Sanbi and Tolerideme) and Forway has Nari Gel shops. A shop sells its gels at full price, and makes one for less when you bring its ingredient (a Rakuja vine for Rakuja Gel, Hotasol glow for Lure Glow Gel, Zanfuku eyes for a night-sight gel): take a quarter off, or the DM's price. Making a gel is the shop's craft, not a fisher's.",
   "t": "**ナリジェルの店。** すべての王国（フリーイッシュ、ガンデュー、サンビ、トレリデメ）とフォーウェイにナリジェルの店がある。店はジェルを定価で売り、材料を持ち込めば安く作ってくれる（ラクジャのジェルならラクジャのつる、ルアー・グロウ・ジェルならホタソルの光、夜目のジェルならザンフクの目）：4分の1引き、またはDMの決めた値段。ジェル作りは店の仕事で、漁師の仕事ではない。"
  },
- "f0e43fbf33e4": {
-  "en": "Big Winga (egg or adult)",
-  "t": "ビッグウィンガ（卵か成獣）"
- },
  "f140c1f2f283": {
   "en": "Covered: disadv. on Perception (sight) and Dex checks",
   "t": "羽に覆われる：〈知覚〉（視覚）と【敏捷力】判定に不利"
@@ -882,10 +886,6 @@
  "f5597f5ff52d": {
   "en": "Tier III",
   "t": "ティアIII"
- },
- "f66361c79319": {
-  "en": "1+ aquamarine, if you can find one",
-  "t": "1アクアマリン以上、見つかればの話"
  },
  "f6739e0b4ab2": {
   "en": "Tier II",

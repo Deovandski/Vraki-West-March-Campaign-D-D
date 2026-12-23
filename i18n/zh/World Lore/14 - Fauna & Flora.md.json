@@ -19,6 +19,10 @@
   "en": "**Lehuj** — hangover and toxin cure; a heavy dose kills.",
   "t": "**莱胡吉**——治宿醉和解毒；剂量大了会致命。"
  },
+ "1726c69635ce": {
+  "en": "**Gyut** — cherry-cranberry berry; the pearl's anchor (1 pearl a kg), and picking it sets wages; sweetens livestock.",
+  "t": "**久特**——像樱桃又像蔓越莓的浆果；珀尔的价值锚定（每公斤1珀尔），采摘它决定工钱；能让牲畜的肉变甜。"
+ },
  "174f788d6281": {
   "en": "Carnivores",
   "t": "肉食动物"
@@ -27,17 +31,21 @@
   "en": "Herbivores",
   "t": "草食动物"
  },
+ "26034180a350": {
+  "en": "**Carbey** — the staple grass; Egua fodder.",
+  "t": "**卡贝**——主食草；埃瓜的饲料。"
+ },
  "28b26b2ade38": {
   "en": "Flora",
   "t": "植物"
  },
- "34c837f44523": {
-  "en": "**Gyut** — cherry-cranberry berry; picking it sets wages; sweetens livestock.",
-  "t": "**久特**——像樱桃又像蔓越莓的浆果；采摘量决定工钱；能让牲畜的肉变甜。"
- },
  "38353fb6b15f": {
   "en": "**Egua** — hippo-headed heavy horse; the pack animal of the kingdoms. Walks on water, shrugs off mud, resizes its legs, and ejects its intestines at predators. Loved, petted, given human burials; only old ones get eaten. Tamed adult ~1 sapphire; tamed foal ~1 aquamarine (carries lighter loads; adventurers walk alongside).",
   "t": "**埃瓜**——长着河马头的重型马；王国的驮兽。能在水上行走，不怕泥泞，能调整腿的大小，还会把肠子喷向捕食者。备受喜爱和抚摸，像人一样被安葬；只有老的才会被吃掉。驯服的成年埃瓜约1萨菲尔；驯服的小马约1阿夸马林（驮的东西较轻；冒险者在旁边步行）。"
+ },
+ "3adf7a82cb0b": {
+  "en": "**Monica** (or **Monika**, the scientific spelling) — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.",
+  "t": "**莫妮卡**（Monica，学名拼作 **Monika**）——独居的蓝触角蝴蝶，会被灵魂能量高的尸体吸引。跟着它们就能找到死去的冒险者（或者附近的捕食者）。莫妮卡赛特凝胶。"
  },
  "3b01838abc21": {
   "en": "**Panita** — citrus-scented mushroom, extremely toxic; legal because Forway uses it to punish.",
@@ -175,10 +183,6 @@
   "en": "**Nica** — pepper; insect-repellent gels (but you'll smell).",
   "t": "**尼卡**——胡椒；可做驱虫凝胶（但你身上会有味道）。"
  },
- "b9d42d5b4bea": {
-  "en": "**Monika** — solitary blue-antennaed butterflies drawn to corpses with high soul energy. Follow them to dead adventurers (or the predator nearby). Monika Sight gel.",
-  "t": "**莫妮卡**——独居的蓝触角蝴蝶，会被灵魂能量高的尸体吸引。跟着它们就能找到死去的冒险者（或者附近的捕食者）。莫妮卡赛特凝胶。"
- },
  "c83071ffa015": {
   "en": "**Cadioca** — cassava-like root, poisonous raw; soaked, dried and fried. Farmed in Freeish.",
   "t": "**卡迪奥卡**——像木薯的块根，生吃有毒；要浸泡、晒干再油炸。在弗里伊什种植。"
@@ -222,9 +226,5 @@
  "f4bb5278a593": {
   "en": "Omnivores",
   "t": "杂食动物"
- },
- "fc958d147bac": {
-  "en": "**Carbey** — the staple grass; sets the base value of a pearl; Egua fodder.",
-  "t": "**卡贝**——主食草；决定一珀尔的基本价值；埃瓜的饲料。"
  }
 }

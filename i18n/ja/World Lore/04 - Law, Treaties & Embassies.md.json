@@ -19,17 +19,25 @@
   "en": "**Sundeath:** **guilty until proven innocent**; public trials and executions.",
   "t": "**サンデス:** **無罪が証明されるまでは有罪**。公開裁判と公開処刑。"
  },
+ "18cbdc83e73a": {
+  "en": "Last one breathing wins and **must revive the loser**, who must honor the terms or be executed (the body goes to the winner). A winner who refuses to revive the loser is executed too.",
+  "t": "最後まで息をしていた者が勝ち、**負けた者を蘇生させなければならない**。負けた者は条件を守らなければ処刑される(遺体は勝者のもの)。敗者の蘇生を拒む勝者も処刑される。"
+ },
  "19211b6ca5fe": {
   "en": "**Contracts** are binding when both sides get roughly equal value, and when both **blood signatures** are present and verifiable by badge. **Slavery is banned, but selling your own freedom by contract for comparable value is legal.** Courts decide abuse. Forcibly breaking a contract is a crime — even for Forway or a king. Adventurers are exempt from contract balance during a Forway emergency.",
   "t": "**契約**は、双方がほぼ等しい価値を得て、両者の**血の署名**がそろい身分証で確認できるときに拘束力を持つ。**奴隷制は禁止だが、同等の価値と引き換えに契約で自分の自由を売るのは合法。** 濫用かどうかは裁判所が決める。契約を力ずくで破るのは犯罪で、フォーウェイや王でも例外ではない。フォーウェイの緊急時には、冒険者は契約の釣り合いを免除される。"
+ },
+ "1b2941fc9ad6": {
+  "en": "Held in the Low, Medium or High Pit with **at least ten witnesses**. Both duelists state why they fight and what they win or lose. In **marriage duels**, the woman attacks first, and a win is a lifelong bond. So is a draw: both still standing after the agreed rounds.",
+  "t": "下・中・上の闘技穴のいずれかで、**少なくとも10人の証人**のもとで行う。両者は何のために戦い、何を得て何を失うかを述べる。**結婚の決闘**では女性が先に攻撃し、勝てば生涯の絆となる。引き分けも同じ：決めたラウンドが終わって二人とも立っていれば引き分けだ。"
  },
  "2256adf66063": {
   "en": "**Grand:** conspiracy against Forway or the treaty.",
   "t": "**大罪:** フォーウェイや条約に対する陰謀。"
  },
- "25e56b3a424b": {
-  "en": "A witness **checks** each duelist by smelling them and tasting the vein junction at the base of the fingers. Any mind- or body-altering effect must be declared. Fleeing or postponing = loss, punishable by death.",
-  "t": "証人は各決闘者の匂いを嗅ぎ、指の付け根の血管が合わさる所をなめて**確かめる**。精神や体を変える効果はすべて申告しなければならない。逃げたり延期したりすれば負けで、死罪にあたる。"
+ "30e8e0728603": {
+  "en": "A Kingdom Alert can't be taken back quietly: the embassy can only play it down, and whoever posted it has to announce the withdrawal in public.",
+  "t": "王国警報はこっそり取り消せない。大使館にできるのは騒ぎを小さく見せることだけで、出した者は撤回を公の場で告げなければならない。"
  },
  "32d88e32b640": {
   "en": "**Blood:** major criminals become prey for the hunters.",
@@ -51,6 +59,10 @@
   "en": "Contracts",
   "t": "契約"
  },
+ "46ea2d1a0d5c": {
+  "en": "A witness **checks** each duelist by smelling them and tasting the vein junction at the base of the fingers. Any mind- or body-altering effect must be declared, and both duelists and the witnesses must agree to go on. Fleeing or postponing = loss, punishable by death.",
+  "t": "証人は各決闘者の匂いを嗅ぎ、指の付け根の血管が合わさる所をなめて**確かめる**。精神や体を変える効果はすべて申告しなければならず、続けるには決闘者二人と証人全員の同意が要る。逃げたり延期したりすれば負けで、死罪にあたる。"
+ },
  "4d2ea3ece121": {
   "en": "**Crime** = proven physical, economic or mental harm to a citizen without consent. **Innocent until proven guilty.**",
   "t": "**犯罪** = 同意なく市民に与えた、証明された身体的、経済的、精神的な害。**有罪が証明されるまでは無罪。**"
@@ -59,17 +71,13 @@
   "en": "Judged by embassy leaders, village elders, or Forway guard captains. Detention up to **6 weeks** with preliminary proof or flight risk. **Exile to Hifuna** needs four authorities to agree.",
   "t": "裁くのは大使館の長、村の長老、フォーウェイ衛兵の隊長。予備的な証拠か逃亡の恐れがあれば最長**6週間**の拘留。**ヒフナへの追放**には四つの権威の同意が必要。"
  },
- "51d06b30dead": {
-  "en": "Official ID and proof of citizenship. **One badge per soul.** Made of greenish **soul wood**; four corner balls (pearl for citizens, or your adventurer rank's gem). Front: name, city, guild. A thermometer-like gauge shows your current **Soul Energy**, visible only to you (your blood and ground nari are sealed inside). Back: the Forway logo. Smells of burnt wood when new.",
-  "t": "公式の身分証明であり、市民権の証。**魂ひとつにつき身分証ひとつ。** 緑がかった**ソウルウッド**製で、四隅にボールが付く(市民はパール、冒険者はランクの宝石)。表:名前、都市、ギルド。温度計のような目盛りが現在の**魂のエネルギー**を示し、本人にしか見えない(本人の血と砕いたナリが中に封じられている)。裏:フォーウェイの紋章。新しいうちは焦げた木の匂いがする。"
- },
  "575140d6f53e": {
   "en": "**Flatland:** major criminals thrown into the Skin Peeler geyser.",
   "t": "**フラットランド:** 重罪人はスキン・ピーラー間欠泉に放り込まれる。"
  },
- "5bb5b04fa16c": {
-  "en": "Last one breathing wins and **must revive the loser**, who must honor the terms or be executed (the body goes to the winner).",
-  "t": "最後まで息をしていた者が勝ち、**負けた者を蘇生させなければならない**。負けた者は条件を守らなければ処刑される(遺体は勝者のもの)。"
+ "5fecf856315a": {
+  "en": "Everyone born after 680 A.G. is registered as **NAME PLACE GUILD** — e.g., *Magi Blood Blue-Flower-Red-Bone*. There are no surnames: **guilds are families**. If your guild is \"CITY-GUILD\" and you live in that city, the city is dropped (*Itagiba Sanbi Royal*). No guild? Just name and place. Sanbians can change their names whenever they like.",
+  "t": "680 A.G.以降に生まれた人は皆、**名前 場所 ギルド**の形で登録される。例:*マギ・ブラッド・ブルー・フラワー・レッド・ボーン*。名字はない。**ギルドが家族なのだ**。ギルドが「都市-ギルド」の形でその都市に住んでいる場合は、都市名を省く(*イタジバ・サンビ・ロイヤル*)。ギルドがない?なら名前と場所だけ。サンビの人はいつでも好きなときに名前を変えられる。"
  },
  "606b103c1ce7": {
   "en": "**Services:** badges, Winga courier, banking, loans, revival, guild registration, contracts, storage, quests, news.",
@@ -131,17 +139,9 @@
   "en": "**Gandew:** everything is settled by **duel**.",
   "t": "**ガンデュー:** すべて**決闘**で決着。"
  },
- "af55a6d59306": {
-  "en": "**King-Fest:** only natural-born Darfaries; the king is healed between bouts; to take the throne you must rip out both of the dead king's tusks.",
-  "t": "**キングフェスト:** 生まれつきのダルファリエスだけが参加できる。王は試合の合間に治療を受ける。王座を奪うには、死んだ王の牙を両方引き抜かねばならない。"
- },
  "b433dd6d212b": {
   "en": "**Tastyleaf:** major criminals must go fight beasts; survive and you're absolved.",
   "t": "**テイスティリーフ:** 重罪人は魔獣と戦いに行かねばならない。生き延びれば無罪。"
- },
- "b82d5efdfe9f": {
-  "en": "Held in the Low, Medium or High Pit with **at least ten witnesses**. Both duelists state why they fight and what they win or lose. In **marriage duels**, the woman attacks first; win = lifelong bond.",
-  "t": "下・中・上の闘技穴のいずれかで、**少なくとも10人の証人**のもとで行う。両者は何のために戦い、何を得て何を失うかを述べる。**結婚の決闘**では女性が先に攻撃する。勝てば生涯の絆。"
  },
  "b9f39bc35fb9": {
   "en": "**Territory:** Forway owns all land outside the kingdoms and decides what counts as a city or village. Forway cities host an embassy and follow Forway Law. Taxes: cities 20%, villages 15%, kingdoms 10%. Embassies may call adventurers in emergencies and, with permission, kingdom guards.",
@@ -162,10 +162,6 @@
  "c642076079c7": {
   "en": "**Floor 1:** adventurer lounge and quest boards · **3–4:** administration · **5:** open roof, mail · **6:** Winga roost.",
   "t": "**1階:** 冒険者のラウンジと依頼掲示板 · **3〜4階:** 事務 · **5階:** 開けた屋上、郵便 · **6階:** ウィンガのねぐら。"
- },
- "c76164ba5f89": {
-  "en": "Everyone born after 671 A.G. is registered as **NAME PLACE GUILD** — e.g., *Magi Blood Blue-Flower-Red-Bone*. There are no surnames: **guilds are families**. If your guild is \"CITY-GUILD\" and you live in that city, the city is dropped (*Itagiba Sanbi Royal*). No guild? Just name and place. Sanbians can change their names whenever they like.",
-  "t": "671 A.G.以降に生まれた人は皆、**名前 場所 ギルド**の形で登録される。例:*マギ・ブラッド・ブルー・フラワー・レッド・ボーン*。名字はない。**ギルドが家族なのだ**。ギルドが「都市-ギルド」の形でその都市に住んでいる場合は、都市名を省く(*イタジバ・サンビ・ロイヤル*)。ギルドがない?なら名前と場所だけ。サンビの人はいつでも好きなときに名前を変えられる。"
  },
  "cb0f07098623": {
   "en": "Some legal oddities: the deadly Panita mushroom is legal because Forway uses it for punishment; harming a Nari Worm or its eggs can get you exiled to Hifuna; killing a Forway courier Winga is serious.",
@@ -219,9 +215,17 @@
   "en": "Local flavors",
   "t": "土地ごとの流儀"
  },
+ "ea615953baa3": {
+  "en": "Official ID and proof of citizenship. **One badge per soul.** Made of greenish **soul wood**; four corner balls (iron for citizens, or your adventurer rank's ball, starting at pearl). Front: name, city, guild. A thermometer-like gauge shows your current **Soul Energy**, visible only to you (your blood and ground nari are sealed inside). Back: the Forway logo. Smells of burnt wood when new.",
+  "t": "公式の身分証明であり、市民権の証。**魂ひとつにつき身分証ひとつ。** 緑がかった**ソウルウッド**製で、四隅にボールが付く(市民は鉄、冒険者は自分のランクのボールで、パールから始まる)。表:名前、都市、ギルド。温度計のような目盛りが現在の**魂のエネルギー**を示し、本人にしか見えない(本人の血と砕いたナリが中に封じられている)。裏:フォーウェイの紋章。新しいうちは焦げた木の匂いがする。"
+ },
  "ea8ca2f765fc": {
   "en": "**Ganyrami:** nobody reports anything; you sort it out yourself.",
   "t": "**ガニラミ:** 誰も何も通報しない。自分で片をつける。"
+ },
+ "ed4e0ab8dd68": {
+  "en": "**King-Fest:** only natural-born Darfaries; the king is healed between bouts; to take the throne you must rip out both of the king's tusks (killing him is allowed, not required).",
+  "t": "**キングフェスト:** 生まれつきのダルファリエスだけが参加できる。王は試合の合間に治療を受ける。王座を奪うには、王の牙を両方引き抜かねばならない(殺してもよいが、その必要はない)。"
  },
  "f24af8ab3837": {
   "en": "Signed in **blood**, mixed with nari. To verify, press the signer's badge to the signature: the thumb spot lights up if it matches.",

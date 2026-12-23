@@ -43,10 +43,6 @@
   "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner.",
   "t": "**Mapa de viagem:** o mapa da West March com zoom e arraste (arrastar, pinçar, Ctrl + rolagem, teclado, tela cheia), um localizador «qual é a distância?» que soma os círculos entre quaisquer dois lugares, e a tabela de todas as rotas. No modo Mestre, **Planejar esta viagem** abre a rota no planejador de viagens."
  },
- "239d23dc7c58": {
-  "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (with the daily roll), the Inside Job Heat, faction reputation and a session log.",
-  "t": "**Campanha.** A data no mundo, o Humor do Castelo de Bahyum (com a rolagem diária), a Suspeita do Trabalho Interno, a reputação com as facções e um diário de sessões."
- },
  "240c0ac4564f": {
   "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
   "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
@@ -114,6 +110,10 @@
  "4df7a2e30816": {
   "en": "Files",
   "t": "Arquivos"
+ },
+ "501446e4829f": {
+  "en": "`tools/check-site.js` — run by the **Check** workflow on every pull request: every script's syntax, every page in `content.js` and the links inside them, the files `index.html` loads, and that no page outside that list can be loaded. It fails when one is broken",
+  "t": "`tools/check-site.js` — executado pelo workflow **Check** em todo pull request: confere a sintaxe de cada script, cada página em `content.js` e os links dentro delas, os arquivos que `index.html` carrega, e que nenhuma página fora dessa lista possa ser carregada. Falha quando algo está quebrado"
  },
  "530e0f040f7f": {
   "en": "`site/css/site.css` — the look",
@@ -183,10 +183,6 @@
   "en": "**Try it on your computer:** run `node site/build-llms.js` in the repo folder (it writes the three files there; git ignores them), start the local server below, and open http://localhost:8000/llms.txt. To see what a reader without JavaScript gets, turn JavaScript off for the page (in Chrome: DevTools → ⋮ → Run command → \"Disable JavaScript\") and reload. The script also lists any `.md` file that isn't in `site/js/content.js`.",
   "t": "**Teste no seu computador:** rode `node site/build-llms.js` na pasta do repositório (ele escreve os três arquivos ali; o git os ignora), inicie o servidor local abaixo e abra http://localhost:8000/llms.txt. Para ver o que um leitor sem JavaScript recebe, desligue o JavaScript na página (no Chrome: DevTools → ⋮ → Run command → «Disable JavaScript») e recarregue. O script também lista qualquer arquivo `.md` que não esteja em `site/js/content.js`."
  },
- "7b23d280e4fd": {
-  "en": "The workflow in `.github/workflows/pages.yml` publishes the site on every push to `main`: it refreshes `site/snapshot.js`, gathers the site and the Markdown it reads, and deploys them to GitHub Pages. You can also run it by hand from the Actions tab (**Website → Run workflow**).",
-  "t": "O workflow em `.github/workflows/pages.yml` publica o site a cada push para `main`: atualiza `site/snapshot.js`, junta o site e o Markdown que ele lê e publica tudo no GitHub Pages. Você também pode rodá-lo à mão pela aba Actions (**Website → Run workflow**)."
- },
  "7c22248ab66f": {
   "en": "**Player mode:** the rules, the world lore, the pre-made adventurers, the handout gallery, calculators (balls and change, travel time and quest deadlines, revival window and debt, splitting quest pay, Soul Points and tiers) and a tracker for your own adventurers.",
   "t": "**Modo jogador:** as regras, a ambientação do mundo, os aventureiros pré-gerados, a galeria de materiais, calculadoras (bolas e troco, tempo de viagem e prazos de missão, janela e dívida de reanimação, divisão do pagamento das missões, Soul Points e níveis) e um acompanhamento dos seus próprios aventureiros."
@@ -194,6 +190,10 @@
  "7cff1b5a568b": {
   "en": "**Once, by hand:** submit `https://deovandski.github.io/Vraki-West-March-Campaign-D-D/sitemap.xml` in [Bing Webmaster Tools](https://www.bing.com/webmasters) and [Google Search Console](https://search.google.com/search-console). A project site can't name its sitemap in a `robots.txt`, because that file only counts at the top of `deovandski.github.io`.",
   "t": "**Uma vez, à mão:** envie `https://deovandski.github.io/Vraki-West-March-Campaign-D-D/sitemap.xml` no [Bing Webmaster Tools](https://www.bing.com/webmasters) e no [Google Search Console](https://search.google.com/search-console). Um site de projeto não pode indicar seu sitemap num `robots.txt`, porque esse arquivo só vale na raiz de `deovandski.github.io`."
+ },
+ "802718ba03f8": {
+  "en": "The workflow in `.github/workflows/pages.yml` publishes the site on every push to `main`, and once a day so changes on the lore site (the map, the travel planner, the Time Keeper) show up here too: it refreshes `site/snapshot.js`, gathers the site and the Markdown it reads, and deploys them to GitHub Pages. You can also run it by hand from the Actions tab (**Website → Run workflow**).",
+  "t": "O workflow em `.github/workflows/pages.yml` publica o site a cada push para `main`, e uma vez por dia para que as mudanças no site do universo (o mapa, o planejador de viagens, o Time Keeper) também apareçam aqui: atualiza `site/snapshot.js`, junta o site e o Markdown que ele lê e publica tudo no GitHub Pages. Você também pode rodá-lo à mão pela aba Actions (**Website → Run workflow**)."
  },
  "80cb266b2c6d": {
   "en": "The site's code and text are AI-assisted; see the [AI Disclosure](../AI-DISCLOSURE.md).",
@@ -358,6 +358,10 @@
  "f164e463e3f4": {
   "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",
   "t": "`site/js/side-drawer.js` e `site/css/side-drawer.css` — o menu lateral como gaveta em 900px ou menos (um componente reutilizável)"
+ },
+ "f2de4b10ebd5": {
+  "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (worked out from the in-world date or today's real date, or picked by the DM), the Inside Job Heat, faction reputation and a session log.",
+  "t": "**Campanha.** A data no mundo, o Humor do Castelo de Bahyum (calculado a partir da data no mundo ou da data real de hoje, ou escolhido pelo Mestre), a Suspeita do Trabalho Interno, a reputação com as facções e um diário de sessões."
  },
  "fe7c0b8f9905": {
   "en": "`site/js/lang-picker.js` and `site/css/lang-picker.css` — the language list in Settings (a reusable component)",

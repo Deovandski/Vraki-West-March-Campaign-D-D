@@ -3,10 +3,6 @@
   "en": "Slow pace; Crocus invisible in still water (DC 14 Perception).",
   "t": "إيقاع بطيء؛ والكروكوس خفي في الماء الراكد (إدراك DC 14)."
  },
- "06e50bc6a491": {
-  "en": "**Mood track (1–6).** At the start of each in-world day, roll a d6: on a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day they spend there.",
-  "t": "**مؤشر المزاج (1–6).** في بداية كل يوم من أيام العالم، ارمِ d6: عند 1 ينخفض المزاج 1؛ وعند 6 يرتفع 1. والفرق التي تقاتل في الداخل ترفعه 1 عن كل يوم تقضيه هناك."
- },
  "0ba60257ad48": {
   "en": "Its beasts keep to the cold, as if guarding something. Leftover experiments and the lack of people make it a strange land where Hash develops more.",
   "t": "تلزم وحوشها البرد كأنها تحرس شيئًا. وبقايا التجارب وقلة الناس تجعلها أرضًا غريبة يتطور فيها الهاش أكثر."
@@ -23,13 +19,17 @@
   "en": "Altitude ~9 km: −20 °C or colder. Without cold-weather gear, DC 13 Con save each hour or 1 exhaustion. Winga Skin and Wooly Skin gels help a lot.",
   "t": "ارتفاع ~9 كم: −20 °C أو أبرد. من دون عتاد للبرد، رمية إنقاذ بنية DC 13 كل ساعة وإلا مستوى إنهاك واحد. وجل وينغا سكين ووولي سكين يساعدان كثيرًا."
  },
+ "15d7c4cf4f18": {
+  "en": "The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **\"Today's Bahyum-meter\"** every morning.",
+  "t": "القلعة (وتسمى أيضًا **القلعة المتقلبة المزاج**) حيّة، متقلبة المزاج، وما زالت تُجري تجارب البورايس. وقطّاع الطرق الذين يعملون حولها من قطّاع طرق الوود بيبول. وتنشر قرية باهيوم **«مقياس باهيوم اليوم»** كل صباح."
+ },
  "181199f11e9e": {
   "en": "Special rules for the places that make West March parties famous — or dead.",
   "t": "قواعد خاصة للأماكن التي تجعل فرق ويست مارش مشهورة — أو ميتة."
  },
- "1dee0689b9e7": {
-  "en": "Sleepy",
-  "t": "ناعس"
+ "2a62f1201a86": {
+  "en": "Undead spill onto the plains, the Good Mood Inn stays shut, and every adventurer is called",
+  "t": "يتدفق الموتى الأحياء على السهول، ويبقى نُزل المزاج الجيد مغلقًا، ويُستدعى كل المغامرين"
  },
  "2bb785b5d192": {
   "en": "Hifuna — exposure",
@@ -47,17 +47,9 @@
   "en": "Rooms rearrange; a Walking Flathead wakes",
   "t": "الغرف تُعاد ترتيبها؛ يستيقظ ووكينغ فلاتهيد"
  },
- "37bf7b183ebf": {
-  "en": "Everything awake",
-  "t": "كل شيء مستيقظ"
- },
- "3d2f3ffa2d82": {
-  "en": "Waves of undead pour out with **five commanders** (Flatheads). **Kingdom Alert**: all adventurers called. Kill the commanders to drop the mood to 3",
-  "t": "موجات من الموتى الأحياء تتدفق مع **خمسة قادة** (فلاتهيد). **إنذار الممالك**: يُستدعى كل المغامرين. اقتل القادة لينخفض المزاج إلى 3"
- },
- "3e05721d8a69": {
-  "en": "**Rampage**",
-  "t": "**الهيجان**"
+ "3e4af89ff70f": {
+  "en": "Everything awake; two Flatheads; soul-drain fog (1 SP per hour)",
+  "t": "كل شيء مستيقظ؛ اثنان من الفلاتهيد؛ ضباب يستنزف الروح (1 SP في الساعة)"
  },
  "3ee3ebe0f1ef": {
   "en": "Wood People groves wander. A **fost stone** jammed into a crown (melee attack vs AC 14, or automatic against a grappled tree) paralyzes one.",
@@ -75,6 +67,10 @@
   "en": "**Noise:** every loud action (combat, explosions, shouting) — roll a d6; on a 1 the worms stir and the cavern **quakes** (DC 13 Dex save or 2d6 bludgeoning and knocked prone).",
   "t": "**الضجيج:** كل فعل صاخب (قتال، انفجارات، صراخ) — ارمِ d6؛ عند 1 تتحرك الديدان و**يهتز** الكهف (رمية إنقاذ براعة DC 13 وإلا 2d6 راض والسقوط منبطحًا)."
  },
+ "515e8f8914a0": {
+  "en": "**The date sets the mood.** The castle has five moods, and each day has its own, worked out from its Vraki date by the same calculator as the #HusbandOutWorld website's Today's Bahyum-meter. It builds and fades over days, so a bad mood lingers. In DM mode, the website's **Campaign** page shows it for the in-world date, or for today's real date (the one on the sign at husbandoutworld.com).",
+  "t": "**التاريخ يحدد المزاج.** للقلعة خمسة أمزجة، ولكل يوم مزاجه، محسوبًا من تاريخه الفراكي بالحاسبة نفسها التي يستخدمها «مقياس باهيوم اليوم» على موقع #HusbandOutWorld. يتصاعد المزاج ويخفت على مدى أيام، فيطول بقاء المزاج السيئ. وفي وضع مدير اللعبة، تعرضه صفحة **الحملة** في الموقع للتاريخ داخل العالم، أو لتاريخ اليوم الحقيقي (وهو ما تعرضه اللافتة على husbandoutworld.com)."
+ },
  "520a8784ad31": {
   "en": "The plateau edge is a 2 km cliff. Waterfall's elevators are the safe way up.",
   "t": "حافة الهضبة جرف بارتفاع 2 كم. ومصاعد ووترفول هي الطريق الآمن للصعود."
@@ -82,14 +78,6 @@
  "5661b5bd8aaa": {
   "en": "Dangerous Places",
   "t": "الأماكن الخطرة"
- },
- "585cdf11ff4a": {
-  "en": "Grumpy",
-  "t": "متجهّم"
- },
- "5bfd035cdadf": {
-  "en": "The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **\"Today's Castle Mood\"** every morning.",
-  "t": "القلعة (وتسمى أيضًا **القلعة المتقلبة المزاج**) حيّة، متقلبة المزاج، وما زالت تُجري تجارب البورايس. وقطّاع الطرق الذين يعملون حولها من قطّاع طرق الوود بيبول. وتنشر قرية باهيوم **«مزاج القلعة اليوم»** كل صباح."
  },
  "5f63c7cf5839": {
   "en": "Walking Flesh hunt intruders; traps arm",
@@ -127,6 +115,18 @@
   "en": "**Long rest outside Hifuna** removes 1 Exposure. A Tier III Nari Refresher or Body RESTORE (Tier III) removes all but the Hash change at 3+.",
   "t": "**الاستراحة الطويلة خارج هيفونا** تزيل 1 من التعرّض. وناري ريفريشر من المستوى III أو بودي ريستور (المستوى III) يزيلان كل شيء عدا تغيّر الهاش عند 3 فأكثر."
  },
+ "864b4414cfcb": {
+  "en": "**Furious**",
+  "t": "**هائج**"
+ },
+ "86f0a5eaafc0": {
+  "en": "Walking Skin packs raid nearby farms; the Good Mood Inn shuts; the embassy posts an Aquamarine quest",
+  "t": "قطعان الووكينغ سكين تغير على المزارع القريبة؛ ويُغلق نُزل المزاج الجيد؛ وتنشر السفارة مهمة أكوامارين"
+ },
+ "89ded25cf62c": {
+  "en": "Good Mood",
+  "t": "مزاج جيد"
+ },
  "90ca40f2552d": {
   "en": "**Walking Heart stones** grow here. A character who implants one (via a scientist willing to do it) becomes undead: no eating/breathing/sleep, recovers SP only through strong emotion or stabbing nari stones into the chest, takes the stone's color powers (+2 to one ability, −2 to another, per the color table in the World Lore) and its emotional flaw. **Can't be revived.** Forway treats them as soul dead and wanted.",
   "t": "تنمو **أحجار ووكينغ هارت** هنا. والشخصية التي تزرع واحدًا (عبر عالم مستعد لفعل ذلك) تصبح من الموتى الأحياء: لا أكل ولا تنفس ولا نوم، ولا تستعيد SP إلا بالمشاعر القوية أو بغرس أحجار ناري في الصدر، وتكتسب قوى لون الحجر (+2 لقدرة، −2 لأخرى، بحسب جدول الألوان في World Lore) وعيبه العاطفي. **لا يمكن إحياؤها.** وتعاملها فورواي على أنها ميتة الروح ومطلوبة."
@@ -147,10 +147,6 @@
   "en": "Bahyum Castle — the Castle Mood",
   "t": "قلعة باهيوم — مزاج القلعة"
  },
- "9691b2d01805": {
-  "en": "Two Flatheads; soul-drain fog (1 SP per hour)",
-  "t": "اثنان من الفلاتهيد؛ ضباب يستنزف الروح (1 SP في الساعة)"
- },
  "976c9f90c7b2": {
   "en": "Sweetlake Nest",
   "t": "عش سويت ليك"
@@ -158,6 +154,10 @@
  "9cec11d2ea5a": {
   "en": "**Harming a Nari Worm or its eggs** is a crime punishable by exile to Hifuna. The Nari Extraction Coordination Office in Blood investigates every death.",
   "t": "**إيذاء ناري وورم أو بيضه** جريمة عقوبتها النفي إلى هيفونا. ويحقق مكتب تنسيق استخراج الناري في بلاد في كل حالة موت."
+ },
+ "9de846d4308d": {
+  "en": "Bad Mood",
+  "t": "مزاج سيئ"
  },
  "a68db4d6a1f1": {
   "en": "On the website's [travel map](../Maps/README.md), tick the **Danger types** layer in the map's Layers list to see where bandits or nature are the danger along each road, and how often Hash shows (its bands, 1 Most to 5 Rarest); a road circle's notes show its danger too.",
@@ -183,13 +183,17 @@
   "en": "Triangle City",
   "t": "مدينة ترايانغل"
  },
+ "c43b7d2f41b5": {
+  "en": "**The DM can override it.** Pick any mood on the Campaign page, and it stays until you hand it back to the date. Good reasons to: a party that fights inside makes the castle one mood worse for each day it spends there, and killing the commanders of a siege drops it to Moody.",
+  "t": "**يستطيع مدير اللعبة تجاوزه.** اختر أي مزاج في صفحة الحملة، فيبقى إلى أن تعيد الأمر إلى التاريخ. ومن الأسباب الوجيهة: المجموعة التي تقاتل في الداخل تجعل القلعة أسوأ مزاجًا بدرجة عن كل يوم تقضيه هناك، وقتل قادة الحصار يُنزلها إلى «متقلب المزاج»."
+ },
  "c699d767b83d": {
   "en": "Stragglers on the plains",
   "t": "متخلّفون في السهول"
  },
- "c8a9d51017e9": {
-  "en": "Angry",
-  "t": "غاضب"
+ "c8b6153eb68e": {
+  "en": "**Siege.** When the castle is Furious for a fifth day in a row, a wave of undead pours out with **five commanders** (Flatheads). **Kingdom Alert.** By the date alone that's about four times a year; the Campaign page counts the days.",
+  "t": "**الحصار.** حين تكون القلعة هائجة لليوم الخامس على التوالي، تتدفق موجة من الموتى الأحياء مع **خمسة قادة** (فلاتهيد). **إنذار مملكة.** بحسب التاريخ وحده يحدث ذلك نحو أربع مرات في السنة؛ وصفحة الحملة تعدّ الأيام."
  },
  "c99b50cb40d4": {
   "en": "Restless",
@@ -202,6 +206,10 @@
  "cb16d93bb653": {
   "en": "**Loot:** Buhraies research notes, Walking Heart stones (illegal), soul wood, black wood, ancient sigil rings (old-style rings are collectibles), and the occasional thing that should never leave.\n**New rooms** are a great excuse for one-shot dungeons.",
   "t": "**الغنائم:** ملاحظات أبحاث البورايس، وأحجار ووكينغ هارت (غير قانونية)، وخشب الروح، والخشب الأسود، وخواتم سيجيل قديمة (الخواتم ذات الطراز القديم مقتنيات)، وأحيانًا شيء ما كان ينبغي أن يخرج أبدًا.\nو**الغرف الجديدة** ذريعة رائعة لزنزانات من جلسة واحدة."
+ },
+ "ce36d798755a": {
+  "en": "Moody",
+  "t": "متقلب المزاج"
  },
  "cea2b18d5c7f": {
   "en": "Name",
@@ -231,14 +239,6 @@
   "en": "Inside the castle",
   "t": "داخل القلعة"
  },
- "e84dd92bd631": {
-  "en": "Walking Skin packs raid nearby farms",
-  "t": "جماعات ووكينغ سكين تغير على المزارع القريبة"
- },
- "e92163beb8b7": {
-  "en": "Embassy posts an Aquamarine quest",
-  "t": "السفارة تنشر مهمة أكوامارين"
- },
  "ea35a827a767": {
   "en": "Asking about anyone's past: DC 15 Persuasion or the conversation (and maybe the welcome) ends.",
   "t": "السؤال عن ماضي أحد: إقناع DC 15 وإلا ينتهي الحديث (وربما الترحيب)."
@@ -262,10 +262,6 @@
  "f85783fbd253": {
   "en": "**Each day** in Hifuna (or each hour near a Walking Heart deposit), make a **DC 12 Constitution save** (DC 15 deep inside). On a failure, gain 1 **Exposure**.",
   "t": "**كل يوم** في هيفونا (أو كل ساعة قرب رواسب ووكينغ هارت)، أجرِ **رمية إنقاذ بنية DC 12** (DC 15 في العمق). وعند الفشل، اكتسب 1 من **التعرّض**."
- },
- "f95ed6f5d34d": {
-  "en": "Furious",
-  "t": "هائج"
  },
  "fe69f763ecb7": {
   "en": "Swamps (Cruro lands, Sanbi–Tastyleaf)",

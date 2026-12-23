@@ -3,10 +3,6 @@
   "en": "Taxes",
   "t": "세금"
  },
- "017264cd974e": {
-  "en": "**Tolerideme region** (Tolerideme, Waterfall, Wingarest; it ends right at the cliff, so not Tastyleaf): Domar Carbey, Wood People goods, Wingas, booze.",
-  "t": "**톨레리데메 지역**(톨레리데메, 워터폴, 윙가레스트. 딱 절벽에서 끝나므로 테이스티리프는 아니다): 도마르 카베이, 우드 피플 물품, 윙가, 술."
- },
  "041b46bb9c49": {
   "en": "base unit",
   "t": "기본 단위"
@@ -39,6 +35,10 @@
   "en": "Ice preserver (fridge): 1 amethyst (wood/clay) or 1 aquamarine (iron)",
   "t": "얼음 보관함(냉장고): 1 애머시스트(나무/점토) 또는 1 아쿠아마린(쇠)"
  },
+ "16dcf2b5ad89": {
+  "en": "**Late?** They go after your family, and hold them until every shark is paid.",
+  "t": "**늦었다면?** 가족을 찾아가, 모든 업자가 돈을 받을 때까지 붙잡아 둔다."
+ },
  "1978800c25f3": {
   "en": "Deltacross ferry: 2 per person, and 15 per wagon on a private wagon (a shared wagon's fare covers its crossing; Deovandski, 2026-12-22) · Waterfall elevator: 20 per person (double for Darfaries and the very fat, Sorefaries ride free), 1 per 3 kg cargo",
   "t": "델타크로스 나룻배: 1인당 2, 전용 마차는 마차당 15(합승 마차 운임에는 건너는 값이 들어 있다. Deovandski, 2026-12-22) · 워터폴 승강기: 1인당 20(다르파리에스와 아주 뚱뚱한 사람은 두 배, 소레파리에스는 무료), 짐 3kg당 1"
@@ -51,10 +51,6 @@
   "en": "Ink: black 5, yellow 11, red 11, white (Cruro coral) 10, pink (Wood People sap) 15, blue (lapis) 28",
   "t": "잉크: 검정 5, 노랑 11, 빨강 11, 하양(크루로 산호) 10, 분홍(우드 피플 수액) 15, 파랑(청금석) 28"
  },
- "249069b6442a": {
-  "en": "Custom/good gear, a young tamed Egua, a tamed Big Winga, guarded travel, fancy hotels, fundamental school, some people's life savings",
-  "t": "맞춤 또는 좋은 장비, 길들인 어린 에구아, 길들인 빅 윙가, 호위가 붙은 여행, 고급 호텔, 기초 학교, 어떤 사람에게는 평생 모은 돈"
- },
  "2a9913e65d85": {
   "en": "Trade regions",
   "t": "교역 지역"
@@ -63,9 +59,9 @@
   "en": "50 pearls",
   "t": "50 펄"
  },
- "4143da8a7d88": {
-  "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, but interest is added daily: about 7% a day around Sanbi, more the farther you go. Deadlines are short, and the debt is paid to a shark in the region it was taken in.",
-  "t": "고리대금업자는 시장이 있는 곳이면 어디든 있는 개인 대부업자다(파벌 사람인 경우가 많다). 포웨이보다 더 많이 빌려주고 아무것도 묻지 않지만, 이자가 매일 붙는다: 산비 근처에서는 하루 약 7%, 멀어질수록 더 높다. 기한은 짧고, 빚은 빌린 지역의 업자에게 갚는다."
+ "33352ae80fa5": {
+  "en": "**What a day looks like:** a Gyut berry picker earns about **1 pearl per kg** (30–60 minutes of work). A newcomer working a 12-hour day might spend 5 pearls on dinner and cheap beer and save the rest: a hostel bed (about 10) takes nearly a whole day's pay. **Gyut** is what the pearl is anchored to: 1 pearl a kg.",
+  "t": "**하루는 이런 모습이다:** 귯 열매를 따는 사람은 **1kg당 약 1 펄**을 번다(30–60분 노동). 12시간 일한 신참이라면 저녁과 싸구려 맥주에 5 펄을 쓰고 나머지를 모을지도 모른다. 여관 침대(약 10)는 거의 하루치 품삯을 다 가져간다. 펄의 가치는 **귯**에 묶여 있다: 1kg에 1 펄."
  },
  "41defc8c87ed": {
   "en": "**Writing**",
@@ -74,14 +70,6 @@
  "444008bcfcc9": {
   "en": "Beer mug: 15 / 20 / 28 / 35 / 3 amethysts / 5 aquamarines",
   "t": "맥주잔: 15 / 20 / 28 / 35 / 3 애머시스트 / 5 아쿠아마린"
- },
- "48f286b4e8d5": {
-  "en": "**What a day looks like:** a Gyut berry picker earns about **1 pearl per kg** (30–60 minutes of work). A newcomer working a 12-hour day might spend 5 pearls on dinner and cheap beer, 5 on a hostel bed, and save 2. **Carbey** grass sets the base value of a pearl.",
-  "t": "**하루는 이런 모습이다:** 귯 열매를 따는 사람은 **1kg당 약 1 펄**을 번다(30–60분 노동). 12시간 일한 신참이라면 저녁과 싸구려 맥주에 5 펄, 여관 침대에 5 펄을 쓰고 2 펄을 모을지도 모른다. 펄의 기본 가치는 **카베이** 풀이 정한다."
- },
- "49fa995e836d": {
-  "en": "An adult tamed Egua, property, founding a guild, lifelong contracts, specialized school",
-  "t": "길들인 다 자란 에구아, 부동산, 길드 설립, 평생 계약, 전문 학교"
  },
  "4c94f74f53b2": {
   "en": "Balls (the common currency)",
@@ -103,17 +91,9 @@
   "en": "What it buys",
   "t": "살 수 있는 것"
  },
- "5881861724d4": {
-  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds). Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
-  "t": "어느 대사관이든 은행 노릇을 해 준다. 포웨이는 맡긴 볼에 한 달에 0.5% 정도를 쳐주고, 수수료도 한도도 없다(산적이 훔칠 볼을 덜 지니게 된다). 찾은 돈은 약 이틀 뒤 그 대사관에서 받을 수 있다. 대출도 된다(이율은 개인과 길드가 다르다). 대사관 **보관소**는 다른 어느 대사관으로든 배달해 준다 — 느리지만, 물건을 두기에 가장 안전한 곳이다."
- },
  "59436f85e4e6": {
   "en": "Tibou soap ~5 · Bagarisa-fur toothbrush ~12 · Toothpaste ~9 · Water pull-gate handle ~20",
   "t": "티부 비누 약 5 · 바가리사 털 칫솔 약 12 · 치약 약 9 · 수문 손잡이 약 20"
- },
- "5ec91c2ba6f6": {
-  "en": "**Gandew region** (Gandew, Flatland, Sundeath): minerals, Wooly products, chitin.",
-  "t": "**간듀 지역**(간듀, 플랫랜드, 선데스): 광물, 울리 제품, 키틴."
  },
  "5ee4372b72cb": {
   "en": "**Aquamarine**",
@@ -163,9 +143,9 @@
   "en": "Lunar mapping: 20",
   "t": "달 운행표: 20"
  },
- "942f15116991": {
-  "en": "Hostel bed: ~5 · Cheap meal + beer: ~5 · Bread bowl (eat it, then give it to the poor): 0–2",
-  "t": "여관 침대: 약 5 · 싼 식사 + 맥주: 약 5 · 빵 그릇(먹고 나서 가난한 사람에게 준다): 0–2"
+ "98bc66231a79": {
+  "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath, Ganyrami, Cocona Island, Midridge): flora and fauna.",
+  "t": "**프리이시 지역**(프리이시, 블러드, 스위트레이크, 델타크로스, 트라이앵글, 선데스, 가니라미, 코코나섬, 미드리지): 동식물."
  },
  "9be133ff5aa9": {
   "en": "The treaty bans mass production of goods unless a region holds a **comparative advantage** granted by Forway (renewed every 5 years, with price ceilings and quotas). Forway sits in every region.",
@@ -175,6 +155,10 @@
   "en": "Nari bombs: 10–30 per ~100 g · Nari gels: 25–750 per ~200 g (see Nari Gels)",
   "t": "나리 폭탄: 약 100g당 10–30 · 나리 젤: 약 200g당 25–750(나리 젤 항목 참고)"
  },
+ "9fc3809b0dd3": {
+  "en": "**Buying a month:** pay a fifth of what you owe and the deadline moves a month. The next time it's two fifths, then three, then four, and the rest keeps growing.",
+  "t": "**한 달 사기:** 빚의 5분의 1을 내면 기한이 한 달 밀린다. 다음번에는 5분의 2, 그다음은 5분의 3, 5분의 4이고, 남은 빚은 계속 불어난다."
+ },
  "a1664832d9a8": {
   "en": "Introduced by the Prosperity Treaty (Section 3). **Bartering between treaty citizens is illegal**; haggling is fine if the seller agrees (Toleridemians never agree). Coins are marble-sized gemstone **balls** (~2 cm) wrapped in golden metal filigree that protects the stone and stops counterfeits. Forway mints every ball; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint, and Flatland mines Amethysts.",
   "t": "번영 조약(제3조)으로 도입되었다. **조약 시민 사이의 물물교환은 불법**이다. 파는 사람이 동의하면 흥정은 괜찮다(톨레리데메 사람은 절대 동의하지 않는다). 동전은 구슬만 한(약 2cm) 보석 **볼**로, 돌을 보호하고 위조를 막는 금빛 금속 세공으로 감싸여 있다. 모든 볼은 포웨이가 주조한다. 간듀는 포웨이 조폐소를 위해 사파이어 볼과 아쿠아마린 볼을 깎기만 하고, 플랫랜드는 애머시스트를 캔다."
@@ -183,9 +167,21 @@
   "en": "The farther goods travel, the more they cost. Goods are grouped by how much distance raises their price:",
   "t": "물건은 멀리 갈수록 비싸진다. 거리가 값을 얼마나 올리느냐에 따라 물건을 나눈다:"
  },
+ "a6224cb54929": {
+  "en": "An adult tamed Egua, an adult tamed Big Winga, property, founding a guild, lifelong contracts, specialized school",
+  "t": "길들인 다 자란 에구아, 길들인 다 자란 빅 윙가, 부동산, 길드 설립, 평생 계약, 전문 학교"
+ },
  "ae29a4aea1aa": {
   "en": "Guild registration: **1 sapphire**",
   "t": "길드 등록: **1 사파이어**"
+ },
+ "b2b7c51a7ce0": {
+  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds): roughly 3% interest a day on 50 to 200 pearls, with Forway taking 70% of whatever you sell until it's paid. Let one go bad and your badge is flagged, your belongings are seized, and Forway takes 90% of everything you earn. Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
+  "t": "어느 대사관이든 은행 노릇을 해 준다. 포웨이는 맡긴 볼에 한 달에 0.5% 정도를 쳐주고, 수수료도 한도도 없다(산적이 훔칠 볼을 덜 지니게 된다). 찾은 돈은 약 이틀 뒤 그 대사관에서 받을 수 있다. 대출도 된다(이율은 개인과 길드가 다르다): 50–200 펄에 하루 약 3%의 이자가 붙고, 다 갚을 때까지 포웨이가 파는 것마다 70%를 가져간다. 갚지 못하면 신분패에 표시가 붙고 소지품을 압류당하며, 버는 것의 90%를 포웨이가 가져간다. 대사관 **보관소**는 다른 어느 대사관으로든 배달해 준다 — 느리지만, 물건을 두기에 가장 안전한 곳이다."
+ },
+ "b6c7534c4d65": {
+  "en": "Hostel bed: ~10 · Cheap meal + beer: ~5 · Bread bowl (eat it, then give it to the poor): 0–2",
+  "t": "여관 침대: 약 10 · 싼 식사 + 맥주: 약 5 · 빵 그릇(먹고 나서 가난한 사람에게 준다): 0–2"
  },
  "b9235bd6b8fc": {
   "en": "**Sanbi region** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, Endlessboil, Sandwich, Cruro, Aldemeri): Sanbi fish, fish meal, fish oil, salt.",
@@ -195,6 +191,10 @@
   "en": "Worth",
   "t": "가치"
  },
+ "bc5308a4da1b": {
+  "en": "**Begging by Winga mail:** a shark is tolerant at the start, but a yes only gives about 5 days, adds 10% to the debt (20% the second time, and so on), and gets harder to get.",
+  "t": "**윙가 우편으로 빌기:** 고리대금업자도 처음에는 너그럽지만, 들어준다 해도 약 5일뿐이고 빚에 10%가 붙으며(두 번째는 20%, 이런 식으로), 갈수록 허락받기 어려워진다."
+ },
  "c16544d2d14b": {
   "en": "Food and beer, a hostel bed, a wagon ride, used clothes, paper and ink, cheap gear, weak nari gels",
   "t": "음식과 맥주, 여관 침대, 마차 한 번 타기, 헌 옷, 종이와 잉크, 싸구려 장비, 약한 나리 젤"
@@ -202,6 +202,10 @@
  "c20e7dd4b491": {
   "en": "Banking",
   "t": "은행"
+ },
+ "c44e7bb03f50": {
+  "en": "**Gandew region** (Gandew, Flatland, Sundeath, Fuhrair, Old Fuhrair): minerals, Wooly products, chitin.",
+  "t": "**간듀 지역**(간듀, 플랫랜드, 선데스, 푸레어, 옛 푸레어): 광물, 울리 제품, 키틴."
  },
  "cad643bab0a2": {
   "en": "Fundamental school: ~1 aquamarine · Specialized school (4 years, Forway): 5 sapphires",
@@ -227,17 +231,25 @@
   "en": "Paper (10 sheets) ~1 · Wood People paper ~2 · Winga quill ~2 · Charcoal stick 0–2 / ~7 / refined ~30 · Journal (50 pages) ~35",
   "t": "종이(10장) 약 1 · 우드 피플 종이 약 2 · 윙가 깃펜 약 2 · 목탄 0–2 / 약 7 / 정제품 약 30 · 일기장(50쪽) 약 35"
  },
- "e636d6e584c3": {
-  "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath): flora and fauna.",
-  "t": "**프리이시 지역**(프리이시, 블러드, 스위트레이크, 델타크로스, 트라이앵글, 선데스): 동식물."
+ "e1851a410692": {
+  "en": "**Another shark** may take the debt over at a discount. Do that a few times and the sharks start to talk: it all becomes one debt that any of them collects.",
+  "t": "**다른 고리대금업자**가 빚을 할인된 값에 넘겨받기도 한다. 몇 번 그러다 보면 업자들끼리 말을 나누기 시작한다: 모두 하나의 빚이 되고, 그중 누구든 받으러 온다."
  },
  "e99fbccadfb0": {
   "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies there in about half the days of the road",
   "t": "어느 대사관으로든 윙가 우편: **1 펄**(엽서 크기, 최대 무게는 펄 볼 4개). 길로 갈 때 걸리는 날의 약 절반 만에 날아간다"
  },
+ "eef38c7fb2a7": {
+  "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, and make it sound like no problem: 100 to 500 pearls, due in 30 days, at 4% a day around Sanbi, 4.5% around Tolerideme, 5% around Freeish and 5.5% around Gandew. It compounds. The debt is paid to a shark in the region it was taken in.",
+  "t": "고리대금업자는 시장이 있는 곳이면 어디든 있는 개인 대부업자다(파벌 사람인 경우가 많다). 포웨이보다 더 많이 빌려주고 아무것도 묻지 않으며, 별일 아닌 것처럼 말한다: 100–500 펄, 기한은 30일, 이자는 산비 근처에서 하루 4%, 톨레리데메 근처 4.5%, 프리이시 근처 5%, 간듀 근처 5.5%다. 복리로 불어난다. 빚은 빌린 지역의 업자에게 갚는다."
+ },
  "f0124f44434c": {
   "en": "Sanbi kingdom post: 1 pearl flat",
   "t": "산비 왕국 우편: 일률 1 펄"
+ },
+ "f36a6652c0ca": {
+  "en": "Custom/good gear, a young tamed Egua, a Big Winga egg, guarded travel, fancy hotels, fundamental school, some people's life savings",
+  "t": "맞춤 또는 좋은 장비, 길들인 어린 에구아, 빅 윙가 알, 호위가 붙은 여행, 고급 호텔, 기초 학교, 어떤 사람에게는 평생 모은 돈"
  },
  "f66d6e6ccbf6": {
   "en": "Fost lamp (glows for ~a year in salt water): ~20",
@@ -246,5 +258,9 @@
  "f75c2441d72b": {
   "en": "Distance cost tiers",
   "t": "거리에 따른 비용 등급"
+ },
+ "fabff27f3f96": {
+  "en": "**Tolerideme region** (Tolerideme, Waterfall, Wingarest, Bahyum; it ends right at the cliff, so not Tastyleaf): Domar Carbey, Wood People goods, Wingas, booze. Tolerideme holds the advantage on beer, but Forway gave Sanbi an exemption for its own **Sanbi Beer**, for its uniqueness.",
+  "t": "**톨레리데메 지역**(톨레리데메, 워터폴, 윙가레스트, 바흄. 딱 절벽에서 끝나므로 테이스티리프는 아니다): 도마르 카베이, 우드 피플 물품, 윙가, 술. 맥주는 톨레리데메가 우위에 있지만, 포웨이는 그 독특함을 인정해 산비의 **산비 맥주**에 예외를 허락했다."
  }
 }

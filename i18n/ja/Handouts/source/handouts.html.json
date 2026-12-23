@@ -175,10 +175,6 @@
   "en": "Body Paralysis",
   "t": "ボディ・パラリシス"
  },
- "1a6ad10c01ca": {
-  "en": "Before the mood reaches 6",
-  "t": "機嫌が6になる前"
- },
  "1c2a367280d7": {
   "en": "Smoke bomb, intense",
   "t": "煙玉、強力"
@@ -190,10 +186,6 @@
  "1d822b71ce22": {
   "en": "Pearl and up",
   "t": "パール以上"
- },
- "1dee0689b9e7": {
-  "en": "Sleepy",
-  "t": "眠たげ"
  },
  "1ee4c61881ac": {
   "en": "<b>Get home:</b> start and end every session at an embassy.",
@@ -407,17 +399,9 @@
   "en": "<span>Help</span>",
   "t": "<span>助けて</span>"
  },
- "3b5a5c60ff1e": {
-  "en": "Stay indoors. The fog drinks souls. An Aquamarine quest is posted at the embassy.",
-  "t": "外に出るな。霧は魂を飲む。大使館にアクアマリンの依頼が出ている。"
- },
  "3c39e7786f25": {
   "en": "FORWAY NEWS",
   "t": "フォーウェイ・ニュース"
- },
- "3cba40fc3f89": {
-  "en": "<b>KINGDOM ALERT.</b> Waves of undead led by five commanders. All adventurers report. Everyone else: run.",
-  "t": "<b>王国警報。</b> 五人の指揮官に率いられたアンデッドの波。全冒険者は出頭せよ。それ以外の者：逃げろ。"
  },
  "3d0f7cf85a25": {
   "en": "Mud CREATE <i>grease</i>",
@@ -426,10 +410,6 @@
  "3dbf461c00cc": {
   "en": "MONSTERS &amp; PEOPLE MET",
   "t": "出会った怪物と人々"
- },
- "3dca6774179a": {
-  "en": "The route becomes impassable by the judgment of the nearest embassy (a Bahyum Rampage, a flooded Long Bridge, a Sand Worm season).",
-  "t": "最寄りの大使館の判断で、ルートが通れなくなった場合（バヒュムの暴走、水没したロング・ブリッジ、サンドワームの季節）。"
  },
  "3dfd58a69681": {
   "en": "People / class / level",
@@ -486,10 +466,6 @@
  "460a3ba917ac": {
   "en": "a young Egua, a revival pot (6)",
   "t": "若いエグア、蘇生の壺（6）"
- },
- "4672c25dda89": {
-  "en": "TODAY'S<br>CASTLE<br>MOOD",
-  "t": "今日の<br>城の<br>機嫌"
  },
  "468812e8276c": {
   "en": "Still owed",
@@ -595,10 +571,6 @@
   "en": "25–350 p",
   "t": "25–350 p"
  },
- "585cdf11ff4a": {
-  "en": "Grumpy",
-  "t": "不機嫌"
- },
  "58c7a0bb6721": {
   "en": "Vraki West March · Handout 05 · Forway News (sample issue)",
   "t": "Vraki West March · 配布物05 · フォーウェイ・ニュース（見本号）"
@@ -615,10 +587,6 @@
   "en": "Steam / Dust / Ash CREATE <i>fog cloud</i>",
   "t": "スチーム／ダスト／アッシュ・クリエイト <i>フォッグ・クラウド</i>"
  },
- "5a1025bdcf8e": {
-  "en": "FREEDAY, MOACIR 12TH, 1042 A.G.",
-  "t": "1042年A.G. モアシル12日 フリーデイ"
- },
  "5a82cc12f854": {
   "en": "Postcard size · max weight of 4 pearl balls · killing a courier Winga is a crime",
   "t": "はがきの大きさ · 重さはパール・ボール4枚まで · 伝書ウィンガを殺すのは犯罪"
@@ -634,6 +602,10 @@
  "5bda726432a9": {
   "en": "500 gp",
   "t": "500 gp"
+ },
+ "5bdc7496f1a9": {
+  "en": "Today's Bahyum-meter",
+  "t": "今日のバヒュムメーター"
  },
  "5bf0ab82de86": {
   "en": "Shock CREATE, touch <i>shocking grasp</i>",
@@ -683,6 +655,10 @@
   "en": "at the",
   "t": "にて"
  },
+ "62dbe471d7fd": {
+  "en": "Vraki West March · Handout 10 · Today's Bahyum-meter",
+  "t": "Vraki West March · 配布物10 · 今日のバヒュムメーター"
+ },
  "638c58904c17": {
   "en": "BAHYUM VILLAGE · POSTED EVERY MORNING",
   "t": "バヒュム村 · 毎朝掲示"
@@ -727,13 +703,13 @@
   "en": "Each day: <b>Graveyard · Morning · Afternoon · Night</b>. Each shift, pick one: travel, watch, rest, hunt, scout, repair, prep, socialize.",
   "t": "毎日：<b>深夜 · 朝 · 午後 · 夜</b>。時間帯ごとに一つ選ぶ：旅、見張り、休息、狩り、偵察、修理、準備、社交。"
  },
- "68d5ba89ba26": {
-  "en": "Vraki West March · Handout 10 · Today's Castle Mood",
-  "t": "Vraki West March · 配布物10 · 今日の城の機嫌"
- },
  "69aa2a497efb": {
   "en": "Winga Skin",
   "t": "ウィンガ・スキン"
+ },
+ "69c5000e59b9": {
+  "en": "FREEDAY, MOACIR 21ST, 1042 A.G.",
+  "t": "1042年A.G. モアシル21日 フリーデイ"
  },
  "6ac090254da1": {
   "en": "<b>FOR SALE:</b> clay ice preserver, slightly haunted. Best offer (Toleridemians need not haggle).",
@@ -746,6 +722,10 @@
  "6eee0f8e710b": {
   "en": "Required by Forway Law on the back of every contract",
   "t": "フォーウェイの法により、すべての契約書の裏面に必要"
+ },
+ "6f9990d3f580": {
+  "en": "<b>ALL ADVENTURERS REPORT.</b> The fog drinks souls, and undead spill onto the plains. If it lasts five days: <b>KINGDOM ALERT</b>, a wave with five commanders. Everyone else: run.",
+  "t": "<b>全冒険者は出頭せよ。</b> 霧は魂を飲み、アンデッドが平原にあふれ出している。五日続けば：<b>王国警報</b>、五人の指揮官が率いる大群。それ以外の者：逃げろ。"
  },
  "6ffc6225d14d": {
   "en": "Pace:",
@@ -799,10 +779,6 @@
   "en": "The Poster <b>lied about the danger</b> of the route or the value of the cargo.",
   "t": "依頼者がルートの<b>危険について嘘をついた</b>、または積み荷の価値を偽った場合。"
  },
- "790c8ec40330": {
-  "en": "Bahyum village reports Today's Castle Mood at <b>5 (Furious)</b>. Thin the undead before it reaches 6 and a Kingdom Alert is called. Bring nari stones; the fog drinks souls.",
-  "t": "バヒュム村からの報告では、今日の城の機嫌は<b>5（激怒）</b>。6になって王国警報が出る前に、アンデッドを減らせ。ナリストーンを持っていけ。霧は魂を飲む。"
- },
  "793237bc2cfd": {
   "en": "Every Contracted Adventurer is declared <b>Soul Dead</b>.",
   "t": "すべての契約冒険者が<b>魂の死</b>を宣告された場合。"
@@ -814,10 +790,6 @@
  "798c1a70ab95": {
   "en": "am = amethyst (50 p)",
   "t": "am = アメジスト（50 p）"
- },
- "79b8633b6d2f": {
-  "en": "Walking Skin packs raiding nearby farms. Bar your doors. Something big is awake.",
-  "t": "ウォーキング・スキンの群れが近くの農場を襲っている。戸締まりを。何か大きなものが目を覚ましている。"
  },
  "79d6eac7ee3d": {
   "en": "Wozen Smell",
@@ -863,9 +835,9 @@
   "en": "20 p",
   "t": "20 p"
  },
- "7ed707162a6a": {
-  "en": "Mood sign at 4 or lower, signed by the village watch",
-  "t": "村の見張りが署名した、4以下の機嫌の札"
+ "8025694c5b0e": {
+  "en": "Bahyum village reports the Bahyum-meter at <b>4 (Bad Mood)</b>. Thin the undead before it turns Furious (5) and every adventurer is called. Bring nari stones; when it's Furious, the fog drinks souls.",
+  "t": "バヒュム村からの報告では、バヒュムメーターは<b>4（機嫌が悪い）</b>。激怒（5）に変わってすべての冒険者が招集される前に、アンデッドを減らせ。ナリストーンを持っていけ。激怒すると、霧が魂を飲む。"
  },
  "804c738183d1": {
   "en": "6 aq",
@@ -887,6 +859,10 @@
   "en": "Black honey (jar)",
   "t": "黒い蜜（瓶）"
  },
+ "8272fa4c3df6": {
+  "en": "The route becomes impassable by the judgment of the nearest embassy (a Furious Bahyum, a flooded Long Bridge, a Sand Worm season).",
+  "t": "最寄りの大使館の判断で、ルートが通れなくなった場合（バヒュムの激怒、水没したロング・ブリッジ、サンドワームの季節）。"
+ },
  "82c47debad95": {
   "en": "Last seen",
   "t": "最後の目撃"
@@ -898,10 +874,6 @@
  "84610a41263d": {
   "en": "<b>SEEKING:</b> 3–5 adventurers for Lighthouse Duty at Cliffbay. Bring a fost lamp. Leave word at the counter.",
   "t": "<b>募集：</b> クリフベイの灯台番に冒険者3–5人。フォストランプ持参。窓口に伝言を。"
- },
- "84640d58c1a3": {
-  "en": "Today's Castle Mood · Bahyum",
-  "t": "今日の城の機嫌 · バヒュム"
  },
  "849cc321f202": {
   "en": "Level",
@@ -958,6 +930,10 @@
  "89b61c29ca4e": {
   "en": "Harm done to the cargo, passengers or Eguas <b>by the Contracted Adventurers</b> is a breach of contract and a crime under Forway Law.",
   "t": "<b>契約冒険者による</b>積み荷、乗客、エグアへの加害は、契約違反であり、フォーウェイの法のもとで罪となる。"
+ },
+ "89ded25cf62c": {
+  "en": "Good Mood",
+  "t": "上機嫌"
  },
  "8ae31954aca3": {
   "en": "Smooth Skin",
@@ -1039,10 +1015,6 @@
   "en": "Object INCREASE / DECREASE <i>enlarge/reduce</i>",
   "t": "オブジェクト・インクリース／ディクリース <i>エンラージ／リデュース</i>"
  },
- "9826815b57f9": {
-  "en": "<b>ANGRY.</b> Walking Skin packs raiding farms near Bahyum. Bar your doors. An Aquamarine quest goes up if it reaches 5.",
-  "t": "<b>怒り。</b> ウォーキング・スキンの群れがバヒュム近くの農場を襲っている。戸締まりを。5に達したらアクアマリンの依頼が出る。"
- },
  "99fa290e7885": {
   "en": "Vigilantes are criminals. So are adventurers who become them.",
   "t": "自警団は犯罪者だ。そうなった冒険者もまた然り。"
@@ -1082,6 +1054,10 @@
  "9c2adccbb599": {
   "en": "Posted by",
   "t": "掲示者"
+ },
+ "9de846d4308d": {
+  "en": "Bad Mood",
+  "t": "機嫌が悪い"
  },
  "9e6e6019d9bb": {
   "en": "155 p",
@@ -1134,6 +1110,10 @@
  "a7927893c83c": {
   "en": "Goods recovered from bandits are surrendered to Forway for investigation.",
   "t": "盗賊から取り戻した品は、調査のためフォーウェイに引き渡す。"
+ },
+ "a84465d30f30": {
+  "en": "<b>BAD MOOD.</b> Walking Skin packs raiding farms near Bahyum. Bar your doors. The Good Mood Inn is shut, and an Aquamarine quest is up.",
+  "t": "<b>機嫌が悪い。</b> ウォーキング・スキンの群れがバヒュム近くの農場を襲っている。戸締まりを。上機嫌の宿は閉まっており、アクアマリンの依頼が出ている。"
  },
  "a84e4c00b86a": {
   "en": "draw the criminal here",
@@ -1210,6 +1190,10 @@
  "b1e9c61f07f2": {
   "en": "<b>FOR SALE:</b> bone-wood Picker, barely chewed. 8 pearls.",
   "t": "<b>売ります：</b> 骨木のピッカー、ほとんどかじられていない。パール8枚。"
+ },
+ "b2a9480250bc": {
+  "en": "FURIOUS",
+  "t": "激怒"
  },
  "b340e1534631": {
   "en": "<b>Monnalow</b> (early evening): the captain shouts the news and new quests.",
@@ -1351,10 +1335,6 @@
   "en": "Text &amp; layout AI-assisted · Art by Mitsukiven &amp; Feiourm · © Deovandski Skibinski Junior · CC-BY-NC-SA-4.0",
   "t": "文章とレイアウトはAIの助けを借りた · 絵：Mitsukiven &amp; Feiourm · © Deovandski Skibinski Junior · CC-BY-NC-SA-4.0"
  },
- "c8a9d51017e9": {
-  "en": "Angry",
-  "t": "怒り"
- },
  "c8d560d4e2a0": {
   "en": "Details",
   "t": "詳細"
@@ -1395,6 +1375,10 @@
   "en": "DEATHS, REVIVALS &amp; DEBTS",
   "t": "死、蘇生、借金"
  },
+ "ce36d798755a": {
+  "en": "Moody",
+  "t": "不機嫌"
+ },
  "ce8e4eaf77b0": {
   "en": "DELIVERY RECEIPT (destination embassy)",
   "t": "受領書（目的地の大使館）"
@@ -1418,10 +1402,6 @@
  "d1b5b9114b00": {
   "en": "Spring",
   "t": "春"
- },
- "d1f50b831603": {
-  "en": "RAMPAGE",
-  "t": "暴走"
  },
  "d22cc06775f4": {
   "en": "Ice CREATE, shard <i>ice knife</i>",
@@ -1474,6 +1454,10 @@
  "db86f5d8e66f": {
   "en": "cut out this marker, or use a paperclip:",
   "t": "この目印を切り抜くか、クリップを使う："
+ },
+ "db87fe65d30d": {
+  "en": "Walking Skin packs raiding nearby farms. Bar your doors. Something big is awake. The Good Mood Inn is shut, and an Aquamarine quest is posted at the embassy.",
+  "t": "ウォーキング・スキンの群れが近くの農場を襲っている。戸締まりを。何か大きなものが目を覚ましている。上機嫌の宿は閉まっており、大使館にアクアマリンの依頼が貼り出されている。"
  },
  "dea2e498b351": {
   "en": "Homeegg: Sanbi Wins Again",
@@ -1559,6 +1543,10 @@
   "en": "1 aquamarine",
   "t": "1アクアマリン"
  },
+ "eccac3b47487": {
+  "en": "Mood sign at 3 or lower, signed by the village watch",
+  "t": "村の見張りが署名した、3以下の機嫌の札"
+ },
  "ed4a38fe9259": {
   "en": "DM",
   "t": "DM"
@@ -1639,10 +1627,6 @@
   "en": "1 Sapphire",
   "t": "サファイア1個"
  },
- "f95ed6f5d34d": {
-  "en": "Furious",
-  "t": "激怒"
- },
  "f96a2573dd0b": {
   "en": "Harm without consent",
   "t": "同意なき加害"
@@ -1659,6 +1643,10 @@
   "en": "Embassy",
   "t": "大使館"
  },
+ "fc246f0a8f06": {
+  "en": "Before the mood reaches 5",
+  "t": "機嫌が5になる前"
+ },
  "fc579a92ff12": {
   "en": "Round trip + 50%, set by the clerk",
   "t": "往復＋50%、事務員が決める"
@@ -1670,6 +1658,10 @@
  "fde8991d39b8": {
   "en": "You wake with 1 HP and one level of exhaustion. Rest. Eat something. Do not die today.",
   "t": "目覚めたときはHP 1で、消耗が1段階。休め。何か食べろ。今日は死ぬな。"
+ },
+ "fec9440feba0": {
+  "en": "TODAY'S<br>BAHYUM-<br>METER",
+  "t": "今日の<br>バヒュム<br>メーター"
  },
  "ffc820385233": {
   "en": "Delivery receipt sealed by the Sanbi embassy",

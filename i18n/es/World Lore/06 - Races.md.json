@@ -35,6 +35,10 @@
   "en": "Scholars sort creatures three ways: **Races** (as smart as humans or smarter), **Beasts** (somewhat intelligent or very dangerous) and **Fauna** (animals). Several creatures sit on the line and start bar fights among scientists.",
   "t": "Los eruditos clasifican a las criaturas de tres formas: **Razas** (tan listas como los humanos o más), **Bestias** (algo inteligentes o muy peligrosas) y **Fauna** (animales). Varias criaturas están en la frontera y provocan peleas de taberna entre científicos."
  },
+ "2299d47cc15b": {
+  "en": "The interface dampens a fall a bit: they take about **80% of the damage**, if they're not too heavy. Can taste/smell leftover soul energy and **neutralize soul energy with their saliva**.",
+  "t": "La interfaz amortigua un poco la caída: reciben alrededor del **80% del daño**, si no pesan demasiado. Pueden saborear u oler restos de energía del alma y **neutralizar la energía del alma con su saliva**."
+ },
  "23b1c15a2cd4": {
   "en": "Interface",
   "t": "Interfaz"
@@ -50,6 +54,10 @@
  "2e9745a781e1": {
   "en": "Playable peoples",
   "t": "Pueblos jugables"
+ },
+ "39fa2d25f755": {
+  "en": "soften falls (~80% of the damage)",
+  "t": "amortiguan las caídas (~80% del daño)"
  },
  "3fdc8fbacc22": {
   "en": "Human × Darfaries or Wozefaries children look human but carry the parent's soul energy talents. Darfaries + Wozefaries = Sorefaries. Wozefaries + Wozefaries usually = Wozefaries, sometimes Sorefaries.",
@@ -90,10 +98,6 @@
  "6b1b440b986f": {
   "en": "glide (~10 stories)",
   "t": "planear (~10 pisos)"
- },
- "6daadc9932a7": {
-  "en": "soften falls (~3 stories)",
-  "t": "amortiguar caídas (~3 pisos)"
  },
  "7a96eb5f7c8a": {
   "en": "Flight",
@@ -166,9 +170,5 @@
  "f577306cdea5": {
   "en": "~15-month pregnancy. Darfaries parents sometimes have Wozefaries or Sorefaries babies — which Gandew throws off the **Goodbye Cliff**.",
   "t": "Embarazo de ~15 meses. A veces los padres Darfaries tienen bebés Wozefaries o Sorefaries, que Gandew tira por el **Goodbye Cliff**."
- },
- "fe9deb7ce0c2": {
-  "en": "Can soften a fall from about **3 stories**. Can taste/smell leftover soul energy and **neutralize soul energy with their saliva**.",
-  "t": "Pueden amortiguar una caída de unos **3 pisos**. Pueden saborear u oler restos de energía del alma y **neutralizar la energía del alma con su saliva**."
  }
 }

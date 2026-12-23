@@ -35,6 +35,10 @@
   "en": "Scholars sort creatures three ways: **Races** (as smart as humans or smarter), **Beasts** (somewhat intelligent or very dangerous) and **Fauna** (animals). Several creatures sit on the line and start bar fights among scientists.",
   "t": "学者把生物分成三类：**种族**（和人类一样聪明或更聪明）、**魔兽**（有些智慧或非常危险）和**动物**（野兽）。有几种生物正好在分界线上，常常引发科学家之间的酒馆斗殴。"
  },
+ "2299d47cc15b": {
+  "en": "The interface dampens a fall a bit: they take about **80% of the damage**, if they're not too heavy. Can taste/smell leftover soul energy and **neutralize soul energy with their saliva**.",
+  "t": "界面能稍微缓冲坠落：他们大约承受**80%的伤害**，前提是不太重。能尝到或闻到残留的灵魂能量，并**用唾液中和灵魂能量**。"
+ },
  "23b1c15a2cd4": {
   "en": "Interface",
   "t": "界面"
@@ -50,6 +54,10 @@
  "2e9745a781e1": {
   "en": "Playable peoples",
   "t": "可扮演的民族"
+ },
+ "39fa2d25f755": {
+  "en": "soften falls (~80% of the damage)",
+  "t": "缓冲坠落（约80%的伤害）"
  },
  "3fdc8fbacc22": {
   "en": "Human × Darfaries or Wozefaries children look human but carry the parent's soul energy talents. Darfaries + Wozefaries = Sorefaries. Wozefaries + Wozefaries usually = Wozefaries, sometimes Sorefaries.",
@@ -90,10 +98,6 @@
  "6b1b440b986f": {
   "en": "glide (~10 stories)",
   "t": "滑翔（约10层楼）"
- },
- "6daadc9932a7": {
-  "en": "soften falls (~3 stories)",
-  "t": "缓冲坠落（约3层楼）"
  },
  "7a96eb5f7c8a": {
   "en": "Flight",
@@ -166,9 +170,5 @@
  "f577306cdea5": {
   "en": "~15-month pregnancy. Darfaries parents sometimes have Wozefaries or Sorefaries babies — which Gandew throws off the **Goodbye Cliff**.",
   "t": "怀孕约15个月。达尔法里斯父母有时会生下沃泽法里斯或索雷法里斯的孩子——甘杜会把他们扔下**再见悬崖**。"
- },
- "fe9deb7ce0c2": {
-  "en": "Can soften a fall from about **3 stories**. Can taste/smell leftover soul energy and **neutralize soul energy with their saliva**.",
-  "t": "能缓冲大约**3层楼**高的坠落。能尝到或闻到残留的灵魂能量，并**用唾液中和灵魂能量**。"
  }
 }

@@ -111,10 +111,6 @@
   "en": "Learn what's different from normal 5e",
   "t": "Veja o que muda em relação à 5e normal"
  },
- "0894c05a1f05": {
-  "en": "On the <b>Campaign</b> page: name it, set the in-world date, and start the Castle Mood, Heat and faction reputation.",
-  "t": "Na página <b>Campanha</b>: dê um nome, defina a data no mundo e comece o Humor do Castelo, a Suspeita e a reputação com as facções."
- },
  "08d6a22c2bcb": {
   "en": "{n} on this trip · average level {avg} · {owe} owe revival debt",
   "t": "{n} nesta viagem · nível médio {avg} · {owe} com dívida de revivência"
@@ -175,10 +171,6 @@
   "en": "d6 {n} against Heat {h}: {what}",
   "t": "d6 {n} contra Suspeita {h}: {what}"
  },
- "0d47958f568d": {
-  "en": "Walking Flesh hunt intruders; traps arm. Stragglers on the plains.",
-  "t": "Walking Flesh caçam invasores; as armadilhas se armam. Retardatários nas planícies."
- },
  "0d798d801b5a": {
   "en": "the Inside Job offer",
   "t": "a oferta do Trabalho Interno"
@@ -190,10 +182,6 @@
  "0df5a124f1dc": {
   "en": "<b>Travel by circles:</b> count the circles on the travel map (Forway to Sanbi is 6); each is 1, 2 or 3 days.",
   "t": "<b>Viagem por círculos:</b> conte os círculos no mapa de viagem (de Forway a Sanbi são 6); cada um vale 1, 2 ou 3 dias."
- },
- "0ee02ad23516": {
-  "en": "Two Flatheads; soul-drain fog (1 SP per hour). The embassy posts an Aquamarine quest.",
-  "t": "Dois Flatheads; névoa que drena a alma (1 SP por hora). A embaixada publica uma missão Aquamarine."
  },
  "0fd9acf1a8ab": {
   "en": "See where Vraki started",
@@ -311,6 +299,10 @@
   "en": "Search rules, lore, creatures",
   "t": "Buscar regras, ambientação, criaturas"
  },
+ "1d0b0dcd4d4c": {
+  "en": "On the <b>Campaign</b> page: name it, set the in-world date, choose what sets the Castle Mood (the in-world date, the real date or you), and start the Heat and faction reputation.",
+  "t": "Na página <b>Campanha</b>: dê um nome, defina a data no mundo, escolha o que define o Humor do Castelo (a data no mundo, a data real ou você) e comece a Suspeita e a reputação com as facções."
+ },
  "1d8ba5b7ff76": {
   "en": "Roll an offer",
   "t": "Rolar uma oferta"
@@ -318,10 +310,6 @@
  "1de62b5a22af": {
   "en": "You're ready. Put the quest board out and let the players choose.",
   "t": "Você está pronto. Coloque o quadro de missões na mesa e deixe os jogadores escolherem."
- },
- "1dee0689b9e7": {
-  "en": "Sleepy",
-  "t": "Sonolento"
  },
  "1e5488ca3603": {
   "en": "Not on this trip",
@@ -430,6 +418,10 @@
  "26f37199db62": {
   "en": "Dangerous places",
   "t": "Lugares perigosos"
+ },
+ "2740cc78c9ab": {
+  "en": "Worked out from {date}, and it changes with the in-world date.",
+  "t": "Calculado a partir de {date}; muda junto com a data no mundo."
  },
  "2765e1ff99a2": {
   "en": "Soul energy & sigil rings",
@@ -675,10 +667,6 @@
   "en": "Learn the secrets and the dangers",
   "t": "Aprenda os segredos e os perigos"
  },
- "374ad2f3a516": {
-  "en": "Next day also rolls the Castle Mood, as the rules say to at the start of each day.",
-  "t": "“Próximo dia” também rola o Humor do Castelo, como as regras mandam no começo de cada dia."
- },
  "37b861c042a9": {
   "en": "<b>{days}</b> one way · {start} to {end} · deadline <b>{deadline}</b> if they come back the same way · <b>{rations}</b> rations for {people} people",
   "t": "<b>{days}</b> de ida · de {start} a {end} · prazo de <b>{deadline}</b> se voltarem pelo mesmo caminho · <b>{rations}</b> rações para {people} pessoas"
@@ -775,6 +763,10 @@
   "en": "Player",
   "t": "Jogador"
  },
+ "3eda1a90e022": {
+  "en": "The Castle Mood follows this date, unless you set it another way.",
+  "t": "O Humor do Castelo segue esta data, a menos que você o defina de outro jeito."
+ },
  "3f22bdc32c96": {
   "en": "Count the circles between two places. Each circle is 1, 2 or 3 days of travel, and the DM picks which.",
   "t": "Conte os círculos entre dois lugares. Cada círculo vale 1, 2 ou 3 dias de viagem, e o Mestre escolhe quanto."
@@ -855,10 +847,6 @@
   "en": "Six steps from never heard of it to sitting at the table with an adventurer. Each one takes a few minutes; open the links when you need the details.",
   "t": "Seis passos para ir de nunca ter ouvido falar a estar sentado à mesa com um aventureiro. Cada um leva poucos minutos; abra os links quando precisar dos detalhes."
  },
- "484e1850fd63": {
-  "en": "Roll the daily change (d6)",
-  "t": "Rolar a mudança diária (d6)"
- },
  "48784c341c87": {
   "en": "On the water: boats fit Fast. Passage is about {pearls} pearls a person on a merchant boat.",
   "t": "Na água: barcos combinam com o ritmo Rápido. A passagem custa cerca de {pearls} pearls por pessoa num barco mercante."
@@ -895,10 +883,6 @@
   "en": "Law, treaties & embassies",
   "t": "Leis, tratados e embaixadas"
  },
- "4b2c4f63ca40": {
-  "en": "On a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day.",
-  "t": "Num 1 o humor cai 1; num 6 sobe 1. Grupos lutando lá dentro o aumentam em 1 por dia."
- },
  "4c1d75c48db2": {
   "en": "Money, prices & economy",
   "t": "Dinheiro, preços e economia"
@@ -930,6 +914,10 @@
  "4d8e3b8b674d": {
   "en": "“{text}”",
   "t": "“{text}”"
+ },
+ "4d949ecaf321": {
+  "en": "Download the old data that couldn't be read",
+  "t": "Baixar os dados antigos que não puderam ser lidos"
  },
  "4d999db4f9eb": {
   "en": "Next turn",
@@ -1022,6 +1010,10 @@
  "5297a254825f": {
   "en": "<b>Hash:</b> double HP, +2 to attack and damage, special abilities +1d6 damage and +2 save DCs, always hostile. Eating its meat gives 1 Exposure.",
   "t": "<b>Hash:</b> HP em dobro, +2 no ataque e no dano, habilidades especiais causam +1d6 de dano e têm +2 nas DC de resistência, sempre hostil. Comer sua carne dá 1 de Exposição."
+ },
+ "52e1cf752c74": {
+  "en": "What this browser had saved couldn't be read, so the site starts empty. The save menu can download the old data.",
+  "t": "Não foi possível ler o que este navegador tinha salvo, então o site começa vazio. O menu de salvar permite baixar os dados antigos."
  },
  "532e85bae056": {
   "en": "Track your character between and during sessions: HP, Soul Points, exhaustion, balls and revival debt. It saves in this browser as you type.",
@@ -1123,10 +1115,6 @@
   "en": "New foe",
   "t": "Novo inimigo"
  },
- "585cdf11ff4a": {
-  "en": "Grumpy",
-  "t": "Rabugento"
- },
  "58694b0bf153": {
   "en": "{n} foes",
   "t": "{n} inimigos"
@@ -1190,6 +1178,10 @@
  "5bd15f9645ff": {
   "en": "Off the edge of the map",
   "t": "Além da borda do mapa"
+ },
+ "5bdc7496f1a9": {
+  "en": "Today's Bahyum-meter",
+  "t": "O Bahyumômetro de Hoje"
  },
  "5be4575a0bff": {
   "en": "No road or sea lane on the map joins these. The DM decides how many circles it's worth.",
@@ -1351,6 +1343,10 @@
   "en": "Lay out a trip circle by circle, the way the <a href=\"#/t/map\">travel map</a> draws it. Pick how many days each circle takes, roll the events the rules call for (or set them yourself), then run each shift: monsters, HP, initiative and notes.",
   "t": "Monte uma viagem círculo por círculo, do jeito que o <a href=\"#/t/map\">mapa de viagem</a> desenha. Escolha quantos dias cada círculo leva, role os eventos que as regras pedem (ou defina você mesmo) e depois conduza cada turno: monstros, HP, iniciativa e anotações."
  },
+ "690e0e809560": {
+  "en": "Your pick",
+  "t": "Sua escolha"
+ },
  "6927a7ee15e0": {
   "en": "Download save file (.json)",
   "t": "Baixar arquivo de salvamento (.json)"
@@ -1459,6 +1455,10 @@
   "en": "the offer comes before they leave",
   "t": "a oferta vem antes de eles saírem"
  },
+ "719c53b3b1e9": {
+  "en": "<b>Inside:</b> {inside}. <b>Outside:</b> {outside}.",
+  "t": "<b>Dentro:</b> {inside}. <b>Fora:</b> {outside}."
+ },
  "71d91b99236f": {
   "en": "Set up the campaign",
   "t": "Prepare a campanha"
@@ -1482,10 +1482,6 @@
  "7266efb63925": {
   "en": "Posaqui",
   "t": "Posaqui"
- },
- "72a027dd7c1b": {
-  "en": "Rooms rearrange; a Walking Flathead wakes. Walking Skin packs raid nearby farms.",
-  "t": "As salas se reorganizam; um Walking Flathead acorda. Bandos de Walking Skin atacam fazendas próximas."
  },
  "72ff867cb9bd": {
   "en": "DM notes",
@@ -1566,6 +1562,10 @@
  "79e1accfb338": {
   "en": "Fill a board (4 quests)",
   "t": "Encher um quadro (4 missões)"
+ },
+ "7a1a04c333d5": {
+  "en": "The mood comes from",
+  "t": "De onde vem o humor"
  },
  "7a7f4479f2d2": {
   "en": "Heat",
@@ -1891,6 +1891,10 @@
   "en": "Bandits",
   "t": "Bandidos"
  },
+ "91ffc9e01195": {
+  "en": "Today's real date",
+  "t": "Data real de hoje"
+ },
  "9284be5ac4ed": {
   "en": "By boat",
   "t": "De barco"
@@ -1971,10 +1975,6 @@
   "en": "Plan this trip in the travel planner",
   "t": "Planejar esta viagem no planejador"
  },
- "9662a9f7be46": {
-  "en": "Walking Skin patrols inside. Quiet outside.",
-  "t": "Patrulhas de Walking Skin lá dentro. Calmo do lado de fora."
- },
  "973dd791b9ed": {
   "en": "<b>Soul Points</b> = proficiency bonus + Constitution modifier. Sigil rings and nari gels spend them.",
   "t": "<b>Soul Points</b> = bônus de proficiência + modificador de Constituição. Anéis de sigilo e nari gels os gastam."
@@ -2034,10 +2034,6 @@
  "9edeb5a94c95": {
   "en": "{month} {day}, {year} A.G.",
   "t": "{month} {day}, {year} A.G."
- },
- "9f44d7396279": {
-  "en": "{date}: d6 {n}, no change ({mood})",
-  "t": "{date}: d6 {n}, sem mudança ({mood})"
  },
  "9f6869c21c40": {
   "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
@@ -2291,10 +2287,6 @@
   "en": "Days for this circle",
   "t": "Dias deste círculo"
  },
- "aee2c911a6f4": {
-  "en": "Everything awake. Waves of undead with five Flathead commanders. Kingdom Alert.",
-  "t": "Tudo acordado. Ondas de mortos-vivos com cinco comandantes Flathead. Alerta do Reino."
- },
  "aef2c6539d60": {
   "en": "New adventurer",
   "t": "Novo aventureiro"
@@ -2475,6 +2467,10 @@
   "en": "Set up",
   "t": "Preparação"
  },
+ "bea7db544b93": {
+  "en": "Press a mood to override the date.",
+  "t": "Aperte um humor para substituir o da data."
+ },
  "bed662ce9fc5": {
   "en": "Watch out",
   "t": "Atenção"
@@ -2647,10 +2643,6 @@
   "en": "What's really going on:",
   "t": "O que está acontecendo de verdade:"
  },
- "c8a9d51017e9": {
-  "en": "Angry",
-  "t": "Irritado"
- },
  "c8ba866b7726": {
   "en": "Day {n}, {shift}",
   "t": "Dia {n}, {shift}"
@@ -2674,10 +2666,6 @@
  "c97caad6b232": {
   "en": "Fauna & flora",
   "t": "Fauna e flora"
- },
- "c99b50cb40d4": {
-  "en": "Restless",
-  "t": "Inquieto"
  },
  "c9ef17fc0370": {
   "en": "Magi",
@@ -2759,6 +2747,10 @@
   "en": "One circle fewer",
   "t": "Um círculo a menos"
  },
+ "d04460b55c1b": {
+  "en": "Day {n} in a row of this mood.",
+  "t": "Dia {n} seguido com este humor."
+ },
  "d0813c1bbad9": {
   "en": "Get ready to play",
   "t": "Prepare-se para jogar"
@@ -2778,6 +2770,10 @@
  "d28e8d65bb50": {
   "en": "Character level",
   "t": "Nível do personagem"
+ },
+ "d28fca5d33cf": {
+  "en": "The mood calculator couldn't load. Pick the mood yourself, or try again later.",
+  "t": "Não foi possível carregar a calculadora do humor. Escolha você o humor ou tente de novo mais tarde."
  },
  "d3203205f15c": {
   "en": "Regain 1 Soul Point",
@@ -2866,10 +2862,6 @@
  "da444c4ea594": {
   "en": "Advantage",
   "t": "Vantagem"
- },
- "da5664ae21f9": {
-  "en": "Rampage",
-  "t": "Fúria total"
  },
  "da621eb881b1": {
   "en": "Dark",
@@ -3007,10 +2999,6 @@
   "en": "One roll per circle",
   "t": "Uma rolagem por círculo"
  },
- "e5d3567a4cb3": {
-  "en": "Quiet. Doors open; a new room appears 1 in 6.",
-  "t": "Calmo. As portas se abrem; uma sala nova aparece com 1 em 6."
- },
  "e5d5ea0476fc": {
   "en": "{n} circles marked as traveled",
   "t": "{n} círculos marcados como percorridos"
@@ -3026,6 +3014,10 @@
  "e75220723f0c": {
   "en": "standard",
   "t": "normal"
+ },
+ "e762cb4f42a0": {
+  "en": "Today is {date} in Vraki. The same mood as the sign at husbandoutworld.com; it changes at midnight UTC.",
+  "t": "Hoje é {date} em Vraki. O mesmo humor da placa em husbandoutworld.com; muda à meia-noite UTC."
  },
  "e7b81ef0f33e": {
   "en": "Back a day",
@@ -3046,10 +3038,6 @@
  "e919dd6891e5": {
   "en": "{start} to {end}",
   "t": "de {start} a {end}"
- },
- "e98e9776f7f3": {
-  "en": "Today's Castle Mood",
-  "t": "Humor do Castelo hoje"
  },
  "e992f20bdf71": {
   "en": "Remove {name}?",
@@ -3183,9 +3171,9 @@
   "en": "To",
   "t": "Para"
  },
- "f605103556c3": {
-  "en": "{date}: d6 {n}, mood {before} → {after} ({mood})",
-  "t": "{date}: d6 {n}, humor {before} → {after} ({mood})"
+ "f61f4bfd5f1c": {
+  "en": "Your pick stays until you hand it back to a date.",
+  "t": "Sua escolha vale até você devolver a decisão a uma data."
  },
  "f635a4e7a3ae": {
   "en": "At the table",
@@ -3218,10 +3206,6 @@
  "f8a5de5d3b0e": {
   "en": "Save and load",
   "t": "Salvar e carregar"
- },
- "f95ed6f5d34d": {
-  "en": "Furious",
-  "t": "Furioso"
  },
  "f989f6cb1446": {
   "en": "Soul Points and tiers",

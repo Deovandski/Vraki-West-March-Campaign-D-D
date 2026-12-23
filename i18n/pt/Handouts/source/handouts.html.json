@@ -175,10 +175,6 @@
   "en": "Body Paralysis",
   "t": "Body Paralysis"
  },
- "1a6ad10c01ca": {
-  "en": "Before the mood reaches 6",
-  "t": "Antes de o humor chegar a 6"
- },
  "1c2a367280d7": {
   "en": "Smoke bomb, intense",
   "t": "Bomba de fumaça, intensa"
@@ -190,10 +186,6 @@
  "1d822b71ce22": {
   "en": "Pearl and up",
   "t": "Pearl ou acima"
- },
- "1dee0689b9e7": {
-  "en": "Sleepy",
-  "t": "Sonolento"
  },
  "1ee4c61881ac": {
   "en": "<b>Get home:</b> start and end every session at an embassy.",
@@ -407,17 +399,9 @@
   "en": "<span>Help</span>",
   "t": "<span>Socorro</span>"
  },
- "3b5a5c60ff1e": {
-  "en": "Stay indoors. The fog drinks souls. An Aquamarine quest is posted at the embassy.",
-  "t": "Fiquem em casa. A névoa bebe almas. Há uma missão Aquamarine publicada na embaixada."
- },
  "3c39e7786f25": {
   "en": "FORWAY NEWS",
   "t": "FORWAY NEWS"
- },
- "3cba40fc3f89": {
-  "en": "<b>KINGDOM ALERT.</b> Waves of undead led by five commanders. All adventurers report. Everyone else: run.",
-  "t": "<b>ALERTA DO REINO.</b> Ondas de mortos-vivos lideradas por cinco comandantes. Todos os aventureiros, apresentem-se. Todo o resto: corra."
  },
  "3d0f7cf85a25": {
   "en": "Mud CREATE <i>grease</i>",
@@ -426,10 +410,6 @@
  "3dbf461c00cc": {
   "en": "MONSTERS &amp; PEOPLE MET",
   "t": "MONSTROS E PESSOAS ENCONTRADOS"
- },
- "3dca6774179a": {
-  "en": "The route becomes impassable by the judgment of the nearest embassy (a Bahyum Rampage, a flooded Long Bridge, a Sand Worm season).",
-  "t": "A rota se tornar intransitável a juízo da embaixada mais próxima (uma Fúria de Bahyum, a Long Bridge alagada, uma temporada de Sand Worms)."
  },
  "3dfd58a69681": {
   "en": "People / class / level",
@@ -486,10 +466,6 @@
  "460a3ba917ac": {
   "en": "a young Egua, a revival pot (6)",
   "t": "uma Egua jovem, um pote de reanimação (6)"
- },
- "4672c25dda89": {
-  "en": "TODAY'S<br>CASTLE<br>MOOD",
-  "t": "O HUMOR<br>DO CASTELO<br>HOJE"
  },
  "468812e8276c": {
   "en": "Still owed",
@@ -595,10 +571,6 @@
   "en": "25–350 p",
   "t": "25–350 p"
  },
- "585cdf11ff4a": {
-  "en": "Grumpy",
-  "t": "Rabugento"
- },
  "58c7a0bb6721": {
   "en": "Vraki West March · Handout 05 · Forway News (sample issue)",
   "t": "Vraki West March · Material 05 · Forway News (edição de amostra)"
@@ -615,10 +587,6 @@
   "en": "Steam / Dust / Ash CREATE <i>fog cloud</i>",
   "t": "Steam / Dust / Ash CREATE <i>névoa obscurecente</i>"
  },
- "5a1025bdcf8e": {
-  "en": "FREEDAY, MOACIR 12TH, 1042 A.G.",
-  "t": "FREEDAY, 12 DE MOACIR DE 1042 A.G."
- },
  "5a82cc12f854": {
   "en": "Postcard size · max weight of 4 pearl balls · killing a courier Winga is a crime",
   "t": "Tamanho de cartão-postal · peso máx. de 4 bolas pearl · matar uma Winga mensageira é crime"
@@ -634,6 +602,10 @@
  "5bda726432a9": {
   "en": "500 gp",
   "t": "500 gp"
+ },
+ "5bdc7496f1a9": {
+  "en": "Today's Bahyum-meter",
+  "t": "O Bahyumômetro de Hoje"
  },
  "5bf0ab82de86": {
   "en": "Shock CREATE, touch <i>shocking grasp</i>",
@@ -683,6 +655,10 @@
   "en": "at the",
   "t": "na"
  },
+ "62dbe471d7fd": {
+  "en": "Vraki West March · Handout 10 · Today's Bahyum-meter",
+  "t": "Vraki West March · Material 10 · O Bahyumômetro de Hoje"
+ },
  "638c58904c17": {
   "en": "BAHYUM VILLAGE · POSTED EVERY MORNING",
   "t": "ALDEIA DE BAHYUM · AFIXADO TODA MANHÃ"
@@ -727,13 +703,13 @@
   "en": "Each day: <b>Graveyard · Morning · Afternoon · Night</b>. Each shift, pick one: travel, watch, rest, hunt, scout, repair, prep, socialize.",
   "t": "Todo dia: <b>Madrugada · Manhã · Tarde · Noite</b>. Em cada turno, escolha um: viajar, vigiar, descansar, caçar, explorar, consertar, preparar, socializar."
  },
- "68d5ba89ba26": {
-  "en": "Vraki West March · Handout 10 · Today's Castle Mood",
-  "t": "Vraki West March · Material 10 · O humor do castelo hoje"
- },
  "69aa2a497efb": {
   "en": "Winga Skin",
   "t": "Winga Skin"
+ },
+ "69c5000e59b9": {
+  "en": "FREEDAY, MOACIR 21ST, 1042 A.G.",
+  "t": "FREEDAY, 21 DE MOACIR DE 1042 A.G."
  },
  "6ac090254da1": {
   "en": "<b>FOR SALE:</b> clay ice preserver, slightly haunted. Best offer (Toleridemians need not haggle).",
@@ -746,6 +722,10 @@
  "6eee0f8e710b": {
   "en": "Required by Forway Law on the back of every contract",
   "t": "Exigidas pela Lei de Forway no verso de todo contrato"
+ },
+ "6f9990d3f580": {
+  "en": "<b>ALL ADVENTURERS REPORT.</b> The fog drinks souls, and undead spill onto the plains. If it lasts five days: <b>KINGDOM ALERT</b>, a wave with five commanders. Everyone else: run.",
+  "t": "<b>TODOS OS AVENTUREIROS, APRESENTEM-SE.</b> A névoa bebe almas, e mortos-vivos se espalham pelas planícies. Se durar cinco dias: <b>ALERTA DO REINO</b>, uma onda com cinco comandantes. Todo o resto: corra."
  },
  "6ffc6225d14d": {
   "en": "Pace:",
@@ -799,10 +779,6 @@
   "en": "The Poster <b>lied about the danger</b> of the route or the value of the cargo.",
   "t": "O Anunciante <b>mentiu sobre o perigo</b> da rota ou o valor da carga."
  },
- "790c8ec40330": {
-  "en": "Bahyum village reports Today's Castle Mood at <b>5 (Furious)</b>. Thin the undead before it reaches 6 and a Kingdom Alert is called. Bring nari stones; the fog drinks souls.",
-  "t": "A aldeia de Bahyum informa que o humor do castelo hoje está em <b>5 (Furioso)</b>. Reduza os mortos-vivos antes que chegue a 6 e seja dado um Alerta do reino. Traga pedras de nari; a névoa bebe almas."
- },
  "793237bc2cfd": {
   "en": "Every Contracted Adventurer is declared <b>Soul Dead</b>.",
   "t": "Todos os Aventureiros Contratados forem declarados <b>mortos da alma</b>."
@@ -814,10 +790,6 @@
  "798c1a70ab95": {
   "en": "am = amethyst (50 p)",
   "t": "am = amethyst (50 p)"
- },
- "79b8633b6d2f": {
-  "en": "Walking Skin packs raiding nearby farms. Bar your doors. Something big is awake.",
-  "t": "Bandos de Walking Skin atacando fazendas próximas. Tranquem as portas. Algo grande está acordado."
  },
  "79d6eac7ee3d": {
   "en": "Wozen Smell",
@@ -863,9 +835,9 @@
   "en": "20 p",
   "t": "20 p"
  },
- "7ed707162a6a": {
-  "en": "Mood sign at 4 or lower, signed by the village watch",
-  "t": "Placa do humor em 4 ou menos, assinada pela vigia da aldeia"
+ "8025694c5b0e": {
+  "en": "Bahyum village reports the Bahyum-meter at <b>4 (Bad Mood)</b>. Thin the undead before it turns Furious (5) and every adventurer is called. Bring nari stones; when it's Furious, the fog drinks souls.",
+  "t": "A aldeia de Bahyum informa que o Bahyumômetro está em <b>4 (Mau Humor)</b>. Reduza os mortos-vivos antes que fique Furioso (5) e todos os aventureiros sejam convocados. Traga pedras de nari; quando está Furioso, a névoa bebe almas."
  },
  "804c738183d1": {
   "en": "6 aq",
@@ -887,6 +859,10 @@
   "en": "Black honey (jar)",
   "t": "Mel negro (pote)"
  },
+ "8272fa4c3df6": {
+  "en": "The route becomes impassable by the judgment of the nearest embassy (a Furious Bahyum, a flooded Long Bridge, a Sand Worm season).",
+  "t": "A rota se tornar intransitável a juízo da embaixada mais próxima (um Bahyum Furioso, a Long Bridge alagada, uma temporada de Sand Worms)."
+ },
  "82c47debad95": {
   "en": "Last seen",
   "t": "Visto pela última vez"
@@ -898,10 +874,6 @@
  "84610a41263d": {
   "en": "<b>SEEKING:</b> 3–5 adventurers for Lighthouse Duty at Cliffbay. Bring a fost lamp. Leave word at the counter.",
   "t": "<b>PROCURAM-SE:</b> 3–5 aventureiros para o serviço do farol em Cliffbay. Tragam uma lâmpada de fost. Deixem recado no balcão."
- },
- "84640d58c1a3": {
-  "en": "Today's Castle Mood · Bahyum",
-  "t": "O humor do castelo hoje · Bahyum"
  },
  "849cc321f202": {
   "en": "Level",
@@ -958,6 +930,10 @@
  "89b61c29ca4e": {
   "en": "Harm done to the cargo, passengers or Eguas <b>by the Contracted Adventurers</b> is a breach of contract and a crime under Forway Law.",
   "t": "Dano causado à carga, aos passageiros ou às Eguas <b>pelos Aventureiros Contratados</b> é quebra de contrato e crime pela Lei de Forway."
+ },
+ "89ded25cf62c": {
+  "en": "Good Mood",
+  "t": "Bom Humor"
  },
  "8ae31954aca3": {
   "en": "Smooth Skin",
@@ -1039,10 +1015,6 @@
   "en": "Object INCREASE / DECREASE <i>enlarge/reduce</i>",
   "t": "Object INCREASE / DECREASE <i>aumentar/reduzir</i>"
  },
- "9826815b57f9": {
-  "en": "<b>ANGRY.</b> Walking Skin packs raiding farms near Bahyum. Bar your doors. An Aquamarine quest goes up if it reaches 5.",
-  "t": "<b>IRRITADO.</b> Bandos de Walking Skin atacando fazendas perto de Bahyum. Tranquem as portas. Se chegar a 5, sai uma missão Aquamarine."
- },
  "99fa290e7885": {
   "en": "Vigilantes are criminals. So are adventurers who become them.",
   "t": "Justiceiros são criminosos. Aventureiros que viram justiceiros também."
@@ -1082,6 +1054,10 @@
  "9c2adccbb599": {
   "en": "Posted by",
   "t": "Publicada por"
+ },
+ "9de846d4308d": {
+  "en": "Bad Mood",
+  "t": "Mau Humor"
  },
  "9e6e6019d9bb": {
   "en": "155 p",
@@ -1134,6 +1110,10 @@
  "a7927893c83c": {
   "en": "Goods recovered from bandits are surrendered to Forway for investigation.",
   "t": "Bens recuperados de bandidos são entregues a Forway para investigação."
+ },
+ "a84465d30f30": {
+  "en": "<b>BAD MOOD.</b> Walking Skin packs raiding farms near Bahyum. Bar your doors. The Good Mood Inn is shut, and an Aquamarine quest is up.",
+  "t": "<b>MAU HUMOR.</b> Bandos de Walking Skin atacando fazendas perto de Bahyum. Tranquem as portas. A Good Mood Inn está fechada, e saiu uma missão Aquamarine."
  },
  "a84e4c00b86a": {
   "en": "draw the criminal here",
@@ -1210,6 +1190,10 @@
  "b1e9c61f07f2": {
   "en": "<b>FOR SALE:</b> bone-wood Picker, barely chewed. 8 pearls.",
   "t": "<b>VENDE-SE:</b> Picker de osso-madeira, quase sem mordidas. 8 pearls."
+ },
+ "b2a9480250bc": {
+  "en": "FURIOUS",
+  "t": "FURIOSO"
  },
  "b340e1534631": {
   "en": "<b>Monnalow</b> (early evening): the captain shouts the news and new quests.",
@@ -1351,10 +1335,6 @@
   "en": "Text &amp; layout AI-assisted · Art by Mitsukiven &amp; Feiourm · © Deovandski Skibinski Junior · CC-BY-NC-SA-4.0",
   "t": "Texto e diagramação com ajuda de IA · Arte de Mitsukiven &amp; Feiourm · © Deovandski Skibinski Junior · CC-BY-NC-SA-4.0"
  },
- "c8a9d51017e9": {
-  "en": "Angry",
-  "t": "Irritado"
- },
  "c8d560d4e2a0": {
   "en": "Details",
   "t": "Detalhes"
@@ -1395,6 +1375,10 @@
   "en": "DEATHS, REVIVALS &amp; DEBTS",
   "t": "MORTES, REANIMAÇÕES E DÍVIDAS"
  },
+ "ce36d798755a": {
+  "en": "Moody",
+  "t": "Temperamental"
+ },
  "ce8e4eaf77b0": {
   "en": "DELIVERY RECEIPT (destination embassy)",
   "t": "RECIBO DE ENTREGA (embaixada de destino)"
@@ -1418,10 +1402,6 @@
  "d1b5b9114b00": {
   "en": "Spring",
   "t": "Primavera"
- },
- "d1f50b831603": {
-  "en": "RAMPAGE",
-  "t": "FÚRIA"
  },
  "d22cc06775f4": {
   "en": "Ice CREATE, shard <i>ice knife</i>",
@@ -1474,6 +1454,10 @@
  "db86f5d8e66f": {
   "en": "cut out this marker, or use a paperclip:",
   "t": "recorte este marcador, ou use um clipe:"
+ },
+ "db87fe65d30d": {
+  "en": "Walking Skin packs raiding nearby farms. Bar your doors. Something big is awake. The Good Mood Inn is shut, and an Aquamarine quest is posted at the embassy.",
+  "t": "Bandos de Walking Skin atacando fazendas próximas. Tranquem as portas. Algo grande está acordado. A Good Mood Inn está fechada, e há uma missão Aquamarine afixada na embaixada."
  },
  "dea2e498b351": {
   "en": "Homeegg: Sanbi Wins Again",
@@ -1559,6 +1543,10 @@
   "en": "1 aquamarine",
   "t": "1 aquamarine"
  },
+ "eccac3b47487": {
+  "en": "Mood sign at 3 or lower, signed by the village watch",
+  "t": "Placa do humor em 3 ou menos, assinada pela vigia da aldeia"
+ },
  "ed4a38fe9259": {
   "en": "DM",
   "t": "Mestre"
@@ -1639,10 +1627,6 @@
   "en": "1 Sapphire",
   "t": "1 Sapphire"
  },
- "f95ed6f5d34d": {
-  "en": "Furious",
-  "t": "Furioso"
- },
  "f96a2573dd0b": {
   "en": "Harm without consent",
   "t": "Dano sem consentimento"
@@ -1659,6 +1643,10 @@
   "en": "Embassy",
   "t": "Embaixada"
  },
+ "fc246f0a8f06": {
+  "en": "Before the mood reaches 5",
+  "t": "Antes de o humor chegar a 5"
+ },
  "fc579a92ff12": {
   "en": "Round trip + 50%, set by the clerk",
   "t": "Ida e volta + 50%, definido pelo escrivão"
@@ -1670,6 +1658,10 @@
  "fde8991d39b8": {
   "en": "You wake with 1 HP and one level of exhaustion. Rest. Eat something. Do not die today.",
   "t": "Você acorda com 1 HP e um nível de exaustão. Descanse. Coma alguma coisa. Não morra hoje."
+ },
+ "fec9440feba0": {
+  "en": "TODAY'S<br>BAHYUM-<br>METER",
+  "t": "O BAHYU-<br>MÔMETRO<br>DE HOJE"
  },
  "ffc820385233": {
   "en": "Delivery receipt sealed by the Sanbi embassy",

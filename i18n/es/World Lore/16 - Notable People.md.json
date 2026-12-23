@@ -11,10 +11,6 @@
   "en": "**Kaiana Forway Cliff-Jumper** (1014) — calls herself the \"Quick-Witted White Caster\" (QWWC is sewn on her uniform); everyone else calls her the \"Angry White Caster with Double D\". Loud, drunk, punctual, reliable; parties tend to disband around her.",
   "t": "**Kaiana Forway Cliff-Jumper** (1014) — se hace llamar la «Quick-Witted White Caster» (lleva QWWC cosido en el uniforme); todos los demás la llaman la «Angry White Caster with Double D». Ruidosa, borracha, puntual, fiable; los grupos suelen disolverse a su alrededor."
  },
- "1d594ae5f462": {
-  "en": "**Maicon Crossroads Black-Dove** (1011) — frequents every illegal establishment and holds blackmail on everyone. Ruffle him and the dirt flies all the way to Newland.",
-  "t": "**Maicon Crossroads Black-Dove** (1011) — frecuenta todos los locales ilegales y tiene material de chantaje sobre todo el mundo. Ráscale el plumaje y la mierda vuela hasta Newland."
- },
  "1ec59d42d7b9": {
   "en": "Sundeath",
   "t": "Sundeath"
@@ -79,10 +75,6 @@
   "en": "**King Itagiba Sanbi Royal** (994) — approachable king who stops to drink with anyone having fun. Explored the world in his youth (maybe left a few kids). Do not mess with his daughters.",
   "t": "**Rey Itagiba Sanbi Royal** (994) — rey cercano que se para a beber con cualquiera que lo esté pasando bien. Exploró el mundo de joven (quizá dejó algún hijo por ahí). No te metas con sus hijas."
  },
- "6087bc06f7d5": {
-  "en": "**Kiko Sanbi Half-Cruro** (1018) — Cruro entrepreneur who founded the Half-Cruro guild. His assistant **Zico** (1023) walks Sanbi every day scribbling in a journal to chat; \"you haven't been to Sanbi until you've said hi to Zico\".",
-  "t": "**Kiko Sanbi Half-Cruro** (1018) — emprendedor cruro que fundó el gremio Half-Cruro. Su ayudante **Zico** (1023) recorre Sanbi cada día garabateando en un diario para charlar; «no has estado en Sanbi hasta que has saludado a Zico»."
- },
  "726b661388fa": {
   "en": "**Francisco Forway Tea-Drinkers** (857) — Darfaries who lost his family in a Gandew dungeon party, hit bottom, and found a family in the Tea-Drinkers guild. Father of **Takeo** (969), a curt, quiet giant (human, though he looks Darfaries). He's polite up to a point, but he has a dark side: he \"questions\" suspects with a finger-clipping tool.",
   "t": "**Francisco Forway Tea-Drinkers** (857) — darfaries que perdió a su familia en una fiesta de mazmorra de Gandew, tocó fondo y encontró una familia en el gremio Tea-Drinkers. Padre de **Takeo** (969), un gigante seco y callado (humano, aunque parece darfaries). Es educado hasta cierto punto, pero tiene un lado oscuro: «interroga» a los sospechosos con una herramienta para cortar dedos."
@@ -111,6 +103,10 @@
   "en": "**Jimmie Tolerideme Whoop-Ass** (997) — the Booze King: decisive, well connected, always reeking of booze, often found in a pile of big women. His recipe made his family rich. Partners **Kianna** (1004; ambitious, gullible to flattery) and **Isabel** (1011; the one who fixes their messes); kids **Ariana** (1034; hothead), **Amelia** (1036; laid-back, many friends) and **Brandi** (1039).",
   "t": "**Jimmie Tolerideme Whoop-Ass** (997) — el Rey del Licor: decidido, bien relacionado, siempre apestando a alcohol, a menudo encontrado bajo un montón de mujeres grandes. Su receta hizo rica a su familia. Parejas: **Kianna** (1004; ambiciosa, se deja engatusar con halagos) e **Isabel** (1011; la que arregla sus líos); hijos: **Ariana** (1034; impulsiva), **Amelia** (1036; tranquila, con muchos amigos) y **Brandi** (1039)."
  },
+ "95b31ff3b8db": {
+  "en": "**Maicon Forway Black-Dove** (1011) — frequents every illegal establishment and holds blackmail on everyone. Ruffle him and the dirt flies all the way to Newland.",
+  "t": "**Maicon Forway Black-Dove** (1011) — frecuenta todos los locales ilegales y tiene material de chantaje sobre todo el mundo. Ráscale el plumaje y la mierda vuela hasta Newland."
+ },
  "96f4b2f66f2b": {
   "en": "Tolerideme",
   "t": "Tolerideme"
@@ -138,6 +134,10 @@
  "d1aba74e4330": {
   "en": "**Ryo Flatland Long-Blue** (974) — wealthy Wozefaries merchant drowning in debt: \"Gotta spend someone else's balls to make yourself some balls!\"",
   "t": "**Ryo Flatland Long-Blue** (974) — rico mercader wozefaries ahogado en deudas: «¡Hay que gastar las bolas de otro para hacerse con unas bolas propias!»"
+ },
+ "d5711be0d009": {
+  "en": "**Kiko Sanbi Half-Cruro** (995) — Cruro entrepreneur who founded the Half-Cruro guild. His assistant **Zico** (1000) walks Sanbi every day scribbling in a journal to chat; \"you haven't been to Sanbi until you've said hi to Zico\".",
+  "t": "**Kiko Sanbi Half-Cruro** (995) — emprendedor cruro que fundó el gremio Half-Cruro. Su ayudante **Zico** (1000) recorre Sanbi cada día garabateando en un diario para charlar; «no has estado en Sanbi hasta que has saludado a Zico»."
  },
  "d9874cbb84e1": {
   "en": "**Rebula village** — wood carver **Nailah** (1015), stern elder **Severino** (1007), dreamy son **Vitor** (1025).",

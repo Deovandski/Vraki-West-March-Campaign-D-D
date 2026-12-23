@@ -79,10 +79,6 @@
   "en": "Black Sapphire symbol scratched on a rock",
   "t": "바위에 긁어 새긴 블랙 사파이어 표식"
  },
- "13cfb6aae192": {
-  "en": "Abandoned watchtower with a dead adventurer and a half-full water skin",
-  "t": "죽은 모험가와 반쯤 찬 물주머니가 있는 버려진 망루"
- },
  "1459ecfcdba9": {
   "en": "Hash band",
   "t": "해시 단계"
@@ -142,6 +138,10 @@
  "1feab6f19005": {
   "en": "**Search it.** Roll a d6 for what the camp really is (the DM rolls it when the camp appears, in secret):",
   "t": "**뒤진다.** d6을 굴려 야영지의 정체를 정한다(야영지가 나타날 때 DM이 몰래 굴린다):"
+ },
+ "2064950488c5": {
+  "en": "A Sunpathing tower with its fire out: inside, a dead adventurer and a half-full water skin",
+  "t": "불이 꺼진 선패싱 탑: 안에는 죽은 모험가와 반쯤 찬 물주머니가 있다"
  },
  "20a0ab641deb": {
   "en": "Wood People bandits herding trees toward a wagon",

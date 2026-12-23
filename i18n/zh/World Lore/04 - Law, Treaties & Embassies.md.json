@@ -19,17 +19,25 @@
   "en": "**Sundeath:** **guilty until proven innocent**; public trials and executions.",
   "t": "**桑德斯：** **未经证实无罪前，推定有罪**；公开审判和处决。"
  },
+ "18cbdc83e73a": {
+  "en": "Last one breathing wins and **must revive the loser**, who must honor the terms or be executed (the body goes to the winner). A winner who refuses to revive the loser is executed too.",
+  "t": "最后还在喘气的人获胜，并且**必须让输家复活**；输家必须履行条件，否则处决（尸体归胜者）。拒绝复活输家的胜者也会被处决。"
+ },
  "19211b6ca5fe": {
   "en": "**Contracts** are binding when both sides get roughly equal value, and when both **blood signatures** are present and verifiable by badge. **Slavery is banned, but selling your own freedom by contract for comparable value is legal.** Courts decide abuse. Forcibly breaking a contract is a crime — even for Forway or a king. Adventurers are exempt from contract balance during a Forway emergency.",
   "t": "当双方得到大致相等的价值，且双方的**血签**都在场并可通过身份牌验证时，**合同**才具有约束力。**奴隶制被禁止，但以合同出卖自己的自由、换取相当的价值是合法的。** 是否滥用由法院裁定。强行撕毁合同是犯罪——福威或国王也不例外。在福威的紧急状态下，冒险者不受合同对等原则的约束。"
+ },
+ "1b2941fc9ad6": {
+  "en": "Held in the Low, Medium or High Pit with **at least ten witnesses**. Both duelists state why they fight and what they win or lose. In **marriage duels**, the woman attacks first, and a win is a lifelong bond. So is a draw: both still standing after the agreed rounds.",
+  "t": "在低坑、中坑或高坑中进行，**至少要有十名证人**。双方都要说明为何而战、赢了得到什么、输了失去什么。**婚姻决斗**中由女方先攻，赢了就是终身结合。平局也一样：约定的回合结束后双方都还站着。"
  },
  "2256adf66063": {
   "en": "**Grand:** conspiracy against Forway or the treaty.",
   "t": "**大罪：** 针对福威或条约的阴谋。"
  },
- "25e56b3a424b": {
-  "en": "A witness **checks** each duelist by smelling them and tasting the vein junction at the base of the fingers. Any mind- or body-altering effect must be declared. Fleeing or postponing = loss, punishable by death.",
-  "t": "一名证人会**检查**每位决斗者：闻他们的气味，并舔尝手指根部的血管交汇处。任何改变精神或身体的效果都必须申报。逃跑或推迟 = 判负，可处死刑。"
+ "30e8e0728603": {
+  "en": "A Kingdom Alert can't be taken back quietly: the embassy can only play it down, and whoever posted it has to announce the withdrawal in public.",
+  "t": "王国警报没法悄悄收回：大使馆只能淡化它，发布警报的人必须公开宣布撤回。"
  },
  "32d88e32b640": {
   "en": "**Blood:** major criminals become prey for the hunters.",
@@ -51,6 +59,10 @@
   "en": "Contracts",
   "t": "合同"
  },
+ "46ea2d1a0d5c": {
+  "en": "A witness **checks** each duelist by smelling them and tasting the vein junction at the base of the fingers. Any mind- or body-altering effect must be declared, and both duelists and the witnesses must agree to go on. Fleeing or postponing = loss, punishable by death.",
+  "t": "一名证人会**检查**每位决斗者：闻他们的气味，并舔尝手指根部的血管交汇处。任何改变精神或身体的效果都必须申报，而且双方决斗者和证人都必须同意继续。逃跑或推迟 = 判负，可处死刑。"
+ },
  "4d2ea3ece121": {
   "en": "**Crime** = proven physical, economic or mental harm to a citizen without consent. **Innocent until proven guilty.**",
   "t": "**犯罪** = 未经同意，对公民造成已证实的身体、经济或精神伤害。**未经证实有罪前，推定无罪。**"
@@ -59,17 +71,13 @@
   "en": "Judged by embassy leaders, village elders, or Forway guard captains. Detention up to **6 weeks** with preliminary proof or flight risk. **Exile to Hifuna** needs four authorities to agree.",
   "t": "由大使馆领导、村中长老或福威卫队队长审判。有初步证据或有潜逃风险时，可拘留最多**6周**。**流放希富纳**需要四方权威同意。"
  },
- "51d06b30dead": {
-  "en": "Official ID and proof of citizenship. **One badge per soul.** Made of greenish **soul wood**; four corner balls (pearl for citizens, or your adventurer rank's gem). Front: name, city, guild. A thermometer-like gauge shows your current **Soul Energy**, visible only to you (your blood and ground nari are sealed inside). Back: the Forway logo. Smells of burnt wood when new.",
-  "t": "官方身份证明和公民身份的凭证。**一个灵魂一块身份牌。** 用略带绿色的**灵魂木**制成；四角各有一颗球（公民是珀尔，冒险者是其等级的宝石）。正面：名字、城市、公会。一个像温度计的刻度显示你当前的**灵魂能量**，只有你自己看得见（你的血和磨碎的纳里封在里面）。背面：福威的标志。新做的身份牌有一股烧焦木头的味道。"
- },
  "575140d6f53e": {
   "en": "**Flatland:** major criminals thrown into the Skin Peeler geyser.",
   "t": "**弗拉特兰：** 重罪犯被扔进斯金皮勒间歇泉。"
  },
- "5bb5b04fa16c": {
-  "en": "Last one breathing wins and **must revive the loser**, who must honor the terms or be executed (the body goes to the winner).",
-  "t": "最后还在喘气的人获胜，并且**必须让输家复活**；输家必须履行条件，否则处决（尸体归胜者）。"
+ "5fecf856315a": {
+  "en": "Everyone born after 680 A.G. is registered as **NAME PLACE GUILD** — e.g., *Magi Blood Blue-Flower-Red-Bone*. There are no surnames: **guilds are families**. If your guild is \"CITY-GUILD\" and you live in that city, the city is dropped (*Itagiba Sanbi Royal*). No guild? Just name and place. Sanbians can change their names whenever they like.",
+  "t": "680 A.G.以后出生的人都按**名字 地点 公会**登记——例如*玛姬·布拉德·布卢-弗劳尔-雷德-博恩*。没有姓氏：**公会就是家族**。如果你的公会是“城市-公会”且你住在那座城市，就省略城市名（*伊塔吉巴·桑比·罗亚尔*）。没有公会？那就只有名字和地点。桑比人想改名随时都能改。"
  },
  "606b103c1ce7": {
   "en": "**Services:** badges, Winga courier, banking, loans, revival, guild registration, contracts, storage, quests, news.",
@@ -131,17 +139,9 @@
   "en": "**Gandew:** everything is settled by **duel**.",
   "t": "**甘杜：** 一切都靠**决斗**解决。"
  },
- "af55a6d59306": {
-  "en": "**King-Fest:** only natural-born Darfaries; the king is healed between bouts; to take the throne you must rip out both of the dead king's tusks.",
-  "t": "**王者祭：** 只限天生的达尔法里斯；国王在两场之间会接受治疗；要夺取王位，必须拔下死去国王的两根獠牙。"
- },
  "b433dd6d212b": {
   "en": "**Tastyleaf:** major criminals must go fight beasts; survive and you're absolved.",
   "t": "**泰斯蒂利夫：** 重罪犯必须去和魔兽战斗；活下来就算赦免。"
- },
- "b82d5efdfe9f": {
-  "en": "Held in the Low, Medium or High Pit with **at least ten witnesses**. Both duelists state why they fight and what they win or lose. In **marriage duels**, the woman attacks first; win = lifelong bond.",
-  "t": "在低坑、中坑或高坑中进行，**至少要有十名证人**。双方都要说明为何而战、赢了得到什么、输了失去什么。**婚姻决斗**中由女方先攻；赢了 = 终身结合。"
  },
  "b9f39bc35fb9": {
   "en": "**Territory:** Forway owns all land outside the kingdoms and decides what counts as a city or village. Forway cities host an embassy and follow Forway Law. Taxes: cities 20%, villages 15%, kingdoms 10%. Embassies may call adventurers in emergencies and, with permission, kingdom guards.",
@@ -162,10 +162,6 @@
  "c642076079c7": {
   "en": "**Floor 1:** adventurer lounge and quest boards · **3–4:** administration · **5:** open roof, mail · **6:** Winga roost.",
   "t": "**1楼：** 冒险者休息厅和委托板 · **3–4楼：** 行政 · **5楼：** 开放屋顶、邮件 · **6楼：** 温加栖所。"
- },
- "c76164ba5f89": {
-  "en": "Everyone born after 671 A.G. is registered as **NAME PLACE GUILD** — e.g., *Magi Blood Blue-Flower-Red-Bone*. There are no surnames: **guilds are families**. If your guild is \"CITY-GUILD\" and you live in that city, the city is dropped (*Itagiba Sanbi Royal*). No guild? Just name and place. Sanbians can change their names whenever they like.",
-  "t": "671 A.G.以后出生的人都按**名字 地点 公会**登记——例如*玛姬·布拉德·布卢-弗劳尔-雷德-博恩*。没有姓氏：**公会就是家族**。如果你的公会是“城市-公会”且你住在那座城市，就省略城市名（*伊塔吉巴·桑比·罗亚尔*）。没有公会？那就只有名字和地点。桑比人想改名随时都能改。"
  },
  "cb0f07098623": {
   "en": "Some legal oddities: the deadly Panita mushroom is legal because Forway uses it for punishment; harming a Nari Worm or its eggs can get you exiled to Hifuna; killing a Forway courier Winga is serious.",
@@ -219,9 +215,17 @@
   "en": "Local flavors",
   "t": "地方特色"
  },
+ "ea615953baa3": {
+  "en": "Official ID and proof of citizenship. **One badge per soul.** Made of greenish **soul wood**; four corner balls (iron for citizens, or your adventurer rank's ball, starting at pearl). Front: name, city, guild. A thermometer-like gauge shows your current **Soul Energy**, visible only to you (your blood and ground nari are sealed inside). Back: the Forway logo. Smells of burnt wood when new.",
+  "t": "官方身份证明和公民身份的凭证。**一个灵魂一块身份牌。** 用略带绿色的**灵魂木**制成；四角各有一颗球（公民是铁，冒险者则是自己等级的球，从珀尔开始）。正面：名字、城市、公会。一个像温度计的刻度显示你当前的**灵魂能量**，只有你自己看得见（你的血和磨碎的纳里封在里面）。背面：福威的标志。新做的身份牌有一股烧焦木头的味道。"
+ },
  "ea8ca2f765fc": {
   "en": "**Ganyrami:** nobody reports anything; you sort it out yourself.",
   "t": "**加尼拉米：** 没人会报案；你自己解决。"
+ },
+ "ed4e0ab8dd68": {
+  "en": "**King-Fest:** only natural-born Darfaries; the king is healed between bouts; to take the throne you must rip out both of the king's tusks (killing him is allowed, not required).",
+  "t": "**王者祭：** 只限天生的达尔法里斯；国王在两场之间会接受治疗；要夺取王位，必须拔下国王的两根獠牙（可以杀死他，但不是必须）。"
  },
  "f24af8ab3837": {
   "en": "Signed in **blood**, mixed with nari. To verify, press the signer's badge to the signature: the thumb spot lights up if it matches.",

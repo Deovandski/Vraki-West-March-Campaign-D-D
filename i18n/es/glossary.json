@@ -132,8 +132,10 @@
  "campaign": {
   "Adventurer Feast": "Banquete de Aventureros",
   "Afternoon": "Tarde",
+  "Bahyum-meter": "El Bahyumómetro",
   "Castle Mood": "Humor del Castillo",
   "circle": "círculo",
+  "Courtesan House": "Casa de Cortesanas",
   "DM": "DM",
   "Exposure": "Exposición",
   "Fall of Ganyrami": "Caída de Ganyrami",
@@ -141,6 +143,7 @@
   "Forway Guard": "Guardia de Forway",
   "Forway Law": "Ley de Forway",
   "Forway Palace": "Palacio de Forway",
+  "Forway's Lighthouse": "Faro de Forway",
   "Graveyard": "Madrugada",
   "Greed Period": "Periodo de la Codicia",
   "Hash": "Hash",
@@ -150,11 +153,15 @@
   "Party Wanted": "Se busca grupo",
   "Prosperity Treaty": "Tratado de Prosperidad",
   "quest board": "tablón de misiones",
+  "River Court": "River Court",
   "Sanbi Royals": "realeza de Sanbi",
   "sigil ring": "anillo de sigilo",
   "Slow": "Lento",
   "Standard": "Normal",
-  "The Inside Job": "El Trabajo Interno"
+  "Sunpathing": "Sunpathing",
+  "The Inside Job": "El Trabajo Interno",
+  "Today's Bahyum-meter": "El Bahyumómetro de hoy",
+  "Triangle Hall": "Triangle Hall"
  },
  "dnd5e": {
   "Armor Class (AC)": "Clase de Armadura (AC)",

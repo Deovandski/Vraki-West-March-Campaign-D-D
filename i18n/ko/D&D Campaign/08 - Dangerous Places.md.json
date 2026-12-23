@@ -3,10 +3,6 @@
   "en": "Slow pace; Crocus invisible in still water (DC 14 Perception).",
   "t": "느림 속도. 크로커스는 고인 물에서 보이지 않는다(DC 14 감지)."
  },
- "06e50bc6a491": {
-  "en": "**Mood track (1–6).** At the start of each in-world day, roll a d6: on a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day they spend there.",
-  "t": "**기분 단계(1–6).** 세계 속 하루가 시작될 때마다 d6을 굴린다: 1이면 기분이 1 내려가고, 6이면 1 오른다. 성 안에서 싸우는 일행이 있으면 그곳에서 보낸 하루마다 1 오른다."
- },
  "0ba60257ad48": {
   "en": "Its beasts keep to the cold, as if guarding something. Leftover experiments and the lack of people make it a strange land where Hash develops more.",
   "t": "이곳의 마수는 무언가를 지키듯 추위 속에 머문다. 남은 실험과 드문 인적 때문에 해시가 더 잘 자라나는 기묘한 땅이 되었다."
@@ -23,13 +19,17 @@
   "en": "Altitude ~9 km: −20 °C or colder. Without cold-weather gear, DC 13 Con save each hour or 1 exhaustion. Winga Skin and Wooly Skin gels help a lot.",
   "t": "고도 ~9 km: −20 °C 이하. 방한 장비가 없으면 매시간 DC 13 건강 내성에 실패할 때 탈진 1. 윙가 스킨과 울리 스킨 젤이 큰 도움이 된다."
  },
+ "15d7c4cf4f18": {
+  "en": "The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **\"Today's Bahyum-meter\"** every morning.",
+  "t": "성(**변덕스러운 성**이라고도 한다)은 살아 있고, 변덕스럽고, 아직도 부라이에스의 실험을 돌리고 있다. 주변에서 활동하는 산적은 우드 피플 산적이다. 바흄 마을은 매일 아침 **‘오늘의 바흄 미터’** 을 내건다."
+ },
  "181199f11e9e": {
   "en": "Special rules for the places that make West March parties famous — or dead.",
   "t": "웨스트 마치 일행을 유명하게 — 혹은 죽게 — 만드는 장소들의 특별 규칙."
  },
- "1dee0689b9e7": {
-  "en": "Sleepy",
-  "t": "졸림"
+ "2a62f1201a86": {
+  "en": "Undead spill onto the plains, the Good Mood Inn stays shut, and every adventurer is called",
+  "t": "언데드가 평원으로 쏟아져 나오고, 좋은 기분 여관은 계속 문을 닫으며, 모든 모험가가 소집된다"
  },
  "2bb785b5d192": {
   "en": "Hifuna — exposure",
@@ -47,17 +47,9 @@
   "en": "Rooms rearrange; a Walking Flathead wakes",
   "t": "방이 재배치된다. 워킹 플랫헤드가 깨어난다"
  },
- "37bf7b183ebf": {
-  "en": "Everything awake",
-  "t": "모두 깨어 있다"
- },
- "3d2f3ffa2d82": {
-  "en": "Waves of undead pour out with **five commanders** (Flatheads). **Kingdom Alert**: all adventurers called. Kill the commanders to drop the mood to 3",
-  "t": "**지휘관 다섯**(플랫헤드)이 이끄는 언데드 물결이 쏟아져 나온다. **왕국 경보**: 모든 모험가가 소집된다. 지휘관을 죽이면 기분이 3으로 내려간다"
- },
- "3e05721d8a69": {
-  "en": "**Rampage**",
-  "t": "**폭주**"
+ "3e4af89ff70f": {
+  "en": "Everything awake; two Flatheads; soul-drain fog (1 SP per hour)",
+  "t": "모두 깨어 있다. 플랫헤드 둘. 영혼을 빨아들이는 안개(시간당 1 SP)"
  },
  "3ee3ebe0f1ef": {
   "en": "Wood People groves wander. A **fost stone** jammed into a crown (melee attack vs AC 14, or automatic against a grappled tree) paralyzes one.",
@@ -75,6 +67,10 @@
   "en": "**Noise:** every loud action (combat, explosions, shouting) — roll a d6; on a 1 the worms stir and the cavern **quakes** (DC 13 Dex save or 2d6 bludgeoning and knocked prone).",
   "t": "**소음:** 시끄러운 행동(전투, 폭발, 고함)마다 d6을 굴린다. 1이면 벌레들이 꿈틀거리고 동굴이 **흔들린다**(DC 13 민첩 내성에 실패하면 2d6 타격을 받고 넘어진다)."
  },
+ "515e8f8914a0": {
+  "en": "**The date sets the mood.** The castle has five moods, and each day has its own, worked out from its Vraki date by the same calculator as the #HusbandOutWorld website's Today's Bahyum-meter. It builds and fades over days, so a bad mood lingers. In DM mode, the website's **Campaign** page shows it for the in-world date, or for today's real date (the one on the sign at husbandoutworld.com).",
+  "t": "**날짜가 기분을 정한다.** 성에는 다섯 가지 기분이 있고, 날마다 그날의 기분이 있다. #HusbandOutWorld 웹사이트의 ‘오늘의 바흄 미터’와 같은 계산기로 브라키 날짜에서 계산한다. 며칠에 걸쳐 쌓이고 가라앉으므로 나쁜 기분은 오래간다. DM 모드에서는 웹사이트의 **캠페인** 페이지가 세계 날짜의 기분이나 오늘의 실제 날짜의 기분(husbandoutworld.com의 팻말에 있는 것)을 보여 준다."
+ },
  "520a8784ad31": {
   "en": "The plateau edge is a 2 km cliff. Waterfall's elevators are the safe way up.",
   "t": "고원 가장자리는 2 km 절벽이다. 워터폴의 승강기가 안전하게 올라가는 길이다."
@@ -82,14 +78,6 @@
  "5661b5bd8aaa": {
   "en": "Dangerous Places",
   "t": "위험한 장소"
- },
- "585cdf11ff4a": {
-  "en": "Grumpy",
-  "t": "심술"
- },
- "5bfd035cdadf": {
-  "en": "The castle (also called **Moody Castle**) is alive, moody, and still running Buhraies experiments. The bandits who work around it are Wood People bandits. Bahyum village posts **\"Today's Castle Mood\"** every morning.",
-  "t": "성(**변덕스러운 성**이라고도 한다)은 살아 있고, 변덕스럽고, 아직도 부라이에스의 실험을 돌리고 있다. 주변에서 활동하는 산적은 우드 피플 산적이다. 바흄 마을은 매일 아침 **‘오늘 성의 기분’** 을 내건다."
  },
  "5f63c7cf5839": {
   "en": "Walking Flesh hunt intruders; traps arm",
@@ -127,6 +115,18 @@
   "en": "**Long rest outside Hifuna** removes 1 Exposure. A Tier III Nari Refresher or Body RESTORE (Tier III) removes all but the Hash change at 3+.",
   "t": "**히푸나 밖에서의 긴 휴식**으로 노출이 1 줄어든다. III등급 나리 리프레셔나 보디 리스토어(III등급)는 3 이상에서 생긴 해시 변화를 제외한 모든 것을 없앤다."
  },
+ "864b4414cfcb": {
+  "en": "**Furious**",
+  "t": "**격노**"
+ },
+ "86f0a5eaafc0": {
+  "en": "Walking Skin packs raid nearby farms; the Good Mood Inn shuts; the embassy posts an Aquamarine quest",
+  "t": "워킹 스킨 무리가 근처 농장을 습격한다. 좋은 기분 여관이 문을 닫는다. 대사관이 아쿠아마린 의뢰를 올린다"
+ },
+ "89ded25cf62c": {
+  "en": "Good Mood",
+  "t": "좋은 기분"
+ },
  "90ca40f2552d": {
   "en": "**Walking Heart stones** grow here. A character who implants one (via a scientist willing to do it) becomes undead: no eating/breathing/sleep, recovers SP only through strong emotion or stabbing nari stones into the chest, takes the stone's color powers (+2 to one ability, −2 to another, per the color table in the World Lore) and its emotional flaw. **Can't be revived.** Forway treats them as soul dead and wanted.",
   "t": "**워킹 하트 돌**은 이곳에서 자란다. (기꺼이 해 주는 과학자를 통해) 그것을 심은 캐릭터는 언데드가 된다: 먹지도 숨 쉬지도 자지도 않고, SP는 강한 감정이나 나리석을 가슴에 찔러 넣는 것으로만 회복하며, 돌 색깔의 힘(World Lore의 색 표에 따라 한 능력치 +2, 다른 능력치 −2)과 감정적 결함을 얻는다. **되살릴 수 없다.** 포웨이는 그들을 영혼이 죽은 수배자로 취급한다."
@@ -147,10 +147,6 @@
   "en": "Bahyum Castle — the Castle Mood",
   "t": "바흄 성 — 성의 기분"
  },
- "9691b2d01805": {
-  "en": "Two Flatheads; soul-drain fog (1 SP per hour)",
-  "t": "플랫헤드 둘. 영혼을 빨아들이는 안개(시간당 1 SP)"
- },
  "976c9f90c7b2": {
   "en": "Sweetlake Nest",
   "t": "스위트레이크 둥지"
@@ -158,6 +154,10 @@
  "9cec11d2ea5a": {
   "en": "**Harming a Nari Worm or its eggs** is a crime punishable by exile to Hifuna. The Nari Extraction Coordination Office in Blood investigates every death.",
   "t": "**나리 웜이나 그 알을 해치는 것**은 히푸나 유배로 처벌받는 범죄다. 블러드의 나리 채취 조정국이 모든 죽음을 조사한다."
+ },
+ "9de846d4308d": {
+  "en": "Bad Mood",
+  "t": "나쁜 기분"
  },
  "a68db4d6a1f1": {
   "en": "On the website's [travel map](../Maps/README.md), tick the **Danger types** layer in the map's Layers list to see where bandits or nature are the danger along each road, and how often Hash shows (its bands, 1 Most to 5 Rarest); a road circle's notes show its danger too.",
@@ -183,13 +183,17 @@
   "en": "Triangle City",
   "t": "트라이앵글 시"
  },
+ "c43b7d2f41b5": {
+  "en": "**The DM can override it.** Pick any mood on the Campaign page, and it stays until you hand it back to the date. Good reasons to: a party that fights inside makes the castle one mood worse for each day it spends there, and killing the commanders of a siege drops it to Moody.",
+  "t": "**DM이 바꿀 수 있다.** 캠페인 페이지에서 아무 기분이나 고르면, 다시 날짜에 맡길 때까지 그대로 유지된다. 그럴 만한 이유: 안에서 싸우는 파티는 그곳에서 보내는 하루마다 성의 기분을 한 단계 나쁘게 만들고, 공성의 지휘관들을 죽이면 기분이 ‘변덕’으로 내려간다."
+ },
  "c699d767b83d": {
   "en": "Stragglers on the plains",
   "t": "평원에 낙오자"
  },
- "c8a9d51017e9": {
-  "en": "Angry",
-  "t": "분노"
+ "c8b6153eb68e": {
+  "en": "**Siege.** When the castle is Furious for a fifth day in a row, a wave of undead pours out with **five commanders** (Flatheads). **Kingdom Alert.** By the date alone that's about four times a year; the Campaign page counts the days.",
+  "t": "**공성.** 성이 닷새째 연달아 격노 상태면, **지휘관 다섯**(플랫헤드)이 이끄는 언데드의 물결이 쏟아져 나온다. **왕국 경보.** 날짜만 따르면 1년에 네 번쯤 일어난다. 날수는 캠페인 페이지가 세어 준다."
  },
  "c99b50cb40d4": {
   "en": "Restless",
@@ -202,6 +206,10 @@
  "cb16d93bb653": {
   "en": "**Loot:** Buhraies research notes, Walking Heart stones (illegal), soul wood, black wood, ancient sigil rings (old-style rings are collectibles), and the occasional thing that should never leave.\n**New rooms** are a great excuse for one-shot dungeons.",
   "t": "**전리품:** 부라이에스 연구 노트, 워킹 하트 돌(불법), 영혼나무, 검은 나무, 고대 시질 링(옛 양식의 반지는 수집품이다), 그리고 가끔 절대 밖으로 나와서는 안 되는 것.\n**새 방**은 단편 던전을 위한 훌륭한 구실이다."
+ },
+ "ce36d798755a": {
+  "en": "Moody",
+  "t": "변덕"
  },
  "cea2b18d5c7f": {
   "en": "Name",
@@ -231,14 +239,6 @@
   "en": "Inside the castle",
   "t": "성 안"
  },
- "e84dd92bd631": {
-  "en": "Walking Skin packs raid nearby farms",
-  "t": "워킹 스킨 무리가 근처 농장을 습격한다"
- },
- "e92163beb8b7": {
-  "en": "Embassy posts an Aquamarine quest",
-  "t": "대사관이 아쿠아마린 의뢰를 올린다"
- },
  "ea35a827a767": {
   "en": "Asking about anyone's past: DC 15 Persuasion or the conversation (and maybe the welcome) ends.",
   "t": "누군가의 과거를 묻는다: DC 15 설득에 실패하면 대화가(그리고 어쩌면 환대도) 끝난다."
@@ -262,10 +262,6 @@
  "f85783fbd253": {
   "en": "**Each day** in Hifuna (or each hour near a Walking Heart deposit), make a **DC 12 Constitution save** (DC 15 deep inside). On a failure, gain 1 **Exposure**.",
   "t": "히푸나에서 **매일**(워킹 하트 매장지 근처에서는 매시간) **DC 12 건강 내성 굴림**을 한다(깊은 곳에서는 DC 15). 실패하면 **노출**을 1 얻는다."
- },
- "f95ed6f5d34d": {
-  "en": "Furious",
-  "t": "격노"
  },
  "fe69f763ecb7": {
   "en": "Swamps (Cruro lands, Sanbi–Tastyleaf)",

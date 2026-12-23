@@ -3,10 +3,6 @@
   "en": "Taxes",
   "t": "税收"
  },
- "017264cd974e": {
-  "en": "**Tolerideme region** (Tolerideme, Waterfall, Wingarest; it ends right at the cliff, so not Tastyleaf): Domar Carbey, Wood People goods, Wingas, booze.",
-  "t": "**托勒里德梅地区**（托勒里德梅、沃特福尔、温加雷斯特；到悬崖为止，所以不含泰斯蒂利夫）：多马尔卡贝、伍德皮普尔货品、温加、酒。"
- },
  "041b46bb9c49": {
   "en": "base unit",
   "t": "基本单位"
@@ -39,6 +35,10 @@
   "en": "Ice preserver (fridge): 1 amethyst (wood/clay) or 1 aquamarine (iron)",
   "t": "冰鲜柜（冰箱）：1阿米西斯特（木或陶）或1阿夸马林（铁）"
  },
+ "16dcf2b5ad89": {
+  "en": "**Late?** They go after your family, and hold them until every shark is paid.",
+  "t": "**逾期了？** 他们会去找你的家人，把人扣着，直到每个高利贷都收到钱。"
+ },
  "1978800c25f3": {
   "en": "Deltacross ferry: 2 per person, and 15 per wagon on a private wagon (a shared wagon's fare covers its crossing; Deovandski, 2026-12-22) · Waterfall elevator: 20 per person (double for Darfaries and the very fat, Sorefaries ride free), 1 per 3 kg cargo",
   "t": "德尔塔克罗斯渡船：每人2，乘私人马车则每辆马车15（共享马车的车费已包含渡河；Deovandski，2026-12-22） · 沃特福尔升降机：每人20（达尔法里斯和特别胖的人加倍，索雷法里斯免费），货物每3公斤1"
@@ -51,10 +51,6 @@
   "en": "Ink: black 5, yellow 11, red 11, white (Cruro coral) 10, pink (Wood People sap) 15, blue (lapis) 28",
   "t": "墨水：黑5，黄11，红11，白（克鲁罗珊瑚）10，粉（伍德皮普尔树汁）15，蓝（青金石）28"
  },
- "249069b6442a": {
-  "en": "Custom/good gear, a young tamed Egua, a tamed Big Winga, guarded travel, fancy hotels, fundamental school, some people's life savings",
-  "t": "定制或优质装备、一匹驯服的幼年埃瓜、一只驯服的大温加、有护卫的旅行、高档旅馆、基础学校、有些人一辈子的积蓄"
- },
  "2a9913e65d85": {
   "en": "Trade regions",
   "t": "贸易地区"
@@ -63,9 +59,9 @@
   "en": "50 pearls",
   "t": "50珀尔"
  },
- "4143da8a7d88": {
-  "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, but interest is added daily: about 7% a day around Sanbi, more the farther you go. Deadlines are short, and the debt is paid to a shark in the region it was taken in.",
-  "t": "高利贷是私人放贷者，只要有市场就有他们（往往是派系里的人）。他们借得比福威多，也不多问，但利息每天累加：桑比一带每天约7%，离得越远越高。期限很短，债要还给借款地区的高利贷。"
+ "33352ae80fa5": {
+  "en": "**What a day looks like:** a Gyut berry picker earns about **1 pearl per kg** (30–60 minutes of work). A newcomer working a 12-hour day might spend 5 pearls on dinner and cheap beer and save the rest: a hostel bed (about 10) takes nearly a whole day's pay. **Gyut** is what the pearl is anchored to: 1 pearl a kg.",
+  "t": "**一天是什么样子：** 采久特浆果的人大约**每公斤赚1珀尔**（30–60分钟的活）。一个新来的人干12小时，可能花5珀尔吃晚饭喝便宜啤酒，剩下的存起来：一张旅舍床位（约10）几乎要花掉一整天的工钱。珀尔的价值锚定的是**久特**：每公斤1珀尔。"
  },
  "41defc8c87ed": {
   "en": "**Writing**",
@@ -74,14 +70,6 @@
  "444008bcfcc9": {
   "en": "Beer mug: 15 / 20 / 28 / 35 / 3 amethysts / 5 aquamarines",
   "t": "啤酒杯：15 / 20 / 28 / 35 / 3阿米西斯特 / 5阿夸马林"
- },
- "48f286b4e8d5": {
-  "en": "**What a day looks like:** a Gyut berry picker earns about **1 pearl per kg** (30–60 minutes of work). A newcomer working a 12-hour day might spend 5 pearls on dinner and cheap beer, 5 on a hostel bed, and save 2. **Carbey** grass sets the base value of a pearl.",
-  "t": "**一天是什么样子：** 采久特浆果的人大约**每公斤赚1珀尔**（30–60分钟的活）。一个新来的人干12小时，可能花5珀尔吃晚饭喝便宜啤酒，5珀尔睡旅舍床位，存下2珀尔。**卡贝**草决定了珀尔的基本价值。"
- },
- "49fa995e836d": {
-  "en": "An adult tamed Egua, property, founding a guild, lifelong contracts, specialized school",
-  "t": "一匹驯服的成年埃瓜、房产、创立公会、终身合同、专科学校"
  },
  "4c94f74f53b2": {
   "en": "Balls (the common currency)",
@@ -103,17 +91,9 @@
   "en": "What it buys",
   "t": "能买什么"
  },
- "5881861724d4": {
-  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds). Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
-  "t": "任何大使馆都能替你存钱。福威对存在那里的球每月大约付半个百分点的利息，不收手续费，也没有上限（你身上的球少了，强盗能抢的也就少了）；取出的钱大约两天后可以在那座大使馆领取。也可以贷款（个人和公会的利率不同）。大使馆的**寄存**服务可以送到任何其他大使馆——慢，但那是存放东西最安全的地方。"
- },
  "59436f85e4e6": {
   "en": "Tibou soap ~5 · Bagarisa-fur toothbrush ~12 · Toothpaste ~9 · Water pull-gate handle ~20",
   "t": "蒂布肥皂 约5 · 巴加里萨毛牙刷 约12 · 牙膏 约9 · 水闸拉手 约20"
- },
- "5ec91c2ba6f6": {
-  "en": "**Gandew region** (Gandew, Flatland, Sundeath): minerals, Wooly products, chitin.",
-  "t": "**甘杜地区**（甘杜、弗拉特兰、桑德斯）：矿物、伍利制品、甲壳。"
  },
  "5ee4372b72cb": {
   "en": "**Aquamarine**",
@@ -163,9 +143,9 @@
   "en": "Lunar mapping: 20",
   "t": "月相图：20"
  },
- "942f15116991": {
-  "en": "Hostel bed: ~5 · Cheap meal + beer: ~5 · Bread bowl (eat it, then give it to the poor): 0–2",
-  "t": "旅舍床位：约5 · 便宜饭菜+啤酒：约5 · 面包碗（吃完后送给穷人）：0–2"
+ "98bc66231a79": {
+  "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath, Ganyrami, Cocona Island, Midridge): flora and fauna.",
+  "t": "**弗里伊什地区**（弗里伊什、布拉德、斯威特莱克、德尔塔克罗斯、特赖安格尔、桑德斯、加尼拉米、科科纳岛、米德里奇）：动植物。"
  },
  "9be133ff5aa9": {
   "en": "The treaty bans mass production of goods unless a region holds a **comparative advantage** granted by Forway (renewed every 5 years, with price ceilings and quotas). Forway sits in every region.",
@@ -175,6 +155,10 @@
   "en": "Nari bombs: 10–30 per ~100 g · Nari gels: 25–750 per ~200 g (see Nari Gels)",
   "t": "纳里炸弹：每约100克10–30 · 纳里凝胶：每约200克25–750（见纳里凝胶）"
  },
+ "9fc3809b0dd3": {
+  "en": "**Buying a month:** pay a fifth of what you owe and the deadline moves a month. The next time it's two fifths, then three, then four, and the rest keeps growing.",
+  "t": "**买一个月：** 付所欠的五分之一，期限就推后一个月。下一次是五分之二，然后是五分之三、五分之四，而剩下的债还在不断增长。"
+ },
  "a1664832d9a8": {
   "en": "Introduced by the Prosperity Treaty (Section 3). **Bartering between treaty citizens is illegal**; haggling is fine if the seller agrees (Toleridemians never agree). Coins are marble-sized gemstone **balls** (~2 cm) wrapped in golden metal filigree that protects the stone and stops counterfeits. Forway mints every ball; Gandew only cuts the Sapphire and Aquamarine balls for Forway's mint, and Flatland mines Amethysts.",
   "t": "由繁荣条约（第3条）引入。**条约公民之间以物易物是违法的**；如果卖家同意，讨价还价没问题（托勒里德梅人从不同意）。硬币是弹珠大小（约2厘米）的宝石**球**，外面裹着金色金属花丝，既保护宝石又防止伪造。所有的球都由福威铸造；甘杜只为福威的铸币厂切割萨菲尔球和阿夸马林球，弗拉特兰则开采阿米西斯特。"
@@ -183,9 +167,21 @@
   "en": "The farther goods travel, the more they cost. Goods are grouped by how much distance raises their price:",
   "t": "货物运得越远，价格越贵。货物按距离让价格上涨多少来分组："
  },
+ "a6224cb54929": {
+  "en": "An adult tamed Egua, an adult tamed Big Winga, property, founding a guild, lifelong contracts, specialized school",
+  "t": "一匹驯服的成年埃瓜、一只驯服的成年大温加、房产、创立公会、终身合同、专科学校"
+ },
  "ae29a4aea1aa": {
   "en": "Guild registration: **1 sapphire**",
   "t": "公会登记：**1萨菲尔**"
+ },
+ "b2b7c51a7ce0": {
+  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds): roughly 3% interest a day on 50 to 200 pearls, with Forway taking 70% of whatever you sell until it's paid. Let one go bad and your badge is flagged, your belongings are seized, and Forway takes 90% of everything you earn. Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
+  "t": "任何大使馆都能替你存钱。福威对存在那里的球每月大约付半个百分点的利息，不收手续费，也没有上限（你身上的球少了，强盗能抢的也就少了）；取出的钱大约两天后可以在那座大使馆领取。也可以贷款（个人和公会的利率不同）：借50到200珀尔，每天约3%的利息，还清之前福威会拿走你所卖一切的70%。要是还不上，你的身份牌会被标记，财物会被没收，你赚到的一切福威都要拿走90%。大使馆的**寄存**服务可以送到任何其他大使馆——慢，但那是存放东西最安全的地方。"
+ },
+ "b6c7534c4d65": {
+  "en": "Hostel bed: ~10 · Cheap meal + beer: ~5 · Bread bowl (eat it, then give it to the poor): 0–2",
+  "t": "旅舍床位：约10 · 便宜饭菜+啤酒：约5 · 面包碗（吃完后送给穷人）：0–2"
  },
  "b9235bd6b8fc": {
   "en": "**Sanbi region** (Sanbi, Waterfall, Triangle, Tastyleaf, Endlessfog, Endlessboil, Sandwich, Cruro, Aldemeri): Sanbi fish, fish meal, fish oil, salt.",
@@ -195,6 +191,10 @@
   "en": "Worth",
   "t": "价值"
  },
+ "bc5308a4da1b": {
+  "en": "**Begging by Winga mail:** a shark is tolerant at the start, but a yes only gives about 5 days, adds 10% to the debt (20% the second time, and so on), and gets harder to get.",
+  "t": "**用温加邮件求情：** 高利贷一开始还算宽容，但答应一次只多给大约5天，债务还要加10%（第二次加20%，以此类推），而且越来越难求到。"
+ },
  "c16544d2d14b": {
   "en": "Food and beer, a hostel bed, a wagon ride, used clothes, paper and ink, cheap gear, weak nari gels",
   "t": "食物和啤酒、旅舍床位、搭一趟马车、旧衣服、纸和墨水、廉价装备、效果弱的纳里凝胶"
@@ -202,6 +202,10 @@
  "c20e7dd4b491": {
   "en": "Banking",
   "t": "银行"
+ },
+ "c44e7bb03f50": {
+  "en": "**Gandew region** (Gandew, Flatland, Sundeath, Fuhrair, Old Fuhrair): minerals, Wooly products, chitin.",
+  "t": "**甘杜地区**（甘杜、弗拉特兰、桑德斯、弗莱尔、旧弗莱尔）：矿物、伍利制品、甲壳。"
  },
  "cad643bab0a2": {
   "en": "Fundamental school: ~1 aquamarine · Specialized school (4 years, Forway): 5 sapphires",
@@ -227,17 +231,25 @@
   "en": "Paper (10 sheets) ~1 · Wood People paper ~2 · Winga quill ~2 · Charcoal stick 0–2 / ~7 / refined ~30 · Journal (50 pages) ~35",
   "t": "纸（10张）约1 · 伍德皮普尔纸 约2 · 温加羽毛笔 约2 · 炭笔 0–2 / 约7 / 精制 约30 · 日记本（50页）约35"
  },
- "e636d6e584c3": {
-  "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath): flora and fauna.",
-  "t": "**弗里伊什地区**（弗里伊什、布拉德、斯威特莱克、德尔塔克罗斯、特赖安格尔、桑德斯）：动植物。"
+ "e1851a410692": {
+  "en": "**Another shark** may take the debt over at a discount. Do that a few times and the sharks start to talk: it all becomes one debt that any of them collects.",
+  "t": "**另一个高利贷**可能会打折接手这笔债。这样来上几次，高利贷们就开始互通消息：所有的债合成一笔，他们中的任何一个都能来收。"
  },
  "e99fbccadfb0": {
   "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies there in about half the days of the road",
   "t": "温加邮件寄往任何大使馆：**1珀尔**（明信片大小，最重相当于4颗珀尔球）；飞到那里大约只要走陆路天数的一半"
  },
+ "eef38c7fb2a7": {
+  "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, and make it sound like no problem: 100 to 500 pearls, due in 30 days, at 4% a day around Sanbi, 4.5% around Tolerideme, 5% around Freeish and 5.5% around Gandew. It compounds. The debt is paid to a shark in the region it was taken in.",
+  "t": "高利贷是私人放贷者，只要有市场就有他们（往往是派系里的人）。他们借得比福威多，也不多问，还说得好像没什么大不了：100到500珀尔，30天到期，桑比一带每天4%，托勒里德梅一带4.5%，弗里伊什一带5%，甘杜一带5.5%。利滚利。债要还给借款地区的高利贷。"
+ },
  "f0124f44434c": {
   "en": "Sanbi kingdom post: 1 pearl flat",
   "t": "桑比王国邮政：一律1珀尔"
+ },
+ "f36a6652c0ca": {
+  "en": "Custom/good gear, a young tamed Egua, a Big Winga egg, guarded travel, fancy hotels, fundamental school, some people's life savings",
+  "t": "定制或优质装备、一匹驯服的幼年埃瓜、一颗大温加蛋、有护卫的旅行、高档旅馆、基础学校、有些人一辈子的积蓄"
  },
  "f66d6e6ccbf6": {
   "en": "Fost lamp (glows for ~a year in salt water): ~20",
@@ -246,5 +258,9 @@
  "f75c2441d72b": {
   "en": "Distance cost tiers",
   "t": "距离成本等级"
+ },
+ "fabff27f3f96": {
+  "en": "**Tolerideme region** (Tolerideme, Waterfall, Wingarest, Bahyum; it ends right at the cliff, so not Tastyleaf): Domar Carbey, Wood People goods, Wingas, booze. Tolerideme holds the advantage on beer, but Forway gave Sanbi an exemption for its own **Sanbi Beer**, for its uniqueness.",
+  "t": "**托勒里德梅地区**（托勒里德梅、沃特福尔、温加雷斯特、巴休姆；到悬崖为止，所以不含泰斯蒂利夫）：多马尔卡贝、伍德皮普尔货品、温加、酒。托勒里德梅在啤酒上占优势，但福威因**桑比啤酒**的独特性，给了桑比一项豁免。"
  }
 }

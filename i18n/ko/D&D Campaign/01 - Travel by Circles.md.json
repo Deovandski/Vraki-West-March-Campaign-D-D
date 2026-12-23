@@ -95,6 +95,10 @@
   "en": "Pearl tier: share a room, keep your valuables close. Sapphire tier: the staff remember your name, and so do the people who matter.",
   "t": "펄 등급: 방을 같이 쓰니 귀중품은 가까이 둬라. 사파이어 등급: 직원들이 네 이름을 기억하고, 중요한 사람들도 기억한다."
  },
+ "6c2553517738": {
+  "en": "Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **10 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person; at a road inn, the better tiers cost one and a half times that.",
+  "t": "모든 마을에는 네 등급의 묵을 곳이 있고, 주요 도로에는 길가 여관이 있다: [묵을 곳](../World%20Lore/18%20-%20Places%20to%20Sleep.md) 참고. 하룻밤 값은 1인당 약 **10 펄**(펄 등급), **1 애머시스트**, **1 아쿠아마린**, 또는 **1 사파이어**다. 길가 여관에서는 윗등급이 그 값의 한 배 반이다."
+ },
  "6e6497e68381": {
   "en": "**Afternoon**",
   "t": "**오후**"
@@ -222,10 +226,6 @@
  "e7b27351360d": {
   "en": "**Slow**",
   "t": "**느림**"
- },
- "eb15dfb2197b": {
-  "en": "Every town has places to sleep in four tiers, and the main roads have road inns: see [Places to Sleep](../World%20Lore/18%20-%20Places%20to%20Sleep.md). A night costs about **5 pearls** (pearl tier), **1 amethyst**, **1 aquamarine** or **1 sapphire** per person.",
-  "t": "모든 마을에는 네 등급의 묵을 곳이 있고, 주요 도로에는 길가 여관이 있다: [묵을 곳](../World%20Lore/18%20-%20Places%20to%20Sleep.md) 참고. 하룻밤 값은 1인당 약 **5 펄**(펄 등급), **1 애머시스트**, **1 아쿠아마린**, 또는 **1 사파이어**다."
  },
  "f4e589953c66": {
   "en": "1. Count circles",

@@ -259,6 +259,10 @@
   "en": "**Eat (coarse grade):** action. Effects start at the end of your next turn. Lasts **1d4 days**.",
   "t": "**Comer (grau grosso):** ação. Os efeitos começam no fim do seu próximo turno. Dura **1d4 dias**."
  },
+ "3e8ee0db349a": {
+  "en": "egg 1 aquamarine, tamed adult 1 sapphire, if you can find one",
+  "t": "ovo 1 aquamarine, adulto domado 1 sapphire, se você achar um"
+ },
  "3f29b5521112": {
   "en": "4d6 acid; disfigurement",
   "t": "4d6 de ácido; desfiguração"
@@ -627,6 +631,10 @@
   "en": "**Wood People vines**: as hempen rope but elastic (50 ft for 5 pearls in Tolerideme, 15 elsewhere).",
   "t": "**Cipós de Wood People**: como corda de cânhamo, mas elástica (50 pés por 5 pearls em Tolerideme, 15 em outros lugares)."
  },
+ "b0b9deb6b7f5": {
+  "en": "Big Winga",
+  "t": "Big Winga"
+ },
  "b1d38f00e126": {
   "en": "You're a slime (DM provides ooze stats)",
   "t": "Você é uma gosma (o Mestre fornece as estatísticas de limo)"
@@ -871,10 +879,6 @@
   "en": "**Nari Gel shops.** Every kingdom (Freeish, Gandew, Sanbi and Tolerideme) and Forway has Nari Gel shops. A shop sells its gels at full price, and makes one for less when you bring its ingredient (a Rakuja vine for Rakuja Gel, Hotasol glow for Lure Glow Gel, Zanfuku eyes for a night-sight gel): take a quarter off, or the DM's price. Making a gel is the shop's craft, not a fisher's.",
   "t": "**Lojas de gel de nari.** Todo reino (Freeish, Gandew, Sanbi e Tolerideme) e Forway têm lojas de gel de nari. Uma loja vende seus géis pelo preço cheio, e faz um por menos quando você traz o ingrediente (um cipó de Rakuja para o Rakuja Gel, brilho de Hotasol para o Lure Glow Gel, olhos de Zanfuku para um gel de visão noturna): tire um quarto do preço, ou use o preço do Mestre. Fazer gel é ofício da loja, não do pescador."
  },
- "f0e43fbf33e4": {
-  "en": "Big Winga (egg or adult)",
-  "t": "Big Winga (ovo ou adulto)"
- },
  "f140c1f2f283": {
   "en": "Covered: disadv. on Perception (sight) and Dex checks",
   "t": "Coberto: desv. em Percepção (visão) e em testes de Des"
@@ -882,10 +886,6 @@
  "f5597f5ff52d": {
   "en": "Tier III",
   "t": "Nível III"
- },
- "f66361c79319": {
-  "en": "1+ aquamarine, if you can find one",
-  "t": "1+ aquamarine, se você achar um"
  },
  "f6739e0b4ab2": {
   "en": "Tier II",

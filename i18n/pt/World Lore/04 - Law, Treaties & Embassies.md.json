@@ -19,17 +19,25 @@
   "en": "**Sundeath:** **guilty until proven innocent**; public trials and executions.",
   "t": "**Sundeath:** **culpado até prova em contrário**; julgamentos e execuções públicos."
  },
+ "18cbdc83e73a": {
+  "en": "Last one breathing wins and **must revive the loser**, who must honor the terms or be executed (the body goes to the winner). A winner who refuses to revive the loser is executed too.",
+  "t": "Vence o último que estiver respirando, que **deve reviver o perdedor**; este precisa cumprir os termos ou é executado (o corpo fica com o vencedor). O vencedor que se recusar a reviver o perdedor também é executado."
+ },
  "19211b6ca5fe": {
   "en": "**Contracts** are binding when both sides get roughly equal value, and when both **blood signatures** are present and verifiable by badge. **Slavery is banned, but selling your own freedom by contract for comparable value is legal.** Courts decide abuse. Forcibly breaking a contract is a crime — even for Forway or a king. Adventurers are exempt from contract balance during a Forway emergency.",
   "t": "Os **contratos** valem quando os dois lados recebem valor mais ou menos igual e quando as duas **assinaturas de sangue** estão presentes e podem ser verificadas pelo distintivo. **A escravidão é proibida, mas vender a própria liberdade por contrato em troca de valor comparável é legal.** Os tribunais decidem se houve abuso. Romper um contrato à força é crime — até para Forway ou um rei. Durante uma emergência de Forway, os aventureiros ficam isentos do equilíbrio contratual."
+ },
+ "1b2941fc9ad6": {
+  "en": "Held in the Low, Medium or High Pit with **at least ten witnesses**. Both duelists state why they fight and what they win or lose. In **marriage duels**, the woman attacks first, and a win is a lifelong bond. So is a draw: both still standing after the agreed rounds.",
+  "t": "Realizado no Fosso Baixo, Médio ou Alto, com **pelo menos dez testemunhas**. Os dois duelistas dizem por que lutam e o que ganham ou perdem. Nos **duelos de casamento**, a mulher ataca primeiro, e a vitória é um laço para a vida toda. O empate também: os dois ainda de pé depois das rodadas combinadas."
  },
  "2256adf66063": {
   "en": "**Grand:** conspiracy against Forway or the treaty.",
   "t": "**Gravíssimo:** conspiração contra Forway ou o tratado."
  },
- "25e56b3a424b": {
-  "en": "A witness **checks** each duelist by smelling them and tasting the vein junction at the base of the fingers. Any mind- or body-altering effect must be declared. Fleeing or postponing = loss, punishable by death.",
-  "t": "Uma testemunha **examina** cada duelista cheirando-o e provando a junção das veias na base dos dedos. Qualquer efeito que altere mente ou corpo deve ser declarado. Fugir ou adiar = derrota, punível com a morte."
+ "30e8e0728603": {
+  "en": "A Kingdom Alert can't be taken back quietly: the embassy can only play it down, and whoever posted it has to announce the withdrawal in public.",
+  "t": "Um Alerta do reino não pode ser retirado em silêncio: a embaixada só pode minimizá-lo, e quem o publicou tem que anunciar a retirada em público."
  },
  "32d88e32b640": {
   "en": "**Blood:** major criminals become prey for the hunters.",
@@ -51,6 +59,10 @@
   "en": "Contracts",
   "t": "Contratos"
  },
+ "46ea2d1a0d5c": {
+  "en": "A witness **checks** each duelist by smelling them and tasting the vein junction at the base of the fingers. Any mind- or body-altering effect must be declared, and both duelists and the witnesses must agree to go on. Fleeing or postponing = loss, punishable by death.",
+  "t": "Uma testemunha **examina** cada duelista cheirando-o e provando a junção das veias na base dos dedos. Qualquer efeito que altere mente ou corpo deve ser declarado, e os dois duelistas e as testemunhas precisam concordar em continuar. Fugir ou adiar = derrota, punível com a morte."
+ },
  "4d2ea3ece121": {
   "en": "**Crime** = proven physical, economic or mental harm to a citizen without consent. **Innocent until proven guilty.**",
   "t": "**Crime** = dano físico, econômico ou mental comprovado a um cidadão sem consentimento. **Inocente até prova em contrário.**"
@@ -59,17 +71,13 @@
   "en": "Judged by embassy leaders, village elders, or Forway guard captains. Detention up to **6 weeks** with preliminary proof or flight risk. **Exile to Hifuna** needs four authorities to agree.",
   "t": "Julgado por líderes de embaixada, anciãos de aldeia ou capitães da guarda de Forway. Detenção de até **6 semanas** com provas preliminares ou risco de fuga. O **exílio em Hifuna** exige o acordo de quatro autoridades."
  },
- "51d06b30dead": {
-  "en": "Official ID and proof of citizenship. **One badge per soul.** Made of greenish **soul wood**; four corner balls (pearl for citizens, or your adventurer rank's gem). Front: name, city, guild. A thermometer-like gauge shows your current **Soul Energy**, visible only to you (your blood and ground nari are sealed inside). Back: the Forway logo. Smells of burnt wood when new.",
-  "t": "Identidade oficial e prova de cidadania. **Um distintivo por alma.** Feito de **soul wood** esverdeada; quatro bolas nos cantos (pearl para cidadãos, ou a gema do seu rank de aventureiro). Na frente: nome, cidade, guilda. Um medidor parecido com um termômetro mostra sua **energia da alma** atual, visível só para você (seu sangue e nari moído ficam selados lá dentro). Atrás: o logotipo de Forway. Tem cheiro de madeira queimada quando é novo."
- },
  "575140d6f53e": {
   "en": "**Flatland:** major criminals thrown into the Skin Peeler geyser.",
   "t": "**Flatland:** criminosos graves são jogados no gêiser Skin Peeler."
  },
- "5bb5b04fa16c": {
-  "en": "Last one breathing wins and **must revive the loser**, who must honor the terms or be executed (the body goes to the winner).",
-  "t": "Vence o último que estiver respirando, que **deve reviver o perdedor**; este precisa cumprir os termos ou é executado (o corpo fica com o vencedor)."
+ "5fecf856315a": {
+  "en": "Everyone born after 680 A.G. is registered as **NAME PLACE GUILD** — e.g., *Magi Blood Blue-Flower-Red-Bone*. There are no surnames: **guilds are families**. If your guild is \"CITY-GUILD\" and you live in that city, the city is dropped (*Itagiba Sanbi Royal*). No guild? Just name and place. Sanbians can change their names whenever they like.",
+  "t": "Todo mundo nascido depois de 680 A.G. é registrado como **NOME LUGAR GUILDA** — por exemplo, *Magi Blood Blue-Flower-Red-Bone*. Não há sobrenomes: **guildas são famílias**. Se sua guilda é “CIDADE-GUILDA” e você mora nessa cidade, a cidade é omitida (*Itagiba Sanbi Royal*). Sem guilda? Só nome e lugar. O povo de Sanbi pode mudar de nome quando quiser."
  },
  "606b103c1ce7": {
   "en": "**Services:** badges, Winga courier, banking, loans, revival, guild registration, contracts, storage, quests, news.",
@@ -131,17 +139,9 @@
   "en": "**Gandew:** everything is settled by **duel**.",
   "t": "**Gandew:** tudo se resolve em **duelo**."
  },
- "af55a6d59306": {
-  "en": "**King-Fest:** only natural-born Darfaries; the king is healed between bouts; to take the throne you must rip out both of the dead king's tusks.",
-  "t": "**King-Fest:** só Darfaries nascidos naturalmente; o rei é curado entre as lutas; para tomar o trono é preciso arrancar as duas presas do rei morto."
- },
  "b433dd6d212b": {
   "en": "**Tastyleaf:** major criminals must go fight beasts; survive and you're absolved.",
   "t": "**Tastyleaf:** criminosos graves precisam ir lutar contra bestas; sobreviva e está absolvido."
- },
- "b82d5efdfe9f": {
-  "en": "Held in the Low, Medium or High Pit with **at least ten witnesses**. Both duelists state why they fight and what they win or lose. In **marriage duels**, the woman attacks first; win = lifelong bond.",
-  "t": "Realizado no Fosso Baixo, Médio ou Alto, com **pelo menos dez testemunhas**. Os dois duelistas dizem por que lutam e o que ganham ou perdem. Nos **duelos de casamento**, a mulher ataca primeiro; vencer = laço para a vida toda."
  },
  "b9f39bc35fb9": {
   "en": "**Territory:** Forway owns all land outside the kingdoms and decides what counts as a city or village. Forway cities host an embassy and follow Forway Law. Taxes: cities 20%, villages 15%, kingdoms 10%. Embassies may call adventurers in emergencies and, with permission, kingdom guards.",
@@ -162,10 +162,6 @@
  "c642076079c7": {
   "en": "**Floor 1:** adventurer lounge and quest boards · **3–4:** administration · **5:** open roof, mail · **6:** Winga roost.",
   "t": "**Andar 1:** salão dos aventureiros e quadros de missões · **3–4:** administração · **5:** terraço aberto, correio · **6:** poleiro dos Wingas."
- },
- "c76164ba5f89": {
-  "en": "Everyone born after 671 A.G. is registered as **NAME PLACE GUILD** — e.g., *Magi Blood Blue-Flower-Red-Bone*. There are no surnames: **guilds are families**. If your guild is \"CITY-GUILD\" and you live in that city, the city is dropped (*Itagiba Sanbi Royal*). No guild? Just name and place. Sanbians can change their names whenever they like.",
-  "t": "Todo mundo nascido depois de 671 A.G. é registrado como **NOME LUGAR GUILDA** — por exemplo, *Magi Blood Blue-Flower-Red-Bone*. Não há sobrenomes: **guildas são famílias**. Se sua guilda é “CIDADE-GUILDA” e você mora nessa cidade, a cidade é omitida (*Itagiba Sanbi Royal*). Sem guilda? Só nome e lugar. O povo de Sanbi pode mudar de nome quando quiser."
  },
  "cb0f07098623": {
   "en": "Some legal oddities: the deadly Panita mushroom is legal because Forway uses it for punishment; harming a Nari Worm or its eggs can get you exiled to Hifuna; killing a Forway courier Winga is serious.",
@@ -219,9 +215,17 @@
   "en": "Local flavors",
   "t": "Sabores locais"
  },
+ "ea615953baa3": {
+  "en": "Official ID and proof of citizenship. **One badge per soul.** Made of greenish **soul wood**; four corner balls (iron for citizens, or your adventurer rank's ball, starting at pearl). Front: name, city, guild. A thermometer-like gauge shows your current **Soul Energy**, visible only to you (your blood and ground nari are sealed inside). Back: the Forway logo. Smells of burnt wood when new.",
+  "t": "Identidade oficial e prova de cidadania. **Um distintivo por alma.** Feito de **soul wood** esverdeada; quatro bolas nos cantos (ferro para cidadãos, ou a bola do seu rank de aventureiro, a partir de pearl). Na frente: nome, cidade, guilda. Um medidor parecido com um termômetro mostra sua **energia da alma** atual, visível só para você (seu sangue e nari moído ficam selados lá dentro). Atrás: o logotipo de Forway. Tem cheiro de madeira queimada quando é novo."
+ },
  "ea8ca2f765fc": {
   "en": "**Ganyrami:** nobody reports anything; you sort it out yourself.",
   "t": "**Ganyrami:** ninguém denuncia nada; você resolve sozinho."
+ },
+ "ed4e0ab8dd68": {
+  "en": "**King-Fest:** only natural-born Darfaries; the king is healed between bouts; to take the throne you must rip out both of the king's tusks (killing him is allowed, not required).",
+  "t": "**King-Fest:** só Darfaries nascidos naturalmente; o rei é curado entre as lutas; para tomar o trono é preciso arrancar as duas presas do rei (matá-lo é permitido, não obrigatório)."
  },
  "f24af8ab3837": {
   "en": "Signed in **blood**, mixed with nari. To verify, press the signer's badge to the signature: the thumb spot lights up if it matches.",

@@ -175,10 +175,6 @@
   "en": "Body Paralysis",
   "t": "博迪帕拉利西斯"
  },
- "1a6ad10c01ca": {
-  "en": "Before the mood reaches 6",
-  "t": "在心情升到6之前"
- },
  "1c2a367280d7": {
   "en": "Smoke bomb, intense",
   "t": "烟雾弹，强效"
@@ -190,10 +186,6 @@
  "1d822b71ce22": {
   "en": "Pearl and up",
   "t": "珀尔及以上"
- },
- "1dee0689b9e7": {
-  "en": "Sleepy",
-  "t": "昏昏欲睡"
  },
  "1ee4c61881ac": {
   "en": "<b>Get home:</b> start and end every session at an embassy.",
@@ -407,17 +399,9 @@
   "en": "<span>Help</span>",
   "t": "<span>求救</span>"
  },
- "3b5a5c60ff1e": {
-  "en": "Stay indoors. The fog drinks souls. An Aquamarine quest is posted at the embassy.",
-  "t": "待在屋里。雾会喝掉灵魂。大使馆已发布阿夸马林委托。"
- },
  "3c39e7786f25": {
   "en": "FORWAY NEWS",
   "t": "福威新闻"
- },
- "3cba40fc3f89": {
-  "en": "<b>KINGDOM ALERT.</b> Waves of undead led by five commanders. All adventurers report. Everyone else: run.",
-  "t": "<b>王国警报。</b> 由五名指挥官率领的亡灵大潮。所有冒险者前来报到。其他人：快跑。"
  },
  "3d0f7cf85a25": {
   "en": "Mud CREATE <i>grease</i>",
@@ -426,10 +410,6 @@
  "3dbf461c00cc": {
   "en": "MONSTERS &amp; PEOPLE MET",
   "t": "遇到的怪物与人物"
- },
- "3dca6774179a": {
-  "en": "The route becomes impassable by the judgment of the nearest embassy (a Bahyum Rampage, a flooded Long Bridge, a Sand Worm season).",
-  "t": "经最近的大使馆判断，路线已无法通行（巴休姆暴走、朗布里奇被淹、桑德沃姆季节）。"
  },
  "3dfd58a69681": {
   "en": "People / class / level",
@@ -486,10 +466,6 @@
  "460a3ba917ac": {
   "en": "a young Egua, a revival pot (6)",
   "t": "一匹年轻的埃瓜、一罐复活药（6）"
- },
- "4672c25dda89": {
-  "en": "TODAY'S<br>CASTLE<br>MOOD",
-  "t": "今日<br>城堡<br>心情"
  },
  "468812e8276c": {
   "en": "Still owed",
@@ -595,10 +571,6 @@
   "en": "25–350 p",
   "t": "25–350 p"
  },
- "585cdf11ff4a": {
-  "en": "Grumpy",
-  "t": "脾气不好"
- },
  "58c7a0bb6721": {
   "en": "Vraki West March · Handout 05 · Forway News (sample issue)",
   "t": "Vraki West March · 道具05 · 福威新闻（样刊）"
@@ -615,10 +587,6 @@
   "en": "Steam / Dust / Ash CREATE <i>fog cloud</i>",
   "t": "斯蒂姆／达斯特／阿什克里埃特 <i>云雾术</i>"
  },
- "5a1025bdcf8e": {
-  "en": "FREEDAY, MOACIR 12TH, 1042 A.G.",
-  "t": "1042年A.G. 莫阿西尔月12日，弗里日"
- },
  "5a82cc12f854": {
   "en": "Postcard size · max weight of 4 pearl balls · killing a courier Winga is a crime",
   "t": "明信片大小 · 最重4枚珀尔球 · 杀死信使温加是犯罪"
@@ -634,6 +602,10 @@
  "5bda726432a9": {
   "en": "500 gp",
   "t": "500 gp"
+ },
+ "5bdc7496f1a9": {
+  "en": "Today's Bahyum-meter",
+  "t": "今日巴休姆计"
  },
  "5bf0ab82de86": {
   "en": "Shock CREATE, touch <i>shocking grasp</i>",
@@ -683,6 +655,10 @@
   "en": "at the",
   "t": "于"
  },
+ "62dbe471d7fd": {
+  "en": "Vraki West March · Handout 10 · Today's Bahyum-meter",
+  "t": "Vraki West March · 道具10 · 今日巴休姆计"
+ },
  "638c58904c17": {
   "en": "BAHYUM VILLAGE · POSTED EVERY MORNING",
   "t": "巴休姆村 · 每天早上张贴"
@@ -727,13 +703,13 @@
   "en": "Each day: <b>Graveyard · Morning · Afternoon · Night</b>. Each shift, pick one: travel, watch, rest, hunt, scout, repair, prep, socialize.",
   "t": "每天：<b>深夜 · 上午 · 下午 · 夜晚</b>。每个时段选一件事：赶路、守夜、休息、打猎、侦察、修理、准备、社交。"
  },
- "68d5ba89ba26": {
-  "en": "Vraki West March · Handout 10 · Today's Castle Mood",
-  "t": "Vraki West March · 道具10 · 今日城堡心情"
- },
  "69aa2a497efb": {
   "en": "Winga Skin",
   "t": "温加斯金"
+ },
+ "69c5000e59b9": {
+  "en": "FREEDAY, MOACIR 21ST, 1042 A.G.",
+  "t": "1042年A.G. 莫阿西尔月21日，弗里日"
  },
  "6ac090254da1": {
   "en": "<b>FOR SALE:</b> clay ice preserver, slightly haunted. Best offer (Toleridemians need not haggle).",
@@ -746,6 +722,10 @@
  "6eee0f8e710b": {
   "en": "Required by Forway Law on the back of every contract",
   "t": "福威法律要求印在每份合同背面"
+ },
+ "6f9990d3f580": {
+  "en": "<b>ALL ADVENTURERS REPORT.</b> The fog drinks souls, and undead spill onto the plains. If it lasts five days: <b>KINGDOM ALERT</b>, a wave with five commanders. Everyone else: run.",
+  "t": "<b>所有冒险者前来报到。</b> 雾会喝掉灵魂，亡灵涌上平原。如果持续五天：<b>王国警报</b>，由五名指挥官率领的亡灵大潮。其他人：快跑。"
  },
  "6ffc6225d14d": {
   "en": "Pace:",
@@ -799,10 +779,6 @@
   "en": "The Poster <b>lied about the danger</b> of the route or the value of the cargo.",
   "t": "委托人在路线的危险或货物的价值上<b>撒了谎</b>。"
  },
- "790c8ec40330": {
-  "en": "Bahyum village reports Today's Castle Mood at <b>5 (Furious)</b>. Thin the undead before it reaches 6 and a Kingdom Alert is called. Bring nari stones; the fog drinks souls.",
-  "t": "巴休姆村报告今天的城堡心情为<b>5（暴怒）</b>。在升到6、发布王国警报之前，削减亡灵的数量。带上纳里石；雾会喝掉灵魂。"
- },
  "793237bc2cfd": {
   "en": "Every Contracted Adventurer is declared <b>Soul Dead</b>.",
   "t": "所有签约冒险者都被宣告<b>灵魂死亡</b>。"
@@ -814,10 +790,6 @@
  "798c1a70ab95": {
   "en": "am = amethyst (50 p)",
   "t": "am = 阿米西斯特（50 p）"
- },
- "79b8633b6d2f": {
-  "en": "Walking Skin packs raiding nearby farms. Bar your doors. Something big is awake.",
-  "t": "沃金斯金成群袭击附近的农场。闩好门。有什么大东西醒了。"
  },
  "79d6eac7ee3d": {
   "en": "Wozen Smell",
@@ -863,9 +835,9 @@
   "en": "20 p",
   "t": "20 p"
  },
- "7ed707162a6a": {
-  "en": "Mood sign at 4 or lower, signed by the village watch",
-  "t": "由村庄守卫签名、显示4或更低的心情牌"
+ "8025694c5b0e": {
+  "en": "Bahyum village reports the Bahyum-meter at <b>4 (Bad Mood)</b>. Thin the undead before it turns Furious (5) and every adventurer is called. Bring nari stones; when it's Furious, the fog drinks souls.",
+  "t": "巴休姆村报告巴休姆计为<b>4（坏心情）</b>。在它变成暴怒（5）、所有冒险者被召集之前，削减亡灵的数量。带上纳里石；暴怒时，雾会喝掉灵魂。"
  },
  "804c738183d1": {
   "en": "6 aq",
@@ -887,6 +859,10 @@
   "en": "Black honey (jar)",
   "t": "黑蜜（一罐）"
  },
+ "8272fa4c3df6": {
+  "en": "The route becomes impassable by the judgment of the nearest embassy (a Furious Bahyum, a flooded Long Bridge, a Sand Worm season).",
+  "t": "经最近的大使馆判断，路线已无法通行（巴休姆暴怒、朗布里奇被淹、桑德沃姆季节）。"
+ },
  "82c47debad95": {
   "en": "Last seen",
   "t": "最后一次出现"
@@ -898,10 +874,6 @@
  "84610a41263d": {
   "en": "<b>SEEKING:</b> 3–5 adventurers for Lighthouse Duty at Cliffbay. Bring a fost lamp. Leave word at the counter.",
   "t": "<b>招募：</b> 克利夫贝灯塔值守，需要3–5名冒险者。带上福斯特灯。在柜台留言。"
- },
- "84640d58c1a3": {
-  "en": "Today's Castle Mood · Bahyum",
-  "t": "今日城堡心情 · 巴休姆"
  },
  "849cc321f202": {
   "en": "Level",
@@ -958,6 +930,10 @@
  "89b61c29ca4e": {
   "en": "Harm done to the cargo, passengers or Eguas <b>by the Contracted Adventurers</b> is a breach of contract and a crime under Forway Law.",
   "t": "<b>签约冒险者</b>对货物、乘客或埃瓜造成的伤害属于违约，并依福威法律构成犯罪。"
+ },
+ "89ded25cf62c": {
+  "en": "Good Mood",
+  "t": "好心情"
  },
  "8ae31954aca3": {
   "en": "Smooth Skin",
@@ -1039,10 +1015,6 @@
   "en": "Object INCREASE / DECREASE <i>enlarge/reduce</i>",
   "t": "奥布杰克特因克里斯／迪克里斯 <i>变巨／缩小术</i>"
  },
- "9826815b57f9": {
-  "en": "<b>ANGRY.</b> Walking Skin packs raiding farms near Bahyum. Bar your doors. An Aquamarine quest goes up if it reaches 5.",
-  "t": "<b>愤怒。</b> 沃金斯金成群袭击巴休姆附近的农场。闩好门。如果升到5，就会发布一个阿夸马林委托。"
- },
  "99fa290e7885": {
   "en": "Vigilantes are criminals. So are adventurers who become them.",
   "t": "自警团是罪犯。变成自警团的冒险者也是。"
@@ -1082,6 +1054,10 @@
  "9c2adccbb599": {
   "en": "Posted by",
   "t": "发布者"
+ },
+ "9de846d4308d": {
+  "en": "Bad Mood",
+  "t": "坏心情"
  },
  "9e6e6019d9bb": {
   "en": "155 p",
@@ -1134,6 +1110,10 @@
  "a7927893c83c": {
   "en": "Goods recovered from bandits are surrendered to Forway for investigation.",
   "t": "从强盗手中夺回的货物须交给福威调查。"
+ },
+ "a84465d30f30": {
+  "en": "<b>BAD MOOD.</b> Walking Skin packs raiding farms near Bahyum. Bar your doors. The Good Mood Inn is shut, and an Aquamarine quest is up.",
+  "t": "<b>坏心情。</b> 沃金斯金成群袭击巴休姆附近的农场。闩好门。好心情旅馆已关门，并且发布了一个阿夸马林委托。"
  },
  "a84e4c00b86a": {
   "en": "draw the criminal here",
@@ -1210,6 +1190,10 @@
  "b1e9c61f07f2": {
   "en": "<b>FOR SALE:</b> bone-wood Picker, barely chewed. 8 pearls.",
   "t": "<b>出售：</b> 骨木皮克，几乎没被咬过。8枚珀尔。"
+ },
+ "b2a9480250bc": {
+  "en": "FURIOUS",
+  "t": "暴怒"
  },
  "b340e1534631": {
   "en": "<b>Monnalow</b> (early evening): the captain shouts the news and new quests.",
@@ -1351,10 +1335,6 @@
   "en": "Text &amp; layout AI-assisted · Art by Mitsukiven &amp; Feiourm · © Deovandski Skibinski Junior · CC-BY-NC-SA-4.0",
   "t": "文字与排版有AI辅助 · 美术：Mitsukiven &amp; Feiourm · © Deovandski Skibinski Junior · CC-BY-NC-SA-4.0"
  },
- "c8a9d51017e9": {
-  "en": "Angry",
-  "t": "愤怒"
- },
  "c8d560d4e2a0": {
   "en": "Details",
   "t": "详情"
@@ -1395,6 +1375,10 @@
   "en": "DEATHS, REVIVALS &amp; DEBTS",
   "t": "死亡、复活与债务"
  },
+ "ce36d798755a": {
+  "en": "Moody",
+  "t": "喜怒无常"
+ },
  "ce8e4eaf77b0": {
   "en": "DELIVERY RECEIPT (destination embassy)",
   "t": "交货收据（目的地大使馆）"
@@ -1418,10 +1402,6 @@
  "d1b5b9114b00": {
   "en": "Spring",
   "t": "春"
- },
- "d1f50b831603": {
-  "en": "RAMPAGE",
-  "t": "暴走"
  },
  "d22cc06775f4": {
   "en": "Ice CREATE, shard <i>ice knife</i>",
@@ -1474,6 +1454,10 @@
  "db86f5d8e66f": {
   "en": "cut out this marker, or use a paperclip:",
   "t": "剪下这个标记，或者用回形针："
+ },
+ "db87fe65d30d": {
+  "en": "Walking Skin packs raiding nearby farms. Bar your doors. Something big is awake. The Good Mood Inn is shut, and an Aquamarine quest is posted at the embassy.",
+  "t": "沃金斯金成群袭击附近的农场。闩好门。有什么大东西醒了。好心情旅馆已关门，大使馆发布了一个阿夸马林委托。"
  },
  "dea2e498b351": {
   "en": "Homeegg: Sanbi Wins Again",
@@ -1559,6 +1543,10 @@
   "en": "1 aquamarine",
   "t": "1阿夸马林"
  },
+ "eccac3b47487": {
+  "en": "Mood sign at 3 or lower, signed by the village watch",
+  "t": "由村庄守卫签名、显示3或更低的心情牌"
+ },
  "ed4a38fe9259": {
   "en": "DM",
   "t": "DM"
@@ -1639,10 +1627,6 @@
   "en": "1 Sapphire",
   "t": "1个萨菲尔"
  },
- "f95ed6f5d34d": {
-  "en": "Furious",
-  "t": "暴怒"
- },
  "f96a2573dd0b": {
   "en": "Harm without consent",
   "t": "未经同意伤人"
@@ -1659,6 +1643,10 @@
   "en": "Embassy",
   "t": "大使馆"
  },
+ "fc246f0a8f06": {
+  "en": "Before the mood reaches 5",
+  "t": "在心情升到5之前"
+ },
  "fc579a92ff12": {
   "en": "Round trip + 50%, set by the clerk",
   "t": "往返时间 + 50%，由书记员定"
@@ -1670,6 +1658,10 @@
  "fde8991d39b8": {
   "en": "You wake with 1 HP and one level of exhaustion. Rest. Eat something. Do not die today.",
   "t": "你醒来时只有1点HP，还有一级力竭。休息。吃点东西。今天别死。"
+ },
+ "fec9440feba0": {
+  "en": "TODAY'S<br>BAHYUM-<br>METER",
+  "t": "今日<br>巴休姆<br>计"
  },
  "ffc820385233": {
   "en": "Delivery receipt sealed by the Sanbi embassy",

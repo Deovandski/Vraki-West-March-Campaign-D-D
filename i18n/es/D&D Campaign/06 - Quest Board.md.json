@@ -111,10 +111,6 @@
   "en": "**Sweetlake Blood-Tribe** — The lunatic last member says he's found where his guild vanished to. 3 aquamarines.",
   "t": "**La Sweetlake Blood-Tribe** — Su lunático último miembro dice que ha encontrado adónde desapareció su gremio. 3 aquamarines."
  },
- "4358c3994478": {
-  "en": "**Bahyum: Mood Rising** — The Castle Mood hit 5. Thin the undead before it reaches 6. 4 aquamarines.",
-  "t": "**Bahyum: el humor sube** — El Humor del Castillo ha llegado a 5. Aclara las filas de no muertos antes de que llegue a 6. 4 aquamarines."
- },
  "4474716fd65a": {
   "en": "Add loot: Bagarisa meat and hides, Wood People vines and wood, chitin, rare nari gel ingredients (Koalin parts are illegal!), bandit stashes (surrender them to Forway for investigation… or don't).",
   "t": "Añade botín: carne y pieles de Bagarisa, lianas y madera de Wood People, quitina, ingredientes raros de geles de nari (¡las partes de Koalin son ilegales!), alijos de bandidos (entrégalos a Forway para la investigación… o no)."
@@ -210,6 +206,10 @@
  "8b15338336a8": {
   "en": "4–8 aquamarines",
   "t": "4–8 aquamarines"
+ },
+ "8c39b83c86a7": {
+  "en": "**Embassy Errand** — Carry nari stone sticks to Deltacross (Forway subsidizes the transport; theft = Forway's very unhappy). 1 amethyst.",
+  "t": "**Recado de la embajada** — Lleva palos de piedras de nari a Deltacross (Forway subvenciona el transporte; robo = Forway muy, muy enfadada). 1 amethyst."
  },
  "8fe025a79646": {
   "en": "**Embassy cut:** posting a quest costs the poster 1 amethyst; that's not your problem.",
@@ -343,6 +343,10 @@
   "en": "**Wagon to Sanbi** — Escort a merchant wagon from Forway to Sanbi. Blue Wozens \"tax\" this road. 5 amethysts.",
   "t": "**Carro a Sanbi** — Escolta un carro mercante de Forway a Sanbi. Los Blue Wozens «cobran impuestos» en este camino. 5 amethysts."
  },
+ "d62b928f6a93": {
+  "en": "**Bahyum: Mood Rising** — The Castle Mood hit 4 (Bad Mood). Thin the undead before it turns Furious. 4 aquamarines.",
+  "t": "**Bahyum: el humor sube** — El Humor del Castillo ha llegado a 4 (Mal humor). Aclara las filas de no muertos antes de que pase a Furioso. 4 aquamarines."
+ },
  "d6ae25ae8ff2": {
   "en": "**Search Party** — A Pearl party missed its deadline near Ganyrami. Bodies, alive or dead. 3 aquamarines.",
   "t": "**Partida de búsqueda** — Un grupo de Pearls no cumplió su plazo cerca de Ganyrami. Cuerpos, vivos o muertos. 3 aquamarines."
@@ -362,10 +366,6 @@
  "dc4441201127": {
   "en": "6–10 amethysts",
   "t": "6–10 amethysts"
- },
- "dd67590636ac": {
-  "en": "**Embassy Errand** — Carry nari stone sticks to Deltacross (transport-free; theft = Forway's very unhappy). 1 amethyst.",
-  "t": "**Recado de la embajada** — Lleva palos de piedras de nari a Deltacross (sin pagar transporte; robo = Forway muy, muy enfadada). 1 amethyst."
  },
  "e05439939503": {
   "en": "**Fihi Fishing** — Lukewarm Lake's Fihi ate a fisher. Get the fisher's badge back. 6 amethysts.",

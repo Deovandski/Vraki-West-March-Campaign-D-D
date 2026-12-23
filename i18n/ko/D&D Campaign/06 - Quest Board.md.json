@@ -111,10 +111,6 @@
   "en": "**Sweetlake Blood-Tribe** — The lunatic last member says he's found where his guild vanished to. 3 aquamarines.",
   "t": "**스위트레이크 블러드 트라이브** — 정신 나간 마지막 단원이 길드가 사라진 곳을 찾았다고 한다. 3 아쿠아마린."
  },
- "4358c3994478": {
-  "en": "**Bahyum: Mood Rising** — The Castle Mood hit 5. Thin the undead before it reaches 6. 4 aquamarines.",
-  "t": "**바흄: 기분 상승** — 성의 기분이 5에 이르렀다. 6이 되기 전에 언데드 수를 줄여라. 4 아쿠아마린."
- },
  "4474716fd65a": {
   "en": "Add loot: Bagarisa meat and hides, Wood People vines and wood, chitin, rare nari gel ingredients (Koalin parts are illegal!), bandit stashes (surrender them to Forway for investigation… or don't).",
   "t": "전리품도 더하라: 바가리사 고기와 가죽, 우드 피플 덩굴과 목재, 키틴, 희귀한 나리 젤 재료(코알린 부위는 불법이다!), 산적의 은닉물(조사를 위해 포웨이에 넘기거나… 말거나)."
@@ -210,6 +206,10 @@
  "8b15338336a8": {
   "en": "4–8 aquamarines",
   "t": "4–8 아쿠아마린"
+ },
+ "8c39b83c86a7": {
+  "en": "**Embassy Errand** — Carry nari stone sticks to Deltacross (Forway subsidizes the transport; theft = Forway's very unhappy). 1 amethyst.",
+  "t": "**대사관 심부름** — 나리석 스틱을 델타크로스로 옮겨라(운송은 포웨이가 보조. 도난 = 포웨이가 아주아주 언짢아한다). 1 애머시스트."
  },
  "8fe025a79646": {
   "en": "**Embassy cut:** posting a quest costs the poster 1 amethyst; that's not your problem.",
@@ -343,6 +343,10 @@
   "en": "**Wagon to Sanbi** — Escort a merchant wagon from Forway to Sanbi. Blue Wozens \"tax\" this road. 5 amethysts.",
   "t": "**산비행 수레** — 상인의 수레를 포웨이에서 산비까지 호위하라. 이 길에서는 블루 워젠스가 ‘세금’을 걷는다. 5 애머시스트."
  },
+ "d62b928f6a93": {
+  "en": "**Bahyum: Mood Rising** — The Castle Mood hit 4 (Bad Mood). Thin the undead before it turns Furious. 4 aquamarines.",
+  "t": "**바흄: 기분 상승** — 성의 기분이 4(나쁜 기분)에 이르렀다. 격노로 바뀌기 전에 언데드 수를 줄여라. 4 아쿠아마린."
+ },
  "d6ae25ae8ff2": {
   "en": "**Search Party** — A Pearl party missed its deadline near Ganyrami. Bodies, alive or dead. 3 aquamarines.",
   "t": "**수색대** — 펄 일행이 가니라미 근처에서 기한을 넘겼다. 시신이든, 산 사람이든. 3 아쿠아마린."
@@ -362,10 +366,6 @@
  "dc4441201127": {
   "en": "6–10 amethysts",
   "t": "6–10 애머시스트"
- },
- "dd67590636ac": {
-  "en": "**Embassy Errand** — Carry nari stone sticks to Deltacross (transport-free; theft = Forway's very unhappy). 1 amethyst.",
-  "t": "**대사관 심부름** — 나리석 스틱을 델타크로스로 옮겨라(교통비 없음. 도난 = 포웨이가 아주아주 언짢아한다). 1 애머시스트."
  },
  "e05439939503": {
   "en": "**Fihi Fishing** — Lukewarm Lake's Fihi ate a fisher. Get the fisher's badge back. 6 amethysts.",

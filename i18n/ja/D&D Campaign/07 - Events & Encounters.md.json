@@ -79,10 +79,6 @@
   "en": "Black Sapphire symbol scratched on a rock",
   "t": "岩に刻まれたブラックサファイアの印"
  },
- "13cfb6aae192": {
-  "en": "Abandoned watchtower with a dead adventurer and a half-full water skin",
-  "t": "死んだ冒険者と半分残った水袋がある、打ち捨てられた見張り塔"
- },
  "1459ecfcdba9": {
   "en": "Hash band",
   "t": "ハッシュバンド"
@@ -142,6 +138,10 @@
  "1feab6f19005": {
   "en": "**Search it.** Roll a d6 for what the camp really is (the DM rolls it when the camp appears, in secret):",
   "t": "**調べる。** 野営地の正体を d6 で決める(DM が、野営地が現れたときにひそかに振る):"
+ },
+ "2064950488c5": {
+  "en": "A Sunpathing tower with its fire out: inside, a dead adventurer and a half-full water skin",
+  "t": "火の消えたサンパシングの塔。中には死んだ冒険者と、半分残った水袋がある"
  },
  "20a0ab641deb": {
   "en": "Wood People bandits herding trees toward a wagon",

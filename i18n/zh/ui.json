@@ -111,10 +111,6 @@
   "en": "Learn what's different from normal 5e",
   "t": "了解与普通5e的不同"
  },
- "0894c05a1f05": {
-  "en": "On the <b>Campaign</b> page: name it, set the in-world date, and start the Castle Mood, Heat and faction reputation.",
-  "t": "在<b>战役</b>页面：起个名字，设定世界内日期，开始记录城堡心情、热度和派系声望。"
- },
  "08d6a22c2bcb": {
   "en": "{n} on this trip · average level {avg} · {owe} owe revival debt",
   "t": "本次旅程 {n} 人 · 平均等级 {avg} · {owe} 人背着复活债"
@@ -175,10 +171,6 @@
   "en": "d6 {n} against Heat {h}: {what}",
   "t": "d6 {n} 对热度 {h}：{what}"
  },
- "0d47958f568d": {
-  "en": "Walking Flesh hunt intruders; traps arm. Stragglers on the plains.",
-  "t": "沃金弗莱什猎杀入侵者；陷阱启动。平原上有落单的。"
- },
  "0d798d801b5a": {
   "en": "the Inside Job offer",
   "t": "内应计划的提议"
@@ -190,10 +182,6 @@
  "0df5a124f1dc": {
   "en": "<b>Travel by circles:</b> count the circles on the travel map (Forway to Sanbi is 6); each is 1, 2 or 3 days.",
   "t": "<b>按圈旅行：</b>数旅行地图上的圈（福威到桑比是6个）；每个圈是1、2或3天。"
- },
- "0ee02ad23516": {
-  "en": "Two Flatheads; soul-drain fog (1 SP per hour). The embassy posts an Aquamarine quest.",
-  "t": "两只弗拉特黑德；吸取灵魂的雾（每小时1 SP）。大使馆发布一个阿夸马林委托。"
  },
  "0fd9acf1a8ab": {
   "en": "See where Vraki started",
@@ -311,6 +299,10 @@
   "en": "Search rules, lore, creatures",
   "t": "搜索规则、世界观、生物"
  },
+ "1d0b0dcd4d4c": {
+  "en": "On the <b>Campaign</b> page: name it, set the in-world date, choose what sets the Castle Mood (the in-world date, the real date or you), and start the Heat and faction reputation.",
+  "t": "在<b>战役</b>页面：起个名字，设定世界内日期，选择城堡心情由什么决定（世界内日期、现实日期或你自己），并开始记录热度和派系声望。"
+ },
  "1d8ba5b7ff76": {
   "en": "Roll an offer",
   "t": "掷一次提议"
@@ -318,10 +310,6 @@
  "1de62b5a22af": {
   "en": "You're ready. Put the quest board out and let the players choose.",
   "t": "准备好了。把委托板摆出来，让玩家自己选。"
- },
- "1dee0689b9e7": {
-  "en": "Sleepy",
-  "t": "昏昏欲睡"
  },
  "1e5488ca3603": {
   "en": "Not on this trip",
@@ -430,6 +418,10 @@
  "26f37199db62": {
   "en": "Dangerous places",
   "t": "危险地点"
+ },
+ "2740cc78c9ab": {
+  "en": "Worked out from {date}, and it changes with the in-world date.",
+  "t": "由{date}推算得出，并随世界内日期变化。"
  },
  "2765e1ff99a2": {
   "en": "Soul energy & sigil rings",
@@ -675,10 +667,6 @@
   "en": "Learn the secrets and the dangers",
   "t": "了解秘密与危险"
  },
- "374ad2f3a516": {
-  "en": "Next day also rolls the Castle Mood, as the rules say to at the start of each day.",
-  "t": "“下一天”也会掷城堡心情，正如规则要求在每天开始时掷一次。"
- },
  "37b861c042a9": {
   "en": "<b>{days}</b> one way · {start} to {end} · deadline <b>{deadline}</b> if they come back the same way · <b>{rations}</b> rations for {people} people",
   "t": "单程<b>{days}</b> · {start}至{end} · 原路返回的话期限为<b>{deadline}</b> · {people}人份口粮<b>{rations}</b>"
@@ -775,6 +763,10 @@
   "en": "Player",
   "t": "玩家"
  },
+ "3eda1a90e022": {
+  "en": "The Castle Mood follows this date, unless you set it another way.",
+  "t": "城堡心情跟随这个日期，除非你另行设定。"
+ },
  "3f22bdc32c96": {
   "en": "Count the circles between two places. Each circle is 1, 2 or 3 days of travel, and the DM picks which.",
   "t": "数一数两地之间有几个圈。每个圈是1、2或3天的路程，由DM决定。"
@@ -855,10 +847,6 @@
   "en": "Six steps from never heard of it to sitting at the table with an adventurer. Each one takes a few minutes; open the links when you need the details.",
   "t": "从没听说过，到带着冒险者坐上桌，只要六步。每一步几分钟；需要细节时再打开链接。"
  },
- "484e1850fd63": {
-  "en": "Roll the daily change (d6)",
-  "t": "掷每日变化（d6）"
- },
  "48784c341c87": {
   "en": "On the water: boats fit Fast. Passage is about {pearls} pearls a person on a merchant boat.",
   "t": "在水上：船适合“快速”。商船的船费约为每人{pearls}珀尔。"
@@ -895,10 +883,6 @@
   "en": "Law, treaties & embassies",
   "t": "法律、条约与大使馆"
  },
- "4b2c4f63ca40": {
-  "en": "On a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day.",
-  "t": "掷出1时心情下降1；掷出6时上升1。有队伍在城内战斗时，每天上升1。"
- },
  "4c1d75c48db2": {
   "en": "Money, prices & economy",
   "t": "货币、物价与经济"
@@ -930,6 +914,10 @@
  "4d8e3b8b674d": {
   "en": "“{text}”",
   "t": "“{text}”"
+ },
+ "4d949ecaf321": {
+  "en": "Download the old data that couldn't be read",
+  "t": "下载读不出来的旧数据"
  },
  "4d999db4f9eb": {
   "en": "Next turn",
@@ -1022,6 +1010,10 @@
  "5297a254825f": {
   "en": "<b>Hash:</b> double HP, +2 to attack and damage, special abilities +1d6 damage and +2 save DCs, always hostile. Eating its meat gives 1 Exposure.",
   "t": "<b>哈什：</b>HP翻倍，攻击和伤害+2，特殊能力伤害+1d6、豁免DC+2，永远敌对。吃它的肉会获得1点暴露。"
+ },
+ "52e1cf752c74": {
+  "en": "What this browser had saved couldn't be read, so the site starts empty. The save menu can download the old data.",
+  "t": "这个浏览器里保存的内容读不出来，所以网站从空白开始。保存菜单可以下载旧数据。"
  },
  "532e85bae056": {
   "en": "Track your character between and during sessions: HP, Soul Points, exhaustion, balls and revival debt. It saves in this browser as you type.",
@@ -1123,10 +1115,6 @@
   "en": "New foe",
   "t": "新敌人"
  },
- "585cdf11ff4a": {
-  "en": "Grumpy",
-  "t": "脾气不好"
- },
  "58694b0bf153": {
   "en": "{n} foes",
   "t": "{n}个敌人"
@@ -1190,6 +1178,10 @@
  "5bd15f9645ff": {
   "en": "Off the edge of the map",
   "t": "地图边缘之外"
+ },
+ "5bdc7496f1a9": {
+  "en": "Today's Bahyum-meter",
+  "t": "今日巴休姆计"
  },
  "5be4575a0bff": {
   "en": "No road or sea lane on the map joins these. The DM decides how many circles it's worth.",
@@ -1351,6 +1343,10 @@
   "en": "Lay out a trip circle by circle, the way the <a href=\"#/t/map\">travel map</a> draws it. Pick how many days each circle takes, roll the events the rules call for (or set them yourself), then run each shift: monsters, HP, initiative and notes.",
   "t": "像<a href=\"#/t/map\">旅行地图</a>上画的那样，按圈安排旅程。选好每个圈要几天，掷规则要求的事件（或自己设定），然后主持每个时段：怪物、HP、先攻和笔记。"
  },
+ "690e0e809560": {
+  "en": "Your pick",
+  "t": "由你选择"
+ },
  "6927a7ee15e0": {
   "en": "Download save file (.json)",
   "t": "下载保存文件（.json）"
@@ -1459,6 +1455,10 @@
   "en": "the offer comes before they leave",
   "t": "提议在出发前就来了"
  },
+ "719c53b3b1e9": {
+  "en": "<b>Inside:</b> {inside}. <b>Outside:</b> {outside}.",
+  "t": "<b>城堡内：</b>{inside}。<b>城堡外：</b>{outside}。"
+ },
  "71d91b99236f": {
   "en": "Set up the campaign",
   "t": "准备战役"
@@ -1482,10 +1482,6 @@
  "7266efb63925": {
   "en": "Posaqui",
   "t": "波萨基"
- },
- "72a027dd7c1b": {
-  "en": "Rooms rearrange; a Walking Flathead wakes. Walking Skin packs raid nearby farms.",
-  "t": "房间重新排列；一只沃金·弗拉特黑德醒来。成群的沃金斯金袭击附近的农场。"
  },
  "72ff867cb9bd": {
   "en": "DM notes",
@@ -1566,6 +1562,10 @@
  "79e1accfb338": {
   "en": "Fill a board (4 quests)",
   "t": "填满委托板（4个委托）"
+ },
+ "7a1a04c333d5": {
+  "en": "The mood comes from",
+  "t": "心情的来源"
  },
  "7a7f4479f2d2": {
   "en": "Heat",
@@ -1891,6 +1891,10 @@
   "en": "Bandits",
   "t": "强盗"
  },
+ "91ffc9e01195": {
+  "en": "Today's real date",
+  "t": "今天的现实日期"
+ },
  "9284be5ac4ed": {
   "en": "By boat",
   "t": "乘船"
@@ -1971,10 +1975,6 @@
   "en": "Plan this trip in the travel planner",
   "t": "在旅行计划中规划这次旅程"
  },
- "9662a9f7be46": {
-  "en": "Walking Skin patrols inside. Quiet outside.",
-  "t": "沃金斯金在城内巡逻。城外安静。"
- },
  "973dd791b9ed": {
   "en": "<b>Soul Points</b> = proficiency bonus + Constitution modifier. Sigil rings and nari gels spend them.",
   "t": "<b>灵魂点数</b> = 熟练加值 + 体质调整值。印戒和纳里凝胶会消耗它。"
@@ -2034,10 +2034,6 @@
  "9edeb5a94c95": {
   "en": "{month} {day}, {year} A.G.",
   "t": "{year} A.G. {month}{day}日"
- },
- "9f44d7396279": {
-  "en": "{date}: d6 {n}, no change ({mood})",
-  "t": "{date}：d6 {n}，没有变化（{mood}）"
  },
  "9f6869c21c40": {
   "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
@@ -2291,10 +2287,6 @@
   "en": "Days for this circle",
   "t": "这个圈的天数"
  },
- "aee2c911a6f4": {
-  "en": "Everything awake. Waves of undead with five Flathead commanders. Kingdom Alert.",
-  "t": "全部苏醒。五名弗拉特黑德指挥官带领一波波亡灵。王国警报。"
- },
  "aef2c6539d60": {
   "en": "New adventurer",
   "t": "新冒险者"
@@ -2475,6 +2467,10 @@
   "en": "Set up",
   "t": "准备"
  },
+ "bea7db544b93": {
+  "en": "Press a mood to override the date.",
+  "t": "点击一种心情即可覆盖日期的结果。"
+ },
  "bed662ce9fc5": {
   "en": "Watch out",
   "t": "注意"
@@ -2647,10 +2643,6 @@
   "en": "What's really going on:",
   "t": "真实情况："
  },
- "c8a9d51017e9": {
-  "en": "Angry",
-  "t": "愤怒"
- },
  "c8ba866b7726": {
   "en": "Day {n}, {shift}",
   "t": "第 {n} 天，{shift}"
@@ -2674,10 +2666,6 @@
  "c97caad6b232": {
   "en": "Fauna & flora",
   "t": "动物与植物"
- },
- "c99b50cb40d4": {
-  "en": "Restless",
-  "t": "躁动不安"
  },
  "c9ef17fc0370": {
   "en": "Magi",
@@ -2759,6 +2747,10 @@
   "en": "One circle fewer",
   "t": "减少一个圈"
  },
+ "d04460b55c1b": {
+  "en": "Day {n} in a row of this mood.",
+  "t": "连续第{n}天是这种心情。"
+ },
  "d0813c1bbad9": {
   "en": "Get ready to play",
   "t": "准备开玩"
@@ -2778,6 +2770,10 @@
  "d28e8d65bb50": {
   "en": "Character level",
   "t": "角色等级"
+ },
+ "d28fca5d33cf": {
+  "en": "The mood calculator couldn't load. Pick the mood yourself, or try again later.",
+  "t": "心情计算器无法载入。请自己选择心情，或稍后再试。"
  },
  "d3203205f15c": {
   "en": "Regain 1 Soul Point",
@@ -2866,10 +2862,6 @@
  "da444c4ea594": {
   "en": "Advantage",
   "t": "优势"
- },
- "da5664ae21f9": {
-  "en": "Rampage",
-  "t": "大暴走"
  },
  "da621eb881b1": {
   "en": "Dark",
@@ -3007,10 +2999,6 @@
   "en": "One roll per circle",
   "t": "每个圈掷一次"
  },
- "e5d3567a4cb3": {
-  "en": "Quiet. Doors open; a new room appears 1 in 6.",
-  "t": "安静。门是开着的；有1/6的几率出现新房间。"
- },
  "e5d5ea0476fc": {
   "en": "{n} circles marked as traveled",
   "t": "{n} 个圈已标记为走过"
@@ -3026,6 +3014,10 @@
  "e75220723f0c": {
   "en": "standard",
   "t": "标准"
+ },
+ "e762cb4f42a0": {
+  "en": "Today is {date} in Vraki. The same mood as the sign at husbandoutworld.com; it changes at midnight UTC.",
+  "t": "弗拉基的今天是{date}。心情与 husbandoutworld.com 上的告示牌相同；它在 UTC 午夜变化。"
  },
  "e7b81ef0f33e": {
   "en": "Back a day",
@@ -3046,10 +3038,6 @@
  "e919dd6891e5": {
   "en": "{start} to {end}",
   "t": "{start}至{end}"
- },
- "e98e9776f7f3": {
-  "en": "Today's Castle Mood",
-  "t": "今天的城堡心情"
  },
  "e992f20bdf71": {
   "en": "Remove {name}?",
@@ -3183,9 +3171,9 @@
   "en": "To",
   "t": "目的地"
  },
- "f605103556c3": {
-  "en": "{date}: d6 {n}, mood {before} → {after} ({mood})",
-  "t": "{date}：d6 {n}，心情 {before} → {after}（{mood}）"
+ "f61f4bfd5f1c": {
+  "en": "Your pick stays until you hand it back to a date.",
+  "t": "你选的心情会一直保持，直到你把它交还给日期。"
  },
  "f635a4e7a3ae": {
   "en": "At the table",
@@ -3218,10 +3206,6 @@
  "f8a5de5d3b0e": {
   "en": "Save and load",
   "t": "保存与载入"
- },
- "f95ed6f5d34d": {
-  "en": "Furious",
-  "t": "暴怒"
  },
  "f989f6cb1446": {
   "en": "Soul Points and tiers",

@@ -111,10 +111,6 @@
   "en": "Learn what's different from normal 5e",
   "t": "일반 5e와 다른 점 알아보기"
  },
- "0894c05a1f05": {
-  "en": "On the <b>Campaign</b> page: name it, set the in-world date, and start the Castle Mood, Heat and faction reputation.",
-  "t": "<b>캠페인</b> 페이지에서 이름을 붙이고, 세계 날짜를 정하고, 성의 기분, 경계도, 파벌 평판을 시작하세요."
- },
  "08d6a22c2bcb": {
   "en": "{n} on this trip · average level {avg} · {owe} owe revival debt",
   "t": "이번 여행 {n}명 · 평균 레벨 {avg} · 부활 빚이 있는 {owe}명"
@@ -175,10 +171,6 @@
   "en": "d6 {n} against Heat {h}: {what}",
   "t": "d6 {n} 대 경계도 {h}: {what}"
  },
- "0d47958f568d": {
-  "en": "Walking Flesh hunt intruders; traps arm. Stragglers on the plains.",
-  "t": "워킹 플레시가 침입자를 사냥하고 함정이 작동한다. 평원에 낙오자가 있다."
- },
  "0d798d801b5a": {
   "en": "the Inside Job offer",
   "t": "내부자 작업 제안"
@@ -190,10 +182,6 @@
  "0df5a124f1dc": {
   "en": "<b>Travel by circles:</b> count the circles on the travel map (Forway to Sanbi is 6); each is 1, 2 or 3 days.",
   "t": "<b>서클로 여행하기:</b> 여행 지도의 서클을 셉니다(포웨이에서 산비까지 6). 서클 하나는 1일, 2일, 3일 중 하나입니다."
- },
- "0ee02ad23516": {
-  "en": "Two Flatheads; soul-drain fog (1 SP per hour). The embassy posts an Aquamarine quest.",
-  "t": "플랫헤드 둘. 영혼을 빨아들이는 안개(시간당 SP 1). 대사관이 아쿠아마린 의뢰를 낸다."
  },
  "0fd9acf1a8ab": {
   "en": "See where Vraki started",
@@ -311,6 +299,10 @@
   "en": "Search rules, lore, creatures",
   "t": "규칙, 세계관, 생물 검색"
  },
+ "1d0b0dcd4d4c": {
+  "en": "On the <b>Campaign</b> page: name it, set the in-world date, choose what sets the Castle Mood (the in-world date, the real date or you), and start the Heat and faction reputation.",
+  "t": "<b>캠페인</b> 페이지에서 이름을 붙이고, 세계 날짜를 정하고, 성의 기분을 무엇이 정할지(세계 날짜, 실제 날짜, 또는 직접) 고르고, 경계도와 파벌 평판을 시작하세요."
+ },
  "1d8ba5b7ff76": {
   "en": "Roll an offer",
   "t": "제안 굴리기"
@@ -318,10 +310,6 @@
  "1de62b5a22af": {
   "en": "You're ready. Put the quest board out and let the players choose.",
   "t": "준비되었습니다. 의뢰 게시판을 내놓고 플레이어가 고르게 하세요."
- },
- "1dee0689b9e7": {
-  "en": "Sleepy",
-  "t": "졸림"
  },
  "1e5488ca3603": {
   "en": "Not on this trip",
@@ -430,6 +418,10 @@
  "26f37199db62": {
   "en": "Dangerous places",
   "t": "위험한 장소"
+ },
+ "2740cc78c9ab": {
+  "en": "Worked out from {date}, and it changes with the in-world date.",
+  "t": "{date}에서 계산한 것으로, 세계 날짜와 함께 바뀝니다."
  },
  "2765e1ff99a2": {
   "en": "Soul energy & sigil rings",
@@ -675,10 +667,6 @@
   "en": "Learn the secrets and the dangers",
   "t": "비밀과 위험 알아보기"
  },
- "374ad2f3a516": {
-  "en": "Next day also rolls the Castle Mood, as the rules say to at the start of each day.",
-  "t": "다음 날을 누르면 매일 시작할 때 굴리라는 규칙대로 성의 기분도 굴립니다."
- },
  "37b861c042a9": {
   "en": "<b>{days}</b> one way · {start} to {end} · deadline <b>{deadline}</b> if they come back the same way · <b>{rations}</b> rations for {people} people",
   "t": "편도 <b>{days}</b> · {start}부터 {end}까지 · 같은 길로 돌아오면 기한 <b>{deadline}</b> · {people}명분 식량 <b>{rations}</b>"
@@ -775,6 +763,10 @@
   "en": "Player",
   "t": "플레이어"
  },
+ "3eda1a90e022": {
+  "en": "The Castle Mood follows this date, unless you set it another way.",
+  "t": "따로 정하지 않으면 성의 기분은 이 날짜를 따릅니다."
+ },
  "3f22bdc32c96": {
   "en": "Count the circles between two places. Each circle is 1, 2 or 3 days of travel, and the DM picks which.",
   "t": "두 장소 사이의 서클을 세세요. 서클 하나는 여행 1일, 2일, 3일 중 하나이며 DM이 정합니다."
@@ -855,10 +847,6 @@
   "en": "Six steps from never heard of it to sitting at the table with an adventurer. Each one takes a few minutes; open the links when you need the details.",
   "t": "들어 본 적도 없는 상태에서 모험가를 데리고 테이블에 앉기까지 여섯 단계. 각 단계는 몇 분이면 됩니다. 자세한 내용이 필요할 때 링크를 여세요."
  },
- "484e1850fd63": {
-  "en": "Roll the daily change (d6)",
-  "t": "매일의 변화 굴리기(d6)"
- },
  "48784c341c87": {
   "en": "On the water: boats fit Fast. Passage is about {pearls} pearls a person on a merchant boat.",
   "t": "물 위: 배는 빠름에 잘 맞습니다. 상선 뱃삯은 1인당 약 {pearls} 펄입니다."
@@ -895,10 +883,6 @@
   "en": "Law, treaties & embassies",
   "t": "법, 조약, 대사관"
  },
- "4b2c4f63ca40": {
-  "en": "On a 1 the mood drops by 1; on a 6 it rises by 1. Parties fighting inside raise it by 1 each day.",
-  "t": "1이 나오면 기분이 1 내려가고, 6이 나오면 1 올라갑니다. 성 안에서 싸우는 파티가 있으면 매일 1씩 올라갑니다."
- },
  "4c1d75c48db2": {
   "en": "Money, prices & economy",
   "t": "돈, 물가, 경제"
@@ -930,6 +914,10 @@
  "4d8e3b8b674d": {
   "en": "“{text}”",
   "t": "“{text}”"
+ },
+ "4d949ecaf321": {
+  "en": "Download the old data that couldn't be read",
+  "t": "읽을 수 없었던 이전 데이터 내려받기"
  },
  "4d999db4f9eb": {
   "en": "Next turn",
@@ -1022,6 +1010,10 @@
  "5297a254825f": {
   "en": "<b>Hash:</b> double HP, +2 to attack and damage, special abilities +1d6 damage and +2 save DCs, always hostile. Eating its meat gives 1 Exposure.",
   "t": "<b>해시:</b> HP 두 배, 명중과 피해 +2, 특수 능력은 피해 +1d6과 내성 DC +2, 항상 적대적. 그 고기를 먹으면 노출 1."
+ },
+ "52e1cf752c74": {
+  "en": "What this browser had saved couldn't be read, so the site starts empty. The save menu can download the old data.",
+  "t": "이 브라우저에 저장된 내용을 읽을 수 없어 사이트가 빈 상태로 시작합니다. 저장 메뉴에서 이전 데이터를 내려받을 수 있습니다."
  },
  "532e85bae056": {
   "en": "Track your character between and during sessions: HP, Soul Points, exhaustion, balls and revival debt. It saves in this browser as you type.",
@@ -1123,10 +1115,6 @@
   "en": "New foe",
   "t": "새 적"
  },
- "585cdf11ff4a": {
-  "en": "Grumpy",
-  "t": "심술"
- },
  "58694b0bf153": {
   "en": "{n} foes",
   "t": "적 {n}"
@@ -1190,6 +1178,10 @@
  "5bd15f9645ff": {
   "en": "Off the edge of the map",
   "t": "지도 가장자리 너머"
+ },
+ "5bdc7496f1a9": {
+  "en": "Today's Bahyum-meter",
+  "t": "오늘의 바흄 미터"
  },
  "5be4575a0bff": {
   "en": "No road or sea lane on the map joins these. The DM decides how many circles it's worth.",
@@ -1351,6 +1343,10 @@
   "en": "Lay out a trip circle by circle, the way the <a href=\"#/t/map\">travel map</a> draws it. Pick how many days each circle takes, roll the events the rules call for (or set them yourself), then run each shift: monsters, HP, initiative and notes.",
   "t": "<a href=\"#/t/map\">여행 지도</a>에 그려진 대로 서클 단위로 여행을 짜세요. 서클마다 며칠이 걸릴지 고르고, 규칙이 요구하는 이벤트를 굴리고(또는 직접 정하고), 각 시간대를 진행하세요: 몬스터, HP, 우선권, 메모."
  },
+ "690e0e809560": {
+  "en": "Your pick",
+  "t": "직접 선택"
+ },
  "6927a7ee15e0": {
   "en": "Download save file (.json)",
   "t": "저장 파일 내려받기(.json)"
@@ -1459,6 +1455,10 @@
   "en": "the offer comes before they leave",
   "t": "떠나기 전에 제안이 온다"
  },
+ "719c53b3b1e9": {
+  "en": "<b>Inside:</b> {inside}. <b>Outside:</b> {outside}.",
+  "t": "<b>안:</b> {inside}. <b>밖:</b> {outside}."
+ },
  "71d91b99236f": {
   "en": "Set up the campaign",
   "t": "캠페인 준비하기"
@@ -1482,10 +1482,6 @@
  "7266efb63925": {
   "en": "Posaqui",
   "t": "포사키"
- },
- "72a027dd7c1b": {
-  "en": "Rooms rearrange; a Walking Flathead wakes. Walking Skin packs raid nearby farms.",
-  "t": "방들이 재배치되고 워킹 플랫헤드 하나가 깨어난다. 워킹 스킨 무리가 근처 농장을 습격한다."
  },
  "72ff867cb9bd": {
   "en": "DM notes",
@@ -1566,6 +1562,10 @@
  "79e1accfb338": {
   "en": "Fill a board (4 quests)",
   "t": "게시판 채우기(의뢰 4개)"
+ },
+ "7a1a04c333d5": {
+  "en": "The mood comes from",
+  "t": "기분의 기준"
  },
  "7a7f4479f2d2": {
   "en": "Heat",
@@ -1891,6 +1891,10 @@
   "en": "Bandits",
   "t": "산적"
  },
+ "91ffc9e01195": {
+  "en": "Today's real date",
+  "t": "오늘의 실제 날짜"
+ },
  "9284be5ac4ed": {
   "en": "By boat",
   "t": "배로"
@@ -1971,10 +1975,6 @@
   "en": "Plan this trip in the travel planner",
   "t": "이 여행을 여행 계획에서 짜기"
  },
- "9662a9f7be46": {
-  "en": "Walking Skin patrols inside. Quiet outside.",
-  "t": "성 안을 워킹 스킨이 순찰한다. 바깥은 조용하다."
- },
  "973dd791b9ed": {
   "en": "<b>Soul Points</b> = proficiency bonus + Constitution modifier. Sigil rings and nari gels spend them.",
   "t": "<b>소울 포인트</b> = 숙련 보너스 + 건강 수정치. 시질 링과 나리 젤이 이것을 씁니다."
@@ -2034,10 +2034,6 @@
  "9edeb5a94c95": {
   "en": "{month} {day}, {year} A.G.",
   "t": "{year} A.G. {month} {day}일"
- },
- "9f44d7396279": {
-  "en": "{date}: d6 {n}, no change ({mood})",
-  "t": "{date}: d6 {n}, 변화 없음({mood})"
  },
  "9f6869c21c40": {
   "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
@@ -2291,10 +2287,6 @@
   "en": "Days for this circle",
   "t": "이 서클의 일수"
  },
- "aee2c911a6f4": {
-  "en": "Everything awake. Waves of undead with five Flathead commanders. Kingdom Alert.",
-  "t": "모든 것이 깨어난다. 플랫헤드 지휘관 다섯이 이끄는 언데드의 물결. 왕국 경보."
- },
  "aef2c6539d60": {
   "en": "New adventurer",
   "t": "새 모험가"
@@ -2475,6 +2467,10 @@
   "en": "Set up",
   "t": "준비"
  },
+ "bea7db544b93": {
+  "en": "Press a mood to override the date.",
+  "t": "기분을 누르면 날짜 대신 그 기분을 씁니다."
+ },
  "bed662ce9fc5": {
   "en": "Watch out",
   "t": "주의"
@@ -2647,10 +2643,6 @@
   "en": "What's really going on:",
   "t": "실제로 벌어지는 일:"
  },
- "c8a9d51017e9": {
-  "en": "Angry",
-  "t": "분노"
- },
  "c8ba866b7726": {
   "en": "Day {n}, {shift}",
   "t": "{n}일째, {shift}"
@@ -2674,10 +2666,6 @@
  "c97caad6b232": {
   "en": "Fauna & flora",
   "t": "동물과 식물"
- },
- "c99b50cb40d4": {
-  "en": "Restless",
-  "t": "불안"
  },
  "c9ef17fc0370": {
   "en": "Magi",
@@ -2759,6 +2747,10 @@
   "en": "One circle fewer",
   "t": "서클 하나 줄이기"
  },
+ "d04460b55c1b": {
+  "en": "Day {n} in a row of this mood.",
+  "t": "이 기분이 이어진 지 {n}일째."
+ },
  "d0813c1bbad9": {
   "en": "Get ready to play",
   "t": "플레이 준비하기"
@@ -2778,6 +2770,10 @@
  "d28e8d65bb50": {
   "en": "Character level",
   "t": "캐릭터 레벨"
+ },
+ "d28fca5d33cf": {
+  "en": "The mood calculator couldn't load. Pick the mood yourself, or try again later.",
+  "t": "기분 계산기를 불러오지 못했습니다. 기분을 직접 고르거나 나중에 다시 시도하세요."
  },
  "d3203205f15c": {
   "en": "Regain 1 Soul Point",
@@ -2866,10 +2862,6 @@
  "da444c4ea594": {
   "en": "Advantage",
   "t": "이점"
- },
- "da5664ae21f9": {
-  "en": "Rampage",
-  "t": "광란"
  },
  "da621eb881b1": {
   "en": "Dark",
@@ -3007,10 +2999,6 @@
   "en": "One roll per circle",
   "t": "서클마다 한 번 굴림"
  },
- "e5d3567a4cb3": {
-  "en": "Quiet. Doors open; a new room appears 1 in 6.",
-  "t": "조용함. 문이 열려 있고, 1/6 확률로 새 방이 나타난다."
- },
  "e5d5ea0476fc": {
   "en": "{n} circles marked as traveled",
   "t": "서클 {n}개를 지나간 것으로 표시함"
@@ -3026,6 +3014,10 @@
  "e75220723f0c": {
   "en": "standard",
   "t": "보통"
+ },
+ "e762cb4f42a0": {
+  "en": "Today is {date} in Vraki. The same mood as the sign at husbandoutworld.com; it changes at midnight UTC.",
+  "t": "오늘은 브라키에서 {date}입니다. husbandoutworld.com의 팻말과 같은 기분이며, UTC 자정에 바뀝니다."
  },
  "e7b81ef0f33e": {
   "en": "Back a day",
@@ -3046,10 +3038,6 @@
  "e919dd6891e5": {
   "en": "{start} to {end}",
   "t": "{start}부터 {end}까지"
- },
- "e98e9776f7f3": {
-  "en": "Today's Castle Mood",
-  "t": "오늘 성의 기분"
  },
  "e992f20bdf71": {
   "en": "Remove {name}?",
@@ -3183,9 +3171,9 @@
   "en": "To",
   "t": "목적지"
  },
- "f605103556c3": {
-  "en": "{date}: d6 {n}, mood {before} → {after} ({mood})",
-  "t": "{date}: d6 {n}, 기분 {before} → {after}({mood})"
+ "f61f4bfd5f1c": {
+  "en": "Your pick stays until you hand it back to a date.",
+  "t": "고른 기분은 다시 날짜에 맡길 때까지 그대로 유지됩니다."
  },
  "f635a4e7a3ae": {
   "en": "At the table",
@@ -3218,10 +3206,6 @@
  "f8a5de5d3b0e": {
   "en": "Save and load",
   "t": "저장과 불러오기"
- },
- "f95ed6f5d34d": {
-  "en": "Furious",
-  "t": "격노"
  },
  "f989f6cb1446": {
   "en": "Soul Points and tiers",
