@@ -1,4 +1,4 @@
-/* The mood of Bahyum's castle on any day, worked out by the lore site's Today's Castle Mood.
+/* The mood of Bahyum's castle on any day, worked out by the lore site's Today's Bahyum-meter.
    Not a component of this site: the calculator (data/castle-mood.js, data/castle-mood.css) and its settings
    (data/castle-mood.html: the Vraki months and the year they line up with) are copied from www.husbandoutworld.com by
    the Pages workflow and never edited here. How it works: the top of

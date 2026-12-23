@@ -43,7 +43,7 @@ On the road, a better inn (amethyst and up) costs one and a half times the city'
 - **Burnt Barn Too Inn** (pearl) — the barn didn't survive the fire but was rebuilt in the same place. Nobody runs it: a group effort, more like a shared hippie community, so don't expect much.
 
 **Bahyum** (the village by the castle)
-- **Castle Mood Hostel** (pearl) — relays "Today's Castle Mood". Only its defense preparations change with the mood.
+- **Castle Mood Hostel** (pearl) — relays "Today's Bahyum-meter". Only its defense preparations change with the mood.
 - **Good Mood Inn** (amethyst) — shut on any day the Moody Castle is in a bad mood (Bad Mood or Furious).
 
 **Blood**
