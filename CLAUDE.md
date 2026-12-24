@@ -64,6 +64,7 @@ Every city, kingdom and village from above, so DMs can use them in their adventu
 - **The site has to work without them.** The tool warns and never fails; with no `index.json`, the travel map page doesn't mention City views. A new `format` is refused until `tools/city-views.js` and `site/js/city-view.js` read it.
 - **Drafts say so:** the dialog shows a note until a view's `status` is `official`, and marks the spots nobody has confirmed with a *. Keep both.
 - `site/js/map.js` gives CityView its names and words, lists the places, and adds the **City view** button to a place's panel through the map's `layer-map:opened` event.
+- **The DM's pins** (Deovandski, 2026-12-24: "Yes!") are the DM's own, never lore: `campaign.cityPins` in the save, by place id. They're for DM mode only: in player mode CityView gets `null` and writes nothing about pins, and with the numbers off the pins and their notes leave the page, not only the picture, because a DM may be sharing the screen. Keep both.
 
 ## The Time Keeper comes from the lore site too (#58)
 The pocket watch that tells the time in half timehunks is the lore site's Time Keeper, shared the same way as the map. The Pages workflow copies `time-keeper.js`, `time-keeper.css`, `time-keeper.html` and `time-keeper.<lang>.html` (zh, ja, pt, es, ar, ko) into `data/`. Deovandski chose where it shows: the "Time of day" part of `World Lore/02`, the Campaign page's calendar and the travel planner (each shift's "on the Time Keeper" button).

@@ -87,7 +87,8 @@
       party: [],
       campaign: {
         name: __("My West March"), date: { month: "Moacir", day: 1, year: 1042 },
-        moodFrom: "vraki", mood: 1, heat: 0, reputation: {}, log: [], notes: ""
+        moodFrom: "vraki", mood: 1, heat: 0, reputation: {}, log: [], notes: "",
+        cityPins: {}   // the DM's own pins on the city views: { forway: [{ id, x, y, name, text }] }
       },
       player: { characters: [] },
       diceLog: []
@@ -124,6 +125,8 @@
     out.campaign.date = Object.assign(blankState().campaign.date, obj(out.campaign.date));
     out.campaign.reputation = obj(out.campaign.reputation);
     out.campaign.log = objs(out.campaign.log);
+    out.campaign.cityPins = obj(out.campaign.cityPins);
+    Object.keys(out.campaign.cityPins).forEach((k) => { out.campaign.cityPins[k] = objs(out.campaign.cityPins[k]); });
     out.campaign.moodLog = Array.isArray(out.campaign.moodLog) ? out.campaign.moodLog : [];
     out.player = Object.assign(blankState().player, obj(s.player));
     out.player.characters = objs(out.player.characters);

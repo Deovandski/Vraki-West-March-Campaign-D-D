@@ -1,6 +1,6 @@
 /* CityView (site/js/city-view.js): a place seen from above, in a dialog. Reusable component.
    Theme with: --city-view-bg, --city-view-ink, --city-view-muted, --city-view-line, --city-view-accent,
-   --city-view-accent-ink, --city-view-radius. */
+   --city-view-accent-ink, --city-view-pin, --city-view-radius. */
 .city-view {
   --_bg: var(--city-view-bg, #fff); --_ink: var(--city-view-ink, #18201b); --_muted: var(--city-view-muted, #4b5a51);
   --_line: var(--city-view-line, #c6d3c9); --_accent: var(--city-view-accent, #1f3a2e); --_accent-ink: var(--city-view-accent-ink, #fff);
@@ -25,6 +25,10 @@
 .city-view__mark text { font: 700 9.5px system-ui, sans-serif; text-anchor: middle; fill: #18201b; }
 .city-view__mark.is-way circle { fill: #18201b; stroke: #fffdf4; }
 .city-view__mark.is-way text { fill: #fffdf4; }
+.city-view__mark.is-pin path { fill: var(--city-view-pin, #a11d21); stroke: #fffdf4; stroke-width: 1.5; }
+.city-view__mark.is-pin text { fill: #fffdf4; }
+.city-view__mark.is-pin.is-picked path { fill: #ffd23f; stroke: #7a1015; stroke-width: 2.5; }
+.city-view .map-viewer__box.is-placing { cursor: crosshair; }
 .city-view__mark.is-picked circle { fill: #ffd23f; stroke: #7a1015; stroke-width: 3; }
 .city-view__mark.is-picked text { fill: #18201b; }
 .city-view__lists h3 { margin: 0 0 4px; font-size: 1.05rem; }
@@ -36,8 +40,20 @@
 .city-view__lists button[aria-pressed="true"] { background: var(--_accent); color: var(--_accent-ink); }
 .city-view__lists [data-city-view] > span:last-child { text-decoration: underline; text-underline-offset: 2px; }
 .city-view__num { flex: none; min-width: 24px; padding: 2px 4px; box-sizing: border-box; border: 1px solid currentColor; border-radius: 999px; font-size: 0.8em; font-weight: 700; text-align: center; }
+.city-view__num.is-pin { background: var(--city-view-pin, #a11d21); border-color: transparent; color: #fff; }
+.city-view__pins { margin-bottom: 14px; padding: 8px 8px 2px; border: 1px dashed var(--_line); border-radius: var(--city-view-radius, 6px); }
+.city-view__pins[hidden] { display: none; }
+.city-view__pins ul { margin-bottom: 6px; }
+.city-view__pins p { margin: 0 0 6px; }
+.city-view__pins p:empty { display: none; }
+.city-view__pins h3 small { font-weight: 400; color: var(--_muted); }
+.city-view__lists button[aria-expanded="true"] { font-weight: 700; }
+.city-view__pin { display: grid; gap: 6px; padding: 2px 6px 6px; }
+.city-view__pin label { display: grid; gap: 2px; font-size: 0.9em; }
+.city-view__pin :is(input, textarea) { box-sizing: border-box; width: 100%; font: inherit; font-size: 16px; color: inherit; background: transparent; border: 1px solid var(--_line); border-radius: var(--city-view-radius, 6px); padding: 6px 8px; }
+.city-view__lists .city-view__do { display: inline-flex; width: auto; padding-inline: 12px; border-color: var(--_line); font-weight: 700; }
 .city-view__note { margin: 6px 0 0; font-size: 0.9em; color: var(--_muted); }
-.city-view :is(button, input, select):focus-visible { outline: 3px solid var(--_accent); outline-offset: 1px; }
+.city-view :is(button, input, select, textarea):focus-visible { outline: 3px solid var(--_accent); outline-offset: 1px; }
 @media (max-width: 800px) {
   .city-view { width: 100vw; height: 100dvh; max-height: none; padding-inline: 12px; border: 0; border-radius: 0; }
   .city-view__body { grid-template-columns: minmax(0, 1fr); }
