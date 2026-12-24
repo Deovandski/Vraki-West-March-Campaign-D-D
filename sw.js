@@ -61,6 +61,9 @@ const EXTRA = [
   'data/castle-mood.js',
   'data/castle-mood.css',
   'data/castle-mood.html',
+  // Which city views there are (tools/city-views.js), also copied at deploy. The views themselves are saved as they're
+  // opened, or all at once from the travel map page.
+  'data/city-views/index.json',
 ].map((p) => new URL(p, SCOPE).href);
 const MAX_SAVE = 6 * 1024 * 1024; // pictures bigger than this are never saved
 const WAIT = 4000;

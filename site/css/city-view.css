@@ -1,0 +1,46 @@
+/* CityView (site/js/city-view.js): a place seen from above, in a dialog. Reusable component.
+   Theme with: --city-view-bg, --city-view-ink, --city-view-muted, --city-view-line, --city-view-accent,
+   --city-view-accent-ink, --city-view-radius. */
+.city-view {
+  --_bg: var(--city-view-bg, #fff); --_ink: var(--city-view-ink, #18201b); --_muted: var(--city-view-muted, #4b5a51);
+  --_line: var(--city-view-line, #c6d3c9); --_accent: var(--city-view-accent, #1f3a2e); --_accent-ink: var(--city-view-accent-ink, #fff);
+  box-sizing: border-box; width: min(1180px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px); padding: 0 18px 14px;
+  overflow: auto; overscroll-behavior: contain; background: var(--_bg); color: var(--_ink); border: 1px solid var(--_line); border-radius: var(--city-view-radius, 6px);
+}
+.city-view::backdrop { background: rgba(5, 12, 9, 0.7); }
+.city-view__head { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0 8px; background: var(--_bg); }
+.city-view__head h2 { margin: 0; font-size: 1.5rem; line-height: 1.2; }
+.city-view__head h2:focus { outline: none; }
+.city-view__close { flex: none; width: 44px; height: 44px; border: 0; border-radius: var(--city-view-radius, 6px); background: none; color: inherit; font-size: 1.8rem; line-height: 1; cursor: pointer; }
+.city-view__close:hover { background: rgba(127, 127, 127, 0.15); }
+.city-view__body { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 18px; align-items: start; }
+.city-view__picture { position: sticky; top: 64px; min-width: 0; }
+.city-view .city-view__picture .map-viewer { margin: 0; }
+/* As big as fits the window's height too. */
+.city-view .map-viewer:not(.is-fullscreen) .map-viewer__box { max-width: calc((100dvh - 230px) * 1.6); min-width: min(100%, 320px); margin-inline: auto; }
+.city-view__picture.is-pixel .map-viewer__img { image-rendering: pixelated; }
+.city-view__tools { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 8px 0 0; }
+.city-view__tools label { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; cursor: pointer; }
+.city-view__mark circle { fill: #fffdf4; stroke: #18201b; stroke-width: 1.5; }
+.city-view__mark text { font: 700 9.5px system-ui, sans-serif; text-anchor: middle; fill: #18201b; }
+.city-view__mark.is-way circle { fill: #18201b; stroke: #fffdf4; }
+.city-view__mark.is-way text { fill: #fffdf4; }
+.city-view__mark.is-picked circle { fill: #ffd23f; stroke: #7a1015; stroke-width: 3; }
+.city-view__mark.is-picked text { fill: #18201b; }
+.city-view__lists h3 { margin: 0 0 4px; font-size: 1.05rem; }
+.city-view__lists ul { list-style: none; margin: 0 0 14px; padding: 0; }
+.city-view__lists li { margin: 0; }
+.city-view__lists button, .city-view__way { display: flex; align-items: center; gap: 8px; box-sizing: border-box; width: 100%; min-height: 36px; padding: 4px 6px; font: inherit; line-height: 1.25; text-align: start; color: inherit; background: none; border: 1px solid transparent; border-radius: var(--city-view-radius, 6px); }
+.city-view__lists button { cursor: pointer; }
+.city-view__lists button:hover { border-color: var(--_line); }
+.city-view__lists button[aria-pressed="true"] { background: var(--_accent); color: var(--_accent-ink); }
+.city-view__lists [data-city-view] > span:last-child { text-decoration: underline; text-underline-offset: 2px; }
+.city-view__num { flex: none; min-width: 24px; padding: 2px 4px; box-sizing: border-box; border: 1px solid currentColor; border-radius: 999px; font-size: 0.8em; font-weight: 700; text-align: center; }
+.city-view__note { margin: 6px 0 0; font-size: 0.9em; color: var(--_muted); }
+.city-view :is(button, input, select):focus-visible { outline: 3px solid var(--_accent); outline-offset: 1px; }
+@media (max-width: 800px) {
+  .city-view { width: 100vw; height: 100dvh; max-height: none; padding-inline: 12px; border: 0; border-radius: 0; }
+  .city-view__body { grid-template-columns: minmax(0, 1fr); }
+  .city-view__picture { position: static; }
+  .city-view__lists button, .city-view__way { min-height: 44px; }
+}
