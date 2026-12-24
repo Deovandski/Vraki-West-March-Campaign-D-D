@@ -87,6 +87,10 @@
   "en": "[Stat Blocks/Beasts](D&D%20Campaign/Stat%20Blocks/Beasts.md), [Fauna](D&D%20Campaign/Stat%20Blocks/Fauna.md)",
   "t": "[データ/魔獣](D&D%20Campaign/Stat%20Blocks/Beasts.md)、[動物](D&D%20Campaign/Stat%20Blocks/Fauna.md)"
  },
+ "2fe50f5a3857": {
+  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: [marked](https://github.com/markedjs/marked) (MIT License) and the TeX Gyre Schola and Heros Cn fonts (GUST Font License). The travel map's Interactive World Map and the Time Keeper pocket watch come from the HusbandOutWorld website as they are (copied at each deploy, not changed here); the Time Keeper's picture is the series' own (human art). The city views come from that website as they are too: Deovandski's city sketches and map, with layouts and pixel pictures drafted by the AI in Vraki Atlas for him to correct.",
+  "t": "このリポジトリのMarkdownファイルをそのまま読む。アプリのアイコンはフォーウェイの紋章（人の絵）を縮小してサイトの緑の上に置いたもので、ショートカットのアイコンは旅の地図と依頼掲示板の配布物を切り抜いたもの。MitsukivenとFeiourmの絵とDeovandskiのVrakiフォントは、Handoutsフォルダーから再利用した（人）。サードパーティーのファイル（無改変）：[marked](https://github.com/markedjs/marked)（MITライセンス）、TeX Gyre ScholaとHeros Cnのフォント（GUST Font License）。旅の地図のインタラクティブ世界地図と懐中時計の「時計」は、HusbandOutWorldのサイトのものをそのまま使っている（デプロイのたびにコピーし、ここでは変更しない）。時計の絵はシリーズ自身のもの（人間の作品）。都市ビューもそのサイトのものをそのまま使っている：Deovandskiの都市のスケッチと地図をもとに、AIがVraki Atlasでレイアウトとドット絵の下書きを作り、彼が直していく。"
+ },
  "31ee7617126d": {
   "en": "The short version",
   "t": "手短に言うと"
@@ -102,10 +106,6 @@
  "3f2cb8c9539a": {
   "en": "Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit) (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "IBMの[AI Attribution Toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit)の問い（どのAIを使ったか、何を担ったか、人がどれだけ手を入れたか、誰が責任を負うか）にならったもの："
- },
- "4229d8ee088c": {
-  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: [marked](https://github.com/markedjs/marked) (MIT License) and the TeX Gyre Schola and Heros Cn fonts (GUST Font License). The travel map's Interactive World Map and the Time Keeper pocket watch come from the HusbandOutWorld website as they are (copied at each deploy, not changed here); the Time Keeper's picture is the series' own (human art).",
-  "t": "このリポジトリのMarkdownファイルをそのまま読む。アプリのアイコンはフォーウェイの紋章（人の絵）を縮小してサイトの緑の上に置いたもので、ショートカットのアイコンは旅の地図と依頼掲示板の配布物を切り抜いたもの。MitsukivenとFeiourmの絵とDeovandskiのVrakiフォントは、Handoutsフォルダーから再利用した（人）。サードパーティーのファイル（無改変）：[marked](https://github.com/markedjs/marked)（MITライセンス）、TeX Gyre ScholaとHeros Cnのフォント（GUST Font License）。旅の地図のインタラクティブ世界地図と懐中時計の「時計」は、HusbandOutWorldのサイトのものをそのまま使っている（デプロイのたびにコピーし、ここでは変更しない）。時計の絵はシリーズ自身のもの（人間の作品）。"
  },
  "49f5a0fc8661": {
   "en": "Canon characters and factions (human).",
@@ -239,10 +239,6 @@
   "en": "**Eight original pre-gens by Deovandski:** Harry, Magi, Fernan, Hiromi, July, Kaiana, Morika, Posaqui.",
   "t": "**Deovandskiによる元の作成済みキャラクター8人：** ハリー、マギ、フェルナン、ヒロミ、ジュライ、カイアナ、モリカ、ポサキ。"
  },
- "ab7b3fda8b97": {
-  "en": "**Designed and coded by the AI:** the layout and look, and all the code (Markdown pages, search, dice tray, calculators, the travel map viewer and route finder, the code that places the lore site's world map and Time Keeper on these pages, the installable app and offline support, travel planner, fight and party trackers, campaign tracker, bestiary, random tables, saving and loading). The tools read stat blocks, encounter tables, quests and the Inside Job tables straight from the Markdown. For people entries without their own AC and HP, the site uses the 5e SRD block the entry names (Bandit, Veteran, Spy and so on). The site's own text (menus, help, labels) is AI-written.",
-  "t": "**AIが設計してコーディングした：** レイアウトと見た目、そしてすべてのコード（Markdownのページ、検索、ダイストレイ、計算ツール、旅の地図のビューアとルート検索、世界観サイトの世界地図と時計をこのページに置くコード、インストールできるアプリとオフライン対応、旅のプランナー、戦闘とパーティーの記録、キャンペーンの記録、モンスター図鑑、ランダム表、保存と読み込み）。ツールはデータ、遭遇表、依頼、内部の手引きの表をMarkdownから直接読む。自分のACとHPを持たない人々の項目には、その項目が名前を挙げている5版SRDのデータ（Bandit、Veteran、Spyなど）を使う。サイト自身の文章（メニュー、ヘルプ、ラベル）はAIが書いた。"
- },
  "b2317f09f20d": {
   "en": "Compiled and summarized them.",
   "t": "集めてまとめた。"
@@ -294,6 +290,10 @@
  "d8e6893156f8": {
   "en": "Wrote the README. Counted the circles on every route for the route lengths table (a script found the circles, then each route was traced and checked against Deovandski's four examples), and made the smaller `web/` copies (resized only). (A hex map the AI generated earlier was rejected and is not in the repo.)",
   "t": "READMEを書いた。ルートの長さの表のために全ルートのサークルを数え（スクリプトでサークルを見つけ、その後ルートを一本ずつたどってDeovandskiの四つの例と照らし合わせた）、`web/`の小さな版を作った（縮小のみ）。（以前AIが生成したヘックスの地図は却下され、リポジトリにはない。）"
+ },
+ "db6963675c0b": {
+  "en": "**Designed and coded by the AI:** the layout and look, and all the code (Markdown pages, search, dice tray, calculators, the travel map viewer and route finder, the code that places the lore site's world map and Time Keeper on these pages, the city views' dialog, the installable app and offline support, travel planner, fight and party trackers, campaign tracker, bestiary, random tables, saving and loading). The tools read stat blocks, encounter tables, quests and the Inside Job tables straight from the Markdown. For people entries without their own AC and HP, the site uses the 5e SRD block the entry names (Bandit, Veteran, Spy and so on). The site's own text (menus, help, labels) is AI-written.",
+  "t": "**AIが設計してコーディングした：** レイアウトと見た目、そしてすべてのコード（Markdownのページ、検索、ダイストレイ、計算ツール、旅の地図のビューアとルート検索、世界観サイトの世界地図と時計をこのページに置くコード、都市ビューのダイアログ、インストールできるアプリとオフライン対応、旅のプランナー、戦闘とパーティーの記録、キャンペーンの記録、モンスター図鑑、ランダム表、保存と読み込み）。ツールはデータ、遭遇表、依頼、内部の手引きの表をMarkdownから直接読む。自分のACとHPを持たない人々の項目には、その項目が名前を挙げている5版SRDのデータ（Bandit、Veteran、Spyなど）を使う。サイト自身の文章（メニュー、ヘルプ、ラベル）はAIが書いた。"
  },
  "dc5f4b9e640b": {
   "en": "**Designed and wrote** all 16 handouts (HTML/CSS layout and in-world text), and wrote the render script that makes the PDF and images. Image work was limited to cropping, scaling, removing white backgrounds and mirroring one image. Sample news stories, classifieds, the bandit note and some contract clauses are invented flavor, not canon.",

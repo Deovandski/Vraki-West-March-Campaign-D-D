@@ -39,21 +39,29 @@
   "en": "The repo doubles as a website on GitHub Pages: **https://deovandski.github.io/Vraki-West-March-Campaign-D-D/**",
   "t": "المستودع موقع أيضًا على GitHub Pages: **https://deovandski.github.io/Vraki-West-March-Campaign-D-D/**"
  },
- "2265ecd0ca4b": {
-  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner.",
-  "t": "**خريطة السفر:** خريطة ويست مارش مع التكبير والتحريك (السحب، والقرص، وCtrl + التمرير، ولوحة المفاتيح، وملء الشاشة)، وأداة «كم يبعد؟» التي تجمع الدوائر بين أي مكانين، وجدول كل الطرق. وفي وضع مدير اللعبة، يفتحها **خطّط هذه الرحلة في مخطط السفر** في مخطط السفر."
- },
  "240c0ac4564f": {
   "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
   "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
+ },
+ "29bd2e6437d5": {
+  "en": "**What works offline:** the whole site and its tools, every rules and lore page (even ones you haven't opened), and the travel map at normal zoom. Pictures you've looked at stay saved too. To save more ahead of time, use **Save the handouts for offline use** on the handout page (about 4 MB) and **Save the sharp map** on the travel map page (2 MB). **Save every city view for offline use** there saves all the city views (about 3 MB). The 34 MB print map and the handouts PDF aren't saved.",
+  "t": "**ما يعمل دون اتصال:** الموقع كله وأدواته، وكل صفحات القواعد والحكاية (حتى التي لم تفتحها)، وخريطة السفر بالتكبير العادي. وتبقى الصور التي شاهدتها محفوظة أيضًا. ولحفظ المزيد مسبقًا، استخدم **احفظ المطبوعات للاستخدام دون اتصال** في صفحة المطبوعات (نحو 4 ميغابايت) و**احفظ الخريطة الواضحة** في صفحة خريطة السفر (2 ميغابايت). وهناك أيضًا يحفظ **احفظ كل المشاهد للاستخدام دون اتصال** المشاهد كلها (نحو 3 ميغابايت). ولا تُحفظ خريطة الطباعة ذات الـ34 ميغابايت ولا ملف PDF للمطبوعات."
  },
  "2bb1456e6486": {
   "en": "The publishing workflow does this on every push. To refresh the copy in the repo too, run `node site/build-snapshot.js`.",
   "t": "يفعل سير عمل النشر ذلك مع كل دفع. ولتحديث النسخة في المستودع أيضًا، شغّل `node site/build-snapshot.js`."
  },
+ "2cbbab757f5f": {
+  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner. **City views** show every city, kingdom and village from above, with its spots numbered and its ways out leading to the next place's view; pick one from the list, or press **City view** in a place's panel on the map.",
+  "t": "**خريطة السفر:** خريطة ويست مارش مع التكبير والتحريك (السحب، والقرص، وCtrl + التمرير، ولوحة المفاتيح، وملء الشاشة)، وأداة «كم يبعد؟» التي تجمع الدوائر بين أي مكانين، وجدول كل الطرق. وفي وضع مدير اللعبة، يفتحها **خطّط هذه الرحلة في مخطط السفر** في مخطط السفر. وتعرض **مشاهد المدن** كل مدينة ومملكة وقرية من الأعلى، بنقاطها المرقّمة ومخارجها التي تقود إلى مشهد المكان التالي؛ اختر واحدًا من القائمة، أو اضغط **مشهد المدينة** في لوحة أحد الأماكن على الخريطة."
+ },
  "2cfb6fdc3ce6": {
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**دليل اللاعب ودليل مدير اللعبة:** اختر لاعب أو مدير اللعبة في صفحة البداية فيعرض لك دليل قصير خطوة بخطوة ما عليك فعله لتستعد، مع روابط للصفحات والأدوات في كل خطوة. ويُحفظ التقدم، فإذا عدت تُفتح الخطوة التالية."
+ },
+ "2ea480ac0945": {
+  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
+  "t": "`tools/city-views.js` — ينسخ مشاهد المدن (الصور والبيانات) من موقع عالم القصة إلى `data/city-views/`، وهو مجلد لا يُودَع في المستودع. يشغّله سير عمل Pages في كل نشر. المشهد غير المكتمل يُستبعد مع تحذير، وإن لم يوجد أي مشهد فلا تذكر صفحة خريطة السفر مشاهد المدن. للموقع المحلي: `node tools/city-views.js`، أو أعطه مجلد `data/city-views` من بناء محلي لموقع عالم القصة"
  },
  "316cc6878c98": {
   "en": "`site/js/share-page.js` and `site/css/share-page.css` — **Share this page** under Install app, only in the installed app (a reusable component)",
@@ -122,10 +130,6 @@
  "570fccb1d16f": {
   "en": "With a connection, the site always checks the server for its pages, Markdown, scripts and styles, so the first visit after a deploy already shows the new version; with no answer in 4 seconds, the saved copy is used. Pictures and fonts come from the saved copy and refresh in the background. Each deploy saves a fresh copy and drops the old one.",
   "t": "حين يوجد اتصال، يتحقق الموقع دائمًا من الخادم بشأن صفحاته والـMarkdown والسكربتات والأنماط، فتُظهر أول زيارة بعد النشر النسخةَ الجديدة مباشرة؛ وإن لم يأتِ رد خلال 4 ثوانٍ، تُستخدم النسخة المحفوظة. أما الصور والخطوط فتأتي من النسخة المحفوظة وتُحدَّث في الخلفية. وكل نشر يحفظ نسخة جديدة ويتخلص من القديمة."
- },
- "5c22d60a29f2": {
-  "en": "**What works offline:** the whole site and its tools, every rules and lore page (even ones you haven't opened), and the travel map at normal zoom. Pictures you've looked at stay saved too. To save more ahead of time, use **Save the handouts for offline use** on the handout page (about 4 MB) and **Save the sharp map** on the travel map page (2 MB). The 34 MB print map and the handouts PDF aren't saved.",
-  "t": "**ما يعمل دون اتصال:** الموقع كله وأدواته، وكل صفحات القواعد والحكاية (حتى التي لم تفتحها)، وخريطة السفر بالتكبير العادي. وتبقى الصور التي شاهدتها محفوظة أيضًا. ولحفظ المزيد مسبقًا، استخدم **احفظ المطبوعات للاستخدام دون اتصال** في صفحة المطبوعات (نحو 4 ميغابايت) و**احفظ الخريطة الواضحة** في صفحة خريطة السفر (2 ميغابايت). ولا تُحفظ خريطة الطباعة ذات الـ34 ميغابايت ولا ملف PDF للمطبوعات."
  },
  "5e3b5e9dc9fa": {
   "en": "Running it on your computer",
@@ -267,6 +271,10 @@
   "en": "Its step summary also lists how big the deployed site is and what fills it (about 80 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB). The workflows use the Node 24 releases of GitHub's actions.",
   "t": "ويذكر ملخص خطواته أيضًا حجم الموقع المنشور وما يملؤه (نحو 80 ميغابايت، أغلبها خريطة الطباعة بحجم 34 ميغابايت والمطبوعات بسبع لغات؛ وحد Pages هو 1 غيغابايت). ويستخدم سير العمل إصدارات Node 24 من إجراءات GitHub."
  },
+ "bda3664d9e93": {
+  "en": "`site/js/city-view.js` and `site/css/city-view.css` — the city views' dialog (a reusable component), set up by `map.js`",
+  "t": "`site/js/city-view.js` و`site/css/city-view.css` — نافذة حوار مشاهد المدن (مكوّن قابل لإعادة الاستخدام)، يُعدّها `map.js`"
+ },
  "be1ab3934370": {
   "en": "**The banner:** every translated page starts with \"AI-Translated to (language) from Original works by Deovandski and Mitsukiven/Feiourm\" in that language, and a one-click switch back to English.",
   "t": "**الشريط:** تبدأ كل صفحة مترجمة بعبارة «تُرجمت هذه الصفحة إلى (اللغة) بالذكاء الاصطناعي عن العمل الأصلي لـDeovandski وMitsukiven/Feiourm» بتلك اللغة، مع زر للعودة إلى الإنجليزية بنقرة واحدة."
@@ -358,6 +366,10 @@
  "f164e463e3f4": {
   "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",
   "t": "`site/js/side-drawer.js` و`site/css/side-drawer.css` — القائمة الجانبية كدرج عند 900px فأقل (مكوّن قابل لإعادة الاستخدام)"
+ },
+ "f28f411c3f07": {
+  "en": "**Pins on the city views.** On the travel map page, a DM can put named pins with notes on any city view: add, move, edit, delete. They're kept with the campaign, so they're in the save file. Player mode shows nothing of them, and turning the numbers off hides them too, for showing the picture at the table.",
+  "t": "**دبابيس على مشاهد المدن.** في صفحة خريطة السفر، يمكن لمدير اللعبة وضع دبابيس بأسماء وملاحظات على أي مشهد مدينة: إضافة ونقل وتعديل وحذف. تُحفظ مع الحملة، فهي في ملف الحفظ. لا يعرض وضع اللاعب شيئًا منها، وإخفاء الأرقام يخفيها أيضًا، لعرض الصورة على الطاولة."
  },
  "f2de4b10ebd5": {
   "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (worked out from the in-world date or today's real date, or picked by the DM), the Inside Job Heat, faction reputation and a session log.",

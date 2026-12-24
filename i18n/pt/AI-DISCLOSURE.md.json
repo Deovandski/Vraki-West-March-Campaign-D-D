@@ -87,6 +87,10 @@
   "en": "[Stat Blocks/Beasts](D&D%20Campaign/Stat%20Blocks/Beasts.md), [Fauna](D&D%20Campaign/Stat%20Blocks/Fauna.md)",
   "t": "[Fichas de estatísticas/Feras](D&D%20Campaign/Stat%20Blocks/Beasts.md), [Fauna](D&D%20Campaign/Stat%20Blocks/Fauna.md)"
  },
+ "2fe50f5a3857": {
+  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: [marked](https://github.com/markedjs/marked) (MIT License) and the TeX Gyre Schola and Heros Cn fonts (GUST Font License). The travel map's Interactive World Map and the Time Keeper pocket watch come from the HusbandOutWorld website as they are (copied at each deploy, not changed here); the Time Keeper's picture is the series' own (human art). The city views come from that website as they are too: Deovandski's city sketches and map, with layouts and pixel pictures drafted by the AI in Vraki Atlas for him to correct.",
+  "t": "Lê os arquivos Markdown deste repositório como estão. Os ícones do aplicativo são o emblema de Forway (arte humana), redimensionado e posto sobre o verde do site; os ícones de atalho são recortes do mapa de viagem e do material do quadro de missões. Arte de Mitsukiven e Feiourm e a fonte Vraki de Deovandski, reaproveitadas da pasta Handouts (humano). Arquivos de terceiros, sem modificações: [marked](https://github.com/markedjs/marked) (licença MIT) e as fontes TeX Gyre Schola e Heros Cn (GUST Font License). O Mapa-múndi interativo do mapa de viagem e o relógio de bolso Time Keeper vêm do site HusbandOutWorld como são (copiados a cada deploy, sem mudanças aqui); a imagem do Time Keeper é da própria série (arte humana). As vistas das cidades também vêm daquele site como são: os esboços de cidades e o mapa de Deovandski, com layouts e imagens em pixel art rascunhados pela IA no Vraki Atlas para ele corrigir."
+ },
  "31ee7617126d": {
   "en": "The short version",
   "t": "A versão curta"
@@ -102,10 +106,6 @@
  "3f2cb8c9539a": {
   "en": "Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit) (what AI was used, what it contributed, how much humans shaped it, and who is accountable):",
   "t": "Baseada nas perguntas do [AI Attribution Toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit) da IBM (qual IA foi usada, o que ela contribuiu, quanto os humanos a moldaram e quem responde):"
- },
- "4229d8ee088c": {
-  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: [marked](https://github.com/markedjs/marked) (MIT License) and the TeX Gyre Schola and Heros Cn fonts (GUST Font License). The travel map's Interactive World Map and the Time Keeper pocket watch come from the HusbandOutWorld website as they are (copied at each deploy, not changed here); the Time Keeper's picture is the series' own (human art).",
-  "t": "Lê os arquivos Markdown deste repositório como estão. Os ícones do aplicativo são o emblema de Forway (arte humana), redimensionado e posto sobre o verde do site; os ícones de atalho são recortes do mapa de viagem e do material do quadro de missões. Arte de Mitsukiven e Feiourm e a fonte Vraki de Deovandski, reaproveitadas da pasta Handouts (humano). Arquivos de terceiros, sem modificações: [marked](https://github.com/markedjs/marked) (licença MIT) e as fontes TeX Gyre Schola e Heros Cn (GUST Font License). O Mapa-múndi interativo do mapa de viagem e o relógio de bolso Time Keeper vêm do site HusbandOutWorld como são (copiados a cada deploy, sem mudanças aqui); a imagem do Time Keeper é da própria série (arte humana)."
  },
  "49f5a0fc8661": {
   "en": "Canon characters and factions (human).",
@@ -239,10 +239,6 @@
   "en": "**Eight original pre-gens by Deovandski:** Harry, Magi, Fernan, Hiromi, July, Kaiana, Morika, Posaqui.",
   "t": "**Oito pré-gerados originais de Deovandski:** Harry, Magi, Fernan, Hiromi, July, Kaiana, Morika, Posaqui."
  },
- "ab7b3fda8b97": {
-  "en": "**Designed and coded by the AI:** the layout and look, and all the code (Markdown pages, search, dice tray, calculators, the travel map viewer and route finder, the code that places the lore site's world map and Time Keeper on these pages, the installable app and offline support, travel planner, fight and party trackers, campaign tracker, bestiary, random tables, saving and loading). The tools read stat blocks, encounter tables, quests and the Inside Job tables straight from the Markdown. For people entries without their own AC and HP, the site uses the 5e SRD block the entry names (Bandit, Veteran, Spy and so on). The site's own text (menus, help, labels) is AI-written.",
-  "t": "**Criado e programado pela IA:** o layout e o visual, e todo o código (páginas em Markdown, busca, bandeja de dados, calculadoras, o visualizador do mapa de viagem e o localizador de rotas, o código que põe o mapa-múndi e o Time Keeper do site de lore nestas páginas, o aplicativo instalável e o uso offline, o planejador de viagens, o acompanhamento de lutas e do grupo, o acompanhamento da campanha, o bestiário, as tabelas aleatórias, salvar e carregar). As ferramentas leem as fichas de estatísticas, as tabelas de encontros, as missões e as tabelas do Trabalho Interno direto do Markdown. Para as entradas de pessoas sem AC e HP próprios, o site usa a ficha do SRD de 5e que a entrada cita (Bandit, Veteran, Spy e assim por diante). O texto do próprio site (menus, ajuda, rótulos) foi escrito pela IA."
- },
  "b2317f09f20d": {
   "en": "Compiled and summarized them.",
   "t": "Compilou e resumiu."
@@ -294,6 +290,10 @@
  "d8e6893156f8": {
   "en": "Wrote the README. Counted the circles on every route for the route lengths table (a script found the circles, then each route was traced and checked against Deovandski's four examples), and made the smaller `web/` copies (resized only). (A hex map the AI generated earlier was rejected and is not in the repo.)",
   "t": "Escreveu o README. Contou os círculos de cada rota para a tabela de distâncias (um script achou os círculos, depois cada rota foi traçada e conferida com os quatro exemplos de Deovandski), e fez as cópias menores em `web/` (só redimensionadas). (Um mapa hexagonal que a IA gerou antes foi rejeitado e não está no repositório.)"
+ },
+ "db6963675c0b": {
+  "en": "**Designed and coded by the AI:** the layout and look, and all the code (Markdown pages, search, dice tray, calculators, the travel map viewer and route finder, the code that places the lore site's world map and Time Keeper on these pages, the city views' dialog, the installable app and offline support, travel planner, fight and party trackers, campaign tracker, bestiary, random tables, saving and loading). The tools read stat blocks, encounter tables, quests and the Inside Job tables straight from the Markdown. For people entries without their own AC and HP, the site uses the 5e SRD block the entry names (Bandit, Veteran, Spy and so on). The site's own text (menus, help, labels) is AI-written.",
+  "t": "**Criado e programado pela IA:** o layout e o visual, e todo o código (páginas em Markdown, busca, bandeja de dados, calculadoras, o visualizador do mapa de viagem e o localizador de rotas, o código que põe o mapa-múndi e o Time Keeper do site de lore nestas páginas, o diálogo das vistas das cidades, o aplicativo instalável e o uso offline, o planejador de viagens, o acompanhamento de lutas e do grupo, o acompanhamento da campanha, o bestiário, as tabelas aleatórias, salvar e carregar). As ferramentas leem as fichas de estatísticas, as tabelas de encontros, as missões e as tabelas do Trabalho Interno direto do Markdown. Para as entradas de pessoas sem AC e HP próprios, o site usa a ficha do SRD de 5e que a entrada cita (Bandit, Veteran, Spy e assim por diante). O texto do próprio site (menus, ajuda, rótulos) foi escrito pela IA."
  },
  "dc5f4b9e640b": {
   "en": "**Designed and wrote** all 16 handouts (HTML/CSS layout and in-world text), and wrote the render script that makes the PDF and images. Image work was limited to cropping, scaling, removing white backgrounds and mirroring one image. Sample news stories, classifieds, the bandit note and some contract clauses are invented flavor, not canon.",

@@ -295,6 +295,10 @@
   "en": "Circles on this route, in order: {list}",
   "t": "الدوائر على هذا الطريق بالترتيب: {list}"
  },
+ "1be9d44b14b8": {
+  "en": "a village with no name yet",
+  "t": "قرية بلا اسم بعد"
+ },
  "1c037f803608": {
   "en": "Search rules, lore, creatures",
   "t": "ابحث في القواعد وعالم القصة والمخلوقات"
@@ -383,6 +387,10 @@
   "en": "Build, device, network and translation details for this site, typed out like an old computer terminal.",
   "t": "تفاصيل البناء والجهاز والشبكة والترجمة لهذا الموقع، تُطبع كما في طرفية حاسوب قديمة."
  },
+ "250b5eca478f": {
+  "en": "Your pins:",
+  "t": "دبابيسك:"
+ },
  "254143d8f752": {
   "en": "Clear every circle marked as traveled?",
   "t": "أتمسح كل الدوائر المعلَّمة كأنها قُطعت؟"
@@ -434,6 +442,10 @@
  "27be80977c16": {
   "en": "Add the adventurers who signed up on the <b>Party</b> page (pre-mades load in one click).",
   "t": "أضف المغامرين المسجلين في صفحة <b>المجموعة</b> (الجاهزون يُحمَّلون بنقرة واحدة)."
+ },
+ "27ff8bfff70f": {
+  "en": "Ways out",
+  "t": "المخارج"
  },
  "2818ac2cea31": {
   "en": "Dangerous places: Bahyum's Castle Mood, Hifuna exposure, the desert, the caverns.",
@@ -499,6 +511,10 @@
   "en": "a cantrip ring",
   "t": "خاتم تعويذة بسيطة"
  },
+ "2b9f720630a5": {
+  "en": "{place}, seen from above",
+  "t": "{place} من الأعلى"
+ },
  "2bc9766a1efc": {
   "en": "{n} encounters",
   "t": "{n} لقاءات"
@@ -506,6 +522,10 @@
  "2c207de27d66": {
   "en": "Standard",
   "t": "عادية"
+ },
+ "2c31773f3c3f": {
+  "en": "Delete",
+  "t": "حذف"
  },
  "2cc8e161aa88": {
   "en": "High",
@@ -631,6 +651,14 @@
   "en": "{n} aquamarines",
   "t": "{n} أكوامارين"
  },
+ "33aa8759050a": {
+  "en": "Scientist",
+  "t": "عالِم"
+ },
+ "343bba9f897b": {
+  "en": "See a city, kingdom or village from above, with its spots numbered and its ways out. Turn the numbers off to show the picture at the table.",
+  "t": "شاهد مدينة أو مملكة أو قرية من الأعلى، بنقاطها المرقّمة ومخارجها. أخفِ الأرقام لتعرض الصورة على الطاولة."
+ },
  "344e5851e8d7": {
   "en": "Cargo value:",
   "t": "قيمة الحمولة:"
@@ -678,6 +706,10 @@
  "3883b472c136": {
   "en": "Open the printable PDF",
   "t": "افتح ملف PDF القابل للطباعة"
+ },
+ "389cfac0ca69": {
+  "en": "Moneylender",
+  "t": "مُقرض أموال"
  },
  "38bef1a3e0d9": {
   "en": "Pick a quest from the <a href=\"{board}\">quest board</a> and post a <a href=\"#/t/handouts\">Party Wanted</a> sign-up.",
@@ -731,6 +763,10 @@
   "en": "My West March",
   "t": "ويست مارش الخاصة بي"
  },
+ "3c2331204fc7": {
+  "en": "Open the view",
+  "t": "افتح المشهد"
+ },
  "3c4302189c1f": {
   "en": "Dangerous trip: one more encounter number on every circle (slow country, night, loud or smelly party, valuable cargo)",
   "t": "رحلة خطرة: رقم مواجهة إضافي على كل دائرة (أرض بطيئة، ليل، مجموعة صاخبة أو كريهة الرائحة، حمولة ثمينة)"
@@ -742,6 +778,10 @@
  "3c46db3d64a0": {
   "en": "Travel without math",
   "t": "سفر بلا حسابات"
+ },
+ "3c572e8c9375": {
+  "en": "Trader",
+  "t": "تاجر"
  },
  "3c6104f86050": {
   "en": "A circle is a stage of the road (a stop or a leg), not a fixed distance: that's why you pick its days.",
@@ -762,6 +802,10 @@
  "3e6b78d7874f": {
   "en": "Player",
   "t": "لاعب"
+ },
+ "3e9fa7c4674a": {
+  "en": "Food stall",
+  "t": "كشك طعام"
  },
  "3eda1a90e022": {
   "en": "The Castle Mood follows this date, unless you set it another way.",
@@ -799,6 +843,14 @@
   "en": "Start at the embassy, run the trip shift by shift, and end with the party back somewhere safe.",
   "t": "ابدأ في السفارة، وأدِر الرحلة وردية بوردية، وانتهِ والمجموعة عائدة إلى مكان آمن."
  },
+ "438bdebde806": {
+  "en": "Landmark",
+  "t": "معلم"
+ },
+ "43970595c359": {
+  "en": "In DM mode you can put your own pins and notes on a view, for encounters and secrets. They’re saved in this browser with your campaign, and player mode never shows them.",
+  "t": "في وضع مدير اللعبة يمكنك وضع دبابيسك وملاحظاتك على المشهد، للمواجهات والأسرار. تُحفظ في هذا المتصفح مع حملتك، ولا يعرضها وضع اللاعب أبدًا."
+ },
  "43d4617a1162": {
   "en": "Ready",
   "t": "جاهز"
@@ -823,6 +875,10 @@
   "en": "no patrol today.",
   "t": "لا دورية اليوم."
  },
+ "45451436170b": {
+  "en": "Restaurant",
+  "t": "مطعم"
+ },
  "45694f7c975e": {
   "en": "Maps & handouts",
   "t": "الخرائط والمطبوعات"
@@ -838,6 +894,10 @@
  "45f98c37c515": {
   "en": "Length",
   "t": "الطول"
+ },
+ "46b2d525a804": {
+  "en": "Hidden from players.",
+  "t": "مخفية عن اللاعبين."
  },
  "470e9f63b371": {
   "en": "Long rest: HP restored, SP back (proficiency bonus + 1), −1 exhaustion.",
@@ -878,6 +938,10 @@
  "49e40318c7a0": {
   "en": "the trip",
   "t": "الرحلة"
+ },
+ "4a01ffb02ade": {
+  "en": "Camp",
+  "t": "مخيم"
  },
  "4a4448155dee": {
   "en": "Law, treaties & embassies",
@@ -1143,6 +1207,10 @@
   "en": "Open in {page}",
   "t": "افتح في {page}"
  },
+ "59fd8af93317": {
+  "en": "This view couldn’t load. Try again with a connection.",
+  "t": "تعذّر تحميل هذا المشهد. حاول مجددًا عند توفر الاتصال."
+ },
  "59fe8c74da36": {
   "en": "Open the map",
   "t": "افتح الخريطة"
@@ -1215,6 +1283,10 @@
   "en": "Random tables",
   "t": "جداول عشوائية"
  },
+ "5d257df5c300": {
+  "en": "Tailor",
+  "t": "خيّاط"
+ },
  "5d53ddc453c5": {
   "en": "Morning",
   "t": "الصباح"
@@ -1226,6 +1298,14 @@
  "5e5b93f1cec8": {
   "en": "From the map",
   "t": "من الخريطة"
+ },
+ "5eb92857c293": {
+  "en": "A draft: the author hasn’t approved this layout yet.",
+  "t": "مسودة: لم يوافق المؤلف على هذا المخطط بعد."
+ },
+ "5ef5d85180bb": {
+  "en": "Spots",
+  "t": "النقاط"
  },
  "5fc3f2710731": {
   "en": "Add a faction or guild",
@@ -1274,6 +1354,10 @@
  "634220418eb5": {
   "en": "Danger level for this circle",
   "t": "مستوى خطر هذه الدائرة"
+ },
+ "63855acaec0e": {
+  "en": "Trail",
+  "t": "درب"
  },
  "6415212afd5e": {
   "en": "Add to the fight",
@@ -1434,6 +1518,10 @@
  "6feb36f59063": {
   "en": "Every shift that needs a roll already has one.",
   "t": "كل وردية تحتاج إلى رمية لديها رمية بالفعل."
+ },
+ "70877bcdc195": {
+  "en": "Spots marked * were placed by guess.",
+  "t": "النقاط المعلَّمة بـ * وُضعت بالتخمين."
  },
  "70a8b67b4737": {
   "en": "The shared world: today's date, Bahyum's Castle Mood, the Inside Job Heat, faction reputation and the session log.",
@@ -1599,6 +1687,10 @@
   "en": "Hash",
   "t": "هاش"
  },
+ "7cf5390f0cb9": {
+  "en": "Delete this pin and its notes?",
+  "t": "حذف هذا الدبوس وملاحظاته؟"
+ },
  "7d420386e7da": {
   "en": "They look wrong: bigger, patchy, lopsided. Hash.",
   "t": "منظرها غير طبيعي: أكبر، شعرها متقطع، أجسامها غير متناظرة. إنها هاش."
@@ -1667,6 +1759,10 @@
   "en": "Death, revival and debt, and how factions remember the party.",
   "t": "الموت والإحياء والدين، وكيف تتذكر الفصائل المجموعة."
  },
+ "8206d70376af": {
+  "en": "City views saved for offline use",
+  "t": "حُفظت مشاهد المدن للاستخدام دون اتصال"
+ },
  "82494c4e2e68": {
   "en": "(done)",
   "t": "(تم)"
@@ -1727,9 +1823,17 @@
   "en": "This page stays in English: it's the license's legal text, and the English version is the one that counts.",
   "t": "تبقى هذه الصفحة بالإنجليزية: إنها النص القانوني للترخيص، والنسخة الإنجليزية هي المعتمدة."
  },
+ "84d5037dec80": {
+  "en": "Save every city view for offline use ({n} MB)",
+  "t": "احفظ كل المشاهد للاستخدام دون اتصال ({n} MB)"
+ },
  "84f975b8a00c": {
   "en": "New here?",
   "t": "جديد هنا؟"
+ },
+ "8586cf4b718c": {
+  "en": "Gate",
+  "t": "بوابة"
  },
  "85f73071767b": {
   "en": "Plan trips circle by circle, roll events, run fights, track the party, the Castle Mood and every faction.",
@@ -1742,6 +1846,10 @@
  "864e3055cb78": {
   "en": "Current HP",
   "t": "HP الحالية"
+ },
+ "86f1d5c96775": {
+  "en": "New pin",
+  "t": "دبوس جديد"
  },
  "86f987d184bb": {
   "en": "6pm–12am",
@@ -1767,6 +1875,10 @@
   "en": "{done} of {all} on this route",
   "t": "{done} من {all} على هذا الطريق"
  },
+ "88c57c389ef7": {
+  "en": "Press the picture where the pin goes. With a keyboard, move the picture and press Enter to put it in the middle.",
+  "t": "اضغط على الصورة حيث تريد وضع الدبوس. وبلوحة المفاتيح، حرّك الصورة واضغط Enter لوضعه في الوسط."
+ },
  "890f19ee4f2b": {
   "en": "The Vraki West March travel map: the world map with coloured circles along the roads and sea lanes between places",
   "t": "خريطة السفر في Vraki West March: خريطة العالم وعليها دوائر ملوّنة على طول الطرق والممرات البحرية بين الأماكن"
@@ -1782,6 +1894,10 @@
  "89c2a7e50b97": {
   "en": "goods from the cargo",
   "t": "بضائع من الحمولة"
+ },
+ "8a4723e16ac4": {
+  "en": "Show my pins",
+  "t": "أظهر دبابيسي"
  },
  "8acc003f9a4a": {
   "en": "Trip {n}",
@@ -1894,6 +2010,10 @@
  "91ffc9e01195": {
   "en": "Today's real date",
   "t": "تاريخ اليوم الحقيقي"
+ },
+ "920dc8e7a39d": {
+  "en": "Workshop",
+  "t": "ورشة"
  },
  "9284be5ac4ed": {
   "en": "By boat",
@@ -2035,9 +2155,17 @@
   "en": "{month} {day}, {year} A.G.",
   "t": "{day} {month}، {year} A.G."
  },
+ "9f0f58afa4bc": {
+  "en": "City view",
+  "t": "مشهد المدينة"
+ },
  "9f6869c21c40": {
   "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
   "t": "على iPhone أو iPad: اضغط مشاركة، ثم إضافة إلى الشاشة الرئيسية."
+ },
+ "9fa099996651": {
+  "en": "Dock",
+  "t": "مرسى"
  },
  "9fc23c1779af": {
   "en": "Get to know the world",
@@ -2062,6 +2190,10 @@
  "a11c9367021d": {
   "en": "Post a <b>Party Wanted</b> sign-up so others can join.",
   "t": "علّق ورقة <b>مطلوب فريق</b> لينضم الآخرون."
+ },
+ "a137e0b670ba": {
+  "en": "Add a pin",
+  "t": "أضف دبوسًا"
  },
  "a145238b6d72": {
   "en": "This replaces the circles and clears this trip's events. Go ahead?",
@@ -2227,6 +2359,10 @@
   "en": "Make your adventurer",
   "t": "اصنع مغامرك"
  },
+ "a98d8162a7e2": {
+  "en": "Pier",
+  "t": "رصيف"
+ },
  "a9ff71a9ef79": {
   "en": "Start over? This clears trips, the party, campaign tracking and characters saved in this browser. Download a save file first if you want a backup.",
   "t": "البدء من جديد؟ سيُمحى ما هو محفوظ في هذا المتصفح من رحلات ومجموعة وسجلات الحملة والشخصيات. نزّل ملف حفظ أولًا إن أردت نسخة احتياطية."
@@ -2318,6 +2454,10 @@
  "b1bc0b460618": {
   "en": "This page can spoil surprises. If you're running the game, switch to DM mode.",
   "t": "قد تكشف هذه الصفحة مفاجآت. إن كنت تدير اللعبة، فانتقل إلى وضع مدير اللعبة."
+ },
+ "b20b6e01ac87": {
+  "en": "Road to {place}",
+  "t": "طريق إلى {place}"
  },
  "b234376db19b": {
   "en": "Player rules",
@@ -2447,6 +2587,10 @@
   "en": "Look up the creatures you'll need in the bestiary.",
   "t": "ابحث في معجم المخلوقات عن المخلوقات التي ستحتاجها."
  },
+ "bb8add1af429": {
+  "en": "Market",
+  "t": "سوق"
+ },
  "bc14ce1f16c1": {
   "en": "{n} nari stones",
   "t": "{n} أحجار ناري"
@@ -2575,6 +2719,10 @@
   "en": "Trip",
   "t": "الرحلة"
  },
+ "c4f8313a595b": {
+  "en": "A home",
+  "t": "منزل"
+ },
  "c512e926c921": {
   "en": "Person",
   "t": "شخص"
@@ -2611,6 +2759,10 @@
   "en": "Amethysts",
   "t": "أميثيست"
  },
+ "c6837eac3171": {
+  "en": "Tribe hut",
+  "t": "كوخ القبيلة"
+ },
  "c68ea525cb56": {
   "en": "{n} sapphire",
   "t": "{n} سافاير"
@@ -2622,6 +2774,10 @@
  "c719515cbd2f": {
   "en": "Pick your in-world year (default: the 1040s A.G.) and who's alive.",
   "t": "اختر سنتك داخل العالم (الافتراضي: أربعينيات القرن الحادي عشر A.G.) ومن لا يزال حيًّا."
+ },
+ "c77df47863bd": {
+  "en": "Boat lane",
+  "t": "ممر القوارب"
  },
  "c78028284d74": {
   "en": "Tier {roman}",
@@ -2731,6 +2887,10 @@
   "en": "Nothing happens. Describe the scenery, or the food.",
   "t": "لا يحدث شيء. صِف المنظر، أو الطعام."
  },
+ "ce58839d29ca": {
+  "en": "DM pins",
+  "t": "دبابيس مدير اللعبة"
+ },
  "cea2b18d5c7f": {
   "en": "Name",
   "t": "الاسم"
@@ -2827,6 +2987,10 @@
   "en": "Travel and quest deadline",
   "t": "السفر ومهلة المهمة"
  },
+ "d74d3895ec60": {
+  "en": "Trail to {place}",
+  "t": "درب إلى {place}"
+ },
  "d7f40010a78e": {
   "en": "Days a circle (the DM’s pace)",
   "t": "أيام لكل دائرة (إيقاع مدير اللعبة)"
@@ -2866,6 +3030,10 @@
  "da621eb881b1": {
   "en": "Dark",
   "t": "داكن"
+ },
+ "db8f728ca6f7": {
+  "en": "City views",
+  "t": "مشاهد المدن"
  },
  "dbdd22cf4b3a": {
   "en": "No entries yet.",
@@ -2955,6 +3123,10 @@
   "en": "HP now / notes",
   "t": "HP الآن / ملاحظات"
  },
+ "e2f12e2e8ecd": {
+  "en": "Cancel",
+  "t": "إلغاء"
+ },
  "e33449a8c2ea": {
   "en": "The world at a glance",
   "t": "العالم في لمحة"
@@ -3011,6 +3183,10 @@
   "en": "Filter",
   "t": "تصفية"
  },
+ "e676c97f5d3a": {
+  "en": "Move",
+  "t": "نقل"
+ },
  "e75220723f0c": {
   "en": "standard",
   "t": "عادية"
@@ -3047,6 +3223,10 @@
   "en": "Players drive a West March. Before a session, agree on a quest with whoever's free and tell the DM so they can prepare.",
   "t": "اللاعبون يقودون ويست مارش. قبل الجلسة، اتفقوا على مهمة مع من هو متفرغ وأخبروا مدير اللعبة ليستعد."
  },
+ "e9d6874b6988": {
+  "en": "Boat to {place}",
+  "t": "قارب إلى {place}"
+ },
  "ea7972ec280c": {
   "en": "The Inside Job",
   "t": "العمل من الداخل"
@@ -3082,6 +3262,10 @@
  "edf860e1b012": {
   "en": "Download a save file now and then as a backup.",
   "t": "نزّل ملف حفظ من حين لآخر كنسخة احتياطية."
+ },
+ "ee3125d44591": {
+  "en": "Show the numbers",
+  "t": "أظهر الأرقام"
  },
  "ee41d8fc4331": {
   "en": "Circles to go",
@@ -3167,9 +3351,17 @@
   "en": "The world",
   "t": "العالم"
  },
+ "f5626b64b8da": {
+  "en": "Cities and kingdoms",
+  "t": "المدن والممالك"
+ },
  "f5aea10a8548": {
   "en": "To",
   "t": "إلى"
+ },
+ "f6191fc1667a": {
+  "en": "Lighthouse",
+  "t": "منارة"
  },
  "f61f4bfd5f1c": {
   "en": "Your pick stays until you hand it back to a date.",
