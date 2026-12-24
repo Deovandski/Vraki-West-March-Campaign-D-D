@@ -579,6 +579,10 @@
   "en": "Darfaries \"dungeon party\" crawling out of a tunnel, drunk and challenging anyone",
   "t": "一群达尔法里斯的“地牢派对”从隧道里爬出来，喝醉了，见谁挑战谁"
  },
+ "a24f679654b2": {
+  "en": "Use the region the party is crossing, whatever the road's own table: every road circle has one on the lore map, from the zone it stands in (the first circles out of Forway are The Plains, wherever the road goes). On a circle of the **desert's edge** (the yellow circles out of Flatland and Sundeath, and the road from Sundeath to Midridge, round the golden open desert on the travel map), use The Desert's Edge, whatever the road's own table. On the water it's the same: a deep blue circle (the sea) uses Sea & Islands, a teal circle (a lake or a river) uses Lakes & Rivers, and a deep green circle (the Cruro swamps) uses Cruro Swamps & Sanbi Coast, whatever the road's own table. The travel planner does this for you. The tables follow the lore's own regions (the Regions layer of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/), and its Water regions), and each lists only creatures that live there, from its **Fauna, Flora and Beasts** layer. The bandit rows follow the **Factions** layer. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.",
+  "t": "使用队伍正在穿越的地区，不管道路自己的表是什么：道路上的每个圈在世界观地图上都有自己的地区，由它所在的区域决定（从福威出来的头几个圈是“平原”，不管道路通向哪里）。在**沙漠边缘**的圈上（旅行地图上围着金色开阔沙漠、从弗拉特兰和桑德斯延伸出来的黄色圈，以及从桑德斯到米德里奇的路），不管道路自己的表是什么，都用“沙漠边缘”。水上也一样：深蓝色的圈（海）用“海洋与岛屿”，青绿色的圈（湖或河）用“湖泊与河流”，深绿色的圈（克鲁罗沼泽）用“克鲁罗沼泽与桑比海岸”，不管道路自己的表是什么。旅行计划会替你做这件事。这些表依照世界观自己的区域（世界观网站[互动世界地图](https://www.husbandoutworld.com/lore/map/)的“区域”图层及其水域），每张表只列出住在那里的生物，来自它的**动物、植物与魔兽**图层。强盗的行依照**派系**图层。数据卡在[数据卡](Stat%20Blocks)里。数量请按队伍调整。"
+ },
  "a37cc44ab2bd": {
   "en": "The Desert's Edge",
   "t": "沙漠边缘"
@@ -754,10 +758,6 @@
  "de416f849404": {
   "en": "**Long trips:** roll **once per circle** instead of per shift. The DM's knob again.",
   "t": "**长途旅行：** 改为**每个圈掷一次**，而不是每个时段。又是DM的旋钮。"
- },
- "e140c9659564": {
-  "en": "Use the region the party is crossing. On a circle of the **desert's edge** (the yellow circles out of Flatland and Sundeath, and the road from Sundeath to Midridge, round the golden open desert on the travel map), use The Desert's Edge, whatever the road's own table. On the water it's the same: a deep blue circle (the sea) uses Sea & Islands, a teal circle (a lake or a river) uses Lakes & Rivers, and a deep green circle (the Cruro swamps) uses Cruro Swamps & Sanbi Coast, whatever the road's own table. The travel planner does this for you. The tables follow the lore's own regions (the Regions layer of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/), and its Water regions), and each lists only creatures that live there, from its **Fauna, Flora and Beasts** layer. The bandit rows follow the **Factions** layer. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.",
-  "t": "使用队伍正在穿越的地区。在**沙漠边缘**的圈上（旅行地图上围着金色开阔沙漠、从弗拉特兰和桑德斯延伸出来的黄色圈，以及从桑德斯到米德里奇的路），不管道路自己的表是什么，都用“沙漠边缘”。水上也一样：深蓝色的圈（海）用“海洋与岛屿”，青绿色的圈（湖或河）用“湖泊与河流”，深绿色的圈（克鲁罗沼泽）用“克鲁罗沼泽与桑比海岸”，不管道路自己的表是什么。旅行计划会替你做这件事。这些表依照世界观自己的区域（世界观网站[互动世界地图](https://www.husbandoutworld.com/lore/map/)的“区域”图层及其水域），每张表只列出住在那里的生物，来自它的**动物、植物与魔兽**图层。强盗的行依照**派系**图层。数据卡在[数据卡](Stat%20Blocks)里。数量请按队伍调整。"
  },
  "e1cfbf6c6b76": {
   "en": "A Winga flock overhead; they remember faces",

@@ -579,6 +579,10 @@
   "en": "Darfaries \"dungeon party\" crawling out of a tunnel, drunk and challenging anyone",
   "t": "터널에서 기어 나온, 술에 취해 아무에게나 도전하는 다르파리에스 ‘던전 파티’"
  },
+ "a24f679654b2": {
+  "en": "Use the region the party is crossing, whatever the road's own table: every road circle has one on the lore map, from the zone it stands in (the first circles out of Forway are The Plains, wherever the road goes). On a circle of the **desert's edge** (the yellow circles out of Flatland and Sundeath, and the road from Sundeath to Midridge, round the golden open desert on the travel map), use The Desert's Edge, whatever the road's own table. On the water it's the same: a deep blue circle (the sea) uses Sea & Islands, a teal circle (a lake or a river) uses Lakes & Rivers, and a deep green circle (the Cruro swamps) uses Cruro Swamps & Sanbi Coast, whatever the road's own table. The travel planner does this for you. The tables follow the lore's own regions (the Regions layer of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/), and its Water regions), and each lists only creatures that live there, from its **Fauna, Flora and Beasts** layer. The bandit rows follow the **Factions** layer. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.",
+  "t": "길 자체의 표가 무엇이든 일행이 지나는 지역의 표를 쓴다: 길의 서클마다 세계관 지도에서 그 서클이 놓인 구역에 따라 정해진 지역이 있다(포웨이에서 나오는 처음 몇 서클은 길이 어디로 가든 ‘평원’이다). **사막 가장자리**의 서클(여행 지도에서 금색의 트인 사막을 둘러싼, 플랫랜드와 선데스에서 나오는 노란 서클과 선데스에서 미드리지로 가는 길)에서는 길 자체의 표가 무엇이든 ‘사막 가장자리’를 쓴다. 물 위에서도 마찬가지다: 짙은 파랑 서클(바다)은 ‘바다와 섬’, 청록 서클(호수나 강)은 ‘호수와 강’, 짙은 초록 서클(크루로 늪)은 ‘크루로 늪과 산비 해안’을, 길 자체의 표가 무엇이든 쓴다. 여행 계획이 대신 해 준다. 표는 세계관 자체의 지역(세계관 사이트 [인터랙티브 세계 지도](https://www.husbandoutworld.com/lore/map/)의 지역 레이어와 그 수역)을 따르며, 각 표에는 **동물, 식물, 마수** 레이어에서 그곳에 사는 생물만 나온다. 산적 줄은 **파벌** 레이어를 따른다. 능력치는 [능력치](Stat%20Blocks)에 있다. 숫자는 일행에 맞춰 조절하라."
+ },
  "a37cc44ab2bd": {
   "en": "The Desert's Edge",
   "t": "사막 가장자리"
@@ -754,10 +758,6 @@
  "de416f849404": {
   "en": "**Long trips:** roll **once per circle** instead of per shift. The DM's knob again.",
   "t": "**긴 여행:** 시간대마다가 아니라 **서클마다 한 번** 굴린다. 이것도 DM의 다이얼이다."
- },
- "e140c9659564": {
-  "en": "Use the region the party is crossing. On a circle of the **desert's edge** (the yellow circles out of Flatland and Sundeath, and the road from Sundeath to Midridge, round the golden open desert on the travel map), use The Desert's Edge, whatever the road's own table. On the water it's the same: a deep blue circle (the sea) uses Sea & Islands, a teal circle (a lake or a river) uses Lakes & Rivers, and a deep green circle (the Cruro swamps) uses Cruro Swamps & Sanbi Coast, whatever the road's own table. The travel planner does this for you. The tables follow the lore's own regions (the Regions layer of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/), and its Water regions), and each lists only creatures that live there, from its **Fauna, Flora and Beasts** layer. The bandit rows follow the **Factions** layer. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.",
-  "t": "일행이 지나는 지역의 표를 쓴다. **사막 가장자리**의 서클(여행 지도에서 금색의 트인 사막을 둘러싼, 플랫랜드와 선데스에서 나오는 노란 서클과 선데스에서 미드리지로 가는 길)에서는 길 자체의 표가 무엇이든 ‘사막 가장자리’를 쓴다. 물 위에서도 마찬가지다: 짙은 파랑 서클(바다)은 ‘바다와 섬’, 청록 서클(호수나 강)은 ‘호수와 강’, 짙은 초록 서클(크루로 늪)은 ‘크루로 늪과 산비 해안’을, 길 자체의 표가 무엇이든 쓴다. 여행 계획이 대신 해 준다. 표는 세계관 자체의 지역(세계관 사이트 [인터랙티브 세계 지도](https://www.husbandoutworld.com/lore/map/)의 지역 레이어와 그 수역)을 따르며, 각 표에는 **동물, 식물, 마수** 레이어에서 그곳에 사는 생물만 나온다. 산적 줄은 **파벌** 레이어를 따른다. 능력치는 [능력치](Stat%20Blocks)에 있다. 숫자는 일행에 맞춰 조절하라."
  },
  "e1cfbf6c6b76": {
   "en": "A Winga flock overhead; they remember faces",

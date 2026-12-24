@@ -247,10 +247,6 @@
   "en": "Freeish",
   "t": "フリーイッシュ"
  },
- "7189e6a18c30": {
-  "en": "How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country. The open Gandew desert's circles are golden; the yellow circles round it, out of Flatland and Sundeath and on the road from Sundeath to Midridge, are the desert's edge, where you roll The Desert's Edge whatever the road's table (Deovandski, 2026-12-22; the travel planner does it for you). Where two roads join the same places, the longer one names a place it passes in brackets: Triangle to Endlessfog is 15 circles on the northern lane, or 17 by Sandwich. Players pick where they're going, not the road; the website takes the fewest circles.",
-  "t": "地図の道や航路ごとのサークルの数。いくつかの場所を通る旅では、区間を足す（フォーウェイ → サンビ → クルロは6 + 10 = 16サークル）。遭遇表は、[イベントと遭遇](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md)のどの表でロールするかの目安で、旅が別の土地に入ったら切り替える。開けたガンデュー砂漠のサークルは金色。それを囲む、フラットランドとサンデスから出る、またサンデスからミッドリッジへの道にある黄色いサークルは砂漠の端で、道の表にかかわらず「砂漠の端」でロールする（Deovandski、2026-12-22。旅のプランナーは自動でやってくれる）。二つの道が同じ場所を結ぶところでは、長いほうに通る場所の名前をかっこで添える：トライアングルからエンドレスフォグは北の航路で15サークル、サンドイッチ経由で17。プレイヤーが選ぶのは道ではなく行き先で、ウェブサイトはサークルのいちばん少ないほうを使う。"
- },
  "71c706a2454c": {
   "en": "Fuhrair",
   "t": "フライア"
@@ -406,6 +402,10 @@
  "b84d62d2586b": {
   "en": "The West March travel map",
   "t": "ウェストマーチの旅の地図"
+ },
+ "b9ada1d39d2f": {
+  "en": "How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country (the travel planner does, circle by circle, from the lore map's zones). The open Gandew desert's circles are golden; the yellow circles round it, out of Flatland and Sundeath and on the road from Sundeath to Midridge, are the desert's edge, where you roll The Desert's Edge whatever the road's table (Deovandski, 2026-12-22; the travel planner does it for you). Where two roads join the same places, the longer one names a place it passes in brackets: Triangle to Endlessfog is 15 circles on the northern lane, or 17 by Sandwich. Players pick where they're going, not the road; the website takes the fewest circles.",
+  "t": "地図の道や航路ごとのサークルの数。いくつかの場所を通る旅では、区間を足す（フォーウェイ → サンビ → クルロは6 + 10 = 16サークル）。遭遇表は、[イベントと遭遇](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md)のどの表でロールするかの目安で、旅が別の土地に入ったら切り替える（旅のプランナーは、世界観地図のゾーンをもとに、サークルごとに切り替えてくれる）。開けたガンデュー砂漠のサークルは金色。それを囲む、フラットランドとサンデスから出る、またサンデスからミッドリッジへの道にある黄色いサークルは砂漠の端で、道の表にかかわらず「砂漠の端」でロールする（Deovandski、2026-12-22。旅のプランナーは自動でやってくれる）。二つの道が同じ場所を結ぶところでは、長いほうに通る場所の名前をかっこで添える：トライアングルからエンドレスフォグは北の航路で15サークル、サンドイッチ経由で17。プレイヤーが選ぶのは道ではなく行き先で、ウェブサイトはサークルのいちばん少ないほうを使う。"
  },
  "bbeeed41a1f0": {
   "en": "**Each circle is 1, 2 or 3 days of travel. The DM chooses**, trip by trip, to make the journey shorter or longer. Forway to Sanbi is 6 circles: 6 days at Fast, 12 at Standard, 18 at Slow.",

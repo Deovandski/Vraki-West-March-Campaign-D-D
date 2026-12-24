@@ -247,10 +247,6 @@
   "en": "Freeish",
   "t": "فريئيش"
  },
- "7189e6a18c30": {
-  "en": "How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country. The open Gandew desert's circles are golden; the yellow circles round it, out of Flatland and Sundeath and on the road from Sundeath to Midridge, are the desert's edge, where you roll The Desert's Edge whatever the road's table (Deovandski, 2026-12-22; the travel planner does it for you). Where two roads join the same places, the longer one names a place it passes in brackets: Triangle to Endlessfog is 15 circles on the northern lane, or 17 by Sandwich. Players pick where they're going, not the road; the website takes the fewest circles.",
-  "t": "كم دائرة يستغرق كل طريق أو ممر بحري على الخريطة. لرحلة عبر عدة أماكن، اجمع المقاطع (فورواي ← سانبي ← كرورو هي 6 + 10 = 16 دائرة). وجدول اللقاءات اقتراح لأي جدول من [الأحداث واللقاءات](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) ترمي عليه؛ بدّله حين تدخل الرحلة أرضًا أخرى. دوائر صحراء غانديو المفتوحة ذهبية؛ والدوائر الصفراء حولها، الخارجة من فلاتلاند وصنديث وعلى الطريق من صنديث إلى ميدريدج، هي حافة الصحراء، حيث ترمي على «حافة الصحراء» أيًّا كان جدول الطريق (Deovandski، 2026-12-22؛ ومخطط السفر يفعل ذلك عنك). وحيث يصل طريقان بين المكانين نفسيهما، يذكر الأطول بين قوسين مكانًا يمر به: ترايانغل إلى إندلس فوغ 15 دائرة على الممر الشمالي، أو 17 عبر ساندويتش. يختار اللاعبون وجهتهم، لا الطريق؛ والموقع يأخذ الأقل دوائر."
- },
  "71c706a2454c": {
   "en": "Fuhrair",
   "t": "فورير"
@@ -406,6 +402,10 @@
  "b84d62d2586b": {
   "en": "The West March travel map",
   "t": "خريطة السفر في ويست مارش"
+ },
+ "b9ada1d39d2f": {
+  "en": "How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country (the travel planner does, circle by circle, from the lore map's zones). The open Gandew desert's circles are golden; the yellow circles round it, out of Flatland and Sundeath and on the road from Sundeath to Midridge, are the desert's edge, where you roll The Desert's Edge whatever the road's table (Deovandski, 2026-12-22; the travel planner does it for you). Where two roads join the same places, the longer one names a place it passes in brackets: Triangle to Endlessfog is 15 circles on the northern lane, or 17 by Sandwich. Players pick where they're going, not the road; the website takes the fewest circles.",
+  "t": "كم دائرة يستغرق كل طريق أو ممر بحري على الخريطة. لرحلة عبر عدة أماكن، اجمع المقاطع (فورواي ← سانبي ← كرورو هي 6 + 10 = 16 دائرة). وجدول اللقاءات اقتراح لأي جدول من [الأحداث واللقاءات](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) ترمي عليه؛ بدّله حين تدخل الرحلة أرضًا أخرى (ومخطط السفر يفعل ذلك، دائرةً دائرةً، وفق نطاقات خريطة عالم القصة). دوائر صحراء غانديو المفتوحة ذهبية؛ والدوائر الصفراء حولها، الخارجة من فلاتلاند وصنديث وعلى الطريق من صنديث إلى ميدريدج، هي حافة الصحراء، حيث ترمي على «حافة الصحراء» أيًّا كان جدول الطريق (Deovandski، 2026-12-22؛ ومخطط السفر يفعل ذلك عنك). وحيث يصل طريقان بين المكانين نفسيهما، يذكر الأطول بين قوسين مكانًا يمر به: ترايانغل إلى إندلس فوغ 15 دائرة على الممر الشمالي، أو 17 عبر ساندويتش. يختار اللاعبون وجهتهم، لا الطريق؛ والموقع يأخذ الأقل دوائر."
  },
  "bbeeed41a1f0": {
   "en": "**Each circle is 1, 2 or 3 days of travel. The DM chooses**, trip by trip, to make the journey shorter or longer. Forway to Sanbi is 6 circles: 6 days at Fast, 12 at Standard, 18 at Slow.",
