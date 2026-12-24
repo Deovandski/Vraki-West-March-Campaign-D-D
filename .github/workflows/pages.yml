@@ -72,6 +72,10 @@ jobs:
           get "$LORE/css/castle-mood.css" "$RAW/site/css/castle-mood.css" data/castle-mood.css "the Campaign page can't work out the Castle Mood; the DM picks it."
           get "$LORE/data/castle-mood.html" "" data/castle-mood.html "the Campaign page can't work out the Castle Mood; the DM picks it."
 
+      - name: Take the city views from the lore site (every city, kingdom and village from above)
+        # Warns and never fails: without them the travel map page doesn't offer City views.
+        run: node tools/city-views.js
+
       - name: Refresh the bundled copy of the pages
         run: node site/build-snapshot.js
 

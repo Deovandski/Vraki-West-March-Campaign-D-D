@@ -6,7 +6,10 @@
    map (data/world-map.html), copied from www.husbandoutworld.com by the Pages workflow and never edited here.
    This page only drives it through its hooks: it rings the chosen route, marks traveled circles and shows the
    numbers. The road circles' numbers and roads come from the same place (data/world-map.json, issue #44). When
-   those files are missing, the page shows the campaign's own map picture in MapViewer instead. */
+   those files are missing, the page shows the campaign's own map picture in MapViewer instead.
+   City views: every city, kingdom and village from above (site/js/city-view.js), opened from a list here or from the
+   place's own panel on the map. The deploy copies them from the lore site (tools/city-views.js); without them the page
+   doesn't mention them. */
 (function () {
   "use strict";
   const VW = window.VW;
@@ -197,15 +200,72 @@
   // The LayerMap component's script and stylesheet, loaded the first time the map page opens (VW.loadOnce).
   const layerMap = () => VW.loadOnce("LayerMap", WORLD.js, WORLD.css);
 
+  /* ---------------- city views ---------------- */
+  // A spot with no name of its own shows what it is; a kind that isn't here shows as the data spells it.
+  const SPOTS = {
+    landmark: N_("Landmark"), workshop: N_("Workshop"), market: N_("Market"), dock: N_("Dock"), pier: N_("Pier"), lender: N_("Moneylender"),
+    "tribe-hut": N_("Tribe hut"), camp: N_("Camp"), inn: N_("Inn"), gate: N_("Gate"), trader: N_("Trader"), restaurant: N_("Restaurant"),
+    embassy: N_("Embassy"), scientist: N_("Scientist"), lighthouse: N_("Lighthouse"), home: N_("A home"), "food-stall": N_("Food stall"), tailor: N_("Tailor")
+  };
+  function wayOut(kind, place) {
+    if (!place) return kind === "boat" ? __("Boat lane") : kind === "trail" ? __("Trail") : __("Road");
+    return kind === "boat" ? __("Boat to {place}", { place }) : kind === "trail" ? __("Trail to {place}", { place }) : __("Road to {place}", { place });
+  }
+  const CV = window.CityView;
+  // The index of the city views (null when the deploy had none), with CityView told the names on the lore's map.
+  let viewsP = null;
+  function cityViews() {
+    if (!viewsP) {
+      viewsP = Promise.all([CV.ready(), world()]).then(([index, w]) => {
+        if (!index) { viewsP = null; return null; }
+        const by = new Map(((w && w.places) || []).map((p) => [p.id, p]));
+        const name = (id) => (by.has(id) ? nm(by.get(id).name) : /^unnamed-/.test(id) ? __("a village with no name yet") : id.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()));
+        CV.setup({
+          name, way: wayOut, viewer: viewerText(), kind: (k) => (SPOTS[k] ? __(SPOTS[k]) : k.replace(/-/g, " ")),
+          words: {
+            spots: __("Spots"), ways: __("Ways out"), numbers: __("Show the numbers"), look: __("Picture"), picture: __("{place}, seen from above"),
+            draft: __("A draft: the author hasn’t approved this layout yet."), guess: __("Spots marked * were placed by guess."),
+            close: __("Close"), error: __("This view couldn’t load. Try again with a connection.")
+          }
+        });
+        const list = index.views.map((v) => ({ id: v.id, name: name(v.id), city: !by.has(v.id) || by.get(v.id).kind === "city" }))
+          .sort((a, b) => a.name.localeCompare(b.name, VW.i18n.lang));
+        return { list, mb: Math.max(1, Math.round((index.bytes || 0) / 1048576)) };
+      });
+    }
+    return viewsP;
+  }
+  function cityViewsPanel(cv, picked) {
+    const group = (label, list) => (list.length ? `<optgroup label="${label}">${list.map((v) => `<option value="${esc(v.id)}"${v.id === picked ? " selected" : ""}>${esc(v.name)}</option>`).join("")}</optgroup>` : "");
+    return `<section class="city-views panel" aria-labelledby="cv-h">
+        <h2 id="cv-h">${__("City views")}</h2>
+        <p>${__("See a city, kingdom or village from above, with its spots numbered and its ways out. Turn the numbers off to show the picture at the table.")}</p>
+        <div class="frow">
+          <label class="f"><span class="f-label">${__("Place")}</span><select data-bind="cityView">${group(__("Cities and kingdoms"), cv.list.filter((v) => v.city))}${group(__("Villages"), cv.list.filter((v) => !v.city))}</select></label>
+          <button class="btn primary" data-action="cv-open">${__("Open the view")}</button>
+        </div>
+        <p><button class="btn quiet" data-pwa-save="${esc(CV.files().map(encPath).join("|"))}" data-pwa-saved="${__("City views saved for offline use")}">${__("Save every city view for offline use ({n} MB)", { n: cv.mb })}</button></p>
+      </section>`;
+  }
+  // The place's panel on the lore's map gets a button of its own. The map says when a panel is up ("layer-map:opened").
+  function cityViewButton(e) {
+    const { id, body } = e.detail || {};
+    if (!body || !CV.has(id)) return;
+    const p = document.createElement("p");
+    p.innerHTML = `<button type="button" class="btn primary" data-city-view="${esc(id)}">${__("City view")}</button>`;
+    body.insertBefore(p, [...body.children].find((x) => x.tagName === "H4") || null);
+  }
+
   VW.routes = { places, find, toCircles, describe, regionId, MAP, viewerText, world, fares, circleIds, attachDanger, dangerLevel };
   // The route picked on the travel map page.
   const picked = (data) => { const r = store.state.mapRoute; return find(data, r.from, r.to); };
 
   /* ---------------- the map page ---------------- */
   async function render(m) {
-    const [data, w] = await Promise.all([VW.content.data(), world()]);
+    const [data, w, cv] = await Promise.all([VW.content.data(), world(), cityViews()]);
     const s = store.state;
     s.mapRoute = s.mapRoute || { from: "Forway", to: "Sanbi" };
+    if (cv && !cv.list.some((v) => v.id === s.cityView)) s.cityView = cv.list.some((v) => v.id === "forway") ? "forway" : cv.list[0].id;
     const ps = places(data);
     const res = picked(data);
     const opt = (v) => ps.map((p) => `<option value="${esc(p)}"${same(p, v) ? " selected" : ""}>${esc(nm(p))}</option>`).join("");
@@ -233,6 +293,8 @@
         ${res && dm ? `<p><button class="btn primary" data-action="rf-plan">${__("Plan this trip in the travel planner")}</button></p>` : ""}
         <p class="muted small">${__('The fewest circles, adding up legs through towns. Numbers from the <a href="{url}">route lengths table</a>.', { url: app.docHash("Maps/README.md", "route-lengths") })}</p>
       </section>
+
+      ${cv ? cityViewsPanel(cv, s.cityView) : ""}
 
       <section class="travel-plan panel" aria-label="${__("Days and cost")}">
         <div data-travel-planner-src="${PLANNER.html}" data-src="${PLANNER.data}" data-map=".travel-world" data-address="off"
@@ -297,6 +359,7 @@
           store.save();
           drawCircles(el.closest(".travel-map").parentNode, data, w);
         });
+        el.addEventListener("layer-map:opened", cityViewButton);
         const page = el.closest(".travel-map");
         if (page) drawCircles(page.parentNode, data, w);
       })
@@ -329,6 +392,7 @@
 
   async function onAction(a) {
     const s = store.state;
+    if (a === "cv-open") { CV.open(s.cityView); return; }
     if (a === "mc-mark" || a === "mc-unmark" || a === "mc-clear") {
       const [data, w] = await Promise.all([VW.content.data(), world()]);
       if (!w) return;
