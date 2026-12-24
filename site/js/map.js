@@ -212,6 +212,26 @@
     return kind === "boat" ? __("Boat to {place}", { place }) : kind === "trail" ? __("Trail to {place}", { place }) : __("Road to {place}", { place });
   }
   const CV = window.CityView;
+  // The DM's own pins and notes on a city view: kept with the campaign, so they're in the save file, and there for a DM
+  // only (null in player mode, where the view doesn't mention pins at all).
+  const DM_PINS = {
+    get: (id) => (store.state.role === "dm" ? store.state.campaign.cityPins[id] || [] : null),
+    set(id, list) {
+      if (store.state.role !== "dm") return;
+      if (list.length) store.state.campaign.cityPins[id] = list; else delete store.state.campaign.cityPins[id];
+      store.save();
+      drawPinned();
+    }
+  };
+  // Where the DM has pins, as buttons in the City views panel.
+  async function drawPinned() {
+    const cv = await cityViews();
+    const el = document.querySelector("[data-cv-pinned]");
+    if (!el || !cv) return;
+    const pins = store.state.campaign.cityPins;
+    const list = store.state.role === "dm" ? cv.list.filter((v) => (pins[v.id] || []).length) : [];
+    el.innerHTML = list.length ? `<p class="muted small">${__("Your pins:")}</p><p class="btn-row">${list.map((v) => `<button type="button" class="btn small" data-city-view="${esc(v.id)}">${esc(v.name)} (${pins[v.id].length})</button>`).join("")}</p>` : "";
+  }
   // The index of the city views (null when the deploy had none), with CityView told the names on the lore's map.
   let viewsP = null;
   function cityViews() {
@@ -222,7 +242,12 @@
         const name = (id) => (by.has(id) ? nm(by.get(id).name) : /^unnamed-/.test(id) ? __("a village with no name yet") : id.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()));
         CV.setup({
           name, way: wayOut, viewer: viewerText(), kind: (k) => (SPOTS[k] ? __(SPOTS[k]) : k.replace(/-/g, " ")),
+          pins: DM_PINS,
           words: {
+            pins: __("DM pins"), pinsOnly: __("Hidden from players."), showPins: __("Show my pins"), addPin: __("Add a pin"),
+            place: __("Press the picture where the pin goes. With a keyboard, move the picture and press Enter to put it in the middle."),
+            cancel: __("Cancel"), newPin: __("New pin"), pinName: __("Name"), pinText: __("Notes"), movePin: __("Move"), deletePin: __("Delete"),
+            confirmDelete: __("Delete this pin and its notes?"),
             spots: __("Spots"), ways: __("Ways out"), numbers: __("Show the numbers"), look: __("Picture"), picture: __("{place}, seen from above"),
             draft: __("A draft: the author hasn’t approved this layout yet."), guess: __("Spots marked * were placed by guess."),
             close: __("Close"), error: __("This view couldn’t load. Try again with a connection.")
@@ -244,6 +269,7 @@
           <label class="f"><span class="f-label">${__("Place")}</span><select data-bind="cityView">${group(__("Cities and kingdoms"), cv.list.filter((v) => v.city))}${group(__("Villages"), cv.list.filter((v) => !v.city))}</select></label>
           <button class="btn primary" data-action="cv-open">${__("Open the view")}</button>
         </div>
+        ${store.state.role === "dm" ? `<p>${__("In DM mode you can put your own pins and notes on a view, for encounters and secrets. They’re saved in this browser with your campaign, and player mode never shows them.")}</p><div data-cv-pinned></div>` : ""}
         <p><button class="btn quiet" data-pwa-save="${esc(CV.files().map(encPath).join("|"))}" data-pwa-saved="${__("City views saved for offline use")}">${__("Save every city view for offline use ({n} MB)", { n: cv.mb })}</button></p>
       </section>`;
   }
@@ -328,6 +354,7 @@
       <p><button class="btn quiet" data-pwa-save="${encPath(MAP.hires)}" data-pwa-saved="${__("Sharp map saved for offline use")}">${__("Save the sharp map for offline zooming (2 MB)")}</button>
         <span class="muted small">${__("The map at normal zoom is already saved when the site is installed.")}</span></p>
     </div>`;
+    drawPinned();
     const spot = m.querySelector(".travel-world");
     const planSpot = m.querySelector(".travel-plan [data-travel-planner-src]");
     if (keptPlan) planSpot.replaceWith(keptPlan);

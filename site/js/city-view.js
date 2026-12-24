@@ -18,31 +18,40 @@
         way      (kind, place) => what a way out is called ("Road to Sanbi"); place is "" when it leads nowhere named
         words    { spots, ways, numbers, picture, draft, guess, close, error, look } (English when left out)
         viewer   MapViewer's own words (its data-text), as an object
+        pins     the reader's own pins, kept by the page: { get(id), set(id, list) }. get answers a list of
+                 { id, x, y, name, text } (x and y in the view's own units), or null for a reader who has none and
+                 mustn't know of any (here, a player); then nothing about pins is written at all. set is called after
+                 every change, with the whole list. Without it, or on null, a view has no pins
      .ready()          a promise of the index ({ default, types, views: [{ id, files }], bytes }), or null
      .has(id)          is there a view of this place? (false until ready() is done)
      .files()          every file's address, to save them all for offline use
      .open(id)         opens it
 
    Pressing a spot in the list finds it on the picture, and the other way round. "Show the numbers" takes them off, for
-   showing the picture at the table. Each background type a place has (pixel art first) can be picked when there are two.
+   showing the picture at the table, and the reader's own pins and notes with them ("Show my pins" takes off only
+   those). A pin is put down by pressing the picture, or with Enter in the middle of what it shows. Each background type a place has (pixel art first) can be picked when there are two.
 
    Accessible: a modal dialog with a heading; the lists are buttons and carry everything the picture shows; Esc or ×
-   closes. It moves only through MapViewer, which respects prefers-reduced-motion. It saves and sends nothing.
+   closes. It moves only through MapViewer, which respects prefers-reduced-motion. It sends nothing and saves nothing
+   itself (the page keeps the pins).
    Theme with --city-view-bg, --city-view-ink, --city-view-muted, --city-view-line, --city-view-accent,
-   --city-view-accent-ink, --city-view-radius. */
+   --city-view-accent-ink, --city-view-pin, --city-view-radius. */
 (function () {
   "use strict";
   const o = {
-    base: "data/city-views/", name: (id) => id, kind: (k) => k.replace(/-/g, " "), way: (k, place) => (place ? k + " to " + place : k), viewer: null,
+    base: "data/city-views/", name: (id) => id, kind: (k) => k.replace(/-/g, " "), way: (k, place) => (place ? k + " to " + place : k), viewer: null, pins: null,
     words: {
       spots: "Spots", ways: "Ways out", numbers: "Show the numbers", picture: "{place}, seen from above", look: "Picture",
       draft: "A draft: the author hasn’t approved this layout yet.", guess: "Spots marked * were placed by guess.",
-      close: "Close", error: "This view couldn’t load. Try again with a connection."
+      close: "Close", error: "This view couldn’t load. Try again with a connection.",
+      pins: "My pins", pinsOnly: "Only you see these.", showPins: "Show my pins", addPin: "Add a pin",
+      place: "Press the picture where the pin goes. With a keyboard, move the picture and press Enter to put it in the middle.",
+      cancel: "Cancel", newPin: "New pin", pinName: "Name", pinText: "Notes", movePin: "Move", deletePin: "Delete", confirmDelete: "Delete this pin and its notes?"
     }
   };
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const NEAR = 16;   // how close to a mark a press on the picture has to be, in the view's own units
-  let indexP = null, index = null, dlg = null, asked = 0, numbers = true, look = "";
+  let indexP = null, index = null, dlg = null, asked = 0, numbers = true, showPins = true, look = "", placing = null;   // placing: { move: a pin's id, or "" for a new one }
 
   function ready() {
     if (!indexP) {
@@ -55,6 +64,8 @@
   }
   const has = (id) => !!index && index.views.some((v) => v.id === id);
   const files = () => (index ? index.views.flatMap((v) => v.files.map((f) => o.base + f)) : []);
+  // A pin's place, kept on the picture (a save file could hold anything).
+  const inside = (n, low, high) => Math.min(high, Math.max(low, Number(n) || 0));
   const letter = (i) => String.fromCharCode(65 + i % 26) + (i > 25 ? Math.floor(i / 26) : "");
 
   function dialog() {
@@ -66,7 +77,8 @@
     dlg.addEventListener("click", (e) => {
       if (e.target === dlg || e.target.closest("[data-cv-close]")) dlg.close();
     });
-    dlg.addEventListener("close", () => { asked++; dlg.textContent = ""; });
+    dlg.addEventListener("cancel", (e) => { if (placing) { e.preventDefault(); placing.stop(); } });   // Esc stops placing a pin first
+    dlg.addEventListener("close", () => { asked++; placing = null; dlg.textContent = ""; });
     return dlg;
   }
   const head = (id, sub) => `<header class="city-view__head"><h2 id="city-view-title" tabindex="-1">${esc(o.name(id) || id)}${sub ? ` <small>${esc(sub)}</small>` : ""}</h2>
@@ -75,9 +87,11 @@
   // The marks over the picture: a number on each spot, standing on top of it, and a letter at each way out.
   function marks(v, picked) {
     const mark = (p, text, cls) => `<g class="city-view__mark ${cls}${picked === p.id ? " is-picked" : ""}"><circle cx="${p.x}" cy="${p.y}" r="8"/><text x="${p.x}" y="${p.y + 3.4}">${esc(text)}</text></g>`;
-    const all = v.marks.map((p) => ({ p, html: mark(p, p.text, p.way ? "is-way" : "") }));
+    // A pin is a drop with its tip on the spot.
+    const drop = (p) => `<g class="city-view__mark is-pin${picked === p.id ? " is-picked" : ""}" transform="translate(${p.x} ${p.y})"><path d="M0 0L-6.2 -7.6A8 8 0 1 1 6.2 -7.6Z"/><text y="-9.3">${esc(p.text)}</text></g>`;
+    const all = v.marks.concat(numbers && showPins ? v.pins || [] : []).map((p) => ({ p, html: p.pin ? drop(p) : mark(p, p.text, p.way ? "is-way" : "") }));
     all.sort((a, b) => (a.p.id === picked) - (b.p.id === picked));   // the picked one is drawn last, on top
-    return `<svg viewBox="0 0 ${v.size[0]} ${v.size[1]}">${all.map((m) => (numbers || m.p.id === picked ? m.html : "")).join("")}</svg>`;
+    return `<svg viewBox="0 0 ${v.size[0]} ${v.size[1]}">${all.map((m) => (numbers || (m.p.id === picked && !m.p.pin) ? m.html : "")).join("")}</svg>`;
   }
 
   async function open(id) {
@@ -107,16 +121,21 @@
     const src = encodeURI(o.base + v.pictures[type.id].file);
     const name = o.name(v.id) || v.id;
     const num = (p) => `<span class="city-view__num">${esc(p.text)}</span>`;
+    placing = null;
+    const mine = () => (o.pins && o.pins.get(v.id)) || null;   // null: this reader has no pins, so nothing below says a word about them
+    const hasPins = !!mine();
     d.innerHTML = head(v.id) + `
       <div class="city-view__body">
         <div class="city-view__picture${type.filter === "nearest" ? " is-pixel" : ""}">
           <figure class="map-viewer" data-map-viewer data-src="${esc(src)}" data-full="${esc(src)}" data-ratio="${W / H}" data-max-zoom="5"
             data-label="${esc(o.words.picture.replace("{place}", name))}"${o.viewer ? ` data-text="${esc(JSON.stringify(o.viewer))}"` : ""}></figure>
           <p class="city-view__tools"><label><input type="checkbox" data-cv-numbers${numbers ? " checked" : ""}> ${esc(o.words.numbers)}</label>
+            ${hasPins ? `<label><input type="checkbox" data-cv-pins${showPins ? " checked" : ""}> ${esc(o.words.showPins)}</label>` : ""}
             ${types.length > 1 ? `<label>${esc(o.words.look)} <select data-cv-look>${types.map((t) => `<option value="${esc(t.id)}"${t === type ? " selected" : ""}>${esc(t.name)}</option>`).join("")}</select></label>` : ""}</p>
           <p class="city-view__note">${[v.status !== "official" ? o.words.draft : "", spots.some((p) => p.guess) ? o.words.guess : ""].filter(Boolean).map(esc).join(" ")}</p>
         </div>
         <div class="city-view__lists">
+          ${hasPins ? '<section class="city-view__pins" data-cv-mine></section>' : ""}
           ${spots.length ? `<h3>${esc(o.words.spots)}</h3><ul>${spots.map((p) => `<li><button type="button" data-cv-spot="${esc(p.id)}" aria-pressed="false">${num(p)}<span>${esc(p.label)}${p.guess ? " *" : ""}</span></button></li>`).join("")}</ul>` : ""}
           ${ways.length ? `<h3>${esc(o.words.ways)}</h3><ul>${ways.map((p) => (p.leads.length ? p.leads : [""]).map((to) => {
             const text = `${num(p)}<span>${esc(o.way(p.kind, to && o.name(to)))}</span>`;
@@ -128,33 +147,133 @@
     const viewer = window.MapViewer.mount(d.querySelector("[data-map-viewer]"));
     const box = d.querySelector(".map-viewer__box");
     let picked = null;
-    viewer.layer(marks(v, picked));
+    const redraw = () => {
+      v.pins = (mine() || []).map((p, i) => ({ id: p.id, pin: true, text: String(i + 1), x: inside(p.x, 9, W - 9), y: inside(p.y, 22, H) }));
+      viewer.layer(marks(v, picked));
+    };
+    redraw();
     function pick(id, fromPicture) {
       picked = picked === id ? null : id;
-      viewer.layer(marks(v, picked));
+      redraw();
+      drawPins();
       d.querySelectorAll("[data-cv-spot]").forEach((b) => {
         const on = b.dataset.cvSpot === picked;
         b.setAttribute("aria-pressed", String(on));
         if (on && fromPicture) b.scrollIntoView({ block: "nearest" });
       });
-      const p = v.marks.find((m) => m.id === picked);
+      const own = d.querySelector(".city-view__pin");
+      if (own && fromPicture) own.scrollIntoView({ block: "nearest" });
+      const p = v.marks.concat(v.pins).find((m) => m.id === picked);
       if (p && !fromPicture) {
         viewer.zoomTo(p.x / W, p.y / H, Math.max(viewer.zoom, 2));
         if (box.getBoundingClientRect().top < 0) box.scrollIntoView({ block: "nearest" });   // on a phone the list is under the picture
       }
     }
     d.querySelectorAll("[data-cv-spot]").forEach((b) => b.addEventListener("click", () => pick(b.dataset.cvSpot)));
-    // A press on the picture (not a drag) picks the spot under it.
+
+    // ---- the reader's own pins
+    const words = o.words;
+    function drawPins() {
+      const el = d.querySelector("[data-cv-mine]");
+      if (!el) return;
+      el.hidden = !numbers || !showPins;
+      if (el.hidden) { el.textContent = ""; return; }   // not only out of sight: a shown screen has no notes in it
+      const list = mine() || [];
+      el.innerHTML = `<h3>${esc(words.pins)} <small>${esc(words.pinsOnly)}</small></h3>
+        ${list.length ? `<ul>${list.map((p, i) => `<li><button type="button" data-cv-pin="${esc(p.id)}" aria-expanded="${p.id === picked}"><span class="city-view__num is-pin">${i + 1}</span><span data-cv-pin-name dir="auto">${esc(p.name || words.newPin)}</span></button>
+          ${p.id === picked ? `<div class="city-view__pin"><label>${esc(words.pinName)}<input type="text" data-cv-field="name" dir="auto" maxlength="80" value="${esc(p.name)}"></label>
+            <label>${esc(words.pinText)}<textarea data-cv-field="text" dir="auto" rows="4" maxlength="4000">${esc(p.text)}</textarea></label>
+            <p><button type="button" class="city-view__do" data-cv-move>${esc(words.movePin)}</button> <button type="button" class="city-view__do" data-cv-delete>${esc(words.deletePin)}</button></p></div>` : ""}</li>`).join("")}</ul>` : ""}
+        <p role="status">${placing ? esc(words.place) : ""}</p>
+        <p><button type="button" class="city-view__do" ${placing ? "data-cv-stop" : "data-cv-add"}>${esc(placing ? words.cancel : words.addPin)}</button></p>`;
+    }
+    function keepPins(change) {
+      const list = (mine() || []).map((p) => Object.assign({}, p));
+      o.pins.set(v.id, change(list) || list);
+    }
+    function startPlacing(move) {
+      placing = { move, stop() { placing = null; box.classList.remove("is-placing"); drawPins(); const b = d.querySelector("[data-cv-add]"); if (b) b.focus(); } };
+      box.classList.add("is-placing");
+      drawPins();
+      box.focus({ preventScroll: true });
+      box.scrollIntoView({ block: "nearest" });
+    }
+    function putPin(x, y) {
+      const at = { x: Math.round(inside(x, 9, W - 9)), y: Math.round(inside(y, 22, H)) };
+      const id = placing.move || "pin-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+      if (placing.move) keepPins((list) => { Object.assign(list.find((p) => p.id === id) || {}, at); });
+      else keepPins((list) => { list.push({ id, x: at.x, y: at.y, name: "", text: "" }); });
+      placing = null;
+      box.classList.remove("is-placing");
+      picked = null;
+      pick(id, true);
+      const name = d.querySelector('[data-cv-field="name"]');
+      if (name) name.focus();
+    }
+    const own = d.querySelector("[data-cv-mine]");
+    if (own) {
+      drawPins();
+      own.addEventListener("click", (e) => {
+        const b = e.target.closest("button");
+        if (!b) return;
+        if (b.dataset.cvPin) {
+          const id = b.dataset.cvPin;
+          pick(id);
+          const again = [...own.querySelectorAll("[data-cv-pin]")].find((x) => x.dataset.cvPin === id);
+          if (again) again.focus({ preventScroll: true });
+        } else if (b.hasAttribute("data-cv-add")) startPlacing("");
+        else if (b.hasAttribute("data-cv-stop")) placing.stop();
+        else if (b.hasAttribute("data-cv-move")) startPlacing(picked);
+        else if (b.hasAttribute("data-cv-delete")) {
+          const p = (mine() || []).find((x) => x.id === picked);
+          if (p && (p.name || p.text) && !window.confirm(words.confirmDelete)) return;
+          keepPins((list) => list.filter((x) => x.id !== picked));
+          if (placing) { placing = null; box.classList.remove("is-placing"); }
+          pick(picked, true);   // nothing is picked now
+          own.querySelector("[data-cv-add]").focus();
+        }
+      });
+      own.addEventListener("input", (e) => {
+        const field = e.target.dataset.cvField;
+        if (!field) return;
+        keepPins((list) => { const p = list.find((x) => x.id === picked); if (p) p[field] = e.target.value; });
+        if (field === "name") e.target.closest("li").querySelector("[data-cv-pin-name]").textContent = e.target.value || words.newPin;
+      });
+      d.querySelector("[data-cv-pins]").addEventListener("change", (e) => { showPins = e.target.checked; hideOrShow(); });
+      box.addEventListener("keydown", (e) => {
+        if (!placing || e.key !== "Enter" || e.target !== box) return;
+        e.preventDefault();
+        const r = box.getBoundingClientRect(), at = spotAt(r.left + r.width / 2, r.top + r.height / 2);
+        putPin(at.x, at.y);
+      });
+    }
+    function hideOrShow() {
+      if (placing) { placing = null; box.classList.remove("is-placing"); }
+      if (picked && (!numbers || !showPins) && v.pins.some((p) => p.id === picked)) picked = null;
+      redraw();
+      drawPins();
+      const only = d.querySelector("[data-cv-pins]");
+      if (only) only.disabled = !numbers;
+    }
+    // Where a press is, in the view's own units.
+    function spotAt(cx, cy) {
+      const r = d.querySelector(".map-viewer__stage").getBoundingClientRect();
+      return { x: (cx - r.left) / r.width * W, y: (cy - r.top) / r.height * H };
+    }
+
+    // A press on the picture (not a drag) picks the spot or the pin under it, or puts a pin down.
     let down = null;
     box.addEventListener("pointerdown", (e) => { down = [e.clientX, e.clientY]; });
     box.addEventListener("click", (e) => {
       if (e.target.closest(".map-viewer__tools") || !down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) return;
-      const r = d.querySelector(".map-viewer__stage").getBoundingClientRect();
-      const x = (e.clientX - r.left) / r.width * W, y = (e.clientY - r.top) / r.height * H;
-      const near = spots.map((p) => ({ id: p.id, far: Math.hypot(p.x - x, p.y - y) })).sort((a, b) => a.far - b.far)[0];
+      const { x, y } = spotAt(e.clientX, e.clientY);
+      if (placing) { putPin(x, y); return; }
+      const pins = numbers && showPins ? v.pins.map((p) => ({ id: p.id, x: p.x, y: p.y - 12 })) : [];
+      const near = pins.concat(spots).map((p) => ({ id: p.id, far: Math.hypot(p.x - x, p.y - y) })).sort((a, b) => a.far - b.far)[0];
       if (near && near.far <= NEAR) pick(near.id, true);
     });
-    d.querySelector("[data-cv-numbers]").addEventListener("change", (e) => { numbers = e.target.checked; viewer.layer(marks(v, picked)); });
+    d.querySelector("[data-cv-numbers]").addEventListener("change", (e) => { numbers = e.target.checked; hideOrShow(); });
+    hideOrShow();
     const select = d.querySelector("[data-cv-look]");
     if (select) select.addEventListener("change", () => { look = select.value; draw(d, v); d.querySelector("[data-cv-look]").focus(); });
   }
