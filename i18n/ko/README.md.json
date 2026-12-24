@@ -155,6 +155,10 @@
   "en": "What it is",
   "t": "무엇인가"
  },
+ "5278017d8b94": {
+  "en": "A city, kingdom or village seen from above, in a dialog: the picture (zoom and pan, by MapViewer), its spots numbered on it and named in a list, and its ways out, which open the next place. Press a spot in either to find it in the other; the numbers come off for showing the picture at the table; a page can let its reader keep their own pins and notes on it (here, a DM); a place with several kinds of picture (pixel art first) gets a menu. Anything with `data-city-view=\"forway\"` opens it. **The views aren't kept here:** they're made in [Vraki Atlas](https://github.com/Deovandski/vraki-atlas), published by the lore site, and copied into `data/city-views/` by [city-views.js](tools/city-views.js) on every deploy.",
+  "t": "도시, 왕국, 마을을 위에서 본 모습을 대화 상자로 보여 줘요. 그림(MapViewer로 확대·이동), 그림 위에 번호가 붙고 목록에 이름이 나오는 장소, 다음 장소를 여는 출구가 있어요. 어느 쪽에서든 장소를 누르면 다른 쪽에서도 찾아 줘요. 테이블에서 그림을 보여 줄 때는 번호를 끌 수 있어요. 페이지에 따라 읽는 사람이 자기 핀과 메모를 놓을 수 있고(여기서는 DM), 그림 종류가 여러 개인 장소(픽셀 아트가 먼저)에는 메뉴가 생겨요. `data-city-view=\"forway\"`가 있는 요소라면 무엇이든 이것을 열어요. **전경은 여기서 관리하지 않아요:** [Vraki Atlas](https://github.com/Deovandski/vraki-atlas)에서 만들고, 세계관 사이트가 공개하며, 배포할 때마다 [city-views.js](tools/city-views.js)가 `data/city-views/`로 복사해요."
+ },
  "553e1288d5d7": {
   "en": "Vraki West March Campaign D&D",
   "t": "브라키 웨스트 마치 D&D 캠페인"
@@ -311,10 +315,6 @@
   "en": "The West March travel map (circles along the roads and sea lanes), how many circles every route takes, and links to the world maps",
   "t": "웨스트 마치 여행 지도(길과 뱃길을 따라 놓인 서클), 경로마다 서클이 몇 개인지, 세계 지도 링크"
  },
- "ad8f69d7a2eb": {
-  "en": "The lore site's Interactive World Map: layers to switch on and off, road circles with their numbers, places that open a panel, zoom. **Not kept here:** the Pages workflow copies `layer-map.js`, `layer-map.css` and the finished map (`world-map.html`) from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo, so both sites stay the same. This site drives it through its hooks (`el.layerMap.tag(\"ringed\", …)`, `.tag(\"marked\", …)`, `.option(\"show-numbers\", …)` and the `layer-map:open` event) and themes it with the `--layer-map-…` custom properties.",
-  "t": "세계관 사이트의 인터랙티브 세계 지도: 켜고 끌 수 있는 레이어, 번호가 붙은 도로 서클, 패널이 열리는 장소, 확대. **여기서 관리하지 않아요:** Pages 워크플로가 배포할 때마다 `layer-map.js`, `layer-map.css`와 완성된 지도(`world-map.html`)를 www.husbandoutworld.com에서 `data/`로 복사해요. 여기서는 절대 고치지 마세요. 새로 필요한 것은 HusbandOutWorld 저장소의 새 옵션으로 만들어서 두 사이트를 똑같이 유지해요. 이 사이트는 그 훅(`el.layerMap.tag(\"ringed\", …)`, `.tag(\"marked\", …)`, `.option(\"show-numbers\", …)`과 `layer-map:open` 이벤트)으로 조작하고, `--layer-map-…` 사용자 정의 속성으로 테마를 입혀요."
- },
  "aff8b55f5ee0": {
   "en": "Folder",
   "t": "폴더"
@@ -367,6 +367,10 @@
   "en": "The site menu on phones and small tablets",
   "t": "휴대폰과 작은 태블릿에서의 사이트 메뉴"
  },
+ "cdfbccdb1a8c": {
+  "en": "[city-view.js](site/js/city-view.js), [city-view.css](site/css/city-view.css)",
+  "t": "[city-view.js](site/js/city-view.js), [city-view.css](site/css/city-view.css)"
+ },
  "d181774a8c61": {
   "en": "[photo-viewer.js](site/js/photo-viewer.js), [photo-viewer.css](site/css/photo-viewer.css), the `<dialog id=\"photo-viewer\">` in [index.html](index.html)",
   "t": "[photo-viewer.js](site/js/photo-viewer.js), [photo-viewer.css](site/css/photo-viewer.css), [index.html](index.html)의 `<dialog id=\"photo-viewer\">`"
@@ -403,9 +407,17 @@
   "en": "Component",
   "t": "컴포넌트"
  },
+ "ea7f4c51c08d": {
+  "en": "The lore site's Interactive World Map: layers to switch on and off, road circles with their numbers, places that open a panel, zoom. **Not kept here:** the Pages workflow copies `layer-map.js`, `layer-map.css` and the finished map (`world-map.html`) from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo, so both sites stay the same. This site drives it through its hooks (`el.layerMap.tag(\"ringed\", …)`, `.tag(\"marked\", …)`, `.option(\"show-numbers\", …)` and the `layer-map:open` and `layer-map:opened` events) and themes it with the `--layer-map-…` custom properties.",
+  "t": "세계관 사이트의 인터랙티브 세계 지도: 켜고 끌 수 있는 레이어, 번호가 붙은 도로 서클, 패널이 열리는 장소, 확대. **여기서 관리하지 않아요:** Pages 워크플로가 배포할 때마다 `layer-map.js`, `layer-map.css`와 완성된 지도(`world-map.html`)를 www.husbandoutworld.com에서 `data/`로 복사해요. 여기서는 절대 고치지 마세요. 새로 필요한 것은 HusbandOutWorld 저장소의 새 옵션으로 만들어서 두 사이트를 똑같이 유지해요. 이 사이트는 그 훅(`el.layerMap.tag(\"ringed\", …)`, `.tag(\"marked\", …)`, `.option(\"show-numbers\", …)`과 `layer-map:open`, `layer-map:opened` 이벤트)으로 조작하고, `--layer-map-…` 사용자 정의 속성으로 테마를 입혀요."
+ },
  "ee3d2570ab0b": {
   "en": "Use it as a website",
   "t": "웹사이트로 쓰기"
+ },
+ "f136e37c80a7": {
+  "en": "CityView",
+  "t": "CityView"
  },
  "f138884c20e3": {
   "en": "[World Lore](World%20Lore)",

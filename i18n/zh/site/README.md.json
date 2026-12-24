@@ -39,21 +39,29 @@
   "en": "The repo doubles as a website on GitHub Pages: **https://deovandski.github.io/Vraki-West-March-Campaign-D-D/**",
   "t": "这个仓库同时也是GitHub Pages上的一个网站：**https://deovandski.github.io/Vraki-West-March-Campaign-D-D/**"
  },
- "2265ecd0ca4b": {
-  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner.",
-  "t": "**旅行地图：** 可缩放和平移的西境地图（拖动、双指缩放、Ctrl + 滚轮、键盘、全屏），一个能把任意两地之间的圈数加起来的“有多远？”查询，以及所有路线的表格。在DM模式下，**在旅行计划中规划这次旅程**会把它打开到旅行计划里。"
- },
  "240c0ac4564f": {
   "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
   "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
+ },
+ "29bd2e6437d5": {
+  "en": "**What works offline:** the whole site and its tools, every rules and lore page (even ones you haven't opened), and the travel map at normal zoom. Pictures you've looked at stay saved too. To save more ahead of time, use **Save the handouts for offline use** on the handout page (about 4 MB) and **Save the sharp map** on the travel map page (2 MB). **Save every city view for offline use** there saves all the city views (about 3 MB). The 34 MB print map and the handouts PDF aren't saved.",
+  "t": "**离线时能用的：** 整个网站及其工具、所有规则和设定页面（包括你没打开过的），以及普通缩放下的旅行地图。你看过的图片也会保存下来。想提前多保存一些，可以在道具页面使用**保存道具以便离线使用**（约4 MB），在旅行地图页面使用**保存清晰地图**（2 MB）。那里的**保存所有城市俯视图以便离线使用**会保存全部城市俯视图（约3 MB）。34 MB的打印用地图和道具PDF不会保存。"
  },
  "2bb1456e6486": {
   "en": "The publishing workflow does this on every push. To refresh the copy in the repo too, run `node site/build-snapshot.js`.",
   "t": "发布工作流在每次推送时都会这样做。如果也想刷新仓库里的副本，运行`node site/build-snapshot.js`。"
  },
+ "2cbbab757f5f": {
+  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner. **City views** show every city, kingdom and village from above, with its spots numbered and its ways out leading to the next place's view; pick one from the list, or press **City view** in a place's panel on the map.",
+  "t": "**旅行地图：** 可缩放和平移的西境地图（拖动、双指缩放、Ctrl + 滚轮、键盘、全屏），一个能把任意两地之间的圈数加起来的“有多远？”查询，以及所有路线的表格。在DM模式下，**在旅行计划中规划这次旅程**会把它打开到旅行计划里。**城市俯视图**从上方展示每座城市、王国和村庄，地点都有编号，出口通向下一个地方的俯视图；可以从列表中选一个，或者在地图上某个地点的面板里按**城市俯视图**。"
+ },
  "2cfb6fdc3ce6": {
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**玩家入门和DM入门：** 在开始页选择玩家或DM，一份简短的分步指南会告诉你需要做什么准备，每一步都附有相关页面和工具的链接。进度会保存，所以回来时会打开下一步。"
+ },
+ "2ea480ac0945": {
+  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
+  "t": "`tools/city-views.js` — 把城市俯视图（图片和数据）从世界观网站复制到 `data/city-views/`，该文件夹不提交到仓库。Pages工作流在每次部署时运行它。不完整的俯视图会被略过并给出警告；如果一张都没有，旅行地图页面就不会提到城市俯视图。本地网站：运行 `node tools/city-views.js`，或者把世界观网站本地构建的 `data/city-views` 文件夹交给它"
  },
  "316cc6878c98": {
   "en": "`site/js/share-page.js` and `site/css/share-page.css` — **Share this page** under Install app, only in the installed app (a reusable component)",
@@ -122,10 +130,6 @@
  "570fccb1d16f": {
   "en": "With a connection, the site always checks the server for its pages, Markdown, scripts and styles, so the first visit after a deploy already shows the new version; with no answer in 4 seconds, the saved copy is used. Pictures and fonts come from the saved copy and refresh in the background. Each deploy saves a fresh copy and drops the old one.",
   "t": "有网络时，网站总会向服务器确认页面、Markdown、脚本和样式，所以发布后的第一次访问就能看到新版本；4秒内没有响应就使用保存的副本。图片和字体使用保存的副本，并在后台更新。每次发布都会保存一份新副本并丢弃旧的。"
- },
- "5c22d60a29f2": {
-  "en": "**What works offline:** the whole site and its tools, every rules and lore page (even ones you haven't opened), and the travel map at normal zoom. Pictures you've looked at stay saved too. To save more ahead of time, use **Save the handouts for offline use** on the handout page (about 4 MB) and **Save the sharp map** on the travel map page (2 MB). The 34 MB print map and the handouts PDF aren't saved.",
-  "t": "**离线时能用的：** 整个网站及其工具、所有规则和设定页面（包括你没打开过的），以及普通缩放下的旅行地图。你看过的图片也会保存下来。想提前多保存一些，可以在道具页面使用**保存道具以便离线使用**（约4 MB），在旅行地图页面使用**保存清晰地图**（2 MB）。34 MB的打印用地图和道具PDF不会保存。"
  },
  "5e3b5e9dc9fa": {
   "en": "Running it on your computer",
@@ -267,6 +271,10 @@
   "en": "Its step summary also lists how big the deployed site is and what fills it (about 80 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB). The workflows use the Node 24 releases of GitHub's actions.",
   "t": "它的步骤摘要还会列出部署的网站有多大、里面都是什么（约80 MB，大部分是34 MB的打印用地图和7种语言的道具；Pages的上限是1 GB）。工作流使用GitHub各个action的Node 24版本。"
  },
+ "bda3664d9e93": {
+  "en": "`site/js/city-view.js` and `site/css/city-view.css` — the city views' dialog (a reusable component), set up by `map.js`",
+  "t": "`site/js/city-view.js` 和 `site/css/city-view.css` — 城市俯视图的对话框（一个可复用组件），由 `map.js` 设置"
+ },
  "be1ab3934370": {
   "en": "**The banner:** every translated page starts with \"AI-Translated to (language) from Original works by Deovandski and Mitsukiven/Feiourm\" in that language, and a one-click switch back to English.",
   "t": "**提示横幅：** 每个翻译页面的开头都会用该语言写着“本页由AI根据Deovandski与Mitsukiven/Feiourm的原作翻译成（语言）”，并附有一键切回英文的按钮。"
@@ -358,6 +366,10 @@
  "f164e463e3f4": {
   "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",
   "t": "`site/js/side-drawer.js` 和 `site/css/side-drawer.css` — 在900px及以下把侧边菜单变成抽屉（一个可复用组件）"
+ },
+ "f28f411c3f07": {
+  "en": "**Pins on the city views.** On the travel map page, a DM can put named pins with notes on any city view: add, move, edit, delete. They're kept with the campaign, so they're in the save file. Player mode shows nothing of them, and turning the numbers off hides them too, for showing the picture at the table.",
+  "t": "**城市俯视图上的图钉。** 在旅行地图页面，DM可以在任何城市俯视图上放带名称和笔记的图钉：添加、移动、编辑、删除。它们和战役一起保存，所以也在存档文件里。玩家模式完全不显示它们；关掉编号时它们也会隐藏，方便在桌上展示图片。"
  },
  "f2de4b10ebd5": {
   "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (worked out from the in-world date or today's real date, or picked by the DM), the Inside Job Heat, faction reputation and a session log.",

@@ -295,6 +295,10 @@
   "en": "Circles on this route, in order: {list}",
   "t": "这条路线上的圈，按顺序：{list}"
  },
+ "1be9d44b14b8": {
+  "en": "a village with no name yet",
+  "t": "一座还没有名字的村庄"
+ },
  "1c037f803608": {
   "en": "Search rules, lore, creatures",
   "t": "搜索规则、世界观、生物"
@@ -383,6 +387,10 @@
   "en": "Build, device, network and translation details for this site, typed out like an old computer terminal.",
   "t": "本网站的构建、设备、网络和翻译详情，像老式电脑终端一样逐字打出来。"
  },
+ "250b5eca478f": {
+  "en": "Your pins:",
+  "t": "你的图钉："
+ },
  "254143d8f752": {
   "en": "Clear every circle marked as traveled?",
   "t": "要清除所有标记为已走过的圈吗？"
@@ -434,6 +442,10 @@
  "27be80977c16": {
   "en": "Add the adventurers who signed up on the <b>Party</b> page (pre-mades load in one click).",
   "t": "在<b>队伍</b>页面添加报名的冒险者（预设冒险者一键载入）。"
+ },
+ "27ff8bfff70f": {
+  "en": "Ways out",
+  "t": "出口"
  },
  "2818ac2cea31": {
   "en": "Dangerous places: Bahyum's Castle Mood, Hifuna exposure, the desert, the caverns.",
@@ -499,6 +511,10 @@
   "en": "a cantrip ring",
   "t": "一枚戏法戒指"
  },
+ "2b9f720630a5": {
+  "en": "{place}, seen from above",
+  "t": "{place}的俯视图"
+ },
  "2bc9766a1efc": {
   "en": "{n} encounters",
   "t": "{n}次遭遇"
@@ -506,6 +522,10 @@
  "2c207de27d66": {
   "en": "Standard",
   "t": "标准"
+ },
+ "2c31773f3c3f": {
+  "en": "Delete",
+  "t": "删除"
  },
  "2cc8e161aa88": {
   "en": "High",
@@ -631,6 +651,14 @@
   "en": "{n} aquamarines",
   "t": "{n} 阿夸马林"
  },
+ "33aa8759050a": {
+  "en": "Scientist",
+  "t": "科学家"
+ },
+ "343bba9f897b": {
+  "en": "See a city, kingdom or village from above, with its spots numbered and its ways out. Turn the numbers off to show the picture at the table.",
+  "t": "从上方看一座城市、王国或村庄，地点都有编号，并标出出口。关掉编号，就可以在桌上展示图片。"
+ },
  "344e5851e8d7": {
   "en": "Cargo value:",
   "t": "货物价值："
@@ -678,6 +706,10 @@
  "3883b472c136": {
   "en": "Open the printable PDF",
   "t": "打开可打印的PDF"
+ },
+ "389cfac0ca69": {
+  "en": "Moneylender",
+  "t": "放贷人"
  },
  "38bef1a3e0d9": {
   "en": "Pick a quest from the <a href=\"{board}\">quest board</a> and post a <a href=\"#/t/handouts\">Party Wanted</a> sign-up.",
@@ -731,6 +763,10 @@
   "en": "My West March",
   "t": "我的西境"
  },
+ "3c2331204fc7": {
+  "en": "Open the view",
+  "t": "打开俯视图"
+ },
  "3c4302189c1f": {
   "en": "Dangerous trip: one more encounter number on every circle (slow country, night, loud or smelly party, valuable cargo)",
   "t": "危险的旅程：每个圈的遭遇数字多一个（慢速地区、夜晚、吵闹或发臭的队伍、贵重货物）"
@@ -742,6 +778,10 @@
  "3c46db3d64a0": {
   "en": "Travel without math",
   "t": "不用算数的旅行"
+ },
+ "3c572e8c9375": {
+  "en": "Trader",
+  "t": "商人"
  },
  "3c6104f86050": {
   "en": "A circle is a stage of the road (a stop or a leg), not a fixed distance: that's why you pick its days.",
@@ -762,6 +802,10 @@
  "3e6b78d7874f": {
   "en": "Player",
   "t": "玩家"
+ },
+ "3e9fa7c4674a": {
+  "en": "Food stall",
+  "t": "小吃摊"
  },
  "3eda1a90e022": {
   "en": "The Castle Mood follows this date, unless you set it another way.",
@@ -799,6 +843,14 @@
   "en": "Start at the embassy, run the trip shift by shift, and end with the party back somewhere safe.",
   "t": "从大使馆出发，一个时段一个时段地推进旅程，最后让队伍回到某个安全的地方。"
  },
+ "438bdebde806": {
+  "en": "Landmark",
+  "t": "地标"
+ },
+ "43970595c359": {
+  "en": "In DM mode you can put your own pins and notes on a view, for encounters and secrets. They’re saved in this browser with your campaign, and player mode never shows them.",
+  "t": "在DM模式下，你可以在俯视图上放自己的图钉和笔记，用来安排遭遇和秘密。它们会和你的战役一起保存在这个浏览器里，玩家模式永远不会显示。"
+ },
  "43d4617a1162": {
   "en": "Ready",
   "t": "准备好了"
@@ -823,6 +875,10 @@
   "en": "no patrol today.",
   "t": "今天没有巡逻。"
  },
+ "45451436170b": {
+  "en": "Restaurant",
+  "t": "餐馆"
+ },
  "45694f7c975e": {
   "en": "Maps & handouts",
   "t": "地图与道具"
@@ -838,6 +894,10 @@
  "45f98c37c515": {
   "en": "Length",
   "t": "长度"
+ },
+ "46b2d525a804": {
+  "en": "Hidden from players.",
+  "t": "对玩家隐藏。"
  },
  "470e9f63b371": {
   "en": "Long rest: HP restored, SP back (proficiency bonus + 1), −1 exhaustion.",
@@ -878,6 +938,10 @@
  "49e40318c7a0": {
   "en": "the trip",
   "t": "本次旅程"
+ },
+ "4a01ffb02ade": {
+  "en": "Camp",
+  "t": "营地"
  },
  "4a4448155dee": {
   "en": "Law, treaties & embassies",
@@ -1143,6 +1207,10 @@
   "en": "Open in {page}",
   "t": "在{page}中打开"
  },
+ "59fd8af93317": {
+  "en": "This view couldn’t load. Try again with a connection.",
+  "t": "无法载入这张俯视图。请在联网时再试。"
+ },
  "59fe8c74da36": {
   "en": "Open the map",
   "t": "打开地图"
@@ -1215,6 +1283,10 @@
   "en": "Random tables",
   "t": "随机表"
  },
+ "5d257df5c300": {
+  "en": "Tailor",
+  "t": "裁缝"
+ },
  "5d53ddc453c5": {
   "en": "Morning",
   "t": "上午"
@@ -1226,6 +1298,14 @@
  "5e5b93f1cec8": {
   "en": "From the map",
   "t": "来自地图"
+ },
+ "5eb92857c293": {
+  "en": "A draft: the author hasn’t approved this layout yet.",
+  "t": "草稿：作者还没有批准这个布局。"
+ },
+ "5ef5d85180bb": {
+  "en": "Spots",
+  "t": "地点"
  },
  "5fc3f2710731": {
   "en": "Add a faction or guild",
@@ -1274,6 +1354,10 @@
  "634220418eb5": {
   "en": "Danger level for this circle",
   "t": "这个圈的危险等级"
+ },
+ "63855acaec0e": {
+  "en": "Trail",
+  "t": "小径"
  },
  "6415212afd5e": {
   "en": "Add to the fight",
@@ -1434,6 +1518,10 @@
  "6feb36f59063": {
   "en": "Every shift that needs a roll already has one.",
   "t": "需要掷骰的时段都已经掷过了。"
+ },
+ "70877bcdc195": {
+  "en": "Spots marked * were placed by guess.",
+  "t": "标有 * 的地点是凭猜测放置的。"
  },
  "70a8b67b4737": {
   "en": "The shared world: today's date, Bahyum's Castle Mood, the Inside Job Heat, faction reputation and the session log.",
@@ -1599,6 +1687,10 @@
   "en": "Hash",
   "t": "哈什"
  },
+ "7cf5390f0cb9": {
+  "en": "Delete this pin and its notes?",
+  "t": "要删除这个图钉和它的笔记吗？"
+ },
  "7d420386e7da": {
   "en": "They look wrong: bigger, patchy, lopsided. Hash.",
   "t": "它们看起来不对劲：更大、毛发斑驳、身体歪斜。是哈什。"
@@ -1667,6 +1759,10 @@
   "en": "Death, revival and debt, and how factions remember the party.",
   "t": "死亡、复活与债务，以及派系如何记住队伍。"
  },
+ "8206d70376af": {
+  "en": "City views saved for offline use",
+  "t": "城市俯视图已保存，可离线使用"
+ },
  "82494c4e2e68": {
   "en": "(done)",
   "t": "（已完成）"
@@ -1727,9 +1823,17 @@
   "en": "This page stays in English: it's the license's legal text, and the English version is the one that counts.",
   "t": "本页保留英文：这是许可证的法律文本，以英文版为准。"
  },
+ "84d5037dec80": {
+  "en": "Save every city view for offline use ({n} MB)",
+  "t": "保存所有城市俯视图以便离线使用（{n} MB）"
+ },
  "84f975b8a00c": {
   "en": "New here?",
   "t": "第一次来？"
+ },
+ "8586cf4b718c": {
+  "en": "Gate",
+  "t": "大门"
  },
  "85f73071767b": {
   "en": "Plan trips circle by circle, roll events, run fights, track the party, the Castle Mood and every faction.",
@@ -1742,6 +1846,10 @@
  "864e3055cb78": {
   "en": "Current HP",
   "t": "当前HP"
+ },
+ "86f1d5c96775": {
+  "en": "New pin",
+  "t": "新图钉"
  },
  "86f987d184bb": {
   "en": "6pm–12am",
@@ -1767,6 +1875,10 @@
   "en": "{done} of {all} on this route",
   "t": "这条路线上 {all} 个中的 {done} 个"
  },
+ "88c57c389ef7": {
+  "en": "Press the picture where the pin goes. With a keyboard, move the picture and press Enter to put it in the middle.",
+  "t": "在图片上点按要放图钉的位置。用键盘时，先移动图片，再按 Enter 把图钉放在正中间。"
+ },
  "890f19ee4f2b": {
   "en": "The Vraki West March travel map: the world map with coloured circles along the roads and sea lanes between places",
   "t": "Vraki West March 的旅行地图：一张世界地图，各地之间的道路和航线上画着彩色的圈"
@@ -1782,6 +1894,10 @@
  "89c2a7e50b97": {
   "en": "goods from the cargo",
   "t": "用货物里的东西支付"
+ },
+ "8a4723e16ac4": {
+  "en": "Show my pins",
+  "t": "显示我的图钉"
  },
  "8acc003f9a4a": {
   "en": "Trip {n}",
@@ -1894,6 +2010,10 @@
  "91ffc9e01195": {
   "en": "Today's real date",
   "t": "今天的现实日期"
+ },
+ "920dc8e7a39d": {
+  "en": "Workshop",
+  "t": "工坊"
  },
  "9284be5ac4ed": {
   "en": "By boat",
@@ -2035,9 +2155,17 @@
   "en": "{month} {day}, {year} A.G.",
   "t": "{year} A.G. {month}{day}日"
  },
+ "9f0f58afa4bc": {
+  "en": "City view",
+  "t": "城市俯视图"
+ },
  "9f6869c21c40": {
   "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
   "t": "在 iPhone 或 iPad 上：点“共享”，然后“添加到主屏幕”。"
+ },
+ "9fa099996651": {
+  "en": "Dock",
+  "t": "码头"
  },
  "9fc23c1779af": {
   "en": "Get to know the world",
@@ -2062,6 +2190,10 @@
  "a11c9367021d": {
   "en": "Post a <b>Party Wanted</b> sign-up so others can join.",
   "t": "贴出一张<b>组队招募</b>，让别人加入。"
+ },
+ "a137e0b670ba": {
+  "en": "Add a pin",
+  "t": "添加图钉"
  },
  "a145238b6d72": {
   "en": "This replaces the circles and clears this trip's events. Go ahead?",
@@ -2227,6 +2359,10 @@
   "en": "Make your adventurer",
   "t": "创建你的冒险者"
  },
+ "a98d8162a7e2": {
+  "en": "Pier",
+  "t": "栈桥"
+ },
  "a9ff71a9ef79": {
   "en": "Start over? This clears trips, the party, campaign tracking and characters saved in this browser. Download a save file first if you want a backup.",
   "t": "要重新开始吗？这会清除保存在这个浏览器里的旅程、队伍、战役记录和角色。如果需要备份，请先下载保存文件。"
@@ -2318,6 +2454,10 @@
  "b1bc0b460618": {
   "en": "This page can spoil surprises. If you're running the game, switch to DM mode.",
   "t": "本页可能剧透。如果你是主持游戏的人，请切换到DM模式。"
+ },
+ "b20b6e01ac87": {
+  "en": "Road to {place}",
+  "t": "通往{place}的道路"
  },
  "b234376db19b": {
   "en": "Player rules",
@@ -2447,6 +2587,10 @@
   "en": "Look up the creatures you'll need in the bestiary.",
   "t": "在怪物图鉴里查好你需要的生物。"
  },
+ "bb8add1af429": {
+  "en": "Market",
+  "t": "市场"
+ },
  "bc14ce1f16c1": {
   "en": "{n} nari stones",
   "t": "{n} 颗纳里石"
@@ -2575,6 +2719,10 @@
   "en": "Trip",
   "t": "旅程"
  },
+ "c4f8313a595b": {
+  "en": "A home",
+  "t": "一户人家"
+ },
  "c512e926c921": {
   "en": "Person",
   "t": "人物"
@@ -2611,6 +2759,10 @@
   "en": "Amethysts",
   "t": "阿米西斯特"
  },
+ "c6837eac3171": {
+  "en": "Tribe hut",
+  "t": "部落小屋"
+ },
  "c68ea525cb56": {
   "en": "{n} sapphire",
   "t": "{n} 萨菲尔"
@@ -2622,6 +2774,10 @@
  "c719515cbd2f": {
   "en": "Pick your in-world year (default: the 1040s A.G.) and who's alive.",
   "t": "选定你的世界年份（默认：1040年代 A.G.）以及谁还活着。"
+ },
+ "c77df47863bd": {
+  "en": "Boat lane",
+  "t": "航线"
  },
  "c78028284d74": {
   "en": "Tier {roman}",
@@ -2731,6 +2887,10 @@
   "en": "Nothing happens. Describe the scenery, or the food.",
   "t": "什么也没发生。描述一下风景，或者食物。"
  },
+ "ce58839d29ca": {
+  "en": "DM pins",
+  "t": "DM图钉"
+ },
  "cea2b18d5c7f": {
   "en": "Name",
   "t": "名称"
@@ -2827,6 +2987,10 @@
   "en": "Travel and quest deadline",
   "t": "旅行与委托期限"
  },
+ "d74d3895ec60": {
+  "en": "Trail to {place}",
+  "t": "通往{place}的小径"
+ },
  "d7f40010a78e": {
   "en": "Days a circle (the DM’s pace)",
   "t": "每个圈几天（DM的速度）"
@@ -2866,6 +3030,10 @@
  "da621eb881b1": {
   "en": "Dark",
   "t": "深色"
+ },
+ "db8f728ca6f7": {
+  "en": "City views",
+  "t": "城市俯视图"
  },
  "dbdd22cf4b3a": {
   "en": "No entries yet.",
@@ -2955,6 +3123,10 @@
   "en": "HP now / notes",
   "t": "当前HP / 笔记"
  },
+ "e2f12e2e8ecd": {
+  "en": "Cancel",
+  "t": "取消"
+ },
  "e33449a8c2ea": {
   "en": "The world at a glance",
   "t": "世界概览"
@@ -3011,6 +3183,10 @@
   "en": "Filter",
   "t": "筛选"
  },
+ "e676c97f5d3a": {
+  "en": "Move",
+  "t": "移动"
+ },
  "e75220723f0c": {
   "en": "standard",
   "t": "标准"
@@ -3047,6 +3223,10 @@
   "en": "Players drive a West March. Before a session, agree on a quest with whoever's free and tell the DM so they can prepare.",
   "t": "西境由玩家推动。跑团前，和有空的人商量好委托，并告诉DM好让他准备。"
  },
+ "e9d6874b6988": {
+  "en": "Boat to {place}",
+  "t": "乘船前往{place}"
+ },
  "ea7972ec280c": {
   "en": "The Inside Job",
   "t": "内应计划"
@@ -3082,6 +3262,10 @@
  "edf860e1b012": {
   "en": "Download a save file now and then as a backup.",
   "t": "时不时下载一个保存文件作为备份。"
+ },
+ "ee3125d44591": {
+  "en": "Show the numbers",
+  "t": "显示编号"
  },
  "ee41d8fc4331": {
   "en": "Circles to go",
@@ -3167,9 +3351,17 @@
   "en": "The world",
   "t": "世界"
  },
+ "f5626b64b8da": {
+  "en": "Cities and kingdoms",
+  "t": "城市与王国"
+ },
  "f5aea10a8548": {
   "en": "To",
   "t": "目的地"
+ },
+ "f6191fc1667a": {
+  "en": "Lighthouse",
+  "t": "灯塔"
  },
  "f61f4bfd5f1c": {
   "en": "Your pick stays until you hand it back to a date.",

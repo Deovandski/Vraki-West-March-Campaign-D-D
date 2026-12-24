@@ -295,6 +295,10 @@
   "en": "Circles on this route, in order: {list}",
   "t": "Círculos de esta ruta, en orden: {list}"
  },
+ "1be9d44b14b8": {
+  "en": "a village with no name yet",
+  "t": "una aldea que aún no tiene nombre"
+ },
  "1c037f803608": {
   "en": "Search rules, lore, creatures",
   "t": "Buscar reglas, trasfondo, criaturas"
@@ -383,6 +387,10 @@
   "en": "Build, device, network and translation details for this site, typed out like an old computer terminal.",
   "t": "Detalles de la compilación, el dispositivo, la red y las traducciones de esta web, escritos como en un terminal de ordenador antiguo."
  },
+ "250b5eca478f": {
+  "en": "Your pins:",
+  "t": "Tus marcadores:"
+ },
  "254143d8f752": {
   "en": "Clear every circle marked as traveled?",
   "t": "¿Borrar todos los círculos marcados como recorridos?"
@@ -434,6 +442,10 @@
  "27be80977c16": {
   "en": "Add the adventurers who signed up on the <b>Party</b> page (pre-mades load in one click).",
   "t": "Añade a los aventureros apuntados en la página <b>Grupo</b> (los ya hechos se cargan con un clic)."
+ },
+ "27ff8bfff70f": {
+  "en": "Ways out",
+  "t": "Salidas"
  },
  "2818ac2cea31": {
   "en": "Dangerous places: Bahyum's Castle Mood, Hifuna exposure, the desert, the caverns.",
@@ -499,6 +511,10 @@
   "en": "a cantrip ring",
   "t": "un anillo de truco"
  },
+ "2b9f720630a5": {
+  "en": "{place}, seen from above",
+  "t": "Vista desde arriba de {place}"
+ },
  "2bc9766a1efc": {
   "en": "{n} encounters",
   "t": "{n} encuentros"
@@ -506,6 +522,10 @@
  "2c207de27d66": {
   "en": "Standard",
   "t": "Normal"
+ },
+ "2c31773f3c3f": {
+  "en": "Delete",
+  "t": "Eliminar"
  },
  "2cc8e161aa88": {
   "en": "High",
@@ -631,6 +651,14 @@
   "en": "{n} aquamarines",
   "t": "{n} aquamarines"
  },
+ "33aa8759050a": {
+  "en": "Scientist",
+  "t": "Científico"
+ },
+ "343bba9f897b": {
+  "en": "See a city, kingdom or village from above, with its spots numbered and its ways out. Turn the numbers off to show the picture at the table.",
+  "t": "Mira una ciudad, un reino o una aldea desde arriba, con sus puntos numerados y sus salidas. Quita los números para enseñar la imagen en la mesa."
+ },
  "344e5851e8d7": {
   "en": "Cargo value:",
   "t": "Valor de la carga:"
@@ -678,6 +706,10 @@
  "3883b472c136": {
   "en": "Open the printable PDF",
   "t": "Abrir el PDF imprimible"
+ },
+ "389cfac0ca69": {
+  "en": "Moneylender",
+  "t": "Prestamista"
  },
  "38bef1a3e0d9": {
   "en": "Pick a quest from the <a href=\"{board}\">quest board</a> and post a <a href=\"#/t/handouts\">Party Wanted</a> sign-up.",
@@ -731,6 +763,10 @@
   "en": "My West March",
   "t": "Mi West March"
  },
+ "3c2331204fc7": {
+  "en": "Open the view",
+  "t": "Abrir la vista"
+ },
  "3c4302189c1f": {
   "en": "Dangerous trip: one more encounter number on every circle (slow country, night, loud or smelly party, valuable cargo)",
   "t": "Viaje peligroso: un número de encuentro más en cada círculo (terreno lento, noche, grupo ruidoso o apestoso, carga valiosa)"
@@ -742,6 +778,10 @@
  "3c46db3d64a0": {
   "en": "Travel without math",
   "t": "Viajar sin cuentas"
+ },
+ "3c572e8c9375": {
+  "en": "Trader",
+  "t": "Comerciante"
  },
  "3c6104f86050": {
   "en": "A circle is a stage of the road (a stop or a leg), not a fixed distance: that's why you pick its days.",
@@ -762,6 +802,10 @@
  "3e6b78d7874f": {
   "en": "Player",
   "t": "Jugador"
+ },
+ "3e9fa7c4674a": {
+  "en": "Food stall",
+  "t": "Puesto de comida"
  },
  "3eda1a90e022": {
   "en": "The Castle Mood follows this date, unless you set it another way.",
@@ -799,6 +843,14 @@
   "en": "Start at the embassy, run the trip shift by shift, and end with the party back somewhere safe.",
   "t": "Empieza en la embajada, juega el viaje turno a turno y termina con el grupo de vuelta en algún sitio seguro."
  },
+ "438bdebde806": {
+  "en": "Landmark",
+  "t": "Lugar destacado"
+ },
+ "43970595c359": {
+  "en": "In DM mode you can put your own pins and notes on a view, for encounters and secrets. They’re saved in this browser with your campaign, and player mode never shows them.",
+  "t": "En modo DM puedes poner tus propios marcadores y notas en una vista, para encuentros y secretos. Se guardan en este navegador con tu campaña, y el modo jugador nunca los muestra."
+ },
  "43d4617a1162": {
   "en": "Ready",
   "t": "Listo"
@@ -823,6 +875,10 @@
   "en": "no patrol today.",
   "t": "hoy no hay patrulla."
  },
+ "45451436170b": {
+  "en": "Restaurant",
+  "t": "Restaurante"
+ },
  "45694f7c975e": {
   "en": "Maps & handouts",
   "t": "Mapas y material"
@@ -838,6 +894,10 @@
  "45f98c37c515": {
   "en": "Length",
   "t": "Duración"
+ },
+ "46b2d525a804": {
+  "en": "Hidden from players.",
+  "t": "Ocultos para los jugadores."
  },
  "470e9f63b371": {
   "en": "Long rest: HP restored, SP back (proficiency bonus + 1), −1 exhaustion.",
@@ -878,6 +938,10 @@
  "49e40318c7a0": {
   "en": "the trip",
   "t": "el viaje"
+ },
+ "4a01ffb02ade": {
+  "en": "Camp",
+  "t": "Campamento"
  },
  "4a4448155dee": {
   "en": "Law, treaties & embassies",
@@ -1143,6 +1207,10 @@
   "en": "Open in {page}",
   "t": "Abrir en {page}"
  },
+ "59fd8af93317": {
+  "en": "This view couldn’t load. Try again with a connection.",
+  "t": "No se ha podido cargar esta vista. Inténtalo de nuevo con conexión."
+ },
  "59fe8c74da36": {
   "en": "Open the map",
   "t": "Abrir el mapa"
@@ -1215,6 +1283,10 @@
   "en": "Random tables",
   "t": "Tablas aleatorias"
  },
+ "5d257df5c300": {
+  "en": "Tailor",
+  "t": "Sastre"
+ },
  "5d53ddc453c5": {
   "en": "Morning",
   "t": "Mañana"
@@ -1226,6 +1298,14 @@
  "5e5b93f1cec8": {
   "en": "From the map",
   "t": "Del mapa"
+ },
+ "5eb92857c293": {
+  "en": "A draft: the author hasn’t approved this layout yet.",
+  "t": "Un borrador: el autor aún no ha aprobado este plano."
+ },
+ "5ef5d85180bb": {
+  "en": "Spots",
+  "t": "Puntos"
  },
  "5fc3f2710731": {
   "en": "Add a faction or guild",
@@ -1274,6 +1354,10 @@
  "634220418eb5": {
   "en": "Danger level for this circle",
   "t": "Nivel de peligro de este círculo"
+ },
+ "63855acaec0e": {
+  "en": "Trail",
+  "t": "Sendero"
  },
  "6415212afd5e": {
   "en": "Add to the fight",
@@ -1434,6 +1518,10 @@
  "6feb36f59063": {
   "en": "Every shift that needs a roll already has one.",
   "t": "Todos los turnos que necesitan tirada ya la tienen."
+ },
+ "70877bcdc195": {
+  "en": "Spots marked * were placed by guess.",
+  "t": "Los puntos marcados con * se colocaron a ojo."
  },
  "70a8b67b4737": {
   "en": "The shared world: today's date, Bahyum's Castle Mood, the Inside Job Heat, faction reputation and the session log.",
@@ -1599,6 +1687,10 @@
   "en": "Hash",
   "t": "Hash"
  },
+ "7cf5390f0cb9": {
+  "en": "Delete this pin and its notes?",
+  "t": "¿Eliminar este marcador y sus notas?"
+ },
  "7d420386e7da": {
   "en": "They look wrong: bigger, patchy, lopsided. Hash.",
   "t": "Tienen algo raro: más grandes, con el pelo a calvas, deformes. Hash."
@@ -1667,6 +1759,10 @@
   "en": "Death, revival and debt, and how factions remember the party.",
   "t": "Muerte, reanimación y deuda, y cómo recuerdan las facciones al grupo."
  },
+ "8206d70376af": {
+  "en": "City views saved for offline use",
+  "t": "Vistas de las ciudades guardadas para usar sin conexión"
+ },
  "82494c4e2e68": {
   "en": "(done)",
   "t": "(hecho)"
@@ -1727,9 +1823,17 @@
   "en": "This page stays in English: it's the license's legal text, and the English version is the one that counts.",
   "t": "Esta página se queda en inglés: es el texto legal de la licencia, y la versión inglesa es la que vale."
  },
+ "84d5037dec80": {
+  "en": "Save every city view for offline use ({n} MB)",
+  "t": "Guardar todas las vistas sin conexión ({n} MB)"
+ },
  "84f975b8a00c": {
   "en": "New here?",
   "t": "¿Eres nuevo?"
+ },
+ "8586cf4b718c": {
+  "en": "Gate",
+  "t": "Puerta"
  },
  "85f73071767b": {
   "en": "Plan trips circle by circle, roll events, run fights, track the party, the Castle Mood and every faction.",
@@ -1742,6 +1846,10 @@
  "864e3055cb78": {
   "en": "Current HP",
   "t": "HP actuales"
+ },
+ "86f1d5c96775": {
+  "en": "New pin",
+  "t": "Marcador nuevo"
  },
  "86f987d184bb": {
   "en": "6pm–12am",
@@ -1767,6 +1875,10 @@
   "en": "{done} of {all} on this route",
   "t": "{done} de {all} en esta ruta"
  },
+ "88c57c389ef7": {
+  "en": "Press the picture where the pin goes. With a keyboard, move the picture and press Enter to put it in the middle.",
+  "t": "Pulsa la imagen donde quieras poner el marcador. Con el teclado, mueve la imagen y pulsa Intro para ponerlo en el centro."
+ },
  "890f19ee4f2b": {
   "en": "The Vraki West March travel map: the world map with coloured circles along the roads and sea lanes between places",
   "t": "El mapa de viaje de la Vraki West March: el mapa del mundo con círculos de colores a lo largo de los caminos y rutas marítimas entre lugares"
@@ -1782,6 +1894,10 @@
  "89c2a7e50b97": {
   "en": "goods from the cargo",
   "t": "mercancía de la carga"
+ },
+ "8a4723e16ac4": {
+  "en": "Show my pins",
+  "t": "Mostrar mis marcadores"
  },
  "8acc003f9a4a": {
   "en": "Trip {n}",
@@ -1894,6 +2010,10 @@
  "91ffc9e01195": {
   "en": "Today's real date",
   "t": "Fecha real de hoy"
+ },
+ "920dc8e7a39d": {
+  "en": "Workshop",
+  "t": "Taller"
  },
  "9284be5ac4ed": {
   "en": "By boat",
@@ -2035,9 +2155,17 @@
   "en": "{month} {day}, {year} A.G.",
   "t": "{month} {day}, {year} A.G."
  },
+ "9f0f58afa4bc": {
+  "en": "City view",
+  "t": "Vista de la ciudad"
+ },
  "9f6869c21c40": {
   "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
   "t": "En iPhone o iPad: toca Compartir y luego Añadir a pantalla de inicio."
+ },
+ "9fa099996651": {
+  "en": "Dock",
+  "t": "Muelle"
  },
  "9fc23c1779af": {
   "en": "Get to know the world",
@@ -2062,6 +2190,10 @@
  "a11c9367021d": {
   "en": "Post a <b>Party Wanted</b> sign-up so others can join.",
   "t": "Cuelga una hoja de <b>Se busca grupo</b> para que otros se unan."
+ },
+ "a137e0b670ba": {
+  "en": "Add a pin",
+  "t": "Añadir un marcador"
  },
  "a145238b6d72": {
   "en": "This replaces the circles and clears this trip's events. Go ahead?",
@@ -2227,6 +2359,10 @@
   "en": "Make your adventurer",
   "t": "Crea tu aventurero"
  },
+ "a98d8162a7e2": {
+  "en": "Pier",
+  "t": "Embarcadero"
+ },
  "a9ff71a9ef79": {
   "en": "Start over? This clears trips, the party, campaign tracking and characters saved in this browser. Download a save file first if you want a backup.",
   "t": "¿Empezar de cero? Se borran los viajes, el grupo, el seguimiento de la campaña y los personajes guardados en este navegador. Descarga antes un archivo de guardado si quieres una copia."
@@ -2318,6 +2454,10 @@
  "b1bc0b460618": {
   "en": "This page can spoil surprises. If you're running the game, switch to DM mode.",
   "t": "Esta página puede destripar sorpresas. Si diriges la partida, cambia al modo DM."
+ },
+ "b20b6e01ac87": {
+  "en": "Road to {place}",
+  "t": "Camino a {place}"
  },
  "b234376db19b": {
   "en": "Player rules",
@@ -2447,6 +2587,10 @@
   "en": "Look up the creatures you'll need in the bestiary.",
   "t": "Busca en el bestiario las criaturas que vayas a necesitar."
  },
+ "bb8add1af429": {
+  "en": "Market",
+  "t": "Mercado"
+ },
  "bc14ce1f16c1": {
   "en": "{n} nari stones",
   "t": "{n} nari stones"
@@ -2575,6 +2719,10 @@
   "en": "Trip",
   "t": "Viaje"
  },
+ "c4f8313a595b": {
+  "en": "A home",
+  "t": "Una casa"
+ },
  "c512e926c921": {
   "en": "Person",
   "t": "Persona"
@@ -2611,6 +2759,10 @@
   "en": "Amethysts",
   "t": "Amethysts"
  },
+ "c6837eac3171": {
+  "en": "Tribe hut",
+  "t": "Cabaña de la tribu"
+ },
  "c68ea525cb56": {
   "en": "{n} sapphire",
   "t": "{n} sapphire"
@@ -2622,6 +2774,10 @@
  "c719515cbd2f": {
   "en": "Pick your in-world year (default: the 1040s A.G.) and who's alive.",
   "t": "Elige tu año en el mundo (por defecto, la década de 1040 A.G.) y quién sigue vivo."
+ },
+ "c77df47863bd": {
+  "en": "Boat lane",
+  "t": "Ruta en barco"
  },
  "c78028284d74": {
   "en": "Tier {roman}",
@@ -2731,6 +2887,10 @@
   "en": "Nothing happens. Describe the scenery, or the food.",
   "t": "No pasa nada. Describe el paisaje, o la comida."
  },
+ "ce58839d29ca": {
+  "en": "DM pins",
+  "t": "Marcadores del DM"
+ },
  "cea2b18d5c7f": {
   "en": "Name",
   "t": "Nombre"
@@ -2827,6 +2987,10 @@
   "en": "Travel and quest deadline",
   "t": "Viaje y plazo de la misión"
  },
+ "d74d3895ec60": {
+  "en": "Trail to {place}",
+  "t": "Sendero a {place}"
+ },
  "d7f40010a78e": {
   "en": "Days a circle (the DM’s pace)",
   "t": "Días por círculo (el ritmo del DM)"
@@ -2866,6 +3030,10 @@
  "da621eb881b1": {
   "en": "Dark",
   "t": "Oscuro"
+ },
+ "db8f728ca6f7": {
+  "en": "City views",
+  "t": "Vistas de las ciudades"
  },
  "dbdd22cf4b3a": {
   "en": "No entries yet.",
@@ -2955,6 +3123,10 @@
   "en": "HP now / notes",
   "t": "HP ahora / notas"
  },
+ "e2f12e2e8ecd": {
+  "en": "Cancel",
+  "t": "Cancelar"
+ },
  "e33449a8c2ea": {
   "en": "The world at a glance",
   "t": "El mundo de un vistazo"
@@ -3011,6 +3183,10 @@
   "en": "Filter",
   "t": "Filtrar"
  },
+ "e676c97f5d3a": {
+  "en": "Move",
+  "t": "Mover"
+ },
  "e75220723f0c": {
   "en": "standard",
   "t": "normal"
@@ -3047,6 +3223,10 @@
   "en": "Players drive a West March. Before a session, agree on a quest with whoever's free and tell the DM so they can prepare.",
   "t": "En una West March mandan los jugadores. Antes de una sesión, acordad una misión con quien esté libre y avisad al DM para que se prepare."
  },
+ "e9d6874b6988": {
+  "en": "Boat to {place}",
+  "t": "Barco a {place}"
+ },
  "ea7972ec280c": {
   "en": "The Inside Job",
   "t": "El Trabajo Interno"
@@ -3082,6 +3262,10 @@
  "edf860e1b012": {
   "en": "Download a save file now and then as a backup.",
   "t": "Descarga de vez en cuando un archivo de guardado como copia."
+ },
+ "ee3125d44591": {
+  "en": "Show the numbers",
+  "t": "Mostrar los números"
  },
  "ee41d8fc4331": {
   "en": "Circles to go",
@@ -3167,9 +3351,17 @@
   "en": "The world",
   "t": "El mundo"
  },
+ "f5626b64b8da": {
+  "en": "Cities and kingdoms",
+  "t": "Ciudades y reinos"
+ },
  "f5aea10a8548": {
   "en": "To",
   "t": "Hasta"
+ },
+ "f6191fc1667a": {
+  "en": "Lighthouse",
+  "t": "Faro"
  },
  "f61f4bfd5f1c": {
   "en": "Your pick stays until you hand it back to a date.",

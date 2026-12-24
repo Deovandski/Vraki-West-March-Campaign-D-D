@@ -155,6 +155,10 @@
   "en": "What it is",
   "t": "O que é"
  },
+ "5278017d8b94": {
+  "en": "A city, kingdom or village seen from above, in a dialog: the picture (zoom and pan, by MapViewer), its spots numbered on it and named in a list, and its ways out, which open the next place. Press a spot in either to find it in the other; the numbers come off for showing the picture at the table; a page can let its reader keep their own pins and notes on it (here, a DM); a place with several kinds of picture (pixel art first) gets a menu. Anything with `data-city-view=\"forway\"` opens it. **The views aren't kept here:** they're made in [Vraki Atlas](https://github.com/Deovandski/vraki-atlas), published by the lore site, and copied into `data/city-views/` by [city-views.js](tools/city-views.js) on every deploy.",
+  "t": "Uma cidade, um reino ou uma aldeia vista de cima, num diálogo: a imagem (zoom e arraste, pelo MapViewer), seus pontos numerados nela e listados pelo nome, e suas saídas, que abrem o lugar seguinte. Toque num ponto em qualquer um dos dois para achá-lo no outro; os números somem para mostrar a imagem à mesa; uma página pode deixar quem lê guardar os próprios marcadores e anotações nela (aqui, um Mestre); um lugar com vários tipos de imagem (pixel art primeiro) ganha um menu. Qualquer elemento com `data-city-view=\"forway\"` a abre. **As vistas não ficam aqui:** são feitas no [Vraki Atlas](https://github.com/Deovandski/vraki-atlas), publicadas pelo site de lore e copiadas para `data/city-views/` pelo [city-views.js](tools/city-views.js) a cada deploy."
+ },
  "553e1288d5d7": {
   "en": "Vraki West March Campaign D&D",
   "t": "Vraki West March, campanha de D&D"
@@ -311,10 +315,6 @@
   "en": "The West March travel map (circles along the roads and sea lanes), how many circles every route takes, and links to the world maps",
   "t": "O mapa de viagem da West March (círculos ao longo das estradas e rotas marítimas), quantos círculos cada rota ocupa e links para os mapas do mundo"
  },
- "ad8f69d7a2eb": {
-  "en": "The lore site's Interactive World Map: layers to switch on and off, road circles with their numbers, places that open a panel, zoom. **Not kept here:** the Pages workflow copies `layer-map.js`, `layer-map.css` and the finished map (`world-map.html`) from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo, so both sites stay the same. This site drives it through its hooks (`el.layerMap.tag(\"ringed\", …)`, `.tag(\"marked\", …)`, `.option(\"show-numbers\", …)` and the `layer-map:open` event) and themes it with the `--layer-map-…` custom properties.",
-  "t": "O Mapa-múndi interativo do site de lore: camadas para ligar e desligar, círculos das estradas com seus números, lugares que abrem um painel, zoom. **Não fica aqui:** o workflow do Pages copia `layer-map.js`, `layer-map.css` e o mapa pronto (`world-map.html`) de www.husbandoutworld.com para `data/` a cada deploy. Nunca os edite aqui; uma necessidade nova vira uma opção nova no repositório HusbandOutWorld, para os dois sites continuarem iguais. Este site o controla pelos ganchos dele (`el.layerMap.tag(\"ringed\", …)`, `.tag(\"marked\", …)`, `.option(\"show-numbers\", …)` e o evento `layer-map:open`) e aplica o tema com as propriedades personalizadas `--layer-map-…`."
- },
  "aff8b55f5ee0": {
   "en": "Folder",
   "t": "Pasta"
@@ -367,6 +367,10 @@
   "en": "The site menu on phones and small tablets",
   "t": "O menu do site em celulares e tablets pequenos"
  },
+ "cdfbccdb1a8c": {
+  "en": "[city-view.js](site/js/city-view.js), [city-view.css](site/css/city-view.css)",
+  "t": "[city-view.js](site/js/city-view.js), [city-view.css](site/css/city-view.css)"
+ },
  "d181774a8c61": {
   "en": "[photo-viewer.js](site/js/photo-viewer.js), [photo-viewer.css](site/css/photo-viewer.css), the `<dialog id=\"photo-viewer\">` in [index.html](index.html)",
   "t": "[photo-viewer.js](site/js/photo-viewer.js), [photo-viewer.css](site/css/photo-viewer.css), o `<dialog id=\"photo-viewer\">` em [index.html](index.html)"
@@ -403,9 +407,17 @@
   "en": "Component",
   "t": "Componente"
  },
+ "ea7f4c51c08d": {
+  "en": "The lore site's Interactive World Map: layers to switch on and off, road circles with their numbers, places that open a panel, zoom. **Not kept here:** the Pages workflow copies `layer-map.js`, `layer-map.css` and the finished map (`world-map.html`) from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo, so both sites stay the same. This site drives it through its hooks (`el.layerMap.tag(\"ringed\", …)`, `.tag(\"marked\", …)`, `.option(\"show-numbers\", …)` and the `layer-map:open` and `layer-map:opened` events) and themes it with the `--layer-map-…` custom properties.",
+  "t": "O Mapa-múndi interativo do site de lore: camadas para ligar e desligar, círculos das estradas com seus números, lugares que abrem um painel, zoom. **Não fica aqui:** o workflow do Pages copia `layer-map.js`, `layer-map.css` e o mapa pronto (`world-map.html`) de www.husbandoutworld.com para `data/` a cada deploy. Nunca os edite aqui; uma necessidade nova vira uma opção nova no repositório HusbandOutWorld, para os dois sites continuarem iguais. Este site o controla pelos ganchos dele (`el.layerMap.tag(\"ringed\", …)`, `.tag(\"marked\", …)`, `.option(\"show-numbers\", …)` e os eventos `layer-map:open` e `layer-map:opened`) e aplica o tema com as propriedades personalizadas `--layer-map-…`."
+ },
  "ee3d2570ab0b": {
   "en": "Use it as a website",
   "t": "Use como site"
+ },
+ "f136e37c80a7": {
+  "en": "CityView",
+  "t": "CityView"
  },
  "f138884c20e3": {
   "en": "[World Lore](World%20Lore)",

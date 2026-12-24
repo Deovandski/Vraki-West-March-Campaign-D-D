@@ -39,21 +39,29 @@
   "en": "The repo doubles as a website on GitHub Pages: **https://deovandski.github.io/Vraki-West-March-Campaign-D-D/**",
   "t": "このリポジトリはGitHub Pages上のウェブサイトも兼ねている：**https://deovandski.github.io/Vraki-West-March-Campaign-D-D/**"
  },
- "2265ecd0ca4b": {
-  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner.",
-  "t": "**旅の地図：** 拡大・移動できるウェストマーチの地図（ドラッグ、ピンチ、Ctrl＋スクロール、キーボード、全画面）、任意の二地点間のサークルを足し合わせる「どのくらい遠い？」検索、そして全ルートの表。DMモードでは、**この旅を旅のプランナーで計画する**でそのルートを旅のプランナーで開ける。"
- },
  "240c0ac4564f": {
   "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
   "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
+ },
+ "29bd2e6437d5": {
+  "en": "**What works offline:** the whole site and its tools, every rules and lore page (even ones you haven't opened), and the travel map at normal zoom. Pictures you've looked at stay saved too. To save more ahead of time, use **Save the handouts for offline use** on the handout page (about 4 MB) and **Save the sharp map** on the travel map page (2 MB). **Save every city view for offline use** there saves all the city views (about 3 MB). The 34 MB print map and the handouts PDF aren't saved.",
+  "t": "**オフラインで動くもの：** サイト全体とそのツール、すべてのルールと設定のページ（開いていないページも）、通常の拡大率の旅の地図。一度見た画像も保存されたまま残る。前もってもっと保存するには、配布物のページの**配布物をオフライン用に保存**（約4 MB）と、旅の地図のページの**鮮明な地図を保存**（2 MB）を使う。同じページの**全ビューをオフライン用に保存**は、都市ビューを全部保存する（約3 MB）。34 MBの印刷用地図と配布物のPDFは保存されない。"
  },
  "2bb1456e6486": {
   "en": "The publishing workflow does this on every push. To refresh the copy in the repo too, run `node site/build-snapshot.js`.",
   "t": "公開のワークフローがpushのたびにやる。リポジトリ内の写しも更新するなら、`node site/build-snapshot.js`を実行する。"
  },
+ "2cbbab757f5f": {
+  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner. **City views** show every city, kingdom and village from above, with its spots numbered and its ways out leading to the next place's view; pick one from the list, or press **City view** in a place's panel on the map.",
+  "t": "**旅の地図：** 拡大・移動できるウェストマーチの地図（ドラッグ、ピンチ、Ctrl＋スクロール、キーボード、全画面）、任意の二地点間のサークルを足し合わせる「どのくらい遠い？」検索、そして全ルートの表。DMモードでは、**この旅を旅のプランナーで計画する**でそのルートを旅のプランナーで開ける。**都市ビュー**は、すべての都市、王国、村を上から見せる。スポットには番号が付き、出口は次の場所のビューにつながる。一覧から選ぶか、地図の場所のパネルで**都市ビュー**を押す。"
+ },
  "2cfb6fdc3ce6": {
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**プレイヤー入門とDM入門：** スタートページでプレイヤーかDMを選ぶと、準備のためにやることを示す短い手順ガイドが出て、各手順のページやツールへのリンクもある。進み具合は保存されるので、戻ってくると次の手順が開く。"
+ },
+ "2ea480ac0945": {
+  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
+  "t": "`tools/city-views.js` — 都市ビュー（絵とデータ）を世界観サイトから `data/city-views/` にコピーする。このフォルダーはコミットしない。Pagesのワークフローがデプロイのたびに実行する。そろっていないビューは警告を出して省き、一つもなければ旅の地図のページは都市ビューに触れない。ローカルのサイトでは `node tools/city-views.js` を実行するか、世界観サイトのローカルビルドの `data/city-views` フォルダーを渡す"
  },
  "316cc6878c98": {
   "en": "`site/js/share-page.js` and `site/css/share-page.css` — **Share this page** under Install app, only in the installed app (a reusable component)",
@@ -122,10 +130,6 @@
  "570fccb1d16f": {
   "en": "With a connection, the site always checks the server for its pages, Markdown, scripts and styles, so the first visit after a deploy already shows the new version; with no answer in 4 seconds, the saved copy is used. Pictures and fonts come from the saved copy and refresh in the background. Each deploy saves a fresh copy and drops the old one.",
   "t": "接続があるときは、ページ、Markdown、スクリプト、スタイルを毎回サーバーに確かめるので、公開後の最初の訪問から新しい版が表示される。4秒たっても応答がなければ保存した写しを使う。画像とフォントは保存した写しを使い、裏で更新する。公開のたびに新しい写しを保存し、古いものは捨てる。"
- },
- "5c22d60a29f2": {
-  "en": "**What works offline:** the whole site and its tools, every rules and lore page (even ones you haven't opened), and the travel map at normal zoom. Pictures you've looked at stay saved too. To save more ahead of time, use **Save the handouts for offline use** on the handout page (about 4 MB) and **Save the sharp map** on the travel map page (2 MB). The 34 MB print map and the handouts PDF aren't saved.",
-  "t": "**オフラインで動くもの：** サイト全体とそのツール、すべてのルールと設定のページ（開いていないページも）、通常の拡大率の旅の地図。一度見た画像も保存されたまま残る。前もってもっと保存するには、配布物のページの**配布物をオフライン用に保存**（約4 MB）と、旅の地図のページの**鮮明な地図を保存**（2 MB）を使う。34 MBの印刷用地図と配布物のPDFは保存されない。"
  },
  "5e3b5e9dc9fa": {
   "en": "Running it on your computer",
@@ -267,6 +271,10 @@
   "en": "Its step summary also lists how big the deployed site is and what fills it (about 80 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB). The workflows use the Node 24 releases of GitHub's actions.",
   "t": "ステップの概要には、デプロイされるサイトの大きさと、その中身も出る（約80 MB。大半は34 MBの印刷用の地図と7言語の配布物で、Pagesの上限は1 GB）。ワークフローはGitHubのアクションのNode 24版を使う。"
  },
+ "bda3664d9e93": {
+  "en": "`site/js/city-view.js` and `site/css/city-view.css` — the city views' dialog (a reusable component), set up by `map.js`",
+  "t": "`site/js/city-view.js` と `site/css/city-view.css` — 都市ビューのダイアログ（再利用できるコンポーネント）。`map.js` が設定する"
+ },
  "be1ab3934370": {
   "en": "**The banner:** every translated page starts with \"AI-Translated to (language) from Original works by Deovandski and Mitsukiven/Feiourm\" in that language, and a one-click switch back to English.",
   "t": "**お知らせ：** 翻訳されたページはどれも、その言語で「DeovandskiとMitsukiven/Feiourmによる原作から、AIが（言語）に翻訳しました」で始まり、ワンクリックで英語に戻せる。"
@@ -358,6 +366,10 @@
  "f164e463e3f4": {
   "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",
   "t": "`site/js/side-drawer.js` と `site/css/side-drawer.css` — 幅900px以下でサイドメニューを引き出しにする（再利用できるコンポーネント）"
+ },
+ "f28f411c3f07": {
+  "en": "**Pins on the city views.** On the travel map page, a DM can put named pins with notes on any city view: add, move, edit, delete. They're kept with the campaign, so they're in the save file. Player mode shows nothing of them, and turning the numbers off hides them too, for showing the picture at the table.",
+  "t": "**都市ビューのピン。** 旅の地図のページで、DMはどの都市ビューにも名前とメモ付きのピンを置ける：追加、移動、編集、削除。キャンペーンと一緒に保存されるので、セーブファイルにも入る。プレイヤーモードでは一切表示されず、番号を消すとピンも隠れるので、卓で絵を見せられる。"
  },
  "f2de4b10ebd5": {
   "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (worked out from the in-world date or today's real date, or picked by the DM), the Inside Job Heat, faction reputation and a session log.",
