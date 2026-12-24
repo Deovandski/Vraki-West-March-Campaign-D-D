@@ -247,10 +247,6 @@
   "en": "Freeish",
   "t": "Freeish"
  },
- "7189e6a18c30": {
-  "en": "How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country. The open Gandew desert's circles are golden; the yellow circles round it, out of Flatland and Sundeath and on the road from Sundeath to Midridge, are the desert's edge, where you roll The Desert's Edge whatever the road's table (Deovandski, 2026-12-22; the travel planner does it for you). Where two roads join the same places, the longer one names a place it passes in brackets: Triangle to Endlessfog is 15 circles on the northern lane, or 17 by Sandwich. Players pick where they're going, not the road; the website takes the fewest circles.",
-  "t": "Quantos círculos leva cada estrada ou rota marítima do mapa. Para uma viagem por vários lugares, some os trechos (Forway → Sanbi → Cruro são 6 + 10 = 16 círculos). A tabela de encontros é uma sugestão de em qual tabela de [Eventos e encontros](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) rolar; troque quando a viagem entrar em outro terreno. Os círculos do deserto aberto de Gandew são dourados; os círculos amarelos em volta dele, saindo de Flatland e Sundeath e na estrada de Sundeath a Midridge, são a borda do deserto, onde você rola A Borda do Deserto seja qual for a tabela da estrada (Deovandski, 2026-12-22; o planejador de viagens faz isso por você). Onde duas estradas ligam os mesmos lugares, a mais longa traz entre parênteses um lugar por onde passa: de Triangle a Endlessfog são 15 círculos pela rota do norte, ou 17 por Sandwich. Os jogadores escolhem aonde vão, não a estrada; o site pega o caminho com menos círculos."
- },
  "71c706a2454c": {
   "en": "Fuhrair",
   "t": "Fuhrair"
@@ -406,6 +402,10 @@
  "b84d62d2586b": {
   "en": "The West March travel map",
   "t": "O mapa de viagem da West March"
+ },
+ "b9ada1d39d2f": {
+  "en": "How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country (the travel planner does, circle by circle, from the lore map's zones). The open Gandew desert's circles are golden; the yellow circles round it, out of Flatland and Sundeath and on the road from Sundeath to Midridge, are the desert's edge, where you roll The Desert's Edge whatever the road's table (Deovandski, 2026-12-22; the travel planner does it for you). Where two roads join the same places, the longer one names a place it passes in brackets: Triangle to Endlessfog is 15 circles on the northern lane, or 17 by Sandwich. Players pick where they're going, not the road; the website takes the fewest circles.",
+  "t": "Quantos círculos leva cada estrada ou rota marítima do mapa. Para uma viagem por vários lugares, some os trechos (Forway → Sanbi → Cruro são 6 + 10 = 16 círculos). A tabela de encontros é uma sugestão de em qual tabela de [Eventos e encontros](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) rolar; troque quando a viagem entrar em outro terreno (o planejador de viagens faz isso, círculo a círculo, a partir das zonas do mapa de lore). Os círculos do deserto aberto de Gandew são dourados; os círculos amarelos em volta dele, saindo de Flatland e Sundeath e na estrada de Sundeath a Midridge, são a borda do deserto, onde você rola A Borda do Deserto seja qual for a tabela da estrada (Deovandski, 2026-12-22; o planejador de viagens faz isso por você). Onde duas estradas ligam os mesmos lugares, a mais longa traz entre parênteses um lugar por onde passa: de Triangle a Endlessfog são 15 círculos pela rota do norte, ou 17 por Sandwich. Os jogadores escolhem aonde vão, não a estrada; o site pega o caminho com menos círculos."
  },
  "bbeeed41a1f0": {
   "en": "**Each circle is 1, 2 or 3 days of travel. The DM chooses**, trip by trip, to make the journey shorter or longer. Forway to Sanbi is 6 circles: 6 days at Fast, 12 at Standard, 18 at Slow.",

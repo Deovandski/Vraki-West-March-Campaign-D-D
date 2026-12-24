@@ -579,6 +579,10 @@
   "en": "Darfaries \"dungeon party\" crawling out of a tunnel, drunk and challenging anyone",
   "t": "トンネルから這い出してきた、酔っぱらって誰彼かまわず挑むダルファリエスの「ダンジョン・パーティー」"
  },
+ "a24f679654b2": {
+  "en": "Use the region the party is crossing, whatever the road's own table: every road circle has one on the lore map, from the zone it stands in (the first circles out of Forway are The Plains, wherever the road goes). On a circle of the **desert's edge** (the yellow circles out of Flatland and Sundeath, and the road from Sundeath to Midridge, round the golden open desert on the travel map), use The Desert's Edge, whatever the road's own table. On the water it's the same: a deep blue circle (the sea) uses Sea & Islands, a teal circle (a lake or a river) uses Lakes & Rivers, and a deep green circle (the Cruro swamps) uses Cruro Swamps & Sanbi Coast, whatever the road's own table. The travel planner does this for you. The tables follow the lore's own regions (the Regions layer of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/), and its Water regions), and each lists only creatures that live there, from its **Fauna, Flora and Beasts** layer. The bandit rows follow the **Factions** layer. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.",
+  "t": "道自身の表にかかわらず、一行が横切っている地域の表を使う：道のサークルにはどれも、世界観地図でそのサークルがあるゾーンから決まる地域がある（フォーウェイを出てすぐのサークルは、道がどこへ向かっていても「平原」）。**砂漠の端**のサークル（旅の地図で金色の開けた砂漠を囲む、フラットランドとサンデスから出る黄色いサークルと、サンデスからミッドリッジへの道）では、道自身の表にかかわらず「砂漠の端」を使う。水の上も同じ：濃い青のサークル（海）は「海と島々」、青緑のサークル（湖や川）は「湖と川」、深緑のサークル（クルロ湿地）は「クルロ湿地とサンビの海岸」を、道自身の表にかかわらず使う。旅のプランナーは自動でやってくれる。表は世界観自身の地域（世界観サイトの[インタラクティブ世界地図](https://www.husbandoutworld.com/lore/map/)の「地域」のレイヤーとその水域）に沿っていて、載っているのは**動物・植物・魔獣**のレイヤーでそこにすむ生き物だけ。盗賊の行は**派閥**のレイヤーに従う。データは[データ](Stat%20Blocks)にある。数は一行に合わせて調整する。"
+ },
  "a37cc44ab2bd": {
   "en": "The Desert's Edge",
   "t": "砂漠の端"
@@ -754,10 +758,6 @@
  "de416f849404": {
   "en": "**Long trips:** roll **once per circle** instead of per shift. The DM's knob again.",
   "t": "**長旅：** 時間帯ごとではなく**1サークルにつき1回**ロールする。ここでもDMのつまみだ。"
- },
- "e140c9659564": {
-  "en": "Use the region the party is crossing. On a circle of the **desert's edge** (the yellow circles out of Flatland and Sundeath, and the road from Sundeath to Midridge, round the golden open desert on the travel map), use The Desert's Edge, whatever the road's own table. On the water it's the same: a deep blue circle (the sea) uses Sea & Islands, a teal circle (a lake or a river) uses Lakes & Rivers, and a deep green circle (the Cruro swamps) uses Cruro Swamps & Sanbi Coast, whatever the road's own table. The travel planner does this for you. The tables follow the lore's own regions (the Regions layer of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/), and its Water regions), and each lists only creatures that live there, from its **Fauna, Flora and Beasts** layer. The bandit rows follow the **Factions** layer. Stat blocks are in [Stat Blocks](Stat%20Blocks). Scale numbers to the party.",
-  "t": "一行が横切っている地域の表を使う。**砂漠の端**のサークル（旅の地図で金色の開けた砂漠を囲む、フラットランドとサンデスから出る黄色いサークルと、サンデスからミッドリッジへの道）では、道自身の表にかかわらず「砂漠の端」を使う。水の上も同じ：濃い青のサークル（海）は「海と島々」、青緑のサークル（湖や川）は「湖と川」、深緑のサークル（クルロ湿地）は「クルロ湿地とサンビの海岸」を、道自身の表にかかわらず使う。旅のプランナーは自動でやってくれる。表は世界観自身の地域（世界観サイトの[インタラクティブ世界地図](https://www.husbandoutworld.com/lore/map/)の「地域」のレイヤーとその水域）に沿っていて、載っているのは**動物・植物・魔獣**のレイヤーでそこにすむ生き物だけ。盗賊の行は**派閥**のレイヤーに従う。データは[データ](Stat%20Blocks)にある。数は一行に合わせて調整する。"
  },
  "e1cfbf6c6b76": {
   "en": "A Winga flock overhead; they remember faces",

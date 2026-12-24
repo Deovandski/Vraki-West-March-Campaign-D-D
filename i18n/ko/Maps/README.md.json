@@ -247,10 +247,6 @@
   "en": "Freeish",
   "t": "프리이시"
  },
- "7189e6a18c30": {
-  "en": "How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country. The open Gandew desert's circles are golden; the yellow circles round it, out of Flatland and Sundeath and on the road from Sundeath to Midridge, are the desert's edge, where you roll The Desert's Edge whatever the road's table (Deovandski, 2026-12-22; the travel planner does it for you). Where two roads join the same places, the longer one names a place it passes in brackets: Triangle to Endlessfog is 15 circles on the northern lane, or 17 by Sandwich. Players pick where they're going, not the road; the website takes the fewest circles.",
-  "t": "지도의 길이나 뱃길마다 서클이 몇 개인지. 여러 곳을 거치는 여행이면 구간을 더하세요(포웨이 → 산비 → 크루로는 6 + 10 = 16 서클). 조우 표는 [이벤트와 조우](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md)의 어느 표에서 굴릴지에 대한 제안이고, 여행이 다른 땅으로 들어가면 바꾸세요. 트인 간듀 사막의 서클은 금색이에요. 그것을 둘러싼 노란 서클, 곧 플랫랜드와 선데스에서 나오는 것과 선데스에서 미드리지로 가는 길에 있는 것은 사막 가장자리로, 길의 표가 무엇이든 ‘사막 가장자리’에서 굴려요(Deovandski, 2026-12-22. 여행 계획이 대신 해 줘요). 두 길이 같은 곳을 이으면, 더 긴 쪽에 지나는 곳의 이름을 괄호로 적어요: 트라이앵글에서 엔들리스포그까지는 북쪽 뱃길로 15 서클, 샌드위치를 지나면 17이에요. 플레이어는 길이 아니라 갈 곳을 골라요. 웹사이트는 서클이 가장 적은 쪽을 써요."
- },
  "71c706a2454c": {
   "en": "Fuhrair",
   "t": "푸레어"
@@ -406,6 +402,10 @@
  "b84d62d2586b": {
   "en": "The West March travel map",
   "t": "웨스트 마치 여행 지도"
+ },
+ "b9ada1d39d2f": {
+  "en": "How many circles each road or sea lane on the map takes. For a trip through several places, add up the legs (Forway → Sanbi → Cruro is 6 + 10 = 16 circles). The encounter table is a suggestion for which [Events & Encounters](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md) table to roll on; switch it when a trip crosses into other country (the travel planner does, circle by circle, from the lore map's zones). The open Gandew desert's circles are golden; the yellow circles round it, out of Flatland and Sundeath and on the road from Sundeath to Midridge, are the desert's edge, where you roll The Desert's Edge whatever the road's table (Deovandski, 2026-12-22; the travel planner does it for you). Where two roads join the same places, the longer one names a place it passes in brackets: Triangle to Endlessfog is 15 circles on the northern lane, or 17 by Sandwich. Players pick where they're going, not the road; the website takes the fewest circles.",
+  "t": "지도의 길이나 뱃길마다 서클이 몇 개인지. 여러 곳을 거치는 여행이면 구간을 더하세요(포웨이 → 산비 → 크루로는 6 + 10 = 16 서클). 조우 표는 [이벤트와 조우](../D&D%20Campaign/07%20-%20Events%20&%20Encounters.md)의 어느 표에서 굴릴지에 대한 제안이고, 여행이 다른 땅으로 들어가면 바꾸세요(여행 계획이 세계관 지도의 구역에 따라 서클마다 바꿔 줘요). 트인 간듀 사막의 서클은 금색이에요. 그것을 둘러싼 노란 서클, 곧 플랫랜드와 선데스에서 나오는 것과 선데스에서 미드리지로 가는 길에 있는 것은 사막 가장자리로, 길의 표가 무엇이든 ‘사막 가장자리’에서 굴려요(Deovandski, 2026-12-22. 여행 계획이 대신 해 줘요). 두 길이 같은 곳을 이으면, 더 긴 쪽에 지나는 곳의 이름을 괄호로 적어요: 트라이앵글에서 엔들리스포그까지는 북쪽 뱃길로 15 서클, 샌드위치를 지나면 17이에요. 플레이어는 길이 아니라 갈 곳을 골라요. 웹사이트는 서클이 가장 적은 쪽을 써요."
  },
  "bbeeed41a1f0": {
   "en": "**Each circle is 1, 2 or 3 days of travel. The DM chooses**, trip by trip, to make the journey shorter or longer. Forway to Sanbi is 6 circles: 6 days at Fast, 12 at Standard, 18 at Slow.",
