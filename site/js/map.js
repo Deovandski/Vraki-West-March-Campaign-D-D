@@ -152,6 +152,8 @@
   // road's: the desert's edge, the yellow circles round the golden open desert (Deovandski, 2026-12-22), rolls The
   // Desert's Edge; a sea circle rolls Sea & Islands, a lake or river circle Lakes & Rivers and a Cruro swamp circle (deep green) Cruro
   // Swamps & Sanbi Coast (Deovandski, 2026-12-22).
+  // Since the lore map's zones (HusbandOutWorld World Lore Q&A › World Zoning, Deovandski, 2026-12-24) every circle on
+  // the land does too: "zones" lists each table's circles, with the table's name here ("table").
   // With `data` (the campaign's parsed tables), such a circle gets that region as its own.
   function attachDanger(w, res, list, data, fare) {
     if (!w || !Array.isArray(w.routes) || !res || !Array.isArray(list)) return 0;
@@ -159,7 +161,7 @@
     const looks = new Map((w.circles || []).map((x) => [x.id, x.look]));
     const zoneOf = new Map();
     (Array.isArray(w.zones) ? w.zones : []).forEach((z) => {
-      const region = data && ZONE_TABLES[z.id] ? regionId(data, ZONE_TABLES[z.id]) : "";
+      const region = data && z.table ? regionId(data, z.table) : "";
       if (region && Array.isArray(z.ids)) z.ids.forEach((id) => zoneOf.set(id, region));
     });
     const mainRoads = new Set(fare ? fare.main_roads.map(([a, b]) => pairKey(a, b)) : []);
@@ -188,7 +190,6 @@
     return b >= 1 && b <= 5 ? b : null;
   };
   const BOAT_LOOKS = ["deep blue", "teal", "deep green"];
-  const ZONE_TABLES = { "desert-edge": "The Desert's Edge", "sea": "Sea & Islands", "lakes-rivers": "Lakes & Rivers", "swamps": "Cruro Swamps & Sanbi Coast" };
   const clampLevel = (x) => Math.min(3, Math.max(1, parseInt(x, 10) || 1));
   // A circle's danger level for the event roll: the DM's own pick, else the highest of the map's levels, else Low.
   const dangerLevel = (c) => (c && c.level ? clampLevel(c.level) : c && Array.isArray(c.danger) ? Math.max(...c.danger) : 1);
