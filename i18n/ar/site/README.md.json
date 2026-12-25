@@ -31,6 +31,10 @@
   "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
   "t": "`tools/fonts.py` — يصنع خطوط WOFF2 الصغيرة في `site/fonts/` من أصول TeX Gyre"
  },
+ "14127a057a28": {
+  "en": "`site/city-pins-first.json` — where the spots were on the first pictures, for pins from before a pin kept that itself. A record: never change it",
+  "t": "`site/city-pins-first.json` — أماكن النقاط على الصور الأولى، للدبابيس التي وُضعت قبل أن يحفظ الدبوس ذلك بنفسه. هذا سجلّ: لا تغيّره أبدًا"
+ },
  "1c08d79c7d17": {
   "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
   "t": "**Google Search Console:** يثبت `google0c08003a2b869d98.html` في أعلى المستودع لـGoogle أن الموقع يخص Deovandski. ويَنسخه سير العمل إلى الموقع باسمه. لا تحذفه ولا تغيّره أبدًا: فـGoogle يتحقق منه من حين لآخر، ومن دونه لا يبقى الموقع موثَّقًا."
@@ -43,17 +47,9 @@
   "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
   "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
  },
- "29bd2e6437d5": {
-  "en": "**What works offline:** the whole site and its tools, every rules and lore page (even ones you haven't opened), and the travel map at normal zoom. Pictures you've looked at stay saved too. To save more ahead of time, use **Save the handouts for offline use** on the handout page (about 4 MB) and **Save the sharp map** on the travel map page (2 MB). **Save every city view for offline use** there saves all the city views (about 3 MB). The 34 MB print map and the handouts PDF aren't saved.",
-  "t": "**ما يعمل دون اتصال:** الموقع كله وأدواته، وكل صفحات القواعد والحكاية (حتى التي لم تفتحها)، وخريطة السفر بالتكبير العادي. وتبقى الصور التي شاهدتها محفوظة أيضًا. ولحفظ المزيد مسبقًا، استخدم **احفظ المطبوعات للاستخدام دون اتصال** في صفحة المطبوعات (نحو 4 ميغابايت) و**احفظ الخريطة الواضحة** في صفحة خريطة السفر (2 ميغابايت). وهناك أيضًا يحفظ **احفظ كل المشاهد للاستخدام دون اتصال** المشاهد كلها (نحو 3 ميغابايت). ولا تُحفظ خريطة الطباعة ذات الـ34 ميغابايت ولا ملف PDF للمطبوعات."
- },
  "2bb1456e6486": {
   "en": "The publishing workflow does this on every push. To refresh the copy in the repo too, run `node site/build-snapshot.js`.",
   "t": "يفعل سير عمل النشر ذلك مع كل دفع. ولتحديث النسخة في المستودع أيضًا، شغّل `node site/build-snapshot.js`."
- },
- "2cbbab757f5f": {
-  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner. **City views** show every city, kingdom and village from above, with its spots numbered and its ways out leading to the next place's view; pick one from the list, or press **City view** in a place's panel on the map.",
-  "t": "**خريطة السفر:** خريطة ويست مارش مع التكبير والتحريك (السحب، والقرص، وCtrl + التمرير، ولوحة المفاتيح، وملء الشاشة)، وأداة «كم يبعد؟» التي تجمع الدوائر بين أي مكانين، وجدول كل الطرق. وفي وضع مدير اللعبة، يفتحها **خطّط هذه الرحلة في مخطط السفر** في مخطط السفر. وتعرض **مشاهد المدن** كل مدينة ومملكة وقرية من الأعلى، بنقاطها المرقّمة ومخارجها التي تقود إلى مشهد المكان التالي؛ اختر واحدًا من القائمة، أو اضغط **مشهد المدينة** في لوحة أحد الأماكن على الخريطة."
  },
  "2cfb6fdc3ce6": {
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
@@ -203,6 +199,10 @@
   "en": "The site's code and text are AI-assisted; see the [AI Disclosure](../AI-DISCLOSURE.md).",
   "t": "شيفرة الموقع ونصه بمساعدة الذكاء الاصطناعي؛ راجع [بيان استخدام الذكاء الاصطناعي](../AI-DISCLOSURE.md)."
  },
+ "84601473510b": {
+  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner. **City views** show every city, kingdom and village from above, with its spots numbered and its ways out leading to the next place's view; pick one from the list, or press **City view** in a place's panel on the map. Sundeath and Gandew open from outside, with a button for the inside, and 19 lighthouses have a view up close (the **Lighthouses** in the list, or the button on their village's view).",
+  "t": "**خريطة السفر:** خريطة ويست مارش مع التكبير والتحريك (السحب، والقرص، وCtrl + التمرير، ولوحة المفاتيح، وملء الشاشة)، وأداة «كم يبعد؟» التي تجمع الدوائر بين أي مكانين، وجدول كل الطرق. وفي وضع مدير اللعبة، يفتحها **خطّط هذه الرحلة في مخطط السفر** في مخطط السفر. وتعرض **مشاهد المدن** كل مدينة ومملكة وقرية من الأعلى، بنقاطها المرقّمة ومخارجها التي تقود إلى مشهد المكان التالي؛ اختر واحدًا من القائمة، أو اضغط **مشهد المدينة** في لوحة أحد الأماكن على الخريطة. ويُفتح مشهدا صنديث وغانديو من الخارج، مع زر لرؤية الداخل، ولـ19 منارة مشهد عن قرب (**المنارات** في القائمة، أو الزر في مشهد قريتها)."
+ },
  "88b7bd9f157d": {
   "en": "A road's circles change in the HusbandOutWorld repo's `content/world-map.json`, never here by hand. For a new road, add its row to the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table) and run `node tools/world-map.js sync`. When two roads join the same places, the one with a `via` in `world-map.json` names that place in its From cell: `Triangle (by Sandwich)`. The travel map page and the travel planner read the table directly and take the fewest circles to the place picked: players pick where they're going, never the road.",
   "t": "تتغير دوائر الطريق في `content/world-map.json` في مستودع HusbandOutWorld، ولا تُغيَّر هنا يدويًا أبدًا. لطريق جديد، أضف صفه إلى جدول **Route lengths** في `Maps/README.md` (From، To، Circles، On the map، Encounter table) وشغّل `node tools/world-map.js sync`. وحين يصل طريقان بين المكانين نفسيهما، يسمّي الذي له `via` في `world-map.json` ذلك المكان في خانة From: `Triangle (by Sandwich)`. وصفحة خريطة السفر ومخطط السفر يقرآن الجدول مباشرة ويأخذان الأقل دوائر إلى المكان المختار: يختار اللاعبون وجهتهم، لا الطريق أبدًا."
@@ -238,6 +238,10 @@
  "95b4c590c974": {
   "en": "`site/js/i18n.js` — the translations: splits pages into pieces, finds each piece's translation and picks the language (works in the browser and in Node)",
   "t": "`site/js/i18n.js` — الترجمات: يقسّم الصفحات إلى قطع، ويجد ترجمة كل قطعة، ويختار اللغة (يعمل في المتصفح وفي Node)"
+ },
+ "9fee70bd27f7": {
+  "en": "**What works offline:** the whole site and its tools, every rules and lore page (even ones you haven't opened), and the travel map at normal zoom. Pictures you've looked at stay saved too. To save more ahead of time, use **Save the handouts for offline use** on the handout page (about 4 MB) and **Save the sharp map** on the travel map page (2 MB). **Save every city view for offline use** there saves all the city views (about 4 MB). The 34 MB print map and the handouts PDF aren't saved.",
+  "t": "**ما يعمل دون اتصال:** الموقع كله وأدواته، وكل صفحات القواعد والحكاية (حتى التي لم تفتحها)، وخريطة السفر بالتكبير العادي. وتبقى الصور التي شاهدتها محفوظة أيضًا. ولحفظ المزيد مسبقًا، استخدم **احفظ المطبوعات للاستخدام دون اتصال** في صفحة المطبوعات (نحو 4 ميغابايت) و**احفظ الخريطة الواضحة** في صفحة خريطة السفر (2 ميغابايت). وهناك أيضًا يحفظ **احفظ كل المشاهد للاستخدام دون اتصال** المشاهد كلها (نحو 4 ميغابايت). ولا تُحفظ خريطة الطباعة ذات الـ34 ميغابايت ولا ملف PDF للمطبوعات."
  },
  "a05aade5bac6": {
   "en": "**Android and Chrome/Edge:** use the browser's install button, or **Install app** in **Settings** (the gear in the top bar). No button there? It says why: on Android, open the page in Chrome first (links opened from WhatsApp, Instagram or Gmail show it in a viewer that can't install). Long-press the app icon for shortcuts to the travel map, the travel planner and the handouts.",
@@ -290,6 +294,10 @@
  "c0ff188c3eaa": {
   "en": "**`llms-full.txt`**: every page in one file, in the same order, with links made absolute.",
   "t": "**`llms-full.txt`**: كل الصفحات في ملف واحد، بالترتيب نفسه، مع روابط مطلقة."
+ },
+ "c12662ad82f0": {
+  "en": "**Pins on the city views.** On the travel map page, a DM can put named pins with notes on any city view: add, move, edit, delete. A pin belongs to the view it was put on, and when a view is drawn again it stays by the same spots. They're kept with the campaign, so they're in the save file. Player mode shows nothing of them, and turning the numbers off hides them too, for showing the picture at the table.",
+  "t": "**دبابيس على مشاهد المدن.** في صفحة خريطة السفر، يمكن لمدير اللعبة وضع دبابيس بأسماء وملاحظات على أي مشهد مدينة: إضافة ونقل وتعديل وحذف. ينتمي الدبوس إلى المشهد الذي وُضع عليه، وحين يُعاد رسم المشهد يبقى بجانب النقاط نفسها. تُحفظ مع الحملة، فهي في ملف الحفظ. لا يعرض وضع اللاعب شيئًا منها، وإخفاء الأرقام يخفيها أيضًا، لعرض الصورة على الطاولة."
  },
  "c1f154a148c3": {
   "en": "Everything you enter saves in your browser as you go (local storage). Use the save button in the top bar to **download a save file (.json)** and **load it** on another device or browser, or to keep a backup. Nothing is sent anywhere: there's no server, no account, no cookies and no analytics.",
@@ -366,10 +374,6 @@
  "f164e463e3f4": {
   "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",
   "t": "`site/js/side-drawer.js` و`site/css/side-drawer.css` — القائمة الجانبية كدرج عند 900px فأقل (مكوّن قابل لإعادة الاستخدام)"
- },
- "f28f411c3f07": {
-  "en": "**Pins on the city views.** On the travel map page, a DM can put named pins with notes on any city view: add, move, edit, delete. They're kept with the campaign, so they're in the save file. Player mode shows nothing of them, and turning the numbers off hides them too, for showing the picture at the table.",
-  "t": "**دبابيس على مشاهد المدن.** في صفحة خريطة السفر، يمكن لمدير اللعبة وضع دبابيس بأسماء وملاحظات على أي مشهد مدينة: إضافة ونقل وتعديل وحذف. تُحفظ مع الحملة، فهي في ملف الحفظ. لا يعرض وضع اللاعب شيئًا منها، وإخفاء الأرقام يخفيها أيضًا، لعرض الصورة على الطاولة."
  },
  "f2de4b10ebd5": {
   "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (worked out from the in-world date or today's real date, or picked by the DM), the Inside Job Heat, faction reputation and a session log.",

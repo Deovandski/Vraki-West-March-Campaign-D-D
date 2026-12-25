@@ -1363,6 +1363,10 @@
   "en": "Add to the fight",
   "t": "전투에 추가"
  },
+ "64179032a214": {
+  "en": "Views",
+  "t": "전경 종류"
+ },
  "64cbec0ab1b3": {
   "en": "{rank}: {dice} = {roll}, × {times} = {total} (honest reward: {reward})",
   "t": "{rank}: {dice} = {roll}, × {times} = {total}(정직한 보수: {reward})"
@@ -1398,6 +1402,10 @@
  "668ef3a0203e": {
   "en": "no offer at departure.",
   "t": "출발 때 제안 없음."
+ },
+ "66b43b944436": {
+  "en": "Stairs",
+  "t": "계단"
  },
  "66ecdbaabbef": {
   "en": "On this page",
@@ -1518,6 +1526,10 @@
  "6feb36f59063": {
   "en": "Every shift that needs a roll already has one.",
   "t": "굴림이 필요한 시간대는 모두 이미 굴렸습니다."
+ },
+ "707dbc807715": {
+  "en": "From inside",
+  "t": "안에서"
  },
  "70877bcdc195": {
   "en": "Spots marked * were placed by guess.",
@@ -1866,6 +1878,10 @@
  "881ec4839818": {
   "en": "Learn how an open table works",
   "t": "오픈 테이블이 어떻게 돌아가는지 알아보기"
+ },
+ "889d7eaef62f": {
+  "en": "Unnamed village {n}",
+  "t": "이름 없는 마을 {n}"
  },
  "88bc6e417e1c": {
   "en": "Distances",
@@ -2370,6 +2386,10 @@
  "aa2b6259c59e": {
   "en": "{n} foe",
   "t": "적 {n}"
+ },
+ "aadb94ea067b": {
+  "en": "From above",
+  "t": "위에서"
  },
  "ab202be47533": {
   "en": "{type} {n} {level}",
@@ -3286,6 +3306,10 @@
  "efb7751b866b": {
   "en": "nothing",
   "t": "없음"
+ },
+ "f062360efb26": {
+  "en": "From outside",
+  "t": "밖에서"
  },
  "f15bf9cfbba9": {
   "en": "Often",

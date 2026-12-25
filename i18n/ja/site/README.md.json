@@ -31,6 +31,10 @@
   "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
   "t": "`tools/fonts.py` — TeX Gyre の原本から `site/fonts/` の小さな WOFF2 フォントを作る"
  },
+ "14127a057a28": {
+  "en": "`site/city-pins-first.json` — where the spots were on the first pictures, for pins from before a pin kept that itself. A record: never change it",
+  "t": "`site/city-pins-first.json` — 最初の絵でスポットがあった位置。ピンが自分でそれを覚えるようになる前に置かれたピンのためのもの。記録なので、決して変更しない"
+ },
  "1c08d79c7d17": {
   "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
   "t": "**Google Search Console：** リポジトリの一番上にある`google0c08003a2b869d98.html`は、このサイトがDeovandskiのものだとGoogleに示すファイル。ワークフローが名前を指定してサイトにコピーする。消したり変えたりしないこと：Googleはときどき確認し直し、これがないとサイトの確認が外れる。"
@@ -43,17 +47,9 @@
   "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
   "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
  },
- "29bd2e6437d5": {
-  "en": "**What works offline:** the whole site and its tools, every rules and lore page (even ones you haven't opened), and the travel map at normal zoom. Pictures you've looked at stay saved too. To save more ahead of time, use **Save the handouts for offline use** on the handout page (about 4 MB) and **Save the sharp map** on the travel map page (2 MB). **Save every city view for offline use** there saves all the city views (about 3 MB). The 34 MB print map and the handouts PDF aren't saved.",
-  "t": "**オフラインで動くもの：** サイト全体とそのツール、すべてのルールと設定のページ（開いていないページも）、通常の拡大率の旅の地図。一度見た画像も保存されたまま残る。前もってもっと保存するには、配布物のページの**配布物をオフライン用に保存**（約4 MB）と、旅の地図のページの**鮮明な地図を保存**（2 MB）を使う。同じページの**全ビューをオフライン用に保存**は、都市ビューを全部保存する（約3 MB）。34 MBの印刷用地図と配布物のPDFは保存されない。"
- },
  "2bb1456e6486": {
   "en": "The publishing workflow does this on every push. To refresh the copy in the repo too, run `node site/build-snapshot.js`.",
   "t": "公開のワークフローがpushのたびにやる。リポジトリ内の写しも更新するなら、`node site/build-snapshot.js`を実行する。"
- },
- "2cbbab757f5f": {
-  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner. **City views** show every city, kingdom and village from above, with its spots numbered and its ways out leading to the next place's view; pick one from the list, or press **City view** in a place's panel on the map.",
-  "t": "**旅の地図：** 拡大・移動できるウェストマーチの地図（ドラッグ、ピンチ、Ctrl＋スクロール、キーボード、全画面）、任意の二地点間のサークルを足し合わせる「どのくらい遠い？」検索、そして全ルートの表。DMモードでは、**この旅を旅のプランナーで計画する**でそのルートを旅のプランナーで開ける。**都市ビュー**は、すべての都市、王国、村を上から見せる。スポットには番号が付き、出口は次の場所のビューにつながる。一覧から選ぶか、地図の場所のパネルで**都市ビュー**を押す。"
  },
  "2cfb6fdc3ce6": {
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
@@ -203,6 +199,10 @@
   "en": "The site's code and text are AI-assisted; see the [AI Disclosure](../AI-DISCLOSURE.md).",
   "t": "サイトのコードと文章にはAIの手が入っている。[AIの使用についての説明](../AI-DISCLOSURE.md)を参照。"
  },
+ "84601473510b": {
+  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner. **City views** show every city, kingdom and village from above, with its spots numbered and its ways out leading to the next place's view; pick one from the list, or press **City view** in a place's panel on the map. Sundeath and Gandew open from outside, with a button for the inside, and 19 lighthouses have a view up close (the **Lighthouses** in the list, or the button on their village's view).",
+  "t": "**旅の地図：** 拡大・移動できるウェストマーチの地図（ドラッグ、ピンチ、Ctrl＋スクロール、キーボード、全画面）、任意の二地点間のサークルを足し合わせる「どのくらい遠い？」検索、そして全ルートの表。DMモードでは、**この旅を旅のプランナーで計画する**でそのルートを旅のプランナーで開ける。**都市ビュー**は、すべての都市、王国、村を上から見せる。スポットには番号が付き、出口は次の場所のビューにつながる。一覧から選ぶか、地図の場所のパネルで**都市ビュー**を押す。サンデスとガンデューは外からのビューで開き、中を見るボタンがある。19の灯台には近くから見たビューがある（一覧の**灯台**、またはその村のビューのボタン）。"
+ },
  "88b7bd9f157d": {
   "en": "A road's circles change in the HusbandOutWorld repo's `content/world-map.json`, never here by hand. For a new road, add its row to the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table) and run `node tools/world-map.js sync`. When two roads join the same places, the one with a `via` in `world-map.json` names that place in its From cell: `Triangle (by Sandwich)`. The travel map page and the travel planner read the table directly and take the fewest circles to the place picked: players pick where they're going, never the road.",
   "t": "道のサークルが変わるのはHusbandOutWorldリポジトリの`content/world-map.json`で、ここで手で変えることは決してない。新しい道を足すには、`Maps/README.md`の**Route lengths**の表に行を加え（From、To、Circles、On the map、Encounter table）、`node tools/world-map.js sync`を実行する。二つの道が同じ場所を結ぶときは、`world-map.json`に`via`のあるほうがFromのセルにその場所の名前を書く：`Triangle (by Sandwich)`。旅の地図のページと旅のプランナーは表を直接読み、選んだ場所までサークルのいちばん少ないほうを使う：プレイヤーが選ぶのは行き先で、道ではない。"
@@ -238,6 +238,10 @@
  "95b4c590c974": {
   "en": "`site/js/i18n.js` — the translations: splits pages into pieces, finds each piece's translation and picks the language (works in the browser and in Node)",
   "t": "`site/js/i18n.js` — 翻訳：ページを小片に分け、それぞれの訳を見つけ、言語を選ぶ（ブラウザでもNodeでも動く）"
+ },
+ "9fee70bd27f7": {
+  "en": "**What works offline:** the whole site and its tools, every rules and lore page (even ones you haven't opened), and the travel map at normal zoom. Pictures you've looked at stay saved too. To save more ahead of time, use **Save the handouts for offline use** on the handout page (about 4 MB) and **Save the sharp map** on the travel map page (2 MB). **Save every city view for offline use** there saves all the city views (about 4 MB). The 34 MB print map and the handouts PDF aren't saved.",
+  "t": "**オフラインで動くもの：** サイト全体とそのツール、すべてのルールと設定のページ（開いていないページも）、通常の拡大率の旅の地図。一度見た画像も保存されたまま残る。前もってもっと保存するには、配布物のページの**配布物をオフライン用に保存**（約4 MB）と、旅の地図のページの**鮮明な地図を保存**（2 MB）を使う。同じページの**全ビューをオフライン用に保存**は、都市ビューを全部保存する（約4 MB）。34 MBの印刷用地図と配布物のPDFは保存されない。"
  },
  "a05aade5bac6": {
   "en": "**Android and Chrome/Edge:** use the browser's install button, or **Install app** in **Settings** (the gear in the top bar). No button there? It says why: on Android, open the page in Chrome first (links opened from WhatsApp, Instagram or Gmail show it in a viewer that can't install). Long-press the app icon for shortcuts to the travel map, the travel planner and the handouts.",
@@ -290,6 +294,10 @@
  "c0ff188c3eaa": {
   "en": "**`llms-full.txt`**: every page in one file, in the same order, with links made absolute.",
   "t": "**`llms-full.txt`**：全ページを同じ順に一つのファイルにまとめ、リンクを絶対パスにしたもの。"
+ },
+ "c12662ad82f0": {
+  "en": "**Pins on the city views.** On the travel map page, a DM can put named pins with notes on any city view: add, move, edit, delete. A pin belongs to the view it was put on, and when a view is drawn again it stays by the same spots. They're kept with the campaign, so they're in the save file. Player mode shows nothing of them, and turning the numbers off hides them too, for showing the picture at the table.",
+  "t": "**都市ビューのピン。** 旅の地図のページで、DMはどの都市ビューにも名前とメモ付きのピンを置ける：追加、移動、編集、削除。ピンは置いたビューのもので、ビューが描き直されても同じスポットのそばに残る。キャンペーンと一緒に保存されるので、セーブファイルにも入る。プレイヤーモードでは一切表示されず、番号を消すとピンも隠れるので、卓で絵を見せられる。"
  },
  "c1f154a148c3": {
   "en": "Everything you enter saves in your browser as you go (local storage). Use the save button in the top bar to **download a save file (.json)** and **load it** on another device or browser, or to keep a backup. Nothing is sent anywhere: there's no server, no account, no cookies and no analytics.",
@@ -366,10 +374,6 @@
  "f164e463e3f4": {
   "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",
   "t": "`site/js/side-drawer.js` と `site/css/side-drawer.css` — 幅900px以下でサイドメニューを引き出しにする（再利用できるコンポーネント）"
- },
- "f28f411c3f07": {
-  "en": "**Pins on the city views.** On the travel map page, a DM can put named pins with notes on any city view: add, move, edit, delete. They're kept with the campaign, so they're in the save file. Player mode shows nothing of them, and turning the numbers off hides them too, for showing the picture at the table.",
-  "t": "**都市ビューのピン。** 旅の地図のページで、DMはどの都市ビューにも名前とメモ付きのピンを置ける：追加、移動、編集、削除。キャンペーンと一緒に保存されるので、セーブファイルにも入る。プレイヤーモードでは一切表示されず、番号を消すとピンも隠れるので、卓で絵を見せられる。"
  },
  "f2de4b10ebd5": {
   "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (worked out from the in-world date or today's real date, or picked by the DM), the Inside Job Heat, faction reputation and a session log.",

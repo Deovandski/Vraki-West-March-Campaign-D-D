@@ -51,6 +51,10 @@
   "en": "What is this?",
   "t": "这是什么？"
  },
+ "1623992d03e5": {
+  "en": "A city, kingdom or village seen from above, in a dialog: the picture (zoom and pan, by MapViewer), its spots numbered on it and named in a list, and its ways out, which open the next place. A place can have more than one view (a mountain town from outside and from inside, a lighthouse up close), picked over the picture. Press a spot in either to find it in the other; the numbers come off for showing the picture at the table; a page can let its reader keep their own pins and notes on it (here, a DM), and they follow their spots when a picture is drawn again; a place with several kinds of picture (pixel art first) gets a menu. Anything with `data-city-view=\"forway\"` opens it. **The views aren't kept here:** they're made in [Vraki Atlas](https://github.com/Deovandski/vraki-atlas), published by the lore site, and copied into `data/city-views/` by [city-views.js](tools/city-views.js) on every deploy.",
+  "t": "从上方看一座城市、王国或村庄，在一个对话框里显示：图片（由 MapViewer 缩放和平移）、标在图上并列成清单的带编号地点，以及会打开下一个地方的出口。一个地方可以有不止一张俯视图（山城从外面和从里面看，灯塔的近景），在图片上方选择。在图上或清单里点按一个地点，就能在另一边找到它；编号可以关掉，以便在桌上展示图片；页面可以让读者在上面保留自己的图钉和笔记（在这里是 DM），图片重画时它们会跟着各自的地点；一个地方有好几种图片（像素画排第一）时会出现菜单。任何带有 `data-city-view=\"forway\"` 的元素都会打开它。**俯视图不在这里维护：** 它们在 [Vraki Atlas](https://github.com/Deovandski/vraki-atlas) 中制作，由世界观网站发布，每次部署时由 [city-views.js](tools/city-views.js) 复制到 `data/city-views/`。"
+ },
  "19937d6ca5f8": {
   "en": "Time Keeper *(from HusbandOutWorld)*",
   "t": "时计 *（来自HusbandOutWorld）*"
@@ -154,10 +158,6 @@
  "51f0f55d762f": {
   "en": "What it is",
   "t": "是什么"
- },
- "5278017d8b94": {
-  "en": "A city, kingdom or village seen from above, in a dialog: the picture (zoom and pan, by MapViewer), its spots numbered on it and named in a list, and its ways out, which open the next place. Press a spot in either to find it in the other; the numbers come off for showing the picture at the table; a page can let its reader keep their own pins and notes on it (here, a DM); a place with several kinds of picture (pixel art first) gets a menu. Anything with `data-city-view=\"forway\"` opens it. **The views aren't kept here:** they're made in [Vraki Atlas](https://github.com/Deovandski/vraki-atlas), published by the lore site, and copied into `data/city-views/` by [city-views.js](tools/city-views.js) on every deploy.",
-  "t": "从上方看一座城市、王国或村庄，在一个对话框里显示：图片（由 MapViewer 缩放和平移）、标在图上并列成清单的带编号地点，以及会打开下一个地方的出口。在图上或清单里点按一个地点，就能在另一边找到它；编号可以关掉，以便在桌上展示图片；页面可以让读者在上面保留自己的图钉和笔记（在这里是 DM）；一个地方有好几种图片（像素画排第一）时会出现菜单。任何带有 `data-city-view=\"forway\"` 的元素都会打开它。**俯视图不在这里维护：** 它们在 [Vraki Atlas](https://github.com/Deovandski/vraki-atlas) 中制作，由世界观网站发布，每次部署时由 [city-views.js](tools/city-views.js) 复制到 `data/city-views/`。"
  },
  "553e1288d5d7": {
   "en": "Vraki West March Campaign D&D",

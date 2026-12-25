@@ -51,6 +51,10 @@
   "en": "What is this?",
   "t": "ما هذا؟"
  },
+ "1623992d03e5": {
+  "en": "A city, kingdom or village seen from above, in a dialog: the picture (zoom and pan, by MapViewer), its spots numbered on it and named in a list, and its ways out, which open the next place. A place can have more than one view (a mountain town from outside and from inside, a lighthouse up close), picked over the picture. Press a spot in either to find it in the other; the numbers come off for showing the picture at the table; a page can let its reader keep their own pins and notes on it (here, a DM), and they follow their spots when a picture is drawn again; a place with several kinds of picture (pixel art first) gets a menu. Anything with `data-city-view=\"forway\"` opens it. **The views aren't kept here:** they're made in [Vraki Atlas](https://github.com/Deovandski/vraki-atlas), published by the lore site, and copied into `data/city-views/` by [city-views.js](tools/city-views.js) on every deploy.",
+  "t": "مدينة أو مملكة أو قرية من الأعلى، في نافذة حوار: الصورة (تكبير وتحريك عبر MapViewer)، ونقاطها مرقّمة عليها ومسمّاة في قائمة، ومخارجها التي تفتح المكان التالي. وقد يكون للمكان أكثر من مشهد (بلدة جبلية من الخارج ومن الداخل، أو منارة عن قرب)، ويُختار من فوق الصورة. اضغط نقطة في أيّ منهما لتجدها في الآخر؛ وتُخفى الأرقام لعرض الصورة على الطاولة؛ ويمكن للصفحة أن تتيح لقارئها الاحتفاظ بدبابيسه وملاحظاته عليها (وهو هنا مدير اللعبة)، وهي تتبع نقاطها حين يُعاد رسم الصورة؛ والمكان الذي له أكثر من نوع من الصور (فن البكسل أولًا) تظهر له قائمة اختيار. أي عنصر يحمل `data-city-view=\"forway\"` يفتحها. **لا تُحفظ المشاهد هنا:** تُصنع في [Vraki Atlas](https://github.com/Deovandski/vraki-atlas)، وينشرها موقع عالم القصة، وينسخها [city-views.js](tools/city-views.js) إلى `data/city-views/` في كل نشر."
+ },
  "19937d6ca5f8": {
   "en": "Time Keeper *(from HusbandOutWorld)*",
   "t": "حافظ الوقت *(من HusbandOutWorld)*"
@@ -154,10 +158,6 @@
  "51f0f55d762f": {
   "en": "What it is",
   "t": "ما هو"
- },
- "5278017d8b94": {
-  "en": "A city, kingdom or village seen from above, in a dialog: the picture (zoom and pan, by MapViewer), its spots numbered on it and named in a list, and its ways out, which open the next place. Press a spot in either to find it in the other; the numbers come off for showing the picture at the table; a page can let its reader keep their own pins and notes on it (here, a DM); a place with several kinds of picture (pixel art first) gets a menu. Anything with `data-city-view=\"forway\"` opens it. **The views aren't kept here:** they're made in [Vraki Atlas](https://github.com/Deovandski/vraki-atlas), published by the lore site, and copied into `data/city-views/` by [city-views.js](tools/city-views.js) on every deploy.",
-  "t": "مدينة أو مملكة أو قرية من الأعلى، في نافذة حوار: الصورة (تكبير وتحريك عبر MapViewer)، ونقاطها مرقّمة عليها ومسمّاة في قائمة، ومخارجها التي تفتح المكان التالي. اضغط نقطة في أيّ منهما لتجدها في الآخر؛ وتُخفى الأرقام لعرض الصورة على الطاولة؛ ويمكن للصفحة أن تتيح لقارئها الاحتفاظ بدبابيسه وملاحظاته عليها (وهو هنا مدير اللعبة)؛ والمكان الذي له أكثر من نوع من الصور (فن البكسل أولًا) تظهر له قائمة اختيار. أي عنصر يحمل `data-city-view=\"forway\"` يفتحها. **لا تُحفظ المشاهد هنا:** تُصنع في [Vraki Atlas](https://github.com/Deovandski/vraki-atlas)، وينشرها موقع عالم القصة، وينسخها [city-views.js](tools/city-views.js) إلى `data/city-views/` في كل نشر."
  },
  "553e1288d5d7": {
   "en": "Vraki West March Campaign D&D",
