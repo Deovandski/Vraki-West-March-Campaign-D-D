@@ -813,7 +813,7 @@ body.page-terminal .site-footer a:hover { color: #b6ffa6; }
 .city-views .frow .f { flex: 1 1 220px; }
 .city-view {
   --city-view-bg: var(--card); --city-view-ink: var(--ink); --city-view-muted: var(--ink-2); --city-view-line: var(--line);
-  --city-view-accent: var(--wood); --city-view-pin: #a11d21; --city-view-accent-ink: var(--wood-ink); --map-viewer-focus: var(--focus);
+  --city-view-accent: var(--wood); --city-view-pin: #a11d21; --map-viewer-focus: var(--focus);
   --map-viewer-border: var(--line); --map-viewer-btn: var(--card); --map-viewer-btn-ink: var(--ink); font-family: var(--ui);
 }
 .map-circles .mc-route { font: 15px var(--ui); overflow-wrap: anywhere; }

@@ -205,7 +205,7 @@
   const SPOTS = {
     landmark: N_("Landmark"), workshop: N_("Workshop"), market: N_("Market"), dock: N_("Dock"), pier: N_("Pier"), lender: N_("Moneylender"),
     "tribe-hut": N_("Tribe hut"), camp: N_("Camp"), inn: N_("Inn"), gate: N_("Gate"), trader: N_("Trader"), restaurant: N_("Restaurant"),
-    embassy: N_("Embassy"), scientist: N_("Scientist"), lighthouse: N_("Lighthouse"), home: N_("A home"), "food-stall": N_("Food stall"), tailor: N_("Tailor")
+    embassy: N_("Embassy"), scientist: N_("Scientist"), lighthouse: N_("Lighthouse"), home: N_("A home"), "food-stall": N_("Food stall"), tailor: N_("Tailor"), stairs: N_("Stairs")
   };
   function wayOut(kind, place) {
     if (!place) return kind === "boat" ? __("Boat lane") : kind === "trail" ? __("Trail") : __("Road");
@@ -221,16 +221,28 @@
       if (list.length) store.state.campaign.cityPins[id] = list; else delete store.state.campaign.cityPins[id];
       store.save();
       drawPinned();
-    }
+    },
+    first: (id) => firstPictures().then((d) => (Object.prototype.hasOwnProperty.call(d.views, id) ? d.views[id] : null))
   };
+  // What the first pictures looked like, for the pins put on them before a pin kept that itself. Rejects without a connection.
+  let firstP = null;
+  function firstPictures() {
+    if (!firstP) {
+      firstP = fetch("site/city-pins-first.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+      firstP.catch(() => { firstP = null; });
+    }
+    return firstP;
+  }
   // Where the DM has pins, as buttons in the City views panel.
   async function drawPinned() {
     const cv = await cityViews();
     const el = document.querySelector("[data-cv-pinned]");
     if (!el || !cv) return;
     const pins = store.state.campaign.cityPins;
-    const list = store.state.role === "dm" ? cv.list.filter((v) => (pins[v.id] || []).length) : [];
-    el.innerHTML = list.length ? `<p class="muted small">${__("Your pins:")}</p><p class="btn-row">${list.map((v) => `<button type="button" class="btn small" data-city-view="${esc(v.id)}">${esc(v.name)} (${pins[v.id].length})</button>`).join("")}</p>` : "";
+    const list = store.state.role === "dm" ? CV.views().filter((v) => (pins[v.id] || []).length)
+      .map((v) => Object.assign({ name: cv.title(v.of) + (CV.views(v.of).length > 1 || v.side !== "above" ? " · " + cv.words[v.side] : "") }, v))
+      .sort((a, b) => a.name.localeCompare(b.name, VW.i18n.lang)) : [];
+    el.innerHTML = list.length ? `<p class="muted small">${__("Your pins:")}</p><p class="btn-row">${list.map((v) => `<button type="button" class="btn small" data-city-view="${esc(v.of)}" data-view="${esc(v.id)}">${esc(v.name)} (${pins[v.id].length})</button>`).join("")}</p>` : "";
   }
   // The index of the city views (null when the deploy had none), with CityView told the names on the lore's map.
   let viewsP = null;
@@ -240,10 +252,13 @@
         if (!index) { viewsP = null; return null; }
         const by = new Map(((w && w.places) || []).map((p) => [p.id, p]));
         const name = (id) => (by.has(id) ? nm(by.get(id).name) : /^unnamed-/.test(id) ? __("a village with no name yet") : id.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()));
+        const title = (id) => (!by.has(id) && /^unnamed-/.test(id) ? __("Unnamed village {n}", { n: id.slice(8) }) : name(id));
+        const words = { views: __("Views"), outside: __("From outside"), above: __("From above"), inside: __("From inside"), lighthouse: __("Lighthouse") };
         CV.setup({
-          name, way: wayOut, viewer: viewerText(), kind: (k) => (SPOTS[k] ? __(SPOTS[k]) : k.replace(/-/g, " ")),
+          name, title, way: wayOut, viewer: viewerText(), kind: (k) => (SPOTS[k] ? __(SPOTS[k]) : k.replace(/-/g, " ")),
           pins: DM_PINS,
           words: {
+            ...words,
             pins: __("DM pins"), pinsOnly: __("Hidden from players."), showPins: __("Show my pins"), addPin: __("Add a pin"),
             place: __("Press the picture where the pin goes. With a keyboard, move the picture and press Enter to put it in the middle."),
             cancel: __("Cancel"), newPin: __("New pin"), pinName: __("Name"), pinText: __("Notes"), movePin: __("Move"), deletePin: __("Delete"),
@@ -255,7 +270,10 @@
         });
         const list = index.views.map((v) => ({ id: v.id, name: name(v.id), city: !by.has(v.id) || by.get(v.id).kind === "city" }))
           .sort((a, b) => a.name.localeCompare(b.name, VW.i18n.lang));
-        return { list, mb: Math.max(1, Math.round((index.bytes || 0) / 1048576)) };
+        // The lighthouses are in the list too: some stand by a village that has no name and no view of its own.
+        const lights = CV.views().filter((v) => v.side === "lighthouse").map((v) => ({ id: v.id, name: title(v.of), light: true }))
+          .sort((a, b) => a.name.localeCompare(b.name, VW.i18n.lang, { numeric: true }));
+        return { list: list.concat(lights), title, words, mb: Math.max(1, Math.round((index.bytes || 0) / 1048576)) };
       });
     }
     return viewsP;
@@ -266,7 +284,7 @@
         <h2 id="cv-h">${__("City views")}</h2>
         <p>${__("See a city, kingdom or village from above, with its spots numbered and its ways out. Turn the numbers off to show the picture at the table.")}</p>
         <div class="frow">
-          <label class="f"><span class="f-label">${__("Place")}</span><select data-bind="cityView">${group(__("Cities and kingdoms"), cv.list.filter((v) => v.city))}${group(__("Villages"), cv.list.filter((v) => !v.city))}</select></label>
+          <label class="f"><span class="f-label">${__("Place")}</span><select data-bind="cityView">${group(__("Cities and kingdoms"), cv.list.filter((v) => v.city))}${group(__("Villages"), cv.list.filter((v) => !v.city && !v.light))}${group(__("Lighthouses"), cv.list.filter((v) => v.light))}</select></label>
           <button class="btn primary" data-action="cv-open">${__("Open the view")}</button>
         </div>
         ${store.state.role === "dm" ? `<p>${__("In DM mode you can put your own pins and notes on a view, for encounters and secrets. They’re saved in this browser with your campaign, and player mode never shows them.")}</p><div data-cv-pinned></div>` : ""}
@@ -276,9 +294,12 @@
   // The place's panel on the lore's map gets a button of its own. The map says when a panel is up ("layer-map:opened").
   function cityViewButton(e) {
     const { id, body } = e.detail || {};
-    if (!body || !CV.has(id)) return;
+    const light = CV.views(id || "").find((v) => v.side === "lighthouse");
+    if (!body || !(CV.has(id) || light)) return;
     const p = document.createElement("p");
-    p.innerHTML = `<button type="button" class="btn primary" data-city-view="${esc(id)}">${__("City view")}</button>`;
+    p.className = "btn-row";
+    p.innerHTML = (CV.has(id) ? `<button type="button" class="btn primary" data-city-view="${esc(id)}">${__("City view")}</button>` : "") +
+      (light ? `<button type="button" class="btn" data-city-view="${esc(id)}" data-view="${esc(light.id)}">${__("Lighthouse")}</button>` : "");
     body.insertBefore(p, [...body.children].find((x) => x.tagName === "H4") || null);
   }
 

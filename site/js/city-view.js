@@ -5,27 +5,38 @@
    The views are data, copied from the lore site by tools/city-views.js (made in Vraki Atlas; the format is in its
    views/README.md). When they aren't there, CityView.ready() answers null and has() is always false.
 
+   A place can have more than one view: a mountain town from outside and from inside, and a lighthouse up close. It opens
+   from outside when it can, buttons over the picture change the view, and each view has pins of its own.
+
    Usage:
      <link rel="stylesheet" href="site/css/city-view.css">
      <script src="site/js/map-viewer.js"></script> <script src="site/js/city-view.js"></script>
      <button data-city-view="forway">See Forway</button>      any element with data-city-view opens that place
+     <button data-city-view="sundeath" data-view="sundeath">…</button>   that view of it, and not the one it opens with
 
    Script API (window.CityView):
      .setup(options)   once, before the first view opens (every option can be left out):
         base     the folder with index.json (default "data/city-views/")
         name     (id) => the name of a place or a landmark; "" when it has none
+        title    (id) => the same for a heading (name when left out)
         kind     (kind) => the word for a kind of spot ("market"), for spots with no name
         way      (kind, place) => what a way out is called ("Road to Sanbi"); place is "" when it leads nowhere named
-        words    { spots, ways, numbers, picture, draft, guess, close, error, look } (English when left out)
+        words    { spots, ways, numbers, picture, draft, guess, close, error, look, views, outside, inside, above, lighthouse }
+                 (English when left out)
         viewer   MapViewer's own words (its data-text), as an object
-        pins     the reader's own pins, kept by the page: { get(id), set(id, list) }. get answers a list of
-                 { id, x, y, name, text } (x and y in the view's own units), or null for a reader who has none and
+        pins     the reader's own pins, kept by the page: { get(id), set(id, list), first(id) }, by the view's id (a second
+                 view has its own). get answers a list of { id, x, y, name, text, on } (x and y in the view's own
+                 units; on is where the spots were then, so a pin keeps its spot when the picture is drawn again;
+                 keep it as it is), or null for a reader who has none and
                  mustn't know of any (here, a player); then nothing about pins is written at all. set is called after
-                 every change, with the whole list. Without it, or on null, a view has no pins
-     .ready()          a promise of the index ({ default, types, views: [{ id, files }], bytes }), or null
+                 every change, with the whole list. Without it, or on null, a view has no pins.
+                 first (can be left out) answers, as a promise, the "on" of a pin that has none
+     .ready()          a promise of the index ({ default, types, views: [{ id, files }], sides, bytes }), or null
      .has(id)          is there a view of this place? (false until ready() is done)
+     .views(id)        a place's views, in the order they're offered: [{ id, of, side }], side being "outside", "above", "inside"
+                       or "lighthouse". Without an id, every view there is
      .files()          every file's address, to save them all for offline use
-     .open(id)         opens it
+     .open(id, view)   opens it, with that one of its views (the first when left out)
 
    Pressing a spot in the list finds it on the picture, and the other way round. "Show the numbers" takes them off, for
    showing the picture at the table, and the reader's own pins and notes with them ("Show my pins" takes off only
@@ -35,13 +46,14 @@
    closes. It moves only through MapViewer, which respects prefers-reduced-motion. It sends nothing and saves nothing
    itself (the page keeps the pins).
    Theme with --city-view-bg, --city-view-ink, --city-view-muted, --city-view-line, --city-view-accent,
-   --city-view-accent-ink, --city-view-pin, --city-view-radius. */
+   --city-view-pin, --city-view-radius. */
 (function () {
   "use strict";
   const o = {
-    base: "data/city-views/", name: (id) => id, kind: (k) => k.replace(/-/g, " "), way: (k, place) => (place ? k + " to " + place : k), viewer: null, pins: null,
+    base: "data/city-views/", name: (id) => id, title: null, kind: (k) => k.replace(/-/g, " "), way: (k, place) => (place ? k + " to " + place : k), viewer: null, pins: null,
     words: {
       spots: "Spots", ways: "Ways out", numbers: "Show the numbers", picture: "{place}, seen from above", look: "Picture",
+      views: "Views", outside: "From outside", above: "From above", inside: "From inside", lighthouse: "Lighthouse",
       draft: "A draft: the author hasn’t approved this layout yet.", guess: "Spots marked * were placed by guess.",
       close: "Close", error: "This view couldn’t load. Try again with a connection.",
       pins: "My pins", pinsOnly: "Only you see these.", showPins: "Show my pins", addPin: "Add a pin",
@@ -51,7 +63,7 @@
   };
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const NEAR = 16;   // how close to a mark a press on the picture has to be, in the view's own units
-  let indexP = null, index = null, dlg = null, asked = 0, numbers = true, showPins = true, look = "", placing = null;   // placing: { move: a pin's id, or "" for a new one }
+  let indexP = null, index = null, dlg = null, asked = 0, fresh = false, numbers = true, showPins = true, look = "", placing = null;   // placing: { move: a pin's id, or "" for a new one }
 
   function ready() {
     if (!indexP) {
@@ -63,9 +75,57 @@
     return indexP;
   }
   const has = (id) => !!index && index.views.some((v) => v.id === id);
-  const files = () => (index ? index.views.flatMap((v) => v.files.map((f) => o.base + f)) : []);
+  // Every view there is. A place's own view shows it from above, or, when a second view shows a mountain town from the other
+  // side of the rock, from outside or from inside.
+  const ORDER = ["outside", "above", "inside", "lighthouse"];
+  const OTHER = { outside: "inside", inside: "outside" };
+  function everyView() {
+    if (!index) return [];
+    const sides = Array.isArray(index.sides) ? index.sides.filter((s) => ORDER.includes(s.side)) : [];
+    return index.views.map((v) => {
+      const second = sides.find((s) => s.of === v.id && OTHER[s.side]);
+      return { id: v.id, of: v.id, side: second ? OTHER[second.side] : "above", files: v.files };
+    }).concat(sides);
+  }
+  const views = (id) => everyView().filter((v) => id === undefined || v.of === id).sort((a, b) => (id === undefined ? 0 : ORDER.indexOf(a.side) - ORDER.indexOf(b.side)));
+  const files = () => everyView().flatMap((v) => v.files.map((f) => o.base + f));
+  const title = (id) => (o.title && o.title(id)) || o.name(id) || id;
   // A pin's place, kept on the picture (a save file could hold anything).
   const inside = (n, low, high) => Math.min(high, Math.max(low, Number(n) || 0));
+  const at = (v, i) => (Array.isArray(v) && Number.isFinite(v[i]) ? v[i] : NaN);
+  /* A view can be drawn again: closer or from further away, with its spots a little elsewhere. So a pin remembers how the
+     picture was framed when it was put down, and where the three nearest spots stood (its "on"). follow() answers where it
+     goes now: the same place in the town, and then as far as those spots have moved in it, the nearest one counting most. */
+  function seen(v, p) {
+    const f = v.frame || {};
+    const near = v.points.map((s) => [s.id, s.at[0], s.at[1]]).sort((a, b) => Math.hypot(a[1] - p.x, a[2] - p.y) - Math.hypot(b[1] - p.x, b[2] - p.y)).slice(0, 3);
+    return { space: f.space, from: f.from, scale: f.scale, near };
+  }
+  function follow(on, p, v) {
+    const x = Number(p.x) || 0, y = Number(p.y) || 0, f = v.frame || {};
+    if (!on || typeof on !== "object") return { x, y };
+    const same = on.space === f.space && on.scale > 0 && f.scale > 0 && [on.from, f.from].every((c) => Number.isFinite(at(c, 0) + at(c, 1)));
+    const now = (q) => (same ? q.map((n, i) => (n / on.scale + on.from[i] - f.from[i]) * f.scale) : q);
+    const to = now([x, y]);
+    let all = 0, dx = 0, dy = 0;
+    (Array.isArray(on.near) ? on.near : [])
+      .map((n) => ({ was: [at(n, 1), at(n, 2)], spot: Array.isArray(n) && v.points.find((s) => s.id === n[0]) }))
+      .filter((n) => n.spot && n.was.every(Number.isFinite))
+      .map((n) => Object.assign(n, { far: Math.hypot(n.was[0] - x, n.was[1] - y) }))
+      .sort((a, b) => a.far - b.far).slice(0, 3)
+      .forEach((n) => {
+        const w = 1 / (n.far * n.far + 1), was = now(n.was);
+        all += w; dx += w * (n.spot.at[0] - was[0]); dy += w * (n.spot.at[1] - was[1]);
+      });
+    const tidy = (n) => Math.round(n * 10) / 10;
+    return { x: tidy(to[0] + (all && dx / all)), y: tidy(to[1] + (all && dy / all)) };
+  }
+  // The "on" of this view's pins that have none: null when there's nothing to know, undefined when it couldn't be asked.
+  async function firstOn(id) {
+    const list = o.pins && o.pins.first && o.pins.get(id);
+    if (!list || !list.some((p) => !p.on)) return null;
+    try { return (await o.pins.first(id)) || null; } catch (e) { return undefined; }
+  }
   const letter = (i) => String.fromCharCode(65 + i % 26) + (i > 25 ? Math.floor(i / 26) : "");
 
   function dialog() {
@@ -78,10 +138,15 @@
       if (e.target === dlg || e.target.closest("[data-cv-close]")) dlg.close();
     });
     dlg.addEventListener("cancel", (e) => { if (placing) { e.preventDefault(); placing.stop(); } });   // Esc stops placing a pin first
-    dlg.addEventListener("close", () => { asked++; placing = null; dlg.textContent = ""; });
+    dlg.addEventListener("close", () => {   // it comes a moment after the closing: a view asked for since then stays
+      if (dlg.open) return;
+      if (!fresh) asked++;
+      placing = null;
+      dlg.textContent = "";
+    });
     return dlg;
   }
-  const head = (id, sub) => `<header class="city-view__head"><h2 id="city-view-title" tabindex="-1">${esc(o.name(id) || id)}${sub ? ` <small>${esc(sub)}</small>` : ""}</h2>
+  const head = (id, sub) => `<header class="city-view__head"><h2 id="city-view-title" tabindex="-1">${esc(title(id))}${sub ? ` <small>${esc(sub)}</small>` : ""}</h2>
       <button type="button" class="city-view__close" data-cv-close aria-label="${esc(o.words.close)}">×</button></header>`;
 
   // The marks over the picture: a number on each spot, standing on top of it, and a letter at each way out.
@@ -94,18 +159,25 @@
     return `<svg viewBox="0 0 ${v.size[0]} ${v.size[1]}">${all.map((m) => (numbers || (m.p.id === picked && !m.p.pin) ? m.html : "")).join("")}</svg>`;
   }
 
-  async function open(id) {
+  async function open(id, which, from) {
     const mine = ++asked;
     const d = dialog();
+    fresh = !d.open;
     await ready();
-    let v = null;
-    if (has(id)) v = await fetch(o.base + id + ".json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    const view = (which && everyView().find((x) => x.id === which)) || views(id)[0] || everyView().find((x) => x.id === id);
+    let v = null, first = null;
+    if (view) {
+      const file = o.base + view.files.find((f) => f.endsWith(".json"));
+      [v, first] = await Promise.all([fetch(file).then((r) => (r.ok ? r.json() : null)).catch(() => null), firstOn(view.id)]);
+    }
     if (mine !== asked) return;   // another view was asked for meanwhile, or this one was closed
     if (!d.open) d.showModal();
-    if (!v || v.format !== 1) { d.innerHTML = head(id) + `<p class="city-view__note">${esc(o.words.error)}</p>`; return; }
+    fresh = false;
+    if (!v || v.format !== 1) { d.innerHTML = head(view ? view.of : id) + `<p class="city-view__note">${esc(o.words.error)}</p>`; return; }
+    Object.assign(v, { view, first });
     draw(d, v);
     d.scrollTop = 0;
-    d.querySelector("h2").focus({ preventScroll: true });
+    ((from && d.querySelector('[data-cv-view][aria-pressed="true"]')) || d.querySelector("h2")).focus({ preventScroll: true });
   }
 
   function draw(d, v) {
@@ -119,16 +191,20 @@
     const types = index.types.filter((t) => v.pictures[t.id]);
     const type = types.find((t) => t.id === look) || types.find((t) => t.id === index.default) || types[0];
     const src = encodeURI(o.base + v.pictures[type.id].file);
-    const name = o.name(v.id) || v.id;
+    const name = title(v.view.of), side = o.words[v.view.side];
+    const others = views(v.view.of), sub = others.length > 1 || v.view.side !== "above" ? side : "";
+    const label = v.view.side === "above" ? o.words.picture.replace("{place}", name) : name + ", " + side;
     const num = (p) => `<span class="city-view__num">${esc(p.text)}</span>`;
     placing = null;
-    const mine = () => (o.pins && o.pins.get(v.id)) || null;   // null: this reader has no pins, so nothing below says a word about them
+    const pinsOf = (id) => (o.pins && o.pins.get(id)) || null;
+    const mine = () => { const list = pinsOf(v.id); return list && list.map((p) => Object.assign({}, p, follow(p.on || v.first, p, v))); };   // null: this reader has no pins, so nothing below says a word about them
     const hasPins = !!mine();
-    d.innerHTML = head(v.id) + `
+    d.innerHTML = head(v.view.of, sub) + `
       <div class="city-view__body">
         <div class="city-view__picture${type.filter === "nearest" ? " is-pixel" : ""}">
+          ${others.length > 1 ? `<p class="city-view__views" role="group" aria-label="${esc(o.words.views)}">${others.map((x) => `<button type="button" data-cv-view="${esc(x.id)}" aria-pressed="${x.id === v.id}">${esc(o.words[x.side])}<span></span></button>`).join("")}</p>` : ""}
           <figure class="map-viewer" data-map-viewer data-src="${esc(src)}" data-full="${esc(src)}" data-ratio="${W / H}" data-max-zoom="5"
-            data-label="${esc(o.words.picture.replace("{place}", name))}"${o.viewer ? ` data-text="${esc(JSON.stringify(o.viewer))}"` : ""}></figure>
+            data-label="${esc(label)}"${o.viewer ? ` data-text="${esc(JSON.stringify(o.viewer))}"` : ""}></figure>
           <p class="city-view__tools"><label><input type="checkbox" data-cv-numbers${numbers ? " checked" : ""}> ${esc(o.words.numbers)}</label>
             ${hasPins ? `<label><input type="checkbox" data-cv-pins${showPins ? " checked" : ""}> ${esc(o.words.showPins)}</label>` : ""}
             ${types.length > 1 ? `<label>${esc(o.words.look)} <select data-cv-look>${types.map((t) => `<option value="${esc(t.id)}"${t === type ? " selected" : ""}>${esc(t.name)}</option>`).join("")}</select></label>` : ""}</p>
@@ -170,10 +246,15 @@
       }
     }
     d.querySelectorAll("[data-cv-spot]").forEach((b) => b.addEventListener("click", () => pick(b.dataset.cvSpot)));
+    d.querySelectorAll("[data-cv-view]").forEach((b) => b.addEventListener("click", () => { if (b.dataset.cvView !== v.id) open(v.view.of, b.dataset.cvView, true); }));
 
     // ---- the reader's own pins
     const words = o.words;
     function drawPins() {
+      d.querySelectorAll("[data-cv-view]").forEach((b) => {   // how many pins each view of the place has
+        const n = numbers && showPins ? (pinsOf(b.dataset.cvView) || []).length : 0;
+        b.querySelector("span").textContent = n ? ` (${n})` : "";
+      });
       const el = d.querySelector("[data-cv-mine]");
       if (!el) return;
       el.hidden = !numbers || !showPins;
@@ -188,8 +269,10 @@
         <p><button type="button" class="city-view__do" ${placing ? "data-cv-stop" : "data-cv-add"}>${esc(placing ? words.cancel : words.addPin)}</button></p>`;
     }
     function keepPins(change) {
-      const list = (mine() || []).map((p) => Object.assign({}, p));
-      o.pins.set(v.id, change(list) || list);
+      const before = mine() || [];
+      const list = change(before) || before;
+      list.forEach((p) => { if (p.on || v.first !== undefined) p.on = seen(v, p); });   // one whose first picture isn't known yet waits for it
+      o.pins.set(v.id, list);
     }
     function startPlacing(move) {
       placing = { move, stop() { placing = null; box.classList.remove("is-placing"); drawPins(); const b = d.querySelector("[data-cv-add]"); if (b) b.focus(); } };
@@ -201,8 +284,8 @@
     function putPin(x, y) {
       const at = { x: Math.round(inside(x, 9, W - 9)), y: Math.round(inside(y, 22, H)) };
       const id = placing.move || "pin-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-      if (placing.move) keepPins((list) => { Object.assign(list.find((p) => p.id === id) || {}, at); });
-      else keepPins((list) => { list.push({ id, x: at.x, y: at.y, name: "", text: "" }); });
+      if (placing.move) keepPins((list) => { Object.assign(list.find((p) => p.id === id) || {}, at, { on: seen(v, at) }); });
+      else keepPins((list) => { list.push({ id, x: at.x, y: at.y, name: "", text: "", on: seen(v, at) }); });
       placing = null;
       box.classList.remove("is-placing");
       picked = null;
@@ -280,11 +363,11 @@
 
   document.addEventListener("click", (e) => {
     const b = e.target.closest("[data-city-view]");
-    if (b) { e.preventDefault(); open(b.dataset.cityView); }
+    if (b) { e.preventDefault(); open(b.dataset.cityView, b.dataset.view); }
   });
 
   window.CityView = {
     setup(options) { const { words, ...rest } = options || {}; Object.assign(o, rest); Object.assign(o.words, words); },
-    ready, has, files, open
+    ready, has, views, files, open
   };
 })();
