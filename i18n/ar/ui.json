@@ -1363,6 +1363,10 @@
   "en": "Add to the fight",
   "t": "أضف إلى المعركة"
  },
+ "64179032a214": {
+  "en": "Views",
+  "t": "المشاهد"
+ },
  "64cbec0ab1b3": {
   "en": "{rank}: {dice} = {roll}, × {times} = {total} (honest reward: {reward})",
   "t": "{rank}: {dice} = {roll}، × {times} = {total} (المكافأة الشريفة: {reward})"
@@ -1398,6 +1402,10 @@
  "668ef3a0203e": {
   "en": "no offer at departure.",
   "t": "لا عرض عند الانطلاق."
+ },
+ "66b43b944436": {
+  "en": "Stairs",
+  "t": "درج"
  },
  "66ecdbaabbef": {
   "en": "On this page",
@@ -1518,6 +1526,10 @@
  "6feb36f59063": {
   "en": "Every shift that needs a roll already has one.",
   "t": "كل وردية تحتاج إلى رمية لديها رمية بالفعل."
+ },
+ "707dbc807715": {
+  "en": "From inside",
+  "t": "من الداخل"
  },
  "70877bcdc195": {
   "en": "Spots marked * were placed by guess.",
@@ -1866,6 +1878,10 @@
  "881ec4839818": {
   "en": "Learn how an open table works",
   "t": "تعلّم كيف تعمل الطاولة المفتوحة"
+ },
+ "889d7eaef62f": {
+  "en": "Unnamed village {n}",
+  "t": "قرية بلا اسم {n}"
  },
  "88bc6e417e1c": {
   "en": "Distances",
@@ -2370,6 +2386,10 @@
  "aa2b6259c59e": {
   "en": "{n} foe",
   "t": "{n} عدو"
+ },
+ "aadb94ea067b": {
+  "en": "From above",
+  "t": "من الأعلى"
  },
  "ab202be47533": {
   "en": "{type} {n} {level}",
@@ -3286,6 +3306,10 @@
  "efb7751b866b": {
   "en": "nothing",
   "t": "لا شيء"
+ },
+ "f062360efb26": {
+  "en": "From outside",
+  "t": "من الخارج"
  },
  "f15bf9cfbba9": {
   "en": "Often",

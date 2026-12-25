@@ -31,6 +31,10 @@
   "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
   "t": "`tools/fonts.py` — cria as fontes WOFF2 pequenas de `site/fonts/` a partir dos originais do TeX Gyre"
  },
+ "14127a057a28": {
+  "en": "`site/city-pins-first.json` — where the spots were on the first pictures, for pins from before a pin kept that itself. A record: never change it",
+  "t": "`site/city-pins-first.json` — onde os pontos ficavam nas primeiras imagens, para os marcadores de antes de um marcador guardar isso ele mesmo. Um registro: nunca o altere"
+ },
  "1c08d79c7d17": {
   "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
   "t": "**Google Search Console:** `google0c08003a2b869d98.html`, na raiz do repositório, prova ao Google que o site é de Deovandski. O workflow o copia para o site pelo nome. Nunca o apague nem o altere: o Google o confere de novo de tempos em tempos, e sem ele o site deixa de estar verificado."
@@ -43,17 +47,9 @@
   "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
   "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
  },
- "29bd2e6437d5": {
-  "en": "**What works offline:** the whole site and its tools, every rules and lore page (even ones you haven't opened), and the travel map at normal zoom. Pictures you've looked at stay saved too. To save more ahead of time, use **Save the handouts for offline use** on the handout page (about 4 MB) and **Save the sharp map** on the travel map page (2 MB). **Save every city view for offline use** there saves all the city views (about 3 MB). The 34 MB print map and the handouts PDF aren't saved.",
-  "t": "**O que funciona offline:** o site inteiro e suas ferramentas, todas as páginas de regras e ambientação (até as que você não abriu) e o mapa de viagem no zoom normal. As imagens que você já viu também ficam salvas. Para salvar mais com antecedência, use **Salvar os materiais para uso offline** na página de materiais (cerca de 4 MB) e **Salvar o mapa nítido** na página do mapa de viagem (2 MB). Ali, **Salvar todas as vistas para uso offline** salva todas elas (cerca de 3 MB). O mapa de impressão de 34 MB e o PDF dos materiais não são salvos."
- },
  "2bb1456e6486": {
   "en": "The publishing workflow does this on every push. To refresh the copy in the repo too, run `node site/build-snapshot.js`.",
   "t": "O workflow de publicação faz isso a cada push. Para atualizar também a cópia no repositório, rode `node site/build-snapshot.js`."
- },
- "2cbbab757f5f": {
-  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner. **City views** show every city, kingdom and village from above, with its spots numbered and its ways out leading to the next place's view; pick one from the list, or press **City view** in a place's panel on the map.",
-  "t": "**Mapa de viagem:** o mapa da West March com zoom e arraste (arrastar, pinçar, Ctrl + rolagem, teclado, tela cheia), um localizador «qual é a distância?» que soma os círculos entre quaisquer dois lugares, e a tabela de todas as rotas. No modo Mestre, **Planejar esta viagem** abre a rota no planejador de viagens. As **Vistas das cidades** mostram cada cidade, reino e aldeia de cima, com os pontos numerados e as saídas levando à vista do lugar seguinte; escolha uma na lista ou toque em **Vista da cidade** no painel de um lugar no mapa."
  },
  "2cfb6fdc3ce6": {
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
@@ -203,6 +199,10 @@
   "en": "The site's code and text are AI-assisted; see the [AI Disclosure](../AI-DISCLOSURE.md).",
   "t": "O código e o texto do site têm ajuda de IA; veja a [declaração sobre IA](../AI-DISCLOSURE.md)."
  },
+ "84601473510b": {
+  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner. **City views** show every city, kingdom and village from above, with its spots numbered and its ways out leading to the next place's view; pick one from the list, or press **City view** in a place's panel on the map. Sundeath and Gandew open from outside, with a button for the inside, and 19 lighthouses have a view up close (the **Lighthouses** in the list, or the button on their village's view).",
+  "t": "**Mapa de viagem:** o mapa da West March com zoom e arraste (arrastar, pinçar, Ctrl + rolagem, teclado, tela cheia), um localizador «qual é a distância?» que soma os círculos entre quaisquer dois lugares, e a tabela de todas as rotas. No modo Mestre, **Planejar esta viagem** abre a rota no planejador de viagens. As **Vistas das cidades** mostram cada cidade, reino e aldeia de cima, com os pontos numerados e as saídas levando à vista do lugar seguinte; escolha uma na lista ou toque em **Vista da cidade** no painel de um lugar no mapa. Sundeath e Gandew abrem de fora, com um botão para ver por dentro, e 19 faróis têm uma vista de perto (os **Faróis** na lista, ou o botão na vista da aldeia deles)."
+ },
  "88b7bd9f157d": {
   "en": "A road's circles change in the HusbandOutWorld repo's `content/world-map.json`, never here by hand. For a new road, add its row to the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table) and run `node tools/world-map.js sync`. When two roads join the same places, the one with a `via` in `world-map.json` names that place in its From cell: `Triangle (by Sandwich)`. The travel map page and the travel planner read the table directly and take the fewest circles to the place picked: players pick where they're going, never the road.",
   "t": "Os círculos de uma estrada mudam no `content/world-map.json` do repositório HusbandOutWorld, nunca aqui à mão. Para uma estrada nova, acrescente a linha dela à tabela **Route lengths** em `Maps/README.md` (From, To, Circles, On the map, Encounter table) e rode `node tools/world-map.js sync`. Quando duas estradas ligam os mesmos lugares, a que tem um `via` em `world-map.json` nomeia esse lugar na célula From: `Triangle (by Sandwich)`. A página do mapa de viagem e o planejador de viagens leem a tabela diretamente e pegam o caminho com menos círculos até o lugar escolhido: os jogadores escolhem aonde vão, nunca a estrada."
@@ -238,6 +238,10 @@
  "95b4c590c974": {
   "en": "`site/js/i18n.js` — the translations: splits pages into pieces, finds each piece's translation and picks the language (works in the browser and in Node)",
   "t": "`site/js/i18n.js` — as traduções: divide as páginas em pedaços, acha a tradução de cada pedaço e escolhe o idioma (funciona no navegador e no Node)"
+ },
+ "9fee70bd27f7": {
+  "en": "**What works offline:** the whole site and its tools, every rules and lore page (even ones you haven't opened), and the travel map at normal zoom. Pictures you've looked at stay saved too. To save more ahead of time, use **Save the handouts for offline use** on the handout page (about 4 MB) and **Save the sharp map** on the travel map page (2 MB). **Save every city view for offline use** there saves all the city views (about 4 MB). The 34 MB print map and the handouts PDF aren't saved.",
+  "t": "**O que funciona offline:** o site inteiro e suas ferramentas, todas as páginas de regras e ambientação (até as que você não abriu) e o mapa de viagem no zoom normal. As imagens que você já viu também ficam salvas. Para salvar mais com antecedência, use **Salvar os materiais para uso offline** na página de materiais (cerca de 4 MB) e **Salvar o mapa nítido** na página do mapa de viagem (2 MB). Ali, **Salvar todas as vistas para uso offline** salva todas elas (cerca de 4 MB). O mapa de impressão de 34 MB e o PDF dos materiais não são salvos."
  },
  "a05aade5bac6": {
   "en": "**Android and Chrome/Edge:** use the browser's install button, or **Install app** in **Settings** (the gear in the top bar). No button there? It says why: on Android, open the page in Chrome first (links opened from WhatsApp, Instagram or Gmail show it in a viewer that can't install). Long-press the app icon for shortcuts to the travel map, the travel planner and the handouts.",
@@ -290,6 +294,10 @@
  "c0ff188c3eaa": {
   "en": "**`llms-full.txt`**: every page in one file, in the same order, with links made absolute.",
   "t": "**`llms-full.txt`**: todas as páginas num só arquivo, na mesma ordem, com os links absolutos."
+ },
+ "c12662ad82f0": {
+  "en": "**Pins on the city views.** On the travel map page, a DM can put named pins with notes on any city view: add, move, edit, delete. A pin belongs to the view it was put on, and when a view is drawn again it stays by the same spots. They're kept with the campaign, so they're in the save file. Player mode shows nothing of them, and turning the numbers off hides them too, for showing the picture at the table.",
+  "t": "**Marcadores nas vistas das cidades.** Na página do mapa de viagem, um Mestre pode pôr marcadores com nome e anotações em qualquer vista de cidade: adicionar, mover, editar, apagar. Um marcador pertence à vista em que foi posto e, quando uma vista é redesenhada, ele continua junto dos mesmos pontos. Eles ficam guardados com a campanha, então estão no arquivo de salvamento. O modo jogador não mostra nada deles, e desligar os números também os esconde, para mostrar a imagem à mesa."
  },
  "c1f154a148c3": {
   "en": "Everything you enter saves in your browser as you go (local storage). Use the save button in the top bar to **download a save file (.json)** and **load it** on another device or browser, or to keep a backup. Nothing is sent anywhere: there's no server, no account, no cookies and no analytics.",
@@ -366,10 +374,6 @@
  "f164e463e3f4": {
   "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",
   "t": "`site/js/side-drawer.js` e `site/css/side-drawer.css` — o menu lateral como gaveta em 900px ou menos (um componente reutilizável)"
- },
- "f28f411c3f07": {
-  "en": "**Pins on the city views.** On the travel map page, a DM can put named pins with notes on any city view: add, move, edit, delete. They're kept with the campaign, so they're in the save file. Player mode shows nothing of them, and turning the numbers off hides them too, for showing the picture at the table.",
-  "t": "**Marcadores nas vistas das cidades.** Na página do mapa de viagem, um Mestre pode pôr marcadores com nome e anotações em qualquer vista de cidade: adicionar, mover, editar, apagar. Eles ficam guardados com a campanha, então estão no arquivo de salvamento. O modo jogador não mostra nada deles, e desligar os números também os esconde, para mostrar a imagem à mesa."
  },
  "f2de4b10ebd5": {
   "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (worked out from the in-world date or today's real date, or picked by the DM), the Inside Job Heat, faction reputation and a session log.",
