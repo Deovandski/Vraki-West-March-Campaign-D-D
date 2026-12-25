@@ -48,7 +48,9 @@ Irradiated land. Everything mutates.
 ## Nari Caverns (under Blood)
 - **Noise:** every loud action (combat, explosions, shouting) — roll a d6; on a 1 the worms stir and the cavern **quakes** (DC 13 Dex save or 2d6 bludgeoning and knocked prone).
 - **Harming a Nari Worm or its eggs** is a crime punishable by exile to Hifuna. The Nari Extraction Coordination Office in Blood investigates every death.
-- The **Deep Hole Chamber** is rumored to hold the Queen Nari Worm and raw nari deposits.
+- **Ways in:** the black holes on the mountains around Blood, and a way down from the city itself. Anyone may go in, but it's not a place for the faint of heart.
+- **The tunnels change** as the worms dig, so an old map can't be trusted.
+- The **Deep Hole Chamber** is very deep inside, at the core: 8 days on average to reach, and very hard to find. The Queen Nari Worm lives there, among raw nari deposits.
 
 ## Sweetlake Nest
 - Without a Sweet Sting costume (Blood and Sweetlake tailors, 2 amethysts), every hour near the nest: 1d4 Sweet Sting workers attack.
