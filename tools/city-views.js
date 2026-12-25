@@ -11,7 +11,7 @@
    The Pages workflow runs this on every deploy. Nothing copied is ever run, and only what's expected is kept: ids of small
    letters, numbers and dashes, format 1, and real PNG or WebP pictures of a sensible size. A view that isn't whole is
    left out with a warning. A second view whose `side` this site can't show yet is skipped, which is no mistake, and so is one
-   that belongs to no single place (a building many towns share). Views are joined by doors: one that leads to a view that
+   that belongs to no single place (a building many towns share, or a cavern, which has a zone of the world map instead). Views are joined by doors: one that leads to a view that
    isn't here, or that has no way back, is taken out of the copy, so every door in data/city-views/ leads somewhere. Any other
    key a view has is kept as it is. When the lore site has none, there is no data/city-views/index.json, and the site doesn't
    offer City views. It never fails the build.
@@ -59,7 +59,7 @@ async function view(id, types, folder) {
   if (v.format !== FORMAT) throw new Error(`format ${v.format}; this site reads format ${FORMAT}`);
   if (!Array.isArray(v.size) || v.size.length !== 2 || !v.size.every((n) => n > 0)) throw new Error("no size");
   if (folder && !isName(v.side)) throw new Error("it doesn't say what it shows of its place");
-  if (folder && (!SIDES.includes(v.side) || (v.shared === true && v.of === undefined))) return { skip: v.side };
+  if (folder && (!SIDES.includes(v.side) || (v.of === undefined && (v.shared === true || isName(v.zone))))) return { skip: v.side };
   if (folder && !isName(v.of)) throw new Error("it doesn't say which place it's of");
   if (![v.points, v.exits, v.doors || []].every((list) => Array.isArray(list) && list.every((p) => isAt(p.at, v.size)))) throw new Error("a spot is outside the picture");
   const files = { [`${folder}${id}.json`]: data };
