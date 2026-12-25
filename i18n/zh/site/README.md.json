@@ -55,10 +55,6 @@
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**玩家入门和DM入门：** 在开始页选择玩家或DM，一份简短的分步指南会告诉你需要做什么准备，每一步都附有相关页面和工具的链接。进度会保存，所以回来时会打开下一步。"
  },
- "2ea480ac0945": {
-  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
-  "t": "`tools/city-views.js` — 把城市俯视图（图片和数据）从世界观网站复制到 `data/city-views/`，该文件夹不提交到仓库。Pages工作流在每次部署时运行它。不完整的俯视图会被略过并给出警告；如果一张都没有，旅行地图页面就不会提到城市俯视图。本地网站：运行 `node tools/city-views.js`，或者把世界观网站本地构建的 `data/city-views` 文件夹交给它"
- },
  "316cc6878c98": {
   "en": "`site/js/share-page.js` and `site/css/share-page.css` — **Share this page** under Install app, only in the installed app (a reusable component)",
   "t": "`site/js/share-page.js` 和 `site/css/share-page.css` — 安装应用下面的**分享此页**，只在已安装的应用里显示（一个可复用组件）"
@@ -302,6 +298,10 @@
  "c1f154a148c3": {
   "en": "Everything you enter saves in your browser as you go (local storage). Use the save button in the top bar to **download a save file (.json)** and **load it** on another device or browser, or to keep a backup. Nothing is sent anywhere: there's no server, no account, no cookies and no analytics.",
   "t": "你输入的一切都会随时保存在浏览器里（本地存储）。用顶栏的保存按钮可以**下载存档文件（.json）**，在另一台设备或浏览器上**载入**，或者留作备份。不会向任何地方发送任何东西：没有服务器、没有账号、没有Cookie、没有统计分析。"
+ },
+ "c5945606452d": {
+  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
+  "t": "`tools/city-views.js` — 把城市俯视图（图片和数据）从世界观网站复制到 `data/city-views/`，该文件夹不提交到仓库。Pages工作流在每次部署时运行它。不完整的俯视图会被略过并给出警告；网站还不能显示的俯视图种类会被跳过；如果一张都没有，旅行地图页面就不会提到城市俯视图。本地网站：运行 `node tools/city-views.js`，或者把世界观网站本地构建的 `data/city-views` 文件夹交给它"
  },
  "c5fc4728f296": {
   "en": "`site/js/install-app.js` and `site/css/install-app.css` — the Install app button and hints in Settings (a reusable component)",

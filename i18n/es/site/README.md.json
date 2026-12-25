@@ -55,10 +55,6 @@
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**Jugador 101 y DM 101:** elige Jugador o DM en la página de inicio y una breve guía paso a paso te muestra qué tienes que hacer para prepararte, con enlaces a las páginas y herramientas de cada paso. El progreso se guarda, así que al volver se abre el siguiente paso."
  },
- "2ea480ac0945": {
-  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
-  "t": "`tools/city-views.js` — copia las vistas de las ciudades (imágenes y datos) de la web de lore a `data/city-views/`, que no se sube al repositorio. El workflow de Pages lo ejecuta en cada despliegue. Una vista incompleta se deja fuera con un aviso, y si no hay ninguna la página del mapa de viaje no menciona las Vistas de las ciudades. Para la web local: `node tools/city-views.js`, o dale la carpeta `data/city-views` de una compilación local de la web de lore"
- },
  "316cc6878c98": {
   "en": "`site/js/share-page.js` and `site/css/share-page.css` — **Share this page** under Install app, only in the installed app (a reusable component)",
   "t": "`site/js/share-page.js` y `site/css/share-page.css` — **Compartir esta página** bajo Instalar aplicación, solo dentro de la aplicación instalada (un componente reutilizable)"
@@ -302,6 +298,10 @@
  "c1f154a148c3": {
   "en": "Everything you enter saves in your browser as you go (local storage). Use the save button in the top bar to **download a save file (.json)** and **load it** on another device or browser, or to keep a backup. Nothing is sent anywhere: there's no server, no account, no cookies and no analytics.",
   "t": "Todo lo que introduces se guarda en tu navegador sobre la marcha (almacenamiento local). Usa el botón de guardar de la barra superior para **descargar un archivo de guardado (.json)** y **cargarlo** en otro dispositivo o navegador, o para tener una copia de seguridad. No se envía nada a ninguna parte: no hay servidor, ni cuenta, ni cookies, ni analíticas."
+ },
+ "c5945606452d": {
+  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
+  "t": "`tools/city-views.js` — copia las vistas de las ciudades (imágenes y datos) de la web de lore a `data/city-views/`, que no se sube al repositorio. El workflow de Pages lo ejecuta en cada despliegue. Una vista incompleta se deja fuera con un aviso, un tipo de vista que la web aún no sabe mostrar se omite, y si no hay ninguna la página del mapa de viaje no menciona las Vistas de las ciudades. Para la web local: `node tools/city-views.js`, o dale la carpeta `data/city-views` de una compilación local de la web de lore"
  },
  "c5fc4728f296": {
   "en": "`site/js/install-app.js` and `site/css/install-app.css` — the Install app button and hints in Settings (a reusable component)",

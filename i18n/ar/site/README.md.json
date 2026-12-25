@@ -55,10 +55,6 @@
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**دليل اللاعب ودليل مدير اللعبة:** اختر لاعب أو مدير اللعبة في صفحة البداية فيعرض لك دليل قصير خطوة بخطوة ما عليك فعله لتستعد، مع روابط للصفحات والأدوات في كل خطوة. ويُحفظ التقدم، فإذا عدت تُفتح الخطوة التالية."
  },
- "2ea480ac0945": {
-  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
-  "t": "`tools/city-views.js` — ينسخ مشاهد المدن (الصور والبيانات) من موقع عالم القصة إلى `data/city-views/`، وهو مجلد لا يُودَع في المستودع. يشغّله سير عمل Pages في كل نشر. المشهد غير المكتمل يُستبعد مع تحذير، وإن لم يوجد أي مشهد فلا تذكر صفحة خريطة السفر مشاهد المدن. للموقع المحلي: `node tools/city-views.js`، أو أعطه مجلد `data/city-views` من بناء محلي لموقع عالم القصة"
- },
  "316cc6878c98": {
   "en": "`site/js/share-page.js` and `site/css/share-page.css` — **Share this page** under Install app, only in the installed app (a reusable component)",
   "t": "`site/js/share-page.js` و`site/css/share-page.css` — **مشاركة هذه الصفحة** تحت تثبيت التطبيق، داخل التطبيق المثبَّت فقط (مكوّن قابل لإعادة الاستخدام)"
@@ -302,6 +298,10 @@
  "c1f154a148c3": {
   "en": "Everything you enter saves in your browser as you go (local storage). Use the save button in the top bar to **download a save file (.json)** and **load it** on another device or browser, or to keep a backup. Nothing is sent anywhere: there's no server, no account, no cookies and no analytics.",
   "t": "كل ما تُدخله يُحفظ في متصفحك أولًا بأول (التخزين المحلي). استخدم زر الحفظ في الشريط العلوي لـ**تنزيل ملف حفظ (.json)** و**تحميله** على جهاز أو متصفح آخر، أو للاحتفاظ بنسخة احتياطية. لا يُرسل أي شيء إلى أي مكان: لا خادم، ولا حساب، ولا ملفات تعريف ارتباط، ولا تحليلات."
+ },
+ "c5945606452d": {
+  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
+  "t": "`tools/city-views.js` — ينسخ مشاهد المدن (الصور والبيانات) من موقع عالم القصة إلى `data/city-views/`، وهو مجلد لا يُودَع في المستودع. يشغّله سير عمل Pages في كل نشر. المشهد غير المكتمل يُستبعد مع تحذير، ونوع المشاهد الذي لا يستطيع الموقع عرضه بعد يُتخطّى، وإن لم يوجد أي مشهد فلا تذكر صفحة خريطة السفر مشاهد المدن. للموقع المحلي: `node tools/city-views.js`، أو أعطه مجلد `data/city-views` من بناء محلي لموقع عالم القصة"
  },
  "c5fc4728f296": {
   "en": "`site/js/install-app.js` and `site/css/install-app.css` — the Install app button and hints in Settings (a reusable component)",

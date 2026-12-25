@@ -55,10 +55,6 @@
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**プレイヤー入門とDM入門：** スタートページでプレイヤーかDMを選ぶと、準備のためにやることを示す短い手順ガイドが出て、各手順のページやツールへのリンクもある。進み具合は保存されるので、戻ってくると次の手順が開く。"
  },
- "2ea480ac0945": {
-  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
-  "t": "`tools/city-views.js` — 都市ビュー（絵とデータ）を世界観サイトから `data/city-views/` にコピーする。このフォルダーはコミットしない。Pagesのワークフローがデプロイのたびに実行する。そろっていないビューは警告を出して省き、一つもなければ旅の地図のページは都市ビューに触れない。ローカルのサイトでは `node tools/city-views.js` を実行するか、世界観サイトのローカルビルドの `data/city-views` フォルダーを渡す"
- },
  "316cc6878c98": {
   "en": "`site/js/share-page.js` and `site/css/share-page.css` — **Share this page** under Install app, only in the installed app (a reusable component)",
   "t": "`site/js/share-page.js` と `site/css/share-page.css` — アプリのインストールの下にある**このページを共有**。インストール済みアプリの中だけ（再利用できるコンポーネント）"
@@ -302,6 +298,10 @@
  "c1f154a148c3": {
   "en": "Everything you enter saves in your browser as you go (local storage). Use the save button in the top bar to **download a save file (.json)** and **load it** on another device or browser, or to keep a backup. Nothing is sent anywhere: there's no server, no account, no cookies and no analytics.",
   "t": "入力したものはすべて、その場でブラウザに保存される（ローカルストレージ）。上のバーの保存ボタンで**保存ファイル（.json）をダウンロード**し、別の端末やブラウザで**読み込める**し、バックアップにもなる。どこにも何も送られない：サーバーもアカウントもCookieも分析もない。"
+ },
+ "c5945606452d": {
+  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
+  "t": "`tools/city-views.js` — 都市ビュー（絵とデータ）を世界観サイトから `data/city-views/` にコピーする。このフォルダーはコミットしない。Pagesのワークフローがデプロイのたびに実行する。そろっていないビューは警告を出して省き、サイトがまだ表示できない種類のビューは飛ばし、一つもなければ旅の地図のページは都市ビューに触れない。ローカルのサイトでは `node tools/city-views.js` を実行するか、世界観サイトのローカルビルドの `data/city-views` フォルダーを渡す"
  },
  "c5fc4728f296": {
   "en": "`site/js/install-app.js` and `site/css/install-app.css` — the Install app button and hints in Settings (a reusable component)",

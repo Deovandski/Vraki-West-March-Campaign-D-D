@@ -111,6 +111,10 @@
   "en": "Nights are freezing: no warm gear → DC 10 Con save or 1 exhaustion.",
   "t": "밤은 얼어붙을 듯 춥다: 방한 장비가 없으면 → DC 10 건강 내성에 실패하면 탈진 1."
  },
+ "7faa6dbd788b": {
+  "en": "The **Deep Hole Chamber** is very deep inside, at the core: 8 days on average to reach, and very hard to find. The Queen Nari Worm lives there, among raw nari deposits.",
+  "t": "**깊은 구멍의 방**은 아주 깊숙한 중심에 있다. 가는 데 평균 8일이 걸리고, 찾기도 매우 어렵다. 여왕 나리 웜은 그곳, 날것의 나리 매장층 사이에 산다."
+ },
  "84938c66dec3": {
   "en": "**Long rest outside Hifuna** removes 1 Exposure. A Tier III Nari Refresher or Body RESTORE (Tier III) removes all but the Hash change at 3+.",
   "t": "**히푸나 밖에서의 긴 휴식**으로 노출이 1 줄어든다. III등급 나리 리프레셔나 보디 리스토어(III등급)는 3 이상에서 생긴 해시 변화를 제외한 모든 것을 없앤다."
@@ -175,10 +179,6 @@
   "en": "With one: DC 12 Charisma (Performance) every hour to keep acting like a bee.",
   "t": "분장이 있으면: 벌처럼 행동하기 위해 매시간 DC 12 매력(공연) 판정."
  },
- "c20f38f31823": {
-  "en": "The **Deep Hole Chamber** is rumored to hold the Queen Nari Worm and raw nari deposits.",
-  "t": "**깊은 구멍의 방**에는 여왕 나리 웜과 날것의 나리 매장층이 있다는 소문이 있다."
- },
  "c4173d64faca": {
   "en": "Triangle City",
   "t": "트라이앵글 시"
@@ -218,6 +218,10 @@
  "cee862ffbe9f": {
   "en": "Patrols of Walking Skin",
   "t": "워킹 스킨 순찰"
+ },
+ "d65e13f57ae2": {
+  "en": "**The tunnels change** as the worms dig, so an old map can't be trusted.",
+  "t": "벌레들이 계속 파기 때문에 **굴이 바뀐다**. 그래서 옛 지도는 믿을 수 없다."
  },
  "d684c84bb98f": {
   "en": "Doorless snow houses connect by tunnels. Old Fuhraies traps. Hidden Forway science stations. Something kept prisoner in the dark (see DM Secrets).",
@@ -262,6 +266,10 @@
  "f85783fbd253": {
   "en": "**Each day** in Hifuna (or each hour near a Walking Heart deposit), make a **DC 12 Constitution save** (DC 15 deep inside). On a failure, gain 1 **Exposure**.",
   "t": "히푸나에서 **매일**(워킹 하트 매장지 근처에서는 매시간) **DC 12 건강 내성 굴림**을 한다(깊은 곳에서는 DC 15). 실패하면 **노출**을 1 얻는다."
+ },
+ "fb545e833827": {
+  "en": "**Ways in:** the black holes on the mountains around Blood, and a way down from the city itself. Anyone may go in, but it's not a place for the faint of heart.",
+  "t": "**들어가는 길:** 블러드를 둘러싼 산에 난 검은 구멍들, 그리고 도시 자체에서 내려가는 길. 누구나 들어갈 수 있지만, 심약한 사람이 갈 곳은 아니다."
  },
  "fe69f763ecb7": {
   "en": "Swamps (Cruro lands, Sanbi–Tastyleaf)",

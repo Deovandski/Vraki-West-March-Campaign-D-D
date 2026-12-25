@@ -35,10 +35,6 @@
   "en": "**Ganyrami ruins** — see Cities.",
   "t": "**가니라미 폐허** — 도시 항목 참고."
  },
- "3cb35e966e94": {
-  "en": "**Nari Caverns** (under Blood) — home of the protected **Nari Worms**. Noise causes tremors. The **Deep Hole Chamber** is rumored to hold the Queen Nari Worm and chunks of every mineral.",
-  "t": "**나리 동굴**(블러드 아래) — 보호받는 **나리 웜**의 보금자리. 소음이 진동을 일으킨다. **깊은 구멍의 방**에는 여왕 나리 웜과 온갖 광물 덩어리가 있다는 소문이 있다."
- },
  "5ed08b267d5f": {
   "en": "Villages",
   "t": "마을"
@@ -102,6 +98,10 @@
  "e2bfa0737abd": {
   "en": "**Woods that swallow people** — somewhere in the south, a forest where travelers vanish overnight without a trace (DM's choice).",
   "t": "**사람을 삼키는 숲** — 남쪽 어딘가에 있는, 여행자가 하룻밤 새 흔적도 없이 사라지는 숲(DM이 정한다)."
+ },
+ "e5c697abf068": {
+  "en": "**Nari Caverns** (under Blood) — home of the protected **Nari Worms**. Noise causes tremors, and the tunnels change as the worms dig. The **Deep Hole Chamber**, at the core, holds the Queen Nari Worm and chunks of every mineral: people know it's true, but it's very hard to find.",
+  "t": "**나리 동굴**(블러드 아래) — 보호받는 **나리 웜**의 보금자리. 소음이 진동을 일으키고, 벌레들이 파는 대로 굴이 바뀐다. 중심에 있는 **깊은 구멍의 방**에는 여왕 나리 웜과 온갖 광물 덩어리가 있다. 사람들은 그것이 사실임을 알지만, 찾기가 매우 어렵다."
  },
  "f033133bd5eb": {
   "en": "**Fuhrair** — the largest Fuhraies city, basically abandoned and bitterly cold, though about 2,500 people still live there. Doorless snow houses linked by tunnels; Forway science stations hidden around. Valuables and dangers for those who climb. Its beasts keep to the cold, as if guarding something, and Hash develops more in this strange land.",

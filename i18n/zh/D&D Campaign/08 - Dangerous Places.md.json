@@ -111,6 +111,10 @@
   "en": "Nights are freezing: no warm gear → DC 10 Con save or 1 exhaustion.",
   "t": "夜里冷得结冰：没有保暖装备 → DC 10体质豁免，失败则1级力竭。"
  },
+ "7faa6dbd788b": {
+  "en": "The **Deep Hole Chamber** is very deep inside, at the core: 8 days on average to reach, and very hard to find. The Queen Nari Worm lives there, among raw nari deposits.",
+  "t": "**深洞之室**在极深处的核心：平均要走8天才能到达，而且非常难找。纳里沃姆女王就住在那里，周围是未加工的纳里矿床。"
+ },
  "84938c66dec3": {
   "en": "**Long rest outside Hifuna** removes 1 Exposure. A Tier III Nari Refresher or Body RESTORE (Tier III) removes all but the Hash change at 3+.",
   "t": "在**希富纳以外长休**一次能去除1点暴露。第III级纳里里弗雷舍或博迪里斯托尔（第III级）能去除全部暴露，但3点以上时出现的哈什变化除外。"
@@ -175,10 +179,6 @@
   "en": "With one: DC 12 Charisma (Performance) every hour to keep acting like a bee.",
   "t": "穿着服装的话：每小时进行一次DC 12的魅力（表演）检定，继续装成一只蜜蜂。"
  },
- "c20f38f31823": {
-  "en": "The **Deep Hole Chamber** is rumored to hold the Queen Nari Worm and raw nari deposits.",
-  "t": "传说**深洞之室**里有纳里沃姆女王和未加工的纳里矿床。"
- },
  "c4173d64faca": {
   "en": "Triangle City",
   "t": "特赖安格尔城"
@@ -218,6 +218,10 @@
  "cee862ffbe9f": {
   "en": "Patrols of Walking Skin",
   "t": "沃金斯金的巡逻"
+ },
+ "d65e13f57ae2": {
+  "en": "**The tunnels change** as the worms dig, so an old map can't be trusted.",
+  "t": "**隧道会改变**，因为虫子一直在挖掘，所以旧地图不可信。"
  },
  "d684c84bb98f": {
   "en": "Doorless snow houses connect by tunnels. Old Fuhraies traps. Hidden Forway science stations. Something kept prisoner in the dark (see DM Secrets).",
@@ -262,6 +266,10 @@
  "f85783fbd253": {
   "en": "**Each day** in Hifuna (or each hour near a Walking Heart deposit), make a **DC 12 Constitution save** (DC 15 deep inside). On a failure, gain 1 **Exposure**.",
   "t": "在希富纳的**每一天**（或在沃金哈特矿床附近的每一小时），进行一次**DC 12的体质豁免检定**（深处为DC 15）。失败则获得1点**暴露**。"
+ },
+ "fb545e833827": {
+  "en": "**Ways in:** the black holes on the mountains around Blood, and a way down from the city itself. Anyone may go in, but it's not a place for the faint of heart.",
+  "t": "**入口：** 布拉德周围山上的黑色洞口，以及从城里直接往下的一条路。谁都可以进去，但那不是胆小的人该去的地方。"
  },
  "fe69f763ecb7": {
   "en": "Swamps (Cruro lands, Sanbi–Tastyleaf)",

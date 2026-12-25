@@ -35,10 +35,6 @@
   "en": "**Ganyrami ruins** — see Cities.",
   "t": "**Ruinas de Ganyrami** — ver Ciudades."
  },
- "3cb35e966e94": {
-  "en": "**Nari Caverns** (under Blood) — home of the protected **Nari Worms**. Noise causes tremors. The **Deep Hole Chamber** is rumored to hold the Queen Nari Worm and chunks of every mineral.",
-  "t": "**Cavernas de Nari** (bajo Blood) — hogar de los protegidos **Nari Worms**. El ruido provoca temblores. Se rumorea que la **Cámara del Pozo Profundo** guarda a la Reina Nari Worm y trozos de todos los minerales."
- },
  "5ed08b267d5f": {
   "en": "Villages",
   "t": "Aldeas"
@@ -102,6 +98,10 @@
  "e2bfa0737abd": {
   "en": "**Woods that swallow people** — somewhere in the south, a forest where travelers vanish overnight without a trace (DM's choice).",
   "t": "**Bosques que se tragan a la gente** — en algún lugar del sur, un bosque donde los viajeros desaparecen de la noche a la mañana sin dejar rastro (a elección del DM)."
+ },
+ "e5c697abf068": {
+  "en": "**Nari Caverns** (under Blood) — home of the protected **Nari Worms**. Noise causes tremors, and the tunnels change as the worms dig. The **Deep Hole Chamber**, at the core, holds the Queen Nari Worm and chunks of every mineral: people know it's true, but it's very hard to find.",
+  "t": "**Cavernas de Nari** (bajo Blood) — hogar de los protegidos **Nari Worms**. El ruido provoca temblores, y los túneles cambian a medida que los gusanos excavan. La **Cámara del Pozo Profundo**, en el núcleo, guarda a la Reina Nari Worm y trozos de todos los minerales: la gente sabe que es verdad, pero es muy difícil de encontrar."
  },
  "f033133bd5eb": {
   "en": "**Fuhrair** — the largest Fuhraies city, basically abandoned and bitterly cold, though about 2,500 people still live there. Doorless snow houses linked by tunnels; Forway science stations hidden around. Valuables and dangers for those who climb. Its beasts keep to the cold, as if guarding something, and Hash develops more in this strange land.",
