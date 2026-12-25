@@ -10,7 +10,10 @@
 
    The Pages workflow runs this on every deploy. Nothing copied is ever run, and only what's expected is kept: ids of small
    letters, numbers and dashes, format 1, and real PNG or WebP pictures of a sensible size. A view that isn't whole is
-   left out with a warning. When the lore site has none, there is no data/city-views/index.json, and the site doesn't
+   left out with a warning. A second view whose `side` this site can't show yet is skipped, which is no mistake, and so is one
+   that belongs to no single place (a building many towns share, or a cavern, which has a zone of the world map instead). Views are joined by doors: one that leads to a view that
+   isn't here, or that has no way back, is taken out of the copy, so every door in data/city-views/ leads somewhere. Any other
+   key a view has is kept as it is. When the lore site has none, there is no data/city-views/index.json, and the site doesn't
    offer City views. It never fails the build.
 
    It writes its own index.json: { format, default, types: [{ id, name, filter }], views: [{ id, files }],
@@ -20,8 +23,9 @@ const fs = require("fs");
 const path = require("path");
 
 const FORMAT = 1;
-const SIDES = ["outside", "inside", "lighthouse"];   // what a second view shows of its place
+const SIDES = ["outside", "inside", "lighthouse"];   // what a second view shows of its place, as far as city-view.js can show it
 const NAME = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+const isName = (x) => typeof x === "string" && NAME.test(x);
 const MAX_PICTURE = 8 * 1024 * 1024;
 const AT_ONCE = 8;
 const OUT = path.resolve(__dirname, "..", "data", "city-views");
@@ -47,15 +51,17 @@ const isPicture = (b) => b.subarray(0, 8).equals(Buffer.from("89504e470d0a1a0a",
   (b.toString("latin1", 0, 4) === "RIFF" && b.toString("latin1", 8, 12) === "WEBP");
 const isAt = (at, size) => Array.isArray(at) && at.length === 2 && at.every((n, i) => Number.isFinite(n) && n >= 0 && n <= size[i]);
 
-// One view, { id, files: { path: bytes } }, or an error that says what's wrong with it. A second view is in the folder
-// "sides/", and says which place it's of and what it shows.
+// One view, { id, v: its data, files: { path: bytes } }, or an error that says what's wrong with it. A second view is in the
+// folder "sides/", and says which place it's of and what it shows. { skip } is one this site can't show.
 async function view(id, types, folder) {
   const { data, value: v } = await json(`${folder}${id}.json`);
   if (v.id !== id) throw new Error("its id isn't its file name");
   if (v.format !== FORMAT) throw new Error(`format ${v.format}; this site reads format ${FORMAT}`);
   if (!Array.isArray(v.size) || v.size.length !== 2 || !v.size.every((n) => n > 0)) throw new Error("no size");
-  if (folder && !(NAME.test(v.of) && SIDES.includes(v.side))) throw new Error(`a second view this site doesn't know, ${v.side} of ${v.of}`);
-  if (![v.points, v.exits].every((list) => Array.isArray(list) && list.every((p) => isAt(p.at, v.size)))) throw new Error("a spot is outside the picture");
+  if (folder && !isName(v.side)) throw new Error("it doesn't say what it shows of its place");
+  if (folder && (!SIDES.includes(v.side) || (v.of === undefined && (v.shared === true || isName(v.zone))))) return { skip: v.side };
+  if (folder && !isName(v.of)) throw new Error("it doesn't say which place it's of");
+  if (![v.points, v.exits, v.doors || []].every((list) => Array.isArray(list) && list.every((p) => isAt(p.at, v.size)))) throw new Error("a spot is outside the picture");
   const files = { [`${folder}${id}.json`]: data };
   for (const [type, pic] of Object.entries(v.pictures || {})) {
     if (!types.includes(type) || ![`${folder}${type}/${id}.png`, `${folder}${type}/${id}.webp`].includes(pic.file)) throw new Error(`an unknown picture, ${pic.file}`);
@@ -64,7 +70,26 @@ async function view(id, types, folder) {
     files[pic.file] = bytes;
   }
   if (Object.keys(files).length < 2) throw new Error("no picture");
-  return folder ? { id, of: v.of, side: v.side, files } : { id, files };
+  return folder ? { id, of: v.of, side: v.side, v, files } : { id, v, files };
+}
+
+// Takes out the doors that lead nowhere here. One door gone can leave another with no way back, so it goes on until none is.
+// A door to a view that was skipped goes quietly; any other is a mistake, and worth a warning.
+function closeDoors(all, skipped) {
+  const by = new Map(all.map((x) => [x.v.id, x]));
+  const doors = (x) => (x && x.v.doors) || [];
+  const open = (x, d) => d.to === "back" || doors(by.get(d.to)).some((other) => other.id === d.arrive && [x.v.id, "back"].includes(other.to));
+  for (let again = true; again;) {
+    again = false;
+    for (const x of all) {
+      const shut = doors(x).filter((d) => !open(x, d));
+      if (!shut.length) continue;
+      again = x.changed = true;
+      x.v.doors = x.v.doors.filter((d) => !shut.includes(d));
+      shut.filter((d) => !skipped.has(d.to)).forEach((d) => warn(`${x.v.id}: the door ${d.id} is left out: it leads to ${d.to}, and there's no such view here or no way back from it.`));
+    }
+  }
+  for (const x of all) for (const key of ["enter", "parent"]) if (key in x.v && !by.has(x.v[key])) { delete x.v[key]; x.changed = true; }
 }
 
 (async () => {
@@ -82,27 +107,33 @@ async function view(id, types, folder) {
     warn(`none this deploy, so the travel map page doesn't offer them (${e.message}).`);
     return;
   }
-  const known = types.types.map((t) => t.id), whole = { "": [], "sides/": [] };
+  const known = types.types.map((t) => t.id), whole = { "": [], "sides/": [] }, all = [], skipped = new Map();
   const queue = [...ids.map((id) => [id, ""]), ...sides.map((id) => [id, "sides/"])];
   let bytes = 0;
   await Promise.all(Array.from({ length: AT_ONCE }, async () => {
     while (queue.length) {
       const [id, folder] = queue.shift();
       try {
-        const { files, ...is } = await view(id, known, folder);
-        for (const [file, data] of Object.entries(files)) {
-          fs.mkdirSync(path.dirname(path.join(OUT, file)), { recursive: true });
-          fs.writeFileSync(path.join(OUT, file), data);
-          bytes += data.length;
-        }
-        whole[folder].push({ ...is, files: Object.keys(files) });
+        const one = await view(id, known, folder);
+        if (one.skip) skipped.set(id, one.skip); else all.push({ ...one, folder });
       } catch (e) { warn(`${id} is left out: ${e.message}.`); }
     }
   }));
-  if (!whole[""].length) return;
+  if (!all.some((x) => !x.folder)) return;
+  closeDoors(all, skipped);
+  for (const { folder, v, files, changed, ...is } of all) {
+    if (changed) files[`${folder}${is.id}.json`] = Buffer.from(JSON.stringify(v));
+    for (const [file, data] of Object.entries(files)) {
+      fs.mkdirSync(path.dirname(path.join(OUT, file)), { recursive: true });
+      fs.writeFileSync(path.join(OUT, file), data);
+      bytes += data.length;
+    }
+    whole[folder].push({ ...is, files: Object.keys(files) });
+  }
   Object.values(whole).forEach((list) => list.sort((a, b) => (a.id < b.id ? -1 : 1)));
   fs.writeFileSync(path.join(OUT, "index.json"), JSON.stringify({
     format: FORMAT, default: types.default, types: types.types.map(({ id, name, filter }) => ({ id, name, filter })), views: whole[""], sides: whole["sides/"], bytes
   }));
   console.log(`City views: ${whole[""].length} of ${ids.length} places, ${whole["sides/"].length} of ${sides.length} second views, ${(bytes / 1048576).toFixed(1)} MB.`);
+  if (skipped.size) console.log(`Skipped, because this site can't show them yet: ${[...skipped].map(([id, side]) => `${id} (${side})`).sort().join(", ")}.`);
 })();
