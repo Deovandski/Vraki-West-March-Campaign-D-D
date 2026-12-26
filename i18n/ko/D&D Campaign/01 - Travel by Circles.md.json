@@ -3,10 +3,6 @@
   "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage** (or **fish**: [Fishing](11%20-%20Fishing.md)), **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
   "t": "시간대마다 각 캐릭터는 한 가지를 고른다: **이동**, **보초**, **휴식**, **사냥/채집**(또는 **낚시**: [낚시](11%20-%20Fishing.md)), **정찰**(사이나, 윙가, 소레파리에스 같은 동료와 함께), **수리**, **준비**(나리 젤, 시질 링, 덫), 또는 **교류**(마을에서, 혹은 다른 대상과: 물물교환, 수작 걸기, 도박, 뒷말, 도둑질). 이동은 낮에 한다고 보고, 서클 수에 이미 들어가 있다."
  },
- "111a540b6a6d": {
-  "en": "**Winga mail** flies faster than people: it flies **two road circles a day** (the lore's ruling): half the circles of the trip, rounded up, and never less than a day, whatever the party's pace. The answer takes as long again. Sanbi to Forway is 3 days, and 6 for an answer.",
-  "t": "**윙가 우편**은 사람보다 빠르다: **하루에 길 서클 두 개**를 난다(세계관의 결정). 걸리는 날은 여행 서클 수의 절반(올림)이고, 일행의 속도와 상관없이 하루보다 짧아지지는 않는다. 답장에도 똑같은 시간이 또 걸린다. 산비에서 포웨이까지는 3일, 답장을 받기까지는 6일이다."
- },
  "16c2ba8e971a": {
   "en": "Getting lost",
   "t": "길을 잃음"
@@ -210,6 +206,10 @@
  "d0d49d2915d8": {
   "en": "**Days = circles × the DM's pace (1, 2 or 3).** Forway to Sanbi, 6 circles: 6 days Fast, 12 Standard, 18 Slow.",
   "t": "**일수 = 서클 수 × DM의 속도(1, 2, 3).** 포웨이에서 산비까지 6서클: 빠름이면 6일, 보통이면 12일, 느림이면 18일."
+ },
+ "d2f8b5947e70": {
+  "en": "**Winga mail** flies faster than people: it flies **two road circles a day** (the lore's ruling): half the circles of the trip, rounded up, and never less than a day, whatever the party's pace. The answer takes as long again. Sanbi to Forway is 3 days, and 6 for an answer. It flies only between embassies: a letter to a place without one waits at the nearest embassy town until somebody picks it up.",
+  "t": "**윙가 우편**은 사람보다 빠르다: **하루에 길 서클 두 개**를 난다(세계관의 결정). 걸리는 날은 여행 서클 수의 절반(올림)이고, 일행의 속도와 상관없이 하루보다 짧아지지는 않는다. 답장에도 똑같은 시간이 또 걸린다. 산비에서 포웨이까지는 3일, 답장을 받기까지는 6일이다. 대사관 사이만 난다: 대사관이 없는 곳으로 보낸 편지는 누군가 찾으러 올 때까지 대사관이 있는 가장 가까운 마을에서 기다린다."
  },
  "d52adc720abc": {
   "en": "Going somewhere with no circles drawn — off the routes, into unexplored land? The DM decides how many circles the trip is worth, or draws new ones on the shared map.",
