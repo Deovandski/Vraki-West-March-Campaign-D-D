@@ -32,7 +32,7 @@ Pearls are harvested by Cruros in Sanbi's swamps; the gems are mined ~1 km deep 
 - Wine mug: 13 / 16 / 23 / 29 / 2 amethysts / 3 aquamarines
 
 **Services**
-- Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again. It flies only between embassies: a letter to a place without one waits at the nearest embassy town until somebody picks it up
+- Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again. Wingas leave once a day, at Sunnulow, and follow the roads and the coast, never the open ocean or the open desert. It flies only between embassies: a letter to a place without one waits at the nearest embassy town until somebody picks it up
 - Sanbi kingdom post: 1 pearl flat
 - Embassy badge: **1 amethyst**
 - News/quest postings: 1 pearl (general), 1 amethyst (local warning/quest), 1 aquamarine (kingdom alert), 1 sapphire (emergency)
