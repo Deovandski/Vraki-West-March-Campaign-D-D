@@ -24,7 +24,7 @@
         title    (id) => the same for a heading (name when left out)
         kind     (kind) => the word for a kind of spot ("market"), for spots with no name
         way      (kind, place) => what a way out is called ("Road to Sanbi"); place is "" when it leads nowhere named
-        say      (text) => a name the data spells out ("Kitchen", "Bank"), in the reader's language (as it is when left out)
+        say      (text) => a name the data spells out ("Kitchen", "Bank", the general of an embassy), in the reader's language (as it is when left out)
         view     (view) => what a view is called, for one that words has no better name for; "" when it has none
         words    { spots, ways, doors, floors, rooms, level, under, general, access: { badge, citizens, … }, numbers, picture, draft,
                  guess, close, error, look, views, and a word for each side: outside, inside, above, embassy, … }
@@ -247,7 +247,7 @@
     // What a door leads to: the place itself, or one of its other views by name.
     doors.forEach((p) => { const to = p.to.view; p.label = to.side === "above" ? name : OTHER[to.side] ? name + " · " + label(to) : label(to); });
     const general = v.view.file && v.towns && v.towns[v.view.of] && v.towns[v.view.of].general;
-    const notes = [v.access && o.words.access[v.access] ? o.words.access[v.access] + "." : "", general ? o.words.general.replace("{name}", () => general) + "." : "",
+    const notes = [v.access && o.words.access[v.access] ? o.words.access[v.access] + "." : "", general ? o.words.general.replace("{name}", () => o.say(general)) + "." : "",
       v.status !== "official" ? o.words.draft : "", spots.concat(rooms, floors, doors).some((p) => p.guess) ? o.words.guess : ""];
     const count = (x) => { const n = numbers && showPins ? (pinsOf(x.id) || []).length : 0; return n ? ` (${n})` : ""; };
     const menu = others.length > 4;
