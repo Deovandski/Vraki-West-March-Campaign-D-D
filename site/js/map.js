@@ -205,8 +205,18 @@
   const SPOTS = {
     landmark: N_("Landmark"), workshop: N_("Workshop"), market: N_("Market"), dock: N_("Dock"), pier: N_("Pier"), lender: N_("Moneylender"),
     "tribe-hut": N_("Tribe hut"), camp: N_("Camp"), inn: N_("Inn"), gate: N_("Gate"), trader: N_("Trader"), restaurant: N_("Restaurant"),
-    embassy: N_("Embassy"), scientist: N_("Scientist"), lighthouse: N_("Lighthouse"), home: N_("A home"), "food-stall": N_("Food stall"), tailor: N_("Tailor"), stairs: N_("Stairs")
+    embassy: N_("Embassy"), scientist: N_("Scientist"), lighthouse: N_("Lighthouse"), home: N_("A home"), "food-stall": N_("Food stall"), tailor: N_("Tailor"), stairs: N_("Stairs"), elevator: N_("Elevator")
   };
+  // The rooms, floors and spots inside a building, as Vraki Atlas spells them, so they can be translated. One that isn't here shows in English.
+  const INSIDE = new Set([
+    N_("Administration"), N_("Administration, library and contract room"), N_("Adventurer lounge"), N_("Adventurer lounge and quest boards"),
+    N_("Atrium"), N_("Badge repository"), N_("Badges"), N_("Bank"), N_("Bank and badges"), N_("Bathroom"), N_("Bedroom"), N_("Castle Gate"),
+    N_("Common area"), N_("Contract room"), N_("Dining room"), N_("Drinking parlor"), N_("Dungeons"), N_("First floor"), N_("King-maid's office"),
+    N_("Kingdom and city officials"), N_("Kitchen"), N_("Laboratory"), N_("Library"), N_("Living room"), N_("Living room of the monarchy"),
+    N_("Monarchy office"), N_("Prosperity Treaty"), N_("Quest boards"), N_("Research"), N_("Research and badge repository"),
+    N_("Sapphire adventurers"), N_("Second floor"), N_("South Tower"), N_("South Tower, third floor"), N_("Southeast Tower"), N_("Southwest Tower"),
+    N_("Storage"), N_("The general's room"), N_("Upper atrium"), N_("Winga mail"), N_("Winga rest")
+  ]);
   function wayOut(kind, place) {
     if (!place) return kind === "boat" ? __("Boat lane") : kind === "trail" ? __("Trail") : __("Road");
     return kind === "boat" ? __("Boat to {place}", { place }) : kind === "trail" ? __("Trail to {place}", { place }) : __("Road to {place}", { place });
@@ -240,7 +250,7 @@
     if (!el || !cv) return;
     const pins = store.state.campaign.cityPins;
     const list = store.state.role === "dm" ? CV.views().filter((v) => (pins[v.id] || []).length)
-      .map((v) => Object.assign({ name: cv.title(v.of) + (CV.views(v.of).length > 1 || v.side !== "above" ? " · " + cv.words[v.side] : "") }, v))
+      .map((v) => Object.assign({ name: cv.title(v.of) + (CV.views(v.of).length > 1 || v.side !== "above" ? " · " + CV.label(v) : "") }, v))
       .sort((a, b) => a.name.localeCompare(b.name, VW.i18n.lang)) : [];
     el.innerHTML = list.length ? `<p class="muted small">${__("Your pins:")}</p><p class="btn-row">${list.map((v) => `<button type="button" class="btn small" data-city-view="${esc(v.of)}" data-view="${esc(v.id)}">${esc(v.name)} (${pins[v.id].length})</button>`).join("")}</p>` : "";
   }
@@ -253,9 +263,15 @@
         const by = new Map(((w && w.places) || []).map((p) => [p.id, p]));
         const name = (id) => (by.has(id) ? nm(by.get(id).name) : /^unnamed-/.test(id) ? __("a village with no name yet") : id.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()));
         const title = (id) => (!by.has(id) && /^unnamed-/.test(id) ? __("Unnamed village {n}", { n: id.slice(8) }) : name(id));
-        const words = { views: __("Views"), outside: __("From outside"), above: __("From above"), inside: __("From inside"), lighthouse: __("Lighthouse") };
+        const words = {
+          views: __("Views"), outside: __("From outside"), above: __("From above"), inside: __("From inside"), lighthouse: __("Lighthouse"),
+          embassy: __("Embassy"), grounds: __("Castle grounds"), floor: __("Floor"), tower: __("Tower")
+        };
         CV.setup({
           name, title, way: wayOut, viewer: viewerText(), kind: (k) => (SPOTS[k] ? __(SPOTS[k]) : k.replace(/-/g, " ")),
+          say: (text) => (INSIDE.has(text) ? __(text) : text),
+          // Forway's embassy is the lowest floors of its palace, so that view is called what the map calls the palace.
+          view: (v) => (v.id === "forway-palace" && by.has("forway-forway-castle") ? name("forway-forway-castle") : ""),
           pins: DM_PINS,
           words: {
             ...words,
@@ -263,7 +279,12 @@
             place: __("Press the picture where the pin goes. With a keyboard, move the picture and press Enter to put it in the middle."),
             cancel: __("Cancel"), newPin: __("New pin"), pinName: __("Name"), pinText: __("Notes"), movePin: __("Move"), deletePin: __("Delete"),
             confirmDelete: __("Delete this pin and its notes?"),
-            spots: __("Spots"), ways: __("Ways out"), numbers: __("Show the numbers"), look: __("Picture"), picture: __("{place}, seen from above"),
+            spots: __("Spots"), ways: __("Ways out"), doors: __("Doors"), floors: __("Floors"), rooms: __("Rooms"),
+            level: __("Floor {n}: {name}"), under: __("Underground: {name}"), general: __("The general here: {name}"),
+            access: {
+              badge: __("Badge needed"), citizens: __("Citizens only"), guests: __("Invited guests only"), staff: __("Staff only"),
+              danger: __("Dangerous"), closed: __("Closed")
+            }, numbers: __("Show the numbers"), look: __("Picture"), picture: __("{place}, seen from above"),
             draft: __("A draft: the author hasn’t approved this layout yet."), guess: __("Spots marked * were placed by guess."),
             close: __("Close"), error: __("This view couldn’t load. Try again with a connection.")
           }
@@ -273,7 +294,7 @@
         // The lighthouses are in the list too: some stand by a village that has no name and no view of its own.
         const lights = CV.views().filter((v) => v.side === "lighthouse").map((v) => ({ id: v.id, name: title(v.of), light: true }))
           .sort((a, b) => a.name.localeCompare(b.name, VW.i18n.lang, { numeric: true }));
-        return { list: list.concat(lights), title, words, mb: Math.max(1, Math.round((index.bytes || 0) / 1048576)) };
+        return { list: list.concat(lights), title, mb: Math.max(1, Math.round((index.bytes || 0) / 1048576)) };
       });
     }
     return viewsP;
