@@ -1703,6 +1703,10 @@
   "en": "Rolled {n} shifts.",
   "t": "시간대 {n}개를 굴렸습니다."
  },
+ "7482ff889232": {
+  "en": "Cleanup desk",
+  "t": "청소 창구"
+ },
  "758f3a5a53e7": {
   "en": "Damage taken",
   "t": "받은 피해"
@@ -1874,6 +1878,10 @@
  "80d7999425a2": {
   "en": "Circle {n}, {days}",
   "t": "서클 {n}, {days}"
+ },
+ "80fe0fe1b114": {
+  "en": "Loan desk",
+  "t": "대출 창구"
  },
  "81389514b926": {
   "en": "Set up the party",

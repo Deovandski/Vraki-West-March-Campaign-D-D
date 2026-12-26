@@ -1703,6 +1703,10 @@
   "en": "Rolled {n} shifts.",
   "t": "{n} turnos rolados."
  },
+ "7482ff889232": {
+  "en": "Cleanup desk",
+  "t": "Balcão de limpeza"
+ },
  "758f3a5a53e7": {
   "en": "Damage taken",
   "t": "Dano sofrido"
@@ -1874,6 +1878,10 @@
  "80d7999425a2": {
   "en": "Circle {n}, {days}",
   "t": "Círculo {n}, {days}"
+ },
+ "80fe0fe1b114": {
+  "en": "Loan desk",
+  "t": "Balcão de empréstimos"
  },
  "81389514b926": {
   "en": "Set up the party",
