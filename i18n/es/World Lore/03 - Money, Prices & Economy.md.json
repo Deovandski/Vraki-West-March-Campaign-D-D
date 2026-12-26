@@ -151,10 +151,6 @@
   "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath, Ganyrami, Cocona Island, Midridge): flora and fauna.",
   "t": "**Región de Freeish** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath, Ganyrami, Cocona Island, Midridge): flora y fauna."
  },
- "99b0e9fcceb4": {
-  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again",
-  "t": "Correo winga a cualquier embajada: **1 pearl** (tamaño postal, peso máximo de 4 bolas pearl); vuela dos círculos de camino al día (los días se redondean hacia arriba, nunca menos de uno), y la respuesta tarda otro tanto"
- },
  "9be133ff5aa9": {
   "en": "The treaty bans mass production of goods unless a region holds a **comparative advantage** granted by Forway (renewed every 5 years, with price ceilings and quotas). Forway sits in every region.",
   "t": "El tratado prohíbe la producción en masa salvo que una región tenga una **ventaja comparativa** concedida por Forway (se renueva cada 5 años, con precios máximos y cuotas). Forway está en todas las regiones."
@@ -238,6 +234,10 @@
  "e1851a410692": {
   "en": "**Another shark** may take the debt over at a discount. Do that a few times and the sharks start to talk: it all becomes one debt that any of them collects.",
   "t": "**Otro usurero** puede quedarse con la deuda con descuento. Hazlo unas cuantas veces y los usureros empiezan a hablar entre ellos: todo pasa a ser una sola deuda que cobra cualquiera de ellos."
+ },
+ "edb20f88cbfb": {
+  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again. It flies only between embassies: a letter to a place without one waits at the nearest embassy town until somebody picks it up",
+  "t": "Correo winga a cualquier embajada: **1 pearl** (tamaño postal, peso máximo de 4 bolas pearl); vuela dos círculos de camino al día (los días se redondean hacia arriba, nunca menos de uno), y la respuesta tarda otro tanto. Solo vuela entre embajadas: una carta a un lugar sin embajada espera en el pueblo con embajada más cercano hasta que alguien la recoja"
  },
  "eef38c7fb2a7": {
   "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, and make it sound like no problem: 100 to 500 pearls, due in 30 days, at 4% a day around Sanbi, 4.5% around Tolerideme, 5% around Freeish and 5.5% around Gandew. It compounds. The debt is paid to a shark in the region it was taken in.",

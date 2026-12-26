@@ -151,10 +151,6 @@
   "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath, Ganyrami, Cocona Island, Midridge): flora and fauna.",
   "t": "**フリーイッシュ地域**(フリーイッシュ、ブラッド、スイートレイク、デルタクロス、トライアングル、サンデス、ガニラミ、ココナ島、ミッドリッジ):動植物。"
  },
- "99b0e9fcceb4": {
-  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again",
-  "t": "どの大使館へもウィンガ便：**1パール**（はがき大、重さはパールのボール4個分まで）。1日に道のサークル2つ分を飛び（日数は切り上げ、最短でも1日）、返事にも同じだけかかる"
- },
  "9be133ff5aa9": {
   "en": "The treaty bans mass production of goods unless a region holds a **comparative advantage** granted by Forway (renewed every 5 years, with price ceilings and quotas). Forway sits in every region.",
   "t": "条約は、フォーウェイが与える**比較優位**(5年ごとに更新、上限価格と割当量つき)を持つ地域でない限り、品物の大量生産を禁じている。フォーウェイはすべての地域にある。"
@@ -238,6 +234,10 @@
  "e1851a410692": {
   "en": "**Another shark** may take the debt over at a discount. Do that a few times and the sharks start to talk: it all becomes one debt that any of them collects.",
   "t": "**別の高利貸し**が借金を割引で引き取ることもある。それを何度か繰り返すと高利貸し同士が話をし始め、すべてがひとつの借金になって、誰もが取り立てに来る。"
+ },
+ "edb20f88cbfb": {
+  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again. It flies only between embassies: a letter to a place without one waits at the nearest embassy town until somebody picks it up",
+  "t": "どの大使館へもウィンガ便：**1パール**（はがき大、重さはパールのボール4個分まで）。1日に道のサークル2つ分を飛び（日数は切り上げ、最短でも1日）、返事にも同じだけかかる。飛ぶのは大使館のあいだだけ：大使館のない場所への手紙は、いちばん近い大使館のある町で、誰かが受け取りに来るまで待つ"
  },
  "eef38c7fb2a7": {
   "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, and make it sound like no problem: 100 to 500 pearls, due in 30 days, at 4% a day around Sanbi, 4.5% around Tolerideme, 5% around Freeish and 5.5% around Gandew. It compounds. The debt is paid to a shark in the region it was taken in.",

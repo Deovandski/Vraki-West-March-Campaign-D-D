@@ -3,10 +3,6 @@
   "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage** (or **fish**: [Fishing](11%20-%20Fishing.md)), **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
   "t": "En cada turno, cada personaje elige una cosa: **viajar**, **hacer guardia**, **descansar**, **cazar/forrajear** (o **pescar**: [Pesca](11%20-%20Fishing.md)), **explorar** (con un compañero como un Sayna, un Winga o un sorefaries), **reparar**, **preparar** (geles de nari, anillos de sigilo, trampas) o **socializar** (en el pueblo o con otras caravanas: trueque, ligoteo, apuestas, chismes, robos). Se da por hecho que el viaje ocurre durante el día; el número de círculos ya lo cubre."
  },
- "111a540b6a6d": {
-  "en": "**Winga mail** flies faster than people: it flies **two road circles a day** (the lore's ruling): half the circles of the trip, rounded up, and never less than a day, whatever the party's pace. The answer takes as long again. Sanbi to Forway is 3 days, and 6 for an answer.",
-  "t": "**El correo winga** vuela más rápido que la gente: vuela **dos círculos de camino al día** (lo decidió el lore): los días son la mitad de los círculos del viaje, redondeando hacia arriba, y nunca menos de uno, sea cual sea el ritmo del grupo. La respuesta tarda otro tanto. De Sanbi a Forway son 3 días, y 6 para tener respuesta."
- },
  "16c2ba8e971a": {
   "en": "Getting lost",
   "t": "Perderse"
@@ -210,6 +206,10 @@
  "d0d49d2915d8": {
   "en": "**Days = circles × the DM's pace (1, 2 or 3).** Forway to Sanbi, 6 circles: 6 days Fast, 12 Standard, 18 Slow.",
   "t": "**Días = círculos × el ritmo del DM (1, 2 o 3).** De Forway a Sanbi, 6 círculos: 6 días a ritmo Rápido, 12 a Normal, 18 a Lento."
+ },
+ "d2f8b5947e70": {
+  "en": "**Winga mail** flies faster than people: it flies **two road circles a day** (the lore's ruling): half the circles of the trip, rounded up, and never less than a day, whatever the party's pace. The answer takes as long again. Sanbi to Forway is 3 days, and 6 for an answer. It flies only between embassies: a letter to a place without one waits at the nearest embassy town until somebody picks it up.",
+  "t": "**El correo winga** vuela más rápido que la gente: vuela **dos círculos de camino al día** (lo decidió el lore): los días son la mitad de los círculos del viaje, redondeando hacia arriba, y nunca menos de uno, sea cual sea el ritmo del grupo. La respuesta tarda otro tanto. De Sanbi a Forway son 3 días, y 6 para tener respuesta. Solo vuela entre embajadas: una carta a un lugar sin embajada espera en el pueblo con embajada más cercano hasta que alguien la recoja."
  },
  "d52adc720abc": {
   "en": "Going somewhere with no circles drawn — off the routes, into unexplored land? The DM decides how many circles the trip is worth, or draws new ones on the shared map.",

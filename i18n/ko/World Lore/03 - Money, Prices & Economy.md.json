@@ -151,10 +151,6 @@
   "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath, Ganyrami, Cocona Island, Midridge): flora and fauna.",
   "t": "**프리이시 지역**(프리이시, 블러드, 스위트레이크, 델타크로스, 트라이앵글, 선데스, 가니라미, 코코나섬, 미드리지): 동식물."
  },
- "99b0e9fcceb4": {
-  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again",
-  "t": "어느 대사관으로든 윙가 우편: **1 펄**(엽서 크기, 최대 무게는 펄 볼 4개). 하루에 길 서클 두 개를 날고(날수는 올림, 최소 하루), 답장에도 똑같은 시간이 또 걸린다"
- },
  "9be133ff5aa9": {
   "en": "The treaty bans mass production of goods unless a region holds a **comparative advantage** granted by Forway (renewed every 5 years, with price ceilings and quotas). Forway sits in every region.",
   "t": "조약은 포웨이가 부여한 **비교 우위**(5년마다 갱신, 가격 상한과 할당량 포함)를 가진 지역이 아니면 물건의 대량 생산을 금지한다. 포웨이는 모든 지역에 있다."
@@ -238,6 +234,10 @@
  "e1851a410692": {
   "en": "**Another shark** may take the debt over at a discount. Do that a few times and the sharks start to talk: it all becomes one debt that any of them collects.",
   "t": "**다른 고리대금업자**가 빚을 할인된 값에 넘겨받기도 한다. 몇 번 그러다 보면 업자들끼리 말을 나누기 시작한다: 모두 하나의 빚이 되고, 그중 누구든 받으러 온다."
+ },
+ "edb20f88cbfb": {
+  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again. It flies only between embassies: a letter to a place without one waits at the nearest embassy town until somebody picks it up",
+  "t": "어느 대사관으로든 윙가 우편: **1 펄**(엽서 크기, 최대 무게는 펄 볼 4개). 하루에 길 서클 두 개를 날고(날수는 올림, 최소 하루), 답장에도 똑같은 시간이 또 걸린다. 대사관 사이만 난다: 대사관이 없는 곳으로 보낸 편지는 누군가 찾으러 올 때까지 대사관이 있는 가장 가까운 마을에서 기다린다"
  },
  "eef38c7fb2a7": {
   "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, and make it sound like no problem: 100 to 500 pearls, due in 30 days, at 4% a day around Sanbi, 4.5% around Tolerideme, 5% around Freeish and 5.5% around Gandew. It compounds. The debt is paid to a shark in the region it was taken in.",

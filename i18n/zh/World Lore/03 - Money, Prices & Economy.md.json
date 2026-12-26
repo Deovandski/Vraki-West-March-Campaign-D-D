@@ -151,10 +151,6 @@
   "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath, Ganyrami, Cocona Island, Midridge): flora and fauna.",
   "t": "**弗里伊什地区**（弗里伊什、布拉德、斯威特莱克、德尔塔克罗斯、特赖安格尔、桑德斯、加尼拉米、科科纳岛、米德里奇）：动植物。"
  },
- "99b0e9fcceb4": {
-  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again",
-  "t": "温加邮件寄往任何大使馆：**1珀尔**（明信片大小，最重相当于4颗珀尔球）；它一天飞两个路圈（天数向上取整，最少一天），回信还要花同样长的时间"
- },
  "9be133ff5aa9": {
   "en": "The treaty bans mass production of goods unless a region holds a **comparative advantage** granted by Forway (renewed every 5 years, with price ceilings and quotas). Forway sits in every region.",
   "t": "条约禁止大规模生产货物，除非某地区拥有福威授予的**比较优势**（每5年续期一次，附有价格上限和配额）。福威在每个地区都有据点。"
@@ -238,6 +234,10 @@
  "e1851a410692": {
   "en": "**Another shark** may take the debt over at a discount. Do that a few times and the sharks start to talk: it all becomes one debt that any of them collects.",
   "t": "**另一个高利贷**可能会打折接手这笔债。这样来上几次，高利贷们就开始互通消息：所有的债合成一笔，他们中的任何一个都能来收。"
+ },
+ "edb20f88cbfb": {
+  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again. It flies only between embassies: a letter to a place without one waits at the nearest embassy town until somebody picks it up",
+  "t": "温加邮件寄往任何大使馆：**1珀尔**（明信片大小，最重相当于4颗珀尔球）；它一天飞两个路圈（天数向上取整，最少一天），回信还要花同样长的时间。它只在大使馆之间飞：寄往没有大使馆的地方的信，会留在最近的有大使馆的城镇，直到有人去取"
  },
  "eef38c7fb2a7": {
   "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, and make it sound like no problem: 100 to 500 pearls, due in 30 days, at 4% a day around Sanbi, 4.5% around Tolerideme, 5% around Freeish and 5.5% around Gandew. It compounds. The debt is paid to a shark in the region it was taken in.",
