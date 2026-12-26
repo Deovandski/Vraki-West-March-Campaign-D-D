@@ -211,12 +211,15 @@
   // (High-Gandew, a general): it shows as the glossary spells it, and in English when the glossary doesn't have it.
   const INSIDE = new Set([
     N_("Administration"), N_("Administration, library and contract room"), N_("Adventurer lounge"), N_("Adventurer lounge and quest boards"),
-    N_("Atrium"), N_("Badge repository"), N_("Badges"), N_("Bahyum village"), N_("Bank"), N_("Bank and badges"), N_("Bathroom"), N_("Bedroom"), N_("Castle Gate"),
-    N_("Cleanup desk"), N_("Common area"), N_("Contract room"), N_("Dining room"), N_("Drinking parlor"), N_("Dungeons"), N_("First floor"), N_("King-maid's office"),
-    N_("Kingdom and city officials"), N_("Kitchen"), N_("Laboratory"), N_("Library"), N_("Living room"), N_("Living room of the monarchy"),
-    N_("Loan desk"), N_("Monarchy office"), N_("Prosperity Treaty"), N_("Quest boards"), N_("Research"), N_("Research and badge repository"),
-    N_("Sapphire adventurers"), N_("Second floor"), N_("South Tower"), N_("South Tower, third floor"), N_("Southeast Tower"), N_("Southwest Tower"),
-    N_("Storage"), N_("The general's room"), N_("Upper atrium"), N_("Winga mail"), N_("Winga rest")
+    N_("Atrium"), N_("Badge repository"), N_("Badges"), N_("Bahyum village"), N_("Bank"), N_("Bank and badges"), N_("Bar"), N_("Bathroom"),
+    N_("Bedroom"), N_("Castle Gate"), N_("Cleanup desk"), N_("Common area"), N_("Communal toilets"), N_("Contract room"), N_("Courtroom"),
+    N_("Dining room"), N_("Drinking parlor"), N_("Dungeons"), N_("Feast hall"), N_("Feast table"), N_("Fireplace"), N_("First floor"),
+    N_("Great hall"), N_("Guards' quarters"), N_("King-maid's office"), N_("Kingdom and city officials"), N_("Kitchen"), N_("Laboratory"),
+    N_("Library"), N_("Living room"), N_("Living room of the monarchy"), N_("Loan desk"), N_("Loft"), N_("Lookout"), N_("Monarchy office"),
+    N_("Prosperity Treaty"), N_("Quest boards"), N_("Research"), N_("Research and badge repository"), N_("Sapphire adventurers"), N_("Second floor"),
+    N_("South Tower"), N_("South Tower, third floor"), N_("Southeast Tower"), N_("Southwest Tower"), N_("Storage"), N_("The Alcohol King's room"),
+    N_("The Courtroom Scientist's study"), N_("The Farm King's room"), N_("The Leaders' rooms"), N_("The general's room"), N_("Upper atrium"),
+    N_("Winga mail"), N_("Winga rest")
   ]);
   function wayOut(kind, place) {
     if (!place) return kind === "boat" ? __("Boat lane") : kind === "trail" ? __("Trail") : __("Road");
