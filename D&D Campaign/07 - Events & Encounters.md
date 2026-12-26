@@ -106,7 +106,7 @@ Use the region the party is crossing, whatever the road's own table: every road 
 4. Wozen pack hunting at night (1d4+1)
 5. Black Magina sleepers — drugged travelers asleep in a clearing
 6. Beer Balls bandits on the Deltacross trails (1 boss + 1d4+1 bandits)
-7. A Forway courier Winga rests on a branch, a letter on its leg; killing it is a crime
+7. A Forway courier Winga rests on a branch, letters in its pouch; killing it is a crime
 8. Yuytas with plump rears: a good harvest this year (one screams like a dying human when stepped on)
 9. Bagarisa tracks and scorched bark: a herd (2d4 Bagarisa) beds down nearby
 10. Travelers going the other way: swap gossip (roll a rumor)
