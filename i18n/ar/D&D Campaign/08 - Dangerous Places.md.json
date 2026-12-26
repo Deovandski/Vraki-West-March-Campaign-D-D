@@ -111,6 +111,10 @@
   "en": "Nights are freezing: no warm gear → DC 10 Con save or 1 exhaustion.",
   "t": "الليالي متجمدة: بلا ملابس دافئة ← رمية إنقاذ بنية DC 10 وإلا مستوى إنهاك واحد."
  },
+ "7faa6dbd788b": {
+  "en": "The **Deep Hole Chamber** is very deep inside, at the core: 8 days on average to reach, and very hard to find. The Queen Nari Worm lives there, among raw nari deposits.",
+  "t": "تقع **حجرة الحفرة العميقة** في أعماق بعيدة جدًا، في القلب: يستغرق الوصول إليها 8 أيام في المتوسط، والعثور عليها صعب جدًا. تعيش ملكة ديدان الناري هناك، بين رواسب ناري خام."
+ },
  "84938c66dec3": {
   "en": "**Long rest outside Hifuna** removes 1 Exposure. A Tier III Nari Refresher or Body RESTORE (Tier III) removes all but the Hash change at 3+.",
   "t": "**الاستراحة الطويلة خارج هيفونا** تزيل 1 من التعرّض. وناري ريفريشر من المستوى III أو بودي ريستور (المستوى III) يزيلان كل شيء عدا تغيّر الهاش عند 3 فأكثر."
@@ -175,10 +179,6 @@
   "en": "With one: DC 12 Charisma (Performance) every hour to keep acting like a bee.",
   "t": "ومع الزي: كاريزما (الأداء) DC 12 كل ساعة لتستمر في التصرف كنحلة."
  },
- "c20f38f31823": {
-  "en": "The **Deep Hole Chamber** is rumored to hold the Queen Nari Worm and raw nari deposits.",
-  "t": "ويُشاع أن **حجرة الحفرة العميقة** تضم ملكة ديدان الناري ورواسب ناري خام."
- },
  "c4173d64faca": {
   "en": "Triangle City",
   "t": "مدينة ترايانغل"
@@ -218,6 +218,10 @@
  "cee862ffbe9f": {
   "en": "Patrols of Walking Skin",
   "t": "دوريات من الووكينغ سكين"
+ },
+ "d65e13f57ae2": {
+  "en": "**The tunnels change** as the worms dig, so an old map can't be trusted.",
+  "t": "**الأنفاق تتغيّر** مع حفر الديدان، فلا يمكن الوثوق بخريطة قديمة."
  },
  "d684c84bb98f": {
   "en": "Doorless snow houses connect by tunnels. Old Fuhraies traps. Hidden Forway science stations. Something kept prisoner in the dark (see DM Secrets).",
@@ -262,6 +266,10 @@
  "f85783fbd253": {
   "en": "**Each day** in Hifuna (or each hour near a Walking Heart deposit), make a **DC 12 Constitution save** (DC 15 deep inside). On a failure, gain 1 **Exposure**.",
   "t": "**كل يوم** في هيفونا (أو كل ساعة قرب رواسب ووكينغ هارت)، أجرِ **رمية إنقاذ بنية DC 12** (DC 15 في العمق). وعند الفشل، اكتسب 1 من **التعرّض**."
+ },
+ "fb545e833827": {
+  "en": "**Ways in:** the black holes on the mountains around Blood, and a way down from the city itself. Anyone may go in, but it's not a place for the faint of heart.",
+  "t": "**المداخل:** الفتحات السوداء في الجبال المحيطة ببلاد، وطريق ينزل من المدينة نفسها. يُسمح لأي شخص بالدخول، لكنه ليس مكانًا لضعاف القلوب."
  },
  "fe69f763ecb7": {
   "en": "Swamps (Cruro lands, Sanbi–Tastyleaf)",

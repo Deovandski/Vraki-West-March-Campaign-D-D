@@ -111,6 +111,10 @@
   "en": "Nights are freezing: no warm gear → DC 10 Con save or 1 exhaustion.",
   "t": "夜は凍えるほど寒い：防寒具がなければ → DC 10の【耐久力】セーヴに失敗すると消耗1。"
  },
+ "7faa6dbd788b": {
+  "en": "The **Deep Hole Chamber** is very deep inside, at the core: 8 days on average to reach, and very hard to find. The Queen Nari Worm lives there, among raw nari deposits.",
+  "t": "**ディープホールの間**は、はるか奥深くの中心にある。たどり着くまで平均8日かかり、見つけるのは非常に難しい。女王ナリワームはそこで、ナリの原石の鉱床に囲まれて暮らしている。"
+ },
  "84938c66dec3": {
   "en": "**Long rest outside Hifuna** removes 1 Exposure. A Tier III Nari Refresher or Body RESTORE (Tier III) removes all but the Hash change at 3+.",
   "t": "**ヒフナの外での大休憩**で被曝が1減る。ティアIIIのナリ・リフレッシャーかボディ・リストア（ティアIII）なら、3以上でのハッシュの変化以外はすべて取り除ける。"
@@ -175,10 +179,6 @@
   "en": "With one: DC 12 Charisma (Performance) every hour to keep acting like a bee.",
   "t": "仮装していれば：蜂らしくふるまい続けるため、1時間ごとにDC 12の【魅力】〈芸能〉判定。"
  },
- "c20f38f31823": {
-  "en": "The **Deep Hole Chamber** is rumored to hold the Queen Nari Worm and raw nari deposits.",
-  "t": "**ディープホールの間**には女王ナリワームと、ナリの原石の鉱床があるという噂だ。"
- },
  "c4173d64faca": {
   "en": "Triangle City",
   "t": "トライアングルの街"
@@ -218,6 +218,10 @@
  "cee862ffbe9f": {
   "en": "Patrols of Walking Skin",
   "t": "ウォーキング・スキンの巡回"
+ },
+ "d65e13f57ae2": {
+  "en": "**The tunnels change** as the worms dig, so an old map can't be trusted.",
+  "t": "**トンネルは変わる。** 虫たちが掘り続けるので、古い地図は当てにならない。"
  },
  "d684c84bb98f": {
   "en": "Doorless snow houses connect by tunnels. Old Fuhraies traps. Hidden Forway science stations. Something kept prisoner in the dark (see DM Secrets).",
@@ -262,6 +266,10 @@
  "f85783fbd253": {
   "en": "**Each day** in Hifuna (or each hour near a Walking Heart deposit), make a **DC 12 Constitution save** (DC 15 deep inside). On a failure, gain 1 **Exposure**.",
   "t": "ヒフナでは**毎日**（ウォーキングハートの鉱床の近くでは毎時間）、**DC 12の【耐久力】セーヴィング・スロー**を行う（奥地ではDC 15）。失敗すると**被曝**を1得る。"
+ },
+ "fb545e833827": {
+  "en": "**Ways in:** the black holes on the mountains around Blood, and a way down from the city itself. Anyone may go in, but it's not a place for the faint of heart.",
+  "t": "**入り口：** ブラッドを囲む山々にある黒い穴と、街そのものから下りる道。誰でも入ってよいが、気の弱い者が行く場所ではない。"
  },
  "fe69f763ecb7": {
   "en": "Swamps (Cruro lands, Sanbi–Tastyleaf)",

@@ -35,10 +35,6 @@
   "en": "**Ganyrami ruins** — see Cities.",
   "t": "**加尼拉米遗迹**——见“城市”。"
  },
- "3cb35e966e94": {
-  "en": "**Nari Caverns** (under Blood) — home of the protected **Nari Worms**. Noise causes tremors. The **Deep Hole Chamber** is rumored to hold the Queen Nari Worm and chunks of every mineral.",
-  "t": "**纳里洞窟**（在布拉德地下）——受保护的**纳里沃姆**的家。噪音会引发震动。传说**深洞之室**里有纳里沃姆女王和各种矿物的大块原石。"
- },
  "5ed08b267d5f": {
   "en": "Villages",
   "t": "村庄"
@@ -102,6 +98,10 @@
  "e2bfa0737abd": {
   "en": "**Woods that swallow people** — somewhere in the south, a forest where travelers vanish overnight without a trace (DM's choice).",
   "t": "**吞人的树林**——南方某处的一片森林，旅人会在一夜之间消失得无影无踪（由DM决定）。"
+ },
+ "e5c697abf068": {
+  "en": "**Nari Caverns** (under Blood) — home of the protected **Nari Worms**. Noise causes tremors, and the tunnels change as the worms dig. The **Deep Hole Chamber**, at the core, holds the Queen Nari Worm and chunks of every mineral: people know it's true, but it's very hard to find.",
+  "t": "**纳里洞窟**（在布拉德地下）——受保护的**纳里沃姆**的家。噪音会引发震动，隧道也会随着虫子的挖掘而改变。位于核心的**深洞之室**里有纳里沃姆女王和各种矿物的大块原石：人们知道这是真的，但它非常难找。"
  },
  "f033133bd5eb": {
   "en": "**Fuhrair** — the largest Fuhraies city, basically abandoned and bitterly cold, though about 2,500 people still live there. Doorless snow houses linked by tunnels; Forway science stations hidden around. Valuables and dangers for those who climb. Its beasts keep to the cold, as if guarding something, and Hash develops more in this strange land.",

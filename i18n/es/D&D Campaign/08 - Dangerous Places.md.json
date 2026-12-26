@@ -111,6 +111,10 @@
   "en": "Nights are freezing: no warm gear → DC 10 Con save or 1 exhaustion.",
   "t": "Las noches son heladas: sin ropa de abrigo → salvación de Con DC 10 o 1 nivel de cansancio."
  },
+ "7faa6dbd788b": {
+  "en": "The **Deep Hole Chamber** is very deep inside, at the core: 8 days on average to reach, and very hard to find. The Queen Nari Worm lives there, among raw nari deposits.",
+  "t": "La **Cámara del Pozo Profundo** está muy adentro, en el núcleo: se tarda 8 días de media en llegar, y es muy difícil de encontrar. La Reina Nari Worm vive allí, entre yacimientos de nari en bruto."
+ },
  "84938c66dec3": {
   "en": "**Long rest outside Hifuna** removes 1 Exposure. A Tier III Nari Refresher or Body RESTORE (Tier III) removes all but the Hash change at 3+.",
   "t": "Un **descanso largo fuera de Hifuna** elimina 1 de Exposición. Un Nari Refresher de Nivel III o un Body RESTORE (Nivel III) la eliminan toda, salvo el cambio Hash a partir de 3."
@@ -175,10 +179,6 @@
   "en": "With one: DC 12 Charisma (Performance) every hour to keep acting like a bee.",
   "t": "Con uno: Carisma (Interpretación) DC 12 cada hora para seguir comportándote como una abeja."
  },
- "c20f38f31823": {
-  "en": "The **Deep Hole Chamber** is rumored to hold the Queen Nari Worm and raw nari deposits.",
-  "t": "Se rumorea que la **Cámara del Pozo Profundo** guarda a la Reina Nari Worm y yacimientos de nari en bruto."
- },
  "c4173d64faca": {
   "en": "Triangle City",
   "t": "Triangle"
@@ -218,6 +218,10 @@
  "cee862ffbe9f": {
   "en": "Patrols of Walking Skin",
   "t": "Patrullas de Walking Skin"
+ },
+ "d65e13f57ae2": {
+  "en": "**The tunnels change** as the worms dig, so an old map can't be trusted.",
+  "t": "**Los túneles cambian** a medida que los gusanos excavan, así que no se puede confiar en un mapa antiguo."
  },
  "d684c84bb98f": {
   "en": "Doorless snow houses connect by tunnels. Old Fuhraies traps. Hidden Forway science stations. Something kept prisoner in the dark (see DM Secrets).",
@@ -262,6 +266,10 @@
  "f85783fbd253": {
   "en": "**Each day** in Hifuna (or each hour near a Walking Heart deposit), make a **DC 12 Constitution save** (DC 15 deep inside). On a failure, gain 1 **Exposure**.",
   "t": "**Cada día** en Hifuna (o cada hora cerca de un yacimiento de Walking Hearts), haz una **tirada de salvación de Constitución DC 12** (DC 15 en lo más profundo). Si fallas, ganas 1 de **Exposición**."
+ },
+ "fb545e833827": {
+  "en": "**Ways in:** the black holes on the mountains around Blood, and a way down from the city itself. Anyone may go in, but it's not a place for the faint of heart.",
+  "t": "**Entradas:** los agujeros oscuros de las montañas que rodean Blood y una bajada desde la propia ciudad. Cualquiera puede entrar, pero no es lugar para corazones débiles."
  },
  "fe69f763ecb7": {
   "en": "Swamps (Cruro lands, Sanbi–Tastyleaf)",

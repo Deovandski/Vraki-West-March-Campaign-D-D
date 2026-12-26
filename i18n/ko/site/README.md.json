@@ -55,10 +55,6 @@
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**플레이어 입문과 DM 입문:** 시작 페이지에서 플레이어나 DM을 고르면, 준비하려면 무엇을 해야 하는지 짧은 단계별 안내가 나오고, 단계마다 관련 페이지와 도구 링크가 있다. 진행 상황이 저장되므로 다시 오면 다음 단계가 열린다."
  },
- "2ea480ac0945": {
-  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
-  "t": "`tools/city-views.js` — 도시 전경(그림과 데이터)을 세계관 사이트에서 `data/city-views/`로 복사한다. 이 폴더는 커밋하지 않는다. Pages 워크플로가 배포할 때마다 실행한다. 온전하지 않은 전경은 경고를 남기고 빼며, 하나도 없으면 여행 지도 페이지는 도시 전경을 언급하지 않는다. 로컬 사이트에서는 `node tools/city-views.js`를 쓰거나, 세계관 사이트 로컬 빌드의 `data/city-views` 폴더를 넘겨준다"
- },
  "316cc6878c98": {
   "en": "`site/js/share-page.js` and `site/css/share-page.css` — **Share this page** under Install app, only in the installed app (a reusable component)",
   "t": "`site/js/share-page.js`와 `site/css/share-page.css` — 앱 설치 아래의 **이 페이지 공유**, 설치된 앱 안에서만(재사용 가능한 컴포넌트)"
@@ -302,6 +298,10 @@
  "c1f154a148c3": {
   "en": "Everything you enter saves in your browser as you go (local storage). Use the save button in the top bar to **download a save file (.json)** and **load it** on another device or browser, or to keep a backup. Nothing is sent anywhere: there's no server, no account, no cookies and no analytics.",
   "t": "입력한 모든 것은 그때그때 브라우저에 저장된다(로컬 저장소). 위쪽 막대의 저장 버튼으로 **저장 파일(.json)을 내려받아** 다른 기기나 브라우저에서 **불러오거나**, 백업으로 둘 수 있다. 어디로도 아무것도 보내지 않는다: 서버도, 계정도, 쿠키도, 분석도 없다."
+ },
+ "c5945606452d": {
+  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
+  "t": "`tools/city-views.js` — 도시 전경(그림과 데이터)을 세계관 사이트에서 `data/city-views/`로 복사한다. 이 폴더는 커밋하지 않는다. Pages 워크플로가 배포할 때마다 실행한다. 온전하지 않은 전경은 경고를 남기고 빼며, 사이트가 아직 보여 줄 수 없는 종류의 전경은 건너뛰고, 하나도 없으면 여행 지도 페이지는 도시 전경을 언급하지 않는다. 로컬 사이트에서는 `node tools/city-views.js`를 쓰거나, 세계관 사이트 로컬 빌드의 `data/city-views` 폴더를 넘겨준다"
  },
  "c5fc4728f296": {
   "en": "`site/js/install-app.js` and `site/css/install-app.css` — the Install app button and hints in Settings (a reusable component)",
