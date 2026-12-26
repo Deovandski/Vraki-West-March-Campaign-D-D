@@ -11,7 +11,8 @@ on:
   # Once a day, so a change on the lore site (the map, the travel planner, the Time Keeper) shows here without a
   # push to this repo.
   schedule:
-    - cron: "17 9 * * *"
+    - cron: "39 3 * * *"          # 3:39 AM, the same minute in all of Deovandski's repositories (Deovandski, 2026-12-26)
+      timezone: "America/Chicago"   # summer and winter
   workflow_dispatch:
 
 permissions:
