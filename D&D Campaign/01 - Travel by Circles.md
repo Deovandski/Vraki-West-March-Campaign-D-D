@@ -64,7 +64,7 @@ The World Lore prices travel by the circle (Economy › Travel, on the #HusbandO
 ## Ferries, elevators, boats and mail
 - The **Deltacross ferry** and the **Waterfall elevators** don't add time; they cost balls (see World Lore: Money).
 - **Boats** along the coast, between islands, across the lakes and up the rivers are usually a good fit for **Fast**. Passage is the World Lore's fare by the circle (below): 3 pearls a circle per person on the main roads between the kingdoms, 5 everywhere else. Every waterway is **deep blue** on the map: the DM's travel planner marks those circles as boat legs, starts them at Fast and adds up the passage.
-- **Winga mail** flies faster than people: it arrives in about **half the days the trip would take by road** (the lore's ruling; a Winga flies about 130 km a day).
+- **Winga mail** flies faster than people: it flies **two road circles a day** (the lore's ruling): half the circles of the trip, rounded up, and never less than a day, whatever the party's pace. The answer takes as long again. Sanbi to Forway is 3 days, and 6 for an answer.
 
 ## Quick reference
 > **Count the circles. Each circle is 1, 2 or 3 days — the DM chooses.** Roll events per shift (or per circle). Feed people and eguas. Get home before the quest deadline.
