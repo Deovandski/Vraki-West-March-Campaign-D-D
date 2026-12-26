@@ -11,6 +11,9 @@
    one comes out at the door on the other side. A building many towns share (the embassy) is a view of each of them, so
    its doors lead back to that town, and its pins are that town's too: its view's id is "embassy@sanbi".
 
+   A village can also be a spot in another place's view, with none of its own (Bahyum's village, beside the castle). It
+   opens that view, with its spot picked, and pins from when it had its own picture show around that spot.
+
    Usage:
      <link rel="stylesheet" href="site/css/city-view.css">
      <script src="site/js/map-viewer.js"></script> <script src="site/js/city-view.js"></script>
@@ -37,10 +40,12 @@
                  mustn't know of any (here, a player); then nothing about pins is written at all. set is called after
                  every change, with the whole list. Without it, or on null, a view has no pins.
                  first (can be left out) answers, as a promise, the "on" of a pin that has none
-     .ready()          a promise of the index ({ default, types, views: [{ id, files }], sides, bytes }), or null
-     .has(id)          is there a view of this place? (false until ready() is done)
+     .ready()          a promise of the index ({ default, types, views: [{ id, files, holds }], sides, bytes }), or null
+     .has(id)          is there a view of this place, or one it's a spot in? (false until ready() is done)
+     .home(id)         the place whose view shows it: itself, or the one it's a spot in; "" when there's none
      .views(id)        a place's views, in the order they're offered: [{ id, of, side }], side being "outside", "above",
                        "inside", "embassy", "grounds", "floor", "tower" or "lighthouse". Without an id, every view there is
+     .pins(view)       how many pins the reader has on one of them
      .label(view)      what one of them is called ("From inside", "First floor")
      .files()          every file's address, to save them all for offline use
      .open(id, view)   opens it, with that one of its views (the first when left out)
@@ -82,7 +87,10 @@
     }
     return indexP;
   }
-  const has = (id) => !!index && index.views.some((v) => v.id === id);
+  // The view that shows a place: its own, or the one it's a spot in.
+  const homeOf = (id) => (index && (index.views.find((v) => v.id === id) || index.views.find((v) => (v.holds || []).some((h) => h.id === id)))) || null;
+  const home = (id) => (homeOf(id) || { id: "" }).id;
+  const has = (id) => !!homeOf(id);
   // Every view there is. A place's own view shows it from above, or, when a second view shows a mountain town from the other
   // side of the rock, from outside or from inside.
   const ORDER = ["outside", "above", "inside", "embassy", "grounds", "floor", "tower", "lighthouse"];
@@ -94,7 +102,7 @@
       .flatMap((s) => (s.towns ? s.towns.map((t) => Object.assign({}, s, t, { id: s.id + "@" + t.of, file: s.id })) : [s]));
     return index.views.map((v) => {
       const second = sides.find((s) => s.of === v.id && OTHER[s.side]);
-      return { id: v.id, of: v.id, side: second ? OTHER[second.side] : "above", files: v.files };
+      return { id: v.id, of: v.id, side: second ? OTHER[second.side] : "above", files: v.files, holds: v.holds };
     }).concat(sides);
   }
   const views = (id) => everyView().filter((v) => id === undefined || v.of === id).sort((a, b) => (id === undefined ? 0 : ORDER.indexOf(a.side) - ORDER.indexOf(b.side)));
@@ -142,6 +150,20 @@
     if (!list || !list.some((p) => !p.on)) return null;
     try { return (await o.pins.first(id)) || null; } catch (e) { return undefined; }
   }
+  // The reader's pins on a view, as they were kept, and the ones from the pictures of its villages, each with that village's
+  // spot in `held`. Null when this reader has no pins.
+  function kept(view) {
+    const own = o.pins && o.pins.get(view.id);
+    if (!own) return null;
+    return own.concat((view.holds || []).flatMap((h) => (o.pins.get(h.id) || []).map((p) => Object.assign({}, p, { held: h.spot }))));
+  }
+  const pins = (view) => (kept(view) || []).length;
+  /* A village's own picture and the one it's a spot in now share no measure. So its pins keep how they lay to each other,
+     around its spot, at a quarter of the size: about as big as the village is in the other picture. */
+  function gather(p, v) {
+    const spot = v.points.find((s) => s.id === p.held) || { at: [v.size[0] / 2, v.size[1] / 2] };
+    return { x: spot.at[0] + ((Number(p.x) || 0) - v.size[0] / 2) / 4, y: spot.at[1] + ((Number(p.y) || 0) - v.size[1] / 2) / 4 };
+  }
   const letter = (i) => String.fromCharCode(65 + i % 26) + (i > 25 ? Math.floor(i / 26) : "");
 
   function dialog() {
@@ -182,7 +204,9 @@
     const d = dialog();
     fresh = !d.open;
     await ready();
-    const view = (which && everyView().find((x) => x.id === which)) || views(id)[0] || everyView().find((x) => x.id === id);
+    const place = home(id);
+    const view = (which && everyView().find((x) => x.id === which)) || views(id)[0] || everyView().find((x) => x.id === id) || views(place)[0];
+    const spot = view && view.id === place && place !== id && view.holds.find((h) => h.id === id).spot;   // a village in another place's view
     let v = null, first = null;
     if (view) {
       const file = o.base + view.files.find((f) => f.endsWith(".json"));
@@ -193,7 +217,7 @@
     fresh = false;
     if (!v || v.format !== 1) { d.innerHTML = head(view ? view.of : id) + `<p class="city-view__note">${esc(o.words.error)}</p>`; return; }
     Object.assign(v, { view, first });
-    draw(d, v, arrive);
+    draw(d, v, arrive, spot);
     d.scrollTop = 0;
     ((from && d.querySelector('[data-cv-view][aria-pressed="true"], [data-cv-views]')) || d.querySelector("h2")).focus({ preventScroll: true });
   }
@@ -206,11 +230,13 @@
   }
   const isOutline = (a) => Array.isArray(a) && a.length > 2 && a.every((q) => Number.isFinite(at(q, 0) + at(q, 1)));
 
-  function draw(d, v, arrive) {
+  function draw(d, v, arrive, spot) {
     const W = v.size[0], H = v.size[1], u = W / 640;
     const keep = (p) => ({ x: Math.min(W - 9 * u, Math.max(9 * u, p.x)), y: Math.min(H - 9 * u, Math.max(9 * u, p.y)) });
+    // A village beside the castle it's named after goes by the name the view gives it ("Bahyum village", not "Bahyum").
+    const called = (p) => { const name = (p.ref && o.name(p.ref)) || ""; return (name !== title(v.view.of) && name) || (p.name && o.say(p.name)) || name || o.kind(p.kind); };
     const spots = v.points.map((p, i) => Object.assign({
-      id: p.id, text: String(i + 1), guess: p.basis === "proposed", access: p.access, label: (p.ref && o.name(p.ref)) || (p.name && o.say(p.name)) || o.kind(p.kind)
+      id: p.id, text: String(i + 1), guess: p.basis === "proposed", access: p.access, label: called(p)
     }, keep({ x: p.at[0], y: p.at[1] - (p.tall || 0) - 4 * u })));
     const ways = v.exits.map((p, i) => Object.assign({ id: p.id, text: letter(i), way: true, kind: p.kind, leads: p.leads || [] }, keep({ x: p.at[0], y: p.at[1] })));
     // Rooms are numbered after the spots, and floors are only named: their spots carry the numbers.
@@ -249,11 +275,10 @@
     const general = v.view.file && v.towns && v.towns[v.view.of] && v.towns[v.view.of].general;
     const notes = [v.access && o.words.access[v.access] ? o.words.access[v.access] + "." : "", general ? o.words.general.replace("{name}", () => o.say(general)) + "." : "",
       v.status !== "official" ? o.words.draft : "", spots.concat(rooms, floors, doors).some((p) => p.guess) ? o.words.guess : ""];
-    const count = (x) => { const n = numbers && showPins ? (pinsOf(x.id) || []).length : 0; return n ? ` (${n})` : ""; };
+    const count = (x) => { const n = numbers && showPins ? pins(x) : 0; return n ? ` (${n})` : ""; };
     const menu = others.length > 4;
     placing = null;
-    const pinsOf = (id) => (o.pins && o.pins.get(id)) || null;
-    const mine = () => { const list = pinsOf(v.view.id); return list && list.map((p) => Object.assign({}, p, follow(p.on || v.first, p, v))); };   // null: this reader has no pins, so nothing below says a word about them
+    const mine = () => { const list = kept(v.view); return list && list.map((p) => Object.assign({}, p, p.held ? gather(p, v) : follow(p.on || v.first, p, v))); };   // null: this reader has no pins, so nothing below says a word about them
     const hasPins = !!mine();
     d.innerHTML = head(v.view.of, sub) + `
       <div class="city-view__body">
@@ -317,7 +342,7 @@
     const words = o.words;
     function drawPins() {
       d.querySelectorAll("[data-cv-view]").forEach((b) => {   // how many pins each view of the place has
-        b.querySelector("span").textContent = count({ id: b.dataset.cvView });
+        b.querySelector("span").textContent = count(others.find((x) => x.id === b.dataset.cvView));
       });
       d.querySelectorAll("[data-cv-views] option").forEach((x, i) => { x.textContent = label(others[i]) + count(others[i]); });
       const el = d.querySelector("[data-cv-mine]");
@@ -336,8 +361,9 @@
     function keepPins(change) {
       const before = mine() || [];
       const list = change(before) || before;
-      list.forEach((p) => { if (p.on || v.first !== undefined) p.on = seen(v, p); });   // one whose first picture isn't known yet waits for it
+      list.forEach((p) => { if (p.held || p.on || v.first !== undefined) p.on = seen(v, p); delete p.held; });   // one whose first picture isn't known yet waits for it
       o.pins.set(v.view.id, list);
+      (v.view.holds || []).forEach((h) => { if (o.pins.get(h.id).length) o.pins.set(h.id, []); });   // a village's pins are this view's from now on
     }
     function startPlacing(move) {
       placing = { move, stop() { placing = null; box.classList.remove("is-placing"); drawPins(); const b = d.querySelector("[data-cv-add]"); if (b) b.focus(); } };
@@ -424,6 +450,7 @@
     hideOrShow();
     const came = arrive && numbers && doors.find((p) => p.door === arrive);   // through a door: that's where one stands now
     if (came) pick(came.id, true);
+    else if (spot && numbers && spots.some((p) => p.id === spot)) pick(spot, true);
     const select = d.querySelector("[data-cv-look]");
     if (select) select.addEventListener("change", () => { look = select.value; draw(d, v); d.querySelector("[data-cv-look]").focus(); });
   }
@@ -435,6 +462,6 @@
 
   window.CityView = {
     setup(options) { const { words, ...rest } = options || {}; Object.assign(o, rest); Object.assign(o.words, words); },
-    ready, has, views, label, files, open
+    ready, has, home, views, pins, label, files, open
   };
 })();
