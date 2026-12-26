@@ -211,7 +211,7 @@
   // (High-Gandew, a general): it shows as the glossary spells it, and in English when the glossary doesn't have it.
   const INSIDE = new Set([
     N_("Administration"), N_("Administration, library and contract room"), N_("Adventurer lounge"), N_("Adventurer lounge and quest boards"),
-    N_("Atrium"), N_("Badge repository"), N_("Badges"), N_("Bank"), N_("Bank and badges"), N_("Bathroom"), N_("Bedroom"), N_("Castle Gate"),
+    N_("Atrium"), N_("Badge repository"), N_("Badges"), N_("Bahyum village"), N_("Bank"), N_("Bank and badges"), N_("Bathroom"), N_("Bedroom"), N_("Castle Gate"),
     N_("Cleanup desk"), N_("Common area"), N_("Contract room"), N_("Dining room"), N_("Drinking parlor"), N_("Dungeons"), N_("First floor"), N_("King-maid's office"),
     N_("Kingdom and city officials"), N_("Kitchen"), N_("Laboratory"), N_("Library"), N_("Living room"), N_("Living room of the monarchy"),
     N_("Loan desk"), N_("Monarchy office"), N_("Prosperity Treaty"), N_("Quest boards"), N_("Research"), N_("Research and badge repository"),
@@ -249,11 +249,10 @@
     const cv = await cityViews();
     const el = document.querySelector("[data-cv-pinned]");
     if (!el || !cv) return;
-    const pins = store.state.campaign.cityPins;
-    const list = store.state.role === "dm" ? CV.views().filter((v) => (pins[v.id] || []).length)
+    const list = store.state.role === "dm" ? CV.views().filter((v) => CV.pins(v))
       .map((v) => Object.assign({ name: cv.title(v.of) + (CV.views(v.of).length > 1 || v.side !== "above" ? " · " + CV.label(v) : "") }, v))
       .sort((a, b) => a.name.localeCompare(b.name, VW.i18n.lang)) : [];
-    el.innerHTML = list.length ? `<p class="muted small">${__("Your pins:")}</p><p class="btn-row">${list.map((v) => `<button type="button" class="btn small" data-city-view="${esc(v.of)}" data-view="${esc(v.id)}">${esc(v.name)} (${pins[v.id].length})</button>`).join("")}</p>` : "";
+    el.innerHTML = list.length ? `<p class="muted small">${__("Your pins:")}</p><p class="btn-row">${list.map((v) => `<button type="button" class="btn small" data-city-view="${esc(v.of)}" data-view="${esc(v.id)}">${esc(v.name)} (${CV.pins(v)})</button>`).join("")}</p>` : "";
   }
   // The index of the city views (null when the deploy had none), with CityView told the names on the lore's map.
   let viewsP = null;
@@ -334,6 +333,7 @@
     const [data, w, cv] = await Promise.all([VW.content.data(), world(), cityViews()]);
     const s = store.state;
     s.mapRoute = s.mapRoute || { from: "Forway", to: "Sanbi" };
+    if (cv && CV.home(s.cityView)) s.cityView = CV.home(s.cityView);   // a village that's now in another place's view
     if (cv && !cv.list.some((v) => v.id === s.cityView)) s.cityView = cv.list.some((v) => v.id === "forway") ? "forway" : cv.list[0].id;
     const ps = places(data);
     const res = picked(data);

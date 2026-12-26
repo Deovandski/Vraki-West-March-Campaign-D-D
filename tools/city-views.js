@@ -17,10 +17,11 @@
    key a view has is kept as it is. When the lore site has none, there is no data/city-views/index.json, and the site doesn't
    offer City views. It never fails the build.
 
-   It writes its own index.json: { format, default, types: [{ id, name, filter }], views: [{ id, files }],
+   It writes its own index.json: { format, default, types: [{ id, name, filter }], views: [{ id, files, holds }],
    sides: [{ id, of, side, n, name, files }], bytes }. A side is a second view (sides/<id>.json there and here) of the place
    `of`; n and name are there when it's one floor of a building. A shared one has no `of`, but
-   towns: [{ of, from, door }]: the place, and the view and the door of it that lead in. */
+   towns: [{ of, from, door }]: the place, and the view and the door of it that lead in. `holds` is there when a view also
+   shows a village that has no view of its own (Bahyum's does): [{ id, spot }], the village and its spot in the view. */
 "use strict";
 const fs = require("fs");
 const path = require("path");
@@ -135,6 +136,12 @@ function closeDoors(all, skipped) {
     }
   }
   all.forEach((x) => x.towns && x.towns.sort((a, b) => (a.of < b.of ? -1 : 1)));
+  // Which villages are only a spot in another place's view.
+  const own = new Set(all.filter((x) => !x.folder).map((x) => x.id));
+  for (const x of all) {
+    const holds = x.folder ? [] : x.v.points.filter((p) => p.kind === "village" && isName(p.ref) && !own.has(p.ref)).map((p) => ({ id: p.ref, spot: p.id }));
+    if (holds.length) x.holds = holds;
+  }
   for (const { folder, v, files, changed, ...is } of all) {
     if (changed) files[`${folder}${is.id}.json`] = Buffer.from(JSON.stringify(v));
     for (const [file, data] of Object.entries(files)) {
