@@ -3,6 +3,10 @@
   "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage** (or **fish**: [Fishing](11%20-%20Fishing.md)), **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
   "t": "時間帯ごとに、各キャラクターは一つ選ぶ：**移動**、**見張り**、**休む**、**狩り／採集**（または**釣り**：[釣り](11%20-%20Fishing.md)）、**偵察**（サイナ、ウィンガ、ソレファリエスのような仲間と）、**修理**、**準備**（ナリジェル、シジルリング、罠）、あるいは**交流**（町で、またはほかの隊商と：物々交換、口説く、賭け、噂話、盗み）。移動は日中に行われるものとし、サークル数ですでに計算済みだ。"
  },
+ "111a540b6a6d": {
+  "en": "**Winga mail** flies faster than people: it flies **two road circles a day** (the lore's ruling): half the circles of the trip, rounded up, and never less than a day, whatever the party's pace. The answer takes as long again. Sanbi to Forway is 3 days, and 6 for an answer.",
+  "t": "**ウィンガ便**は人より速く飛ぶ：**1日に道のサークル2つ分**を飛ぶ（世界観の決まり）。日数は旅のサークル数の半分（端数は切り上げ）で、一行のペースに関係なく、1日より短くなることはない。返事にも同じだけかかる。サンビからフォーウェイまでは3日、返事が来るまでは6日。"
+ },
  "16c2ba8e971a": {
   "en": "Getting lost",
   "t": "道に迷う"
@@ -202,10 +206,6 @@
  "c62c3d9454a5": {
   "en": "12am–6am",
   "t": "0時〜6時"
- },
- "c869fef6290b": {
-  "en": "**Winga mail** flies faster than people: it arrives in about **half the days the trip would take by road** (the lore's ruling; a Winga flies about 130 km a day).",
-  "t": "**ウィンガ便**は人より速く飛ぶ：**道で行く日数の約半分**で届く（世界観の決まり。ウィンガは1日約130 km飛ぶ）。"
  },
  "d0d49d2915d8": {
   "en": "**Days = circles × the DM's pace (1, 2 or 3).** Forway to Sanbi, 6 circles: 6 days Fast, 12 Standard, 18 Slow.",

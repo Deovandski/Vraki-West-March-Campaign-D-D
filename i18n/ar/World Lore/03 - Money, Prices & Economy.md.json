@@ -63,6 +63,10 @@
   "en": "**What a day looks like:** a Gyut berry picker earns about **1 pearl per kg** (30–60 minutes of work). A newcomer working a 12-hour day might spend 5 pearls on dinner and cheap beer and save the rest: a hostel bed (about 10) takes nearly a whole day's pay. **Gyut** is what the pearl is anchored to: 1 pearl a kg.",
   "t": "**كيف يبدو اليوم:** يكسب جامع توت الغيوت نحو **1 بيرل لكل كغ** (30–60 دقيقة من العمل). قد ينفق قادم جديد يعمل 12 ساعة 5 بيرل على العشاء والجعة الرخيصة ويدّخر الباقي: فسرير في نُزُل (نحو 10) يلتهم أجر يوم كامل تقريبًا. و**الغيوت** هو ما تستند إليه قيمة البيرل: 1 بيرل لكل كغ."
  },
+ "402e45d202b0": {
+  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy once a Winga has flown to Forway and back to check it, about 6 days in Sanbi. Loans are available (rates differ for individuals and guilds): roughly 3% interest a day on 50 to 200 pearls, with Forway taking 70% of whatever you sell until it's paid. Let one go bad and your badge is flagged, your belongings are seized, and Forway takes 90% of everything you earn. Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
+  "t": "أي سفارة تصلح مصرفًا لك. تدفع فورواي نحو نصف بالمئة شهريًا على الكرات المودعة لديها، بلا رسوم ولا حدّ (كرات أقل معك ليسرقها قطّاع الطرق)؛ والمال المسحوب يصير جاهزًا في تلك السفارة بعد أن يطير وينغا إلى فورواي ويعود للتحقق منه، أي نحو 6 أيام في سانبي. والقروض متاحة (تختلف النسب للأفراد والنقابات): نحو 3% فائدة في اليوم على 50 إلى 200 بيرل، وتأخذ فورواي 70% من كل ما تبيعه حتى يُسدَّد القرض. وإن تعثّرت في السداد، وُضعت علامة على بطاقتك وصودرت ممتلكاتك وأخذت فورواي 90% من كل ما تكسبه. و**التخزين** في السفارة يوصل إلى أي سفارة أخرى — بطيء، لكنه آمن مكان لحفظ أغراضك."
+ },
  "41defc8c87ed": {
   "en": "**Writing**",
   "t": "**الكتابة**"
@@ -147,6 +151,10 @@
   "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath, Ganyrami, Cocona Island, Midridge): flora and fauna.",
   "t": "**منطقة فريئيش** (فريئيش، بلاد، سويت ليك، دلتاكروس، ترايانغل، صنديث، غانيرامي، جزيرة كوكونا، ميدريدج): النباتات والحيوانات."
  },
+ "99b0e9fcceb4": {
+  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again",
+  "t": "بريد الوينغا إلى أي سفارة: **1 بيرل** (بحجم بطاقة بريدية، وأقصى وزن 4 كرات بيرل)؛ ويقطع دائرتين من دوائر الطريق في اليوم (تُقرَّب الأيام إلى الأعلى، ولا تقل أبدًا عن يوم)، ويستغرق الرد المدة نفسها مرة أخرى"
+ },
  "9be133ff5aa9": {
   "en": "The treaty bans mass production of goods unless a region holds a **comparative advantage** granted by Forway (renewed every 5 years, with price ceilings and quotas). Forway sits in every region.",
   "t": "تحظر المعاهدة الإنتاج الضخم للبضائع ما لم تمتلك المنطقة **ميزة نسبية** تمنحها فورواي (تُجدَّد كل 5 سنوات، مع سقوف للأسعار وحصص). وفورواي موجودة في كل منطقة."
@@ -174,10 +182,6 @@
  "ae29a4aea1aa": {
   "en": "Guild registration: **1 sapphire**",
   "t": "تسجيل نقابة: **1 سافاير**"
- },
- "b2b7c51a7ce0": {
-  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds): roughly 3% interest a day on 50 to 200 pearls, with Forway taking 70% of whatever you sell until it's paid. Let one go bad and your badge is flagged, your belongings are seized, and Forway takes 90% of everything you earn. Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
-  "t": "أي سفارة تصلح مصرفًا لك. تدفع فورواي نحو نصف بالمئة شهريًا على الكرات المودعة لديها، بلا رسوم ولا حدّ (كرات أقل معك ليسرقها قطّاع الطرق)؛ والمال المسحوب يصير جاهزًا في تلك السفارة بعد نحو يومين. والقروض متاحة (تختلف النسب للأفراد والنقابات): نحو 3% فائدة في اليوم على 50 إلى 200 بيرل، وتأخذ فورواي 70% من كل ما تبيعه حتى يُسدَّد القرض. وإن تعثّرت في السداد، وُضعت علامة على بطاقتك وصودرت ممتلكاتك وأخذت فورواي 90% من كل ما تكسبه. و**التخزين** في السفارة يوصل إلى أي سفارة أخرى — بطيء، لكنه آمن مكان لحفظ أغراضك."
  },
  "b6c7534c4d65": {
   "en": "Hostel bed: ~10 · Cheap meal + beer: ~5 · Bread bowl (eat it, then give it to the poor): 0–2",
@@ -234,10 +238,6 @@
  "e1851a410692": {
   "en": "**Another shark** may take the debt over at a discount. Do that a few times and the sharks start to talk: it all becomes one debt that any of them collects.",
   "t": "قد يأخذ **مرابٍ آخر** الدين بخصم. افعل ذلك بضع مرات ويبدأ المرابون بالحديث فيما بينهم: فيصير كله دينًا واحدًا يحصّله أي منهم."
- },
- "e99fbccadfb0": {
-  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies there in about half the days of the road",
-  "t": "بريد الوينغا إلى أي سفارة: **1 بيرل** (بحجم بطاقة بريدية، وأقصى وزن 4 كرات بيرل)؛ ويطير إلى هناك في نحو نصف أيام الطريق"
  },
  "eef38c7fb2a7": {
   "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, and make it sound like no problem: 100 to 500 pearls, due in 30 days, at 4% a day around Sanbi, 4.5% around Tolerideme, 5% around Freeish and 5.5% around Gandew. It compounds. The debt is paid to a shark in the region it was taken in.",

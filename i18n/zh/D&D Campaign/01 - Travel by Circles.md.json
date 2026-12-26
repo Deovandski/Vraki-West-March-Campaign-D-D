@@ -3,6 +3,10 @@
   "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage** (or **fish**: [Fishing](11%20-%20Fishing.md)), **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
   "t": "每个时段，每个角色选一件事：**赶路**、**守夜**、**休息**、**打猎／采集**（或**钓鱼**：[钓鱼](11%20-%20Fishing.md)）、**侦察**（带着赛纳、温加或索雷法里斯之类的伙伴）、**修理**、**准备**（纳里凝胶、印戒、陷阱），或者**社交**（在镇上或和其他商队：以物易物、调情、赌博、八卦、偷东西）。默认赶路在白天进行；圈数已经把它算进去了。"
  },
+ "111a540b6a6d": {
+  "en": "**Winga mail** flies faster than people: it flies **two road circles a day** (the lore's ruling): half the circles of the trip, rounded up, and never less than a day, whatever the party's pace. The answer takes as long again. Sanbi to Forway is 3 days, and 6 for an answer.",
+  "t": "**温加邮件**飞得比人快：它**一天飞两个路圈**（世界观的裁定）：天数是全程圈数的一半，向上取整，最少一天，不管队伍走得多快。回信还要花同样长的时间。从桑比到福威要3天，等到回信要6天。"
+ },
  "16c2ba8e971a": {
   "en": "Getting lost",
   "t": "迷路"
@@ -202,10 +206,6 @@
  "c62c3d9454a5": {
   "en": "12am–6am",
   "t": "0点–6点"
- },
- "c869fef6290b": {
-  "en": "**Winga mail** flies faster than people: it arrives in about **half the days the trip would take by road** (the lore's ruling; a Winga flies about 130 km a day).",
-  "t": "**温加邮件**飞得比人快：大约只要**走陆路天数的一半**就能送到（世界观的裁定；温加一天能飞约130公里）。"
  },
  "d0d49d2915d8": {
   "en": "**Days = circles × the DM's pace (1, 2 or 3).** Forway to Sanbi, 6 circles: 6 days Fast, 12 Standard, 18 Slow.",
