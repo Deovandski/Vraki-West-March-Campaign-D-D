@@ -207,7 +207,8 @@
     "tribe-hut": N_("Tribe hut"), camp: N_("Camp"), inn: N_("Inn"), gate: N_("Gate"), trader: N_("Trader"), restaurant: N_("Restaurant"),
     embassy: N_("Embassy"), scientist: N_("Scientist"), lighthouse: N_("Lighthouse"), home: N_("A home"), "food-stall": N_("Food stall"), tailor: N_("Tailor"), stairs: N_("Stairs"), elevator: N_("Elevator")
   };
-  // The rooms, floors and spots inside a building, as Vraki Atlas spells them, so they can be translated. One that isn't here shows in English.
+  // The rooms, floors and spots inside a building, as Vraki Atlas spells them, so they can be translated. One that isn't here is a name
+  // (High-Gandew, a general): it shows as the glossary spells it, and in English when the glossary doesn't have it.
   const INSIDE = new Set([
     N_("Administration"), N_("Administration, library and contract room"), N_("Adventurer lounge"), N_("Adventurer lounge and quest boards"),
     N_("Atrium"), N_("Badge repository"), N_("Badges"), N_("Bank"), N_("Bank and badges"), N_("Bathroom"), N_("Bedroom"), N_("Castle Gate"),
@@ -269,7 +270,7 @@
         };
         CV.setup({
           name, title, way: wayOut, viewer: viewerText(), kind: (k) => (SPOTS[k] ? __(SPOTS[k]) : k.replace(/-/g, " ")),
-          say: (text) => (INSIDE.has(text) ? __(text) : text),
+          say: (text) => (INSIDE.has(text) ? __(text) : nm(text)),
           // Forway's embassy is the lowest floors of its palace, so that view is called what the map calls the palace.
           view: (v) => (v.id === "forway-palace" && by.has("forway-forway-castle") ? name("forway-forway-castle") : ""),
           pins: DM_PINS,
