@@ -212,9 +212,9 @@
   const INSIDE = new Set([
     N_("Administration"), N_("Administration, library and contract room"), N_("Adventurer lounge"), N_("Adventurer lounge and quest boards"),
     N_("Atrium"), N_("Badge repository"), N_("Badges"), N_("Bank"), N_("Bank and badges"), N_("Bathroom"), N_("Bedroom"), N_("Castle Gate"),
-    N_("Common area"), N_("Contract room"), N_("Dining room"), N_("Drinking parlor"), N_("Dungeons"), N_("First floor"), N_("King-maid's office"),
+    N_("Cleanup desk"), N_("Common area"), N_("Contract room"), N_("Dining room"), N_("Drinking parlor"), N_("Dungeons"), N_("First floor"), N_("King-maid's office"),
     N_("Kingdom and city officials"), N_("Kitchen"), N_("Laboratory"), N_("Library"), N_("Living room"), N_("Living room of the monarchy"),
-    N_("Monarchy office"), N_("Prosperity Treaty"), N_("Quest boards"), N_("Research"), N_("Research and badge repository"),
+    N_("Loan desk"), N_("Monarchy office"), N_("Prosperity Treaty"), N_("Quest boards"), N_("Research"), N_("Research and badge repository"),
     N_("Sapphire adventurers"), N_("Second floor"), N_("South Tower"), N_("South Tower, third floor"), N_("Southeast Tower"), N_("Southwest Tower"),
     N_("Storage"), N_("The general's room"), N_("Upper atrium"), N_("Winga mail"), N_("Winga rest")
   ]);
