@@ -31,6 +31,10 @@
   "en": "Each day has four shifts. Roll the event die on Graveyard and Night: {a}. An encounter comes on 1 up to the circle's danger level (1 Low, 2 Watch out, 3 High, from the map), a sign on the next number.",
   "t": "لكل يوم أربع ورديات. ارمِ نرد الحدث في آخر الليل والليل: {a}. تأتي مواجهة على 1 وحتى مستوى خطر الدائرة (1 منخفض، 2 احذر، 3 مرتفع، من الخريطة)، وعلامة على الرقم التالي."
  },
+ "01d659bd3d35": {
+  "en": "Floor",
+  "t": "طابق"
+ },
  "02a8fbdc764c": {
   "en": "Remove this adventurer?",
   "t": "إزالة هذا المغامر؟"
@@ -183,6 +187,10 @@
   "en": "<b>Travel by circles:</b> count the circles on the travel map (Forway to Sanbi is 6); each is 1, 2 or 3 days.",
   "t": "<b>السفر بالدوائر:</b> عُدّ الدوائر على خريطة السفر (من فورواي إلى سانبي 6)؛ كل دائرة 1 أو 2 أو 3 أيام."
  },
+ "0e705ce6a980": {
+  "en": "Administration",
+  "t": "الإدارة"
+ },
  "0fd9acf1a8ab": {
   "en": "See where Vraki started",
   "t": "شاهد أين بدأ فراكي"
@@ -230,6 +238,10 @@
  "13b3f1e4b9af": {
   "en": "Everyone on tonight's expedition. HP and conditions here are the same ones the travel planner's fights use, so damage you deal there shows up here.",
   "t": "كل المشاركين في بعثة الليلة. نقاط HP والحالات هنا هي نفسها التي تستخدمها معارك مخطط السفر، فالضرر الذي تُلحقه هناك يظهر هنا."
+ },
+ "13d9f9941163": {
+  "en": "Living room of the monarchy",
+  "t": "غرفة معيشة الملكية"
  },
  "142d16b737f2": {
   "en": "Spoiler warning: the lore pages and the DM pages reveal secrets of the world, including some from unreleased story notes.",
@@ -283,6 +295,10 @@
   "en": "Circles on the map",
   "t": "الدوائر على الخريطة"
  },
+ "1a72561fe9b9": {
+  "en": "Winga mail",
+  "t": "بريد الوينغا"
+ },
  "1ab5f5545c88": {
   "en": "Travel map",
   "t": "خريطة السفر"
@@ -307,6 +323,10 @@
   "en": "On the <b>Campaign</b> page: name it, set the in-world date, choose what sets the Castle Mood (the in-world date, the real date or you), and start the Heat and faction reputation.",
   "t": "في صفحة <b>الحملة</b>: سمّها، وحدّد التاريخ داخل العالم، واختر ما يحدد مزاج القلعة (التاريخ داخل العالم أو التاريخ الحقيقي أو أنت)، وابدأ درجة الملاحقة والسمعة لدى الفصائل."
  },
+ "1d3965a785a0": {
+  "en": "Storage",
+  "t": "المخزن"
+ },
  "1d8ba5b7ff76": {
   "en": "Roll an offer",
   "t": "ارمِ عرضًا"
@@ -326,6 +346,10 @@
  "1f1720151661": {
   "en": "All",
   "t": "الكل"
+ },
+ "1f3ba1b41da7": {
+  "en": "Common area",
+  "t": "المنطقة المشتركة"
  },
  "1f58569fd6fe": {
   "en": "AC and HP from the 5e {block}",
@@ -350,6 +374,10 @@
  "216f310d1d34": {
   "en": "Back to the site",
   "t": "العودة إلى الموقع"
+ },
+ "217299883898": {
+  "en": "Underground: {name}",
+  "t": "تحت الأرض: {name}"
  },
  "2198adb3a104": {
   "en": "Patrol:",
@@ -402,6 +430,10 @@
  "25ce3db28b5a": {
   "en": "Raise Heat",
   "t": "ارفع درجة الملاحقة"
+ },
+ "2614cce081cc": {
+  "en": "Castle Gate",
+  "t": "بوابة القلعة"
  },
  "264ed5fa86cc": {
   "en": "A paper copy of this trip, so you can run it without the site. Use your browser's print window to print it or choose <b>Save as PDF</b>.",
@@ -542,6 +574,10 @@
  "2da0d506129b": {
   "en": "{n} pearl",
   "t": "{n} بيرل"
+ },
+ "2dd08711852a": {
+  "en": "Kitchen",
+  "t": "المطبخ"
  },
  "2e09686f643b": {
   "en": "How many owe revival debt",
@@ -763,6 +799,10 @@
   "en": "My West March",
   "t": "ويست مارش الخاصة بي"
  },
+ "3bf4c970baa7": {
+  "en": "Kingdom and city officials",
+  "t": "مسؤولو الممالك والمدن"
+ },
  "3c2331204fc7": {
   "en": "Open the view",
   "t": "افتح المشهد"
@@ -790,6 +830,10 @@
  "3d24c308ae06": {
   "en": "Pick a people: mixed-blood human, Darfaries, Wozefaries, Cruro and more. There are no elves or dwarves.",
   "t": "اختر شعبًا: إنسان مختلط الدم، دارفاريس، ووزيفاريس، كرورو وغيرهم. لا يوجد إلف ولا أقزام."
+ },
+ "3d2e703207d9": {
+  "en": "Living room",
+  "t": "غرفة المعيشة"
  },
  "3db793492aa6": {
   "en": "balls at a drop point",
@@ -883,6 +927,10 @@
   "en": "Maps & handouts",
   "t": "الخرائط والمطبوعات"
  },
+ "45c3efb6ebe1": {
+  "en": "Elevator",
+  "t": "المصعد"
+ },
  "45f17a133098": {
   "en": "They look wrong: bigger, patchy, lopsided. Hash. One of them is huge, a legend.",
   "t": "منظرها غير طبيعي: أكبر، شعرها متقطع، أجسامها غير متناظرة. إنها هاش. وواحدة منها ضخمة، أسطورة."
@@ -894,6 +942,10 @@
  "45f98c37c515": {
   "en": "Length",
   "t": "الطول"
+ },
+ "464b6c6d33e9": {
+  "en": "Contract room",
+  "t": "قاعة العقود"
  },
  "46b2d525a804": {
   "en": "Hidden from players.",
@@ -918,6 +970,10 @@
  "489104bd9f31": {
   "en": "Days per circle, all circles",
   "t": "أيام لكل دائرة، لكل الدوائر"
+ },
+ "48bae55345c2": {
+  "en": "Bathroom",
+  "t": "الحمّام"
  },
  "493e4e56c9dd": {
   "en": "Your name is <b>NAME PLACE GUILD</b>. Starting money: class gear plus {a} × 10 pearls. Roll {b} for starting debt.",
@@ -975,6 +1031,14 @@
   "en": "Count circles from the map",
   "t": "عُدّ الدوائر من الخريطة"
  },
+ "4d5e89a9e7be": {
+  "en": "Southwest Tower",
+  "t": "البرج الجنوبي الغربي"
+ },
+ "4d8613e86285": {
+  "en": "Drinking parlor",
+  "t": "صالون الشرب"
+ },
  "4d8e3b8b674d": {
   "en": "“{text}”",
   "t": "«{text}»"
@@ -986,6 +1050,10 @@
  "4d999db4f9eb": {
   "en": "Next turn",
   "t": "الدور التالي"
+ },
+ "4db1bfc555be": {
+  "en": "King-maid's office",
+  "t": "مكتب الخادمة الملكية"
  },
  "4dc62dd49100": {
   "en": "{days} if they come back the same way",
@@ -1034,6 +1102,10 @@
  "50117964066e": {
   "en": "Temp",
   "t": "مؤقتة"
+ },
+ "50731c66154c": {
+  "en": "Southeast Tower",
+  "t": "البرج الجنوبي الشرقي"
  },
  "50fb3baa2900": {
   "en": "no offer at departure",
@@ -1135,6 +1207,10 @@
   "en": "Tip: any roll written in the rules, like 2d6+3, is a button. Tap it to roll.",
   "t": "تلميح: أي رمية مكتوبة في القواعد، مثل 2d6+3، هي زر. اضغطها لترمي."
  },
+ "55c7322a1077": {
+  "en": "First floor",
+  "t": "الطابق الأول"
+ },
  "55f089dc517e": {
   "en": "Open the full-size file",
   "t": "افتح الملف بالحجم الكامل"
@@ -1142,6 +1218,10 @@
  "560bcc2bcec8": {
   "en": "Fast",
   "t": "سريعة"
+ },
+ "5620b1518239": {
+  "en": "Monarchy office",
+  "t": "مكتب الملكية"
  },
  "56bf8e5830f6": {
   "en": "Add a custom foe",
@@ -1327,6 +1407,10 @@
   "en": "Picture",
   "t": "صورة"
  },
+ "6105b76639c2": {
+  "en": "Dungeons",
+  "t": "الزنزانات"
+ },
  "610fabafc2be": {
   "en": "slow",
   "t": "بطيئة"
@@ -1487,6 +1571,10 @@
   "en": "Sign of: {what}",
   "t": "علامة على: {what}"
  },
+ "6bb4506fcc39": {
+  "en": "The general here: {name}",
+  "t": "الجنرال هنا: {name}"
+ },
  "6bf417e84947": {
   "en": "Search",
   "t": "بحث"
@@ -1510,6 +1598,10 @@
  "6ef2337c6cdc": {
   "en": "Load this save file? It replaces what's saved in this browser now.",
   "t": "تحميل ملف الحفظ هذا؟ سيحل محل ما هو محفوظ في هذا المتصفح الآن."
+ },
+ "6f0b3dc9e950": {
+  "en": "Floor {n}: {name}",
+  "t": "الطابق {n}: {name}"
  },
  "6f2cb5727653": {
   "en": "Event: nothing",
@@ -1599,6 +1691,10 @@
   "en": "The repo on GitHub",
   "t": "المستودع على GitHub"
  },
+ "73802a2afc4c": {
+  "en": "Library",
+  "t": "المكتبة"
+ },
  "73ae6dd8fbbc": {
   "en": ", ",
   "t": "، "
@@ -1610,6 +1706,10 @@
  "758f3a5a53e7": {
   "en": "Damage taken",
   "t": "الضرر المتلقى"
+ },
+ "75988d828630": {
+  "en": "Dining room",
+  "t": "غرفة الطعام"
  },
  "766a2b41f2b3": {
   "en": "Places to sleep",
@@ -1643,6 +1743,10 @@
   "en": "{n} sapphires",
   "t": "{n} سافاير"
  },
+ "785b7838cb53": {
+  "en": "Adventurer lounge",
+  "t": "صالة المغامرين"
+ },
  "786b6e3e5665": {
   "en": "Open the menu",
   "t": "افتح القائمة"
@@ -1675,6 +1779,14 @@
   "en": "Pick Player or DM above for a step-by-step guide, or:",
   "t": "اختر «لاعب» أو «مدير اللعبة» في الأعلى لدليل خطوة بخطوة، أو:"
  },
+ "7b3069719953": {
+  "en": "The general's room",
+  "t": "غرفة الجنرال"
+ },
+ "7b5ea3940fd2": {
+  "en": "Doors",
+  "t": "الأبواب"
+ },
  "7ba4173f8de3": {
   "en": "Pick two different places.",
   "t": "اختر مكانين مختلفين."
@@ -1690,6 +1802,10 @@
  "7c3240bef1f4": {
   "en": "Campaign",
   "t": "الحملة"
+ },
+ "7ca3d964126d": {
+  "en": "Administration, library and contract room",
+  "t": "الإدارة والمكتبة وقاعة العقود"
  },
  "7cb8eafbfd67": {
   "en": "From the <a href=\"{url}\">Interactive World Map</a>: the World Lore’s fares, ways to travel and nights on the road (Economy › Travel). It counts a circle as one day; the DM’s pace knob turns that into 2 or 3. Proposed numbers wait on the author.",
@@ -1766,6 +1882,10 @@
  "816311dcd351": {
   "en": "Sign or omen",
   "t": "علامة أو نذير"
+ },
+ "81698bebe631": {
+  "en": "Second floor",
+  "t": "الطابق الثاني"
  },
  "816f9b000582": {
   "en": "Death, revival and debt, and how factions remember the party.",
@@ -1911,9 +2031,17 @@
   "en": "goods from the cargo",
   "t": "بضائع من الحمولة"
  },
+ "8a0097940ef5": {
+  "en": "Research",
+  "t": "الأبحاث"
+ },
  "8a4723e16ac4": {
   "en": "Show my pins",
   "t": "أظهر دبابيسي"
+ },
+ "8ab3d4b89681": {
+  "en": "South Tower",
+  "t": "البرج الجنوبي"
  },
  "8acc003f9a4a": {
   "en": "Trip {n}",
@@ -1967,6 +2095,10 @@
   "en": "Replace the creatures here with the ones from this entry?",
   "t": "استبدال المخلوقات هنا بمخلوقات هذا المدخل؟"
  },
+ "8dc18c43ef99": {
+  "en": "Winga rest",
+  "t": "استراحة الوينغا"
+ },
  "8dd63043aa5a": {
   "en": "Cargo value",
   "t": "قيمة الحمولة"
@@ -1995,6 +2127,10 @@
   "en": "Zoom in",
   "t": "تكبير"
  },
+ "905c353bb599": {
+  "en": "Upper atrium",
+  "t": "البهو العلوي"
+ },
  "90b030f351e7": {
   "en": "New trip",
   "t": "رحلة جديدة"
@@ -2002,6 +2138,10 @@
  "90d831b409fe": {
   "en": "Sometimes",
   "t": "أحيانًا"
+ },
+ "90df982f19d2": {
+  "en": "Laboratory",
+  "t": "المختبر"
  },
  "91329920c016": {
   "en": "The travel map has circles drawn along its routes. Count the circles to where you're going. Each circle is 1, 2 or 3 days, and the DM picks which.",
@@ -2131,6 +2271,10 @@
   "en": "{n} circle",
   "t": "{n} دائرة"
  },
+ "99bc91d3e4a0": {
+  "en": "Bank and badges",
+  "t": "البنك والبطاقات"
+ },
  "9b4e0b16c00f": {
   "en": "Close the dice tray",
   "t": "أغلق صينية النرد"
@@ -2167,6 +2311,10 @@
   "en": "Revived at an embassy",
   "t": "أُحيي في سفارة"
  },
+ "9edcbbadf67b": {
+  "en": "Tower",
+  "t": "برج"
+ },
  "9edeb5a94c95": {
   "en": "{month} {day}, {year} A.G.",
   "t": "{day} {month}، {year} A.G."
@@ -2187,6 +2335,10 @@
   "en": "Get to know the world",
   "t": "تعرّف إلى العالم"
  },
+ "9fc8737a6a3d": {
+  "en": "Atrium",
+  "t": "البهو"
+ },
  "9ff8839750c0": {
   "en": "Body on ice",
   "t": "الجثة في الثلج"
@@ -2198,6 +2350,10 @@
  "a05a66c186c3": {
   "en": "Payment (d6)",
   "t": "الدفع (d6)"
+ },
+ "a0bc50cbf064": {
+  "en": "Staff only",
+  "t": "للعاملين فقط"
  },
  "a0c34b506624": {
   "en": "Skim the world at a glance if you don't know the series.",
@@ -2427,6 +2583,10 @@
   "en": "Your progress stays here",
   "t": "تقدّمك يبقى هنا"
  },
+ "ad5df0349def": {
+  "en": "Castle grounds",
+  "t": "أراضي القلعة"
+ },
  "ad96b02855bd": {
   "en": "What each faction wants",
   "t": "ما يريده كل فصيل"
@@ -2434,6 +2594,10 @@
  "adab8dadcb78": {
   "en": "Notes",
   "t": "ملاحظات"
+ },
+ "adf09cffea6c": {
+  "en": "Bedroom",
+  "t": "غرفة النوم"
  },
  "ae12bde7f751": {
   "en": "{n} more in DM pages; switch to DM mode to see them.",
@@ -2506,6 +2670,10 @@
  "b4c85155890f": {
   "en": "Save the sharp map for offline zooming (2 MB)",
   "t": "احفظ الخريطة الواضحة للتكبير دون اتصال (2 MB)"
+ },
+ "b4eb5a9729c2": {
+  "en": "Adventurer lounge and quest boards",
+  "t": "صالة المغامرين ولوحات المهام"
  },
  "b500b49cd575": {
   "en": "{n} circles",
@@ -2611,6 +2779,10 @@
   "en": "Market",
   "t": "سوق"
  },
+ "bc04bc57d34b": {
+  "en": "Badge needed",
+  "t": "يلزم إبراز بطاقة"
+ },
  "bc14ce1f16c1": {
   "en": "{n} nari stones",
   "t": "{n} أحجار ناري"
@@ -2626,6 +2798,10 @@
  "bd7001db87e7": {
   "en": "Who was on watch, what they did, loot, consequences…",
   "t": "من كان في الحراسة، وماذا فعلوا، والغنائم، والعواقب…"
+ },
+ "be8feb68c077": {
+  "en": "Citizens only",
+  "t": "للمواطنين فقط"
  },
  "bea1c7ab1372": {
   "en": "Set up",
@@ -2778,6 +2954,10 @@
  "c64a87a0529d": {
   "en": "Amethysts",
   "t": "أميثيست"
+ },
+ "c66a4d292982": {
+  "en": "Badge repository",
+  "t": "مستودع البطاقات"
  },
  "c6837eac3171": {
   "en": "Tribe hut",
@@ -3039,6 +3219,10 @@
   "en": "Secrets & danger",
   "t": "الأسرار والمخاطر"
  },
+ "d94de62baf86": {
+  "en": "Floors",
+  "t": "الطوابق"
+ },
  "d962170decf4": {
   "en": "Open each shift in the travel planner to run it: creatures, HP, initiative and notes.",
   "t": "افتح كل وردية في مخطط السفر لإدارتها: المخلوقات ونقاط HP والمبادرة والملاحظات."
@@ -3058,6 +3242,10 @@
  "dbdd22cf4b3a": {
   "en": "No entries yet.",
   "t": "لا قيود بعد."
+ },
+ "dc0256ed9853": {
+  "en": "Invited guests only",
+  "t": "للمدعوين فقط"
  },
  "dc606b9ae038": {
   "en": "Cargo (d8)",
@@ -3111,6 +3299,10 @@
   "en": "How it works",
   "t": "كيف تجري الأمور"
  },
+ "e0a0d4c5cd07": {
+  "en": "Research and badge repository",
+  "t": "الأبحاث ومستودع البطاقات"
+ },
  "e0a9fe9472b5": {
   "en": "Pick any class (magic is soul energy science) and a background.",
   "t": "اختر أي فئة (السحر هنا علم طاقة الروح) وخلفية."
@@ -3138,6 +3330,10 @@
  "e215abe6da2e": {
   "en": "Rolls from <a href=\"{url}\">The Inside Job</a>. The Deal roll stays secret: only you see this page.",
   "t": "رميات من <a href=\"{url}\">العمل من الداخل</a>. رمية الصفقة تبقى سرية: أنت وحدك ترى هذه الصفحة."
+ },
+ "e2c03ea77d77": {
+  "en": "Closed",
+  "t": "مغلق"
  },
  "e2c04f102a8f": {
   "en": "HP now / notes",
@@ -3207,6 +3403,10 @@
   "en": "Move",
   "t": "نقل"
  },
+ "e750a0d5f8b9": {
+  "en": "Sapphire adventurers",
+  "t": "مغامرو السافاير"
+ },
  "e75220723f0c": {
   "en": "standard",
   "t": "عادية"
@@ -3271,6 +3471,10 @@
   "en": "Player 101",
   "t": "دليل اللاعب"
  },
+ "ecfef87a9f2f": {
+  "en": "Prosperity Treaty",
+  "t": "معاهدة الرخاء"
+ },
  "ed4a38fe9259": {
   "en": "DM",
   "t": "مدير اللعبة"
@@ -3299,6 +3503,10 @@
   "en": "Couldn’t share it here. The address is {url}",
   "t": "تعذّرت المشاركة هنا. العنوان هو {url}"
  },
+ "ef4f1ab5b38a": {
+  "en": "South Tower, third floor",
+  "t": "البرج الجنوبي، الطابق الثالث"
+ },
  "ef6a55c5abea": {
   "en": "About this website",
   "t": "عن هذا الموقع"
@@ -3310,6 +3518,10 @@
  "f062360efb26": {
   "en": "From outside",
   "t": "من الخارج"
+ },
+ "f0a6e1c8c695": {
+  "en": "Rooms",
+  "t": "الغرف"
  },
  "f15bf9cfbba9": {
   "en": "Often",
@@ -3454,6 +3666,10 @@
  "fbea82286f78": {
   "en": "Rolled twice: (1) {a} (2) {b}",
   "t": "رُمي مرتين: (1) {a} (2) {b}"
+ },
+ "fc182818718c": {
+  "en": "Bank",
+  "t": "البنك"
  },
  "fcc20146dd3d": {
   "en": "Site",

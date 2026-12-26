@@ -31,6 +31,10 @@
   "en": "Each day has four shifts. Roll the event die on Graveyard and Night: {a}. An encounter comes on 1 up to the circle's danger level (1 Low, 2 Watch out, 3 High, from the map), a sign on the next number.",
   "t": "Cada dia tem quatro turnos. Role o dado de evento na Madrugada e na Noite: {a}. Um encontro acontece de 1 até o nível de perigo do círculo (1 Baixo, 2 Atenção, 3 Alto, do mapa), e um sinal no número seguinte."
  },
+ "01d659bd3d35": {
+  "en": "Floor",
+  "t": "Andar"
+ },
  "02a8fbdc764c": {
   "en": "Remove this adventurer?",
   "t": "Remover este aventureiro?"
@@ -183,6 +187,10 @@
   "en": "<b>Travel by circles:</b> count the circles on the travel map (Forway to Sanbi is 6); each is 1, 2 or 3 days.",
   "t": "<b>Viagem por círculos:</b> conte os círculos no mapa de viagem (de Forway a Sanbi são 6); cada um vale 1, 2 ou 3 dias."
  },
+ "0e705ce6a980": {
+  "en": "Administration",
+  "t": "Administração"
+ },
  "0fd9acf1a8ab": {
   "en": "See where Vraki started",
   "t": "Veja onde Vraki começou"
@@ -230,6 +238,10 @@
  "13b3f1e4b9af": {
   "en": "Everyone on tonight's expedition. HP and conditions here are the same ones the travel planner's fights use, so damage you deal there shows up here.",
   "t": "Todos da expedição desta noite. Os HP e as condições daqui são os mesmos que as lutas do planejador de viagens usam, então o dano que você causa lá aparece aqui."
+ },
+ "13d9f9941163": {
+  "en": "Living room of the monarchy",
+  "t": "Sala de estar da monarquia"
  },
  "142d16b737f2": {
   "en": "Spoiler warning: the lore pages and the DM pages reveal secrets of the world, including some from unreleased story notes.",
@@ -283,6 +295,10 @@
   "en": "Circles on the map",
   "t": "Círculos no mapa"
  },
+ "1a72561fe9b9": {
+  "en": "Winga mail",
+  "t": "Correio Winga"
+ },
  "1ab5f5545c88": {
   "en": "Travel map",
   "t": "Mapa de viagem"
@@ -307,6 +323,10 @@
   "en": "On the <b>Campaign</b> page: name it, set the in-world date, choose what sets the Castle Mood (the in-world date, the real date or you), and start the Heat and faction reputation.",
   "t": "Na página <b>Campanha</b>: dê um nome, defina a data no mundo, escolha o que define o Humor do Castelo (a data no mundo, a data real ou você) e comece a Suspeita e a reputação com as facções."
  },
+ "1d3965a785a0": {
+  "en": "Storage",
+  "t": "Depósito"
+ },
  "1d8ba5b7ff76": {
   "en": "Roll an offer",
   "t": "Rolar uma oferta"
@@ -326,6 +346,10 @@
  "1f1720151661": {
   "en": "All",
   "t": "Todos"
+ },
+ "1f3ba1b41da7": {
+  "en": "Common area",
+  "t": "Área comum"
  },
  "1f58569fd6fe": {
   "en": "AC and HP from the 5e {block}",
@@ -350,6 +374,10 @@
  "216f310d1d34": {
   "en": "Back to the site",
   "t": "Voltar ao site"
+ },
+ "217299883898": {
+  "en": "Underground: {name}",
+  "t": "Subsolo: {name}"
  },
  "2198adb3a104": {
   "en": "Patrol:",
@@ -402,6 +430,10 @@
  "25ce3db28b5a": {
   "en": "Raise Heat",
   "t": "Aumentar a Suspeita"
+ },
+ "2614cce081cc": {
+  "en": "Castle Gate",
+  "t": "Portão do Castelo"
  },
  "264ed5fa86cc": {
   "en": "A paper copy of this trip, so you can run it without the site. Use your browser's print window to print it or choose <b>Save as PDF</b>.",
@@ -542,6 +574,10 @@
  "2da0d506129b": {
   "en": "{n} pearl",
   "t": "{n} pearl"
+ },
+ "2dd08711852a": {
+  "en": "Kitchen",
+  "t": "Cozinha"
  },
  "2e09686f643b": {
   "en": "How many owe revival debt",
@@ -763,6 +799,10 @@
   "en": "My West March",
   "t": "Minha West March"
  },
+ "3bf4c970baa7": {
+  "en": "Kingdom and city officials",
+  "t": "Oficiais de reinos e cidades"
+ },
  "3c2331204fc7": {
   "en": "Open the view",
   "t": "Abrir a vista"
@@ -790,6 +830,10 @@
  "3d24c308ae06": {
   "en": "Pick a people: mixed-blood human, Darfaries, Wozefaries, Cruro and more. There are no elves or dwarves.",
   "t": "Escolha um povo: humano de sangue misto, Darfaries, Wozefaries, Cruro e outros. Não há elfos nem anões."
+ },
+ "3d2e703207d9": {
+  "en": "Living room",
+  "t": "Sala de estar"
  },
  "3db793492aa6": {
   "en": "balls at a drop point",
@@ -883,6 +927,10 @@
   "en": "Maps & handouts",
   "t": "Mapas e materiais"
  },
+ "45c3efb6ebe1": {
+  "en": "Elevator",
+  "t": "Elevador"
+ },
  "45f17a133098": {
   "en": "They look wrong: bigger, patchy, lopsided. Hash. One of them is huge, a legend.",
   "t": "Eles parecem errados: maiores, com pelo falhado, tortos. Hash. Um deles é enorme, uma lenda."
@@ -894,6 +942,10 @@
  "45f98c37c515": {
   "en": "Length",
   "t": "Duração"
+ },
+ "464b6c6d33e9": {
+  "en": "Contract room",
+  "t": "Sala de contratos"
  },
  "46b2d525a804": {
   "en": "Hidden from players.",
@@ -918,6 +970,10 @@
  "489104bd9f31": {
   "en": "Days per circle, all circles",
   "t": "Dias por círculo, todos os círculos"
+ },
+ "48bae55345c2": {
+  "en": "Bathroom",
+  "t": "Banheiro"
  },
  "493e4e56c9dd": {
   "en": "Your name is <b>NAME PLACE GUILD</b>. Starting money: class gear plus {a} × 10 pearls. Roll {b} for starting debt.",
@@ -975,6 +1031,14 @@
   "en": "Count circles from the map",
   "t": "Contar os círculos pelo mapa"
  },
+ "4d5e89a9e7be": {
+  "en": "Southwest Tower",
+  "t": "Torre Sudoeste"
+ },
+ "4d8613e86285": {
+  "en": "Drinking parlor",
+  "t": "Sala de bebidas"
+ },
  "4d8e3b8b674d": {
   "en": "“{text}”",
   "t": "“{text}”"
@@ -986,6 +1050,10 @@
  "4d999db4f9eb": {
   "en": "Next turn",
   "t": "Próximo turno"
+ },
+ "4db1bfc555be": {
+  "en": "King-maid's office",
+  "t": "Escritório da king-maid"
  },
  "4dc62dd49100": {
   "en": "{days} if they come back the same way",
@@ -1034,6 +1102,10 @@
  "50117964066e": {
   "en": "Temp",
   "t": "Temp."
+ },
+ "50731c66154c": {
+  "en": "Southeast Tower",
+  "t": "Torre Sudeste"
  },
  "50fb3baa2900": {
   "en": "no offer at departure",
@@ -1135,6 +1207,10 @@
   "en": "Tip: any roll written in the rules, like 2d6+3, is a button. Tap it to roll.",
   "t": "Dica: qualquer rolagem escrita nas regras, como 2d6+3, é um botão. Toque para rolar."
  },
+ "55c7322a1077": {
+  "en": "First floor",
+  "t": "Primeiro andar"
+ },
  "55f089dc517e": {
   "en": "Open the full-size file",
   "t": "Abrir o arquivo em tamanho real"
@@ -1142,6 +1218,10 @@
  "560bcc2bcec8": {
   "en": "Fast",
   "t": "Rápido"
+ },
+ "5620b1518239": {
+  "en": "Monarchy office",
+  "t": "Escritório da monarquia"
  },
  "56bf8e5830f6": {
   "en": "Add a custom foe",
@@ -1327,6 +1407,10 @@
   "en": "Picture",
   "t": "Imagem"
  },
+ "6105b76639c2": {
+  "en": "Dungeons",
+  "t": "Masmorras"
+ },
  "610fabafc2be": {
   "en": "slow",
   "t": "lento"
@@ -1487,6 +1571,10 @@
   "en": "Sign of: {what}",
   "t": "Sinal de: {what}"
  },
+ "6bb4506fcc39": {
+  "en": "The general here: {name}",
+  "t": "O general daqui: {name}"
+ },
  "6bf417e84947": {
   "en": "Search",
   "t": "Buscar"
@@ -1510,6 +1598,10 @@
  "6ef2337c6cdc": {
   "en": "Load this save file? It replaces what's saved in this browser now.",
   "t": "Carregar este arquivo de salvamento? Ele substitui o que está salvo neste navegador agora."
+ },
+ "6f0b3dc9e950": {
+  "en": "Floor {n}: {name}",
+  "t": "Andar {n}: {name}"
  },
  "6f2cb5727653": {
   "en": "Event: nothing",
@@ -1599,6 +1691,10 @@
   "en": "The repo on GitHub",
   "t": "O repositório no GitHub"
  },
+ "73802a2afc4c": {
+  "en": "Library",
+  "t": "Biblioteca"
+ },
  "73ae6dd8fbbc": {
   "en": ", ",
   "t": ", "
@@ -1610,6 +1706,10 @@
  "758f3a5a53e7": {
   "en": "Damage taken",
   "t": "Dano sofrido"
+ },
+ "75988d828630": {
+  "en": "Dining room",
+  "t": "Sala de jantar"
  },
  "766a2b41f2b3": {
   "en": "Places to sleep",
@@ -1643,6 +1743,10 @@
   "en": "{n} sapphires",
   "t": "{n} sapphires"
  },
+ "785b7838cb53": {
+  "en": "Adventurer lounge",
+  "t": "Salão dos aventureiros"
+ },
  "786b6e3e5665": {
   "en": "Open the menu",
   "t": "Abrir o menu"
@@ -1675,6 +1779,14 @@
   "en": "Pick Player or DM above for a step-by-step guide, or:",
   "t": "Escolha Jogador ou Mestre acima para um guia passo a passo, ou:"
  },
+ "7b3069719953": {
+  "en": "The general's room",
+  "t": "A sala do general"
+ },
+ "7b5ea3940fd2": {
+  "en": "Doors",
+  "t": "Portas"
+ },
  "7ba4173f8de3": {
   "en": "Pick two different places.",
   "t": "Escolha dois lugares diferentes."
@@ -1690,6 +1802,10 @@
  "7c3240bef1f4": {
   "en": "Campaign",
   "t": "Campanha"
+ },
+ "7ca3d964126d": {
+  "en": "Administration, library and contract room",
+  "t": "Administração, biblioteca e sala de contratos"
  },
  "7cb8eafbfd67": {
   "en": "From the <a href=\"{url}\">Interactive World Map</a>: the World Lore’s fares, ways to travel and nights on the road (Economy › Travel). It counts a circle as one day; the DM’s pace knob turns that into 2 or 3. Proposed numbers wait on the author.",
@@ -1766,6 +1882,10 @@
  "816311dcd351": {
   "en": "Sign or omen",
   "t": "Sinal ou presságio"
+ },
+ "81698bebe631": {
+  "en": "Second floor",
+  "t": "Segundo andar"
  },
  "816f9b000582": {
   "en": "Death, revival and debt, and how factions remember the party.",
@@ -1911,9 +2031,17 @@
   "en": "goods from the cargo",
   "t": "mercadorias da carga"
  },
+ "8a0097940ef5": {
+  "en": "Research",
+  "t": "Pesquisa"
+ },
  "8a4723e16ac4": {
   "en": "Show my pins",
   "t": "Mostrar meus marcadores"
+ },
+ "8ab3d4b89681": {
+  "en": "South Tower",
+  "t": "Torre Sul"
  },
  "8acc003f9a4a": {
   "en": "Trip {n}",
@@ -1967,6 +2095,10 @@
   "en": "Replace the creatures here with the ones from this entry?",
   "t": "Substituir as criaturas daqui pelas desta entrada?"
  },
+ "8dc18c43ef99": {
+  "en": "Winga rest",
+  "t": "Descanso dos Wingas"
+ },
  "8dd63043aa5a": {
   "en": "Cargo value",
   "t": "Valor da carga"
@@ -1995,6 +2127,10 @@
   "en": "Zoom in",
   "t": "Aproximar"
  },
+ "905c353bb599": {
+  "en": "Upper atrium",
+  "t": "Átrio superior"
+ },
  "90b030f351e7": {
   "en": "New trip",
   "t": "Nova viagem"
@@ -2002,6 +2138,10 @@
  "90d831b409fe": {
   "en": "Sometimes",
   "t": "Às vezes"
+ },
+ "90df982f19d2": {
+  "en": "Laboratory",
+  "t": "Laboratório"
  },
  "91329920c016": {
   "en": "The travel map has circles drawn along its routes. Count the circles to where you're going. Each circle is 1, 2 or 3 days, and the DM picks which.",
@@ -2131,6 +2271,10 @@
   "en": "{n} circle",
   "t": "{n} círculo"
  },
+ "99bc91d3e4a0": {
+  "en": "Bank and badges",
+  "t": "Banco e distintivos"
+ },
  "9b4e0b16c00f": {
   "en": "Close the dice tray",
   "t": "Fechar a bandeja de dados"
@@ -2167,6 +2311,10 @@
   "en": "Revived at an embassy",
   "t": "Revivido numa embaixada"
  },
+ "9edcbbadf67b": {
+  "en": "Tower",
+  "t": "Torre"
+ },
  "9edeb5a94c95": {
   "en": "{month} {day}, {year} A.G.",
   "t": "{month} {day}, {year} A.G."
@@ -2187,6 +2335,10 @@
   "en": "Get to know the world",
   "t": "Conheça o mundo"
  },
+ "9fc8737a6a3d": {
+  "en": "Atrium",
+  "t": "Átrio"
+ },
  "9ff8839750c0": {
   "en": "Body on ice",
   "t": "Corpo no gelo"
@@ -2198,6 +2350,10 @@
  "a05a66c186c3": {
   "en": "Payment (d6)",
   "t": "Pagamento (d6)"
+ },
+ "a0bc50cbf064": {
+  "en": "Staff only",
+  "t": "Só funcionários"
  },
  "a0c34b506624": {
   "en": "Skim the world at a glance if you don't know the series.",
@@ -2427,6 +2583,10 @@
   "en": "Your progress stays here",
   "t": "Seu progresso fica aqui"
  },
+ "ad5df0349def": {
+  "en": "Castle grounds",
+  "t": "Terreno do castelo"
+ },
  "ad96b02855bd": {
   "en": "What each faction wants",
   "t": "O que cada facção quer"
@@ -2434,6 +2594,10 @@
  "adab8dadcb78": {
   "en": "Notes",
   "t": "Anotações"
+ },
+ "adf09cffea6c": {
+  "en": "Bedroom",
+  "t": "Quarto"
  },
  "ae12bde7f751": {
   "en": "{n} more in DM pages; switch to DM mode to see them.",
@@ -2506,6 +2670,10 @@
  "b4c85155890f": {
   "en": "Save the sharp map for offline zooming (2 MB)",
   "t": "Salvar o mapa nítido para dar zoom offline (2 MB)"
+ },
+ "b4eb5a9729c2": {
+  "en": "Adventurer lounge and quest boards",
+  "t": "Salão dos aventureiros e quadros de missões"
  },
  "b500b49cd575": {
   "en": "{n} circles",
@@ -2611,6 +2779,10 @@
   "en": "Market",
   "t": "Mercado"
  },
+ "bc04bc57d34b": {
+  "en": "Badge needed",
+  "t": "É preciso distintivo"
+ },
  "bc14ce1f16c1": {
   "en": "{n} nari stones",
   "t": "{n} nari stones"
@@ -2626,6 +2798,10 @@
  "bd7001db87e7": {
   "en": "Who was on watch, what they did, loot, consequences…",
   "t": "Quem estava de vigia, o que fizeram, saque, consequências…"
+ },
+ "be8feb68c077": {
+  "en": "Citizens only",
+  "t": "Só cidadãos"
  },
  "bea1c7ab1372": {
   "en": "Set up",
@@ -2778,6 +2954,10 @@
  "c64a87a0529d": {
   "en": "Amethysts",
   "t": "Amethysts"
+ },
+ "c66a4d292982": {
+  "en": "Badge repository",
+  "t": "Depósito de distintivos"
  },
  "c6837eac3171": {
   "en": "Tribe hut",
@@ -3039,6 +3219,10 @@
   "en": "Secrets & danger",
   "t": "Segredos e perigos"
  },
+ "d94de62baf86": {
+  "en": "Floors",
+  "t": "Andares"
+ },
  "d962170decf4": {
   "en": "Open each shift in the travel planner to run it: creatures, HP, initiative and notes.",
   "t": "Abra cada turno no planejador de viagens para conduzi-lo: criaturas, HP, iniciativa e anotações."
@@ -3058,6 +3242,10 @@
  "dbdd22cf4b3a": {
   "en": "No entries yet.",
   "t": "Nenhum registro ainda."
+ },
+ "dc0256ed9853": {
+  "en": "Invited guests only",
+  "t": "Só convidados"
  },
  "dc606b9ae038": {
   "en": "Cargo (d8)",
@@ -3111,6 +3299,10 @@
   "en": "How it works",
   "t": "Como funciona"
  },
+ "e0a0d4c5cd07": {
+  "en": "Research and badge repository",
+  "t": "Pesquisa e depósito de distintivos"
+ },
  "e0a9fe9472b5": {
   "en": "Pick any class (magic is soul energy science) and a background.",
   "t": "Escolha qualquer classe (magia é ciência da energia da alma) e um antecedente."
@@ -3138,6 +3330,10 @@
  "e215abe6da2e": {
   "en": "Rolls from <a href=\"{url}\">The Inside Job</a>. The Deal roll stays secret: only you see this page.",
   "t": "Rolagens de <a href=\"{url}\">O Trabalho Interno</a>. A rolagem do Acordo fica secreta: só você vê esta página."
+ },
+ "e2c03ea77d77": {
+  "en": "Closed",
+  "t": "Fechado"
  },
  "e2c04f102a8f": {
   "en": "HP now / notes",
@@ -3207,6 +3403,10 @@
   "en": "Move",
   "t": "Mover"
  },
+ "e750a0d5f8b9": {
+  "en": "Sapphire adventurers",
+  "t": "Aventureiros Sapphire"
+ },
  "e75220723f0c": {
   "en": "standard",
   "t": "normal"
@@ -3271,6 +3471,10 @@
   "en": "Player 101",
   "t": "Jogador 101"
  },
+ "ecfef87a9f2f": {
+  "en": "Prosperity Treaty",
+  "t": "Tratado da Prosperidade"
+ },
  "ed4a38fe9259": {
   "en": "DM",
   "t": "Mestre"
@@ -3299,6 +3503,10 @@
   "en": "Couldn’t share it here. The address is {url}",
   "t": "Não deu para compartilhar aqui. O endereço é {url}"
  },
+ "ef4f1ab5b38a": {
+  "en": "South Tower, third floor",
+  "t": "Torre Sul, terceiro andar"
+ },
  "ef6a55c5abea": {
   "en": "About this website",
   "t": "Sobre este site"
@@ -3310,6 +3518,10 @@
  "f062360efb26": {
   "en": "From outside",
   "t": "De fora"
+ },
+ "f0a6e1c8c695": {
+  "en": "Rooms",
+  "t": "Salas"
  },
  "f15bf9cfbba9": {
   "en": "Often",
@@ -3454,6 +3666,10 @@
  "fbea82286f78": {
   "en": "Rolled twice: (1) {a} (2) {b}",
   "t": "Rolado duas vezes: (1) {a} (2) {b}"
+ },
+ "fc182818718c": {
+  "en": "Bank",
+  "t": "Banco"
  },
  "fcc20146dd3d": {
   "en": "Site",

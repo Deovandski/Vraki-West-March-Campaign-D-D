@@ -299,10 +299,6 @@
   "en": "Everything you enter saves in your browser as you go (local storage). Use the save button in the top bar to **download a save file (.json)** and **load it** on another device or browser, or to keep a backup. Nothing is sent anywhere: there's no server, no account, no cookies and no analytics.",
   "t": "Todo lo que introduces se guarda en tu navegador sobre la marcha (almacenamiento local). Usa el botón de guardar de la barra superior para **descargar un archivo de guardado (.json)** y **cargarlo** en otro dispositivo o navegador, o para tener una copia de seguridad. No se envía nada a ninguna parte: no hay servidor, ni cuenta, ni cookies, ni analíticas."
  },
- "c5945606452d": {
-  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
-  "t": "`tools/city-views.js` — copia las vistas de las ciudades (imágenes y datos) de la web de lore a `data/city-views/`, que no se sube al repositorio. El workflow de Pages lo ejecuta en cada despliegue. Una vista incompleta se deja fuera con un aviso, un tipo de vista que la web aún no sabe mostrar se omite, y si no hay ninguna la página del mapa de viaje no menciona las Vistas de las ciudades. Para la web local: `node tools/city-views.js`, o dale la carpeta `data/city-views` de una compilación local de la web de lore"
- },
  "c5fc4728f296": {
   "en": "`site/js/install-app.js` and `site/css/install-app.css` — the Install app button and hints in Settings (a reusable component)",
   "t": "`site/js/install-app.js` y `site/css/install-app.css` — el botón Instalar aplicación y sus avisos en Ajustes (un componente reutilizable)"
@@ -342,6 +338,10 @@
  "e27b617aa841": {
   "en": "**Save files** don't depend on the language: one saved in Japanese loads in English and the other way round.",
   "t": "Los **archivos de guardado** no dependen del idioma: uno guardado en japonés se carga en inglés, y al revés."
+ },
+ "e4f891bce4de": {
+  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, the embassy (one view for many towns) gets the list of the towns whose doors lead to it, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
+  "t": "`tools/city-views.js` — copia las vistas de las ciudades (imágenes y datos) de la web de lore a `data/city-views/`, que no se sube al repositorio. El workflow de Pages lo ejecuta en cada despliegue. Una vista incompleta se deja fuera con un aviso, un tipo de vista que la web aún no sabe mostrar se omite, la embajada (una sola vista para muchas ciudades) recibe la lista de las ciudades cuyas puertas llevan a ella, y si no hay ninguna la página del mapa de viaje no menciona las Vistas de las ciudades. Para la web local: `node tools/city-views.js`, o dale la carpeta `data/city-views` de una compilación local de la web de lore"
  },
  "e56cfa5d7cde": {
   "en": "The site comes in English and six translations: 中文 (Simplified Chinese), 日本語 (Japanese), Português (Brazil), Español (Spain), العربية (Arabic) and 한국어 (Korean). They are AI translations of the English, written ahead of time and kept in the repo; nothing is translated on the fly, and English stays the original.",

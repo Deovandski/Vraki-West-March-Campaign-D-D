@@ -31,6 +31,10 @@
   "en": "Each day has four shifts. Roll the event die on Graveyard and Night: {a}. An encounter comes on 1 up to the circle's danger level (1 Low, 2 Watch out, 3 High, from the map), a sign on the next number.",
   "t": "每天有四个时段。在深夜和夜晚掷事件骰：{a}。掷出1到该圈的危险等级（来自地图：1 低，2 注意，3 高）就是遭遇，下一个数字是迹象。"
  },
+ "01d659bd3d35": {
+  "en": "Floor",
+  "t": "楼层"
+ },
  "02a8fbdc764c": {
   "en": "Remove this adventurer?",
   "t": "移除这位冒险者？"
@@ -183,6 +187,10 @@
   "en": "<b>Travel by circles:</b> count the circles on the travel map (Forway to Sanbi is 6); each is 1, 2 or 3 days.",
   "t": "<b>按圈旅行：</b>数旅行地图上的圈（福威到桑比是6个）；每个圈是1、2或3天。"
  },
+ "0e705ce6a980": {
+  "en": "Administration",
+  "t": "行政"
+ },
  "0fd9acf1a8ab": {
   "en": "See where Vraki started",
   "t": "看看弗拉基从哪里开始"
@@ -230,6 +238,10 @@
  "13b3f1e4b9af": {
   "en": "Everyone on tonight's expedition. HP and conditions here are the same ones the travel planner's fights use, so damage you deal there shows up here.",
   "t": "今晚出发的所有人。这里的HP和状态与旅行计划的战斗共用，所以在那里造成的伤害会显示在这里。"
+ },
+ "13d9f9941163": {
+  "en": "Living room of the monarchy",
+  "t": "君主部起居室"
  },
  "142d16b737f2": {
   "en": "Spoiler warning: the lore pages and the DM pages reveal secrets of the world, including some from unreleased story notes.",
@@ -283,6 +295,10 @@
   "en": "Circles on the map",
   "t": "地图上的圈数"
  },
+ "1a72561fe9b9": {
+  "en": "Winga mail",
+  "t": "温加邮政"
+ },
  "1ab5f5545c88": {
   "en": "Travel map",
   "t": "旅行地图"
@@ -307,6 +323,10 @@
   "en": "On the <b>Campaign</b> page: name it, set the in-world date, choose what sets the Castle Mood (the in-world date, the real date or you), and start the Heat and faction reputation.",
   "t": "在<b>战役</b>页面：起个名字，设定世界内日期，选择城堡心情由什么决定（世界内日期、现实日期或你自己），并开始记录热度和派系声望。"
  },
+ "1d3965a785a0": {
+  "en": "Storage",
+  "t": "储藏室"
+ },
  "1d8ba5b7ff76": {
   "en": "Roll an offer",
   "t": "掷一次提议"
@@ -326,6 +346,10 @@
  "1f1720151661": {
   "en": "All",
   "t": "全部"
+ },
+ "1f3ba1b41da7": {
+  "en": "Common area",
+  "t": "公共区域"
  },
  "1f58569fd6fe": {
   "en": "AC and HP from the 5e {block}",
@@ -350,6 +374,10 @@
  "216f310d1d34": {
   "en": "Back to the site",
   "t": "返回网站"
+ },
+ "217299883898": {
+  "en": "Underground: {name}",
+  "t": "地下：{name}"
  },
  "2198adb3a104": {
   "en": "Patrol:",
@@ -402,6 +430,10 @@
  "25ce3db28b5a": {
   "en": "Raise Heat",
   "t": "提高热度"
+ },
+ "2614cce081cc": {
+  "en": "Castle Gate",
+  "t": "城堡大门"
  },
  "264ed5fa86cc": {
   "en": "A paper copy of this trip, so you can run it without the site. Use your browser's print window to print it or choose <b>Save as PDF</b>.",
@@ -542,6 +574,10 @@
  "2da0d506129b": {
   "en": "{n} pearl",
   "t": "{n} 珀尔"
+ },
+ "2dd08711852a": {
+  "en": "Kitchen",
+  "t": "厨房"
  },
  "2e09686f643b": {
   "en": "How many owe revival debt",
@@ -763,6 +799,10 @@
   "en": "My West March",
   "t": "我的西境"
  },
+ "3bf4c970baa7": {
+  "en": "Kingdom and city officials",
+  "t": "王国和城市官员"
+ },
  "3c2331204fc7": {
   "en": "Open the view",
   "t": "打开俯视图"
@@ -790,6 +830,10 @@
  "3d24c308ae06": {
   "en": "Pick a people: mixed-blood human, Darfaries, Wozefaries, Cruro and more. There are no elves or dwarves.",
   "t": "选一个民族：混血人类、达尔法里斯、沃泽法里斯、克鲁罗等等。这里没有精灵和矮人。"
+ },
+ "3d2e703207d9": {
+  "en": "Living room",
+  "t": "起居室"
  },
  "3db793492aa6": {
   "en": "balls at a drop point",
@@ -883,6 +927,10 @@
   "en": "Maps & handouts",
   "t": "地图与道具"
  },
+ "45c3efb6ebe1": {
+  "en": "Elevator",
+  "t": "升降梯"
+ },
  "45f17a133098": {
   "en": "They look wrong: bigger, patchy, lopsided. Hash. One of them is huge, a legend.",
   "t": "它们看起来不对劲：更大、毛发斑驳、身体歪斜。是哈什。其中一只巨大无比，是传说。"
@@ -894,6 +942,10 @@
  "45f98c37c515": {
   "en": "Length",
   "t": "长度"
+ },
+ "464b6c6d33e9": {
+  "en": "Contract room",
+  "t": "合同室"
  },
  "46b2d525a804": {
   "en": "Hidden from players.",
@@ -918,6 +970,10 @@
  "489104bd9f31": {
   "en": "Days per circle, all circles",
   "t": "每圈天数（所有圈）"
+ },
+ "48bae55345c2": {
+  "en": "Bathroom",
+  "t": "浴室"
  },
  "493e4e56c9dd": {
   "en": "Your name is <b>NAME PLACE GUILD</b>. Starting money: class gear plus {a} × 10 pearls. Roll {b} for starting debt.",
@@ -975,6 +1031,14 @@
   "en": "Count circles from the map",
   "t": "从地图上数圈"
  },
+ "4d5e89a9e7be": {
+  "en": "Southwest Tower",
+  "t": "西南塔"
+ },
+ "4d8613e86285": {
+  "en": "Drinking parlor",
+  "t": "酒厅"
+ },
  "4d8e3b8b674d": {
   "en": "“{text}”",
   "t": "“{text}”"
@@ -986,6 +1050,10 @@
  "4d999db4f9eb": {
   "en": "Next turn",
   "t": "下一回合"
+ },
+ "4db1bfc555be": {
+  "en": "King-maid's office",
+  "t": "国王女仆办公室"
  },
  "4dc62dd49100": {
   "en": "{days} if they come back the same way",
@@ -1034,6 +1102,10 @@
  "50117964066e": {
   "en": "Temp",
   "t": "临时"
+ },
+ "50731c66154c": {
+  "en": "Southeast Tower",
+  "t": "东南塔"
  },
  "50fb3baa2900": {
   "en": "no offer at departure",
@@ -1135,6 +1207,10 @@
   "en": "Tip: any roll written in the rules, like 2d6+3, is a button. Tap it to roll.",
   "t": "提示：规则里写的任何掷骰，比如 2d6+3，都是一个按钮。点一下就能掷。"
  },
+ "55c7322a1077": {
+  "en": "First floor",
+  "t": "一楼"
+ },
  "55f089dc517e": {
   "en": "Open the full-size file",
   "t": "打开原尺寸文件"
@@ -1142,6 +1218,10 @@
  "560bcc2bcec8": {
   "en": "Fast",
   "t": "快速"
+ },
+ "5620b1518239": {
+  "en": "Monarchy office",
+  "t": "君主部办公室"
  },
  "56bf8e5830f6": {
   "en": "Add a custom foe",
@@ -1327,6 +1407,10 @@
   "en": "Picture",
   "t": "图片"
  },
+ "6105b76639c2": {
+  "en": "Dungeons",
+  "t": "地下城"
+ },
  "610fabafc2be": {
   "en": "slow",
   "t": "慢速"
@@ -1487,6 +1571,10 @@
   "en": "Sign of: {what}",
   "t": "迹象：{what}"
  },
+ "6bb4506fcc39": {
+  "en": "The general here: {name}",
+  "t": "这里的将军：{name}"
+ },
  "6bf417e84947": {
   "en": "Search",
   "t": "搜索"
@@ -1510,6 +1598,10 @@
  "6ef2337c6cdc": {
   "en": "Load this save file? It replaces what's saved in this browser now.",
   "t": "要载入这个保存文件吗？它会替换这个浏览器里现有的内容。"
+ },
+ "6f0b3dc9e950": {
+  "en": "Floor {n}: {name}",
+  "t": "{n}楼：{name}"
  },
  "6f2cb5727653": {
   "en": "Event: nothing",
@@ -1599,6 +1691,10 @@
   "en": "The repo on GitHub",
   "t": "GitHub上的仓库"
  },
+ "73802a2afc4c": {
+  "en": "Library",
+  "t": "图书馆"
+ },
  "73ae6dd8fbbc": {
   "en": ", ",
   "t": "、"
@@ -1610,6 +1706,10 @@
  "758f3a5a53e7": {
   "en": "Damage taken",
   "t": "受到的伤害"
+ },
+ "75988d828630": {
+  "en": "Dining room",
+  "t": "餐厅"
  },
  "766a2b41f2b3": {
   "en": "Places to sleep",
@@ -1643,6 +1743,10 @@
   "en": "{n} sapphires",
   "t": "{n} 萨菲尔"
  },
+ "785b7838cb53": {
+  "en": "Adventurer lounge",
+  "t": "冒险者休息室"
+ },
  "786b6e3e5665": {
   "en": "Open the menu",
   "t": "打开菜单"
@@ -1675,6 +1779,14 @@
   "en": "Pick Player or DM above for a step-by-step guide, or:",
   "t": "在上面选择“玩家”或“DM”查看分步指南，或者："
  },
+ "7b3069719953": {
+  "en": "The general's room",
+  "t": "将军的房间"
+ },
+ "7b5ea3940fd2": {
+  "en": "Doors",
+  "t": "门"
+ },
  "7ba4173f8de3": {
   "en": "Pick two different places.",
   "t": "请选两个不同的地方。"
@@ -1690,6 +1802,10 @@
  "7c3240bef1f4": {
   "en": "Campaign",
   "t": "战役"
+ },
+ "7ca3d964126d": {
+  "en": "Administration, library and contract room",
+  "t": "行政、图书馆和合同室"
  },
  "7cb8eafbfd67": {
   "en": "From the <a href=\"{url}\">Interactive World Map</a>: the World Lore’s fares, ways to travel and nights on the road (Economy › Travel). It counts a circle as one day; the DM’s pace knob turns that into 2 or 3. Proposed numbers wait on the author.",
@@ -1766,6 +1882,10 @@
  "816311dcd351": {
   "en": "Sign or omen",
   "t": "迹象或预兆"
+ },
+ "81698bebe631": {
+  "en": "Second floor",
+  "t": "二楼"
  },
  "816f9b000582": {
   "en": "Death, revival and debt, and how factions remember the party.",
@@ -1911,9 +2031,17 @@
   "en": "goods from the cargo",
   "t": "用货物里的东西支付"
  },
+ "8a0097940ef5": {
+  "en": "Research",
+  "t": "研究"
+ },
  "8a4723e16ac4": {
   "en": "Show my pins",
   "t": "显示我的图钉"
+ },
+ "8ab3d4b89681": {
+  "en": "South Tower",
+  "t": "南塔"
  },
  "8acc003f9a4a": {
   "en": "Trip {n}",
@@ -1967,6 +2095,10 @@
   "en": "Replace the creatures here with the ones from this entry?",
   "t": "用这个条目里的生物替换这里的生物？"
  },
+ "8dc18c43ef99": {
+  "en": "Winga rest",
+  "t": "温加休息处"
+ },
  "8dd63043aa5a": {
   "en": "Cargo value",
   "t": "货物价值"
@@ -1995,6 +2127,10 @@
   "en": "Zoom in",
   "t": "放大"
  },
+ "905c353bb599": {
+  "en": "Upper atrium",
+  "t": "上层中庭"
+ },
  "90b030f351e7": {
   "en": "New trip",
   "t": "新旅程"
@@ -2002,6 +2138,10 @@
  "90d831b409fe": {
   "en": "Sometimes",
   "t": "有时"
+ },
+ "90df982f19d2": {
+  "en": "Laboratory",
+  "t": "实验室"
  },
  "91329920c016": {
   "en": "The travel map has circles drawn along its routes. Count the circles to where you're going. Each circle is 1, 2 or 3 days, and the DM picks which.",
@@ -2131,6 +2271,10 @@
   "en": "{n} circle",
   "t": "{n} 个圈"
  },
+ "99bc91d3e4a0": {
+  "en": "Bank and badges",
+  "t": "银行和身份牌"
+ },
  "9b4e0b16c00f": {
   "en": "Close the dice tray",
   "t": "关闭骰盘"
@@ -2167,6 +2311,10 @@
   "en": "Revived at an embassy",
   "t": "已在大使馆复活"
  },
+ "9edcbbadf67b": {
+  "en": "Tower",
+  "t": "塔"
+ },
  "9edeb5a94c95": {
   "en": "{month} {day}, {year} A.G.",
   "t": "{year} A.G. {month}{day}日"
@@ -2187,6 +2335,10 @@
   "en": "Get to know the world",
   "t": "了解这个世界"
  },
+ "9fc8737a6a3d": {
+  "en": "Atrium",
+  "t": "中庭"
+ },
  "9ff8839750c0": {
   "en": "Body on ice",
   "t": "尸体冰存"
@@ -2198,6 +2350,10 @@
  "a05a66c186c3": {
   "en": "Payment (d6)",
   "t": "报酬（d6）"
+ },
+ "a0bc50cbf064": {
+  "en": "Staff only",
+  "t": "仅限工作人员"
  },
  "a0c34b506624": {
   "en": "Skim the world at a glance if you don't know the series.",
@@ -2427,6 +2583,10 @@
   "en": "Your progress stays here",
   "t": "你的进度会留在这里"
  },
+ "ad5df0349def": {
+  "en": "Castle grounds",
+  "t": "城堡范围"
+ },
  "ad96b02855bd": {
   "en": "What each faction wants",
   "t": "每个派系想要什么"
@@ -2434,6 +2594,10 @@
  "adab8dadcb78": {
   "en": "Notes",
   "t": "笔记"
+ },
+ "adf09cffea6c": {
+  "en": "Bedroom",
+  "t": "卧室"
  },
  "ae12bde7f751": {
   "en": "{n} more in DM pages; switch to DM mode to see them.",
@@ -2506,6 +2670,10 @@
  "b4c85155890f": {
   "en": "Save the sharp map for offline zooming (2 MB)",
   "t": "保存清晰地图以便离线缩放（2 MB）"
+ },
+ "b4eb5a9729c2": {
+  "en": "Adventurer lounge and quest boards",
+  "t": "冒险者休息室和委托板"
  },
  "b500b49cd575": {
   "en": "{n} circles",
@@ -2611,6 +2779,10 @@
   "en": "Market",
   "t": "市场"
  },
+ "bc04bc57d34b": {
+  "en": "Badge needed",
+  "t": "需要身份牌"
+ },
  "bc14ce1f16c1": {
   "en": "{n} nari stones",
   "t": "{n} 颗纳里石"
@@ -2626,6 +2798,10 @@
  "bd7001db87e7": {
   "en": "Who was on watch, what they did, loot, consequences…",
   "t": "谁在守夜、他们做了什么、战利品、后果…"
+ },
+ "be8feb68c077": {
+  "en": "Citizens only",
+  "t": "仅限市民"
  },
  "bea1c7ab1372": {
   "en": "Set up",
@@ -2778,6 +2954,10 @@
  "c64a87a0529d": {
   "en": "Amethysts",
   "t": "阿米西斯特"
+ },
+ "c66a4d292982": {
+  "en": "Badge repository",
+  "t": "身份牌库"
  },
  "c6837eac3171": {
   "en": "Tribe hut",
@@ -3039,6 +3219,10 @@
   "en": "Secrets & danger",
   "t": "秘密与危险"
  },
+ "d94de62baf86": {
+  "en": "Floors",
+  "t": "楼层"
+ },
  "d962170decf4": {
   "en": "Open each shift in the travel planner to run it: creatures, HP, initiative and notes.",
   "t": "在旅行计划里打开每个时段来主持：生物、HP、先攻和笔记。"
@@ -3058,6 +3242,10 @@
  "dbdd22cf4b3a": {
   "en": "No entries yet.",
   "t": "还没有记录。"
+ },
+ "dc0256ed9853": {
+  "en": "Invited guests only",
+  "t": "仅限受邀宾客"
  },
  "dc606b9ae038": {
   "en": "Cargo (d8)",
@@ -3111,6 +3299,10 @@
   "en": "How it works",
   "t": "怎么玩"
  },
+ "e0a0d4c5cd07": {
+  "en": "Research and badge repository",
+  "t": "研究和身份牌库"
+ },
  "e0a9fe9472b5": {
   "en": "Pick any class (magic is soul energy science) and a background.",
   "t": "任选职业（魔法就是灵魂能量科学）和背景。"
@@ -3138,6 +3330,10 @@
  "e215abe6da2e": {
   "en": "Rolls from <a href=\"{url}\">The Inside Job</a>. The Deal roll stays secret: only you see this page.",
   "t": "出自<a href=\"{url}\">内应计划</a>的检定。交易检定是秘密的：只有你能看到这个页面。"
+ },
+ "e2c03ea77d77": {
+  "en": "Closed",
+  "t": "关闭"
  },
  "e2c04f102a8f": {
   "en": "HP now / notes",
@@ -3207,6 +3403,10 @@
   "en": "Move",
   "t": "移动"
  },
+ "e750a0d5f8b9": {
+  "en": "Sapphire adventurers",
+  "t": "萨菲尔级冒险者"
+ },
  "e75220723f0c": {
   "en": "standard",
   "t": "标准"
@@ -3271,6 +3471,10 @@
   "en": "Player 101",
   "t": "玩家入门"
  },
+ "ecfef87a9f2f": {
+  "en": "Prosperity Treaty",
+  "t": "繁荣条约"
+ },
  "ed4a38fe9259": {
   "en": "DM",
   "t": "DM"
@@ -3299,6 +3503,10 @@
   "en": "Couldn’t share it here. The address is {url}",
   "t": "无法在这里分享。地址是 {url}"
  },
+ "ef4f1ab5b38a": {
+  "en": "South Tower, third floor",
+  "t": "南塔，三楼"
+ },
  "ef6a55c5abea": {
   "en": "About this website",
   "t": "关于本网站"
@@ -3310,6 +3518,10 @@
  "f062360efb26": {
   "en": "From outside",
   "t": "从外面看"
+ },
+ "f0a6e1c8c695": {
+  "en": "Rooms",
+  "t": "房间"
  },
  "f15bf9cfbba9": {
   "en": "Often",
@@ -3454,6 +3666,10 @@
  "fbea82286f78": {
   "en": "Rolled twice: (1) {a} (2) {b}",
   "t": "掷了两次：（1）{a}（2）{b}"
+ },
+ "fc182818718c": {
+  "en": "Bank",
+  "t": "银行"
  },
  "fcc20146dd3d": {
   "en": "Site",

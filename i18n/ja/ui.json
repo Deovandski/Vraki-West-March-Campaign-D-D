@@ -31,6 +31,10 @@
   "en": "Each day has four shifts. Roll the event die on Graveyard and Night: {a}. An encounter comes on 1 up to the circle's danger level (1 Low, 2 Watch out, 3 High, from the map), a sign on the next number.",
   "t": "1日には四つのシフトがある。深夜と夜にイベントのダイスを振る：{a}。1からサークルの危険度（地図の 1 低、2 要注意、3 高）までが遭遇、その次の数字が兆し。"
  },
+ "01d659bd3d35": {
+  "en": "Floor",
+  "t": "階"
+ },
  "02a8fbdc764c": {
   "en": "Remove this adventurer?",
   "t": "この冒険者を外しますか?"
@@ -183,6 +187,10 @@
   "en": "<b>Travel by circles:</b> count the circles on the travel map (Forway to Sanbi is 6); each is 1, 2 or 3 days.",
   "t": "<b>サークルで旅をする:</b>旅の地図のサークルを数える(フォーウェイからサンビまでは6)。1サークルは1日、2日、3日のいずれか。"
  },
+ "0e705ce6a980": {
+  "en": "Administration",
+  "t": "管理部門"
+ },
  "0fd9acf1a8ab": {
   "en": "See where Vraki started",
   "t": "ヴラキの始まりを見る"
@@ -230,6 +238,10 @@
  "13b3f1e4b9af": {
   "en": "Everyone on tonight's expedition. HP and conditions here are the same ones the travel planner's fights use, so damage you deal there shows up here.",
   "t": "今夜の遠征に出る全員です。ここのHPと状態は旅のプランナーの戦闘と同じものなので、そちらで与えたダメージはここにも反映されます。"
+ },
+ "13d9f9941163": {
+  "en": "Living room of the monarchy",
+  "t": "王政部の居間"
  },
  "142d16b737f2": {
   "en": "Spoiler warning: the lore pages and the DM pages reveal secrets of the world, including some from unreleased story notes.",
@@ -283,6 +295,10 @@
   "en": "Circles on the map",
   "t": "地図上のサークル"
  },
+ "1a72561fe9b9": {
+  "en": "Winga mail",
+  "t": "ウィンガ便"
+ },
  "1ab5f5545c88": {
   "en": "Travel map",
   "t": "旅の地図"
@@ -307,6 +323,10 @@
   "en": "On the <b>Campaign</b> page: name it, set the in-world date, choose what sets the Castle Mood (the in-world date, the real date or you), and start the Heat and faction reputation.",
   "t": "<b>キャンペーン</b>のページで、名前を付け、世界の日付を決め、城の機嫌を何で決めるか（世界の日付、現実の日付、または自分）を選び、警戒度と派閥との評判を始める。"
  },
+ "1d3965a785a0": {
+  "en": "Storage",
+  "t": "倉庫"
+ },
  "1d8ba5b7ff76": {
   "en": "Roll an offer",
   "t": "申し出を振る"
@@ -326,6 +346,10 @@
  "1f1720151661": {
   "en": "All",
   "t": "すべて"
+ },
+ "1f3ba1b41da7": {
+  "en": "Common area",
+  "t": "共用スペース"
  },
  "1f58569fd6fe": {
   "en": "AC and HP from the 5e {block}",
@@ -350,6 +374,10 @@
  "216f310d1d34": {
   "en": "Back to the site",
   "t": "サイトに戻る"
+ },
+ "217299883898": {
+  "en": "Underground: {name}",
+  "t": "地下：{name}"
  },
  "2198adb3a104": {
   "en": "Patrol:",
@@ -402,6 +430,10 @@
  "25ce3db28b5a": {
   "en": "Raise Heat",
   "t": "警戒度を上げる"
+ },
+ "2614cce081cc": {
+  "en": "Castle Gate",
+  "t": "城門"
  },
  "264ed5fa86cc": {
   "en": "A paper copy of this trip, so you can run it without the site. Use your browser's print window to print it or choose <b>Save as PDF</b>.",
@@ -542,6 +574,10 @@
  "2da0d506129b": {
   "en": "{n} pearl",
   "t": "{n}パール"
+ },
+ "2dd08711852a": {
+  "en": "Kitchen",
+  "t": "厨房"
  },
  "2e09686f643b": {
   "en": "How many owe revival debt",
@@ -763,6 +799,10 @@
   "en": "My West March",
   "t": "わたしのウェストマーチ"
  },
+ "3bf4c970baa7": {
+  "en": "Kingdom and city officials",
+  "t": "王国と都市の役人"
+ },
  "3c2331204fc7": {
   "en": "Open the view",
   "t": "ビューを開く"
@@ -790,6 +830,10 @@
  "3d24c308ae06": {
   "en": "Pick a people: mixed-blood human, Darfaries, Wozefaries, Cruro and more. There are no elves or dwarves.",
   "t": "種族を選ぶ:混血の人間、ダルファリエス、ウォゼファリエス、クルロなど。エルフやドワーフはいません。"
+ },
+ "3d2e703207d9": {
+  "en": "Living room",
+  "t": "居間"
  },
  "3db793492aa6": {
   "en": "balls at a drop point",
@@ -883,6 +927,10 @@
   "en": "Maps & handouts",
   "t": "地図と配布物"
  },
+ "45c3efb6ebe1": {
+  "en": "Elevator",
+  "t": "昇降機"
+ },
  "45f17a133098": {
   "en": "They look wrong: bigger, patchy, lopsided. Hash. One of them is huge, a legend.",
   "t": "様子がおかしい:大きくて、毛がまだらで、体がいびつだ。ハッシュだ。そのうち1体は巨大な伝説の個体だ。"
@@ -894,6 +942,10 @@
  "45f98c37c515": {
   "en": "Length",
   "t": "長さ"
+ },
+ "464b6c6d33e9": {
+  "en": "Contract room",
+  "t": "契約室"
  },
  "46b2d525a804": {
   "en": "Hidden from players.",
@@ -918,6 +970,10 @@
  "489104bd9f31": {
   "en": "Days per circle, all circles",
   "t": "サークルあたりの日数(全サークル)"
+ },
+ "48bae55345c2": {
+  "en": "Bathroom",
+  "t": "浴室"
  },
  "493e4e56c9dd": {
   "en": "Your name is <b>NAME PLACE GUILD</b>. Starting money: class gear plus {a} × 10 pearls. Roll {b} for starting debt.",
@@ -975,6 +1031,14 @@
   "en": "Count circles from the map",
   "t": "地図からサークルを数える"
  },
+ "4d5e89a9e7be": {
+  "en": "Southwest Tower",
+  "t": "南西の塔"
+ },
+ "4d8613e86285": {
+  "en": "Drinking parlor",
+  "t": "酒の談話室"
+ },
  "4d8e3b8b674d": {
   "en": "“{text}”",
   "t": "「{text}」"
@@ -986,6 +1050,10 @@
  "4d999db4f9eb": {
   "en": "Next turn",
   "t": "次の手番"
+ },
+ "4db1bfc555be": {
+  "en": "King-maid's office",
+  "t": "キングメイドの執務室"
  },
  "4dc62dd49100": {
   "en": "{days} if they come back the same way",
@@ -1034,6 +1102,10 @@
  "50117964066e": {
   "en": "Temp",
   "t": "一時"
+ },
+ "50731c66154c": {
+  "en": "Southeast Tower",
+  "t": "南東の塔"
  },
  "50fb3baa2900": {
   "en": "no offer at departure",
@@ -1135,6 +1207,10 @@
   "en": "Tip: any roll written in the rules, like 2d6+3, is a button. Tap it to roll.",
   "t": "ヒント:ルールに書かれた2d6+3のようなロールはどれもボタンです。タップすると振れます。"
  },
+ "55c7322a1077": {
+  "en": "First floor",
+  "t": "一階"
+ },
  "55f089dc517e": {
   "en": "Open the full-size file",
   "t": "原寸のファイルを開く"
@@ -1142,6 +1218,10 @@
  "560bcc2bcec8": {
   "en": "Fast",
   "t": "速い"
+ },
+ "5620b1518239": {
+  "en": "Monarchy office",
+  "t": "王政部の執務室"
  },
  "56bf8e5830f6": {
   "en": "Add a custom foe",
@@ -1327,6 +1407,10 @@
   "en": "Picture",
   "t": "画像"
  },
+ "6105b76639c2": {
+  "en": "Dungeons",
+  "t": "ダンジョン"
+ },
  "610fabafc2be": {
   "en": "slow",
   "t": "遅い"
@@ -1487,6 +1571,10 @@
   "en": "Sign of: {what}",
   "t": "兆し:{what}"
  },
+ "6bb4506fcc39": {
+  "en": "The general here: {name}",
+  "t": "ここの将軍：{name}"
+ },
  "6bf417e84947": {
   "en": "Search",
   "t": "検索"
@@ -1510,6 +1598,10 @@
  "6ef2337c6cdc": {
   "en": "Load this save file? It replaces what's saved in this browser now.",
   "t": "この保存ファイルを読み込みますか?今このブラウザーに保存されている内容と置き換わります。"
+ },
+ "6f0b3dc9e950": {
+  "en": "Floor {n}: {name}",
+  "t": "{n}階：{name}"
  },
  "6f2cb5727653": {
   "en": "Event: nothing",
@@ -1599,6 +1691,10 @@
   "en": "The repo on GitHub",
   "t": "GitHubのリポジトリ"
  },
+ "73802a2afc4c": {
+  "en": "Library",
+  "t": "図書室"
+ },
  "73ae6dd8fbbc": {
   "en": ", ",
   "t": "、"
@@ -1610,6 +1706,10 @@
  "758f3a5a53e7": {
   "en": "Damage taken",
   "t": "受けたダメージ"
+ },
+ "75988d828630": {
+  "en": "Dining room",
+  "t": "食堂"
  },
  "766a2b41f2b3": {
   "en": "Places to sleep",
@@ -1643,6 +1743,10 @@
   "en": "{n} sapphires",
   "t": "{n}サファイア"
  },
+ "785b7838cb53": {
+  "en": "Adventurer lounge",
+  "t": "冒険者ラウンジ"
+ },
  "786b6e3e5665": {
   "en": "Open the menu",
   "t": "メニューを開く"
@@ -1675,6 +1779,14 @@
   "en": "Pick Player or DM above for a step-by-step guide, or:",
   "t": "上で「プレイヤー」か「DM」を選ぶと手順ガイドが開きます。または:"
  },
+ "7b3069719953": {
+  "en": "The general's room",
+  "t": "将軍の部屋"
+ },
+ "7b5ea3940fd2": {
+  "en": "Doors",
+  "t": "扉"
+ },
  "7ba4173f8de3": {
   "en": "Pick two different places.",
   "t": "別々の場所を2つ選んでください。"
@@ -1690,6 +1802,10 @@
  "7c3240bef1f4": {
   "en": "Campaign",
   "t": "キャンペーン"
+ },
+ "7ca3d964126d": {
+  "en": "Administration, library and contract room",
+  "t": "管理部門、図書室、契約室"
  },
  "7cb8eafbfd67": {
   "en": "From the <a href=\"{url}\">Interactive World Map</a>: the World Lore’s fares, ways to travel and nights on the road (Economy › Travel). It counts a circle as one day; the DM’s pace knob turns that into 2 or 3. Proposed numbers wait on the author.",
@@ -1766,6 +1882,10 @@
  "816311dcd351": {
   "en": "Sign or omen",
   "t": "兆しや前触れ"
+ },
+ "81698bebe631": {
+  "en": "Second floor",
+  "t": "二階"
  },
  "816f9b000582": {
   "en": "Death, revival and debt, and how factions remember the party.",
@@ -1911,9 +2031,17 @@
   "en": "goods from the cargo",
   "t": "積み荷の品物で"
  },
+ "8a0097940ef5": {
+  "en": "Research",
+  "t": "研究"
+ },
  "8a4723e16ac4": {
   "en": "Show my pins",
   "t": "自分のピンを表示"
+ },
+ "8ab3d4b89681": {
+  "en": "South Tower",
+  "t": "南の塔"
  },
  "8acc003f9a4a": {
   "en": "Trip {n}",
@@ -1967,6 +2095,10 @@
   "en": "Replace the creatures here with the ones from this entry?",
   "t": "ここのクリーチャーをこの項目のものに置き換えますか?"
  },
+ "8dc18c43ef99": {
+  "en": "Winga rest",
+  "t": "ウィンガの休憩所"
+ },
  "8dd63043aa5a": {
   "en": "Cargo value",
   "t": "積み荷の価値"
@@ -1995,6 +2127,10 @@
   "en": "Zoom in",
   "t": "拡大"
  },
+ "905c353bb599": {
+  "en": "Upper atrium",
+  "t": "上のアトリウム"
+ },
  "90b030f351e7": {
   "en": "New trip",
   "t": "新しい旅"
@@ -2002,6 +2138,10 @@
  "90d831b409fe": {
   "en": "Sometimes",
   "t": "ときどき"
+ },
+ "90df982f19d2": {
+  "en": "Laboratory",
+  "t": "実験室"
  },
  "91329920c016": {
   "en": "The travel map has circles drawn along its routes. Count the circles to where you're going. Each circle is 1, 2 or 3 days, and the DM picks which.",
@@ -2131,6 +2271,10 @@
   "en": "{n} circle",
   "t": "{n}サークル"
  },
+ "99bc91d3e4a0": {
+  "en": "Bank and badges",
+  "t": "銀行と身分証"
+ },
  "9b4e0b16c00f": {
   "en": "Close the dice tray",
   "t": "ダイストレイを閉じる"
@@ -2167,6 +2311,10 @@
   "en": "Revived at an embassy",
   "t": "大使館で蘇生した"
  },
+ "9edcbbadf67b": {
+  "en": "Tower",
+  "t": "塔"
+ },
  "9edeb5a94c95": {
   "en": "{month} {day}, {year} A.G.",
   "t": "{year} A.G. {month} {day}日"
@@ -2187,6 +2335,10 @@
   "en": "Get to know the world",
   "t": "世界を知る"
  },
+ "9fc8737a6a3d": {
+  "en": "Atrium",
+  "t": "アトリウム"
+ },
  "9ff8839750c0": {
   "en": "Body on ice",
   "t": "遺体を氷で保存"
@@ -2198,6 +2350,10 @@
  "a05a66c186c3": {
   "en": "Payment (d6)",
   "t": "支払い(d6)"
+ },
+ "a0bc50cbf064": {
+  "en": "Staff only",
+  "t": "関係者のみ"
  },
  "a0c34b506624": {
   "en": "Skim the world at a glance if you don't know the series.",
@@ -2427,6 +2583,10 @@
   "en": "Your progress stays here",
   "t": "進み具合はここに残ります"
  },
+ "ad5df0349def": {
+  "en": "Castle grounds",
+  "t": "城の敷地"
+ },
  "ad96b02855bd": {
   "en": "What each faction wants",
   "t": "各派閥が望むもの"
@@ -2434,6 +2594,10 @@
  "adab8dadcb78": {
   "en": "Notes",
   "t": "メモ"
+ },
+ "adf09cffea6c": {
+  "en": "Bedroom",
+  "t": "寝室"
  },
  "ae12bde7f751": {
   "en": "{n} more in DM pages; switch to DM mode to see them.",
@@ -2506,6 +2670,10 @@
  "b4c85155890f": {
   "en": "Save the sharp map for offline zooming (2 MB)",
   "t": "オフラインで拡大できるよう鮮明な地図を保存(2 MB)"
+ },
+ "b4eb5a9729c2": {
+  "en": "Adventurer lounge and quest boards",
+  "t": "冒険者ラウンジと依頼掲示板"
  },
  "b500b49cd575": {
   "en": "{n} circles",
@@ -2611,6 +2779,10 @@
   "en": "Market",
   "t": "市場"
  },
+ "bc04bc57d34b": {
+  "en": "Badge needed",
+  "t": "身分証が必要"
+ },
  "bc14ce1f16c1": {
   "en": "{n} nari stones",
   "t": "ナリストーン{n}個"
@@ -2626,6 +2798,10 @@
  "bd7001db87e7": {
   "en": "Who was on watch, what they did, loot, consequences…",
   "t": "見張り番は誰か、何をしたか、戦利品、その後の影響…"
+ },
+ "be8feb68c077": {
+  "en": "Citizens only",
+  "t": "市民のみ"
  },
  "bea1c7ab1372": {
   "en": "Set up",
@@ -2778,6 +2954,10 @@
  "c64a87a0529d": {
   "en": "Amethysts",
   "t": "アメジスト"
+ },
+ "c66a4d292982": {
+  "en": "Badge repository",
+  "t": "身分証の保管庫"
  },
  "c6837eac3171": {
   "en": "Tribe hut",
@@ -3039,6 +3219,10 @@
   "en": "Secrets & danger",
   "t": "秘密と危険"
  },
+ "d94de62baf86": {
+  "en": "Floors",
+  "t": "階"
+ },
  "d962170decf4": {
   "en": "Open each shift in the travel planner to run it: creatures, HP, initiative and notes.",
   "t": "旅のプランナーで各シフトを開いて進行する:クリーチャー、HP、イニシアチブ、メモ。"
@@ -3058,6 +3242,10 @@
  "dbdd22cf4b3a": {
   "en": "No entries yet.",
   "t": "まだ記録はありません。"
+ },
+ "dc0256ed9853": {
+  "en": "Invited guests only",
+  "t": "招待客のみ"
  },
  "dc606b9ae038": {
   "en": "Cargo (d8)",
@@ -3111,6 +3299,10 @@
   "en": "How it works",
   "t": "しくみ"
  },
+ "e0a0d4c5cd07": {
+  "en": "Research and badge repository",
+  "t": "研究と身分証の保管庫"
+ },
  "e0a9fe9472b5": {
   "en": "Pick any class (magic is soul energy science) and a background.",
   "t": "好きなクラス(魔法は魂のエネルギーの科学)と背景を選ぶ。"
@@ -3138,6 +3330,10 @@
  "e215abe6da2e": {
   "en": "Rolls from <a href=\"{url}\">The Inside Job</a>. The Deal roll stays secret: only you see this page.",
   "t": "<a href=\"{url}\">内部の手引き</a>のロール。取引ロールは秘密です。このページを見られるのはあなただけです。"
+ },
+ "e2c03ea77d77": {
+  "en": "Closed",
+  "t": "閉鎖中"
  },
  "e2c04f102a8f": {
   "en": "HP now / notes",
@@ -3207,6 +3403,10 @@
   "en": "Move",
   "t": "移動"
  },
+ "e750a0d5f8b9": {
+  "en": "Sapphire adventurers",
+  "t": "サファイアの冒険者"
+ },
  "e75220723f0c": {
   "en": "standard",
   "t": "普通"
@@ -3271,6 +3471,10 @@
   "en": "Player 101",
   "t": "プレイヤー入門"
  },
+ "ecfef87a9f2f": {
+  "en": "Prosperity Treaty",
+  "t": "繁栄条約"
+ },
  "ed4a38fe9259": {
   "en": "DM",
   "t": "DM"
@@ -3299,6 +3503,10 @@
   "en": "Couldn’t share it here. The address is {url}",
   "t": "ここでは共有できませんでした。アドレスは {url}"
  },
+ "ef4f1ab5b38a": {
+  "en": "South Tower, third floor",
+  "t": "南の塔、三階"
+ },
  "ef6a55c5abea": {
   "en": "About this website",
   "t": "このウェブサイトについて"
@@ -3310,6 +3518,10 @@
  "f062360efb26": {
   "en": "From outside",
   "t": "外から"
+ },
+ "f0a6e1c8c695": {
+  "en": "Rooms",
+  "t": "部屋"
  },
  "f15bf9cfbba9": {
   "en": "Often",
@@ -3454,6 +3666,10 @@
  "fbea82286f78": {
   "en": "Rolled twice: (1) {a} (2) {b}",
   "t": "2回振った:(1){a}(2){b}"
+ },
+ "fc182818718c": {
+  "en": "Bank",
+  "t": "銀行"
  },
  "fcc20146dd3d": {
   "en": "Site",
