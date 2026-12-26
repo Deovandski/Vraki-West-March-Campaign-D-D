@@ -51,10 +51,6 @@
   "en": "What is this?",
   "t": "이게 뭔가요?"
  },
- "1623992d03e5": {
-  "en": "A city, kingdom or village seen from above, in a dialog: the picture (zoom and pan, by MapViewer), its spots numbered on it and named in a list, and its ways out, which open the next place. A place can have more than one view (a mountain town from outside and from inside, a lighthouse up close), picked over the picture. Press a spot in either to find it in the other; the numbers come off for showing the picture at the table; a page can let its reader keep their own pins and notes on it (here, a DM), and they follow their spots when a picture is drawn again; a place with several kinds of picture (pixel art first) gets a menu. Anything with `data-city-view=\"forway\"` opens it. **The views aren't kept here:** they're made in [Vraki Atlas](https://github.com/Deovandski/vraki-atlas), published by the lore site, and copied into `data/city-views/` by [city-views.js](tools/city-views.js) on every deploy.",
-  "t": "도시, 왕국, 마을을 위에서 본 모습을 대화 상자로 보여 줘요. 그림(MapViewer로 확대·이동), 그림 위에 번호가 붙고 목록에 이름이 나오는 장소, 다음 장소를 여는 출구가 있어요. 한 장소에 전경이 둘 이상 있을 수도 있고(밖에서 본 산속 도시와 안에서 본 모습, 가까이서 본 등대), 그림 위쪽에서 골라요. 어느 쪽에서든 장소를 누르면 다른 쪽에서도 찾아 줘요. 테이블에서 그림을 보여 줄 때는 번호를 끌 수 있어요. 페이지에 따라 읽는 사람이 자기 핀과 메모를 놓을 수 있고(여기서는 DM), 그림을 다시 그려도 핀은 제 장소를 따라가요. 그림 종류가 여러 개인 장소(픽셀 아트가 먼저)에는 메뉴가 생겨요. `data-city-view=\"forway\"`가 있는 요소라면 무엇이든 이것을 열어요. **전경은 여기서 관리하지 않아요:** [Vraki Atlas](https://github.com/Deovandski/vraki-atlas)에서 만들고, 세계관 사이트가 공개하며, 배포할 때마다 [city-views.js](tools/city-views.js)가 `data/city-views/`로 복사해요."
- },
  "19937d6ca5f8": {
   "en": "Time Keeper *(from HusbandOutWorld)*",
   "t": "시계 *(HusbandOutWorld에서)*"
@@ -226,6 +222,10 @@
  "74298f28aebf": {
   "en": "Zoom-and-pan viewer for one big picture: drag, pinch, Ctrl + scroll, keyboard, full screen, and a sharper copy loaded when you zoom in. An optional SVG layer (markers, routes) moves and zooms with the picture. Set up from data attributes; no libraries.",
   "t": "큰 그림 한 장을 위한 확대·이동 뷰어: 드래그, 핀치, Ctrl + 스크롤, 키보드, 전체 화면, 확대하면 더 선명한 사본을 불러와요. 선택 사항인 SVG 레이어(마커, 경로)가 그림과 함께 움직이고 확대돼요. 데이터 속성으로 설정하고, 라이브러리는 필요 없어요."
+ },
+ "74ebf599defb": {
+  "en": "A city, kingdom or village seen from above, in a dialog: the picture (zoom and pan, by MapViewer), its spots numbered on it and named in a list, and its ways out, which open the next place. A place can have more than one view (a mountain town from outside and from inside, a lighthouse up close, its embassy cut open, Sanbi Castle floor by floor), picked over the picture or reached through the doors it lists. Floors and rooms are listed with who may go there, and pressing one outlines it. Press a spot in either to find it in the other; the numbers come off for showing the picture at the table; a page can let its reader keep their own pins and notes on it (here, a DM), and they follow their spots when a picture is drawn again; a place with several kinds of picture (pixel art first) gets a menu. Anything with `data-city-view=\"forway\"` opens it. **The views aren't kept here:** they're made in [Vraki Atlas](https://github.com/Deovandski/vraki-atlas), published by the lore site, and copied into `data/city-views/` by [city-views.js](tools/city-views.js) on every deploy.",
+  "t": "도시, 왕국, 마을을 위에서 본 모습을 대화 상자로 보여 줘요. 그림(MapViewer로 확대·이동), 그림 위에 번호가 붙고 목록에 이름이 나오는 장소, 다음 장소를 여는 출구가 있어요. 한 장소에 전경이 둘 이상 있을 수도 있고(밖에서 본 산속 도시와 안에서 본 모습, 가까이서 본 등대, 단면으로 보여 주는 대사관, 한 층씩 보여 주는 산비 성), 그림 위쪽에서 고르거나 목록에 나온 문으로 들어가요. 층과 방은 누가 들어갈 수 있는지와 함께 목록에 나오고, 누르면 그림에 윤곽이 표시돼요. 어느 쪽에서든 장소를 누르면 다른 쪽에서도 찾아 줘요. 테이블에서 그림을 보여 줄 때는 번호를 끌 수 있어요. 페이지에 따라 읽는 사람이 자기 핀과 메모를 놓을 수 있고(여기서는 DM), 그림을 다시 그려도 핀은 제 장소를 따라가요. 그림 종류가 여러 개인 장소(픽셀 아트가 먼저)에는 메뉴가 생겨요. `data-city-view=\"forway\"`가 있는 요소라면 무엇이든 이것을 열어요. **전경은 여기서 관리하지 않아요:** [Vraki Atlas](https://github.com/Deovandski/vraki-atlas)에서 만들고, 세계관 사이트가 공개하며, 배포할 때마다 [city-views.js](tools/city-views.js)가 `data/city-views/`로 복사해요."
  },
  "763a23d69043": {
   "en": "Units",

@@ -299,10 +299,6 @@
   "en": "Everything you enter saves in your browser as you go (local storage). Use the save button in the top bar to **download a save file (.json)** and **load it** on another device or browser, or to keep a backup. Nothing is sent anywhere: there's no server, no account, no cookies and no analytics.",
   "t": "你输入的一切都会随时保存在浏览器里（本地存储）。用顶栏的保存按钮可以**下载存档文件（.json）**，在另一台设备或浏览器上**载入**，或者留作备份。不会向任何地方发送任何东西：没有服务器、没有账号、没有Cookie、没有统计分析。"
  },
- "c5945606452d": {
-  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
-  "t": "`tools/city-views.js` — 把城市俯视图（图片和数据）从世界观网站复制到 `data/city-views/`，该文件夹不提交到仓库。Pages工作流在每次部署时运行它。不完整的俯视图会被略过并给出警告；网站还不能显示的俯视图种类会被跳过；如果一张都没有，旅行地图页面就不会提到城市俯视图。本地网站：运行 `node tools/city-views.js`，或者把世界观网站本地构建的 `data/city-views` 文件夹交给它"
- },
  "c5fc4728f296": {
   "en": "`site/js/install-app.js` and `site/css/install-app.css` — the Install app button and hints in Settings (a reusable component)",
   "t": "`site/js/install-app.js` 和 `site/css/install-app.css` — 设置中的安装应用按钮和提示（一个可复用组件）"
@@ -342,6 +338,10 @@
  "e27b617aa841": {
   "en": "**Save files** don't depend on the language: one saved in Japanese loads in English and the other way round.",
   "t": "**存档文件**与语言无关：用日语保存的存档可以在英文版中载入，反之亦然。"
+ },
+ "e4f891bce4de": {
+  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, the embassy (one view for many towns) gets the list of the towns whose doors lead to it, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
+  "t": "`tools/city-views.js` — 把城市俯视图（图片和数据）从世界观网站复制到 `data/city-views/`，该文件夹不提交到仓库。Pages工作流在每次部署时运行它。不完整的俯视图会被略过并给出警告；网站还不能显示的俯视图种类会被跳过；大使馆（一张俯视图供许多城镇共用）会得到一份清单，列出哪些城镇的门通向它；如果一张都没有，旅行地图页面就不会提到城市俯视图。本地网站：运行 `node tools/city-views.js`，或者把世界观网站本地构建的 `data/city-views` 文件夹交给它"
  },
  "e56cfa5d7cde": {
   "en": "The site comes in English and six translations: 中文 (Simplified Chinese), 日本語 (Japanese), Português (Brazil), Español (Spain), العربية (Arabic) and 한국어 (Korean). They are AI translations of the English, written ahead of time and kept in the repo; nothing is translated on the fly, and English stays the original.",

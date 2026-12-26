@@ -299,10 +299,6 @@
   "en": "Everything you enter saves in your browser as you go (local storage). Use the save button in the top bar to **download a save file (.json)** and **load it** on another device or browser, or to keep a backup. Nothing is sent anywhere: there's no server, no account, no cookies and no analytics.",
   "t": "入力したものはすべて、その場でブラウザに保存される（ローカルストレージ）。上のバーの保存ボタンで**保存ファイル（.json）をダウンロード**し、別の端末やブラウザで**読み込める**し、バックアップにもなる。どこにも何も送られない：サーバーもアカウントもCookieも分析もない。"
  },
- "c5945606452d": {
-  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
-  "t": "`tools/city-views.js` — 都市ビュー（絵とデータ）を世界観サイトから `data/city-views/` にコピーする。このフォルダーはコミットしない。Pagesのワークフローがデプロイのたびに実行する。そろっていないビューは警告を出して省き、サイトがまだ表示できない種類のビューは飛ばし、一つもなければ旅の地図のページは都市ビューに触れない。ローカルのサイトでは `node tools/city-views.js` を実行するか、世界観サイトのローカルビルドの `data/city-views` フォルダーを渡す"
- },
  "c5fc4728f296": {
   "en": "`site/js/install-app.js` and `site/css/install-app.css` — the Install app button and hints in Settings (a reusable component)",
   "t": "`site/js/install-app.js` と `site/css/install-app.css` — 設定のアプリのインストールボタンとヒント（再利用できるコンポーネント）"
@@ -342,6 +338,10 @@
  "e27b617aa841": {
   "en": "**Save files** don't depend on the language: one saved in Japanese loads in English and the other way round.",
   "t": "**保存ファイル**は言語に左右されない：日本語で保存したものは英語でも読み込めるし、その逆もできる。"
+ },
+ "e4f891bce4de": {
+  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, the embassy (one view for many towns) gets the list of the towns whose doors lead to it, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
+  "t": "`tools/city-views.js` — 都市ビュー（絵とデータ）を世界観サイトから `data/city-views/` にコピーする。このフォルダーはコミットしない。Pagesのワークフローがデプロイのたびに実行する。そろっていないビューは警告を出して省き、サイトがまだ表示できない種類のビューは飛ばし、大使館（多くの町で共用する一つのビュー）には、扉がそこへ通じる町の一覧を付け、一つもなければ旅の地図のページは都市ビューに触れない。ローカルのサイトでは `node tools/city-views.js` を実行するか、世界観サイトのローカルビルドの `data/city-views` フォルダーを渡す"
  },
  "e56cfa5d7cde": {
   "en": "The site comes in English and six translations: 中文 (Simplified Chinese), 日本語 (Japanese), Português (Brazil), Español (Spain), العربية (Arabic) and 한국어 (Korean). They are AI translations of the English, written ahead of time and kept in the repo; nothing is translated on the fly, and English stays the original.",
