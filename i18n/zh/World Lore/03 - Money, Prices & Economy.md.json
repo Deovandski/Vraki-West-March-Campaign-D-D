@@ -63,6 +63,10 @@
   "en": "**What a day looks like:** a Gyut berry picker earns about **1 pearl per kg** (30–60 minutes of work). A newcomer working a 12-hour day might spend 5 pearls on dinner and cheap beer and save the rest: a hostel bed (about 10) takes nearly a whole day's pay. **Gyut** is what the pearl is anchored to: 1 pearl a kg.",
   "t": "**一天是什么样子：** 采久特浆果的人大约**每公斤赚1珀尔**（30–60分钟的活）。一个新来的人干12小时，可能花5珀尔吃晚饭喝便宜啤酒，剩下的存起来：一张旅舍床位（约10）几乎要花掉一整天的工钱。珀尔的价值锚定的是**久特**：每公斤1珀尔。"
  },
+ "402e45d202b0": {
+  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy once a Winga has flown to Forway and back to check it, about 6 days in Sanbi. Loans are available (rates differ for individuals and guilds): roughly 3% interest a day on 50 to 200 pearls, with Forway taking 70% of whatever you sell until it's paid. Let one go bad and your badge is flagged, your belongings are seized, and Forway takes 90% of everything you earn. Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
+  "t": "任何大使馆都能替你存钱。福威对存在那里的球每月大约付半个百分点的利息，不收手续费，也没有上限（你身上的球少了，强盗能抢的也就少了）；取出的钱要等一只温加飞到福威核对再飞回来，才可以在那座大使馆领取，在桑比大约要6天。也可以贷款（个人和公会的利率不同）：借50到200珀尔，每天约3%的利息，还清之前福威会拿走你所卖一切的70%。要是还不上，你的身份牌会被标记，财物会被没收，你赚到的一切福威都要拿走90%。大使馆的**寄存**服务可以送到任何其他大使馆——慢，但那是存放东西最安全的地方。"
+ },
  "41defc8c87ed": {
   "en": "**Writing**",
   "t": "**文具**"
@@ -147,6 +151,10 @@
   "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath, Ganyrami, Cocona Island, Midridge): flora and fauna.",
   "t": "**弗里伊什地区**（弗里伊什、布拉德、斯威特莱克、德尔塔克罗斯、特赖安格尔、桑德斯、加尼拉米、科科纳岛、米德里奇）：动植物。"
  },
+ "99b0e9fcceb4": {
+  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again",
+  "t": "温加邮件寄往任何大使馆：**1珀尔**（明信片大小，最重相当于4颗珀尔球）；它一天飞两个路圈（天数向上取整，最少一天），回信还要花同样长的时间"
+ },
  "9be133ff5aa9": {
   "en": "The treaty bans mass production of goods unless a region holds a **comparative advantage** granted by Forway (renewed every 5 years, with price ceilings and quotas). Forway sits in every region.",
   "t": "条约禁止大规模生产货物，除非某地区拥有福威授予的**比较优势**（每5年续期一次，附有价格上限和配额）。福威在每个地区都有据点。"
@@ -174,10 +182,6 @@
  "ae29a4aea1aa": {
   "en": "Guild registration: **1 sapphire**",
   "t": "公会登记：**1萨菲尔**"
- },
- "b2b7c51a7ce0": {
-  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds): roughly 3% interest a day on 50 to 200 pearls, with Forway taking 70% of whatever you sell until it's paid. Let one go bad and your badge is flagged, your belongings are seized, and Forway takes 90% of everything you earn. Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
-  "t": "任何大使馆都能替你存钱。福威对存在那里的球每月大约付半个百分点的利息，不收手续费，也没有上限（你身上的球少了，强盗能抢的也就少了）；取出的钱大约两天后可以在那座大使馆领取。也可以贷款（个人和公会的利率不同）：借50到200珀尔，每天约3%的利息，还清之前福威会拿走你所卖一切的70%。要是还不上，你的身份牌会被标记，财物会被没收，你赚到的一切福威都要拿走90%。大使馆的**寄存**服务可以送到任何其他大使馆——慢，但那是存放东西最安全的地方。"
  },
  "b6c7534c4d65": {
   "en": "Hostel bed: ~10 · Cheap meal + beer: ~5 · Bread bowl (eat it, then give it to the poor): 0–2",
@@ -234,10 +238,6 @@
  "e1851a410692": {
   "en": "**Another shark** may take the debt over at a discount. Do that a few times and the sharks start to talk: it all becomes one debt that any of them collects.",
   "t": "**另一个高利贷**可能会打折接手这笔债。这样来上几次，高利贷们就开始互通消息：所有的债合成一笔，他们中的任何一个都能来收。"
- },
- "e99fbccadfb0": {
-  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies there in about half the days of the road",
-  "t": "温加邮件寄往任何大使馆：**1珀尔**（明信片大小，最重相当于4颗珀尔球）；飞到那里大约只要走陆路天数的一半"
  },
  "eef38c7fb2a7": {
   "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, and make it sound like no problem: 100 to 500 pearls, due in 30 days, at 4% a day around Sanbi, 4.5% around Tolerideme, 5% around Freeish and 5.5% around Gandew. It compounds. The debt is paid to a shark in the region it was taken in.",

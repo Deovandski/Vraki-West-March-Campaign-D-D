@@ -3,6 +3,10 @@
   "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage** (or **fish**: [Fishing](11%20-%20Fishing.md)), **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
   "t": "في كل نوبة تختار كل شخصية شيئًا واحدًا: **السفر**، أو **الحراسة**، أو **الراحة**، أو **الصيد/الجمع** (أو **صيد السمك**: [صيد السمك](11%20-%20Fishing.md))، أو **الاستطلاع** (مع رفيق مثل ساينا أو وينغا أو سوريفاريس)، أو **الإصلاح**، أو **التحضير** (جل ناري، خواتم سيجيل، فخاخ)، أو **المخالطة** (في البلدة أو مع قوافل أخرى: مقايضة، غزل، قمار، ثرثرة، سرقة). ويُفترض أن السفر يجري نهارًا؛ وعدد الدوائر يغطيه أصلًا."
  },
+ "111a540b6a6d": {
+  "en": "**Winga mail** flies faster than people: it flies **two road circles a day** (the lore's ruling): half the circles of the trip, rounded up, and never less than a day, whatever the party's pace. The answer takes as long again. Sanbi to Forway is 3 days, and 6 for an answer.",
+  "t": "**بريد الوينغا** يطير أسرع من الناس: يقطع **دائرتين من دوائر الطريق في اليوم** (قرار عالم القصة): عدد الأيام نصف دوائر الرحلة، مقرّبًا إلى الأعلى، ولا يقل أبدًا عن يوم، مهما كان إيقاع الفريق. ويستغرق الرد المدة نفسها مرة أخرى. من سانبي إلى فورواي 3 أيام، و6 حتى يصل الرد."
+ },
  "16c2ba8e971a": {
   "en": "Getting lost",
   "t": "الضياع"
@@ -202,10 +206,6 @@
  "c62c3d9454a5": {
   "en": "12am–6am",
   "t": "12 ليلًا–6 صباحًا"
- },
- "c869fef6290b": {
-  "en": "**Winga mail** flies faster than people: it arrives in about **half the days the trip would take by road** (the lore's ruling; a Winga flies about 130 km a day).",
-  "t": "**بريد الوينغا** يطير أسرع من الناس: يصل في نحو **نصف الأيام التي تستغرقها الرحلة برًا** (قرار عالم القصة؛ الـوينغا يطير نحو 130 كم في اليوم)."
  },
  "d0d49d2915d8": {
   "en": "**Days = circles × the DM's pace (1, 2 or 3).** Forway to Sanbi, 6 circles: 6 days Fast, 12 Standard, 18 Slow.",

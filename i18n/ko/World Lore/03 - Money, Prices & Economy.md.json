@@ -63,6 +63,10 @@
   "en": "**What a day looks like:** a Gyut berry picker earns about **1 pearl per kg** (30–60 minutes of work). A newcomer working a 12-hour day might spend 5 pearls on dinner and cheap beer and save the rest: a hostel bed (about 10) takes nearly a whole day's pay. **Gyut** is what the pearl is anchored to: 1 pearl a kg.",
   "t": "**하루는 이런 모습이다:** 귯 열매를 따는 사람은 **1kg당 약 1 펄**을 번다(30–60분 노동). 12시간 일한 신참이라면 저녁과 싸구려 맥주에 5 펄을 쓰고 나머지를 모을지도 모른다. 여관 침대(약 10)는 거의 하루치 품삯을 다 가져간다. 펄의 가치는 **귯**에 묶여 있다: 1kg에 1 펄."
  },
+ "402e45d202b0": {
+  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy once a Winga has flown to Forway and back to check it, about 6 days in Sanbi. Loans are available (rates differ for individuals and guilds): roughly 3% interest a day on 50 to 200 pearls, with Forway taking 70% of whatever you sell until it's paid. Let one go bad and your badge is flagged, your belongings are seized, and Forway takes 90% of everything you earn. Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
+  "t": "어느 대사관이든 은행 노릇을 해 준다. 포웨이는 맡긴 볼에 한 달에 0.5% 정도를 쳐주고, 수수료도 한도도 없다(산적이 훔칠 볼을 덜 지니게 된다). 찾은 돈은 윙가가 확인하러 포웨이까지 날아갔다 돌아오면 그 대사관에서 받을 수 있다(산비에서는 약 6일). 대출도 된다(이율은 개인과 길드가 다르다): 50–200 펄에 하루 약 3%의 이자가 붙고, 다 갚을 때까지 포웨이가 파는 것마다 70%를 가져간다. 갚지 못하면 신분패에 표시가 붙고 소지품을 압류당하며, 버는 것의 90%를 포웨이가 가져간다. 대사관 **보관소**는 다른 어느 대사관으로든 배달해 준다 — 느리지만, 물건을 두기에 가장 안전한 곳이다."
+ },
  "41defc8c87ed": {
   "en": "**Writing**",
   "t": "**필기구**"
@@ -147,6 +151,10 @@
   "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath, Ganyrami, Cocona Island, Midridge): flora and fauna.",
   "t": "**프리이시 지역**(프리이시, 블러드, 스위트레이크, 델타크로스, 트라이앵글, 선데스, 가니라미, 코코나섬, 미드리지): 동식물."
  },
+ "99b0e9fcceb4": {
+  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again",
+  "t": "어느 대사관으로든 윙가 우편: **1 펄**(엽서 크기, 최대 무게는 펄 볼 4개). 하루에 길 서클 두 개를 날고(날수는 올림, 최소 하루), 답장에도 똑같은 시간이 또 걸린다"
+ },
  "9be133ff5aa9": {
   "en": "The treaty bans mass production of goods unless a region holds a **comparative advantage** granted by Forway (renewed every 5 years, with price ceilings and quotas). Forway sits in every region.",
   "t": "조약은 포웨이가 부여한 **비교 우위**(5년마다 갱신, 가격 상한과 할당량 포함)를 가진 지역이 아니면 물건의 대량 생산을 금지한다. 포웨이는 모든 지역에 있다."
@@ -174,10 +182,6 @@
  "ae29a4aea1aa": {
   "en": "Guild registration: **1 sapphire**",
   "t": "길드 등록: **1 사파이어**"
- },
- "b2b7c51a7ce0": {
-  "en": "Any embassy banks for you. Forway pays roughly half a percent a month on balls stored with it, with no fee and no limit (fewer balls on you for bandits to steal); money taken out is ready at that embassy about two days later. Loans are available (rates differ for individuals and guilds): roughly 3% interest a day on 50 to 200 pearls, with Forway taking 70% of whatever you sell until it's paid. Let one go bad and your badge is flagged, your belongings are seized, and Forway takes 90% of everything you earn. Embassy **storage** delivers to any other embassy — slow, but the safest place to keep your stuff.",
-  "t": "어느 대사관이든 은행 노릇을 해 준다. 포웨이는 맡긴 볼에 한 달에 0.5% 정도를 쳐주고, 수수료도 한도도 없다(산적이 훔칠 볼을 덜 지니게 된다). 찾은 돈은 약 이틀 뒤 그 대사관에서 받을 수 있다. 대출도 된다(이율은 개인과 길드가 다르다): 50–200 펄에 하루 약 3%의 이자가 붙고, 다 갚을 때까지 포웨이가 파는 것마다 70%를 가져간다. 갚지 못하면 신분패에 표시가 붙고 소지품을 압류당하며, 버는 것의 90%를 포웨이가 가져간다. 대사관 **보관소**는 다른 어느 대사관으로든 배달해 준다 — 느리지만, 물건을 두기에 가장 안전한 곳이다."
  },
  "b6c7534c4d65": {
   "en": "Hostel bed: ~10 · Cheap meal + beer: ~5 · Bread bowl (eat it, then give it to the poor): 0–2",
@@ -234,10 +238,6 @@
  "e1851a410692": {
   "en": "**Another shark** may take the debt over at a discount. Do that a few times and the sharks start to talk: it all becomes one debt that any of them collects.",
   "t": "**다른 고리대금업자**가 빚을 할인된 값에 넘겨받기도 한다. 몇 번 그러다 보면 업자들끼리 말을 나누기 시작한다: 모두 하나의 빚이 되고, 그중 누구든 받으러 온다."
- },
- "e99fbccadfb0": {
-  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies there in about half the days of the road",
-  "t": "어느 대사관으로든 윙가 우편: **1 펄**(엽서 크기, 최대 무게는 펄 볼 4개). 길로 갈 때 걸리는 날의 약 절반 만에 날아간다"
  },
  "eef38c7fb2a7": {
   "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, and make it sound like no problem: 100 to 500 pearls, due in 30 days, at 4% a day around Sanbi, 4.5% around Tolerideme, 5% around Freeish and 5.5% around Gandew. It compounds. The debt is paid to a shark in the region it was taken in.",
