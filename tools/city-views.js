@@ -1,5 +1,5 @@
 /* Copies the city views (a picture of every city, kingdom and village from above, with where its spots and ways out
-   are, and the second views of some: a mountain from outside or inside, a lighthouse up close) from the lore site into data/city-views/, for the City views on the travel map page (site/js/city-view.js).
+   are, and the second views of some: a mountain from outside or inside, a lighthouse up close, the inside of an embassy or a castle) from the lore site into data/city-views/, for the City views on the travel map page (site/js/city-view.js).
 
      node tools/city-views.js                      from https://www.husbandoutworld.com/data/city-views/
      node tools/city-views.js <address or folder>  from somewhere else, like a local build of the lore site
@@ -10,20 +10,23 @@
 
    The Pages workflow runs this on every deploy. Nothing copied is ever run, and only what's expected is kept: ids of small
    letters, numbers and dashes, format 1, and real PNG or WebP pictures of a sensible size. A view that isn't whole is
-   left out with a warning. A second view whose `side` this site can't show yet is skipped, which is no mistake, and so is one
-   that belongs to no single place (a building many towns share, or a cavern, which has a zone of the world map instead). Views are joined by doors: one that leads to a view that
+   left out with a warning. A second view whose `side` this site can't show yet is skipped, which is no mistake, and so is a
+   cavern, which has a zone of the world map and no place. A building many towns share (the embassy) is kept once, with the
+   towns whose doors lead to it. Views are joined by doors: one that leads to a view that
    isn't here, or that has no way back, is taken out of the copy, so every door in data/city-views/ leads somewhere. Any other
    key a view has is kept as it is. When the lore site has none, there is no data/city-views/index.json, and the site doesn't
    offer City views. It never fails the build.
 
    It writes its own index.json: { format, default, types: [{ id, name, filter }], views: [{ id, files }],
-   sides: [{ id, of, side, files }], bytes }. A side is a second view (sides/<id>.json there and here) of the place `of`. */
+   sides: [{ id, of, side, n, name, files }], bytes }. A side is a second view (sides/<id>.json there and here) of the place
+   `of`; n and name are there when it's one floor of a building. A shared one has no `of`, but
+   towns: [{ of, from, door }]: the place, and the view and the door of it that lead in. */
 "use strict";
 const fs = require("fs");
 const path = require("path");
 
 const FORMAT = 1;
-const SIDES = ["outside", "inside", "lighthouse"];   // what a second view shows of its place, as far as city-view.js can show it
+const SIDES = ["outside", "inside", "embassy", "grounds", "floor", "tower", "lighthouse"];   // what a second view shows of its place, as far as city-view.js can show it
 const NAME = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const isName = (x) => typeof x === "string" && NAME.test(x);
 const MAX_PICTURE = 8 * 1024 * 1024;
@@ -59,8 +62,9 @@ async function view(id, types, folder) {
   if (v.format !== FORMAT) throw new Error(`format ${v.format}; this site reads format ${FORMAT}`);
   if (!Array.isArray(v.size) || v.size.length !== 2 || !v.size.every((n) => n > 0)) throw new Error("no size");
   if (folder && !isName(v.side)) throw new Error("it doesn't say what it shows of its place");
-  if (folder && (!SIDES.includes(v.side) || (v.of === undefined && (v.shared === true || isName(v.zone))))) return { skip: v.side };
-  if (folder && !isName(v.of)) throw new Error("it doesn't say which place it's of");
+  const shared = v.of === undefined && v.shared === true;
+  if (folder && (!SIDES.includes(v.side) || (v.of === undefined && isName(v.zone)))) return { skip: v.side };
+  if (folder && !shared && !isName(v.of)) throw new Error("it doesn't say which place it's of");
   if (![v.points, v.exits, v.doors || []].every((list) => Array.isArray(list) && list.every((p) => isAt(p.at, v.size)))) throw new Error("a spot is outside the picture");
   const files = { [`${folder}${id}.json`]: data };
   for (const [type, pic] of Object.entries(v.pictures || {})) {
@@ -70,7 +74,9 @@ async function view(id, types, folder) {
     files[pic.file] = bytes;
   }
   if (Object.keys(files).length < 2) throw new Error("no picture");
-  return folder ? { id, of: v.of, side: v.side, v, files } : { id, v, files };
+  if (!folder) return { id, v, files };
+  const floor = { n: Number.isInteger(v.n) ? v.n : undefined, name: typeof v.name === "string" ? v.name : undefined };
+  return shared ? { id, side: v.side, ...floor, towns: [], v, files } : { id, of: v.of, side: v.side, ...floor, v, files };
 }
 
 // Takes out the doors that lead nowhere here. One door gone can leave another with no way back, so it goes on until none is.
@@ -121,6 +127,14 @@ function closeDoors(all, skipped) {
   }));
   if (!all.some((x) => !x.folder)) return;
   closeDoors(all, skipped);
+  // Which towns a shared building is in: the ones with a door to it.
+  for (const { id, of = id, v, towns } of all) {
+    if (!towns) for (const d of v.doors || []) {
+      const to = all.find((x) => x.towns && x.id === d.to);
+      if (to && !to.towns.some((t) => t.of === of)) to.towns.push({ of, from: id, door: d.id });
+    }
+  }
+  all.forEach((x) => x.towns && x.towns.sort((a, b) => (a.of < b.of ? -1 : 1)));
   for (const { folder, v, files, changed, ...is } of all) {
     if (changed) files[`${folder}${is.id}.json`] = Buffer.from(JSON.stringify(v));
     for (const [file, data] of Object.entries(files)) {

@@ -5,8 +5,11 @@
    The views are data, copied from the lore site by tools/city-views.js (made in Vraki Atlas; the format is in its
    views/README.md). When they aren't there, CityView.ready() answers null and has() is always false.
 
-   A place can have more than one view: a mountain town from outside and from inside, and a lighthouse up close. It opens
-   from outside when it can, buttons over the picture change the view, and each view has pins of its own.
+   A place can have more than one view: a mountain town from outside and from inside, a lighthouse up close, the inside of
+   its embassy, its castle floor by floor. It opens from outside when it can, buttons over the picture (a menu, when there
+   are many) change the view, and each view has pins of its own. The doors of a view lead to the place's other views, and
+   one comes out at the door on the other side. A building many towns share (the embassy) is a view of each of them, so
+   its doors lead back to that town, and its pins are that town's too: its view's id is "embassy@sanbi".
 
    Usage:
      <link rel="stylesheet" href="site/css/city-view.css">
@@ -21,7 +24,10 @@
         title    (id) => the same for a heading (name when left out)
         kind     (kind) => the word for a kind of spot ("market"), for spots with no name
         way      (kind, place) => what a way out is called ("Road to Sanbi"); place is "" when it leads nowhere named
-        words    { spots, ways, numbers, picture, draft, guess, close, error, look, views, outside, inside, above, lighthouse }
+        say      (text) => a name the data spells out ("Kitchen", "Bank"), in the reader's language (as it is when left out)
+        view     (view) => what a view is called, for one that words has no better name for; "" when it has none
+        words    { spots, ways, doors, floors, rooms, level, under, general, access: { badge, citizens, … }, numbers, picture, draft,
+                 guess, close, error, look, views, and a word for each side: outside, inside, above, embassy, … }
                  (English when left out)
         viewer   MapViewer's own words (its data-text), as an object
         pins     the reader's own pins, kept by the page: { get(id), set(id, list), first(id) }, by the view's id (a second
@@ -33,14 +39,15 @@
                  first (can be left out) answers, as a promise, the "on" of a pin that has none
      .ready()          a promise of the index ({ default, types, views: [{ id, files }], sides, bytes }), or null
      .has(id)          is there a view of this place? (false until ready() is done)
-     .views(id)        a place's views, in the order they're offered: [{ id, of, side }], side being "outside", "above", "inside"
-                       or "lighthouse". Without an id, every view there is
+     .views(id)        a place's views, in the order they're offered: [{ id, of, side }], side being "outside", "above",
+                       "inside", "embassy", "grounds", "floor", "tower" or "lighthouse". Without an id, every view there is
+     .label(view)      what one of them is called ("From inside", "First floor")
      .files()          every file's address, to save them all for offline use
      .open(id, view)   opens it, with that one of its views (the first when left out)
 
    Pressing a spot in the list finds it on the picture, and the other way round. "Show the numbers" takes them off, for
    showing the picture at the table, and the reader's own pins and notes with them ("Show my pins" takes off only
-   those). A pin is put down by pressing the picture, or with Enter in the middle of what it shows. Each background type a place has (pixel art first) can be picked when there are two.
+   those). Floors and rooms are listed too, and pressing one outlines it. A pin is put down by pressing the picture, or with Enter in the middle of what it shows. Each background type a place has (pixel art first) can be picked when there are two.
 
    Accessible: a modal dialog with a heading; the lists are buttons and carry everything the picture shows; Esc or ×
    closes. It moves only through MapViewer, which respects prefers-reduced-motion. It sends nothing and saves nothing
@@ -50,10 +57,11 @@
 (function () {
   "use strict";
   const o = {
-    base: "data/city-views/", name: (id) => id, title: null, kind: (k) => k.replace(/-/g, " "), way: (k, place) => (place ? k + " to " + place : k), viewer: null, pins: null,
+    base: "data/city-views/", name: (id) => id, title: null, kind: (k) => k.replace(/-/g, " "), way: (k, place) => (place ? k + " to " + place : k), viewer: null, pins: null, say: (text) => text, view: null,
     words: {
-      spots: "Spots", ways: "Ways out", numbers: "Show the numbers", picture: "{place}, seen from above", look: "Picture",
-      views: "Views", outside: "From outside", above: "From above", inside: "From inside", lighthouse: "Lighthouse",
+      spots: "Spots", ways: "Ways out", doors: "Doors", floors: "Floors", rooms: "Rooms", level: "Floor {n}: {name}", under: "Underground: {name}", general: "The general here: {name}",
+      access: { badge: "Badge needed", citizens: "Citizens only", guests: "Invited guests only", staff: "Staff only", danger: "Dangerous", closed: "Closed" }, numbers: "Show the numbers", picture: "{place}, seen from above", look: "Picture",
+      views: "Views", outside: "From outside", above: "From above", inside: "From inside", embassy: "Embassy", grounds: "Castle grounds", floor: "Floor", tower: "Tower", lighthouse: "Lighthouse",
       draft: "A draft: the author hasn’t approved this layout yet.", guess: "Spots marked * were placed by guess.",
       close: "Close", error: "This view couldn’t load. Try again with a connection.",
       pins: "My pins", pinsOnly: "Only you see these.", showPins: "Show my pins", addPin: "Add a pin",
@@ -77,19 +85,27 @@
   const has = (id) => !!index && index.views.some((v) => v.id === id);
   // Every view there is. A place's own view shows it from above, or, when a second view shows a mountain town from the other
   // side of the rock, from outside or from inside.
-  const ORDER = ["outside", "above", "inside", "lighthouse"];
+  const ORDER = ["outside", "above", "inside", "embassy", "grounds", "floor", "tower", "lighthouse"];
   const OTHER = { outside: "inside", inside: "outside" };
   function everyView() {
     if (!index) return [];
-    const sides = Array.isArray(index.sides) ? index.sides.filter((s) => ORDER.includes(s.side)) : [];
+    // A building many towns share is a view of each of them: `file` is the one it's drawn from, `from` and `door` the way back out.
+    const sides = (Array.isArray(index.sides) ? index.sides.filter((s) => ORDER.includes(s.side)) : [])
+      .flatMap((s) => (s.towns ? s.towns.map((t) => Object.assign({}, s, t, { id: s.id + "@" + t.of, file: s.id })) : [s]));
     return index.views.map((v) => {
       const second = sides.find((s) => s.of === v.id && OTHER[s.side]);
       return { id: v.id, of: v.id, side: second ? OTHER[second.side] : "above", files: v.files };
     }).concat(sides);
   }
   const views = (id) => everyView().filter((v) => id === undefined || v.of === id).sort((a, b) => (id === undefined ? 0 : ORDER.indexOf(a.side) - ORDER.indexOf(b.side)));
-  const files = () => everyView().flatMap((v) => v.files.map((f) => o.base + f));
+  const files = () => [...new Set(everyView().flatMap((v) => v.files.map((f) => o.base + f)))];
   const title = (id) => (o.title && o.title(id)) || o.name(id) || id;
+  const label = (view) => (o.view && o.view(view)) || (view.name ? o.say(view.name) : o.words[view.side]);
+  // Where a door leads: { view, arrive }, arrive being the door one comes out at.
+  function through(view, door) {
+    if (door.to === "back") return { view: everyView().find((x) => x.id === view.from), arrive: view.door };
+    return { view: views(view.of).find((x) => (x.file || x.id) === door.to), arrive: door.arrive };
+  }
   // A pin's place, kept on the picture (a save file could hold anything).
   const inside = (n, low, high) => Math.min(high, Math.max(low, Number(n) || 0));
   const at = (v, i) => (Array.isArray(v) && Number.isFinite(v[i]) ? v[i] : NaN);
@@ -151,15 +167,17 @@
 
   // The marks over the picture: a number on each spot, standing on top of it, and a letter at each way out.
   function marks(v, picked) {
-    const mark = (p, text, cls) => `<g class="city-view__mark ${cls}${picked === p.id ? " is-picked" : ""}"><circle cx="${p.x}" cy="${p.y}" r="8"/><text x="${p.x}" y="${p.y + 3.4}">${esc(text)}</text></g>`;
+    const u = v.size[0] / 640;   // a view of a larger building is drawn smaller, and its marks aren't
+    const mark = (p, text, cls) => `<g class="city-view__mark ${cls}${picked === p.id ? " is-picked" : ""}" transform="translate(${p.x} ${p.y}) scale(${u})"><circle r="8"/><text y="3.4">${esc(text)}</text></g>`;
     // A pin is a drop with its tip on the spot.
-    const drop = (p) => `<g class="city-view__mark is-pin${picked === p.id ? " is-picked" : ""}" transform="translate(${p.x} ${p.y})"><path d="M0 0L-6.2 -7.6A8 8 0 1 1 6.2 -7.6Z"/><text y="-9.3">${esc(p.text)}</text></g>`;
+    const drop = (p) => `<g class="city-view__mark is-pin${picked === p.id ? " is-picked" : ""}" transform="translate(${p.x} ${p.y}) scale(${u})"><path d="M0 0L-6.2 -7.6A8 8 0 1 1 6.2 -7.6Z"/><text y="-9.3">${esc(p.text)}</text></g>`;
     const all = v.marks.concat(numbers && showPins ? v.pins || [] : []).map((p) => ({ p, html: p.pin ? drop(p) : mark(p, p.text, p.way ? "is-way" : "") }));
     all.sort((a, b) => (a.p.id === picked) - (b.p.id === picked));   // the picked one is drawn last, on top
-    return `<svg viewBox="0 0 ${v.size[0]} ${v.size[1]}">${all.map((m) => (numbers || (m.p.id === picked && !m.p.pin) ? m.html : "")).join("")}</svg>`;
+    const area = numbers && v.areas.find((a) => a.id === picked);   // the floor or the room that's picked
+    return `<svg viewBox="0 0 ${v.size[0]} ${v.size[1]}">${area ? `<polygon class="city-view__area" points="${area.area.join(" ")}"/>` : ""}${all.map((m) => (numbers || (m.p.id === picked && !m.p.pin) ? m.html : "")).join("")}</svg>`;
   }
 
-  async function open(id, which, from) {
+  async function open(id, which, from, arrive) {
     const mine = ++asked;
     const d = dialog();
     fresh = !d.open;
@@ -175,44 +193,84 @@
     fresh = false;
     if (!v || v.format !== 1) { d.innerHTML = head(view ? view.of : id) + `<p class="city-view__note">${esc(o.words.error)}</p>`; return; }
     Object.assign(v, { view, first });
-    draw(d, v);
+    draw(d, v, arrive);
     d.scrollTop = 0;
-    ((from && d.querySelector('[data-cv-view][aria-pressed="true"]')) || d.querySelector("h2")).focus({ preventScroll: true });
+    ((from && d.querySelector('[data-cv-view][aria-pressed="true"], [data-cv-views]')) || d.querySelector("h2")).focus({ preventScroll: true });
   }
 
-  function draw(d, v) {
-    const W = v.size[0], H = v.size[1];
-    const keep = (p) => ({ x: Math.min(W - 9, Math.max(9, p.x)), y: Math.min(H - 9, Math.max(9, p.y)) });
+  // The middle of an outline, for a room's number.
+  function middle(area) {
+    let all = 0, x = 0, y = 0;
+    area.forEach((a, i) => { const b = area[(i + 1) % area.length], w = a[0] * b[1] - b[0] * a[1]; all += w; x += (a[0] + b[0]) * w; y += (a[1] + b[1]) * w; });
+    return all ? { x: x / (3 * all), y: y / (3 * all) } : { x: area[0][0], y: area[0][1] };
+  }
+  const isOutline = (a) => Array.isArray(a) && a.length > 2 && a.every((q) => Number.isFinite(at(q, 0) + at(q, 1)));
+
+  function draw(d, v, arrive) {
+    const W = v.size[0], H = v.size[1], u = W / 640;
+    const keep = (p) => ({ x: Math.min(W - 9 * u, Math.max(9 * u, p.x)), y: Math.min(H - 9 * u, Math.max(9 * u, p.y)) });
     const spots = v.points.map((p, i) => Object.assign({
-      id: p.id, text: String(i + 1), guess: p.basis === "proposed", label: (p.ref && o.name(p.ref)) || p.name || o.kind(p.kind)
-    }, keep({ x: p.at[0], y: p.at[1] - (p.tall || 0) - 4 })));
+      id: p.id, text: String(i + 1), guess: p.basis === "proposed", access: p.access, label: (p.ref && o.name(p.ref)) || (p.name && o.say(p.name)) || o.kind(p.kind)
+    }, keep({ x: p.at[0], y: p.at[1] - (p.tall || 0) - 4 * u })));
     const ways = v.exits.map((p, i) => Object.assign({ id: p.id, text: letter(i), way: true, kind: p.kind, leads: p.leads || [] }, keep({ x: p.at[0], y: p.at[1] })));
-    v.marks = spots.concat(ways);
+    // Rooms are numbered after the spots, and floors are only named: their spots carry the numbers.
+    const rooms = (v.rooms || []).filter((r) => isOutline(r.area)).map((r, i) => Object.assign({
+      id: "room:" + r.id, text: String(spots.length + i + 1), guess: r.basis === "proposed", label: o.say(r.name), access: r.access, area: r.area
+    }, keep(middle(r.area))));
+    const levels = (v.floors || []).filter((f) => Number.isFinite(f.y + at(f.x, 0) + at(f.x, 1))).sort((a, b) => a.y - b.y);
+    const high = Math.min(60, ...levels.slice(1).map((f, i) => f.y - levels[i].y));   // the lowest ceiling, for the top floor too
+    const floors = levels.map((f) => ({
+      id: "floor:" + f.id, guess: f.basis === "proposed", access: f.access, x: (f.x[0] + f.x[1]) / 2, y: f.y - high / 2, zoom: 1.4,
+      label: (f.n > 0 ? o.words.level.replace("{n}", f.n) : o.words.under).replace("{name}", () => o.say(f.name)),
+      area: [[f.x[0], f.y - high], [f.x[1], f.y - high], [f.x[1], f.y], [f.x[0], f.y]]
+    }));
+    // A door at a spot has the spot's mark; any other has a letter of its own, after the ways out.
+    const loose = (v.doors || []).filter((p) => !spots.some((s) => s.id === p.point));
+    const doors = (v.doors || []).map((p) => {
+      const spot = spots.find((s) => s.id === p.point), to = through(v.view, p);
+      return Object.assign({ access: p.access, guess: p.basis === "proposed", to }, spot ? { id: spot.id, text: spot.text, spot: true }
+        : Object.assign({ id: "door:" + p.id, text: letter(ways.length + loose.indexOf(p)), way: true, door: true }, keep({ x: p.at[0], y: p.at[1] - (p.tall || 0) / 2 })), { door: p.id });
+    }).filter((p) => p.to.view);
+    v.marks = spots.concat(rooms, ways, doors.filter((p) => !p.spot));
+    v.areas = floors.concat(rooms);
     const types = index.types.filter((t) => v.pictures[t.id]);
     const type = types.find((t) => t.id === look) || types.find((t) => t.id === index.default) || types[0];
     const src = encodeURI(o.base + v.pictures[type.id].file);
-    const name = title(v.view.of), side = o.words[v.view.side];
+    const name = title(v.view.of), side = label(v.view);
     const others = views(v.view.of), sub = others.length > 1 || v.view.side !== "above" ? side : "";
-    const label = v.view.side === "above" ? o.words.picture.replace("{place}", name) : name + ", " + side;
+    const alt = v.view.side === "above" ? o.words.picture.replace("{place}", name) : name + ", " + side;
     const num = (p) => `<span class="city-view__num">${esc(p.text)}</span>`;
+    // Who a spot, a floor, a room or a door is for. What the whole view already says isn't said again.
+    const who = (p) => (p.access && p.access !== v.access && o.words.access[p.access]) || "";
+    const text = (p) => `<span>${esc(p.label)}${p.guess ? " *" : ""}${who(p) ? ` <small>${esc(who(p))}</small>` : ""}</span>`;
+    const listed = (heading, list) => (list.length ? `<h3>${esc(heading)}</h3><ul>${list.map((p) => `<li><button type="button" data-cv-spot="${esc(p.id)}" aria-pressed="false">${p.text ? num(p) : ""}${text(p)}</button></li>`).join("")}</ul>` : "");
+    // What a door leads to: the place itself, or one of its other views by name.
+    doors.forEach((p) => { const to = p.to.view; p.label = to.side === "above" ? name : OTHER[to.side] ? name + " · " + label(to) : label(to); });
+    const general = v.view.file && v.towns && v.towns[v.view.of] && v.towns[v.view.of].general;
+    const notes = [v.access && o.words.access[v.access] ? o.words.access[v.access] + "." : "", general ? o.words.general.replace("{name}", () => general) + "." : "",
+      v.status !== "official" ? o.words.draft : "", spots.concat(rooms, floors, doors).some((p) => p.guess) ? o.words.guess : ""];
+    const count = (x) => { const n = numbers && showPins ? (pinsOf(x.id) || []).length : 0; return n ? ` (${n})` : ""; };
+    const menu = others.length > 4;
     placing = null;
     const pinsOf = (id) => (o.pins && o.pins.get(id)) || null;
-    const mine = () => { const list = pinsOf(v.id); return list && list.map((p) => Object.assign({}, p, follow(p.on || v.first, p, v))); };   // null: this reader has no pins, so nothing below says a word about them
+    const mine = () => { const list = pinsOf(v.view.id); return list && list.map((p) => Object.assign({}, p, follow(p.on || v.first, p, v))); };   // null: this reader has no pins, so nothing below says a word about them
     const hasPins = !!mine();
     d.innerHTML = head(v.view.of, sub) + `
       <div class="city-view__body">
         <div class="city-view__picture${type.filter === "nearest" ? " is-pixel" : ""}">
-          ${others.length > 1 ? `<p class="city-view__views" role="group" aria-label="${esc(o.words.views)}">${others.map((x) => `<button type="button" data-cv-view="${esc(x.id)}" aria-pressed="${x.id === v.id}">${esc(o.words[x.side])}<span></span></button>`).join("")}</p>` : ""}
+          ${menu ? `<p class="city-view__views"><label>${esc(o.words.views)} <select data-cv-views>${others.map((x) => `<option value="${esc(x.id)}"${x.id === v.view.id ? " selected" : ""}>${esc(label(x))}</option>`).join("")}</select></label></p>`
+            : others.length > 1 ? `<p class="city-view__views" role="group" aria-label="${esc(o.words.views)}">${others.map((x) => `<button type="button" data-cv-view="${esc(x.id)}" aria-pressed="${x.id === v.view.id}">${esc(label(x))}<span></span></button>`).join("")}</p>` : ""}
           <figure class="map-viewer" data-map-viewer data-src="${esc(src)}" data-full="${esc(src)}" data-ratio="${W / H}" data-max-zoom="5"
-            data-label="${esc(label)}"${o.viewer ? ` data-text="${esc(JSON.stringify(o.viewer))}"` : ""}></figure>
+            data-label="${esc(alt)}"${o.viewer ? ` data-text="${esc(JSON.stringify(o.viewer))}"` : ""}></figure>
           <p class="city-view__tools"><label><input type="checkbox" data-cv-numbers${numbers ? " checked" : ""}> ${esc(o.words.numbers)}</label>
             ${hasPins ? `<label><input type="checkbox" data-cv-pins${showPins ? " checked" : ""}> ${esc(o.words.showPins)}</label>` : ""}
             ${types.length > 1 ? `<label>${esc(o.words.look)} <select data-cv-look>${types.map((t) => `<option value="${esc(t.id)}"${t === type ? " selected" : ""}>${esc(t.name)}</option>`).join("")}</select></label>` : ""}</p>
-          <p class="city-view__note">${[v.status !== "official" ? o.words.draft : "", spots.some((p) => p.guess) ? o.words.guess : ""].filter(Boolean).map(esc).join(" ")}</p>
+          <p class="city-view__note">${notes.filter(Boolean).map(esc).join(" ")}</p>
         </div>
         <div class="city-view__lists">
           ${hasPins ? '<section class="city-view__pins" data-cv-mine></section>' : ""}
-          ${spots.length ? `<h3>${esc(o.words.spots)}</h3><ul>${spots.map((p) => `<li><button type="button" data-cv-spot="${esc(p.id)}" aria-pressed="false">${num(p)}<span>${esc(p.label)}${p.guess ? " *" : ""}</span></button></li>`).join("")}</ul>` : ""}
+          ${doors.length ? `<h3>${esc(o.words.doors)}</h3><ul>${doors.map((p, i) => `<li><button type="button" class="city-view__door" data-cv-door="${i}">${num(p)}${text(p)}</button></li>`).join("")}</ul>` : ""}
+          ${listed(o.words.floors, floors)}${listed(o.words.rooms, rooms)}${listed(o.words.spots, spots)}
           ${ways.length ? `<h3>${esc(o.words.ways)}</h3><ul>${ways.map((p) => (p.leads.length ? p.leads : [""]).map((to) => {
             const text = `${num(p)}<span>${esc(o.way(p.kind, to && o.name(to)))}</span>`;
             return `<li>${to && has(to) ? `<button type="button" data-city-view="${esc(to)}">${text}</button>` : `<span class="city-view__way">${text}</span>`}</li>`;
@@ -224,7 +282,7 @@
     const box = d.querySelector(".map-viewer__box");
     let picked = null;
     const redraw = () => {
-      v.pins = (mine() || []).map((p, i) => ({ id: p.id, pin: true, text: String(i + 1), x: inside(p.x, 9, W - 9), y: inside(p.y, 22, H) }));
+      v.pins = (mine() || []).map((p, i) => ({ id: p.id, pin: true, text: String(i + 1), x: inside(p.x, 9, W - 9), y: inside(p.y, 22 * u, H) }));
       viewer.layer(marks(v, picked));
     };
     redraw();
@@ -237,24 +295,31 @@
         b.setAttribute("aria-pressed", String(on));
         if (on && fromPicture) b.scrollIntoView({ block: "nearest" });
       });
+      d.querySelectorAll("[data-cv-door]").forEach((b) => {
+        const on = !!picked && doors[b.dataset.cvDoor].id === picked;
+        b.classList.toggle("is-picked", on);
+        if (on && fromPicture) b.scrollIntoView({ block: "nearest" });
+      });
       const own = d.querySelector(".city-view__pin");
       if (own && fromPicture) own.scrollIntoView({ block: "nearest" });
-      const p = v.marks.concat(v.pins).find((m) => m.id === picked);
+      const p = v.marks.concat(v.areas, v.pins).find((m) => m.id === picked);
       if (p && !fromPicture) {
-        viewer.zoomTo(p.x / W, p.y / H, Math.max(viewer.zoom, 2));
+        viewer.zoomTo(p.x / W, p.y / H, Math.max(viewer.zoom, p.zoom || 2));
         if (box.getBoundingClientRect().top < 0) box.scrollIntoView({ block: "nearest" });   // on a phone the list is under the picture
       }
     }
     d.querySelectorAll("[data-cv-spot]").forEach((b) => b.addEventListener("click", () => pick(b.dataset.cvSpot)));
-    d.querySelectorAll("[data-cv-view]").forEach((b) => b.addEventListener("click", () => { if (b.dataset.cvView !== v.id) open(v.view.of, b.dataset.cvView, true); }));
+    d.querySelectorAll("[data-cv-view]").forEach((b) => b.addEventListener("click", () => { if (b.dataset.cvView !== v.view.id) open(v.view.of, b.dataset.cvView, true); }));
+    d.querySelectorAll("[data-cv-views]").forEach((s) => s.addEventListener("change", () => open(v.view.of, s.value, true)));
+    d.querySelectorAll("[data-cv-door]").forEach((b) => b.addEventListener("click", () => { const { view, arrive: at } = doors[b.dataset.cvDoor].to; open(view.of, view.id, false, at); }));
 
     // ---- the reader's own pins
     const words = o.words;
     function drawPins() {
       d.querySelectorAll("[data-cv-view]").forEach((b) => {   // how many pins each view of the place has
-        const n = numbers && showPins ? (pinsOf(b.dataset.cvView) || []).length : 0;
-        b.querySelector("span").textContent = n ? ` (${n})` : "";
+        b.querySelector("span").textContent = count({ id: b.dataset.cvView });
       });
+      d.querySelectorAll("[data-cv-views] option").forEach((x, i) => { x.textContent = label(others[i]) + count(others[i]); });
       const el = d.querySelector("[data-cv-mine]");
       if (!el) return;
       el.hidden = !numbers || !showPins;
@@ -272,7 +337,7 @@
       const before = mine() || [];
       const list = change(before) || before;
       list.forEach((p) => { if (p.on || v.first !== undefined) p.on = seen(v, p); });   // one whose first picture isn't known yet waits for it
-      o.pins.set(v.id, list);
+      o.pins.set(v.view.id, list);
     }
     function startPlacing(move) {
       placing = { move, stop() { placing = null; box.classList.remove("is-placing"); drawPins(); const b = d.querySelector("[data-cv-add]"); if (b) b.focus(); } };
@@ -282,7 +347,7 @@
       box.scrollIntoView({ block: "nearest" });
     }
     function putPin(x, y) {
-      const at = { x: Math.round(inside(x, 9, W - 9)), y: Math.round(inside(y, 22, H)) };
+      const at = { x: Math.round(inside(x, 9, W - 9)), y: Math.round(inside(y, 22 * u, H)) };
       const id = placing.move || "pin-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
       if (placing.move) keepPins((list) => { Object.assign(list.find((p) => p.id === id) || {}, at, { on: seen(v, at) }); });
       else keepPins((list) => { list.push({ id, x: at.x, y: at.y, name: "", text: "", on: seen(v, at) }); });
@@ -352,11 +417,13 @@
       const { x, y } = spotAt(e.clientX, e.clientY);
       if (placing) { putPin(x, y); return; }
       const pins = numbers && showPins ? v.pins.map((p) => ({ id: p.id, x: p.x, y: p.y - 12 })) : [];
-      const near = pins.concat(spots).map((p) => ({ id: p.id, far: Math.hypot(p.x - x, p.y - y) })).sort((a, b) => a.far - b.far)[0];
-      if (near && near.far <= NEAR) pick(near.id, true);
+      const near = pins.concat(spots, rooms, doors.filter((p) => !p.spot)).map((p) => ({ id: p.id, far: Math.hypot(p.x - x, p.y - y) })).sort((a, b) => a.far - b.far)[0];
+      if (near && near.far <= NEAR * u) pick(near.id, true);
     });
     d.querySelector("[data-cv-numbers]").addEventListener("change", (e) => { numbers = e.target.checked; hideOrShow(); });
     hideOrShow();
+    const came = arrive && numbers && doors.find((p) => p.door === arrive);   // through a door: that's where one stands now
+    if (came) pick(came.id, true);
     const select = d.querySelector("[data-cv-look]");
     if (select) select.addEventListener("change", () => { look = select.value; draw(d, v); d.querySelector("[data-cv-look]").focus(); });
   }
@@ -368,6 +435,6 @@
 
   window.CityView = {
     setup(options) { const { words, ...rest } = options || {}; Object.assign(o, rest); Object.assign(o.words, words); },
-    ready, has, views, files, open
+    ready, has, views, label, files, open
   };
 })();
