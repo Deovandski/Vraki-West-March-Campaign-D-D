@@ -7,6 +7,8 @@
    This page only drives it through its hooks: it rings the chosen route, marks traveled circles and shows the
    numbers. The road circles' numbers and roads come from the same place (data/world-map.json, issue #44). When
    those files are missing, the page shows the campaign's own map picture in MapViewer instead.
+   Seasons: the map shows the season of the campaign's own date, drawn by the lore site's SeasonMap (also copied, also
+   never edited here). Snow is weather, so the DM says how much there is. Without those files the map stays in summer.
    City views: every city, kingdom and village from above (site/js/city-view.js), opened from a list here or from the
    place's own panel on the map. The deploy copies them from the lore site (tools/city-views.js); without them the page
    doesn't mention them. */
@@ -200,6 +202,34 @@
   // The LayerMap component's script and stylesheet, loaded the first time the map page opens (VW.loadOnce).
   const layerMap = () => VW.loadOnce("LayerMap", WORLD.js, WORLD.css);
 
+  /* ---------------- seasons ---------------- */
+  // The campaign's date, on the map: which season it is, which trees have turned, and the DM's snow. SeasonMap.cover()
+  // gives a canvas that lies over the lore map's picture, so the map itself is never changed.
+  const SEASONS = { src: "data/seasons/", js: "data/season-map.js", css: "data/season-map.css" };
+  const SEASON = { spring: N_("Spring"), summer: N_("Summer"), fall: N_("Fall"), winter: N_("Winter") };
+  let seasonP = null;
+  function season() {   // null when the deploy had none, or the browser can't draw it
+    if (!seasonP) seasonP = VW.loadOnce("SeasonMap", SEASONS.js, SEASONS.css).then((SM) => SM.cover(SEASONS.src)).catch(() => { seasonP = null; return null; });
+    return seasonP;
+  }
+  // Redrawn by hand, not with the page, so the map keeps its zoom while the snow is moved.
+  async function drawSeason(m) {
+    const spot = m.querySelector(".travel-world"), panel = m.querySelector(".map-season");
+    if (!spot || !spot.layerMap || !spot.layerMap.cover || !panel) return;   // the campaign's own picture has no seasons
+    const it = await season();
+    if (!it || !panel.isConnected) return;
+    const s = store.state, date = s.campaign.date || { month: "Moacir", day: 1, year: 1042 };
+    const on = s.mapSeason !== false, look = it.look(it.day(date.month, parseInt(date.day, 10) || 1));
+    panel.hidden = false;
+    panel.querySelector("[data-season-now]").innerHTML = "<b>" + esc(VW.calendar.fmtDate(date, true)) + "</b>: " + esc(look.from === look.to
+      ? __(SEASON[look.to]) : __("{from} turns into {to}", { from: __(SEASON[look.from]), to: __(SEASON[look.to]) }));
+    if (!on) { spot.layerMap.cover(null); return; }
+    try {
+      await it.show(it.day(date.month, parseInt(date.day, 10) || 1), VW.util.num(s.mapSnow) / 100);
+      if (store.state.mapSeason !== false) spot.layerMap.cover(it.canvas);
+    } catch (e) { spot.layerMap.cover(null); }   // a picture that isn't there: summer
+  }
+
   /* ---------------- city views ---------------- */
   // A spot with no name of its own shows what it is; a kind that isn't here shows as the data spells it.
   const SPOTS = {
@@ -354,6 +384,15 @@
         <figure class="map-viewer" data-map-viewer data-src="${encPath(MAP.src)}" data-hires="${encPath(MAP.hires)}" data-full="${encPath(MAP.full)}" data-label="${esc(MAP.label)}" data-text="${esc(JSON.stringify(viewerText()))}"></figure>
       </div>
 
+      <section class="map-season panel" aria-labelledby="ms-h" hidden>
+        <h2 id="ms-h">${__("The season on the map")}</h2>
+        <p data-season-now aria-live="polite"></p>
+        <p><label class="check"><input type="checkbox" data-bind="mapSeason"${s.mapSeason !== false ? " checked" : ""}> ${__("Show the season of the campaign’s date")}</label></p>
+        ${dm ? `<label class="f"><span class="f-label">${__("Snow on the map")}</span><input type="range" min="0" max="100" step="5" data-bind="mapSnow" value="${esc(VW.util.num(s.mapSnow))}"></label>
+        <p class="muted small">${__("Snow comes with the weather, not with the season, so how much there is is up to you. The date is the one on the Campaign page.")}</p>` : ""}
+        <p class="muted small">${__("The original world map was drawn by Mitsukiven and Feiourm. On top of it, AI was used to change its layers for the seasons, and for the transition between them.")}</p>
+      </section>
+
       <section class="route-finder panel" aria-labelledby="rf-h">
         <h2 id="rf-h">${__("How far is it?")}</h2>
         <div class="frow">
@@ -411,6 +450,7 @@
       if (w) loadWorld(spot, data, w);
     }
     if (w) drawCircles(m, data, w);
+    drawSeason(m);
   }
 
   // Swaps the map picture for the lore site's world map. A failure leaves the picture where it is.
@@ -434,7 +474,7 @@
         });
         el.addEventListener("layer-map:opened", cityViewButton);
         const page = el.closest(".travel-map");
-        if (page) drawCircles(page.parentNode, data, w);
+        if (page) { drawCircles(page.parentNode, data, w); drawSeason(page.parentNode); }
       })
       .catch(() => {});
   }
@@ -493,6 +533,7 @@
   }
 
   async function onBind(el) {
+    if (el.dataset.bind === "mapSeason" || el.dataset.bind === "mapSnow") return drawSeason(document.querySelector(".travel-map").parentNode);
     if (el.dataset.bind !== "mapNumbers") return;   // mapPressMark only needs saving, which the binding does
     const [data, w] = await Promise.all([VW.content.data(), world()]);
     if (w) drawCircles(document.querySelector(".travel-map").parentNode, data, w);

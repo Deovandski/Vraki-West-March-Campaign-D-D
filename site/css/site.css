@@ -806,7 +806,8 @@ body.page-terminal .site-footer a:hover { color: #b6ffa6; }
   --travel-planner-card: var(--card); --travel-planner-line: var(--line); --travel-planner-ink: var(--ink); --travel-planner-muted: var(--ink-2);
   --travel-planner-accent: var(--focus); font-family: var(--ui); margin: 0;
 }
-.map-circles { margin: 22px 0; max-width: 760px; }
+.map-circles, .map-season { margin: 22px 0; max-width: 760px; }
+.map-season input[type="range"] { width: 100%; height: 44px; accent-color: var(--wood); }
 /* City views (CityView, copied at deploy by tools/city-views.js), in the site's colours. */
 .city-views { margin: 22px 0; max-width: 760px; }
 .city-views .frow { align-items: end; }

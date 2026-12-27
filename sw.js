@@ -47,6 +47,10 @@ const EXTRA = [
   'data/world-map.json',
   'data/layer-map.js',
   'data/layer-map.css',
+  // The seasons of that map, also copied at deploy. Their pictures are saved the first time they show.
+  'data/season-map.js',
+  'data/season-map.css',
+  'data/seasons/seasons.json',
   // The lore site's travel planner (HusbandOutWorld #519), also copied at deploy.
   'data/travel-planner.js',
   'data/travel-planner.css',

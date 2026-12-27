@@ -55,6 +55,13 @@ jobs:
           get "$LORE/data/world-map.html" "" data/world-map.html "the travel map shows the campaign's own picture."
           get "$LORE/js/layer-map.js" "$RAW/site/js/layer-map.js" data/layer-map.js "the travel map shows the campaign's own picture."
           get "$LORE/css/layer-map.css" "$RAW/site/css/layer-map.css" data/layer-map.css "the travel map shows the campaign's own picture."
+          # The seasons of the world map: the component as it is, the days of the turns, and the pictures (site/js/map.js).
+          mkdir -p data/seasons
+          get "$LORE/js/season-map.js" "$RAW/site/js/season-map.js" data/season-map.js "the travel map stays in summer."
+          get "$LORE/css/season-map.css" "$RAW/site/css/season-map.css" data/season-map.css "the travel map stays in summer."
+          for f in seasons.json spring.webp fall.webp winter.webp snow.webp turn.webp; do
+            get "$LORE/data/seasons/$f" "$RAW/content/seasons/$f" "data/seasons/$f" "the travel map stays in summer on some days."
+          done
           if [ -f data/world-map.json ]; then node tools/world-map.js sync data/world-map.json; fi
           # The travel planner (HusbandOutWorld #519): the component as it is, its form, and the travel rules and roads.
           get "$LORE/js/travel-planner.js" "$RAW/site/js/travel-planner.js" data/travel-planner.js "the travel map has no travel planner this deploy."
