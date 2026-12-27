@@ -234,8 +234,8 @@
   /* ---------------- toast ---------------- */
   // Loads another site's component (a script and its stylesheet, copied into data/ at deploy) the first time a page
   // needs it, and resolves with window[global]. Not linked from index.html on purpose: the service worker saves
-  // everything index.html links and its install fails if one file is missing (see sw.js). Used by the travel map
-  // (LayerMap, #55) and the Time Keeper (#58). A missing file rejects, and a later call tries again.
+  // everything index.html links and its install fails if one file is missing (see sw.js). Used by the
+  // Time Keeper (#58) and the Castle Mood. A missing file rejects, and a later call tries again.
   const loading = {};
   VW.loadOnce = function (global, js, css) {
     if (window[global]) return Promise.resolve(window[global]);

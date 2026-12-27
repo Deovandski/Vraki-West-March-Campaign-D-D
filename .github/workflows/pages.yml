@@ -37,11 +37,10 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Take the world map, the Time Keeper and the Castle Mood from the lore site (road circles, their counts, the map, the watch, the mood calculator)
+      - name: Take the world map, the Time Keeper and the Castle Mood from the lore site (road circles, their counts, the map's words, the watch, the mood calculator)
         run: |
           # The road circles' source of truth is HusbandOutWorld's content/world-map.json (issues #44, #54, #55).
-          # Its circle counts go into Maps/README.md before anything is built, and the travel map page shows the
-          # lore site's Interactive World Map (layer-map.js and .css are copied as they are, never edited here).
+          # Its circle counts go into Maps/README.md before anything is built. The map itself is Vraki Atlas's (next step).
           # A file that can't be fetched only leaves something out: the deploy goes on with a warning.
           LORE=https://www.husbandoutworld.com
           RAW=https://raw.githubusercontent.com/Deovandski/HusbandOutWorld/main
@@ -52,22 +51,13 @@ jobs:
               || { rm -f "$3"; echo "::warning title=Lore site::Couldn't fetch $(basename "$3"); $4"; }
           }
           get "$LORE/data/world-map.json" "$RAW/content/world-map.json" data/world-map.json "the route table keeps the repo's counts and the travel map lists no circle numbers."
-          get "$LORE/data/world-map.html" "" data/world-map.html "the travel map shows the campaign's own picture."
-          get "$LORE/js/layer-map.js" "$RAW/site/js/layer-map.js" data/layer-map.js "the travel map shows the campaign's own picture."
-          get "$LORE/css/layer-map.css" "$RAW/site/css/layer-map.css" data/layer-map.css "the travel map shows the campaign's own picture."
-          # The seasons of the world map: the component as it is, the days of the turns, and the pictures (site/js/map.js).
-          mkdir -p data/seasons
-          get "$LORE/js/season-map.js" "$RAW/site/js/season-map.js" data/season-map.js "the travel map stays in summer."
-          get "$LORE/css/season-map.css" "$RAW/site/css/season-map.css" data/season-map.css "the travel map stays in summer."
-          for f in seasons.json spring.webp fall.webp winter.webp snow.webp turn.webp; do
-            get "$LORE/data/seasons/$f" "$RAW/content/seasons/$f" "data/seasons/$f" "the travel map stays in summer on some days."
-          done
           if [ -f data/world-map.json ]; then node tools/world-map.js sync data/world-map.json; fi
-          # The travel planner (HusbandOutWorld #519): the component as it is, its form, and the travel rules and roads.
-          get "$LORE/js/travel-planner.js" "$RAW/site/js/travel-planner.js" data/travel-planner.js "the travel map has no travel planner this deploy."
-          get "$LORE/css/travel-planner.css" "$RAW/site/css/travel-planner.css" data/travel-planner.css "the travel map has no travel planner this deploy."
-          get "$LORE/data/travel-planner.html" "" data/travel-planner.html "the travel map has no travel planner this deploy."
-          get "$LORE/data/travel.json" "" data/travel.json "the travel map has no travel planner this deploy."
+          # The travel rules and fares (what a guarded trip costs), and the map's words, names and World Lore links in each language.
+          get "$LORE/data/travel.json" "" data/travel.json "the travel map says nothing about fares this deploy."
+          for l in "" zh ja pt es ar ko; do
+            f=data/map-words${l:+.$l}.json
+            get "$LORE/$f" "" "$f" "the travel map has no World Lore links in that language, and its own words are in English."
+          done
           # The Time Keeper pocket watch (issue #58): the component as it is, and the finished watch in each language.
           get "$LORE/js/time-keeper.js" "$RAW/site/js/time-keeper.js" data/time-keeper.js "no Time Keeper this deploy."
           get "$LORE/css/time-keeper.css" "$RAW/site/css/time-keeper.css" data/time-keeper.css "no Time Keeper this deploy."
@@ -79,6 +69,10 @@ jobs:
           get "$LORE/js/castle-mood.js" "$RAW/site/js/castle-mood.js" data/castle-mood.js "the Campaign page can't work out the Castle Mood; the DM picks it."
           get "$LORE/css/castle-mood.css" "$RAW/site/css/castle-mood.css" data/castle-mood.css "the Campaign page can't work out the Castle Mood; the DM picks it."
           get "$LORE/data/castle-mood.html" "" data/castle-mood.html "the Campaign page can't work out the Castle Mood; the DM picks it."
+
+      - name: Take the world map and the trip planner from Vraki Atlas (the ones every website of the project shares)
+        # Warns and never fails: without them the travel map page shows the campaign's own picture.
+        run: node tools/shared-map.js
 
       - name: Take the city views from the lore site (every city, kingdom and village from above)
         # Warns and never fails: without them the travel map page doesn't offer City views.

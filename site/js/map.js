@@ -2,15 +2,15 @@
    The routes come from the "Route lengths" table in Maps/README.md, so the Markdown stays the only place
    the numbers live. VW.routes finds the fewest circles between two places (adding up legs through towns)
    and turns a route into circles for the travel planner.
-   The map itself is the lore site's Interactive World Map (issue #55): its LayerMap component and the finished
-   map (data/world-map.html), copied from www.husbandoutworld.com by the Pages workflow and never edited here.
-   This page only drives it through its hooks: it rings the chosen route, marks traveled circles and shows the
-   numbers. The road circles' numbers and roads come from the same place (data/world-map.json, issue #44). When
-   those files are missing, the page shows the campaign's own map picture in MapViewer instead.
-   Seasons: the map shows the season of the campaign's own date, drawn by the lore site's SeasonMap (also copied, also
-   never edited here). Snow is weather, so the DM says how much there is. Without those files the map stays in summer.
+   The map itself, and the trip planner under it, are Vraki Atlas's: the one map that every website of the project shares
+   (data/vraki/, copied by tools/shared-map.js in the Pages workflow and never edited here). This page says which layers
+   are on and drives it: it rings the chosen route, marks traveled circles, shows the numbers, and adds buttons of its own
+   to what the map says about a place. Its links to the World Lore, and its words and names in the reader's language, come
+   from the lore site (data/map-words.<lang>.json); the road circles' numbers, roads and danger too (data/world-map.json,
+   issue #44). When the map is missing, the page shows the campaign's own map picture in MapViewer instead.
+   Seasons: the map shows the season of the campaign's own date. Snow is weather, so the DM says how much there is.
    City views: every city, kingdom and village from above (site/js/city-view.js), opened from a list here or from the
-   place's own panel on the map. The deploy copies them from the lore site (tools/city-views.js); without them the page
+   place's own line on the map. The deploy copies them from the lore site (tools/city-views.js); without them the page
    doesn't mention them. */
 (function () {
   "use strict";
@@ -102,13 +102,10 @@
     full: __("Open the full-size file"), help: __("Drag to move around. Pinch, or hold Ctrl and scroll, to zoom. Double-click to zoom in. Keyboard: + and − zoom, arrow keys move, 0 shows the whole map.")
   });
   /* ---------------- road circles (world-map.json) ---------------- */
-  const WORLD = {
-    url: "data/world-map.json", page: "https://www.husbandoutworld.com/lore/map/",
-    html: "data/world-map.html", js: "data/layer-map.js", css: "data/layer-map.css"
-  };
-  // The lore site's travel planner (HusbandOutWorld #519), copied at deploy like the map: from/to anywhere on the map,
-  // with the days and the cost by the World Lore's travel rules, drawn on the map with the chevrons of Sinoi the Fisherman.
-  const PLANNER = { html: "data/travel-planner.html", data: "data/travel.json", js: "data/travel-planner.js", css: "data/travel-planner.css" };
+  const WORLD = { url: "data/world-map.json", page: "https://www.husbandoutworld.com/lore/map/" };
+  // Vraki Atlas's map and trip planner. The planner goes from/to anywhere on the map, with the days and the cost by the
+  // World Lore's travel rules, and draws the way on the map.
+  const ATLAS = { map: "data/vraki/map/vraki-map.js", planner: "data/vraki/map/vraki-travel.js", names: "data/vraki/map/words.json" };
   let worldP = null;
   function world() {
     if (!worldP) {
@@ -124,7 +121,7 @@
   let faresP = null;
   function fares() {
     if (!faresP) {
-      faresP = fetch(PLANNER.data)
+      faresP = fetch("data/travel.json")
         .then((r) => (r.ok ? r.json() : null))
         .then((d) => (d && d.fares && Array.isArray(d.fares.main_roads) ? d.fares : null))
         .catch(() => null);
@@ -199,35 +196,50 @@
   // A circle's danger level for the event roll: the DM's own pick, else the highest of the map's levels, else Low.
   const dangerLevel = (c) => (c && c.level ? clampLevel(c.level) : c && Array.isArray(c.danger) ? Math.max(...c.danger) : 1);
 
-  // The LayerMap component's script and stylesheet, loaded the first time the map page opens (VW.loadOnce).
-  const layerMap = () => VW.loadOnce("LayerMap", WORLD.js, WORLD.css);
+  /* ---------------- the shared map ---------------- */
+  // What is on when the map is first opened, and what the Layers list has. The numbers and the seasons have a switch of
+  // their own on this page. What a reader changes in the list is kept in the browser (vraki-west-march:map).
+  const ON = ["towns", "cities", "villages", "pois", "landmarks", "roads"];
+  const OFFER = [...ON, "banners", "unnamed", "small-roads", "measures", "districts", "zones", "water", "economy", "lands", "creatures", "factions", "danger"];
+  // import() asks for an address from the script's own folder, so it gets the whole one.
+  const bring = (file) => import(new URL(file, document.baseURI).href);
+  const json = (file) => fetch(file).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  // The map's words and names in the reader's language, and where things lead in the World Lore. The lore site has them
+  // from its own translations; a name it doesn't have yet is spelled as this site's glossary does.
+  let wordsP = null;
+  function mapWords() {
+    if (!wordsP) {
+      const lang = VW.i18n.lang, en = lang === "en";
+      wordsP = Promise.all([json("data/map-words" + (en ? "" : "." + lang) + ".json"), en ? null : json(ATLAS.names)]).then(([lore, english]) => {
+        const names = {};
+        Object.entries((english && english.names) || {}).forEach(([k, name]) => { if (!k.startsWith("kinds/") && nm(name) !== name) names[k] = nm(name); });
+        const its = lore && lore.format === 1 ? lore : {};
+        return { words: its.words || {}, names: Object.assign(names, its.names), links: its.links || {} };
+      });
+    }
+    return wordsP;
+  }
 
   /* ---------------- seasons ---------------- */
-  // The campaign's date, on the map: which season it is, which trees have turned, and the DM's snow. SeasonMap.cover()
-  // gives a canvas that lies over the lore map's picture, so the map itself is never changed.
-  const SEASONS = { src: "data/seasons/", js: "data/season-map.js", css: "data/season-map.css" };
-  const SEASON = { spring: N_("Spring"), summer: N_("Summer"), fall: N_("Fall"), winter: N_("Winter") };
-  let seasonP = null;
-  function season() {   // null when the deploy had none, or the browser can't draw it
-    if (!seasonP) seasonP = VW.loadOnce("SeasonMap", SEASONS.js, SEASONS.css).then((SM) => SM.cover(SEASONS.src)).catch(() => { seasonP = null; return null; });
-    return seasonP;
-  }
-  // Redrawn by hand, not with the page, so the map keeps its zoom while the snow is moved.
-  async function drawSeason(m) {
-    const spot = m.querySelector(".travel-world"), panel = m.querySelector(".map-season");
-    if (!spot || !spot.layerMap || !spot.layerMap.cover || !panel) return;   // the campaign's own picture has no seasons
-    const it = await season();
-    if (!it || !panel.isConnected) return;
-    const s = store.state, date = s.campaign.date || { month: "Moacir", day: 1, year: 1042 };
-    const on = s.mapSeason !== false, look = it.look(it.day(date.month, parseInt(date.day, 10) || 1));
+  // The campaign's date, on the map: which trees have turned, and the DM's snow.
+  const SEASONS = [N_("Spring"), N_("Summer"), N_("Fall"), N_("Winter")];   // the Vraki months, in order
+  const today = () => {
+    const d = store.state.campaign.date;
+    return VW.calendar.addDays({ month: d.month, day: d.day, year: Math.max(1, VW.util.num(d.year, 1042)) }, 0);
+  };
+  const monthOf = (d) => VW.calendar.MONTHS.findIndex((x) => x[0] === d.month);
+  const onMap = (d) => [d.day, monthOf(d) + 1, d.year];
+  const theMap = (m) => { const el = m.querySelector(".world-map"); return el && el.vrakiMap; };
+  // Set by hand, not with the page, so the map keeps its zoom while the snow is moved.
+  function drawSeason(m) {
+    const map = theMap(m), panel = m.querySelector(".map-season");
+    if (!map || !panel) return;   // the campaign's own picture has no seasons
+    const s = store.state, date = today();
     panel.hidden = false;
-    panel.querySelector("[data-season-now]").innerHTML = "<b>" + esc(VW.calendar.fmtDate(date, true)) + "</b>: " + esc(look.from === look.to
-      ? __(SEASON[look.to]) : __("{from} turns into {to}", { from: __(SEASON[look.from]), to: __(SEASON[look.to]) }));
-    if (!on) { spot.layerMap.cover(null); return; }
-    try {
-      await it.show(it.day(date.month, parseInt(date.day, 10) || 1), VW.util.num(s.mapSnow) / 100);
-      if (store.state.mapSeason !== false) spot.layerMap.cover(it.canvas);
-    } catch (e) { spot.layerMap.cover(null); }   // a picture that isn't there: summer
+    panel.querySelector("[data-season-now]").innerHTML = "<b>" + esc(VW.calendar.fmtDate(date, true)) + "</b>: " + esc(__(SEASONS[monthOf(date)]));
+    map.day(onMap(date));
+    map.snow(VW.util.num(s.mapSnow) / 100);
+    map.layer("seasons", s.mapSeason !== false);
   }
 
   /* ---------------- city views ---------------- */
@@ -345,16 +357,12 @@
         <p><button class="btn quiet" data-pwa-save="${esc(CV.files().map(encPath).join("|"))}" data-pwa-saved="${__("City views saved for offline use")}">${__("Save every city view for offline use ({n} MB)", { n: cv.mb })}</button></p>
       </section>`;
   }
-  // The place's panel on the lore's map gets a button of its own. The map says when a panel is up ("layer-map:opened").
-  function cityViewButton(e) {
-    const { id, body } = e.detail || {};
-    const light = CV.views(id || "").find((v) => v.side === "lighthouse");
-    if (!body || !(CV.has(id) || light)) return;
-    const p = document.createElement("p");
-    p.className = "btn-row";
-    p.innerHTML = (CV.has(id) ? `<button type="button" class="btn primary" data-city-view="${esc(id)}">${__("City view")}</button>` : "") +
-      (light ? `<button type="button" class="btn" data-city-view="${esc(id)}" data-view="${esc(light.id)}">${__("Lighthouse")}</button>` : "");
-    body.insertBefore(p, [...body.children].find((x) => x.tagName === "H4") || null);
+  // What the map says about a place gets buttons of its own.
+  function cityViewButtons({ list, id }) {
+    if (list !== "places" && list !== "unnamed") return [];
+    const light = CV.views(id).find((v) => v.side === "lighthouse");
+    return (CV.has(id) ? [{ words: __("City view"), run: () => CV.open(id) }] : [])
+      .concat(light ? [{ words: __("Lighthouse"), run: () => CV.open(id, light.id) }] : []);
   }
 
   VW.routes = { places, find, toCircles, describe, regionId, MAP, viewerText, world, fares, circleIds, attachDanger, dangerLevel };
@@ -372,16 +380,17 @@
     const res = picked(data);
     const opt = (v) => ps.map((p) => `<option value="${esc(p)}"${same(p, v) ? " selected" : ""}>${esc(nm(p))}</option>`).join("");
     const dm = s.role === "dm";
-    // The loaded world map survives a redraw of the page (picking another route), so it keeps its zoom.
-    const old = m.querySelector(".travel-world");
-    const kept = old && old.layerMap ? old : null;
-    const oldPlan = m.querySelector(".travel-plan [data-travel-planner-src]");   // and so does the planner, with its trip
-    const keptPlan = oldPlan && oldPlan.querySelector("[data-travel-planner]") ? oldPlan : null;
+    // The loaded world map survives a redraw of the page (picking another route), so it keeps its zoom, and so does the
+    // planner, with its trip.
+    const kept = theMap(m) && m.querySelector(".travel-world");
+    const oldPlan = m.querySelector(".trip-planner");
+    const keptPlan = oldPlan && oldPlan.vrakiTravel ? oldPlan : null;
     m.innerHTML = `<div class="page wide tool travel-map">
       <h1>${__("Travel map")}</h1>
       <p class="lede">${__("Count the circles between two places. Each circle is 1, 2 or 3 days of travel, and the DM picks which.")} <a href="${app.docHash("D&D Campaign/01 - Travel by Circles.md")}">${__("Travel by circles")}</a></p>
-      <div class="travel-world" data-world-map data-without="picker" data-remember="vraki-west-march:map" data-no-zoom>
+      <div class="travel-world" data-no-zoom>
         <figure class="map-viewer" data-map-viewer data-src="${encPath(MAP.src)}" data-hires="${encPath(MAP.hires)}" data-full="${encPath(MAP.full)}" data-label="${esc(MAP.label)}" data-text="${esc(JSON.stringify(viewerText()))}"></figure>
+        <div class="world-map is-coming" id="world-map"></div>
       </div>
 
       <section class="map-season panel" aria-labelledby="ms-h" hidden>
@@ -408,8 +417,8 @@
       ${cv ? cityViewsPanel(cv, s.cityView) : ""}
 
       <section class="travel-plan panel" aria-label="${__("Days and cost")}">
-        <div data-travel-planner-src="${PLANNER.html}" data-src="${PLANNER.data}" data-map=".travel-world" data-address="off"
-          data-paces="1,2,3" data-pace-label="${__("Days a circle (the DM’s pace)")}"><p class="muted">${__("The travel planner, with the days and the cost of a trip, comes from the #HusbandOutWorld site and couldn’t load here. The circle counts above still work.")}</p></div>
+        <div class="trip-planner"></div>
+        <p class="muted" data-trip-none hidden>${__("The travel planner, with the days and the cost of a trip, comes from Vraki Atlas and couldn’t load here. The circle counts above still work.")}</p>
         <p class="muted small">${__('From the <a href="{url}">Interactive World Map</a>: the World Lore’s fares, ways to travel and nights on the road (Economy › Travel). It counts a circle as one day; the DM’s pace knob turns that into 2 or 3. Proposed numbers wait on the author.', { url: WORLD.page })}</p>
       </section>
 
@@ -434,49 +443,67 @@
         </table></div>
         ${data.map.edges.length ? `<h3>${__("Off the edge of the map")}</h3><ul>${data.map.edges.map((e) => `<li>${__("{from}, heading {heading}: {circles} to the edge", { from: esc(e.fromL || e.from), heading: esc(e.headingL || e.heading), circles: circles(e.circles) })}</li>`).join("")}</ul>` : ""}
       </section>
-      <p class="muted small">${__('The map is the <a href="{url}">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, regions (forests, highlands, lowlands, open land, swamps, water and economic), where creatures and plants live, factions, danger types and the lands past its edge (in English for now). Pick layers in the Layers list beside the map (on a phone, the Layers tab at the bottom of the screen), and press a place or a road circle for its notes.', { url: WORLD.page })}</p>
+      <p class="muted small">${__('The map is Vraki Atlas’s, the same as the <a href="{url}">Interactive World Map</a> on the #HusbandOutWorld site: its places, villages, landmarks, regions (forests, highlands, lowlands, open land, swamps, water and economic), where creatures and plants live, factions and danger types. Pick what it shows under Layers, and press a place or a road circle to see what it is.', { url: WORLD.page })}</p>
       <p class="muted small">${__("Map © Deovandski Skibinski Junior, CC-BY-NC-SA-4.0.")} <a href="${encPath(MAP.full)}" target="_blank" rel="noopener">${__("Full-size file for printing")}</a> (34 MB).</p>
-      <p><button class="btn quiet" data-pwa-save="${encPath(MAP.hires)}" data-pwa-saved="${__("Sharp map saved for offline use")}">${__("Save the sharp map for offline zooming (2 MB)")}</button>
+      <p data-map-save><button class="btn quiet" data-pwa-save="${encPath(MAP.hires)}" data-pwa-saved="${__("Sharp map saved for offline use")}">${__("Save the sharp map for offline zooming (2 MB)")}</button>
         <span class="muted small">${__("The map at normal zoom is already saved when the site is installed.")}</span></p>
     </div>`;
     drawPinned();
     const spot = m.querySelector(".travel-world");
-    const planSpot = m.querySelector(".travel-plan [data-travel-planner-src]");
-    if (keptPlan) planSpot.replaceWith(keptPlan);
-    else VW.loadOnce("TravelPlanner", PLANNER.js, PLANNER.css).then((TP) => TP.mountAll(m)).catch(() => {});
+    const planSpot = m.querySelector(".trip-planner");
+    if (keptPlan) planSpot.replaceWith(keptPlan); else loadPlanner(planSpot);
     if (kept) spot.replaceWith(kept);
     else {
       window.MapViewer.mountAll(m);   // shown until the world map is in, and instead of it when it can't load
-      if (w) loadWorld(spot, data, w);
+      loadWorld(spot, data, w);
     }
     if (w) drawCircles(m, data, w);
     drawSeason(m);
+    if (kept) offerPictures(m);
+  }
+  // With no signal the shared map works without its pictures of the towns and the seasons, or with the ones seen before.
+  // This button saves them all; before the map is in, it saves the campaign's own picture.
+  async function offerPictures(m) {
+    const list = await json("data/vraki/index.json"), spot = m.querySelector("[data-map-save]");
+    if (!spot || !list || !list.pictures) return;
+    spot.innerHTML = `<button class="btn quiet" data-pwa-save="${esc(list.pictures.map((f) => "data/vraki/" + f).join("|"))}" data-pwa-saved="${__("The map’s pictures are saved for offline use")}">${__("Save the map’s pictures for offline use: the towns and the seasons ({n} MB)", { n: Math.max(1, Math.round(list.bytes / 1048576)) })}</button>
+        <span class="muted small">${__("The map without them is already saved when the site is installed.")}</span>`;
   }
 
-  // Swaps the map picture for the lore site's world map. A failure leaves the picture where it is.
-  function loadWorld(el, data, w) {
-    layerMap()
-      .then((LM) => LM.load(el, WORLD.html))
-      .then(() => {
-        // The lore's map now starts with its road circles hidden, since the planner's chevrons show a route; the travel
-        // map counts, rings and marks circles, so it keeps them on (the reader can still switch them off).
-        if (el.layerMap) el.layerMap.layer("roads", true);
-        el.addEventListener("layer-map:open", (e) => {   // a DM marking circles by pressing them
-          const s = store.state;
-          const n = parseInt(e.detail && e.detail.data && e.detail.data.n, 10);
-          if (s.role !== "dm" || !s.mapPressMark || !Number.isFinite(n)) return;
-          e.preventDefault();
-          const set = new Set(Array.isArray(s.mapTraveled) ? s.mapTraveled : []);
-          if (set.has(n)) set.delete(n); else set.add(n);
-          s.mapTraveled = [...set].sort((x, y) => x - y);
-          store.save();
-          drawCircles(el.closest(".travel-map").parentNode, data, w);
-        });
-        el.addEventListener("layer-map:opened", cityViewButton);
-        const page = el.closest(".travel-map");
-        if (page) { drawCircles(page.parentNode, data, w); drawSeason(page.parentNode); }
-      })
-      .catch(() => {});
+  // Puts Vraki Atlas's map over the map picture. A failure leaves the picture where it is.
+  async function loadWorld(el, data, w) {
+    const host = el.querySelector(".world-map"), s = store.state;
+    try {
+      const [{ mount }, its] = await Promise.all([bring(ATLAS.map), mapWords()]);
+      await mount(host, {
+        ...its, on: ON, offer: OFFER, remember: "vraki-west-march:map", day: onMap(today()), snow: VW.util.num(s.mapSnow) / 100, actions: cityViewButtons
+      });
+    } catch (e) { host.remove(); return; }
+    el.querySelector(".map-viewer").remove();
+    host.classList.remove("is-coming");
+    host.addEventListener("vraki-map:press", (e) => {   // a DM marking circles by pressing them
+      const n = parseInt(e.detail.id, 10), s = store.state;
+      if (e.detail.list !== "circles" || s.role !== "dm" || !s.mapPressMark || !Number.isFinite(n)) return;
+      const set = new Set(Array.isArray(s.mapTraveled) ? s.mapTraveled : []);
+      if (set.has(n)) set.delete(n); else set.add(n);
+      s.mapTraveled = [...set].sort((x, y) => x - y);
+      store.save();
+      drawCircles(el.closest(".travel-map").parentNode, data, w);
+    });
+    const page = el.closest(".travel-map");
+    if (!page) return;
+    if (w) drawCircles(page.parentNode, data, w);
+    drawSeason(page.parentNode);
+    offerPictures(page);
+  }
+  async function loadPlanner(el) {
+    try {
+      const [{ mount }, { words, names }] = await Promise.all([bring(ATLAS.planner), mapWords()]);
+      await mount(el, { map: "#world-map", address: false, paces: [1, 2, 3], names, words: { ...words, "trip-pace": __("Days a circle (the DM’s pace)") } });
+    } catch (e) {
+      el.hidden = true;
+      el.parentNode.querySelector("[data-trip-none]").hidden = false;
+    }
   }
 
   // Rings the route, marks the traveled circles and switches the numbers on the world map, and fills in the lines
@@ -486,11 +513,10 @@
     const res = picked(data);
     const route = circleIds(w, res);
     const traveled = Array.isArray(s.mapTraveled) ? s.mapTraveled : [];
-    const world = m.querySelector(".travel-world");
-    if (world && world.layerMap) {
-      world.layerMap.tag("ringed", route);
-      world.layerMap.tag("marked", traveled);
-      world.layerMap.option("show-numbers", !!s.mapNumbers);
+    const map = theMap(m);
+    if (map) {
+      map.marks({ ringed: route, done: traveled });
+      map.layer("numbers", !!s.mapNumbers);
     }
     const line = m.querySelector("[data-mc-route]");
     if (line) line.innerHTML = route.length ? __("Circles on this route, in order: {list}", { list: `<bdi dir="ltr">${route.map((id) => "#" + id).join(", ")}</bdi>` }) : "";

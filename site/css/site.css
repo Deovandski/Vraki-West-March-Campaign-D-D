@@ -792,20 +792,16 @@ body.page-terminal .site-footer a:hover { color: #b6ffa6; }
   [dir="rtl"] .route li + li::before { left: calc(50% + 38px); }
 }
 
-/* Travel map: the lore site's world map (LayerMap, copied at deploy, issue #55) in the site's colours, and the
-   road circles panel (issue #44). Never restyle the component's insides here: a new need is an option in the lore repo. */
-.travel-world { margin: 0 0 18px; }
-.travel-world .layer-map {
-  --layer-map-card: var(--card); --layer-map-line: var(--line); --layer-map-ink: var(--ink); --layer-map-muted: var(--ink-2);
-  --layer-map-accent: var(--focus); --layer-map-warn: var(--blood); --layer-map-ring: #ffd23f; --layer-map-marked: var(--blood);
-  font-family: var(--ui);
-}
-/* The lore site's travel planner (copied at deploy, HusbandOutWorld #519), in the site's colours. Same rule: no restyling inside. */
+/* Travel map: Vraki Atlas's map and trip planner (data/vraki/, copied at deploy) in the site's colours, and the road circles
+   panel (issue #44). They bring their own styles and take only these; a new need is an option in vraki-atlas. The colours
+   stand around the map and never on its own element, where the ones it makes from them would come out empty. */
+.travel-world, .travel-plan { --vraki-map-paper: var(--card); --vraki-map-ink: var(--ink); --vraki-map-rule: var(--line);
+  --vraki-map-accent: var(--focus); --vraki-map-on-accent: var(--card); --vraki-map-font: var(--ui); }
+.travel-world { position: relative; margin: 0 0 18px; }
+.world-map { max-height: 85vh; border: 1px solid var(--line); border-radius: 10px; }
+.world-map.is-coming { position: absolute; inset: 0 0 auto; visibility: hidden; }   /* the picture stands until the map is there */
 .travel-plan { margin: 22px 0; }
-.travel-plan .travel-planner {
-  --travel-planner-card: var(--card); --travel-planner-line: var(--line); --travel-planner-ink: var(--ink); --travel-planner-muted: var(--ink-2);
-  --travel-planner-accent: var(--focus); font-family: var(--ui); margin: 0;
-}
+.trip-planner { display: block; margin: 0 0 12px; }
 .map-circles, .map-season { margin: 22px 0; max-width: 760px; }
 .map-season input[type="range"] { width: 100%; height: 44px; accent-color: var(--wood); }
 /* City views (CityView, copied at deploy by tools/city-views.js), in the site's colours. */

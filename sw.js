@@ -9,13 +9,12 @@
 //   - site/snapshot.js, the bundled copy of every rules and lore page, so all of them read offline,
 //     even ones never opened;
 //   - the manifest, the app icons and the travel map at normal zoom (Maps/web/west-march-map-2400.jpg);
-//   - the lore site's world map and its LayerMap files in data/ (issue #55), its travel planner (HusbandOutWorld #519)
-//     and its Time Keeper (issue #58),
-//     if the deploy could copy them.
+//   - Vraki Atlas's world map and trip planner (data/vraki/, tools/shared-map.js), without their pictures, and the lore
+//     site's circles, travel rules and Time Keeper (issues #44 and #58), if the deploy could copy them.
 // The language in use: the page asks for its two files (site/i18n/<lang>.js and <lang>.docs.js) to be saved
 // once the worker is in control (site/js/app.js).
 // Saved when you use them: any Markdown page you open, and pictures you look at (handouts, the sharper
-// map when you zoom), up to MAX_SAVE each. Never saved: bigger files (the 34 MB print map) and anything
+// map when you zoom, the towns and the seasons on the world map), up to MAX_SAVE each. Never saved: bigger files (the 34 MB print map) and anything
 // from other websites. The page can also ask it to save a list of files (see site/js/pwa.js).
 //
 // How it answers:
@@ -42,20 +41,11 @@ const EXTRA = [
   'site/icons/icon-maskable-512.png',
   'site/icons/apple-touch-icon.png',
   'Maps/web/west-march-map-2400.jpg',
-  // The lore site's world map (issue #55): copied at deploy, so it may be missing; saved here, not from index.html.
-  'data/world-map.html',
+  // The lore site's road circles (issue #44), travel rules, and where the map's places lead in the World Lore: copied at
+  // deploy, so they may be missing; saved here, not from index.html. The map itself is in MAP_LIST, below.
   'data/world-map.json',
-  'data/layer-map.js',
-  'data/layer-map.css',
-  // The seasons of that map, also copied at deploy. Their pictures are saved the first time they show.
-  'data/season-map.js',
-  'data/season-map.css',
-  'data/seasons/seasons.json',
-  // The lore site's travel planner (HusbandOutWorld #519), also copied at deploy.
-  'data/travel-planner.js',
-  'data/travel-planner.css',
-  'data/travel-planner.html',
   'data/travel.json',
+  'data/map-words.json',
   // The lore site's Time Keeper (issue #58), also copied at deploy: the component, and the watch in each language.
   'data/time-keeper.js',
   'data/time-keeper.css',
@@ -70,6 +60,9 @@ const EXTRA = [
   'data/city-views/index.json',
   'site/city-pins-first.json',   // where the first pictures had their spots, for a DM's oldest pins
 ].map((p) => new URL(p, SCOPE).href);
+// Vraki Atlas's map and planner, also copied at deploy: the list says which of their files to save (tools/shared-map.js).
+const MAP_FOLDER = new URL('data/vraki/', SCOPE).href;
+const MAP_LIST = MAP_FOLDER + 'index.json';
 const MAX_SAVE = 6 * 1024 * 1024; // pictures bigger than this are never saved
 const WAIT = 4000;
 
@@ -113,6 +106,10 @@ self.addEventListener('install', (event) => {
       const css = await (await cache.match(f)).text();
       urlsInCss(css, f).forEach((u) => more.add(u));
     }
+    try {
+      const list = await fetch(MAP_LIST, { cache: 'no-cache' });
+      if (list.ok) for (const f of (await list.json()).save) more.add(MAP_FOLDER + f);
+    } catch (e) { /* no map this deploy: the page shows the campaign's own picture */ }
     // Each file once: the page already links some of these (the manifest, an icon), so skip what's saved.
     const todo = [];
     for (const f of more) if (!(await cache.match(f))) todo.push(f);
@@ -153,11 +150,14 @@ function small(res) {
   return n > 0 && n <= MAX_SAVE;
 }
 
+// The world map fetches some of its pictures from its script, so the browser doesn't call those pictures.
+const isPicture = (request) => request.destination === 'image' || /\.webp$/i.test(new URL(request.url).pathname);
+
 async function savedFirst(request, key, event) {
   const cache = await caches.open(CACHE);
   const saved = await cache.match(key);
   const refresh = fetch(request).then((res) => {
-    if (res.ok && (request.destination !== 'image' || small(res))) cache.put(key, res.clone());
+    if (res.ok && (!isPicture(request) || small(res))) cache.put(key, res.clone());
     return res;
   });
   if (saved) {
@@ -188,7 +188,7 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(networkFirst(request, key));
     return;
   }
-  if (['font', 'image'].includes(request.destination) || EXTRA.includes(key)) {
+  if (request.destination === 'font' || isPicture(request) || EXTRA.includes(key)) {
     event.respondWith(savedFirst(request, key, event));
   }
 });
