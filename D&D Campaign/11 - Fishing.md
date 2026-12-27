@@ -7,7 +7,7 @@ Sanbi is a fishing kingdom ("our soul is tied to the sea"): every day its docks 
 ## Going fishing
 Fishing takes a **shift** ([Travel by Circles](01%20-%20Travel%20by%20Circles.md)): it's one of the things a character can do instead of hunting or foraging. You need **fishing tackle** (the PHB's, 10 pearls) and, for anything past the shore, a boat.
 
-1. **Pick the water and the depth.** The water is the region on the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/) (Regions › Water); its table is under [The waters](#the-waters). The depth sets the DC:
+1. **Pick the water and the depth.** The water is the region on the [travel map](../Maps/README.md) (Regions › Water); its table is under [The waters](#the-waters). The depth sets the DC:
 
 | Depth | Where | DC |
 |---|---|---|

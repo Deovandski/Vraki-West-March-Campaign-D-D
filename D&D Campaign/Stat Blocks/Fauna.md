@@ -2,7 +2,7 @@
 
 Ported from the original Alpha campaign's `Fauna Stats.md`, with regions, a few fixes, and loot. Fill in ability scores from a similar 5e beast when needed.
 
-Where each one lives comes from the lore: tick **Fauna, Flora and Beasts** in the Layers list of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/) (also the [travel map](../../Maps/README.md)) to see it, and press a name to light up its home. "Also" means it's found there too, fewer and only sometimes.
+Where each one lives comes from the lore: tick **Fauna, Flora and Beasts** in the Layers list of the [travel map](../../Maps/README.md) to see it, and press a name to light up its home. "Also" means it's found there too, fewer and only sometimes.
 
 **Sizes.** Each stat line opens with the creature's 5e size, read from the size its picture in the lore shows (the Harry Height Ruler) by 5e's usual bands: Tiny under 0.6 m (2 ft), Small to 1.2 m (4 ft), Medium to 2.4 m (8 ft), Large to 4.8 m (16 ft), Huge to 9.6 m (32 ft), Gargantuan beyond. A fish or a worm goes by its length. Sizes vary, and some pictures show a younger adult, so a big one can be a size larger (the lore's own note on its pictures).
 

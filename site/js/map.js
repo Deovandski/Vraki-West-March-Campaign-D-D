@@ -103,7 +103,7 @@
   });
   /* ---------------- road circles (world-map.json) ---------------- */
   const WORLD = {
-    url: "data/world-map.json", page: "https://www.husbandoutworld.com/lore/map/",
+    url: "data/world-map.json", page: "https://deovandski.github.io/vraki-atlas/",   // where readers see it since 2026-12-26
     html: "data/world-map.html", js: "data/layer-map.js", css: "data/layer-map.css"
   };
   // The lore site's travel planner (HusbandOutWorld #519), copied at deploy like the map: from/to anywhere on the map,

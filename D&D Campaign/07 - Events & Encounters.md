@@ -67,7 +67,7 @@ Hifuna's radiation leeched into the ocean, mostly east of Hifuna, and spread thr
 
 Hifuna has no roll: its own table already brings Hash creatures.
 
-**On the water** (a lake, a river, a swamp or the sea, fish included), use the water's **Hash band** instead of the land region's number. The bands are the series' own, from Regions › Water on the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/):
+**On the water** (a lake, a river, a swamp or the sea, fish included), use the water's **Hash band** instead of the land region's number. The bands are the series' own, from Regions › Water on the [travel map](../Maps/README.md):
 
 | Hash band | Hash on a d100 | Waters |
 |---|---|---|

@@ -1,6 +1,6 @@
 # Fauna & Flora
 
-Game stats are in `D&D Campaign/Stat Blocks/Fauna.md`. To see where each animal and plant lives, tick **Fauna, Flora and Beasts** on the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/) (also on the [travel map](../Maps/README.md)) and press its name.
+Game stats are in `D&D Campaign/Stat Blocks/Fauna.md`. To see where each animal and plant lives, tick **Fauna, Flora and Beasts** on the [travel map](../Maps/README.md) and press its name.
 
 Any fauna, fish included, and any plant can mutate into a **Hash** variant (see Beasts), more rarely the farther from Hifuna. Hash flora is unfit to eat, like Hash meat.
 
