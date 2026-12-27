@@ -7,7 +7,7 @@
            data-auto-link-href="https://www.husbandoutworld.com/"
            data-auto-link-new-tab
            data-auto-link-watch
-           data-auto-link-skip=".layer-map, .time-keeper">…</main>
+           data-auto-link-skip=".time-keeper">…</main>
      <script src="site/js/auto-link.js"></script>       (sets itself up on every [data-auto-link] on load)
 
    Options (data attributes):
