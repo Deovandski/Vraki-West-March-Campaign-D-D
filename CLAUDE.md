@@ -73,6 +73,13 @@ Every city, kingdom and village from above, so DMs can use them in their adventu
 - **A village in another place's picture** (Deovandski, 2026-12-26: "merge bahyum and bahyum village into a single sprite/image to make it easier"): Bahyum's village has no view of its own, it's a spot in Bahyum's. `tools/city-views.js` finds such villages by themselves and lists them in the index (`holds`), so its **City view** button opens that picture with its spot picked. Never write a place's id into the code for this.
   - **Pins from its own picture** show around its spot, a quarter of the size apart, and stay saved under the village until the DM changes something on that view. Then they become that view's pins.
 
+## The seasons of the map come from the lore site too
+The travel map shows the season of the campaign's own date (Deovandski, 2026-12-26: "prepare the pipeline so that the other games take it"). They're made in Vraki Atlas (`seasons/`), published by HusbandOutWorld at `/data/seasons/`, and the Pages workflow copies them into `data/seasons/` (not committed), with `season-map.js` and `season-map.css`.
+- **Never draw or recolour a season here,** and never edit the copied files. `drawSeason()` in `site/js/map.js` asks SeasonMap for the picture of a day and lays it over the lore map with `el.layerMap.cover()`.
+- **Snow is weather, never a season** (Deovandski: "it makes sense for Snow to only when the weather brings it"). This site has no weather, so the DM says how much snow there is (`mapSnow` in the save, 0 to 100).
+- **The site has to work without them:** then the map stays in summer and the page doesn't mention seasons.
+- **Keep the credit** in the panel and in AI-DISCLOSURE.md: Mitsukiven and Feiourm drew the original world map, and on top of it AI was used to change its layers, for the seasons and the transition between them.
+
 ## The Time Keeper comes from the lore site too (#58)
 The pocket watch that tells the time in half timehunks is the lore site's Time Keeper, shared the same way as the map. The Pages workflow copies `time-keeper.js`, `time-keeper.css`, `time-keeper.html` and `time-keeper.<lang>.html` (zh, ja, pt, es, ar, ko) into `data/`. Deovandski chose where it shows: the "Time of day" part of `World Lore/02`, the Campaign page's calendar and the travel planner (each shift's "on the Time Keeper" button).
 - **Never edit `time-keeper.js` or `time-keeper.css` here,** and don't restyle its insides: theme it with the `--time-keeper-…` custom properties. A new need is a new option in the lore repo, so the sites stay the same.
