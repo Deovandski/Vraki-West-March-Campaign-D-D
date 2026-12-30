@@ -11,5 +11,5 @@ const { __ } = words(lang);
   <p>{__("This page can spoil surprises. If you're running the game, switch to DM mode.")}</p>
   <p><button class="btn primary" data-action="role" data-role="dm">{__("Switch to DM mode")}</button> <a class="btn" href={pageUrl("", lang)}>{__("Back to the start page")}</a></p>
 </div>
-<noscript><style is:inline>.gate{'{'}display:none{'}'}</style></noscript>
+<noscript><style is:inline>.gate{display:none}</style></noscript>
 <div data-only="dm"><slot /></div>

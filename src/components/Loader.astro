@@ -18,4 +18,4 @@ const code = loader.replace(/^\s*\/\*[\s\S]*?\*\//, "").replace(/<\/script/gi, "
   if (document.referrer.indexOf(location.origin + site) === 0) document.querySelector("[data-pixel-loader]").remove();
 </script>
 <script is:inline set:html={code}></script>
-<noscript><style is:inline>[data-pixel-loader]{'{'}display:none!important{'}'}</style></noscript>
+<noscript><style is:inline>[data-pixel-loader]{display:none!important}</style></noscript>
