@@ -80,6 +80,8 @@ if (process.argv[2]) {
   html.forEach((f) => {
     const name = path.relative(OUT, f).split(path.sep).join("/"), here = new URL("http://site" + BASE + name);
     const say = (what) => problems.push(`${name} ${what}`);
+    // Astro writes the inside of a <style is:inline> as it is, braces and quotes too, and the browser then drops the rule.
+    if (/<style\b[^>]*>[^<]*\{'[{}]'\}/.test(fs.readFileSync(f, "utf8"))) say(`has a style written as {'{'}: write plain braces inside <style is:inline>.`);
     const seen = new Set();
     for (const m of fs.readFileSync(f, "utf8").replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, (s) => s.slice(0, s.indexOf(">") + 1)).matchAll(/\s(?:href|src|data-src|data-hires|data-full)="([^"]*)"/g)) {
       const to = text(m[1]);
