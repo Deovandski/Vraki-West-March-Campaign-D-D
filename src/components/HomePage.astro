@@ -1,0 +1,63 @@
+---
+/* The start page. */
+import Base from "../layouts/Base.astro";
+import { docUrl, fromHash, toolUrl } from "../lib/pages.js";
+import { words } from "../lib/words.js";
+interface Props { lang: string }
+const { lang } = Astro.props;
+const { __ } = words(lang);
+const doc = (path: string) => docUrl(path, lang);
+// The translations write a page's old address ("#/t/handouts"): this gives the one it has now.
+const links = (html: string) => html.replace(/href="(#\/[^"]*)"/g, (_all, hash) => `href="${fromHash(hash, lang)}"`);
+const player = toolUrl("start-player", lang), dm = toolUrl("start-dm", lang);
+---
+<Base {lang} slug="" title="Vraki West March" description={__("Player and DM companion for the Vraki West March, an open-table D&D 5e campaign in the world of #HusbandOutWorld: rules, lore, dice, calculators and a travel planner.")}>
+  <div class="home">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="script" aria-hidden="true">vraki west march</p>
+        <h1>{__("Grab a quest. Sign in blood. Come back alive.")}</h1>
+        <p class="lede" set:html={__("An open-table D&amp;D 5e campaign in the world of #HusbandOutWorld. Players come and go, every party starts and ends at a Forway embassy, and whatever one party finds stays found for everyone.")} />
+      </div>
+      <div class="doors">
+        <a class="badge-door" href={player} data-action="role" data-role="player" data-then={player}>
+          <span class="gem tl pearl"></span><span class="gem tr pearl"></span><span class="gem bl pearl"></span><span class="gem br pearl"></span>
+          <span class="door-kicker">{__("I'm playing")}</span>
+          <span class="door-title">{__("Player")}</span>
+          <span class="door-text">{__("Make an adventurer, read the rules and lore, roll dice, count your balls and your debts.")}</span>
+        </a>
+        <a class="badge-door" href={dm} data-action="role" data-role="dm" data-then={dm}>
+          <span class="gem tl sapphire"></span><span class="gem tr sapphire"></span><span class="gem bl sapphire"></span><span class="gem br sapphire"></span>
+          <span class="door-kicker">{__("I'm running it")}</span>
+          <span class="door-title">{__("DM")}</span>
+          <span class="door-text">{__("Plan trips circle by circle, roll events, run fights, track the party, the Castle Mood and every faction.")}</span>
+        </a>
+      </div>
+    </section>
+    <section class="home-grid">
+      <div>
+        <h2>{__("New here?")}</h2>
+        <p class="home-101">{__("Pick Player or DM above for a step-by-step guide, or:")}</p>
+        <ol class="steps">
+          <li set:html={__('<a href="{url}">Read the world at a glance</a> (five minutes).', { url: doc("World Lore/01 - The World at a Glance.md") })} />
+          <li set:html={__('<a href="{make}">Make an adventurer</a>, or pick one of the <a href="{pregens}">nine pre-made ones</a>.', { make: doc("D&D Campaign/02 - Making an Adventurer.md"), pregens: doc("D&D Campaign/Adventurers/README.md") })} />
+          <li set:html={links(__('Pick a quest from the <a href="{board}">quest board</a> and post a <a href="#/t/handouts">Party Wanted</a> sign-up.', { board: doc("D&D Campaign/06 - Quest Board.md") }))} />
+        </ol>
+      </div>
+      <div>
+        <h2>{__("Travel without math")}</h2>
+        <p>{__("The travel map has circles drawn along its routes. Count the circles to where you're going. Each circle is 1, 2 or 3 days, and the DM picks which.")} <a href={toolUrl("map", lang)}>{__("Open the travel map")}</a> · <a href={doc("D&D Campaign/01 - Travel by Circles.md")}>{__("Travel by circles")}</a></p>
+      </div>
+      <div>
+        <h2>{__("Your progress stays here")}</h2>
+        <p>{__("Trackers and planners save in this browser as you type. Use the save button at the top to download a file you can load on another device.")}</p>
+      </div>
+    </section>
+    <p class="spoiler">{__("Spoiler warning: the lore pages and the DM pages reveal secrets of the world, including some from unreleased story notes.")}</p>
+    <footer class="site-foot">
+      <p set:html={__('World, lore and characters © Deovandski Skibinski Junior. Art by Mitsukiven &amp; Feiourm. <em>A Husband Out of This World</em> and #HusbandOutWorld are trademarks of Deovandski Skibinski Junior. Licensed CC-BY-NC-SA-4.0. Monetized videos and posts about it are welcome; other commercial use needs approval (<a href="https://www.linkedin.com/in/deovandski/" target="_blank" rel="noopener">LinkedIn</a> or <a href="mailto:Deovandski@outlook.com">Deovandski@outlook.com</a>). Site text and code are AI-assisted; see the <a href="{url}">AI disclosure</a>.', { url: doc("AI-DISCLOSURE.md") })} />
+      <p>{__("Vraki is also the name of the world's script, which began as a 2017 app.")} <a href="https://deovandski.github.io/vraki-windows/" target="_blank" rel="noopener">{__("See where Vraki started")}</a>.</p>
+    </footer>
+  </div>
+  <Fragment slot="scripts"><script>import "../scripts/entries/page.js";</script></Fragment>
+</Base>

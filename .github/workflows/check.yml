@@ -18,12 +18,19 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
+          cache: npm
 
-      - name: Scripts, pages and links
-        run: node tools/check-site.js
+      - run: npm ci
+
+      - name: TypeScript and .astro files
+        run: npm run check
 
       - name: Everything the deploy builds
-        run: |
-          node site/build-snapshot.js
-          node site/build-llms.js
-          node tools/i18n.js build
+        run: npm run build
+
+      - name: Scripts, pages and links
+        run: npm test
+
+      - name: What a page costs to open
+        # It only warns (perf-budget.json).
+        run: node tools/perf-budget.ts --markdown >> "$GITHUB_STEP_SUMMARY" || echo "::warning title=Performance::A page is over its budget; see the summary."

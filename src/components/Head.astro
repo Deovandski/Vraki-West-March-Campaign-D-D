@@ -1,0 +1,45 @@
+---
+/* What every page's <head> says about it: its title and description, its address in each language, and what a shared link
+   shows (issue #107: Discord, WhatsApp, LinkedIn and the like). The picture (1200 x 630) is the travel map with the Forway
+   emblem, made from Maps/web/west-march-map-2400.jpg. */
+import { fileUrl, pageUrl } from "../lib/pages.js";
+import { ready } from "../lib/words.js";
+interface Props { lang: string; slug: string; title: string; description: string; noindex?: boolean; color?: string }
+const { lang, slug, title, description, noindex, color = "#1f3a2e" } = Astro.props;
+const full = (address: string) => new URL(address, Astro.site).href;
+const alt = "The Vraki West March travel map: the world map with coloured circles along the roads and sea lanes between places, and the Forway emblem in the corner";
+const picture = full(fileUrl("site/icons/link-preview.jpg"));
+---
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+{noindex ? <meta name="robots" content="noindex, nofollow"> : <Fragment>
+  <link rel="canonical" href={full(pageUrl(slug, lang))}>
+  {ready.map((l) => <link rel="alternate" hreflang={l.html} href={full(pageUrl(slug, l.code))}>)}
+  <link rel="alternate" hreflang="x-default" href={full(pageUrl(slug, "en"))}>
+</Fragment>}
+<link rel="icon" href={fileUrl("Handouts/source/assets/forway-emblem.png")}>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vraki West March">
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={full(pageUrl(slug, lang))}>
+<meta property="og:image" content={picture}>
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content={alt}>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content={alt}>
+<!-- For AI tools and search engines: the site's pages as plain Markdown (written by tools/llms.js). -->
+<link rel="alternate" type="text/markdown" href={fileUrl("llms.txt")} title="llms.txt: every page, for AI tools">
+<link rel="alternate" type="text/markdown" href={fileUrl("llms-full.txt")} title="Every page in one file">
+<link rel="sitemap" type="application/xml" href={fileUrl("sitemap.xml")}>
+<link rel="manifest" href={fileUrl("site/manifest.webmanifest")}>
+<link rel="apple-touch-icon" href={fileUrl("site/icons/apple-touch-icon.png")}>
+<meta name="theme-color" content={color}>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Vraki West March">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">

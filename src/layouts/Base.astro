@@ -1,0 +1,61 @@
+---
+/* Every page of the site but the debug and "not found" ones: the head, the top bar, the menu, the page itself (the slot), the
+   footer, the dice tray and the picture viewer. A page passes its language, its address without the language (slug), its
+   title and its description, already in that language.
+   tool: the page shows a tool (src/scripts/app.js draws it into the page's [data-view]). */
+import "../styles/site.css";
+import "../styles/lang-picker.css";
+import "../styles/units.css";
+import "../styles/install-app.css";
+import "../styles/share-page.css";
+import "../styles/pixel-loader.css";
+import "../styles/side-drawer.css";
+import "../styles/photo-viewer.css";
+import Head from "../components/Head.astro";
+import HeadScript from "../components/HeadScript.astro";
+import Loader from "../components/Loader.astro";
+import TopBar from "../components/TopBar.astro";
+import SideNav from "../components/SideNav.astro";
+import DiceTray from "../components/DiceTray.astro";
+import PhotoViewer from "../components/PhotoViewer.astro";
+import { fileUrl, pageUrl } from "../lib/pages.js";
+import { words, languageOf } from "../lib/words.js";
+
+interface Props { lang: string; slug: string; title: string; description: string; noindex?: boolean; tool?: string }
+const { lang, slug, title, description, noindex, tool } = Astro.props;
+const { __, meta } = words(lang);
+const info = languageOf(lang);
+const series = "https://www.husbandoutworld.com/" + (lang === "en" ? "" : lang + "/");   // the series' site has all of these languages
+---
+<!doctype html>
+<html lang={info.html} dir={info.dir} class={lang === "en" ? undefined : "lang-" + lang}>
+<head>
+  <Head {lang} {slug} title={title === "Vraki West March" ? title : title + " | Vraki West March"} {description} {noindex} />
+  <HeadScript {lang} />
+  <!-- The languages the menu offers, and this language's words for the scripts (tools/i18n.js build). -->
+  <script is:inline defer src={fileUrl("site/i18n/languages.js")}></script>
+  {lang !== "en" && <script is:inline defer src={fileUrl("site/i18n/" + lang + ".js")}></script>}
+</head>
+<body>
+<Loader {lang} />
+<a class="skip" href="#main">{__("Skip to content")}</a>
+<TopBar {lang} />
+{lang !== "en" && <div class="lang-banner" id="lang-banner"><p>{meta.banner} <button class="link" data-action="lang-en" lang="en">{meta.english || "English"}</button></p></div>}
+
+<div class="layout">
+  <SideNav {lang} here={pageUrl(slug, lang)} />
+  <!-- Every #HusbandOutWorld on the pages links to the series' site (src/scripts/auto-link.js, #60). -->
+  <main id="main" tabindex="-1" data-tool={tool} data-auto-link="#HusbandOutWorld" data-auto-link-href={series} data-auto-link-title={__("The #HusbandOutWorld series' website")} data-auto-link-new-tab data-auto-link-watch data-auto-link-skip=".time-keeper">
+    <slot />
+  </main>
+  <footer class="site-footer">
+    <p><span>{__("Plain text for AI tools and search engines:")}</span> <a href={fileUrl("llms.txt")}>llms.txt</a> · <a href={fileUrl("llms-full.txt")}>llms-full.txt</a> · <a href={fileUrl("sitemap.xml")}>sitemap.xml</a></p>
+  </footer>
+</div>
+
+<DiceTray {lang} />
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<PhotoViewer {lang} />
+<slot name="scripts" />
+</body>
+</html>

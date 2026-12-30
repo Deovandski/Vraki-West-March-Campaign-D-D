@@ -1,0 +1,13 @@
+---
+/* Every picture opens bigger here ("Pictures are clickable" in CLAUDE.md; src/scripts/photo-viewer.js). */
+import { words } from "../lib/words.js";
+interface Props { lang: string }
+const { __ } = words(Astro.props.lang);
+---
+<dialog id="photo-viewer" class="photo-viewer" aria-label={__("Picture")}>
+  <span class="pv-enlarge" hidden>{__("Enlarge")}</span>
+  <button type="button" class="pv-close" aria-label={__("Close")}>×</button>
+  <button type="button" class="pv-prev" aria-label={__("Previous picture")} hidden>‹</button>
+  <figure class="pv-fig"><img alt=""><figcaption class="pv-cap"><span class="pv-text"></span><time class="pv-date" hidden></time></figcaption></figure>
+  <button type="button" class="pv-next" aria-label={__("Next picture")} hidden>›</button>
+</dialog>

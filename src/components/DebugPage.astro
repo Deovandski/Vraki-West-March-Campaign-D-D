@@ -1,0 +1,44 @@
+---
+/* "Stats for nerds" (issue #34): Settings › DEBUG opens this page. Not for search engines or AI tools: noindex here, and
+   tools/llms.js leaves it out of sitemap.xml, llms.txt and llms-full.txt. src/scripts/debug.js writes the lines (CODE,
+   SITE, CAMPAIGN, RUNTIME, NETWORK, PERFORMANCE, LANGUAGES), fills in each value, then starts the typing
+   (src/scripts/terminal-screen.js). */
+import "../styles/site.css";
+import "../styles/terminal-screen.css";
+import Head from "./Head.astro";
+import HeadScript from "./HeadScript.astro";
+import { fileUrl, pageUrl } from "../lib/pages.js";
+import { words, languageOf } from "../lib/words.js";
+import { REPO } from "../lib/doc.js";
+interface Props { lang: string }
+const { lang } = Astro.props;
+const { __ } = words(lang);
+const info = languageOf(lang), home = pageUrl("", lang), title = __("Stats for nerds");
+---
+<!doctype html>
+<html lang={info.html} dir={info.dir} class={lang === "en" ? undefined : "lang-" + lang}>
+<head>
+  <Head {lang} slug="debug" title={title + " | Vraki West March"} description={__("Build, device, network and translation details for this site, typed out like an old computer terminal.")} noindex color="#000000" />
+  <HeadScript {lang} />
+  <script is:inline defer src={fileUrl("site/i18n/languages.js")}></script>
+  {lang !== "en" && <script is:inline defer src={fileUrl("site/i18n/" + lang + ".js")}></script>}
+</head>
+<body class="page-terminal">
+<header class="topbar">
+  <a class="brand" href={home} aria-label={__("Vraki West March home")}>
+    <img src={fileUrl("Handouts/source/assets/forway-emblem.png")} alt="" width="34" height="34">
+    <span class="brand-name">Vraki West March</span>
+  </a>
+  <a class="debug-back" href={home}>{__("Back to the site")}</a>
+</header>
+<main id="main" class="debug-main">
+  <h1 class="sr debug-title">{title}</h1>
+  <noscript><p class="debug-noscript">Stats for nerds needs JavaScript: the browser fills in every value.</p></noscript>
+  <div class="debug-terminal" data-terminal data-title="stats-for-nerds" data-label={title} data-wait></div>
+</main>
+<footer class="site-footer debug-footer">
+  <p><a href={home}>Vraki West March</a> · <a href={REPO} rel="noopener">GitHub</a></p>
+</footer>
+<script>import "../scripts/entries/debug.js";</script>
+</body>
+</html>

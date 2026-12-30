@@ -1,0 +1,21 @@
+---
+/* Covers the page until it's ready (issue #36; src/scripts/pixel-loader.js, after Deovandski/Deovandski#337): the Forway
+   emblem (art by Mitsukiven & Feiourm) spins under "Please wait a sec", and src/scripts/app.js fires app:ready once the page
+   is drawn. It shows when you arrive, not when you go from one page of the site to the next. */
+import { BASE, fileUrl } from "../lib/pages.js";
+import { words } from "../lib/words.js";
+import loader from "../scripts/pixel-loader.js?raw";
+interface Props { lang: string }
+const { __ } = words(Astro.props.lang);
+// Without its long comment, and never closing the tag it sits in.
+const code = loader.replace(/^\s*\/\*[\s\S]*?\*\//, "").replace(/<\/script/gi, "<\\/script");
+---
+<div class="pixel-loader" data-pixel-loader data-label={__("Loading…")} data-wait-for="app:ready">
+  <p class="pixel-loader__bubble">{__("Please wait a sec")}</p>
+  <img class="pixel-loader__image" src={fileUrl("Handouts/source/assets/forway-emblem.png")} alt="" width="360" height="360">
+</div>
+<script is:inline define:vars={{ site: BASE }}>
+  if (document.referrer.indexOf(location.origin + site) === 0) document.querySelector("[data-pixel-loader]").remove();
+</script>
+<script is:inline set:html={code}></script>
+<noscript><style is:inline>[data-pixel-loader]{'{'}display:none!important{'}'}</style></noscript>

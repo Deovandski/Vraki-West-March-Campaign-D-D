@@ -1,0 +1,7 @@
+---
+/* /search/ and /ja/search/, and so on for every language. */
+import SearchPage from "../../components/SearchPage.astro";
+import { ALL } from "../../lib/words.js";
+export const getStaticPaths = () => ALL.map((lang) => ({ params: { lang: lang === "en" ? undefined : lang }, props: { lang } }));
+---
+<SearchPage lang={Astro.props.lang} />

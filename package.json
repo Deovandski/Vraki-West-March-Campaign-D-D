@@ -1,0 +1,37 @@
+{
+  "name": "vraki-west-march-campaign-d-d",
+  "private": true,
+  "description": "The Vraki West March campaign's website: Astro pages built from the Markdown files, in seven languages.",
+  "license": "CC-BY-NC-SA-4.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "check": "astro sync && tsc --noEmit --runExternalCode",
+    "test": "node tools/check-site.js dist",
+    "build": "node tools/i18n.js build && astro build && node tools/llms.js",
+    "preview": "astro preview",
+    "perf": "node tools/perf-budget.ts",
+    "i18n": "node tools/i18n.js"
+  },
+  "dependencies": {
+    "astro": "^7.5.3",
+    "marked": "^18.0.10"
+  },
+  "devDependencies": {
+    "@astrojs/ts-content-mapper": "^0.2.1",
+    "@types/node": "^22.20.8",
+    "linkedom": "^0.18.15",
+    "typescript": "^7.1.2"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    },
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.0"
+  }
+}

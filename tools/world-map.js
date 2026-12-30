@@ -23,12 +23,11 @@
    To get a copy for the local site:
      mkdir -p data && curl -fsSL https://www.husbandoutworld.com/data/world-map.json -o data/world-map.json
    (data/ is not committed: the Pages workflow fetches a fresh copy on every deploy.) */
-"use strict";
-const fs = require("fs");
-const path = require("path");
-const P = require("../site/js/parse.js");
+import fs from "node:fs";
+import path from "node:path";
+import * as P from "../src/lib/parse.js";
 
-const ROOT = path.resolve(__dirname, "..");
+const ROOT = path.resolve(import.meta.dirname, "..");
 const [cmd, file] = process.argv.slice(2);
 if (cmd !== "check" && cmd !== "sync") {
   console.log("Usage: node tools/world-map.js sync|check [data/world-map.json]");

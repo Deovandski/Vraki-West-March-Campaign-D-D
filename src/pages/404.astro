@@ -1,0 +1,63 @@
+---
+/* GitHub Pages serves this page for any address on the site that doesn't exist, however deep (issue #106): pixel Deo
+   shrugging (src/lib/shrug-deo.js) and the way home. It's one file for every language, so its words in all of them are in
+   the page, and the script below shows the ones of the address (/ja/nope) or of the reader's language. Not for search
+   engines. */
+import "../styles/site.css";
+import "../styles/shrug-deo.css";
+import Head from "../components/Head.astro";
+import HeadScript from "../components/HeadScript.astro";
+import { fileUrl, pageUrl, BASE } from "../lib/pages.js";
+import { words, ALL, languageOf } from "../lib/words.js";
+import { shrugDeo } from "../lib/shrug-deo.js";
+const texts = Object.fromEntries(ALL.map((lang) => {
+  const { __ } = words(lang), info = languageOf(lang);
+  return [lang, { html: info.html, dir: info.dir, home: pageUrl("", lang), brand: __("Vraki West March home"), title: __("Page not found"),
+    text: __("That link doesn't match a page here."), link: __("Go to the start page"), picture: __("Pixel Deo in his yellow robes and crown hat, shrugging") }];
+}));
+const en = texts.en;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <Head lang="en" slug="404" title="Page not found | Vraki West March" description="There's no page at this address." noindex />
+  <HeadScript lang="en" redirect={false} />
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href={en.home} aria-label={en.brand}>
+    <img src={fileUrl("Handouts/source/assets/forway-emblem.png")} alt="" width="34" height="34">
+    <span class="brand-name">Vraki West March</span>
+  </a>
+</header>
+<main id="main">
+  <div class="page lost">
+    <Fragment set:html={shrugDeo(en.picture)} />
+    <div>
+      <p class="lost-code" aria-hidden="true">404</p>
+      <h1>{en.title}</h1>
+      <p id="lost-text">{en.text}</p>
+      <p><a class="btn primary" href={en.home}>{en.link}</a></p>
+    </div>
+  </div>
+</main>
+<script is:inline define:vars={{ texts, base: BASE }}>
+  var saved = null;
+  try { saved = localStorage.getItem("vraki-west-march:lang"); } catch (e) {}
+  var t = texts[location.pathname.slice(base.length).split("/")[0]] || texts[saved];
+  if (t && t !== texts.en) {
+    var $ = function (s) { return document.querySelector(s); };
+    document.documentElement.lang = t.html;
+    document.documentElement.dir = t.dir;
+    document.documentElement.classList.add("lang-" + t.html.split("-")[0]);
+    document.title = t.title + " | Vraki West March";
+    $(".brand").href = $(".lost .btn").href = t.home;
+    $(".brand").setAttribute("aria-label", t.brand);
+    $(".lost h1").textContent = t.title;
+    $("#lost-text").textContent = t.text;
+    $(".lost .btn").textContent = t.link;
+    $(".shrug-deo").setAttribute("aria-label", t.picture);
+  }
+</script>
+</body>
+</html>

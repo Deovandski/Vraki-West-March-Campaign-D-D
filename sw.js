@@ -1,30 +1,29 @@
 // Service worker: makes the Vraki West March site work as an installed app, with no signal at the table.
 // Adapted from Deovandski/Deovandski's public/sw.js (PR #160): same network-first-with-4-seconds rule
-// and hands off other websites. Changed for this site: it's one page (index.html, routes after the #)
-// that loads Markdown files, and file names don't change between deploys (so the deploy stamps VERSION).
+// and hands off other websites.
 //
-// Saved when the worker installs (about 2 MB):
-//   - the page (index.html) and every stylesheet and script it links, read from its HTML;
-//   - the fonts and images those stylesheets use, read from the CSS;
-//   - site/snapshot.js, the bundled copy of every rules and lore page, so all of them read offline,
-//     even ones never opened;
+// Saved when the worker installs (about 4 MB, 1.5 MB to download):
+//   - the start page, and every page, stylesheet and script that site/offline.json lists (the build writes it,
+//     src/integrations/repo-files.js), so all the rules, the lore and the tools open offline, even ones never opened;
+//   - site/docs.json, the rules' own text, which the search and the tools read;
 //   - the manifest, the app icons and the travel map at normal zoom (Maps/web/west-march-map-2400.jpg);
 //   - Vraki Atlas's world map and trip planner (data/vraki/, tools/shared-map.js), without their pictures, and the lore
 //     site's circles, travel rules and Time Keeper (issues #44 and #58), if the deploy could copy them.
-// The language in use: the page asks for its two files (site/i18n/<lang>.js and <lang>.docs.js) to be saved
-// once the worker is in control (site/js/app.js).
-// Saved when you use them: any Markdown page you open, and pictures you look at (handouts, the sharper
-// map when you zoom, the towns and the seasons on the world map), up to MAX_SAVE each. Never saved: bigger files (the 34 MB print map) and anything
-// from other websites. The page can also ask it to save a list of files (see site/js/pwa.js).
+// The language in use: the page asks for its pages and its words (site/i18n/<lang>.js and <lang>.docs.js) to be saved
+// once the worker is in control (src/scripts/app.js).
+// Saved when you use them: any page you open, and pictures you look at (handouts, the sharper map when you zoom, the towns
+// and the seasons on the world map), up to MAX_SAVE each. Never saved: bigger files (the 34 MB print map) and anything
+// from other websites. The page can also ask it to save a list of files (see src/scripts/pwa.js).
 //
 // How it answers:
-//   - the page, Markdown files, scripts, styles, the manifest, site/i18n/ and data/: network first, always asking
-//     the server (cache: 'no-cache', so the browser's own copy is never used without checking; unchanged
-//     files cost a quick "not modified"). With no answer in 4 seconds, or no signal, the saved copy.
-//     Their file names don't change between deploys, so saved-first would run a new page with old scripts,
-//     or show the old page for a whole visit after a deploy (issue #30, after Deovandski/Deovandski#220).
-//   - fonts and pictures: the saved copy at once, refreshed in the background (they rarely change, and an
-//     old picture for one view does no harm).
+//   - pages, Markdown files, the manifest, site/i18n/ and data/: network first, always asking the server
+//     (cache: 'no-cache', so the browser's own copy is never used without checking; unchanged files cost a quick
+//     "not modified"). With no answer in 4 seconds, or no signal, the saved copy. Their names don't change between
+//     deploys, so saved-first would show the old page for a whole visit after a deploy (issue #30, after
+//     Deovandski/Deovandski#220).
+//   - _astro/ (the site's own scripts, styles and fonts): the saved copy at once. Their names change with what's in them.
+//   - pictures: the saved copy at once, refreshed in the background (they rarely change, and an old picture for one
+//     view does no harm).
 //
 // VERSION: the Pages workflow writes the commit into it on every deploy, so each deploy saves a fresh set
 // and throws away the old one. Change it by hand only to force that.
@@ -34,15 +33,16 @@ const CACHE = PREFIX + VERSION;
 const SCOPE = new URL(self.registration.scope);
 const HOME = SCOPE.href;
 const EXTRA = [
-  'site/snapshot.js',
+  'site/docs.json',
   'site/manifest.webmanifest',
   'site/icons/icon-192.png',
   'site/icons/icon-512.png',
   'site/icons/icon-maskable-512.png',
   'site/icons/apple-touch-icon.png',
   'Maps/web/west-march-map-2400.jpg',
+  'Handouts/source/assets/forway-emblem.png',   // the loading cover's
   // The lore site's road circles (issue #44), travel rules, and where the map's places lead in the World Lore: copied at
-  // deploy, so they may be missing; saved here, not from index.html. The map itself is in MAP_LIST, below.
+  // deploy, so they may be missing, and a missing one doesn't stop the install. The map itself is in MAP_LIST, below.
   'data/world-map.json',
   'data/travel.json',
   'data/map-words.json',
@@ -68,52 +68,26 @@ const WAIT = 4000;
 
 const inScope = (url) => url.origin === SCOPE.origin && url.href.startsWith(SCOPE.href);
 
-// Stylesheets, scripts and icons a page links (same site only). Skips addresses built by a script inside the
-// page (index.html writes '<script src="site/i18n/' + lang + '.js">'): saving that literally is a 404, which
-// made the whole install fail, so the site didn't work offline (issue #30).
-function linksOf(html, base) {
-  const found = new Set();
-  for (const m of html.matchAll(/<(?:link|script)\b[^>]*?\s(?:href|src)="([^"]+)"[^>]*>/gi)) {
-    if (/^<link/i.test(m[0]) && !/rel="(?:stylesheet|icon|apple-touch-icon|manifest|preload)"/i.test(m[0])) continue;
-    if (/['"+\s]|\$\{/.test(m[1])) continue;
-    const url = new URL(m[1].replace(/&amp;/g, '&'), base);
-    if (inScope(url)) found.add(url.href);
-  }
-  return [...found];
-}
-// Fonts and images a stylesheet uses.
-function urlsInCss(css, base) {
-  const found = new Set();
-  for (const m of css.matchAll(/url\(\s*["']?([^"')]+)["']?\s*\)/gi)) {
-    if (/^data:/i.test(m[1])) continue;
-    const url = new URL(m[1], base);
-    if (inScope(url)) found.add(url.href);
-  }
-  return [...found];
-}
+const FILES = new URL('site/offline.json', SCOPE).href;   // { assets: [addresses], pages: { en: [addresses], ja: … } }
+const ASTRO = SCOPE.pathname + '_astro/';
+const LANGS = ['zh', 'ja', 'pt', 'es', 'ar', 'ko'];
+const get = (address) => new Request(address, { cache: 'no-cache' });
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
-    const res = await fetch(HOME, { cache: 'no-cache' });
-    if (!res.ok) throw new Error('Could not load the page to save it.');
-    const html = await res.clone().text();
-    await cache.put(HOME, res);
-    const files = linksOf(html, HOME);
-    await cache.addAll(files.map((f) => new Request(f, { cache: 'no-cache' }))); // the app must be complete
-    const more = new Set(EXTRA);
-    for (const f of files.filter((f) => /\.css$/i.test(f))) {
-      const css = await (await cache.match(f)).text();
-      urlsInCss(css, f).forEach((u) => more.add(u));
-    }
+    const res = await fetch(get(FILES));
+    if (!res.ok) throw new Error('Could not load the list of files to save.');
+    const list = await res.json();
+    // The site must be complete: its scripts and styles, and the start page.
+    await cache.addAll([HOME, ...list.assets].map(get));
+    const more = new Set([...EXTRA, ...list.pages.en.map((p) => new URL(p, SCOPE).href)]);
+    more.delete(HOME);
     try {
-      const list = await fetch(MAP_LIST, { cache: 'no-cache' });
-      if (list.ok) for (const f of (await list.json()).save) more.add(MAP_FOLDER + f);
+      const map = await fetch(get(MAP_LIST));
+      if (map.ok) for (const f of (await map.json()).save) more.add(MAP_FOLDER + f);
     } catch (e) { /* no map this deploy: the page shows the campaign's own picture */ }
-    // Each file once: the page already links some of these (the manifest, an icon), so skip what's saved.
-    const todo = [];
-    for (const f of more) if (!(await cache.match(f))) todo.push(f);
-    await Promise.allSettled(todo.map((f) => cache.add(new Request(f, { cache: 'no-cache' }))));
+    await Promise.allSettled([...more].map((f) => cache.add(get(f))));
     await self.skipWaiting();
   })());
 });
@@ -134,7 +108,7 @@ const fresh = (request) => fetch(request.url, { cache: 'no-cache', credentials: 
 async function networkFirst(request, key) {
   const cache = await caches.open(CACHE);
   const network = fresh(request).then((res) => {
-    if (res.ok) cache.put(key, res.clone());
+    if (res.ok && !res.redirected) cache.put(key, res.clone());
     return res;
   });
   const timeout = new Promise((resolve) => setTimeout(resolve, WAIT));
@@ -152,6 +126,23 @@ function small(res) {
 
 // The world map fetches some of its pictures from its script, so the browser doesn't call those pictures.
 const isPicture = (request) => request.destination === 'image' || /\.webp$/i.test(new URL(request.url).pathname);
+
+// A page of the site. Its address ends in a slash; GitHub sends one without it on to the one with it, and a page visit
+// can't be answered with the page behind such a hop, so the browser is told to go there itself.
+async function page(request, url) {
+  const key = url.origin + url.pathname.replace(/index\.html$/, '');
+  try {
+    const res = await networkFirst(request, key);
+    return res.redirected ? Response.redirect(res.url, 302) : res;
+  } catch (e) {
+    if (!key.endsWith('/') && await caches.match(key + '/')) return Response.redirect(key + '/' + url.search, 302);
+    // Not saved in the reader's language: the English page, at the address they asked for.
+    const path = url.pathname.slice(SCOPE.pathname.length), lang = path.split('/')[0];
+    const english = LANGS.includes(lang) && await caches.match(HOME + path.slice(lang.length + 1));
+    if (english) return english;
+    throw e;
+  }
+}
 
 async function savedFirst(request, key, event) {
   const cache = await caches.open(CACHE);
@@ -174,15 +165,17 @@ self.addEventListener('fetch', (event) => {
   if (!inScope(url)) return; // other websites: hands off
 
   if (request.mode === 'navigate') {
-    // The app itself (any #route). Other files opened in a tab (the PDF, the print map) aren't saved.
-    if (url.pathname === SCOPE.pathname || url.pathname === SCOPE.pathname + 'index.html') {
-      event.respondWith(networkFirst(request, HOME));
-    } else {
-      event.respondWith(fetch(request).catch(async () => (await caches.match(keyOf(url))) || Response.error()));
-    }
+    // Other files opened in a tab (the PDF, the print map) aren't saved.
+    if (/(\/|\/[^./]+|\.html)$/.test(url.pathname)) event.respondWith(page(request, url));
+    else event.respondWith(fetch(request).catch(async () => (await caches.match(keyOf(url))) || Response.error()));
     return;
   }
   const key = keyOf(url);
+  // A name with the file's own fingerprint in it: what's saved is right for good.
+  if (url.pathname.startsWith(ASTRO)) {
+    event.respondWith(caches.match(key).then((saved) => saved || networkFirst(request, key)));
+    return;
+  }
   // The site's own text and code: always the latest deploy when there's a signal.
   if (['style', 'script', 'manifest'].includes(request.destination) || /\.(md|js|css|json|webmanifest|html)$/i.test(url.pathname)) {
     event.respondWith(networkFirst(request, key));

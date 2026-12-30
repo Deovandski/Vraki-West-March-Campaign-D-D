@@ -1,0 +1,10 @@
+---
+/* Every tool, in every language: /tools/map/, /ja/tools/map/. */
+import ToolPage from "../../../components/ToolPage.astro";
+import { tools } from "../../../lib/pages.js";
+import { ALL } from "../../../lib/words.js";
+export function getStaticPaths() {
+  return ALL.flatMap((lang) => Object.keys(tools).map((tool) => ({ params: { lang: lang === "en" ? undefined : lang, tool }, props: { lang } })));
+}
+---
+<ToolPage lang={Astro.props.lang} id={Astro.params.tool} />

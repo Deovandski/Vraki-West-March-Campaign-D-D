@@ -1,0 +1,7 @@
+---
+/* "Stats for nerds": /debug/ and /ja/debug/, and so on for every language. */
+import DebugPage from "../../components/DebugPage.astro";
+import { ALL } from "../../lib/words.js";
+export const getStaticPaths = () => ALL.map((lang) => ({ params: { lang: lang === "en" ? undefined : lang }, props: { lang } }));
+---
+<DebugPage lang={Astro.props.lang} />

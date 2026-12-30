@@ -1,0 +1,33 @@
+---
+/* The dice tray, on every page (src/scripts/app.js rolls). */
+import { words } from "../lib/words.js";
+interface Props { lang: string }
+const { __ } = words(Astro.props.lang);
+---
+<aside class="dice-tray" id="dice-tray" aria-label={__("Dice tray")} hidden>
+  <div class="tray-head">
+    <h2>{__("Dice")}</h2>
+    <button class="icon-btn" data-action="dice-close" aria-label={__("Close the dice tray")}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="dice-quick">
+    {["d4", "d6", "d8", "d10", "d12", "d20", "d100"].map((d) => <button data-action="roll" data-expr={d}>{d}</button>)}
+  </div>
+  <form class="dice-form" data-action="roll-form">
+    <label for="dice-expr">{__("Roll anything")}</label>
+    <div class="row">
+      <input id="dice-expr" placeholder="2d6+3" autocomplete="off" spellcheck="false">
+      <button type="submit">{__("Roll")}</button>
+    </div>
+    <div class="adv" role="radiogroup" aria-label={__("d20 mode")}>
+      <label><input type="radio" name="adv" value="" checked> <span>{__("Normal")}</span></label>
+      <label><input type="radio" name="adv" value="adv"> <span>{__("Advantage")}</span></label>
+      <label><input type="radio" name="adv" value="dis"> <span>{__("Disadvantage")}</span></label>
+    </div>
+  </form>
+  <div class="dice-result" id="dice-result" aria-live="polite"></div>
+  <div class="dice-log-head"><h3>{__("History")}</h3><button class="link" data-action="dice-clear">{__("Clear")}</button></div>
+  <ol class="dice-log" id="dice-log"></ol>
+  <p class="tray-tip">{__("Tip: any roll written in the rules, like 2d6+3, is a button. Tap it to roll.")}</p>
+</aside>
