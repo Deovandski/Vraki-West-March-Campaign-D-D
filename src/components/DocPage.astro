@@ -1,0 +1,33 @@
+---
+/* A rules or lore page, from its Markdown file (src/lib/doc.js). */
+import "../styles/map-viewer.css";
+import Base from "../layouts/Base.astro";
+import DmGate from "./DmGate.astro";
+import { docs } from "../lib/pages.js";
+import { renderDoc, REPO } from "../lib/doc.js";
+import { words } from "../lib/words.js";
+interface Props { lang: string; path: string }
+const { lang, path } = Astro.props;
+const { __, meta } = words(lang);
+const page = docs[path], title = __(page.title), dm = page.role === "dm";
+const doc = renderDoc(path, lang);
+const source = REPO + "/blob/main/" + path.split("/").map(encodeURIComponent).join("/");
+const hasToc = doc.toc.length >= 3;
+const Wrap = dm ? DmGate : Fragment;
+---
+<Base {lang} slug={page.slug} {title} description={doc.description} noindex={dm}>
+  <Wrap {...(dm ? { lang, title } : {})}>
+    <div class:list={["doc-wrap", { "no-toc": !hasToc }]}>
+      <article class="page doc" data-path={path} lang={doc.english ? "en" : undefined} dir={doc.english ? "ltr" : undefined}>
+        {doc.kept && <p class="kept-en" lang={meta.html_lang} dir={meta.dir}>{__("This page stays in English: it's the license's legal text, and the English version is the one that counts.")}</p>}
+        <Fragment set:html={doc.html} />
+        <p class="doc-foot"><a href={source} target="_blank" rel="noopener">{__("View or edit this page on GitHub")}</a></p>
+      </article>
+      {hasToc && <aside class="toc" aria-label={__("On this page")}>
+        <h2>{__("On this page")}</h2>
+        <ul>{doc.toc.map((h) => <li class={h.level}><a href={"#" + h.id}>{h.text}</a></li>)}</ul>
+      </aside>}
+    </div>
+  </Wrap>
+  <Fragment slot="scripts"><script>import "../scripts/entries/doc.js";</script></Fragment>
+</Base>

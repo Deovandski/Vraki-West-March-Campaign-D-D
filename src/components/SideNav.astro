@@ -1,0 +1,44 @@
+---
+/* The menu: the tools, then every rules and lore page (src/lib/pages.js). On phones it's a drawer (src/scripts/side-drawer.js).
+   One list for players and the DM: data-only="dm" shows in DM mode, data-only="player" in player mode (site.css), and
+   window.vwRole (HeadScript.astro) moves "Start here" to the end for the DM. */
+import { groups, tools, docUrl, toolUrl } from "../lib/pages.js";
+import { words } from "../lib/words.js";
+import { REPO } from "../lib/doc.js";
+interface Props { lang: string; here?: string }   // here: the address of the page it's on
+const { lang, here } = Astro.props;
+const { __ } = words(lang);
+
+const listed = Object.entries(tools).filter(([, t]) => t.order != null).sort((a, b) => a[1].order! - b[1].order!);
+const toolList = [...listed.filter(([, t]) => t.role === "dm"), ...listed.filter(([, t]) => t.role !== "dm")]
+  .map(([id, t]) => ({ href: toolUrl(id, lang), title: __(t.title), only: t.role === "dm" ? "dm" : t.playerOnly ? "player" : undefined }));
+const sections = ["start", "dm", "stats", "rules", "pregens", "lore", "more"].map((id) => groups.find((g) => g.id === id)!);
+const current = (href: string) => (href === here ? "page" : undefined);
+---
+<nav class="sidenav side-drawer" id="sidenav" aria-label={__("Site")} data-side-drawer data-breakpoint="900px">
+  <div class="nav-inner">
+    <section>
+      <h2 data-only="dm">{__("At the table")}</h2>
+      <h2 data-only="player">{__("Tools")}</h2>
+      <ul>
+        {toolList.map((t) => <li data-only={t.only}><a href={t.href} aria-current={current(t.href)}>{t.title}</a></li>)}
+        <!-- Sound-Alike (#60): the series' site where you type something and hear it in a character's voice. -->
+        <li data-only="dm"><a class="nav-ext" href="https://deovandski.github.io/HusbandOutWorld-SoundAlike/" target="_blank" rel="noopener" title={__("Type something and hear it in a #HusbandOutWorld character's voice (opens the HusbandOutWorld Sound-Alike site)")}>{__("Character voices (Sound-Alike)")}</a></li>
+      </ul>
+    </section>
+    {sections.map((g) => (
+      <details class="navgroup" data-group={g.id} data-only={g.role === "dm" ? "dm" : undefined} open={g.id !== "lore" && g.id !== "pregens"}>
+        <summary>{__(g.title)}</summary>
+        <ul>
+          {g.docs.map(([path, title]) => <li><a href={docUrl(path, lang)} aria-current={current(docUrl(path, lang))}>{__(title)}</a></li>)}
+          {g.id === "more" && <li><a href={toolUrl("handouts", lang)} aria-current={current(toolUrl("handouts", lang))}>{__("Handout gallery")}</a></li>}
+        </ul>
+      </details>
+    ))}
+    <p class="nav-foot">
+      <a href={REPO} target="_blank" rel="noopener">{__("The repo on GitHub")}</a><br>
+      <a href="https://deovandski.github.io/vraki-windows/" target="_blank" rel="noopener">{__("Vraki, where the script started")}</a>
+    </p>
+  </div>
+</nav>
+<script is:inline>window.vwRole(document.documentElement.dataset.role);</script>

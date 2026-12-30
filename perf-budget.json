@@ -1,0 +1,7 @@
+{
+ "_about": "What each built page may cost a visitor before they touch anything, in KB gzipped (pages holds a page's own limits, or a folder's (tools/*); eager = <img> without loading=\"lazy\"). Checked by tools/perf-budget.ts (npm run perf, and every CI and Website run). js is 33 and not the template's 30 because every page has the dice tray, the save menu, the offline worker's helper and the turning of dice in the text into buttons. The tools draw themselves from what the browser keeps, so each brings its own script. Before Astro every page loaded all of them. Raise a number only on purpose, in the PR that needs it, saying why (CLAUDE.md › Performance).",
+ "default": { "html": 40, "css": 20, "js": 33, "eager": 3 },
+ "pages": {
+  "tools/*": { "js": 65 }
+ }
+}

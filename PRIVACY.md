@@ -10,7 +10,7 @@ The website at https://deovandski.github.io/Vraki-West-March-Campaign-D-D/ has n
 - `vraki-west-march:lang`, `vraki-west-march:theme` and `vraki-west-march:units`: your Language, Theme (light or dark) and Distances choices from Settings.
 - `vraki-west-march:map`: the travel map's Layers list: which layers are on.
 
-**Offline copies.** So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the site's pages, scripts, styles and fonts, and of the pictures you look at, in your browser's Cache Storage (the travel map's world map included, once you've opened it). Nothing from other websites is saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.
+**Offline copies.** So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the site's pages (in English and in the language you read), scripts, styles and fonts, and of the pictures you look at, in your browser's Cache Storage (the travel map's world map included, once you've opened it). Nothing from other websites is saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.
 
 **Stats for nerds.** The debug page (Settings › DEBUG, `debug/`) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (`stats.json`) and times three small requests to it.
 

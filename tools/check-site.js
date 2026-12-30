@@ -1,62 +1,108 @@
-/* Checks the site before it's deployed (the Check workflow runs it on every pull request). No dependencies:
+/* Checks the site before it's deployed (the Check workflow runs it on every pull request):
 
-     node tools/check-site.js
+     node tools/check-site.js          the sources
+     node tools/check-site.js dist     the built site as well
 
-   It fails when:
-     - a script in site/js/, tools/, site/ or sw.js has a syntax error;
-     - a page listed in site/js/content.js isn't in the repo, or is listed only by a different spelling;
-     - a page links to a file or folder that isn't in the repo;
-     - index.html loads a stylesheet or script that isn't in the repo (what the build writes aside);
-     - content.js would load a page that isn't on its list (an address can name any file, even another site's). */
-"use strict";
-const fs = require("fs");
-const path = require("path");
-const { execFileSync } = require("child_process");
+   The sources: it fails when
+     - a script in tools/, sw.js or the handout renderer has a syntax error, or one of the site's scripts uses a name that
+       nothing defines (the build doesn't notice, the page does);
+     - a page listed in src/lib/pages.js isn't in the repo, or two pages have the same address;
+     - a page links to a file or folder that isn't in the repo.
+   The built site: it fails when a page
+     - links to a page, a file or a heading that isn't there, or loads a script, a style or a picture that isn't there
+       (what the deploy copies into data/ aside, because it may be missing);
+     - still has a link to one of the site's old addresses ("#/t/map");
+   and when the Google Search Console file isn't in it. */
+import fs from "node:fs";
+import path from "node:path";
+import { execFileSync } from "node:child_process";
+import { docs, folders, tools, BASE } from "../src/lib/pages.js";
 
-const ROOT = path.resolve(__dirname, "..");
+const ROOT = path.resolve(import.meta.dirname, "..");
 const read = (f) => fs.readFileSync(path.join(ROOT, f), "utf8");
 const problems = [];
-const files = new Set(execFileSync("git", ["ls-files", "-z", "-c", "-o", "--exclude-standard"], { cwd: ROOT, encoding: "utf8", maxBuffer: 1 << 26 }).split("\0").filter(Boolean));
-const folders = new Set();
-files.forEach((f) => { for (let d = path.posix.dirname(f); d !== "."; d = path.posix.dirname(d)) folders.add(d); });
+const files = new Set(execFileSync("git", ["ls-files", "-z", "-c", "-o", "--exclude-standard"], { cwd: ROOT, encoding: "utf8", maxBuffer: 1 << 26 }).split("\0").filter((f) => f && fs.existsSync(path.join(ROOT, f))));
+const dirs = new Set();
+files.forEach((f) => { for (let d = path.posix.dirname(f); d !== "."; d = path.posix.dirname(d)) dirs.add(d); });
 
-const scripts = [...files].filter((f) => /^(site\/js\/[^/]+|site\/[^/]+|tools\/[^/]+|sw)\.js$/.test(f) && f !== "site/snapshot.js");
+/* ---------------- the scripts ---------------- */
+const scripts = [...files].filter((f) => /^(tools\/[^/]+|sw|Handouts\/source\/[^/]+)\.m?js$/.test(f));
 scripts.forEach((f) => {
   try { execFileSync(process.execPath, ["--check", path.join(ROOT, f)], { stdio: "pipe" }); }
   catch (e) { problems.push(`${f}: ${String(e.stderr).split("\n").filter(Boolean).slice(0, 4).join(" ")}`); }
 });
+const own = [...files].filter((f) => /^src\/(scripts|lib)\/.*\.js$/.test(f));
+const tsc = path.join(ROOT, "node_modules/typescript/bin/tsc");
+if (fs.existsSync(tsc)) {
+  let said = "";
+  try {
+    execFileSync(process.execPath, [tsc, "--ignoreConfig", "--noEmit", "--allowJs", "--checkJs", "--strict", "false", "--target", "esnext", "--module", "esnext",
+      "--moduleResolution", "bundler", "--lib", "esnext,dom,dom.iterable", "--types", "node", "--skipLibCheck", ...own], { cwd: ROOT, encoding: "utf8", stdio: "pipe", maxBuffer: 1 << 26 });
+  } catch (e) { said = String(e.stdout); }
+  // Only the names and the imports: these scripts have no types, so the rest of what it says means nothing.
+  said.split("\n").filter((l) => /error TS(2304|2305|2307|2451|2552|2614|18004):/.test(l)).forEach((l) => problems.push(l));
+} else console.log("TypeScript isn't installed (npm ci), so the site's own scripts weren't read.");
 
-// content.js in a page that fetches nothing.
-let fetched = 0;
-global.window = { VW: { util: { encPath: encodeURI }, i18n: { lang: "en" } } };
-global.location = { protocol: "https:" };
-global.fetch = async () => { fetched++; return { ok: true, text: async () => "" }; };
-require("../site/js/content.js");
-const C = window.VW.content;
-const pages = Object.keys(C.docs);
-pages.concat(Object.values(C.folders)).forEach((p) => { if (!files.has(p)) problems.push(`site/js/content.js lists ${p}, which isn't in the repo.`); });
-
+/* ---------------- the pages ---------------- */
+const pages = Object.keys(docs), slugs = new Map();
+pages.concat(Object.values(folders)).forEach((p) => { if (!files.has(p)) problems.push(`src/lib/pages.js lists ${p}, which isn't in the repo.`); });
+[...pages.map((p) => docs[p].slug), ...Object.keys(tools).map((id) => "tools/" + id), "", "search", "debug", "404"].forEach((s) => {
+  if (slugs.has(s)) problems.push(`src/lib/pages.js gives two pages the address "${s}".`);
+  slugs.set(s, true);
+});
 pages.filter((p) => files.has(p)).forEach((p) => {
   const text = read(p).replace(/```[\s\S]*?```/g, "").replace(/`[^`\n]*`/g, "");
   for (const m of text.matchAll(/\]\(\s*(?:<([^>\n]+)>|([^)\s]+))/g)) {
     const href = m[1] || m[2];
     if (/^(?:[a-z][a-z0-9+.-]*:|#|\/\/)/i.test(href)) continue;
     const target = path.posix.join(path.posix.dirname(p), decodeURIComponent(href.split("#")[0])).replace(/\/$/, "");
-    if (target !== "." && !files.has(target) && !folders.has(target)) problems.push(`${p} links to ${href}, which isn't in the repo.`);
+    if (target !== "." && !files.has(target) && !dirs.has(target)) problems.push(`${p} links to ${href}, which isn't in the repo.`);
   }
 });
 
-for (const m of read("index.html").matchAll(/<(?:script|link)\b[^>]*?\s(?:src|href)="([^"]+)"/g)) {
-  if (/^(?:https?:|#)|['+]|^site\/i18n\/|^(?:llms(?:-full)?\.txt|sitemap\.xml)$/.test(m[1])) continue;
-  if (!files.has(m[1].split("?")[0])) problems.push(`index.html loads ${m[1]}, which isn't in the repo.`);
+/* ---------------- the built site ---------------- */
+let built = 0;
+if (process.argv[2]) {
+  const OUT = path.resolve(process.argv[2]);
+  const html = [];
+  (function walk(dir) {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const p = path.join(dir, e.name);
+      if (e.isDirectory()) { if (!["Handouts", "data", "_astro"].includes(e.name)) walk(p); } else if (e.name.endsWith(".html") && !e.name.startsWith("google")) html.push(p);
+    }
+  })(OUT);
+  const text = (s) => s.replace(/&#38;|&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;|&#34;/g, '"');
+  const ids = new Map();   // a page's file -> the ids in it
+  const idsOf = (f) => {
+    if (!ids.has(f)) ids.set(f, new Set([...fs.readFileSync(f, "utf8").matchAll(/\sid="([^"]+)"/g)].map((m) => text(m[1]))));
+    return ids.get(f);
+  };
+  html.forEach((f) => {
+    const name = path.relative(OUT, f).split(path.sep).join("/"), here = new URL("http://site" + BASE + name);
+    const say = (what) => problems.push(`${name} ${what}`);
+    const seen = new Set();
+    for (const m of fs.readFileSync(f, "utf8").replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, (s) => s.slice(0, s.indexOf(">") + 1)).matchAll(/\s(?:href|src|data-src|data-hires|data-full)="([^"]*)"/g)) {
+      const to = text(m[1]);
+      if (seen.has(to)) continue;
+      seen.add(to);
+      if (to.startsWith("#/")) { say(`still has the old address ${to}.`); continue; }
+      let url;
+      try { url = new URL(to, here); } catch (e) { say(`has an address that can't be read: ${to}`); continue; }
+      if (url.origin !== here.origin || url.protocol === "mailto:") continue;
+      if (!url.pathname.startsWith(BASE)) { say(`links to ${to}, outside the site.`); continue; }
+      const rel = decodeURIComponent(url.pathname.slice(BASE.length));
+      if (rel.startsWith("data/")) continue;
+      const file = path.join(OUT, rel, /(^|\/)$/.test(rel) ? "index.html" : "");
+      if (rel === "stats.json" || (fs.existsSync(file) && fs.statSync(file).isFile())) {
+        const id = decodeURIComponent(url.hash.slice(1));
+        if (id && file.endsWith(".html") && !idsOf(file).has(id)) say(`links to the heading ${to}, which isn't there.`);
+      } else say(`links to ${to}, which isn't there.`);
+    }
+  });
+  // Without this file the site stops being verified in Google Search Console (#28).
+  if (!fs.existsSync(path.join(OUT, "google0c08003a2b869d98.html"))) problems.push("google0c08003a2b869d98.html isn't in the built site.");
+  built = html.length;
 }
 
-(async () => {
-  for (const p of ["//example.com/x.md", "https://example.com/x.md", "D&D Campaign/../x.md", "constructor"]) {
-    let loaded = true;
-    try { await C.getDoc(p); } catch (e) { loaded = false; }
-    if (loaded || fetched) problems.push(`content.js would load "${p}", which isn't one of the site's pages.`);
-  }
-  if (problems.length) { console.error(problems.join("\n") + `\n${problems.length} problem${problems.length === 1 ? "" : "s"}.`); process.exit(1); }
-  console.log(`${scripts.length} scripts, ${pages.length} pages and their links: all fine.`);
-})();
+if (problems.length) { console.error(problems.join("\n") + `\n${problems.length} problem${problems.length === 1 ? "" : "s"}.`); process.exit(1); }
+console.log(`${scripts.length + own.length} scripts, ${pages.length} pages and their links${built ? `, and ${built} built pages` : ""}: all fine.`);

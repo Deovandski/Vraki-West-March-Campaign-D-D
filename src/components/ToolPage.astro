@@ -1,0 +1,31 @@
+---
+/* A tool: the travel planner, the map, the party tracker… The build writes its heading and what it's for; its script draws
+   the rest from what's saved in the browser. Each page loads only the script of its own tool. */
+import Base from "../layouts/Base.astro";
+import DmGate from "./DmGate.astro";
+import "../styles/map-viewer.css";
+import "../styles/city-view.css";
+import { tools } from "../lib/pages.js";
+import { words } from "../lib/words.js";
+interface Props { lang: string; id: string }
+const { lang, id } = Astro.props;
+const { __ } = words(lang);
+const tool = tools[id], title = __(tool.title), dm = tool.role === "dm";
+const lede = __(tool.lede), plain = lede.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&");
+const Wrap = dm ? DmGate : Fragment;
+---
+<Base {lang} slug={"tools/" + id} {title} description={plain} noindex={dm} tool={id}>
+  <Wrap {...(dm ? { lang, title } : {})}>
+    <div data-view>
+      <div class="page"><h1>{title}</h1><p class="lede" set:html={lede} /><div class="loading">{__("Loading…")}</div></div>
+    </div>
+    <noscript><p class="page">{__("This tool needs JavaScript.")}</p></noscript>
+  </Wrap>
+  <Fragment slot="scripts">
+    {["mine", "calculators", "handouts"].includes(id) && <script>import "../scripts/entries/tools.js";</script>}
+    {["travel", "trip-print"].includes(id) && <script>import "../scripts/entries/travel.js";</script>}
+    {["party", "campaign", "bestiary", "tables"].includes(id) && <script>import "../scripts/entries/dm.js";</script>}
+    {["start-player", "start-dm"].includes(id) && <script>import "../scripts/entries/start.js";</script>}
+    {id === "map" && <script>import "../scripts/entries/map.js";</script>}
+  </Fragment>
+</Base>

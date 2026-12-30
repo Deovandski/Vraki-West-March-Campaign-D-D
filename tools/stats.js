@@ -1,6 +1,6 @@
 /* Writes stats.json: facts about this build that the /debug/ page ("Stats for nerds", issue #34) reads, so the
    browser never has to work them out. The Pages workflow runs it last, on the folder it deploys:
-     node tools/stats.js [folder]          (default: _site if it exists, else the repo itself)
+     node tools/stats.js [folder]          (default: dist, where the site is built)
    What's in it:
      code       which commit and pull request this build came from, when, and with which tools
      site       pages, languages, files and size of what gets deployed
@@ -9,21 +9,21 @@
    Commit, branch, pull request and repository are left out when the repo is private (GitHub Actions says so in
    its event file); a local build reads them from git.
    Adapted from Deovandski-repo-template's tools/stats.ts (#19, PR #20). */
-"use strict";
-const { execFileSync } = require("child_process");
-const fs = require("fs");
-const path = require("path");
-const vm = require("vm");
+import { execFileSync } from "node:child_process";
+import fs from "node:fs";
+import path from "node:path";
+import * as i18n from "./i18n.js";
+import * as P from "../src/lib/parse.js";
+import { groups } from "../src/lib/pages.js";
 
-const ROOT = path.resolve(__dirname, "..");
-const OUT = path.resolve(process.argv[2] || (fs.existsSync(path.join(ROOT, "_site")) ? path.join(ROOT, "_site") : ROOT));
+const ROOT = path.resolve(import.meta.dirname, "..");
+const OUT = path.resolve(process.argv[2] || path.join(ROOT, "dist"));
 const env = process.env;
 const readJson = (p) => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch (e) { return null; } };
 const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
 const git = (...args) => {
   try { return execFileSync("git", args, { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim() || null; } catch (e) { return null; }
 };
-const i18n = require("./i18n.js");
 
 /* ---------------- code ---------------- */
 const ci = env.GITHUB_ACTIONS === "true";
@@ -40,6 +40,8 @@ const remoteRepo = remote && remote.match(/github\.com[/:]([^/]+\/[^/.]+?)(\.git
 const repo = env.GITHUB_REPOSITORY || (remoteRepo && remoteRepo[1]) || null;
 const repoUrl = repo ? (env.GITHUB_SERVER_URL || "https://github.com") + "/" + repo : null;
 const tool = (cmd, args) => { try { return execFileSync(cmd, args, { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim().split("\n")[0]; } catch (e) { return null; } };
+
+const versionOf = (name) => (readJson(path.join(ROOT, "node_modules", name, "package.json")) || {}).version || null;
 
 const code = Object.assign({
   builtAt: new Date().toISOString(),
@@ -60,8 +62,9 @@ const code = Object.assign({
   tools: {
     node: process.version,
     git: (tool("git", ["--version"]) || "").replace(/^git version /, "") || null,
-    marked: ((read("site/vendor/marked.umd.js").match(/marked v?([\d.]+)/) || [])[1]) || null,
-    playwright: (readJson(path.join(ROOT, "Handouts/source/node_modules/playwright/package.json")) || {}).version || null
+    astro: versionOf("astro"),
+    marked: versionOf("marked"),
+    playwright: versionOf("playwright")
   }
 });
 
@@ -91,10 +94,6 @@ const site = {
 };
 
 /* ---------------- campaign (read the same way the site's tools read it) ---------------- */
-const sb = { window: {}, console };
-vm.runInNewContext(read("site/js/parse.js"), sb);
-vm.runInNewContext(read("site/js/content.js"), sb);
-const P = sb.window.VW.parse, groups = sb.window.VW.content.groups;
 const D = "D&D Campaign/";
 const docsIn = (...ids) => groups.filter((g) => ids.includes(g.id)).reduce((n, g) => n + g.docs.length, 0);
 const creatures = { beasts: P.parseBeasts(read(D + "Stat Blocks/Beasts.md")).length, fauna: P.parseFauna(read(D + "Stat Blocks/Fauna.md")).length, people: P.parsePeople(read(D + "Stat Blocks/People.md")).length };

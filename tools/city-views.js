@@ -1,5 +1,5 @@
 /* Copies the city views (a picture of every city, kingdom and village from above, with where its spots and ways out
-   are, and the second views of some: a mountain from outside or inside, a lighthouse up close, the inside of an embassy or a castle) from the lore site into data/city-views/, for the City views on the travel map page (site/js/city-view.js).
+   are, and the second views of some: a mountain from outside or inside, a lighthouse up close, the inside of an embassy or a castle) from the lore site into data/city-views/, for the City views on the travel map page (src/scripts/city-view.js).
 
      node tools/city-views.js                      from https://www.husbandoutworld.com/data/city-views/
      node tools/city-views.js <address or folder>  from somewhere else, like a local build of the lore site
@@ -22,9 +22,8 @@
    `of`; n and name are there when it's one floor of a building. A shared one has no `of`, but
    towns: [{ of, from, door }]: the place, and the view and the door of it that lead in. `holds` is there when a view also
    shows a village that has no view of its own (Bahyum's does): [{ id, spot }], the village and its spot in the view. */
-"use strict";
-const fs = require("fs");
-const path = require("path");
+import fs from "node:fs";
+import path from "node:path";
 
 const FORMAT = 1;
 const SIDES = ["outside", "inside", "embassy", "grounds", "floor", "tower", "lighthouse"];   // what a second view shows of its place, as far as city-view.js can show it
@@ -32,7 +31,7 @@ const NAME = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const isName = (x) => typeof x === "string" && NAME.test(x);
 const MAX_PICTURE = 8 * 1024 * 1024;
 const AT_ONCE = 8;
-const OUT = path.resolve(__dirname, "..", "data", "city-views");
+const OUT = path.resolve(import.meta.dirname, "..", "data", "city-views");
 const FROM = (process.argv[2] || "https://www.husbandoutworld.com/data/city-views/").replace(/\/*$/, "/");
 const warn = (msg) => console.log((process.env.GITHUB_ACTIONS === "true" ? "::warning title=City views::" : "Warning: ") + msg);
 

@@ -1,5 +1,5 @@
 /* Copies the world map and the trip planner that every website of the project shares into data/vraki/, for the travel map
-   page (site/js/map.js).
+   page (src/scripts/map.js).
 
      node tools/shared-map.js                      from https://deovandski.github.io/vraki-atlas/
      node tools/shared-map.js <address or folder>  from somewhere else, like a local build of Vraki Atlas (<its _site>)
@@ -14,18 +14,17 @@
    data/vraki/ has map/ and data/ beside each other, as the script expects them, and an index.json of its own:
    { format, commit, save: the files that sw.js saves for reading without a connection, pictures: the others, which the
    page can save too, and their bytes }. */
-"use strict";
-const fs = require("fs");
-const path = require("path");
+import fs from "node:fs";
+import path from "node:path";
 
-const FORMAT = 1;   // what site/js/map.js can use
+const FORMAT = 1;   // what src/scripts/map.js can use
 // saved: with the site, for the table with no signal. The others are saved when they are first seen.
 const SAVED = ["map", "danger", "travel", "regions", "clock"];
 const GROUPS = [...SAVED, "banners", "towns", "seasons"];
 const LEFT_OUT = ["map/example.html", "map/index.json"];
 const SAFE = /^(map|data)\/[A-Za-z0-9_/-]+\.(js|json|webp)$/;
 const MOST = 5e6, AT_ONCE = 8;
-const OUT = path.resolve(__dirname, "..", "data", "vraki");
+const OUT = path.resolve(import.meta.dirname, "..", "data", "vraki");
 const FROM = (process.argv[2] || "https://deovandski.github.io/vraki-atlas/").replace(/\/*$/, "/");
 
 // A file's bytes, from a folder or an address (three tries).

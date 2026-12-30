@@ -1,0 +1,15 @@
+---
+/* A page for the DM. In player mode it says so and offers the switch; in DM mode it shows what's inside. */
+import { pageUrl } from "../lib/pages.js";
+import { words } from "../lib/words.js";
+interface Props { lang: string; title: string }   // title: in the page's language
+const { lang, title } = Astro.props;
+const { __ } = words(lang);
+---
+<div class="page gate" data-only="player">
+  <h1>{__("{page} is for the DM", { page: title })}</h1>
+  <p>{__("This page can spoil surprises. If you're running the game, switch to DM mode.")}</p>
+  <p><button class="btn primary" data-action="role" data-role="dm">{__("Switch to DM mode")}</button> <a class="btn" href={pageUrl("", lang)}>{__("Back to the start page")}</a></p>
+</div>
+<noscript><style is:inline>.gate{'{'}display:none{'}'}</style></noscript>
+<div data-only="dm"><slot /></div>

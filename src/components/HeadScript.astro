@@ -1,0 +1,56 @@
+---
+/* What has to happen before anything is drawn: the saved light or dark theme, the player or DM version of the page, and the
+   reader's language. Every page's <head> has it, as plain text in the page.
+   The language: a page's address says which one it's in (/ja/lore/races/). An address without one is English, and a reader
+   who picked another language, or whose browser asks for one that's at least 90% translated, goes on to the same page in
+   it. ?lang=ja still picks a language, as it always did. */
+import { BASE, LANGS } from "../lib/pages.js";
+import { ready } from "../lib/words.js";
+interface Props { lang: string; redirect?: boolean }
+const { lang, redirect = true } = Astro.props;
+const facts = { base: BASE, langs: ["en", ...LANGS], ready: ready.map((l) => l.code), lang, redirect };
+---
+<script is:inline define:vars={{ facts }}>
+  var html = document.documentElement, KEY = "vraki-west-march:";
+  var get = function (k) { try { return localStorage.getItem(KEY + k); } catch (e) { return null; } };
+  var put = function (k, v) { try { localStorage.setItem(KEY + k, v); } catch (e) {} };
+
+  var theme = get("theme");
+  if (theme) html.setAttribute("data-theme", theme);
+
+  // Both versions of a page are in it; the stylesheet shows the one <html data-role> says. The DM's menu has "Start here" last.
+  window.vwRole = function (role) {
+    html.setAttribute("data-role", role);
+    var start = document.querySelector('.sidenav [data-group="start"]');
+    if (start) start.parentNode.insertBefore(start, document.querySelector(role === "dm" ? ".sidenav .nav-foot" : '.sidenav [data-group="dm"]'));
+  };
+  var role = "player";
+  try { role = JSON.parse(get("v1")).role === "dm" ? "dm" : "player"; } catch (e) {}
+  window.vwRole(role);
+
+  // The browser's offer to install the site can come before the page's scripts (src/scripts/install-app.js).
+  var offer = (window.__installAppPrompt = window.__installAppPrompt || { event: null });
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); offer.event = e; });
+
+  // Offline, the worker (sw.js) shows the English copy of a page that isn't saved in the reader's language, at the address
+  // they asked for: then there's nowhere to go on to.
+  var stay = facts.lang === "en" && facts.langs.indexOf(location.pathname.slice(facts.base.length).split("/")[0]) > 0;
+  if (facts.redirect && !stay) {
+    var asked = /[?&]lang=([a-z]{2})(?=&|$)/.exec(location.search), to = facts.lang;
+    if (asked && facts.langs.indexOf(asked[1]) >= 0) { to = asked[1]; put("lang", to); }
+    else if (facts.lang === "en") {
+      to = get("lang");
+      if (!to || facts.langs.indexOf(to) < 0) {
+        to = (navigator.languages || [navigator.language || ""]).map(function (l) { return String(l).toLowerCase().split("-")[0]; })
+          .filter(function (l) { return facts.ready.indexOf(l) >= 0; })[0] || "en";
+        put("lang", to);
+      }
+    }
+    if (to !== facts.lang) {
+      var page = location.pathname.slice(facts.base.length);
+      if (facts.lang !== "en") page = page.replace(/^[a-z]{2}\//, "");
+      var rest = location.search.replace(/([?&])lang=[a-z]{2}(&|$)/, function (m, a, b) { return b ? a : ""; });
+      location.replace(facts.base + (to === "en" ? "" : to + "/") + page + rest + location.hash);
+    }
+  }
+</script>

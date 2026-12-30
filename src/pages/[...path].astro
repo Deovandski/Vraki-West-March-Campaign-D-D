@@ -1,0 +1,15 @@
+---
+/* The start page and every rules and lore page, in every language: /, /lore/races/, /ja/, /ja/lore/races/. */
+import HomePage from "../components/HomePage.astro";
+import DocPage from "../components/DocPage.astro";
+import { docs } from "../lib/pages.js";
+import { ALL } from "../lib/words.js";
+export function getStaticPaths() {
+  return ALL.flatMap((lang) => {
+    const at = (slug: string) => [lang === "en" ? "" : lang, slug].filter(Boolean).join("/") || undefined;
+    return [{ params: { path: at("") }, props: { lang, doc: "" } }, ...Object.values(docs).map((d: any) => ({ params: { path: at(d.slug) }, props: { lang, doc: d.path } }))];
+  });
+}
+const { lang, doc } = Astro.props;
+---
+{doc ? <DocPage {lang} path={doc} /> : <HomePage {lang} />}

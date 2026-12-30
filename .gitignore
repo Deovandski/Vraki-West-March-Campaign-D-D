@@ -19,16 +19,19 @@ ehthumbs.db
 *.local.md
 scratch/
 
-# Written by site/build-llms.js (the Pages workflow makes fresh ones on every deploy)
+# Written by tools/llms.js (the Pages workflow makes fresh ones on every deploy)
 /llms.txt
 /llms-full.txt
 /sitemap.xml
 
-# Handout build tooling (Handouts/source/render.js)
+# npm, and what Astro writes (package-lock.json is kept; the handout tooling's own is not)
 node_modules/
-package-lock.json
+/dist/
+/.astro/
+/Handouts/source/package-lock.json
+/Handouts/source/package.json
 
-# Written by tools/i18n.js build and Handouts/source/render.js --all (the Pages workflow makes fresh ones on every deploy)
+# Written by tools/i18n.js build and Handouts/source/render.mjs --all (the Pages workflow makes fresh ones on every deploy)
 /site/i18n/
 /i18n/.cache/
 /Handouts/zh/

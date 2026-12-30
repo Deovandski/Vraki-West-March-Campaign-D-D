@@ -3,11 +3,10 @@
    A port of HusbandOutWorld's tools/i18n.py for this repo's Markdown pages. English stays the source.
 
    What gets translated
-     docs      every Markdown page the site lists (site/js/content.js), split into segments by
-               site/js/i18n.js: a heading, a paragraph, a list item or a table cell
-     ui        the site's own text: __("…"), __.n(n, "…", "…") and N_("…") in site/js/*.js, plus the
-               elements marked data-i18n / data-i18n-attr in index.html, and the menu's group names and page titles
-               (site/js/content.js)
+     docs      every Markdown page the site lists (src/lib/pages.js), split into segments by
+               src/lib/i18n.js: a heading, a paragraph, a list item or a table cell
+     ui        the site's own text: __("…"), __.n(n, "…", "…") and N_("…") in src/, and the menu's group names and
+               page titles (src/lib/pages.js)
      handouts  the printable props (Handouts/source/handouts.html); the Vraki-script lines stay in Vraki
    Each segment is stored under a short hash of its English, so unchanged English is never translated again.
 
@@ -38,19 +37,18 @@
      node tools/i18n.js report                      a Markdown summary for CI (never fails)
 
    Phases (issue #7): 1 = the site's own text, World Lore and Making an Adventurer; 2 = everything else. */
-"use strict";
-const fs = require("fs");
-const path = require("path");
-const vm = require("vm");
+import fs from "node:fs";
+import path from "node:path";
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+import * as I from "../src/lib/i18n.js";
+import { groups, docs, tools, keptEnglish, LANGS } from "../src/lib/pages.js";
 
-const ROOT = path.resolve(__dirname, "..");
+const FILE = fileURLToPath(import.meta.url);
+const ROOT = path.resolve(path.dirname(FILE), "..");
 const STORE = path.join(ROOT, "i18n");
-const I = require(path.join(ROOT, "site/js/i18n.js"));
-const LANGS = ["zh", "ja", "pt", "es", "ar", "ko"];
 const COVERAGE = 0.9; // a language is picked automatically from the browser only once this much is done
 const HANDOUTS = "Handouts/source/handouts.html";
-// Kept in English: the license is the legal text, and English is the version that counts.
-const KEEP_ENGLISH = new Set(["LICENSE.md"]);
 
 const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8").replace(/\r\n?/g, "\n");
 const readJson = (p, d) => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch (e) { return d; } };
@@ -62,36 +60,28 @@ const words = (s) => {
 
 /* ---------------- what there is to translate ---------------- */
 function pages() {
-  const sb = { window: {}, console };
-  vm.runInNewContext(read("site/js/content.js"), sb);
-  return Object.keys(sb.window.VW.content.docs).filter((p) => !KEEP_ENGLISH.has(p) && fs.existsSync(path.join(ROOT, p)));
+  return Object.keys(docs).filter((p) => !keptEnglish(p) && fs.existsSync(path.join(ROOT, p)));
 }
 const PHASE1 = (p) => p === "ui" || /^World Lore\//.test(p) || p === "D&D Campaign/02 - Making an Adventurer.md";
 
-// The site's own text: string literals passed to __(), __.n() and N_(), plus index.html's marked elements.
+// The site's own text: string literals passed to __(), __.n() and N_() in src/, plus the menu's group names and page titles.
 function uiStrings() {
   const out = new Set();
   const lit = /("(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*')/;
   const str = (s) => (s[0] === "'" ? JSON.parse('"' + s.slice(1, -1).replace(/\\'/g, "'").replace(/"/g, '\\"') + '"') : JSON.parse(s));
-  for (const f of fs.readdirSync(path.join(ROOT, "site/js")).filter((f) => /\.js$/.test(f)).sort()) {
-    const src = read("site/js/" + f);
+  const files = fs.readdirSync(path.join(ROOT, "src"), { recursive: true }).map((f) => "src/" + f.split(path.sep).join("/")).filter((f) => /\.(js|ts|astro)$/.test(f)).sort();
+  for (const f of files) {
+    const src = read(f).replace(/^\s*\/\*[\s\S]*?\*\//, ""); // without the comment at the top, whose examples aren't text
     for (const m of src.matchAll(new RegExp("(?<![\\w.$])(?:__|N_)\\(\\s*" + lit.source, "g"))) out.add(str(m[1]));
     for (const m of src.matchAll(new RegExp("(?<![\\w$])__\\.n\\([^,]+,\\s*" + lit.source + "\\s*,\\s*" + lit.source, "g"))) { out.add(str(m[1])); out.add(str(m[2])); }
   }
-  const html = read("index.html");
-  for (const m of html.matchAll(/<(\w+)\b([^>]*\sdata-i18n(?=[\s>=])[^>]*)>([\s\S]*?)<\/\1>/g)) out.add(m[3].trim().replace(/\s+/g, " "));
-  for (const m of html.matchAll(/<\w+\b[^>]*\sdata-i18n-attr="([^"]+)"[^>]*>/g)) {
-    m[1].split(/\s+/).forEach((a) => { const v = new RegExp("\\s" + a + '="([^"]*)"').exec(m[0]); if (v) out.add(v[1].replace(/&amp;/g, "&")); });
-  }
-  // The menu: group names and page titles in site/js/content.js (shown through __(title)).
-  const sb = { window: {}, console };
-  vm.runInNewContext(read("site/js/content.js"), sb);
-  for (const g of sb.window.VW.content.groups) { out.add(g.title); g.docs.forEach((d) => out.add(d[1])); }
+  // The menu (shown through __(title)).
+  for (const g of groups) { out.add(g.title); g.docs.forEach((d) => out.add(d[1])); }
   out.delete("");
   return [...out];
 }
 
-// Handout segments come from the page itself (rendered in Chromium by Handouts/source/render.js --segments),
+// Handout segments come from the page itself (rendered in Chromium by Handouts/source/render.mjs --segments),
 // cached in i18n/.cache/handouts.json so the other commands don't need a browser.
 function handoutStrings() {
   const cache = path.join(STORE, ".cache", "handouts.json");
@@ -99,8 +89,7 @@ function handoutStrings() {
   const src = fs.existsSync(path.join(ROOT, HANDOUTS)) ? fs.statSync(path.join(ROOT, HANDOUTS)).mtimeMs : 0;
   if (c && c.mtime === src) return c.segments;
   try {
-    const { execFileSync } = require("child_process");
-    const segs = JSON.parse(execFileSync(process.execPath, [path.join(ROOT, "Handouts/source/render.js"), "--segments"], { encoding: "utf8", maxBuffer: 1 << 26 }));
+    const segs = JSON.parse(execFileSync(process.execPath, [path.join(ROOT, "Handouts/source/render.mjs"), "--segments"], { encoding: "utf8", maxBuffer: 1 << 26 }));
     writeJson(cache, { mtime: src, segments: segs });
     return segs;
   } catch (e) {
@@ -343,27 +332,39 @@ function glossaryNames(lang) {
   return out;
 }
 
-function build(o) {
-  const outDir = path.resolve(o._[0] || path.join(ROOT, "site/i18n"));
-  fs.mkdirSync(outDir, { recursive: true });
-  const parts = inventory();
+// One language's words for the site: what create() in src/lib/i18n.js takes. The build's pages use it (src/lib/words.js),
+// and the browser gets the same from site/i18n/<lang>.js.
+function pack(lang, ui) {
+  const done = loadAll(lang), words = {};
+  (ui || uiStrings()).forEach((en) => { const v = done[I.hash(en)]; if (v) words[en] = v; });
+  return { lang, meta: Object.assign({}, readJson(storePath(lang, "meta.json"), {}), { _about: undefined }), ui: words, names: glossaryNames(lang) };
+}
+
+// The languages the site offers and how complete each is, for the language menu and for src/lib/words.js.
+function languages(parts) {
+  const all = parts || inventory();
   const langs = [{ code: "en", name: "English", english: "English", html: "en", dir: "ltr", coverage: 1 }];
   LANGS.forEach((lang) => {
     if (!fs.existsSync(storePath(lang, "meta.json"))) return;
     const meta = readJson(storePath(lang, "meta.json"), {});
-    const done = loadAll(lang);
-    const ui = {};
-    parts[0].segments.forEach((en) => { const v = done[I.hash(en)]; if (v) ui[en] = v; });
-    const docs = {};
-    parts.slice(1).forEach((p) => p.segments.forEach((en) => { const h = I.hash(en); if (done[h]) docs[h] = done[h]; }));
-    const c = counts(lang, parts);
-    const tot = c.reduce((a, x) => [a[0] + x.ok, a[1] + x.total], [0, 0]);
+    const tot = counts(lang, all).reduce((a, x) => [a[0] + x.ok, a[1] + x.total], [0, 0]);
     const coverage = tot[1] ? Math.round((tot[0] / tot[1]) * 1000) / 1000 : 0;
+    langs.push({ code: lang, name: meta.name, english: meta.english_name, html: meta.html_lang || lang, dir: meta.dir || "ltr", coverage, handouts: fs.existsSync(path.join(ROOT, "Handouts", lang, "images")) });
+  });
+  return langs;
+}
+
+function build(o) {
+  const outDir = path.resolve(o._[0] || path.join(ROOT, "site/i18n"));
+  fs.mkdirSync(outDir, { recursive: true });
+  const parts = inventory();
+  const langs = languages(parts);
+  langs.slice(1).forEach(({ code: lang }) => {
+    const done = loadAll(lang), docs = {};
+    parts.slice(1).forEach((p) => p.segments.forEach((en) => { const h = I.hash(en); if (done[h]) docs[h] = done[h]; }));
     const head = "/* Generated by tools/i18n.js build from i18n/" + lang + "/. Don't edit by hand. */\n";
-    fs.writeFileSync(path.join(outDir, lang + ".js"), head + "window.VW_I18N = " + JSON.stringify({ lang, meta: Object.assign({}, meta, { _about: undefined }), ui, names: glossaryNames(lang) }) + ";\n");
+    fs.writeFileSync(path.join(outDir, lang + ".js"), head + "window.VW_I18N = " + JSON.stringify(pack(lang, parts[0].segments)) + ";\n");
     fs.writeFileSync(path.join(outDir, lang + ".docs.js"), head + "window.VW_I18N_DOCS = " + JSON.stringify(docs) + ";\n");
-    const handouts = fs.existsSync(path.join(ROOT, "Handouts", lang, "images"));
-    langs.push({ code: lang, name: meta.name, english: meta.english_name, html: meta.html_lang || lang, dir: meta.dir || "ltr", coverage, handouts });
   });
   fs.writeFileSync(path.join(outDir, "languages.js"), "/* Generated by tools/i18n.js build. The languages the site offers and how complete each is (0–1). */\n" +
     "window.VW_LANGS = " + JSON.stringify(langs) + ";\nwindow.VW_LANGS_MIN = " + COVERAGE + ";\n");
@@ -404,11 +405,11 @@ function languageStats() {
   };
 }
 
-module.exports = { inventory, uiStrings, loadAll, counts, languageStats, glossaryNames, LANGS, COVERAGE, marks, fixEmphasis };
-if (require.main === module) {
+export { inventory, uiStrings, loadAll, counts, languageStats, languages, pack, glossaryNames, LANGS, COVERAGE, marks, fixEmphasis };
+if (process.argv[1] && path.resolve(process.argv[1]) === FILE) {
   const cmd = process.argv[2];
   const o = args();
   try {
-    ({ status, todo, apply, prune, build, report, names, addnames }[cmd] || (() => { console.log(fs.readFileSync(__filename, "utf8").split("*/")[0]); }))(o);
+    ({ status, todo, apply, prune, build, report, names, addnames }[cmd] || (() => { console.log(fs.readFileSync(FILE, "utf8").split("*/")[0]); }))(o);
   } catch (e) { console.error(e.message); process.exit(cmd === "report" ? 0 : 1); }
 }

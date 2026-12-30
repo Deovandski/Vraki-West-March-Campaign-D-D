@@ -29,7 +29,7 @@ Because the key is a hash of the English, English that doesn't change is never t
 - **Names are written by sound** in Chinese, Japanese, Korean and Arabic, following the HusbandOutWorld glossaries: creatures, places, factions, guilds, ranks, coins, nari gels and soul-energy spells (Body RESTORE is ボディ・リストア, 博迪里斯托尔, 보디 리스토어, بودي ريستور). Portuguese and Spanish keep the English names, ranks, coins and gel names ("30 pearls", "Nari Refresher").
 - **"Balls"**, the money, keeps its double meaning: it's each language's word for balls, as the HusbandOutWorld glossaries spell it (bolas, ボール, 球, 볼, كرات). The faction Beer Balls keeps its name.
 - **D&D terms** use each language's official 5e wording (skills, conditions, damage types, classes, spells); the list is the `dnd5e` part of each glossary.
-- **Kept as they are:** numbers, dice (2d6+3), AC, HP, DC, CR, SP and SE, links, code, and the Vraki-script lines on the handouts. Distances stay in feet and miles, as in the English (`30 ft` → `30フィート`, `30 pies`): the site turns them into meters and kilometers when the reader picks that (`site/js/units.js`, which knows how each language writes feet, miles and inches). `LICENSE.md` stays in English, because the English is the legal text.
+- **Kept as they are:** numbers, dice (2d6+3), AC, HP, DC, CR, SP and SE, links, code, and the Vraki-script lines on the handouts. Distances stay in feet and miles, as in the English (`30 ft` → `30フィート`, `30 pies`): the site turns them into meters and kilometers when the reader picks that (`src/scripts/units.js`, which knows how each language writes feet, miles and inches). `LICENSE.md` stays in English, because the English is the legal text.
 - When a character's gender isn't known, Portuguese and Spanish use wording that works for anyone.
 
 ## Tools
@@ -47,7 +47,7 @@ Because the key is a hash of the English, English that doesn't change is never t
 | `node tools/i18n.js build` | Writes `site/i18n/`, the files the site loads (not kept in the repo) |
 | `node tools/i18n.js report` | A Markdown summary for CI |
 
-The handouts are read and rendered by `Handouts/source/render.js` (`--segments` lists their pieces, `--lang ja` or `--all` renders them, into `Handouts/<lang>/`). It needs Playwright, so the Pages workflow runs it on each deploy.
+The handouts are read and rendered by `Handouts/source/render.mjs` (`--segments` lists their pieces, `--lang ja` or `--all` renders them, into `Handouts/<lang>/`). It needs Playwright, so the Pages workflow runs it on each deploy.
 
 ## Updating after the English changes
 

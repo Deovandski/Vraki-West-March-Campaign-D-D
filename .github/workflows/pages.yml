@@ -1,9 +1,9 @@
 name: Website
 
-# Publishes the campaign website (index.html, site/ and the Markdown it reads) to GitHub Pages.
+# Builds the campaign website (Astro, src/) from the Markdown and publishes it to GitHub Pages.
 # One-time setup: repo Settings > Pages > Build and deployment > Source = "GitHub Actions".
 # The actions run on Node 24 (checkout v7, setup-node v7, configure-pages v6, upload-pages-artifact v5,
-# deploy-pages v5). Pages built by Actions skip Jekyll, so .nojekyll isn't needed (and upload-pages-artifact
+# deploy-pages v5); the build uses Node 22, as in the other Astro repositories. Pages built by Actions skip Jekyll, so .nojekyll isn't needed (and upload-pages-artifact
 # leaves out hidden files).
 on:
   push:
@@ -36,6 +36,7 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
+          cache: npm
 
       - name: Take the world map, the Time Keeper and the Castle Mood from the lore site (road circles, their counts, the map's words, the watch, the mood calculator)
         run: |
@@ -65,7 +66,7 @@ jobs:
             f=data/time-keeper${l:+.$l}.html
             get "$LORE/$f" "" "$f" "no Time Keeper in that language this deploy."
           done
-          # Today's Bahyum-meter: its calculator works out Bahyum's mood on the Campaign page (site/js/mood.js).
+          # Today's Bahyum-meter: its calculator works out Bahyum's mood on the Campaign page (src/scripts/mood.js).
           get "$LORE/js/castle-mood.js" "$RAW/site/js/castle-mood.js" data/castle-mood.js "the Campaign page can't work out the Castle Mood; the DM picks it."
           get "$LORE/css/castle-mood.css" "$RAW/site/css/castle-mood.css" data/castle-mood.css "the Campaign page can't work out the Castle Mood; the DM picks it."
           get "$LORE/data/castle-mood.html" "" data/castle-mood.html "the Campaign page can't work out the Castle Mood; the DM picks it."
@@ -78,11 +79,8 @@ jobs:
         # Warns and never fails: without them the travel map page doesn't offer City views.
         run: node tools/city-views.js
 
-      - name: Refresh the bundled copy of the pages
-        run: node site/build-snapshot.js
-
-      - name: Write llms.txt, llms-full.txt and sitemap.xml for AI tools and search engines
-        run: node site/build-llms.js
+      - name: Install
+        run: npm ci
 
       - name: Render the handouts in each language
         # Into Handouts/<lang>/. If this fails the site still deploys, with the English handouts.
@@ -90,13 +88,9 @@ jobs:
         shell: bash
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq fonts-texgyre fonts-noto-cjk fonts-noto-core > /dev/null
-          cd Handouts/source
           npm install --no-save --silent playwright@1.66.1
           npx playwright install --with-deps chromium > /dev/null
-          node render.js --all
-
-      - name: Write the translations the site loads (site/i18n/)
-        run: node tools/i18n.js build
+          node Handouts/source/render.mjs --all
 
       - name: Report how much is translated
         run: node tools/i18n.js report >> "$GITHUB_STEP_SUMMARY"
@@ -105,30 +99,25 @@ jobs:
         # Each deploy saves a fresh copy of the site on people's devices and drops the old one.
         run: sed -i "s/__BUILD__/${GITHUB_SHA::8}/" sw.js
 
-      - name: Gather the site
+      # The pages, in every language, and llms.txt, llms-full.txt and sitemap.xml, into dist/. The Markdown, the maps, the
+      # handouts and what the first steps took into data/ go in as they are (src/integrations/repo-files.js).
+      - run: npm run build
+
+      - name: Say what is in it
         shell: bash
         run: |
-          mkdir _site
-          # google0c08003a2b869d98.html is the Google Search Console check (#28): never remove it from this list or the repo.
-          # 404.html is what GitHub shows for an address that doesn't exist (#106).
-          cp -r index.html 404.html sw.js google0c08003a2b869d98.html debug site Handouts Maps "World Lore" "D&D Campaign" ./*.md llms.txt llms-full.txt sitemap.xml _site/
-          # The handout renderer's Playwright install isn't part of the site.
-          rm -rf _site/Handouts/source/node_modules _site/Handouts/source/package*.json
-          # The fonts' unmodified originals (tools/fonts.py makes the small ones the site loads).
-          rm -rf _site/site/fonts/source
-          # What gets deployed, biggest first (about 80 MB: the 34 MB print map and the handouts in 7 languages).
-          { echo "### Site size: $(du -sh _site | cut -f1)"; echo '```'; du -sh _site/* | sort -rh | head -8; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
-          # The lore site's world map, taken in the first step (anything it couldn't fetch is simply not there).
-          cp -r data _site/
-          node tools/world-map.js check _site/data/world-map.json
+          # What gets deployed, biggest first: the 34 MB print map and the handouts in 7 languages.
+          { echo "### Site size: $(du -sh dist | cut -f1)"; echo '```'; du -sh dist/* | sort -rh | head -8; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          node tools/perf-budget.ts --markdown >> "$GITHUB_STEP_SUMMARY" || true
+          node tools/world-map.js check dist/data/world-map.json
           # stats.json: build facts for the "Stats for nerds" page (debug/, issue #34), read from what's deployed.
-          node tools/stats.js _site
+          node tools/stats.js dist
 
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
 
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
-          path: _site
+          path: dist
 
   deploy:
     needs: build
