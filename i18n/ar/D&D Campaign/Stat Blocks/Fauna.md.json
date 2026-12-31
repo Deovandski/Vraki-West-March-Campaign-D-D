@@ -13,7 +13,7 @@
  },
  "069243643113": {
   "en": "Pack animal; hoof/leg hair for Water Walk",
-  "t": "حيوان حمل؛ وشعر الحافر والساق لجل ووتر ووك"
+  "t": "حيوان حمل؛ وشعر الحافر والساق لهلام ووتر ووك"
  },
  "091d3405b53d": {
   "en": "**Wooly (CR 1)** — Large · AC 12 · HP 50\nReverberate Voice: DC 12 Con save or deafened. Light Burst: bright light 30 ft for 1 minute. Mountain Stance: advantage against being pushed. Its death scream carries for kilometers (attracts predators).",
@@ -21,7 +21,7 @@
  },
  "0958099a49b1": {
   "en": "Lungs and glands for gels",
-  "t": "رئات وغدد لصنع الجل"
+  "t": "رئات وغدد لصنع الهلام"
  },
  "0c111d8bdf54": {
   "en": "Sanbi's whole economy",
@@ -85,7 +85,7 @@
  },
  "37464c57712d": {
   "en": "Gel ingredient (Body Paralysis)",
-  "t": "مكوّن جل (بودي باراليسيس)"
+  "t": "مكوّن هلام (بودي باراليسيس)"
  },
  "39f7d5ad830d": {
   "en": "Where each one lives comes from the lore: tick **Fauna, Flora and Beasts** in the Layers list of the lore site's [Interactive World Map](https://www.husbandoutworld.com/lore/map/) (also the [travel map](../../Maps/README.md)) to see it, and press a name to light up its home. \"Also\" means it's found there too, fewer and only sometimes.",
@@ -97,7 +97,7 @@
  },
  "3e5fab7dc2a8": {
   "en": "Whiskers for gels; harvest omens",
-  "t": "الشوارب لصنع الجل؛ نُذُر المحصول"
+  "t": "الشوارب لصنع الهلام؛ نُذُر المحصول"
  },
  "3efd42e6b77a": {
   "en": "The most-eaten meat; hide",
@@ -137,7 +137,7 @@
  },
  "58bdca850469": {
   "en": "Pelt; eyes and nose for gels",
-  "t": "الفراء؛ والعينان والأنف لصنع الجل"
+  "t": "الفراء؛ والعينان والأنف لصنع الهلام"
  },
  "5c3f8c65a308": {
   "en": "The Sanbi Forests, also the Cruro Forests",
@@ -217,7 +217,7 @@
  },
  "9799343e6d99": {
   "en": "Oil, gills (gels); giant man-eaters in Lukewarm Lake",
-  "t": "الزيت، الخياشيم (جل)؛ وعمالقة آكلة للبشر في البحيرة الفاترة"
+  "t": "الزيت، الخياشيم (هلام)؛ وعمالقة آكلة للبشر في البحيرة الفاترة"
  },
  "97dc2f9e428e": {
   "en": "**Yuyta (CR ½)** — Tiny · AC 11 · HP 12\nHop Strike: +3, 1d4+1. Harvest Sense: detects crop quality within 100 ft. Wall Sight: whiskers sense objects through 1 ft of wall or dirt. Group Scatter: when one is damaged, all Yuytas within 20 ft move 10 ft away. Screams like a dying human.",
@@ -225,7 +225,7 @@
  },
  "9d2007e89d3a": {
   "en": "Street food, gels",
-  "t": "طعام الشارع، جل"
+  "t": "طعام الشارع، هلام"
  },
  "9eb252c82bcd": {
   "en": "**Sayna (CR 1)** — Tiny · AC 13 · HP 28\nDistant Hearing: hears up to 1 mile. Cloak Detection: detects invisible creatures and burrowing Sand Worms within 20 ft. Blood Shield (self-defense): gains 5 temporary HP when hit. Goofy: needs training to use skills on command. \"Pohw-pohhhww!\"",
@@ -345,6 +345,6 @@
  },
  "fbe616b162ce": {
   "en": "Monika Sight gel",
-  "t": "جل مونيكا سايت"
+  "t": "هلام مونيكا سايت"
  }
 }

@@ -9,7 +9,7 @@
  },
  "04262c74cc48": {
   "en": "Nari Gels & Gear",
-  "t": "جل ناري والعتاد"
+  "t": "هلام ناري والعتاد"
  },
  "06261b5c960e": {
   "en": "Flawless complexion (adv. on one Persuasion)",
@@ -169,7 +169,7 @@
  },
  "2a6d387bfe03": {
   "en": "Gel effects",
-  "t": "تأثيرات الجل"
+  "t": "تأثيرات الهلام"
  },
  "2c68086e13fb": {
   "en": "Smoke bomb (intense)",
@@ -201,7 +201,7 @@
  },
  "320b59e8d691": {
   "en": "Gels are **Tier III goods** for distance pricing; banned gels are black-market only (double or triple price and a Forway Law problem if caught).",
-  "t": "في التسعير بحسب المسافة، الجل **سلع من المستوى III**؛ والجل المحظور لا يُباع إلا في السوق السوداء (بضعف السعر أو ثلاثة أضعافه، ومشكلة مع قانون فورواي إن قُبض عليك)."
+  "t": "في التسعير بحسب المسافة، الهلام **سلع من المستوى III**؛ والهلام المحظور لا يُباع إلا في السوق السوداء (بضعف السعر أو ثلاثة أضعافه، ومشكلة مع قانون فورواي إن قُبض عليك)."
  },
  "321a9ad90dc4": {
   "en": "Identical (agony: 4d6 psychic even for fine grade)",
@@ -213,7 +213,7 @@
  },
  "32a195e10784": {
   "en": "**Stacking:** a few different gels can stack (DM's call); the same gel doesn't stack with itself — use the higher tier.",
-  "t": "**التراكم:** قد تتراكم بضعة أنواع مختلفة من الجل (بتقدير مدير اللعبة)؛ والجل نفسه لا يتراكم مع نفسه — استخدم المستوى الأعلى."
+  "t": "**التراكم:** قد تتراكم بضعة أنواع مختلفة من الهلام (بتقدير مدير اللعبة)؛ والهلام نفسه لا يتراكم مع نفسه — استخدم المستوى الأعلى."
  },
  "341a791c2849": {
   "en": "Map (region / detailed)",
@@ -297,7 +297,7 @@
  },
  "466883c9e516": {
   "en": "Nari gels at the table",
-  "t": "جل ناري على الطاولة"
+  "t": "هلام ناري على الطاولة"
  },
  "48edb2544e3a": {
   "en": "Restores up to 4 SP and acts as a Tier III Nari Refresher. 1-in-6 chance it hatches in your bag",
@@ -493,7 +493,7 @@
  },
  "80cf249ba2d6": {
   "en": "Gel",
-  "t": "الجل"
+  "t": "الهلام"
  },
  "818e23c9b213": {
   "en": "Burns: 2d6 fire",
@@ -553,7 +553,7 @@
  },
  "8fbb05286dc1": {
   "en": "**Getting stuck:** use the same Tier III+ gel for more than 3 days in a row and make a DC 13 Constitution save each extra day; on a failure the change becomes **permanent** until a Nari Refresher of that tier and a long rest. Living permanently transformed for months corrupts the soul (DM's call: you may never come back).",
-  "t": "**العلوق:** استخدم الجل نفسه من المستوى III أو أعلى أكثر من 3 أيام متتالية وأجرِ رمية إنقاذ بنية DC 13 عن كل يوم إضافي؛ وعند الفشل يصبح التغيير **دائمًا** حتى تستخدم ناري ريفريشر من ذلك المستوى وتأخذ استراحة طويلة. والعيش متحوّلًا بشكل دائم لأشهر يفسد الروح (بتقدير مدير اللعبة: قد لا تعود أبدًا)."
+  "t": "**العلوق:** استخدم الهلام نفسه من المستوى III أو أعلى أكثر من 3 أيام متتالية وأجرِ رمية إنقاذ بنية DC 13 عن كل يوم إضافي؛ وعند الفشل يصبح التغيير **دائمًا** حتى تستخدم ناري ريفريشر من ذلك المستوى وتأخذ استراحة طويلة. والعيش متحوّلًا بشكل دائم لأشهر يفسد الروح (بتقدير مدير اللعبة: قد لا تعود أبدًا)."
  },
  "91b8c9726e81": {
   "en": "Laxative (cures a stomach ache, ruins a day)",
@@ -685,7 +685,7 @@
  },
  "b9d9cae46915": {
   "en": "**Ending early:** a **Nari Refresher** of equal or higher tier ends all gel effects on you.",
-  "t": "**الإنهاء المبكر:** **ناري ريفريشر** من مستوى مساوٍ أو أعلى يُنهي كل تأثيرات الجل عليك."
+  "t": "**الإنهاء المبكر:** **ناري ريفريشر** من مستوى مساوٍ أو أعلى يُنهي كل تأثيرات الهلام عليك."
  },
  "bcdbe52f4e7e": {
   "en": "Your veins glow (light 10 ft)",
@@ -765,11 +765,11 @@
  },
  "d26d6a50c747": {
   "en": "**Drain:** Tier I–II gels cost nothing extra. While a **Tier III** gel is active you don't regain SP on long rests. While a **Tier IV** gel is active you lose 1 SP each dawn (at 0 SP, gain a level of exhaustion instead).",
-  "t": "**الاستنزاف:** جل المستويين I–II لا يكلّف شيئًا إضافيًا. وما دام جل من **المستوى III** فعّالًا لا تستعيد SP في الاستراحات الطويلة. وما دام جل من **المستوى IV** فعّالًا تخسر 1 SP عند كل فجر (عند 0 SP، اكتسب بدلًا من ذلك مستوى من الإنهاك)."
+  "t": "**الاستنزاف:** هلام المستويين I–II لا يكلّف شيئًا إضافيًا. وما دام هلام من **المستوى III** فعّالًا لا تستعيد SP في الاستراحات الطويلة. وما دام هلام من **المستوى IV** فعّالًا تخسر 1 SP عند كل فجر (عند 0 SP، اكتسب بدلًا من ذلك مستوى من الإنهاك)."
  },
  "d2ce8b1191e2": {
   "en": "**Pain:** Tier III and IV gels hurt as your body reshapes. Coarse grade: take 2d6 (Tier III) or 4d6 (Tier IV) psychic damage and you're poisoned until the end of your next turn. Fine grade: no damage.",
-  "t": "**الألم:** جل المستويين III وIV يؤلم بينما يتشكل جسدك من جديد. الدرجة الخشنة: تتلقى 2d6 (المستوى III) أو 4d6 (المستوى IV) من الضرر النفسي وتكون مسمومًا حتى نهاية دورك التالي. الدرجة الناعمة: بلا ضرر."
+  "t": "**الألم:** هلام المستويين III وIV يؤلم بينما يتشكل جسدك من جديد. الدرجة الخشنة: تتلقى 2d6 (المستوى III) أو 4d6 (المستوى IV) من الضرر النفسي وتكون مسمومًا حتى نهاية دورك التالي. الدرجة الناعمة: بلا ضرر."
  },
  "d37938ac4927": {
   "en": "About a day: you shed bright light 15 ft and dim light 15 ft more; nothing that hunts by sight at night misses you (no Stealth by sight in darkness, and near water the DM rolls night encounters twice and uses the worse)",
@@ -785,7 +785,7 @@
  },
  "d4a36e1f39bb": {
   "en": "Ends all gel effects; heal 4d4",
-  "t": "يُنهي كل تأثيرات الجل؛ يشفي 4d4"
+  "t": "يُنهي كل تأثيرات الهلام؛ يشفي 4d4"
  },
  "d5c239c689c0": {
   "en": "Bouncy: halve falling damage",
@@ -873,11 +873,11 @@
  },
  "ee3d1e97779b": {
   "en": "Ends Tier I gel effects; heal 1d4",
-  "t": "يُنهي تأثيرات جل المستوى I؛ يشفي 1d4"
+  "t": "يُنهي تأثيرات هلام المستوى I؛ يشفي 1d4"
  },
  "ee5c4e4a0b23": {
   "en": "**Nari Gel shops.** Every kingdom (Freeish, Gandew, Sanbi and Tolerideme) and Forway has Nari Gel shops. A shop sells its gels at full price, and makes one for less when you bring its ingredient (a Rakuja vine for Rakuja Gel, Hotasol glow for Lure Glow Gel, Zanfuku eyes for a night-sight gel): take a quarter off, or the DM's price. Making a gel is the shop's craft, not a fisher's.",
-  "t": "**متاجر جل ناري.** في كل مملكة (فريئيش وغانديو وسانبي وتوليريديمي) وفي فورواي متاجر لجل ناري. يبيع المتجر الجل بالسعر الكامل، ويصنعه لك بأقل إن أحضرت مكوّنه (كرمة راكوجا لـهلام راكوجا، ووهج هوتاسول لـهلام لور غلو، وعيون زانفوكو لجل الرؤية الليلية): اخصم الربع، أو خذ بسعر مدير اللعبة. وصنع الجل حرفة المتجر، لا حرفة الصياد."
+  "t": "**متاجر هلام ناري.** في كل مملكة (فريئيش وغانديو وسانبي وتوليريديمي) وفي فورواي متاجر لهلام ناري. يبيع المتجر الهلام بالسعر الكامل، ويصنعه لك بأقل إن أحضرت مكوّنه (كرمة راكوجا لـهلام راكوجا، ووهج هوتاسول لـهلام لور غلو، وعيون زانفوكو لهلام الرؤية الليلية): اخصم الربع، أو خذ بسعر مدير اللعبة. وصنع الهلام حرفة المتجر، لا حرفة الصياد."
  },
  "f140c1f2f283": {
   "en": "Covered: disadv. on Perception (sight) and Dex checks",

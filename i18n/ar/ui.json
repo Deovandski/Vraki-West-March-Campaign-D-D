@@ -2333,7 +2333,7 @@
  },
  "973dd791b9ed": {
   "en": "<b>Soul Points</b> = proficiency bonus + Constitution modifier. Sigil rings and nari gels spend them.",
-  "t": "<b>نقاط الروح</b> = مكافأة الإتقان + معدِّل البنية. خواتم سيجيل وجل ناري تستهلكها."
+  "t": "<b>نقاط الروح</b> = مكافأة الإتقان + معدِّل البنية. خواتم سيجيل وهلام ناري تستهلكها."
  },
  "97fc9445a06c": {
   "en": "Go-between, cut, cargo and payment. Roll the secret Deal roll in the travel planner when the party accepts.",
@@ -2345,7 +2345,7 @@
  },
  "993700571014": {
   "en": "Nari gels & gear",
-  "t": "جل ناري والعتاد"
+  "t": "هلام ناري والعتاد"
  },
  "99846cefae5f": {
   "en": "{n} circle",
@@ -3545,7 +3545,7 @@
  },
  "ea96707ee3a1": {
   "en": "Nari gels, bombs & stones",
-  "t": "جل ناري والقنابل والأحجار"
+  "t": "هلام ناري والقنابل والأحجار"
  },
  "eac6a30d75b8": {
   "en": "<b>Heat</b> {n} · talking their way out: DC {dc}",
