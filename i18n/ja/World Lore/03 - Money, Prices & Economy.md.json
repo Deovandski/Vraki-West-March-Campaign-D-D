@@ -107,6 +107,10 @@
   "en": "News/quest postings: 1 pearl (general), 1 amethyst (local warning/quest), 1 aquamarine (kingdom alert), 1 sapphire (emergency)",
   "t": "ニュースや依頼の掲示:1パール(一般)、1アメジスト(地域の警告・依頼)、1アクアマリン(王国警報)、1サファイア(緊急)"
  },
+ "68d5c0c3bef2": {
+  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again. Wingas leave once a day, at Sunnulow, and follow the roads and the coast, never the open ocean or the open desert. It flies only between embassies, and to One Way Camp in Hifuna: a letter to any other place waits at the nearest embassy town until somebody picks it up",
+  "t": "どの大使館へもウィンガ便：**1パール**（はがき大、重さはパールのボール4個分まで）。1日に道のサークル2つ分を飛び（日数は切り上げ、最短でも1日）、返事にも同じだけかかる。ウィンガが発つのは1日1回、サンヌロウで、道と海岸に沿って飛び、広い大洋や広い砂漠の上は決して飛ばない。飛ぶのは大使館のあいだと、ヒフナの片道キャンプだけ：それ以外の場所への手紙は、いちばん近い大使館のある町で、誰かが受け取りに来るまで待つ"
+ },
  "6a17f305cd94": {
   "en": "**Food highlights** — see Daily Life for each city's signature dishes and prices.",
   "t": "**食べ物の目玉**――各都市の名物料理と値段は「日々の暮らし」を参照。"
@@ -234,10 +238,6 @@
  "e1851a410692": {
   "en": "**Another shark** may take the debt over at a discount. Do that a few times and the sharks start to talk: it all becomes one debt that any of them collects.",
   "t": "**別の高利貸し**が借金を割引で引き取ることもある。それを何度か繰り返すと高利貸し同士が話をし始め、すべてがひとつの借金になって、誰もが取り立てに来る。"
- },
- "edb20f88cbfb": {
-  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again. It flies only between embassies: a letter to a place without one waits at the nearest embassy town until somebody picks it up",
-  "t": "どの大使館へもウィンガ便：**1パール**（はがき大、重さはパールのボール4個分まで）。1日に道のサークル2つ分を飛び（日数は切り上げ、最短でも1日）、返事にも同じだけかかる。飛ぶのは大使館のあいだだけ：大使館のない場所への手紙は、いちばん近い大使館のある町で、誰かが受け取りに来るまで待つ"
  },
  "eef38c7fb2a7": {
   "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, and make it sound like no problem: 100 to 500 pearls, due in 30 days, at 4% a day around Sanbi, 4.5% around Tolerideme, 5% around Freeish and 5.5% around Gandew. It compounds. The debt is paid to a shark in the region it was taken in.",

@@ -39,10 +39,6 @@
   "en": "**Count the circles** between where the party is and where it's going. Count every circle on the way. A circle next to a town counts for every road that leaves from it, and where two roads share circles (like the two deep blue circles just north of Sanbi), count them on both.",
   "t": "일행이 있는 곳부터 가려는 곳까지 **서클을 세라**. 가는 길의 서클은 모두 센다. 마을 옆의 서클은 그곳에서 나가는 모든 길에 포함되고, 두 길이 서클을 같이 쓰는 곳(산비 바로 북쪽의 짙은 파랑 서클 두 개처럼)은 양쪽 길에서 다 센다."
  },
- "16a6265a17b7": {
-  "en": "These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map *is* that map, copied from the lore site on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages and landmarks too; the **Regions** (Forests, Highlands, Lowlands, Open Land, Swamps, Water and Economic); **Fauna, Flora and Beasts** (where each creature and plant of the lore lives, one entry at a time); the **Factions** and **Danger types** layers (who holds each area, where bandits and nature are the danger, and the Hash bands); and the lands past the map's edge (Newland, Whiteland, Woodland and Sunland). Tick them in the map's Layers list.",
-  "t": "이 도로 서클들은 #HusbandOutWorld의 공식 도로 기록 도구이며, **기준이 되는 출처는 세계관 사이트의** [인터랙티브 세계 지도](https://www.husbandoutworld.com/lore/map/)예요: 모든 서클의 번호(왼쪽에서 오른쪽, 위에서 아래), 위치와 색, 그리고 모든 도로의 서클이 그 [world-map.json](https://www.husbandoutworld.com/data/world-map.json)에 있어요. 웹사이트의 여행 지도는 배포할 때마다 세계관 사이트에서 복사해 오는 *바로 그 지도*로, 고른 경로에 고리가 표시되고 지나간 서클에 표시가 붙어요. 장소, 마을, 명소도 있고, **지역**(숲, 고지대, 저지대, 트인 땅, 늪지대, 물, 경제), **동물, 식물, 마수**(세계관의 생물과 식물이 각각 어디에 사는지, 한 번에 하나씩), **파벌**과 **위험 유형** 레이어(누가 어디를 차지하고 있는지, 산적과 자연이 어디서 위험한지, 해시 단계), 그리고 지도 가장자리 너머의 땅(뉴랜드, 화이트랜드, 우드랜드, 선랜드)도 있어요. 지도의 레이어 목록에서 체크하세요."
- },
  "17a9ed2c5d2b": {
   "en": "The Plains",
   "t": "평원"
@@ -206,6 +202,10 @@
  "6100cd4dab97": {
   "en": "Woodland",
   "t": "우드랜드"
+ },
+ "652fb3298bd8": {
+  "en": "These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map is the same map, copied from [Vraki Atlas](https://github.com/Deovandski/vraki-atlas) on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages and landmarks too; the **Regions** (Forests, Highlands, Lowlands, Open Land, Swamps, Water and Economic); **Fauna, Flora and Beasts** (where each creature and plant of the lore lives, one entry at a time); the **Factions** and **Danger types** layers (who holds each area, where bandits and nature are the danger, and the Hash bands); and the lands past the map's edge (Newland, Whiteland, Woodland and Sunland). Tick them in the map's Layers list.",
+  "t": "이 도로 서클들은 #HusbandOutWorld의 공식 도로 기록 도구이며, **기준이 되는 출처는 세계관 사이트의** [인터랙티브 세계 지도](https://www.husbandoutworld.com/lore/map/)예요: 모든 서클의 번호(왼쪽에서 오른쪽, 위에서 아래), 위치와 색, 그리고 모든 도로의 서클이 그 [world-map.json](https://www.husbandoutworld.com/data/world-map.json)에 있어요. 웹사이트의 여행 지도는 배포할 때마다 [Vraki Atlas](https://github.com/Deovandski/vraki-atlas)에서 복사해 오는 같은 지도로, 고른 경로에 고리가 표시되고 지나간 서클에 표시가 붙어요. 장소, 마을, 명소도 있고, **지역**(숲, 고지대, 저지대, 트인 땅, 늪지대, 물, 경제), **동물, 식물, 마수**(세계관의 생물과 식물이 각각 어디에 사는지, 한 번에 하나씩), **파벌**과 **위험 유형** 레이어(누가 어디를 차지하고 있는지, 산적과 자연이 어디서 위험한지, 해시 단계), 그리고 지도 가장자리 너머의 땅(뉴랜드, 화이트랜드, 우드랜드, 선랜드)도 있어요. 지도의 레이어 목록에서 체크하세요."
  },
  "65a4a40f7bca": {
   "en": "Cruro Swamps & Sanbi Coast",

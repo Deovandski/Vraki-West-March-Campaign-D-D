@@ -3,6 +3,10 @@
   "en": "0 (cantrip ring)",
   "t": "0 (anel de truque)"
  },
+ "00212673d134": {
+  "en": "The map is Vraki Atlas’s, the same as the <a href=\"{url}\">Interactive World Map</a> on the #HusbandOutWorld site: its places, villages, landmarks, regions (forests, highlands, lowlands, open land, swamps, water and economic), where creatures and plants live, factions and danger types. Pick what it shows under Layers, and press a place or a road circle to see what it is.",
+  "t": "O mapa é o do Vraki Atlas, o mesmo do <a href=\"{url}\">Mapa-múndi interativo</a> do site de #HusbandOutWorld: seus lugares, aldeias, pontos de referência, regiões (florestas, terras altas, terras baixas, terra aberta, pântanos, água e econômicas), onde vivem as criaturas e as plantas, as facções e os tipos de perigo. Escolha o que ele mostra em Camadas e toque num lugar ou num círculo da estrada para ver o que é."
+ },
  "005af12d9be9": {
   "en": "{page} is for the DM",
   "t": "{page} é para o Mestre"
@@ -139,6 +143,10 @@
   "en": "Kaiana",
   "t": "Kaiana"
  },
+ "09b1cd59bafe": {
+  "en": "The map’s pictures are saved for offline use",
+  "t": "As imagens do mapa estão salvas para uso offline"
+ },
  "0a5e54ffd7f1": {
   "en": "Character voices (Sound-Alike)",
   "t": "Vozes dos personagens (Sound-Alike)"
@@ -171,6 +179,10 @@
   "en": "Lower",
   "t": "Baixar"
  },
+ "0d0319126cc0": {
+  "en": "The Leaders' rooms",
+  "t": "Quartos dos Líderes"
+ },
  "0d1046bdad4d": {
   "en": "d6 {n} against Heat {h}: {what}",
   "t": "d6 {n} contra Suspeita {h}: {what}"
@@ -182,6 +194,10 @@
  "0d92c49ae3f7": {
   "en": "One way",
   "t": "Ida"
+ },
+ "0da323a6d301": {
+  "en": "The Farm King's room",
+  "t": "Quarto do Rei da Fazenda"
  },
  "0df5a124f1dc": {
   "en": "<b>Travel by circles:</b> count the circles on the travel map (Forway to Sanbi is 6); each is 1, 2 or 3 days.",
@@ -318,6 +334,10 @@
  "1c037f803608": {
   "en": "Search rules, lore, creatures",
   "t": "Buscar regras, ambientação, criaturas"
+ },
+ "1c6e2f4fdb5b": {
+  "en": "The Courtroom Scientist's study",
+  "t": "Gabinete do Cientista da corte"
  },
  "1d0b0dcd4d4c": {
   "en": "On the <b>Campaign</b> page: name it, set the in-world date, choose what sets the Castle Mood (the in-world date, the real date or you), and start the Heat and faction reputation.",
@@ -471,6 +491,10 @@
   "en": "All pre-made adventurers",
   "t": "Todos os aventureiros pré-gerados"
  },
+ "278b57696e03": {
+  "en": "Bar",
+  "t": "Bar"
+ },
  "27be80977c16": {
   "en": "Add the adventurers who signed up on the <b>Party</b> page (pre-mades load in one click).",
   "t": "Adicione os aventureiros inscritos na página <b>Grupo</b> (os prontos carregam com um clique)."
@@ -539,6 +563,10 @@
   "en": "Next step",
   "t": "Próximo passo"
  },
+ "2b33bc70f404": {
+  "en": "Guards' quarters",
+  "t": "Alojamento dos guardas"
+ },
  "2b661624c9a2": {
   "en": "a cantrip ring",
   "t": "um anel de truque"
@@ -570,6 +598,10 @@
  "2d9112504f35": {
   "en": "Not rolled",
   "t": "Não rolado"
+ },
+ "2d9f76bc3f59": {
+  "en": "The season on the map",
+  "t": "A estação no mapa"
  },
  "2da0d506129b": {
   "en": "{n} pearl",
@@ -618,6 +650,10 @@
  "30490aa8812d": {
   "en": "Keep a shared copy of the travel map to mark explored circles.",
   "t": "Mantenha uma cópia compartilhada do mapa de viagem para marcar os círculos explorados."
+ },
+ "30dacde7c2a0": {
+  "en": "Show the season of the campaign’s date",
+  "t": "Mostrar a estação da data da campanha"
  },
  "30e70172e175": {
   "en": "Privacy",
@@ -855,6 +891,10 @@
   "en": "The Castle Mood follows this date, unless you set it another way.",
   "t": "O Humor do Castelo segue esta data, a menos que você o defina de outro jeito."
  },
+ "3f1ca1a5c23d": {
+  "en": "Communal toilets",
+  "t": "Banheiros comunitários"
+ },
  "3f22bdc32c96": {
   "en": "Count the circles between two places. Each circle is 1, 2 or 3 days of travel, and the DM picks which.",
   "t": "Conte os círculos entre dois lugares. Cada círculo vale 1, 2 ou 3 dias de viagem, e o Mestre escolhe quanto."
@@ -886,6 +926,10 @@
  "43570e0f7ad6": {
   "en": "Start at the embassy, run the trip shift by shift, and end with the party back somewhere safe.",
   "t": "Comece na embaixada, conduza a viagem turno a turno e termine com o grupo de volta a algum lugar seguro."
+ },
+ "436f5a875747": {
+  "en": "Fireplace",
+  "t": "Lareira"
  },
  "438bdebde806": {
   "en": "Landmark",
@@ -947,6 +991,10 @@
   "en": "Contract room",
   "t": "Sala de contratos"
  },
+ "4684e58af79b": {
+  "en": "Bahyum village",
+  "t": "Aldeia de Bahyum"
+ },
  "46b2d525a804": {
   "en": "Hidden from players.",
   "t": "Escondidos dos jogadores."
@@ -990,6 +1038,10 @@
  "49c673a3212f": {
   "en": "Handouts and props",
   "t": "Materiais e acessórios"
+ },
+ "49c84d6976fe": {
+  "en": "Feast table",
+  "t": "Mesa de banquete"
  },
  "49e40318c7a0": {
   "en": "the trip",
@@ -1075,6 +1127,10 @@
   "en": "Started over.",
   "t": "Recomeçado do zero."
  },
+ "4ef0674f2b3d": {
+  "en": "Lookout",
+  "t": "Mirante"
+ },
  "4ef6cb0d5c55": {
   "en": "In",
   "t": "Em"
@@ -1138,10 +1194,6 @@
  "51e06d6677ee": {
   "en": "The biggest you can afford is {what}.",
   "t": "O maior que você pode pagar é {what}."
- },
- "52756b0b8396": {
-  "en": "You opened the site straight from a file. Pages load best when the site is served: open it on GitHub Pages, or run <code>python -m http.server</code> in the repo folder and visit <code>http://localhost:8000</code>.",
-  "t": "Você abriu o site direto de um arquivo. As páginas carregam melhor quando o site é servido: abra no GitHub Pages, ou rode <code>python -m http.server</code> na pasta do repositório e acesse <code>http://localhost:8000</code>."
  },
  "5297a254825f": {
   "en": "<b>Hash:</b> double HP, +2 to attack and damage, special abilities +1d6 damage and +2 save DCs, always hostile. Eating its meat gives 1 Exposure.",
@@ -1243,10 +1295,6 @@
   "en": "Cargo:",
   "t": "Carga:"
  },
- "57b5616fa6cb": {
-  "en": "Showing the copy bundled with the site.",
-  "t": "Mostrando a cópia que vem com o site."
- },
  "57dccde67826": {
   "en": "I'm running it",
   "t": "Eu mestro"
@@ -1335,6 +1383,10 @@
   "en": "No road or sea lane on the map joins these. The DM decides how many circles it's worth.",
   "t": "Nenhuma estrada ou rota marítima do mapa liga esses lugares. O Mestre decide quantos círculos vale."
  },
+ "5bf3e6d6240b": {
+  "en": "Feast hall",
+  "t": "Salão de banquetes"
+ },
  "5c0ebe62c3eb": {
   "en": "Hash {name}",
   "t": "{name} Hash"
@@ -1342,6 +1394,10 @@
  "5c0fdc7bfe0b": {
   "en": ": ",
   "t": ": "
+ },
+ "5c4a1eb1b518": {
+  "en": "Great hall",
+  "t": "Grande salão"
  },
  "5c7b10517158": {
   "en": "Pearl",
@@ -1398,6 +1454,10 @@
  "6003ecad9b4e": {
   "en": "Revival window",
   "t": "Prazo de revivência"
+ },
+ "605fffdd153d": {
+  "en": "Courtroom",
+  "t": "Sala da corte"
  },
  "607d3a25513f": {
   "en": "Start from a pre-made one",
@@ -1703,6 +1763,10 @@
   "en": "Rolled {n} shifts.",
   "t": "{n} turnos rolados."
  },
+ "7457b3fcf350": {
+  "en": "The map without them is already saved when the site is installed.",
+  "t": "O mapa sem elas já é salvo quando o site é instalado."
+ },
  "7482ff889232": {
   "en": "Cleanup desk",
   "t": "Balcão de limpeza"
@@ -1778,6 +1842,10 @@
  "7a7f4479f2d2": {
   "en": "Heat",
   "t": "Suspeita"
+ },
+ "7aceb02451e0": {
+  "en": "Loft",
+  "t": "Mezanino"
  },
  "7ae1b64d77df": {
   "en": "Pick Player or DM above for a step-by-step guide, or:",
@@ -2063,10 +2131,6 @@
   "en": "Each debtor keeps",
   "t": "Cada devedor fica com"
  },
- "8b47d4d60c73": {
-  "en": "{n} on this trip",
-  "t": "{n} nesta viagem"
- },
  "8b59700fbe91": {
   "en": "Theme",
   "t": "Tema"
@@ -2219,6 +2283,10 @@
   "en": "Danger",
   "t": "Perigo"
  },
+ "941fe0ca86b7": {
+  "en": "Save the map’s pictures for offline use: the towns and the seasons ({n} MB)",
+  "t": "Salvar as imagens do mapa para uso offline: as cidades e as estações ({n} MB)"
+ },
  "947a0a39c960": {
   "en": "Read the DM guide",
   "t": "Leia o guia do Mestre"
@@ -2250,6 +2318,10 @@
  "9586003ce71b": {
   "en": "Run it, then wrap it up",
   "t": "Conduza, depois encerre"
+ },
+ "95a9dd2953bd": {
+  "en": "The Alcohol King's room",
+  "t": "Quarto do Rei do Álcool"
  },
  "95b596f70549": {
   "en": "Rolled {n} shift.",
@@ -2419,6 +2491,10 @@
   "en": "I'm playing",
   "t": "Eu jogo"
  },
+ "a33df185d2e0": {
+  "en": "Snow on the map",
+  "t": "Neve no mapa"
+ },
  "a348695eecca": {
   "en": "You're ready. Grab a quest, sign in blood, and come back alive.",
   "t": "Você está pronto. Pegue uma missão, assine com sangue e volte vivo."
@@ -2430,6 +2506,10 @@
  "a49efba97da0": {
   "en": "Label, like Long Bridge",
   "t": "Rótulo, como Long Bridge"
+ },
+ "a4a0f1d24899": {
+  "en": "Snow comes with the weather, not with the season, so how much there is is up to you. The date is the one on the Campaign page.",
+  "t": "A neve vem com o clima, não com a estação, então você decide quanta há. A data é a da página Campanha."
  },
  "a4af28c2205e": {
   "en": "Circle {n}, {days}, by boat",
@@ -2627,6 +2707,10 @@
   "en": "Untitled trip",
   "t": "Viagem sem título"
  },
+ "af6a4952fca7": {
+  "en": "The original world map was drawn by Mitsukiven and Feiourm. On top of it, AI was used to change its layers for the seasons, and for the transition between them.",
+  "t": "O mapa-múndi original foi desenhado por Mitsukiven e Feiourm. Em cima dele, usou-se IA para mudar as camadas do mapa para as estações, e para a transição entre elas."
+ },
  "afca1e32887d": {
   "en": "Circle {n} <span class=\"muted\">of {total}</span>",
   "t": "Círculo {n} <span class=\"muted\">de {total}</span>"
@@ -2779,6 +2863,10 @@
   "en": "Stat block for {name}",
   "t": "Ficha de {name}"
  },
+ "bb78dacd05d4": {
+  "en": "This tool needs JavaScript.",
+  "t": "Esta ferramenta precisa de JavaScript."
+ },
  "bb7f81b66eb5": {
   "en": "Look up the creatures you'll need in the bestiary.",
   "t": "Procure no bestiário as criaturas de que você vai precisar."
@@ -2910,14 +2998,6 @@
  "c388207782c5": {
   "en": "Back to the planner",
   "t": "Voltar ao planejador"
- },
- "c38ae85a7237": {
-  "en": "Couldn't load this page",
-  "t": "Não foi possível carregar esta página"
- },
- "c390055b0adc": {
-  "en": "The map is the <a href=\"{url}\">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, regions (forests, highlands, lowlands, open land, swamps, water and economic), where creatures and plants live, factions, danger types and the lands past its edge (in English for now). Pick layers in the Layers list beside the map (on a phone, the Layers tab at the bottom of the screen), and press a place or a road circle for its notes.",
-  "t": "O mapa é o <a href=\"{url}\">Mapa-múndi interativo</a> do site de #HusbandOutWorld, com seus lugares, aldeias, pontos de referência, regiões (florestas, terras altas, terras baixas, terra aberta, pântanos, água e econômicas), onde vivem as criaturas e as plantas, as facções, os tipos de perigo e as terras além da borda (em inglês por enquanto). Escolha as camadas na lista de camadas ao lado do mapa (no celular, a aba Camadas na parte de baixo da tela) e toque num lugar ou num círculo da estrada para ver as notas dele."
  },
  "c4c39aa5c54b": {
   "en": "Trip",
@@ -3455,6 +3535,10 @@
   "en": "Boat to {place}",
   "t": "Barco para {place}"
  },
+ "ea1ff5e91d0c": {
+  "en": "Player and DM companion for the Vraki West March, an open-table D&D 5e campaign in the world of #HusbandOutWorld: rules, lore, dice, calculators and a travel planner.",
+  "t": "O companheiro de jogadores e Mestres para a Vraki West March, uma campanha de D&D 5e de mesa aberta no mundo de #HusbandOutWorld: regras, lore, dados, calculadoras e um planejador de viagens."
+ },
  "ea7972ec280c": {
   "en": "The Inside Job",
   "t": "O Trabalho Interno"
@@ -3523,6 +3607,10 @@
   "en": "nothing",
   "t": "nada"
  },
+ "f009ae481959": {
+  "en": "The travel planner, with the days and the cost of a trip, comes from Vraki Atlas and couldn’t load here. The circle counts above still work.",
+  "t": "O planejador de viagens, com os dias e o custo de uma viagem, vem do Vraki Atlas e não pôde ser carregado aqui. As contagens de círculos acima continuam funcionando."
+ },
  "f062360efb26": {
   "en": "From outside",
   "t": "De fora"
@@ -3554,10 +3642,6 @@
  "f21e0482a573": {
   "en": ", plus one for a dangerous trip",
   "t": ", mais um para uma viagem perigosa"
- },
- "f226267b5670": {
-  "en": "The travel planner, with the days and the cost of a trip, comes from the #HusbandOutWorld site and couldn’t load here. The circle counts above still work.",
-  "t": "O planejador de viagens, com os dias e o custo de uma viagem, vem do site de #HusbandOutWorld e não pôde ser carregado aqui. As contagens de círculos acima continuam funcionando."
  },
  "f2be7a7f42df": {
   "en": "Pick an entry…",

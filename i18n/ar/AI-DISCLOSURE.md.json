@@ -87,10 +87,6 @@
   "en": "[Stat Blocks/Beasts](D&D%20Campaign/Stat%20Blocks/Beasts.md), [Fauna](D&D%20Campaign/Stat%20Blocks/Fauna.md)",
   "t": "[بطاقات الإحصاءات/الوحوش](D&D%20Campaign/Stat%20Blocks/Beasts.md)، [الحيوانات](D&D%20Campaign/Stat%20Blocks/Fauna.md)"
  },
- "2fe50f5a3857": {
-  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: [marked](https://github.com/markedjs/marked) (MIT License) and the TeX Gyre Schola and Heros Cn fonts (GUST Font License). The travel map's Interactive World Map and the Time Keeper pocket watch come from the HusbandOutWorld website as they are (copied at each deploy, not changed here); the Time Keeper's picture is the series' own (human art). The city views come from that website as they are too: Deovandski's city sketches and map, with layouts and pixel pictures drafted by the AI in Vraki Atlas for him to correct.",
-  "t": "يقرأ ملفات Markdown في هذا المستودع كما هي. أيقونات التطبيق هي شعار فورواي (فن بشري)، مصغّرًا وموضوعًا على أخضر الموقع؛ وأيقونات الاختصارات قصاصات من خريطة السفر ومطبوعة لوحة المهام. وفن Mitsukiven وFeiourm وخط Vraki من Deovandski مُعاد استخدامها من مجلد Handouts (بشري). وملفات الأطراف الثالثة، دون تعديل: [marked](https://github.com/markedjs/marked) (ترخيص MIT) وخطا TeX Gyre Schola وHeros Cn (GUST Font License). خريطة العالم التفاعلية في خريطة السفر وساعة الجيب حافظ الوقت تأتيان من موقع HusbandOutWorld كما هما (تُنسخان في كل نشر ولا تُغيَّران هنا)؛ وصورة حافظ الوقت من السلسلة نفسها (فن بشري). ومشاهد المدن تأتي من ذلك الموقع كما هي أيضًا: رسومات Deovandski التخطيطية للمدن وخريطته، مع مخططات وصور بكسل وضع الذكاء الاصطناعي مسوداتها في Vraki Atlas ليصحّحها هو."
- },
  "31ee7617126d": {
   "en": "The short version",
   "t": "باختصار"
@@ -155,6 +151,10 @@
   "en": "Deovandski's request to match the main repo; the Vraki typeface license (human).",
   "t": "طلب Deovandski مطابقة المستودع الرئيسي؛ وترخيص خط Vraki (بشري)."
  },
+ "6b1627199b98": {
+  "en": "**The world map was drawn by people, and its seasons were made with AI.** Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change the map's own layers, so that it has a spring, a fall, a winter and snowy days, and above all to turn one season into the next. No image model was used, and the original map is unchanged. How and why is in [The Writers' Room](https://www.husbandoutworld.com/writers-room/#seasons).",
+  "t": "**خريطة العالم رسمها بشر، وفصولها صُنعت بالذكاء الاصطناعي.** رسم Mitsukiven وFeiourm خريطة العالم الأصلية. وفوقها استُخدم الذكاء الاصطناعي لتغيير طبقات الخريطة نفسها، فصار لها ربيع وخريف وشتاء وأيام ثلجية، وقبل كل شيء لتحويل كل فصل إلى الذي يليه. لم يُستخدم أي نموذج لتوليد الصور، والخريطة الأصلية لم تتغير. أما كيف ولماذا ففي [غرفة الكتّاب](https://www.husbandoutworld.com/writers-room/#seasons)."
+ },
  "6b5a4f9d1d96": {
   "en": "[LICENSE.md](LICENSE.md)",
   "t": "[LICENSE.md](LICENSE.md)"
@@ -207,9 +207,9 @@
   "en": "**The translations are AI translations.** The site in Chinese, Japanese, Portuguese, Spanish, Arabic and Korean, and the translated handouts, were translated from the English by Claude. Every translated page says so at the top, with a link back to the English, which stays the original.",
   "t": "**الترجمات ترجمات بالذكاء الاصطناعي.** الموقع بالصينية واليابانية والبرتغالية والإسبانية والعربية والكورية، والمطبوعات المترجمة، ترجمها Claude عن الإنجليزية. وكل صفحة مترجمة تقول ذلك في أعلاها، مع رابط للعودة إلى الإنجليزية، التي تبقى الأصل."
  },
- "8f578d438ad2": {
-  "en": "Website ([`index.html`](index.html), [site](site), [`sw.js`](sw.js), `.nojekyll`)",
-  "t": "الموقع ([`index.html`](index.html)، [site](site)، [`sw.js`](sw.js)، `.nojekyll`)"
+ "92268dc3aa3c": {
+  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: the TeX Gyre Schola and Heros Cn fonts (GUST Font License). The site is built with [Astro](https://astro.build/) and [marked](https://github.com/markedjs/marked) (MIT License). The travel map and its trip planner come from Vraki Atlas, and the Time Keeper pocket watch from the HusbandOutWorld website, as they are (copied at each deploy, not changed here); the Time Keeper's picture is the series' own (human art). The city views come from that website as they are too: Deovandski's city sketches and map, with layouts and pixel pictures drafted by the AI in Vraki Atlas for him to correct.",
+  "t": "يقرأ ملفات Markdown في هذا المستودع كما هي. أيقونات التطبيق هي شعار فورواي (فن بشري)، بحجم معدَّل وموضوعًا على أخضر الموقع؛ وأيقونات الاختصارات قصاصات من خريطة السفر ومطبوعة لوحة المهام. وفن Mitsukiven وFeiourm وخط Vraki من Deovandski مُعاد استخدامها من مجلد Handouts (بشري). وملفات الأطراف الثالثة، دون تعديل: خطا TeX Gyre Schola وHeros Cn (GUST Font License). الموقع مبني بـ[Astro](https://astro.build/) و[marked](https://github.com/markedjs/marked) (ترخيص MIT). تأتي خريطة السفر ومخطط رحلاتها من Vraki Atlas، وساعة الجيب حافظ الوقت من موقع HusbandOutWorld، كما هي (تُنسخ في كل نشر ولا تُغيَّر هنا)؛ وصورة حافظ الوقت من السلسلة نفسها (فن بشري). ومشاهد المدن تأتي من موقع HusbandOutWorld كما هي أيضًا: رسومات Deovandski التخطيطية للمدن وخريطته، مع مخططات وصور بكسل وضع الذكاء الاصطناعي مسوداتها في Vraki Atlas ليصحّحها هو."
  },
  "94b962df00c8": {
   "en": "**Much of the writing is AI-assisted.** The World Lore summaries, most of the West March rules, the new stat blocks, the handouts' text and layout, the website (its code and text), and this page were written by Claude, following Deovandski's direction and the existing lore.",
@@ -270,6 +270,10 @@
  "cf4ddc6a2d4e": {
   "en": "[Adventurers](D&D%20Campaign/Adventurers)",
   "t": "[المغامرون](D&D%20Campaign/Adventurers)"
+ },
+ "d0025d5c2dd6": {
+  "en": "Website ([src](src), [public](public), [site](site), [`sw.js`](sw.js))",
+  "t": "الموقع ([src](src)، [public](public)، [site](site)، [`sw.js`](sw.js))"
  },
  "d2c6cc28a537": {
   "en": "**Translated by the AI:** every page except the license, the site's own text and the handouts, into Chinese (Simplified), Japanese, Portuguese (Brazil), Spanish (Spain), Arabic and Korean, and wrote the tools that store, check and build the translations and render the translated handouts. Not reviewed by native speakers yet.",

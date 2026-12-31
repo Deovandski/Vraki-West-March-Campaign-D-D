@@ -87,10 +87,6 @@
   "en": "[Stat Blocks/Beasts](D&D%20Campaign/Stat%20Blocks/Beasts.md), [Fauna](D&D%20Campaign/Stat%20Blocks/Fauna.md)",
   "t": "[数据卡/魔兽](D&D%20Campaign/Stat%20Blocks/Beasts.md)、[动物](D&D%20Campaign/Stat%20Blocks/Fauna.md)"
  },
- "2fe50f5a3857": {
-  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: [marked](https://github.com/markedjs/marked) (MIT License) and the TeX Gyre Schola and Heros Cn fonts (GUST Font License). The travel map's Interactive World Map and the Time Keeper pocket watch come from the HusbandOutWorld website as they are (copied at each deploy, not changed here); the Time Keeper's picture is the series' own (human art). The city views come from that website as they are too: Deovandski's city sketches and map, with layouts and pixel pictures drafted by the AI in Vraki Atlas for him to correct.",
-  "t": "按原样读取本仓库的Markdown文件。应用图标是福威徽章（人的美术作品），缩小后放在网站的绿色背景上；快捷方式图标是从旅行地图和委托板道具上裁下来的。Mitsukiven和Feiourm的美术以及Deovandski的Vraki字体，复用自Handouts文件夹（人）。第三方文件，未经修改：[marked](https://github.com/markedjs/marked)（MIT许可证）以及TeX Gyre Schola和Heros Cn字体（GUST Font License）。旅行地图上的互动世界地图和时计怀表原样来自HusbandOutWorld网站（每次部署时复制，在这里不作改动）；时计的图片是本系列自己的（人的美术作品）。城市俯视图也原样来自那个网站：Deovandski的城市草图和地图，布局和像素图片由AI在Vraki Atlas中起草，再由他修正。"
- },
  "31ee7617126d": {
   "en": "The short version",
   "t": "简短版"
@@ -155,6 +151,10 @@
   "en": "Deovandski's request to match the main repo; the Vraki typeface license (human).",
   "t": "Deovandski希望与主仓库保持一致；Vraki字体许可证（人）。"
  },
+ "6b1627199b98": {
+  "en": "**The world map was drawn by people, and its seasons were made with AI.** Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change the map's own layers, so that it has a spring, a fall, a winter and snowy days, and above all to turn one season into the next. No image model was used, and the original map is unchanged. How and why is in [The Writers' Room](https://www.husbandoutworld.com/writers-room/#seasons).",
+  "t": "**世界地图由人绘制，它的季节则由AI制作。** 原版世界地图由Mitsukiven和Feiourm绘制。在此基础上，AI被用来改变地图自身的图层，让它有了春天、秋天、冬天和下雪的日子，而最重要的是让一个季节变成下一个季节。没有使用任何图像模型，原版地图也没有改动。怎么做的、为什么这样做，见[作家室](https://www.husbandoutworld.com/writers-room/#seasons)。"
+ },
  "6b5a4f9d1d96": {
   "en": "[LICENSE.md](LICENSE.md)",
   "t": "[LICENSE.md](LICENSE.md)"
@@ -207,9 +207,9 @@
   "en": "**The translations are AI translations.** The site in Chinese, Japanese, Portuguese, Spanish, Arabic and Korean, and the translated handouts, were translated from the English by Claude. Every translated page says so at the top, with a link back to the English, which stays the original.",
   "t": "**译文是AI翻译的。** 中文、日语、葡萄牙语、西班牙语、阿拉伯语和韩语版网站，以及翻译后的道具，都是Claude从英文翻译的。每个翻译页面顶部都会注明这一点，并附有回到英文的链接，英文始终是原文。"
  },
- "8f578d438ad2": {
-  "en": "Website ([`index.html`](index.html), [site](site), [`sw.js`](sw.js), `.nojekyll`)",
-  "t": "网站（[`index.html`](index.html)、[site](site)、[`sw.js`](sw.js)、`.nojekyll`）"
+ "92268dc3aa3c": {
+  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: the TeX Gyre Schola and Heros Cn fonts (GUST Font License). The site is built with [Astro](https://astro.build/) and [marked](https://github.com/markedjs/marked) (MIT License). The travel map and its trip planner come from Vraki Atlas, and the Time Keeper pocket watch from the HusbandOutWorld website, as they are (copied at each deploy, not changed here); the Time Keeper's picture is the series' own (human art). The city views come from that website as they are too: Deovandski's city sketches and map, with layouts and pixel pictures drafted by the AI in Vraki Atlas for him to correct.",
+  "t": "按原样读取本仓库的Markdown文件。应用图标是福威徽章（人的美术作品），调整大小后放在网站的绿色背景上；快捷方式图标是从旅行地图和委托板道具上裁下来的。Mitsukiven和Feiourm的美术以及Deovandski的Vraki字体，复用自Handouts文件夹（人）。第三方文件，未经修改：TeX Gyre Schola和Heros Cn字体（GUST Font License）。网站用[Astro](https://astro.build/)和[marked](https://github.com/markedjs/marked)（MIT许可证）构建。旅行地图和它的旅行计划来自Vraki Atlas，时计怀表来自HusbandOutWorld网站，都保持原样（每次部署时复制，在这里不作改动）；时计的图片是本系列自己的（人的美术作品）。城市俯视图也原样来自HusbandOutWorld网站：Deovandski的城市草图和地图，布局和像素图片由AI在Vraki Atlas中起草，再由他修正。"
  },
  "94b962df00c8": {
   "en": "**Much of the writing is AI-assisted.** The World Lore summaries, most of the West March rules, the new stat blocks, the handouts' text and layout, the website (its code and text), and this page were written by Claude, following Deovandski's direction and the existing lore.",
@@ -270,6 +270,10 @@
  "cf4ddc6a2d4e": {
   "en": "[Adventurers](D&D%20Campaign/Adventurers)",
   "t": "[冒险者](D&D%20Campaign/Adventurers)"
+ },
+ "d0025d5c2dd6": {
+  "en": "Website ([src](src), [public](public), [site](site), [`sw.js`](sw.js))",
+  "t": "网站（[src](src)、[public](public)、[site](site)、[`sw.js`](sw.js)）"
  },
  "d2c6cc28a537": {
   "en": "**Translated by the AI:** every page except the license, the site's own text and the handouts, into Chinese (Simplified), Japanese, Portuguese (Brazil), Spanish (Spain), Arabic and Korean, and wrote the tools that store, check and build the translations and render the translated handouts. Not reviewed by native speakers yet.",

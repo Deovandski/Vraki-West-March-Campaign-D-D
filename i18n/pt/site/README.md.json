@@ -3,21 +3,17 @@
   "en": "**`llms.txt`** ([format](https://llmstxt.org/)): a short summary of the campaign, then every page grouped as in the side menu (Start here, Player rules, Adventurers, World lore, Maps & handouts), each linked to its raw `.md` file with a one-line description. The DM pages come last, in their own **DM only (spoilers)** sections.",
   "t": "**`llms.txt`** ([formato](https://llmstxt.org/)): um resumo curto da campanha e depois todas as páginas agrupadas como no menu lateral (Start here, Player rules, Adventurers, World lore, Maps & handouts), cada uma com link para o arquivo `.md` bruto e uma descrição de uma linha. As páginas do Mestre ficam no fim, em seções próprias **DM only (spoilers)**."
  },
+ "022da2ae3430": {
+  "en": "**Once, by hand:** submit `https://westmarch.husbandoutworld.com/sitemap.xml` in [Bing Webmaster Tools](https://www.bing.com/webmasters) and [Google Search Console](https://search.google.com/search-console). The site's `robots.txt` names it too, for the others.",
+  "t": "**Uma vez, à mão:** envie `https://westmarch.husbandoutworld.com/sitemap.xml` no [Bing Webmaster Tools](https://www.bing.com/webmasters) e no [Google Search Console](https://search.google.com/search-console). O `robots.txt` do site também o indica, para os outros."
+ },
  "038933819340": {
   "en": "Publishing",
   "t": "Publicação"
  },
- "092def80d401": {
-  "en": "`site/js/pwa.js` — registers the service worker and runs the install button, the iPhone hint, the offline status and the \"save for offline\" buttons (a reusable component)",
-  "t": "`site/js/pwa.js` — registra o service worker e controla o botão de instalar, a dica do iPhone, o status offline e os botões de «salvar para uso offline» (um componente reutilizável)"
- },
- "0b31c4c1a5e8": {
-  "en": "**`sitemap.xml`**: the home page, the two files above and every page, for search engines.",
-  "t": "**`sitemap.xml`**: a página inicial, os dois arquivos acima e todas as páginas, para os buscadores."
- },
- "0bc07fbce4b8": {
-  "en": "Then open http://localhost:8000. (If you do open `index.html` directly, the site falls back to the copy of the pages bundled in `site/snapshot.js`, which may be older.)",
-  "t": "Depois abra http://localhost:8000. (Se você abrir o `index.html` direto, o site usa a cópia das páginas embutida em `site/snapshot.js`, que pode estar mais antiga.)"
+ "0aea7b3dc7b5": {
+  "en": "Then open the address it prints. It shows a change as you make it. To see the finished site, as it's deployed:",
+  "t": "Depois abra o endereço que ele mostra. Ele exibe cada mudança assim que você a faz. Para ver o site pronto, como é publicado:"
  },
  "0c44c8518ab6": {
   "en": "On the way it writes the translations the site loads (`node tools/i18n.js build`, into `site/i18n/`) and renders the handouts in each language (`Handouts/<lang>/`). If the handouts can't be rendered, the site still deploys with the English ones. The step summary of each run, and of the **Translations** workflow on every pull request, says how much of each language is translated; neither ever fails because of a missing translation.",
@@ -27,33 +23,21 @@
   "en": "The website",
   "t": "O site"
  },
- "0edb88e12d72": {
-  "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
-  "t": "`tools/fonts.py` — cria as fontes WOFF2 pequenas de `site/fonts/` a partir dos originais do TeX Gyre"
+ "0e752d98f126": {
+  "en": "[marked](https://github.com/markedjs/marked) (MIT License) turns the Markdown into HTML when the site is built, and [linkedom](https://github.com/WebReflection/linkedom) (ISC License) reads the result. Neither is part of the site itself",
+  "t": "[marked](https://github.com/markedjs/marked) (licença MIT) transforma o Markdown em HTML quando o site é construído, e [linkedom](https://github.com/WebReflection/linkedom) (licença ISC) lê o resultado. Nenhum dos dois faz parte do site em si"
  },
- "14127a057a28": {
-  "en": "`site/city-pins-first.json` — where the spots were on the first pictures, for pins from before a pin kept that itself. A record: never change it",
-  "t": "`site/city-pins-first.json` — onde os pontos ficavam nas primeiras imagens, para os marcadores de antes de um marcador guardar isso ele mesmo. Um registro: nunca o altere"
+ "153c83a18836": {
+  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, the embassy (one view for many towns) gets the list of the towns whose doors lead to it, a view that also shows a village with no view of its own says so, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
+  "t": "`tools/city-views.js` — copia as vistas das cidades (imagens e dados) do site de lore para `data/city-views/`, que não entra no repositório. O workflow do Pages o roda a cada deploy. Uma vista incompleta fica de fora com um aviso, um tipo de vista que o site ainda não sabe mostrar é pulado, a embaixada (uma só vista para muitas cidades) recebe a lista das cidades cujas portas levam a ela, uma vista que também mostra uma aldeia sem vista própria diz isso, e sem nenhuma a página do mapa de viagem não menciona as Vistas das cidades. Para o site local: `node tools/city-views.js`, ou passe a ele a pasta `data/city-views` de um build local do site de lore"
  },
- "1c08d79c7d17": {
-  "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
-  "t": "**Google Search Console:** `google0c08003a2b869d98.html`, na raiz do repositório, prova ao Google que o site é de Deovandski. O workflow o copia para o site pelo nome. Nunca o apague nem o altere: o Google o confere de novo de tempos em tempos, e sem ele o site deixa de estar verificado."
- },
- "240c0ac4564f": {
-  "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
-  "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
- },
- "2bb1456e6486": {
-  "en": "The publishing workflow does this on every push. To refresh the copy in the repo too, run `node site/build-snapshot.js`.",
-  "t": "O workflow de publicação faz isso a cada push. Para atualizar também a cópia no repositório, rode `node site/build-snapshot.js`."
+ "24aaf01f2122": {
+  "en": "`tools/stats.js` — writes `stats.json`, the build facts that **Stats for nerds** (Settings › DEBUG) shows",
+  "t": "`tools/stats.js` — escreve `stats.json`, os dados do build que as **Estatísticas para nerds** (Configurações › DEBUG) mostram"
  },
  "2cfb6fdc3ce6": {
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**Jogador 101 e Mestre 101:** escolha Jogador ou Mestre na página inicial e um guia curto, passo a passo, mostra o que você precisa fazer para se preparar, com links para as páginas e ferramentas de cada passo. O progresso fica salvo, então ao voltar abre o próximo passo."
- },
- "316cc6878c98": {
-  "en": "`site/js/share-page.js` and `site/css/share-page.css` — **Share this page** under Install app, only in the installed app (a reusable component)",
-  "t": "`site/js/share-page.js` e `site/css/share-page.css` — **Compartilhar esta página** embaixo de Instalar app, só dentro do app instalado (um componente reutilizável)"
  },
  "348caab604d6": {
   "en": "**Arabic** reads right to left: the whole layout flips, while dice, numbers and the map don't. Chinese, Japanese, Korean and Arabic use system fonts made for their scripts.",
@@ -63,9 +47,13 @@
   "en": "Change a rule, a stat block or an encounter table",
   "t": "Mudar uma regra, uma ficha de estatísticas ou uma tabela de encontros"
  },
- "399bff32f249": {
-  "en": "The site is one page that JavaScript fills in, and its pages live after a `#` in the address. Most AI tools and many crawlers don't run JavaScript and ignore everything after the `#`, so to them the site looks empty. These files point them to the Markdown instead:",
-  "t": "O site é uma página só, preenchida por JavaScript, e as páginas dele ficam depois de um `#` no endereço. A maioria das ferramentas de IA e muitos rastreadores não rodam JavaScript e ignoram tudo depois do `#`, então para eles o site parece vazio. Estes arquivos apontam para o Markdown:"
+ "394711d1a1f8": {
+  "en": "`tools/llms.js` — writes `llms.txt`, `llms-full.txt` and `sitemap.xml` for AI tools and search engines",
+  "t": "`tools/llms.js` — escreve `llms.txt`, `llms-full.txt` e `sitemap.xml` para ferramentas de IA e buscadores"
+ },
+ "3ba22adfca6c": {
+  "en": "Wrap it: `__(\"Roll anything\")`, `__.n(n, \"{n} day\", \"{n} days\")`, in the scripts and in the `.astro` files. `node tools/i18n.js todo` then lists it for translating.",
+  "t": "Envolva o texto: `__(\"Roll anything\")`, `__.n(n, \"{n} day\", \"{n} days\")`, nos scripts e nos arquivos `.astro`. Depois o `node tools/i18n.js todo` o lista para tradução."
  },
  "3e5798257d73": {
   "en": "Languages",
@@ -87,61 +75,57 @@
   "en": "Add text to the site's own code",
   "t": "Acrescentar texto ao código do próprio site"
  },
- "48ab4e65e049": {
-  "en": "`site/js/units.js` and `site/css/units.css` — feet or meters: converts the distances on the page and runs the Distances choice in Settings (a reusable component)",
-  "t": "`site/js/units.js` e `site/css/units.css` — pés ou metros: converte as distâncias da página e cuida da opção Distâncias nas Configurações (um componente reutilizável)"
- },
- "49624bfb046c": {
-  "en": "It reads the same Markdown files you see in the repo, so there's nothing to keep in sync by hand: edit a rule, push, and the site shows the change.",
-  "t": "Ele lê os mesmos arquivos Markdown que você vê no repositório, então não há nada para sincronizar à mão: edite uma regra, faça push e o site mostra a mudança."
+ "4b14b25a2ab0": {
+  "en": "`src/styles/` — the look: `site.css`, and a stylesheet for each component",
+  "t": "`src/styles/` — a aparência: `site.css` e uma folha de estilo para cada componente"
  },
  "4b80f36e000f": {
   "en": "Do this",
   "t": "Faça isto"
  },
- "4c3cda6e289a": {
-  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `watch.js` (the lore site's Time Keeper from `data/`, placed on the pages that have a slot for it), `auto-link.js` (AutoLink: every #HusbandOutWorld on a page links to the series' site; a reusable component), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
-  "t": "`site/js/` — `parse.js` (lê o Markdown como dados), `core.js` (dados e salvamento), `content.js` (lista de páginas e carregamento), `app.js` (menus, páginas, busca, bandeja de dados), `tools.js` (calculadoras, fichas de aventureiro, handouts), `travel.js` (planejador de viagens), `dm.js` (grupo, campanha, bestiário, tabelas aleatórias), `start.js` (Jogador 101 e Mestre 101), `map.js` (página do mapa de viagem: o mapa-múndi do site de lore em `data/`, os comprimentos das rotas e o painel dos círculos das estradas), `watch.js` (o Time Keeper do site de lore, de `data/`, colocado nas páginas que têm um espaço para ele), `auto-link.js` (AutoLink: cada #HusbandOutWorld de uma página leva ao site da série; um componente reutilizável), `map-viewer.js` (o visualizador de mapa com zoom e arraste, um componente reutilizável com seu próprio `site/css/map-viewer.css`)"
- },
  "4df7a2e30816": {
   "en": "Files",
   "t": "Arquivos"
  },
- "501446e4829f": {
-  "en": "`tools/check-site.js` — run by the **Check** workflow on every pull request: every script's syntax, every page in `content.js` and the links inside them, the files `index.html` loads, and that no page outside that list can be loaded. It fails when one is broken",
-  "t": "`tools/check-site.js` — executado pelo workflow **Check** em todo pull request: confere a sintaxe de cada script, cada página em `content.js` e os links dentro delas, os arquivos que `index.html` carrega, e que nenhuma página fora dessa lista possa ser carregada. Falha quando algo está quebrado"
+ "5833a3e06d70": {
+  "en": "The maps, the city views, the Time Keeper and the Castle Mood are copied on each deploy and aren't in the repo. Without them the site works and leaves them out; `node tools/shared-map.js` and `node tools/city-views.js` fetch the first two.",
+  "t": "Os mapas, as vistas das cidades, o Time Keeper e o Humor do Castelo são copiados a cada deploy e não ficam no repositório. Sem eles o site funciona e os deixa de fora; `node tools/shared-map.js` e `node tools/city-views.js` buscam os dois primeiros."
  },
- "530e0f040f7f": {
-  "en": "`site/css/site.css` — the look",
-  "t": "`site/css/site.css` — o visual"
- },
- "570fccb1d16f": {
-  "en": "With a connection, the site always checks the server for its pages, Markdown, scripts and styles, so the first visit after a deploy already shows the new version; with no answer in 4 seconds, the saved copy is used. Pictures and fonts come from the saved copy and refresh in the background. Each deploy saves a fresh copy and drops the old one.",
-  "t": "Com conexão, o site sempre consulta o servidor para as páginas, o Markdown, os scripts e os estilos, então a primeira visita depois de uma publicação já mostra a versão nova; sem resposta em 4 segundos, usa-se a cópia salva. Imagens e fontes vêm da cópia salva e são atualizadas em segundo plano. Cada publicação salva uma cópia nova e descarta a antiga."
+ "5aa231d9d71d": {
+  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. It matches a road by its two ends and, where two roads join the same places, by the place one passes (`via`). The Pages workflow's first step fetches that file into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
+  "t": "`tools/world-map.js` — `sync` copia as contagens de círculos do `world-map.json` do site de lore (a fonte da verdade dos círculos das estradas) para a tabela de rotas em `Maps/README.md`; `check` só diz onde eles discordam. Ele identifica uma estrada pelas duas pontas e, onde duas estradas ligam os mesmos lugares, pelo lugar por onde uma delas passa (`via`). O primeiro passo do workflow do Pages busca esse arquivo para `data/` e depois roda `sync`, então o site inteiro é montado com as contagens do arquivo de lore. Ele avisa e nunca falha. `data/` não é commitado. Para o site local:"
  },
  "5e3b5e9dc9fa": {
   "en": "Running it on your computer",
   "t": "Rodando no seu computador"
  },
- "5f7b617d599b": {
-  "en": "`index.html` — the page itself",
-  "t": "`index.html` — a página em si"
- },
  "60757df821f3": {
   "en": "**Not translated yet:** when the English changes, the new or changed text shows in English until the next translation batch. The site never waits for a translation.",
   "t": "**Ainda sem tradução:** quando o inglês muda, o texto novo ou alterado aparece em inglês até a próxima leva de tradução. O site nunca espera por uma tradução."
- },
- "62185d2ee6e2": {
-  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. It matches a road by its two ends and, where two roads join the same places, by the place one passes (`via`). The Pages workflow's first step fetches that file and the lore site's world map (`world-map.html`, `layer-map.js`, `layer-map.css`) into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
-  "t": "`tools/world-map.js` — `sync` copia as contagens de círculos do `world-map.json` do site de lore (a fonte da verdade dos círculos das estradas) para a tabela de rotas em `Maps/README.md`; `check` só diz onde eles discordam. Ele identifica uma estrada pelas duas pontas e, onde duas estradas ligam os mesmos lugares, pelo lugar por onde uma delas passa (`via`). O primeiro passo do workflow do Pages busca esse arquivo e o mapa-múndi do site de lore (`world-map.html`, `layer-map.js`, `layer-map.css`) para `data/` e depois roda `sync`, então o site inteiro é montado com as contagens do arquivo de lore. Ele avisa e nunca falha. `data/` não é commitado. Para o site local:"
  },
  "63d7d38a3435": {
   "en": "**Search** across all the rules and lore. Player mode leaves DM pages out of the results.",
   "t": "**Busca** em todas as regras e na ambientação. O modo jogador deixa as páginas do Mestre de fora dos resultados."
  },
+ "64382c6adeaa": {
+  "en": "`src/lib/` — what the build and the browser share: `doc.js` (a Markdown page into HTML), `parse.js` (the Markdown into data for the tools), `i18n.js` (splits pages into pieces and finds each piece's translation), `words.js` (the words of a language, for the build)",
+  "t": "`src/lib/` — o que o build e o navegador compartilham: `doc.js` (transforma uma página Markdown em HTML), `parse.js` (transforma o Markdown em dados para as ferramentas), `i18n.js` (divide as páginas em trechos e acha a tradução de cada um), `words.js` (as palavras de um idioma, para o build)"
+ },
+ "649fd5b37409": {
+  "en": "`site.config.json`, `astro.config.mjs` — the site's address and Astro's settings",
+  "t": "`site.config.json`, `astro.config.mjs` — o endereço do site e as configurações do Astro"
+ },
  "64a1fdc64f69": {
   "en": "© Deovandski Skibinski Junior. Licensed under CC‑BY‑NC‑SA‑4.0 (third-party files keep their own licenses, listed above).",
   "t": "© Deovandski Skibinski Junior. Licenciado sob CC‑BY‑NC‑SA‑4.0 (os arquivos de terceiros mantêm suas próprias licenças, listadas acima)."
+ },
+ "66f733382940": {
+  "en": "`tools/shared-map.js` — copies the world map and the trip planner that every website of the project shares from Vraki Atlas into `data/vraki/`, which isn't committed. The Pages workflow runs it on every deploy. It warns and never fails: without them the travel map shows the campaign's own picture. For the local site: `node tools/shared-map.js`, or give it the `_site` folder of a local build of Vraki Atlas. The map's words, names and World Lore links in the reader's language are the lore site's `data/map-words.<lang>.json`",
+  "t": "`tools/shared-map.js` — copia do Vraki Atlas para `data/vraki/`, que não entra no repositório, o mapa-múndi e o planejador de viagens que todos os sites do projeto compartilham. O workflow do Pages o roda a cada deploy. Ele avisa e nunca falha: sem eles, o mapa de viagem mostra a imagem da própria campanha. Para o site local: `node tools/shared-map.js`, ou passe a ele a pasta `_site` de um build local do Vraki Atlas. As palavras, os nomes e os links para a Ambientação do mundo no idioma de quem lê são o `data/map-words.<lang>.json` do site de lore"
+ },
+ "6895f4393f05": {
+  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner. **City views** show every city, kingdom and village from above, with its spots numbered and its ways out leading to the next place's view; pick one from the list, or press a place on the map and then **City view**. Sundeath and Gandew open from outside, with a button for the inside, and 19 lighthouses have a view up close (the **Lighthouses** in the list, or the button on their village's view).",
+  "t": "**Mapa de viagem:** o mapa da West March com zoom e arraste (arrastar, pinçar, Ctrl + rolagem, teclado, tela cheia), um localizador «qual é a distância?» que soma os círculos entre quaisquer dois lugares, e a tabela de todas as rotas. No modo Mestre, **Planejar esta viagem** abre a rota no planejador de viagens. As **Vistas das cidades** mostram cada cidade, reino e aldeia de cima, com os pontos numerados e as saídas levando à vista do lugar seguinte; escolha uma na lista ou toque num lugar do mapa e depois em **Vista da cidade**. Sundeath e Gandew abrem de fora, com um botão para ver por dentro, e 19 faróis têm uma vista de perto (os **Faróis** na lista, ou o botão na vista da aldeia deles)."
  },
  "6c782fa08e4a": {
   "en": "**What changes:** the menus, buttons and tools, every rules and lore page, the creature names in the tools, and the handouts (their pictures and PDF). Numbers, dice and AC, HP, DC, CR and SP stay as they are, and the Vraki-script lines on the handouts stay in Vraki. The license stays in English, because the English is the legal text.",
@@ -155,53 +139,37 @@
   "en": "Just change it. The translations show the old text's translation until the English is translated again; new or changed text shows in English until then. See [i18n/README.md](../i18n/README.md).",
   "t": "É só mudar. As traduções mostram a tradução do texto antigo até o inglês ser traduzido de novo; texto novo ou alterado aparece em inglês até lá. Veja [i18n/README.md](../i18n/README.md)."
  },
- "76c4ac4a2da2": {
-  "en": "Browsers block a page opened straight from a file from loading other files, so start a tiny local server in the repo folder:",
-  "t": "Os navegadores impedem que uma página aberta direto de um arquivo carregue outros arquivos, então inicie um pequeno servidor local na pasta do repositório:"
+ "750d4ab17093": {
+  "en": "You need [Node](https://nodejs.org/) 22 or newer. In the repo folder:",
+  "t": "Você precisa do [Node](https://nodejs.org/) 22 ou mais novo. Na pasta do repositório:"
  },
- "77cc837e57df": {
-  "en": "Wrap it: `__(\"Roll anything\")`, `__.n(n, \"{n} day\", \"{n} days\")`, or `data-i18n` on an element in `index.html`. `node tools/i18n.js todo` then lists it for translating.",
-  "t": "Envolva o texto: `__(\"Roll anything\")`, `__.n(n, \"{n} day\", \"{n} days\")`, ou `data-i18n` num elemento do `index.html`. Depois o `node tools/i18n.js todo` o lista para tradução."
- },
- "77d9ed85823d": {
-  "en": "`sw.js` — the service worker that saves the site for offline use (at the top of the repo so it covers the whole site)",
-  "t": "`sw.js` — o service worker que salva o site para uso offline (na raiz do repositório para cobrir o site inteiro)"
- },
- "795d931ab02d": {
-  "en": "`site/js/lang-boot.js` — picks the language and theme before a page draws (shared by `index.html` and `debug/index.html`)",
-  "t": "`site/js/lang-boot.js` — escolhe o idioma e o tema antes de a página ser desenhada (usado por `index.html` e `debug/index.html`)"
- },
- "7ab1f14adfb4": {
-  "en": "**Try it on your computer:** run `node site/build-llms.js` in the repo folder (it writes the three files there; git ignores them), start the local server below, and open http://localhost:8000/llms.txt. To see what a reader without JavaScript gets, turn JavaScript off for the page (in Chrome: DevTools → ⋮ → Run command → \"Disable JavaScript\") and reload. The script also lists any `.md` file that isn't in `site/js/content.js`.",
-  "t": "**Teste no seu computador:** rode `node site/build-llms.js` na pasta do repositório (ele escreve os três arquivos ali; o git os ignora), inicie o servidor local abaixo e abra http://localhost:8000/llms.txt. Para ver o que um leitor sem JavaScript recebe, desligue o JavaScript na página (no Chrome: DevTools → ⋮ → Run command → «Disable JavaScript») e recarregue. O script também lista qualquer arquivo `.md` que não esteja em `site/js/content.js`."
+ "752c71628303": {
+  "en": "Before a pull request, `npm run check` (types), `npm test` (every page, link and file of the built site) and `npm run perf` (what each page costs to open). The **Check** workflow runs them too.",
+  "t": "Antes de um pull request, rode `npm run check` (tipos), `npm test` (cada página, link e arquivo do site construído) e `npm run perf` (quanto custa abrir cada página). O workflow **Check** também os roda."
  },
  "7c22248ab66f": {
   "en": "**Player mode:** the rules, the world lore, the pre-made adventurers, the handout gallery, calculators (balls and change, travel time and quest deadlines, revival window and debt, splitting quest pay, Soul Points and tiers) and a tracker for your own adventurers.",
   "t": "**Modo jogador:** as regras, a ambientação do mundo, os aventureiros pré-gerados, a galeria de materiais, calculadoras (bolas e troco, tempo de viagem e prazos de missão, janela e dívida de reanimação, divisão do pagamento das missões, Soul Points e níveis) e um acompanhamento dos seus próprios aventureiros."
  },
- "7cff1b5a568b": {
-  "en": "**Once, by hand:** submit `https://deovandski.github.io/Vraki-West-March-Campaign-D-D/sitemap.xml` in [Bing Webmaster Tools](https://www.bing.com/webmasters) and [Google Search Console](https://search.google.com/search-console). A project site can't name its sitemap in a `robots.txt`, because that file only counts at the top of `deovandski.github.io`.",
-  "t": "**Uma vez, à mão:** envie `https://deovandski.github.io/Vraki-West-March-Campaign-D-D/sitemap.xml` no [Bing Webmaster Tools](https://www.bing.com/webmasters) e no [Google Search Console](https://search.google.com/search-console). Um site de projeto não pode indicar seu sitemap num `robots.txt`, porque esse arquivo só vale na raiz de `deovandski.github.io`."
+ "7d4ad5b4c9a5": {
+  "en": "`src/lib/pages.js` — the list of pages and tools, with the address of each one",
+  "t": "`src/lib/pages.js` — a lista de páginas e ferramentas, com o endereço de cada uma"
  },
- "802718ba03f8": {
-  "en": "The workflow in `.github/workflows/pages.yml` publishes the site on every push to `main`, and once a day so changes on the lore site (the map, the travel planner, the Time Keeper) show up here too: it refreshes `site/snapshot.js`, gathers the site and the Markdown it reads, and deploys them to GitHub Pages. You can also run it by hand from the Actions tab (**Website → Run workflow**).",
-  "t": "O workflow em `.github/workflows/pages.yml` publica o site a cada push para `main`, e uma vez por dia para que as mudanças no site do universo (o mapa, o planejador de viagens, o Time Keeper) também apareçam aqui: atualiza `site/snapshot.js`, junta o site e o Markdown que ele lê e publica tudo no GitHub Pages. Você também pode rodá-lo à mão pela aba Actions (**Website → Run workflow**)."
+ "8044870c30ed": {
+  "en": "Every page links them in its head and its footer.",
+  "t": "Cada página tem links para eles no cabeçalho e no rodapé."
  },
  "80cb266b2c6d": {
   "en": "The site's code and text are AI-assisted; see the [AI Disclosure](../AI-DISCLOSURE.md).",
   "t": "O código e o texto do site têm ajuda de IA; veja a [declaração sobre IA](../AI-DISCLOSURE.md)."
  },
- "84601473510b": {
-  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner. **City views** show every city, kingdom and village from above, with its spots numbered and its ways out leading to the next place's view; pick one from the list, or press **City view** in a place's panel on the map. Sundeath and Gandew open from outside, with a button for the inside, and 19 lighthouses have a view up close (the **Lighthouses** in the list, or the button on their village's view).",
-  "t": "**Mapa de viagem:** o mapa da West March com zoom e arraste (arrastar, pinçar, Ctrl + rolagem, teclado, tela cheia), um localizador «qual é a distância?» que soma os círculos entre quaisquer dois lugares, e a tabela de todas as rotas. No modo Mestre, **Planejar esta viagem** abre a rota no planejador de viagens. As **Vistas das cidades** mostram cada cidade, reino e aldeia de cima, com os pontos numerados e as saídas levando à vista do lugar seguinte; escolha uma na lista ou toque em **Vista da cidade** no painel de um lugar no mapa. Sundeath e Gandew abrem de fora, com um botão para ver por dentro, e 19 faróis têm uma vista de perto (os **Faróis** na lista, ou o botão na vista da aldeia deles)."
+ "815e3a3e3450": {
+  "en": "`tools/perf-budget.ts` and `perf-budget.json` — what each page may cost a visitor before they touch anything",
+  "t": "`tools/perf-budget.ts` e `perf-budget.json` — quanto cada página pode custar a quem visita antes de tocar em qualquer coisa"
  },
- "88b7bd9f157d": {
-  "en": "A road's circles change in the HusbandOutWorld repo's `content/world-map.json`, never here by hand. For a new road, add its row to the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table) and run `node tools/world-map.js sync`. When two roads join the same places, the one with a `via` in `world-map.json` names that place in its From cell: `Triangle (by Sandwich)`. The travel map page and the travel planner read the table directly and take the fewest circles to the place picked: players pick where they're going, never the road.",
-  "t": "Os círculos de uma estrada mudam no `content/world-map.json` do repositório HusbandOutWorld, nunca aqui à mão. Para uma estrada nova, acrescente a linha dela à tabela **Route lengths** em `Maps/README.md` (From, To, Circles, On the map, Encounter table) e rode `node tools/world-map.js sync`. Quando duas estradas ligam os mesmos lugares, a que tem um `via` em `world-map.json` nomeia esse lugar na célula From: `Triangle (by Sandwich)`. A página do mapa de viagem e o planejador de viagens leem a tabela diretamente e pegam o caminho com menos círculos até o lugar escolhido: os jogadores escolhem aonde vão, nunca a estrada."
- },
- "88f7fb74a3ca": {
-  "en": "`site/build-llms.js` — writes `llms.txt`, `llms-full.txt` and `sitemap.xml` for AI tools and search engines (run by the publishing workflow)",
-  "t": "`site/build-llms.js` — escreve `llms.txt`, `llms-full.txt` e `sitemap.xml` para ferramentas de IA e buscadores (rodado pelo workflow de publicação)"
+ "81d8e6760cc1": {
+  "en": "A road's circles change in Vraki Atlas's `world/world-map.json`, never here by hand. For a new road, add its row to the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table) and run `node tools/world-map.js sync`. When two roads join the same places, the one with a `via` in `world-map.json` names that place in its From cell: `Triangle (by Sandwich)`. The travel map page and the travel planner read the table directly and take the fewest circles to the place picked: players pick where they're going, never the road.",
+  "t": "Os círculos de uma estrada mudam no `world/world-map.json` do Vraki Atlas, nunca aqui à mão. Para uma estrada nova, acrescente a linha dela à tabela **Route lengths** em `Maps/README.md` (From, To, Circles, On the map, Encounter table) e rode `node tools/world-map.js sync`. Quando duas estradas ligam os mesmos lugares, a que tem um `via` em `world-map.json` nomeia esse lugar na célula From: `Triangle (by Sandwich)`. A página do mapa de viagem e o planejador de viagens leem a tabela diretamente e pegam o caminho com menos círculos até o lugar escolhido: os jogadores escolhem aonde vão, nunca a estrada."
  },
  "8a3683207893": {
   "en": "One-time setup in the repo on GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions.**",
@@ -211,25 +179,25 @@
   "en": "Saving",
   "t": "Salvando"
  },
- "8cfe9158658d": {
-  "en": "`site/vendor/marked.umd.js` — [marked](https://github.com/markedjs/marked), the Markdown renderer (MIT License, see `LICENSE-marked.md`)",
-  "t": "`site/vendor/marked.umd.js` — [marked](https://github.com/markedjs/marked), o renderizador de Markdown (licença MIT, veja `LICENSE-marked.md`)"
- },
- "91b7c491add1": {
-  "en": "The page also links them for readers that never get past the HTML: `<link rel=\"alternate\">` tags in `index.html`, a short list of links that shows when JavaScript is off, and a footer on every page.",
-  "t": "A página também os linka para leitores que nunca passam do HTML: tags `<link rel=\"alternate\">` no `index.html`, uma lista curta de links que aparece quando o JavaScript está desligado, e um rodapé em todas as páginas."
+ "8e835680a066": {
+  "en": "It's built with [Astro](https://astro.build/) from the same Markdown files you see in the repo, so there's nothing to keep in sync by hand: edit a rule, push, and the site shows the change. Every page has an address of its own, in every language (`/lore/races/`, `/ja/lore/races/`). Links from before, with a `#/` in them, still open the right page.",
+  "t": "Ele é construído com [Astro](https://astro.build/) a partir dos mesmos arquivos Markdown que você vê no repositório, então não há nada para sincronizar à mão: edite uma regra, faça push e o site mostra a mudança. Cada página tem um endereço próprio, em cada idioma (`/lore/races/`, `/ja/lore/races/`). Os links de antes, com um `#/`, continuam abrindo a página certa."
  },
  "9384751d45ac": {
   "en": "**Dice tray** on every page, and every roll written in the rules (like 2d6+3) is a button.",
   "t": "**Bandeja de dados** em todas as páginas, e toda rolagem escrita nas regras (como 2d6+3) é um botão."
  },
- "94ce95bc1f35": {
-  "en": "`debug/index.html`, `site/js/debug.js` and `site/js/terminal-screen.js` + `site/css/terminal-screen.css` — **Stats for nerds** (Settings › DEBUG): build, device, network and translation details typed out like an old terminal (the terminal is a reusable component). It reads `stats.json`, which `tools/stats.js` writes when the site is deployed. Not for search engines (noindex, not in the sitemap or llms.txt); it saves and sends nothing",
-  "t": "`debug/index.html`, `site/js/debug.js` e `site/js/terminal-screen.js` + `site/css/terminal-screen.css` — **Estatísticas para nerds** (Configurações › DEBUG): detalhes de build, dispositivo, rede e traduções digitados como num terminal antigo (o terminal é um componente reutilizável). Lê o `stats.json`, que o `tools/stats.js` escreve quando o site é publicado. Não é para buscadores (noindex, fora do sitemap e do llms.txt); não salva nem envia nada"
+ "9c3525f27180": {
+  "en": "Its step summary also lists how big the deployed site is and what fills it (about 95 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB), and what each page costs to open (`perf-budget.json`).",
+  "t": "O resumo da execução também mostra o tamanho do site publicado e o que o ocupa (uns 95 MB, quase tudo o mapa para impressão de 34 MB e os materiais em sete idiomas; o limite do Pages é 1 GB), e quanto custa abrir cada página (`perf-budget.json`)."
  },
- "95b4c590c974": {
-  "en": "`site/js/i18n.js` — the translations: splits pages into pieces, finds each piece's translation and picks the language (works in the browser and in Node)",
-  "t": "`site/js/i18n.js` — as traduções: divide as páginas em pedaços, acha a tradução de cada pedaço e escolhe o idioma (funciona no navegador e no Node)"
+ "9f075949f3d9": {
+  "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The build copies it to the site as it is. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
+  "t": "**Google Search Console:** `google0c08003a2b869d98.html`, na raiz do repositório, prova ao Google que o site é de Deovandski. O build o copia para o site como está. Nunca o apague nem o altere: o Google o confere de novo de tempos em tempos, e sem ele o site deixa de estar verificado."
+ },
+ "9f46f6697d3b": {
+  "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `public/site/fonts/` from the TeX Gyre originals in `tools/fonts/source/`",
+  "t": "`tools/fonts.py` — cria as fontes WOFF2 pequenas de `public/site/fonts/` a partir dos originais do TeX Gyre em `tools/fonts/source/`"
  },
  "9fee70bd27f7": {
   "en": "**What works offline:** the whole site and its tools, every rules and lore page (even ones you haven't opened), and the travel map at normal zoom. Pictures you've looked at stay saved too. To save more ahead of time, use **Save the handouts for offline use** on the handout page (about 4 MB) and **Save the sharp map** on the travel map page (2 MB). **Save every city view for offline use** there saves all the city views (about 4 MB). The 34 MB print map and the handouts PDF aren't saved.",
@@ -239,9 +207,17 @@
   "en": "**Android and Chrome/Edge:** use the browser's install button, or **Install app** in **Settings** (the gear in the top bar). No button there? It says why: on Android, open the page in Chrome first (links opened from WhatsApp, Instagram or Gmail show it in a viewer that can't install). Long-press the app icon for shortcuts to the travel map, the travel planner and the handouts.",
   "t": "**Android e Chrome/Edge:** use o botão de instalar do navegador, ou **Instalar app** em **Configurações** (a engrenagem na barra de cima). Não tem botão? Ele diz por quê: no Android, abra a página primeiro no Chrome (links abertos pelo WhatsApp, Instagram ou Gmail aparecem num visualizador que não instala). Mantenha o ícone do aplicativo pressionado para atalhos para o mapa de viagem, o planejador de viagens e os materiais."
  },
- "a0d1b0c29279": {
-  "en": "`site/i18n/` — what `node tools/i18n.js build` writes for the site to load: `languages.js`, `<lang>.js` (the site's own text and names) and `<lang>.docs.js` (pages and handouts). Generated, not kept in the repo.",
-  "t": "`site/i18n/` — o que o `node tools/i18n.js build` escreve para o site carregar: `languages.js`, `<lang>.js` (o texto do próprio site e os nomes) e `<lang>.docs.js` (páginas e materiais). Gerado, não fica no repositório."
+ "a8771aeaa07d": {
+  "en": "**Pins on the city views.** On the travel map page, a DM can put named pins with notes on any city view: add, move, edit, delete. A pin belongs to the view it was put on, and when a view is drawn again it stays by the same spots. When a village's picture is merged into another place's (Bahyum's), its pins show around the village there. They're kept with the campaign, so they're in the save file. Player mode shows nothing of them, and turning the numbers off hides them too, for showing the picture at the table.",
+  "t": "**Marcadores nas vistas das cidades.** Na página do mapa de viagem, um Mestre pode pôr marcadores com nome e anotações em qualquer vista de cidade: adicionar, mover, editar, apagar. Um marcador pertence à vista em que foi posto e, quando uma vista é redesenhada, ele continua junto dos mesmos pontos. Quando a imagem de uma aldeia é unida à de outro lugar (a de Bahyum), os marcadores dela aparecem em volta da aldeia ali. Eles ficam guardados com a campanha, então estão no arquivo de salvamento. O modo jogador não mostra nada deles, e desligar os números também os esconde, para mostrar a imagem à mesa."
+ },
+ "a94c6bbbfece": {
+  "en": "`tools/llms.js` writes all three into the built site from the page list in `src/lib/pages.js`, so a page added to the menus is added here too. To leave the DM pages out of the first two, set `INCLUDE_DM` to `false` at the top of the script.",
+  "t": "`tools/llms.js` escreve os três no site construído a partir da lista de páginas em `src/lib/pages.js`, então uma página acrescentada aos menus entra aqui também. Para deixar as páginas do Mestre de fora dos dois primeiros, ponha `INCLUDE_DM` como `false` no topo do script."
+ },
+ "aaf7c7a988f6": {
+  "en": "`src/pages/` — which pages get built, in which languages; `src/layouts/Base.astro` and `src/components/` — what they look like (the top bar, the menu, a rules page, a tool's page, the start page, search, Stats for nerds)",
+  "t": "`src/pages/` — quais páginas são construídas, em quais idiomas; `src/layouts/Base.astro` e `src/components/` — a aparência delas (a barra superior, o menu, uma página de regras, a página de uma ferramenta, a página inicial, a busca, as Estatísticas para nerds)"
  },
  "ac0e8711c7e3": {
   "en": "The repo doubles as a website on GitHub Pages: **https://westmarch.husbandoutworld.com/**",
@@ -259,6 +235,10 @@
   "en": "**Distances:** the rules are written in feet and miles, as in D&D. English shows them that way; the translations show them in meters and kilometers (`5 ft` = `1.5 m`, `1 mile` = `1.5 km`, the usual D&D conversion), on every page, in the tools and on the translated handouts. **Settings → Distances** switches between the two in any language, and the choice is remembered. Heights and altitudes the lore already gives in meters and kilometers (the world's own units) stay as they are.",
   "t": "**Distâncias:** as regras são escritas em pés e milhas, como em D&D. O inglês mostra assim; as traduções mostram em metros e quilômetros (`5 ft` = `1.5 m`, `1 mile` = `1.5 km`, a conversão de costume em D&D), em todas as páginas, nas ferramentas e nos materiais traduzidos. **Configurações → Distâncias** troca entre os dois em qualquer idioma, e a escolha fica salva. Alturas e altitudes que a ambientação já dá em metros e quilômetros (as unidades do próprio mundo) ficam como estão."
  },
+ "b21d84a15c0d": {
+  "en": "`src/scripts/` — `core.js` (dice and saving), `content.js` (the Markdown in the browser), `app.js` (what every page has: menus, dice tray, save files, Settings), `search.js`, `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: Vraki Atlas's world map and trip planner from `data/vraki/`, the route lengths, and the road circles panel), `watch.js` (the lore site's Time Keeper from `data/`, placed on the pages that have a slot for it), `mood.js` (the lore site's Castle Mood calculator), `debug.js` (Stats for nerds), and the reusable components, which [README.md](../README.md#reusable-components) lists. `entries/` holds one short file for each kind of page: the scripts that page loads",
+  "t": "`src/scripts/` — `core.js` (dados e salvamento), `content.js` (o Markdown no navegador), `app.js` (o que toda página tem: menus, bandeja de dados, arquivos de salvamento, Configurações), `search.js`, `tools.js` (calculadoras, fichas de aventureiro, handouts), `travel.js` (planejador de viagens), `dm.js` (grupo, campanha, bestiário, tabelas aleatórias), `start.js` (Jogador 101 e Mestre 101), `map.js` (página do mapa de viagem: o mapa-múndi e o planejador de viagens do Vraki Atlas, de `data/vraki/`, os comprimentos das rotas e o painel dos círculos das estradas), `watch.js` (o Time Keeper do site de lore, de `data/`, colocado nas páginas que têm um espaço para ele), `mood.js` (a calculadora do Humor do Castelo do site de lore), `debug.js` (Estatísticas para nerds) e os componentes reutilizáveis, que o [README.md](../README.md#reusable-components) lista. `entries/` tem um arquivo curto para cada tipo de página: os scripts que essa página carrega"
+ },
  "b70a8ac2bc53": {
   "en": "**Party.** HP, temp HP, Soul Points, exhaustion, conditions, revival debt and death tracking, shared with the travel planner's fights.",
   "t": "**Grupo.** HP, HP temporários, Soul Points, exaustão, condições, dívida de reanimação e controle de morte, compartilhados com as lutas do planejador de viagens."
@@ -266,14 +246,6 @@
  "ba1cdcc07a20": {
   "en": "Edit the `.md` file. The site and its tools read it directly. Keep the existing format (for example `## Name (CR 3) — Region` and `Large · AC 14 · HP 80` in the stat blocks, the 5e size first, numbered lists under each region in Events & Encounters) so the tools can read it.",
   "t": "Edite o arquivo `.md`. O site e as ferramentas leem direto dele. Mantenha o formato atual (por exemplo `## Name (CR 3) — Region` e `Large · AC 14 · HP 80` nas fichas, com o tamanho de 5e primeiro, listas numeradas sob cada região em Events & Encounters) para as ferramentas conseguirem ler."
- },
- "bd9e20382f78": {
-  "en": "Its step summary also lists how big the deployed site is and what fills it (about 80 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB). The workflows use the Node 24 releases of GitHub's actions.",
-  "t": "O resumo da execução também mostra o tamanho do site publicado e o que o ocupa (uns 80 MB, quase tudo o mapa para impressão de 34 MB e os materiais em sete idiomas; o limite do Pages é 1 GB). Os workflows usam as versões Node 24 das actions do GitHub."
- },
- "bda3664d9e93": {
-  "en": "`site/js/city-view.js` and `site/css/city-view.css` — the city views' dialog (a reusable component), set up by `map.js`",
-  "t": "`site/js/city-view.js` e `site/css/city-view.css` — o diálogo das vistas das cidades (um componente reutilizável), configurado por `map.js`"
  },
  "be1ab3934370": {
   "en": "**The banner:** every translated page starts with \"AI-Translated to (language) from Original works by Deovandski and Mitsukiven/Feiourm\" in that language, and a one-click switch back to English.",
@@ -283,65 +255,57 @@
   "en": "**Picking one:** open **Settings** (the gear in the top bar, there at every screen size). It lists every language in its own script with how much of it is done, has the distance and light/dark choices, and links to [issue #7](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/issues/7) for asking for another language. On a first visit the site picks your browser's language by itself, once that translation is at least 90% done. A link can force one with `?lang=ja`.",
   "t": "**Escolhendo um:** abra **Configurações** (a engrenagem na barra de cima, que aparece em qualquer tamanho de tela). Ali aparecem todos os idiomas na própria escrita, com quanto de cada um está pronto, as opções de distâncias e de claro/escuro e um link para a [issue #7](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/issues/7) para pedir outro idioma. Na primeira visita, o site escolhe sozinho o idioma do seu navegador, desde que essa tradução esteja pelo menos 90% pronta. Um link pode forçar um com `?lang=ja`."
  },
- "bf5e2b39295b": {
-  "en": "Add the `.md` file, then add a line for it in the list at the top of `site/js/content.js` so it appears in the menus, search, `llms.txt` and the sitemap.",
-  "t": "Acrescente o arquivo `.md` e depois uma linha para ele na lista no topo de `site/js/content.js`, para ele aparecer nos menus, na busca, no `llms.txt` e no sitemap."
- },
  "c0ff188c3eaa": {
   "en": "**`llms-full.txt`**: every page in one file, in the same order, with links made absolute.",
   "t": "**`llms-full.txt`**: todas as páginas num só arquivo, na mesma ordem, com os links absolutos."
- },
- "c12662ad82f0": {
-  "en": "**Pins on the city views.** On the travel map page, a DM can put named pins with notes on any city view: add, move, edit, delete. A pin belongs to the view it was put on, and when a view is drawn again it stays by the same spots. They're kept with the campaign, so they're in the save file. Player mode shows nothing of them, and turning the numbers off hides them too, for showing the picture at the table.",
-  "t": "**Marcadores nas vistas das cidades.** Na página do mapa de viagem, um Mestre pode pôr marcadores com nome e anotações em qualquer vista de cidade: adicionar, mover, editar, apagar. Um marcador pertence à vista em que foi posto e, quando uma vista é redesenhada, ele continua junto dos mesmos pontos. Eles ficam guardados com a campanha, então estão no arquivo de salvamento. O modo jogador não mostra nada deles, e desligar os números também os esconde, para mostrar a imagem à mesa."
  },
  "c1f154a148c3": {
   "en": "Everything you enter saves in your browser as you go (local storage). Use the save button in the top bar to **download a save file (.json)** and **load it** on another device or browser, or to keep a backup. Nothing is sent anywhere: there's no server, no account, no cookies and no analytics.",
   "t": "Tudo o que você digita é salvo no navegador conforme você usa (armazenamento local). Use o botão de salvar na barra de cima para **baixar um arquivo de salvamento (.json)** e **carregá-lo** em outro aparelho ou navegador, ou para ter um backup. Nada é enviado para lugar nenhum: não há servidor, nem conta, nem cookies, nem análise de uso."
  },
- "c5fc4728f296": {
-  "en": "`site/js/install-app.js` and `site/css/install-app.css` — the Install app button and hints in Settings (a reusable component)",
-  "t": "`site/js/install-app.js` e `site/css/install-app.css` — o botão Instalar app e as dicas em Configurações (um componente reutilizável)"
- },
- "c795334a2b9e": {
-  "en": "Refresh the offline copy",
-  "t": "Atualizar a cópia offline"
+ "c7818eb5dfbd": {
+  "en": "`public/site/` — files that go in as they are: the app's manifest and icons (made from the Forway emblem), the fonts, and `city-pins-first.json` (where the spots were on the first pictures, for pins from before a pin kept that itself; a record: never change it)",
+  "t": "`public/site/` — arquivos que entram como estão: o manifesto e os ícones do app (feitos do emblema de Forway), as fontes e `city-pins-first.json` (onde os pontos ficavam nas primeiras imagens, para os marcadores de antes de um marcador guardar isso ele mesmo; um registro: nunca o altere)"
  },
  "c98977f81652": {
   "en": "**iPhone and iPad:** in Safari, tap Share, then **Add to Home Screen**.",
   "t": "**iPhone e iPad:** no Safari, toque em Compartilhar e depois em **Adicionar à Tela de Início**."
  },
+ "cd527caf7721": {
+  "en": "With a connection, the site always checks the server for its pages, so the first visit after a deploy already shows the new version; with no answer in 4 seconds, the saved copy is used. Pictures come from the saved copy and refresh in the background. Each deploy saves a fresh copy and drops the old one.",
+  "t": "Com conexão, o site sempre consulta o servidor para as páginas, então a primeira visita depois de uma publicação já mostra a versão nova; sem resposta em 4 segundos, usa-se a cópia salva. As imagens vêm da cópia salva e são atualizadas em segundo plano. Cada publicação salva uma cópia nova e descarta a antiga."
+ },
+ "d0767ede7055": {
+  "en": "`src/integrations/repo-files.js` — copies the repo's own files into the built site at the addresses they always had, and writes `site/docs.json` (the text of every page, for the search and the tools) and `site/offline.json` (what to save for offline use)",
+  "t": "`src/integrations/repo-files.js` — copia os arquivos do próprio repositório para o site construído, nos endereços que sempre tiveram, e escreve `site/docs.json` (o texto de cada página, para a busca e as ferramentas) e `site/offline.json` (o que salvar para uso offline)"
+ },
+ "d1a32143b757": {
+  "en": "Add the `.md` file, then add a line for it in the list at the top of `src/lib/pages.js`, with its title and its address, so it gets a page and appears in the menus, search, `llms.txt` and the sitemap. An address that's out there never changes.",
+  "t": "Acrescente o arquivo `.md` e depois uma linha para ele na lista no topo de `src/lib/pages.js`, com o título e o endereço, para ele ganhar uma página e aparecer nos menus, na busca, no `llms.txt` e no sitemap. Um endereço que já foi publicado nunca muda."
+ },
+ "d32d3b694995": {
+  "en": "`tools/i18n.js` — the translations: what's left to translate, saving them, and `build`, which writes `site/i18n/`: `languages.js`, `<lang>.js` (the site's own text and names) and `<lang>.docs.js` (pages and handouts). Generated, not kept in the repo",
+  "t": "`tools/i18n.js` — as traduções: o que falta traduzir, salvá-las, e o `build`, que escreve `site/i18n/`: `languages.js`, `<lang>.js` (o texto do próprio site e os nomes) e `<lang>.docs.js` (páginas e materiais). Gerado, não fica no repositório"
+ },
  "d5a0fd62cc4a": {
   "en": "**DM mode:** everything players see, plus the DM pages and:",
   "t": "**Modo Mestre:** tudo o que os jogadores veem, mais as páginas do Mestre e:"
  },
- "d7f731c7f615": {
-  "en": "`site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: the Forway emblem (art by Mitsukiven & Feiourm) spins under \"Please wait a sec\" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)",
-  "t": "`site/js/pixel-loader.js` e `site/css/pixel-loader.css` — a cobertura de carregamento: o emblema de Forway (arte de Mitsukiven & Feiourm) gira embaixo de \"Espera um segundinho\" até a primeira página ser desenhada (um componente reutilizável; o `app.js` dispara `app:ready`)"
- },
- "d89a0a9bfcbe": {
-  "en": "`site/manifest.webmanifest` and `site/icons/` — the app's name, colours, icons (made from the Forway emblem) and shortcuts",
-  "t": "`site/manifest.webmanifest` e `site/icons/` — o nome, as cores, os ícones (feitos a partir do emblema de Forway) e os atalhos do aplicativo"
+ "dc0aa5803ba7": {
+  "en": "`tools/check-site.js` — run by the **Check** workflow on every pull request: every script's syntax and names, every page in `src/lib/pages.js`, the links inside the Markdown, and every link, heading, script and picture of the built site. It fails when one is broken",
+  "t": "`tools/check-site.js` — executado pelo workflow **Check** em todo pull request: confere a sintaxe e os nomes de cada script, cada página em `src/lib/pages.js`, os links dentro do Markdown, e cada link, título, script e imagem do site construído. Falha quando algo está quebrado"
  },
  "de3caeb1cd83": {
   "en": "Add a new page",
   "t": "Acrescentar uma página nova"
  },
- "e02dd0b09522": {
-  "en": "`site/build-llms.js` writes all three from the page list in `site/js/content.js`, so a page added to the menus is added here too. The publishing workflow runs it on every deploy; the files aren't kept in the repo. To leave the DM pages out, set `INCLUDE_DM` to `false` at the top of the script.",
-  "t": "`site/build-llms.js` escreve os três a partir da lista de páginas em `site/js/content.js`, então uma página acrescentada aos menus entra aqui também. O workflow de publicação o roda a cada publicação; os arquivos não ficam no repositório. Para deixar de fora as páginas do Mestre, ponha `INCLUDE_DM` como `false` no topo do script."
- },
- "e194197fc0bc": {
-  "en": "`site/snapshot.js` — the bundled offline copy (generated); the installed app uses it to read every page offline",
-  "t": "`site/snapshot.js` — a cópia offline embutida (gerada); o aplicativo instalado a usa para ler todas as páginas offline"
+ "de773111e578": {
+  "en": "The workflow in `.github/workflows/pages.yml` publishes the site on every push to `main`, and once a day so changes in Vraki Atlas (the map, the trip planner) and on the lore site (the Time Keeper) show up here too: it copies what comes from those two, builds every page in every language, and deploys them to GitHub Pages. You can also run it by hand from the Actions tab (**Website → Run workflow**).",
+  "t": "O workflow em `.github/workflows/pages.yml` publica o site a cada push para `main`, e uma vez por dia para que as mudanças no Vraki Atlas (o mapa, o planejador de viagens) e no site de lore (o Time Keeper) também apareçam aqui: copia o que vem desses dois, constrói cada página em cada idioma e publica tudo no GitHub Pages. Você também pode rodá-lo à mão pela aba Actions (**Website → Run workflow**)."
  },
  "e27b617aa841": {
   "en": "**Save files** don't depend on the language: one saved in Japanese loads in English and the other way round.",
   "t": "Os **arquivos de salvamento** não dependem do idioma: um salvo em japonês carrega em inglês, e vice-versa."
- },
- "e4f891bce4de": {
-  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, the embassy (one view for many towns) gets the list of the towns whose doors lead to it, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
-  "t": "`tools/city-views.js` — copia as vistas das cidades (imagens e dados) do site de lore para `data/city-views/`, que não entra no repositório. O workflow do Pages o roda a cada deploy. Uma vista incompleta fica de fora com um aviso, um tipo de vista que o site ainda não sabe mostrar é pulado, a embaixada (uma só vista para muitas cidades) recebe a lista das cidades cujas portas levam a ela, e sem nenhuma a página do mapa de viagem não menciona as Vistas das cidades. Para o site local: `node tools/city-views.js`, ou passe a ele a pasta `data/city-views` de um build local do site de lore"
  },
  "e56cfa5d7cde": {
   "en": "The site comes in English and six translations: 中文 (Simplified Chinese), 日本語 (Japanese), Português (Brazil), Español (Spain), العربية (Arabic) and 한국어 (Korean). They are AI translations of the English, written ahead of time and kept in the repo; nothing is translated on the fly, and English stays the original.",
@@ -359,6 +323,10 @@
   "en": "Change English text",
   "t": "Mudar texto em inglês"
  },
+ "eb78d6ccefc9": {
+  "en": "**`sitemap.xml`**: every page in every language, without the DM pages, for search engines.",
+  "t": "**`sitemap.xml`**: cada página em cada idioma, sem as páginas do Mestre, para os buscadores."
+ },
  "eb8e9f5f308b": {
   "en": "Install it as an app (works offline)",
   "t": "Instale como aplicativo (funciona offline)"
@@ -367,21 +335,21 @@
   "en": "Change a route's length, or add a route",
   "t": "Mudar a distância de uma rota, ou acrescentar uma rota"
  },
- "ebe9a6c9e97e": {
-  "en": "`site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn (GUST Font License, see `GUST-FONT-LICENSE.txt`): the unmodified originals in `source/`, and the small WOFF2 copies the site loads, cut down to the characters it uses and renamed \"VWM\" as the license asks (`MANIFEST-vwm.txt`, made by `tools/fonts.py`). The Vraki font and the art come from the `Handouts/source/assets` folder.",
-  "t": "`site/fonts/` — TeX Gyre Schola e TeX Gyre Heros Cn (GUST Font License, veja `GUST-FONT-LICENSE.txt`): os originais sem modificações em `source/`, e as cópias WOFF2 pequenas que o site carrega, reduzidas aos caracteres que ele usa e renomeadas \"VWM\" como a licença pede (`MANIFEST-vwm.txt`, feitas pelo `tools/fonts.py`). A fonte Vraki e a arte vêm da pasta `Handouts/source/assets`."
- },
- "f164e463e3f4": {
-  "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",
-  "t": "`site/js/side-drawer.js` e `site/css/side-drawer.css` — o menu lateral como gaveta em 900px ou menos (um componente reutilizável)"
+ "ecdb70eba369": {
+  "en": "`sw.js` — the service worker that saves the site for offline use (at the top of the site so it covers all of it)",
+  "t": "`sw.js` — o service worker que salva o site para uso offline (na raiz do site para cobrir o site inteiro)"
  },
  "f2de4b10ebd5": {
   "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (worked out from the in-world date or today's real date, or picked by the DM), the Inside Job Heat, faction reputation and a session log.",
   "t": "**Campanha.** A data no mundo, o Humor do Castelo de Bahyum (calculado a partir da data no mundo ou da data real de hoje, ou escolhido pelo Mestre), a Suspeita do Trabalho Interno, a reputação com as facções e um diário de sessões."
  },
- "fe7c0b8f9905": {
-  "en": "`site/js/lang-picker.js` and `site/css/lang-picker.css` — the language list in Settings (a reusable component)",
-  "t": "`site/js/lang-picker.js` e `site/css/lang-picker.css` — a lista de idiomas das Configurações (um componente reutilizável)"
+ "f7ccfbb1983f": {
+  "en": "`public/site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn (GUST Font License, see `GUST-FONT-LICENSE.txt`): small WOFF2 copies, cut down to the characters the site uses and renamed \"VWM\" as the license asks (`MANIFEST-vwm.txt`). The Vraki font and the art come from the `Handouts/source/assets` folder",
+  "t": "`public/site/fonts/` — TeX Gyre Schola e TeX Gyre Heros Cn (GUST Font License, veja `GUST-FONT-LICENSE.txt`): cópias WOFF2 pequenas, reduzidas aos caracteres que o site usa e renomeadas \"VWM\" como a licença pede (`MANIFEST-vwm.txt`). A fonte Vraki e a arte vêm da pasta `Handouts/source/assets`"
+ },
+ "fc7b5fb2948c": {
+  "en": "Every rules and lore page is finished HTML with its own address, title and description, so search engines and AI tools can read it without running any JavaScript. The tools need JavaScript, because they draw what's saved in your browser. These files help too:",
+  "t": "Cada página de regras e de lore é HTML pronto, com endereço, título e descrição próprios, então os buscadores e as ferramentas de IA conseguem lê-la sem rodar nenhum JavaScript. As ferramentas precisam de JavaScript, porque desenham o que está salvo no seu navegador. Estes arquivos também ajudam:"
  },
  "febe621a1e51": {
   "en": "For AI tools and search engines",

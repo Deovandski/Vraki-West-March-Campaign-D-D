@@ -39,10 +39,6 @@
   "en": "**Count the circles** between where the party is and where it's going. Count every circle on the way. A circle next to a town counts for every road that leaves from it, and where two roads share circles (like the two deep blue circles just north of Sanbi), count them on both.",
   "t": "一行がいる場所から行き先までの**サークルを数える**。途中のサークルはすべて数えること。町の隣のサークルは、そこから出るどの道でも数に入る。二本の道がサークルを共有しているところ（サンビのすぐ北にある二つの濃い青のサークルなど）は、両方の道で数える。"
  },
- "16a6265a17b7": {
-  "en": "These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map *is* that map, copied from the lore site on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages and landmarks too; the **Regions** (Forests, Highlands, Lowlands, Open Land, Swamps, Water and Economic); **Fauna, Flora and Beasts** (where each creature and plant of the lore lives, one entry at a time); the **Factions** and **Danger types** layers (who holds each area, where bandits and nature are the danger, and the Hash bands); and the lands past the map's edge (Newland, Whiteland, Woodland and Sunland). Tick them in the map's Layers list.",
-  "t": "この道のサークルは #HusbandOutWorld 公式の道の記録ツールで、その**正しい情報源は世界観サイトの**[インタラクティブ世界地図](https://www.husbandoutworld.com/lore/map/)だ:すべてのサークルの番号(左から右、上から下)、位置と色、そしてすべての道のサークルが、その [world-map.json](https://www.husbandoutworld.com/data/world-map.json) にある。ウェブサイトの旅の地図は、デプロイのたびに世界観サイトからコピーされる*その地図そのもの*で、選んだ道のりが輪で囲まれ、旅したサークルに印が付く。場所、村、名所のほか、**地域**（森林、高地、低地、開けた土地、湿地、水、経済）、**動物・植物・魔獣**（世界観の生き物と植物のすみか、一つずつ）、**派閥**と**危険の種類**のレイヤー（どこを誰が押さえているか、どこで盗賊と自然が危険か、ハッシュバンド）、そして地図の端の先にある土地（ニューランド、ホワイトランド、ウッドランド、サンランド）も載っている。地図のレイヤーの一覧でチェックする。"
- },
  "17a9ed2c5d2b": {
   "en": "The Plains",
   "t": "平原"
@@ -206,6 +202,10 @@
  "6100cd4dab97": {
   "en": "Woodland",
   "t": "ウッドランド"
+ },
+ "652fb3298bd8": {
+  "en": "These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map is the same map, copied from [Vraki Atlas](https://github.com/Deovandski/vraki-atlas) on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages and landmarks too; the **Regions** (Forests, Highlands, Lowlands, Open Land, Swamps, Water and Economic); **Fauna, Flora and Beasts** (where each creature and plant of the lore lives, one entry at a time); the **Factions** and **Danger types** layers (who holds each area, where bandits and nature are the danger, and the Hash bands); and the lands past the map's edge (Newland, Whiteland, Woodland and Sunland). Tick them in the map's Layers list.",
+  "t": "この道のサークルは #HusbandOutWorld 公式の道の記録ツールで、その**正しい情報源は世界観サイトの**[インタラクティブ世界地図](https://www.husbandoutworld.com/lore/map/)だ:すべてのサークルの番号(左から右、上から下)、位置と色、そしてすべての道のサークルが、その [world-map.json](https://www.husbandoutworld.com/data/world-map.json) にある。ウェブサイトの旅の地図は、デプロイのたびに[Vraki Atlas](https://github.com/Deovandski/vraki-atlas)からコピーされる同じ地図で、選んだ道のりが輪で囲まれ、旅したサークルに印が付く。場所、村、名所のほか、**地域**（森林、高地、低地、開けた土地、湿地、水、経済）、**動物・植物・魔獣**（世界観の生き物と植物のすみか、一つずつ）、**派閥**と**危険の種類**のレイヤー（どこを誰が押さえているか、どこで盗賊と自然が危険か、ハッシュバンド）、そして地図の端の先にある土地（ニューランド、ホワイトランド、ウッドランド、サンランド）も載っている。地図のレイヤーの一覧でチェックする。"
  },
  "65a4a40f7bca": {
   "en": "Cruro Swamps & Sanbi Coast",

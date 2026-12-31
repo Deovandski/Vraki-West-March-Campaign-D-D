@@ -39,10 +39,6 @@
   "en": "**Count the circles** between where the party is and where it's going. Count every circle on the way. A circle next to a town counts for every road that leaves from it, and where two roads share circles (like the two deep blue circles just north of Sanbi), count them on both.",
   "t": "**数一数**队伍所在地和目的地之间的圈。路上的每个圈都要数。城镇旁边的圈对从那里出发的每条路都算数；两条路共用圈的地方（比如桑比正北的那两个深蓝色圈），两条路都要算上。"
  },
- "16a6265a17b7": {
-  "en": "These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map *is* that map, copied from the lore site on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages and landmarks too; the **Regions** (Forests, Highlands, Lowlands, Open Land, Swamps, Water and Economic); **Fauna, Flora and Beasts** (where each creature and plant of the lore lives, one entry at a time); the **Factions** and **Danger types** layers (who holds each area, where bandits and nature are the danger, and the Hash bands); and the lands past the map's edge (Newland, Whiteland, Woodland and Sunland). Tick them in the map's Layers list.",
-  "t": "这些道路圈是 #HusbandOutWorld 官方的道路记录工具，它们的**权威来源是世界观网站的**[互动世界地图](https://www.husbandoutworld.com/lore/map/)：每个圈的编号（从左到右、从上到下）、位置和颜色，以及每条道路的圈，都在它的 [world-map.json](https://www.husbandoutworld.com/data/world-map.json) 里。网站的旅行地图*就是*那张地图，每次部署时从世界观网站复制过来，你选的路线会被圈出，你走过的圈会被标记。上面也有地点、村庄和地标；**区域**（森林、高地、低地、开阔地、沼泽、水域和经济区）；**动物、植物与魔兽**（世界观里每种生物和植物住在哪里，一次看一项）；**派系**和**危险类型**图层（谁把持着各个地区、哪里有强盗和自然的危险，以及哈什等级）；还有地图边缘之外的土地（纽兰、怀特兰、伍德兰和桑兰）。在地图的图层列表里勾选它们。"
- },
  "17a9ed2c5d2b": {
   "en": "The Plains",
   "t": "平原"
@@ -206,6 +202,10 @@
  "6100cd4dab97": {
   "en": "Woodland",
   "t": "伍德兰"
+ },
+ "652fb3298bd8": {
+  "en": "These road circles are the official road tracking tool for #HusbandOutWorld, and their **source of truth is the lore site's** [Interactive World Map](https://www.husbandoutworld.com/lore/map/): every circle's number (left to right, top to bottom), place and colour, and every road's circles, are in its [world-map.json](https://www.husbandoutworld.com/data/world-map.json). The website's travel map is the same map, copied from [Vraki Atlas](https://github.com/Deovandski/vraki-atlas) on every deploy, with the route you pick ringed and the circles you've traveled marked. It has the places, villages and landmarks too; the **Regions** (Forests, Highlands, Lowlands, Open Land, Swamps, Water and Economic); **Fauna, Flora and Beasts** (where each creature and plant of the lore lives, one entry at a time); the **Factions** and **Danger types** layers (who holds each area, where bandits and nature are the danger, and the Hash bands); and the lands past the map's edge (Newland, Whiteland, Woodland and Sunland). Tick them in the map's Layers list.",
+  "t": "这些道路圈是 #HusbandOutWorld 官方的道路记录工具，它们的**权威来源是世界观网站的**[互动世界地图](https://www.husbandoutworld.com/lore/map/)：每个圈的编号（从左到右、从上到下）、位置和颜色，以及每条道路的圈，都在它的 [world-map.json](https://www.husbandoutworld.com/data/world-map.json) 里。网站的旅行地图就是同一张地图，每次部署时从[Vraki Atlas](https://github.com/Deovandski/vraki-atlas)复制过来，你选的路线会被圈出，你走过的圈会被标记。上面也有地点、村庄和地标；**区域**（森林、高地、低地、开阔地、沼泽、水域和经济区）；**动物、植物与魔兽**（世界观里每种生物和植物住在哪里，一次看一项）；**派系**和**危险类型**图层（谁把持着各个地区、哪里有强盗和自然的危险，以及哈什等级）；还有地图边缘之外的土地（纽兰、怀特兰、伍德兰和桑兰）。在地图的图层列表里勾选它们。"
  },
  "65a4a40f7bca": {
   "en": "Cruro Swamps & Sanbi Coast",

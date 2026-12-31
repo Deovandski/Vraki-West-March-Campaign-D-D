@@ -107,6 +107,10 @@
   "en": "News/quest postings: 1 pearl (general), 1 amethyst (local warning/quest), 1 aquamarine (kingdom alert), 1 sapphire (emergency)",
   "t": "Publicar notícias/missões: 1 pearl (geral), 1 amethyst (aviso local/missão), 1 aquamarine (alerta do reino), 1 sapphire (emergência)"
  },
+ "68d5c0c3bef2": {
+  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again. Wingas leave once a day, at Sunnulow, and follow the roads and the coast, never the open ocean or the open desert. It flies only between embassies, and to One Way Camp in Hifuna: a letter to any other place waits at the nearest embassy town until somebody picks it up",
+  "t": "Correio winga para qualquer embaixada: **1 pearl** (tamanho de cartão-postal, peso máximo de 4 bolas pearl); ele voa dois círculos de estrada por dia (arredondando os dias para cima, nunca menos de um), e a resposta leva o mesmo tempo de novo. Os Wingas partem uma vez por dia, no Sunnulow, e seguem as estradas e a costa, nunca o oceano aberto nem o deserto aberto. Ele voa só entre embaixadas, e até o Acampamento Mão Única, em Hifuna: uma carta para qualquer outro lugar espera na cidade com embaixada mais próxima até alguém buscar"
+ },
  "6a17f305cd94": {
   "en": "**Food highlights** — see Daily Life for each city's signature dishes and prices.",
   "t": "**Destaques da comida** — veja Vida cotidiana para os pratos típicos e preços de cada cidade."
@@ -234,10 +238,6 @@
  "e1851a410692": {
   "en": "**Another shark** may take the debt over at a discount. Do that a few times and the sharks start to talk: it all becomes one debt that any of them collects.",
   "t": "**Outro agiota** pode assumir a dívida com desconto. Faça isso algumas vezes e os agiotas começam a conversar: tudo vira uma dívida só, que qualquer um deles cobra."
- },
- "edb20f88cbfb": {
-  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again. It flies only between embassies: a letter to a place without one waits at the nearest embassy town until somebody picks it up",
-  "t": "Correio winga para qualquer embaixada: **1 pearl** (tamanho de cartão-postal, peso máximo de 4 bolas pearl); ele voa dois círculos de estrada por dia (arredondando os dias para cima, nunca menos de um), e a resposta leva o mesmo tempo de novo. Ele voa só entre embaixadas: uma carta para um lugar sem embaixada espera na cidade com embaixada mais próxima até alguém buscar"
  },
  "eef38c7fb2a7": {
   "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, and make it sound like no problem: 100 to 500 pearls, due in 30 days, at 4% a day around Sanbi, 4.5% around Tolerideme, 5% around Freeish and 5.5% around Gandew. It compounds. The debt is paid to a shark in the region it was taken in.",
