@@ -23,7 +23,7 @@ const current = (href: string) => (href === here ? "page" : undefined);
       <ul>
         {toolList.map((t) => <li data-only={t.only}><a href={t.href} aria-current={current(t.href)}>{t.title}</a></li>)}
         <!-- Sound-Alike (#60): the series' site where you type something and hear it in a character's voice. -->
-        <li data-only="dm"><a class="nav-ext" href="https://deovandski.github.io/HusbandOutWorld-SoundAlike/" target="_blank" rel="noopener" title={__("Type something and hear it in a #HusbandOutWorld character's voice (opens the HusbandOutWorld Sound-Alike site)")}>{__("Character voices (Sound-Alike)")}</a></li>
+        <li data-only="dm"><a class="nav-ext" href="https://soundalike.husbandoutworld.com/" target="_blank" rel="noopener" title={__("Type something and hear it in a #HusbandOutWorld character's voice (opens the HusbandOutWorld Sound-Alike site)")}>{__("Character voices (Sound-Alike)")}</a></li>
       </ul>
     </section>
     {sections.map((g) => (
@@ -37,7 +37,7 @@ const current = (href: string) => (href === here ? "page" : undefined);
     ))}
     <p class="nav-foot">
       <a href={REPO} target="_blank" rel="noopener">{__("The repo on GitHub")}</a><br>
-      <a href="https://deovandski.github.io/vraki-windows/" target="_blank" rel="noopener">{__("Vraki, where the script started")}</a>
+      <a href="https://vraki.husbandoutworld.com/" target="_blank" rel="noopener">{__("Vraki, where the script started")}</a>
     </p>
   </div>
 </nav>

@@ -1,7 +1,7 @@
 /* Copies the world map and the trip planner that every website of the project shares into data/vraki/, for the travel map
    page (src/scripts/map.js).
 
-     node tools/shared-map.js                      from https://deovandski.github.io/vraki-atlas/
+     node tools/shared-map.js                      from https://atlas.husbandoutworld.com/
      node tools/shared-map.js <address or folder>  from somewhere else, like a local build of Vraki Atlas (<its _site>)
 
    They are Vraki Atlas's own map and planner (Deovandski/vraki-atlas, src/shared-map/), made into files at each of its
@@ -25,7 +25,7 @@ const LEFT_OUT = ["map/example.html", "map/index.json"];
 const SAFE = /^(map|data)\/[A-Za-z0-9_/-]+\.(js|json|webp)$/;
 const MOST = 5e6, AT_ONCE = 8;
 const OUT = path.resolve(import.meta.dirname, "..", "data", "vraki");
-const FROM = (process.argv[2] || "https://deovandski.github.io/vraki-atlas/").replace(/\/*$/, "/");
+const FROM = (process.argv[2] || "https://atlas.husbandoutworld.com/").replace(/\/*$/, "/");
 
 // A file's bytes, from a folder or an address (three tries).
 async function get(file) {

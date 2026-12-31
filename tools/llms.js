@@ -112,7 +112,7 @@ index.push(
   "",
   "- [#HusbandOutWorld](https://www.husbandoutworld.com/llms.txt): the light novel series this campaign is set in",
   "- [#HusbandOutWorld on GitHub](https://github.com/Deovandski/HusbandOutWorld): the novels, the full world lore and every illustration",
-  "- [Vraki](https://deovandski.github.io/vraki-windows/): the world's script, which began as a 2017 Windows app",
+  "- [Vraki](https://vraki.husbandoutworld.com/): the world's script, which began as a 2017 Windows app",
   ""
 );
 

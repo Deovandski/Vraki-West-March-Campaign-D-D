@@ -35,10 +35,6 @@
   "en": "ShrugDeo *(from Deovandski-repo-template)*",
   "t": "ShrugDeo *(de Deovandski-repo-template)*"
  },
- "0c5d399fed82": {
-  "en": "**Vraki** is the common tongue of this world, the script it's written in, and the name of this campaign. It started before the novels: in 2017, Deovandski made a small Windows app that reversed, shifted and restructured English until it read like a new language. That project became the writing system of #HusbandOutWorld and the Vraki typeface used on the handouts here. Try the converter in your browser, download the typeface and read how it began at **[Vraki, the starter project](https://deovandski.github.io/vraki-windows/)**.",
-  "t": "**Vraki** es la lengua común de este mundo, la escritura en que se escribe y el nombre de esta campaña. Empezó antes que las novelas: en 2017, Deovandski hizo una pequeña aplicación de Windows que invertía, desplazaba y reestructuraba el inglés hasta que parecía un idioma nuevo. Ese proyecto se convirtió en el sistema de escritura de #HusbandOutWorld y en la fuente Vraki que se usa en el material de aquí. Prueba el conversor en tu navegador, descarga la fuente y lee cómo empezó en **[Vraki, the starter project](https://deovandski.github.io/vraki-windows/)**."
- },
  "0cdd6742a8e5": {
   "en": "[![The Vraki West March travel map: the world map with coloured circles along the roads and sea lanes between places](Maps/web/west-march-map-2400.jpg)](Maps)",
   "t": "[![El mapa de viaje de la West March de Vraki: el mapa del mundo con círculos de colores a lo largo de los caminos y rutas marítimas entre los lugares](Maps/web/west-march-map-2400.jpg)](Maps)"
@@ -202,6 +198,10 @@
  "681be19e7b17": {
   "en": "Turns every mention of a word or name in part of the page into a link as the page is drawn, including text that scripts add later (a MutationObserver). Leaves links, buttons, code and form fields alone. Set up from data attributes (`data-auto-link`, `data-auto-link-href`, `-new-tab`, `-watch`, `-skip`); no stylesheet needed. Here it links every #HusbandOutWorld to www.husbandoutworld.com, in the reader's language, without touching the Markdown or its translations.",
   "t": "Convierte en enlace cada mención de una palabra o nombre en una parte de la página mientras esta se dibuja, incluido el texto que los scripts añaden después (un MutationObserver). No toca los enlaces, botones, código ni campos de formulario. Se configura con atributos data (`data-auto-link`, `data-auto-link-href`, `-new-tab`, `-watch`, `-skip`); no necesita hoja de estilos. Aquí enlaza cada #HusbandOutWorld a www.husbandoutworld.com, en el idioma del lector, sin tocar el Markdown ni sus traducciones."
+ },
+ "699ccf094d9d": {
+  "en": "**Vraki** is the common tongue of this world, the script it's written in, and the name of this campaign. It started before the novels: in 2017, Deovandski made a small Windows app that reversed, shifted and restructured English until it read like a new language. That project became the writing system of #HusbandOutWorld and the Vraki typeface used on the handouts here. Try the converter in your browser, download the typeface and read how it began at **[Vraki, the starter project](https://vraki.husbandoutworld.com/)**.",
+  "t": "**Vraki** es la lengua común de este mundo, la escritura en que se escribe y el nombre de esta campaña. Empezó antes que las novelas: en 2017, Deovandski hizo una pequeña aplicación de Windows que invertía, desplazaba y reestructuraba el inglés hasta que parecía un idioma nuevo. Ese proyecto se convirtió en el sistema de escritura de #HusbandOutWorld y en la fuente Vraki que se usa en el material de aquí. Prueba el conversor en tu navegador, descarga la fuente y lee cómo empezó en **[Vraki, the starter project](https://vraki.husbandoutworld.com/)**."
  },
  "6a00c4549f0b": {
   "en": "This repo is a West Marches style D&D 5e campaign set in the world of the #HusbandOutWorld series. The World Lore summary and the DM files reveal secrets of the world, including some from unreleased story notes.",
