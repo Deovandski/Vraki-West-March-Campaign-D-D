@@ -11,10 +11,11 @@ One folder per language (`zh`, `ja`, `pt`, `es`, `ar`, `ko`), each with:
 | File | What it holds |
 |---|---|
 | `meta.json` | The language's name in its own script, the `<html lang>` tag, the direction (`rtl` for Arabic), the locale for dates and numbers, `"units": "metric"` if the site should start in meters and kilometers for this language (leave it out for feet and miles), and the AI-translation banner |
-| `glossary.json` | One spelling for every name and game term, and the 5e terms (shared with HusbandOutWorld's glossaries) |
 | `ui.json` | The site's own text: menus, buttons, tools |
 | `<page path>.json` | One file per Markdown page, e.g. `World Lore/06 - Races.md.json` |
 | `Handouts/source/handouts.html.json` | The printable handouts |
+
+How each name and game term is spelled, the 5e terms, and the rules for translating are the same for every project of #HusbandOutWorld, so they aren't in this folder: they are in [Vraki Atlas](https://github.com/Deovandski/vraki-atlas/tree/main/translations), and [its Translations page](https://atlas.husbandoutworld.com/translations/) shows them. A new name or a changed spelling is a pull request there.
 
 Each file maps a short hash of an English piece (a heading, a paragraph, a list item, a table cell, or a label) to its translation:
 
@@ -26,8 +27,8 @@ Because the key is a hash of the English, English that doesn't change is never t
 
 ## How the translations were written
 
-- **Names are written by sound** in Chinese, Japanese, Korean and Arabic, following the HusbandOutWorld glossaries: creatures, places, factions, guilds, ranks, coins, nari gels and soul-energy spells (Body RESTORE is ボディ・リストア, 博迪里斯托尔, 보디 리스토어, بودي ريستور). Portuguese and Spanish keep the English names, ranks, coins and gel names ("30 pearls", "Nari Refresher").
-- **"Balls"**, the money, keeps its double meaning: it's each language's word for balls, as the HusbandOutWorld glossaries spell it (bolas, ボール, 球, 볼, كرات). The faction Beer Balls keeps its name.
+- **Names are written by sound** in Chinese, Japanese, Korean and Arabic, following Vraki Atlas's glossaries: creatures, places, factions, guilds, ranks, coins, nari gels and soul-energy spells (Body RESTORE is ボディ・リストア, 博迪里斯托尔, 보디 리스토어, بودي ريستور). Portuguese and Spanish keep the English names, ranks, coins and gel names ("30 pearls", "Nari Refresher").
+- **"Balls"**, the money, keeps its double meaning: it's each language's word for balls, as the glossaries spell it (bolas, ボール, 球, 볼, كرات). The faction Beer Balls keeps its name.
 - **D&D terms** use each language's official 5e wording (skills, conditions, damage types, classes, spells); the list is the `dnd5e` part of each glossary.
 - **Kept as they are:** numbers, dice (2d6+3), AC, HP, DC, CR, SP and SE, links, code, and the Vraki-script lines on the handouts. Distances stay in feet and miles, as in the English (`30 ft` → `30フィート`, `30 pies`): the site turns them into meters and kilometers when the reader picks that (`src/scripts/units.js`, which knows how each language writes feet, miles and inches). `LICENSE.md` stays in English, because the English is the legal text.
 - When a character's gender isn't known, Portuguese and Spanish use wording that works for anyone.
@@ -42,7 +43,7 @@ Because the key is a hash of the English, English that doesn't change is never t
 | `node tools/i18n.js todo --lang ja [--file "World Lore/06"] [--max-words 4000] --out work.json` | Writes what still needs translating and prints it as a numbered list |
 | `node tools/i18n.js apply --lang ja --work work.json ja.json` | Saves translations written as `{"1": "…", "2": "…"}` (⏎ marks a line break inside a piece) |
 | `node tools/i18n.js names --work work.json` | The glossary spelling of every name in a work file, and the names that have none yet |
-| `node tools/i18n.js addnames new.json` | Adds `{"ja": {"Name": "…"}, …}` to the glossaries |
+| `node tools/glossary.js` | Takes the glossaries and the rules from Vraki Atlas into `i18n/.cache/atlas/` (not kept in the repo) |
 | `node tools/i18n.js prune` | Drops translations whose English is gone |
 | `node tools/i18n.js build` | Writes `site/i18n/`, the files the site loads (not kept in the repo) |
 | `node tools/i18n.js report` | A Markdown summary for CI |
@@ -59,4 +60,4 @@ CI never blocks on translations: the **Translations** workflow reports the numbe
 
 ## Adding a language
 
-Ask on [issue #7](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/issues/7). To add one yourself: add its code to `LANGS` in `tools/i18n.js`, create `i18n/<code>/meta.json` and `glossary.json` (copy another language's and change them), then translate with `todo` and `apply`. The site offers a language as soon as it has any translations, and picks it automatically for readers whose browser asks for it once it's 90% done.
+Ask on [issue #7](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/issues/7). To add one yourself: add its code to `LANGS` in `tools/i18n.js`, in `tools/glossary.js` too, create `i18n/<code>/meta.json` (copy another language's and change it), make sure Vraki Atlas has a glossary for it, then translate with `todo` and `apply`. The site offers a language as soon as it has any translations, and picks it automatically for readers whose browser asks for it once it's 90% done.
