@@ -1,6 +1,6 @@
 # The website
 
-The repo doubles as a website on GitHub Pages: **https://deovandski.github.io/Vraki-West-March-Campaign-D-D/**
+The repo doubles as a website on GitHub Pages: **https://westmarch.husbandoutworld.com/**
 
 It's built with [Astro](https://astro.build/) from the same Markdown files you see in the repo, so there's nothing to keep in sync by hand: edit a rule, push, and the site shows the change. Every page has an address of its own, in every language (`/lore/races/`, `/ja/lore/races/`). Links from before, with a `#/` in them, still open the right page.
 
@@ -64,7 +64,7 @@ Every rules and lore page is finished HTML with its own address, title and descr
 
 Every page links them in its head and its footer.
 
-**Once, by hand:** submit `https://deovandski.github.io/Vraki-West-March-Campaign-D-D/sitemap.xml` in [Bing Webmaster Tools](https://www.bing.com/webmasters) and [Google Search Console](https://search.google.com/search-console). A project site can't name its sitemap in a `robots.txt`, because that file only counts at the top of `deovandski.github.io`.
+**Once, by hand:** submit `https://westmarch.husbandoutworld.com/sitemap.xml` in [Bing Webmaster Tools](https://www.bing.com/webmasters) and [Google Search Console](https://search.google.com/search-console). The site's `robots.txt` names it too, for the others.
 
 ## Running it on your computer
 You need [Node](https://nodejs.org/) 22 or newer. In the repo folder:

@@ -99,6 +99,10 @@
   "en": "Monetized videos, streams and social media posts about the series are welcome, and so are streams and 3D prints made from the source files: just credit us. Any other commercial use needs approval first. See [Permissions beyond the license](LICENSE.md#permissions-beyond-the-license).",
   "t": "欢迎发布关于这个系列的盈利视频、直播和社交媒体帖子，也欢迎用源文件做的直播和3D打印：只要注明出处即可。其他任何商业用途都需要事先获得许可。见[Permissions beyond the license](LICENSE.md#permissions-beyond-the-license)。"
  },
+ "363096c22fc8": {
+  "en": "Read everything and use the table tools at **[westmarch.husbandoutworld.com](https://westmarch.husbandoutworld.com/)**. It has a Player section and a DM section, search across the rules and lore, a dice tray, calculators, the travel map with zoom and a \"how far is it?\" route finder, a travel planner that counts the circles for you and lays out each trip circle by circle and shift by shift (with events, fights and HP), party and campaign trackers, and save files you can download and load again. It installs as an app on your phone and works offline at the table. [How the website works](site/README.md).",
+  "t": "在 **[westmarch.husbandoutworld.com](https://westmarch.husbandoutworld.com/)** 阅读所有内容并使用跑团工具。那里有玩家区和DM区、规则与设定搜索、骰盘、计算器、可缩放的旅行地图和“有多远？”路线查询、帮你数圈并把每趟旅程按圈、按时段排出来的旅行计划（含事件、战斗和HP）、队伍和战役记录，以及可以下载并重新载入的存档。它可以作为应用安装到手机上，在跑团时离线使用。[网站如何运作](site/README.md)。"
+ },
  "37cea368e0fe": {
   "en": "Settings (⚙) › App, in the installed app",
   "t": "设置（⚙）› 应用，在已安装的应用里"
@@ -230,10 +234,6 @@
  "763a23d69043": {
   "en": "Units",
   "t": "Units"
- },
- "773391089b63": {
-  "en": "Read everything and use the table tools at **[deovandski.github.io/Vraki-West-March-Campaign-D-D](https://deovandski.github.io/Vraki-West-March-Campaign-D-D/)**. It has a Player section and a DM section, search across the rules and lore, a dice tray, calculators, the travel map with zoom and a \"how far is it?\" route finder, a travel planner that counts the circles for you and lays out each trip circle by circle and shift by shift (with events, fights and HP), party and campaign trackers, and save files you can download and load again. It installs as an app on your phone and works offline at the table. [How the website works](site/README.md).",
-  "t": "在 **[deovandski.github.io/Vraki-West-March-Campaign-D-D](https://deovandski.github.io/Vraki-West-March-Campaign-D-D/)** 阅读所有内容并使用跑团工具。那里有玩家区和DM区、规则与设定搜索、骰盘、计算器、可缩放的旅行地图和“有多远？”路线查询、帮你数圈并把每趟旅程按圈、按时段排出来的旅行计划（含事件、战斗和HP）、队伍和战役记录，以及可以下载并重新载入的存档。它可以作为应用安装到手机上，在跑团时离线使用。[网站如何运作](site/README.md)。"
  },
  "77920fb913b0": {
   "en": "[Maps](Maps)",

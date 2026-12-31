@@ -14,7 +14,7 @@ import fs from "node:fs";
 import path from "node:path";
 import * as i18n from "./i18n.js";
 import * as P from "../src/lib/parse.js";
-import { groups } from "../src/lib/pages.js";
+import { groups, SITE } from "../src/lib/pages.js";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const OUT = path.resolve(process.argv[2] || path.join(ROOT, "dist"));
@@ -85,7 +85,7 @@ const byType = {};
 })(OUT);
 const sw = (fs.readFileSync(path.join(fs.existsSync(path.join(OUT, "sw.js")) ? OUT : ROOT, "sw.js"), "utf8").match(/const VERSION = '([^']+)'/) || [])[1] || null;
 const site = {
-  url: "https://deovandski.github.io/Vraki-West-March-Campaign-D-D",
+  url: SITE.replace(/\/$/, ""),
   pages: lang.english.pages,
   languages: lang.languages.length + 1,
   files, bytes,
