@@ -12,7 +12,7 @@
                                            translate it with __(label) where it's shown
      tx(english)                           a piece of the Markdown (a heading, paragraph, list item or table
                                            cell), from the page translations; English if there's none yet
-     term("Bagarisa")                      a name or game term, from i18n/<lang>/glossary.json
+     term("Bagarisa")                      a name or game term, from Vraki Atlas's glossary (tools/glossary.js)
      translateMd(md)                       a whole Markdown page, segment by segment
    pack is what tools/i18n.js writes into site/i18n/<lang>.js: { lang, meta, ui, names }; without one it's English.
    docs is the page translations (hash -> Markdown), or loadDocs() is given to fetch them the first time they're needed.

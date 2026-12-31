@@ -79,6 +79,10 @@ jobs:
         # Warns and never fails: without them the travel map page doesn't offer City views.
         run: node tools/city-views.js
 
+      - name: Take the glossaries from Vraki Atlas (how each name is spelled in each language, for every project)
+        # Fails the deploy: without them the names would be in English in the middle of a translated page.
+        run: node tools/glossary.js
+
       - name: Install
         run: npm ci
 

@@ -8,10 +8,10 @@
     "node": ">=22.23.4"
   },
   "scripts": {
-    "dev": "astro dev",
+    "dev": "node tools/glossary.js --if-missing && astro dev",
     "check": "astro sync && tsc --noEmit --runExternalCode",
     "test": "node tools/check-site.js dist",
-    "build": "node tools/i18n.js build && astro build && node tools/llms.js",
+    "build": "node tools/glossary.js --if-missing && node tools/i18n.js build && astro build && node tools/llms.js",
     "preview": "astro preview",
     "perf": "node tools/perf-budget.ts",
     "i18n": "node tools/i18n.js"

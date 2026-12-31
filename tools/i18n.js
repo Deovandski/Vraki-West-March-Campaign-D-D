@@ -12,10 +12,12 @@
 
    Store (i18n/<lang>/)
      meta.json                 language name, <html lang>, direction, locale, the AI-translation banner
-     glossary.json             names and game terms, one spelling each (shared with HusbandOutWorld)
      ui.json                   the site's own text            {"<hash>": {"en": "…", "t": "…"}}
      <page path>.json          one file per Markdown page, e.g. "World Lore/06 - Races.md.json"
      Handouts/source/handouts.html.json
+
+   How names and game terms are spelled, and the rules every project shares, are Vraki Atlas's: tools/glossary.js copies them
+   into i18n/.cache/atlas/.
 
    Commands
      node tools/i18n.js status [--lang ja]          how much is translated, per language and part
@@ -29,7 +31,6 @@
                                                     translate into {"1": "…", "2": "…"} (⏎ = line break) and
      node tools/i18n.js apply --lang ja --work work.json ja.json
      node tools/i18n.js names --work work.json      the glossary spellings of the names in a work file
-     node tools/i18n.js addnames new.json           adds {"ja": {"Name": "…"}, …} to the glossaries
      node tools/i18n.js prune                       drops translations whose English is gone
      node tools/i18n.js build [outDir]              writes site/i18n/<lang>.js (interface text and names),
                                                     site/i18n/<lang>.docs.js (pages and handouts) and
@@ -115,7 +116,7 @@ function loadAll(lang) {
     for (const n of fs.readdirSync(dir)) {
       const f = path.join(dir, n);
       if (fs.statSync(f).isDirectory()) { if (n !== ".cache") walk(f); continue; }
-      if (!/\.json$/.test(n) || /^(meta|glossary)\.json$/.test(n) && dir === path.join(STORE, lang)) continue;
+      if (!/\.json$/.test(n) || /^meta\.json$/.test(n) && dir === path.join(STORE, lang)) continue;
       const o = readJson(f, {});
       Object.entries(o).forEach(([h, v]) => { if (v && v.t) out[h] = v.t; });
     }
@@ -274,7 +275,7 @@ function prune() {
         const f = path.join(dir, n);
         if (fs.statSync(f).isDirectory()) { walk(f); continue; }
         const rel = path.relative(path.join(STORE, lang), f).split(path.sep).join("/");
-        if (/^(meta|glossary)\.json$/.test(rel) || !/\.json$/.test(rel)) continue;
+        if (/^meta\.json$/.test(rel) || !/\.json$/.test(rel)) continue;
         const keep = live[rel];
         const o = readJson(f, {});
         const next = keep ? Object.fromEntries(Object.entries(o).filter(([h]) => keep.has(h))) : {};
@@ -290,7 +291,7 @@ function prune() {
 
 // The glossary spellings of the names and terms that appear in a work file, for the languages that
 // write names by sound (so a name is always spelled the same). Also lists capitalised words with no
-// entry yet: add them with `addnames` the first time they're translated.
+// entry yet: add them in Vraki Atlas the first time they're translated (npm run translations -- --add there).
 function names(o) {
   const work = readJson(path.resolve(o.work || o._[0]), null);
   if (!work) throw new Error("--work work.json");
@@ -311,25 +312,22 @@ function names(o) {
   if (cand.size) console.log("\nNo entry yet: " + [...cand.entries()].sort((a, b) => b[1] - a[1]).map(([w, n]) => w + (n > 1 ? "×" + n : "")).join(", "));
 }
 
-// Adds names to each language's glossary ("campaign"): {"ja": {"Name": "…"}, "zh": {…}}
-function addnames(o) {
-  const data = readJson(path.resolve(o._[0]), {});
-  Object.entries(data).forEach(([lang, m]) => {
-    const f = storePath(lang, "glossary.json");
-    const g = readJson(f, {});
-    g.campaign = Object.assign(g.campaign || {}, m);
-    g.campaign = Object.fromEntries(Object.entries(g.campaign).sort((a, b) => a[0].localeCompare(b[0])));
-    writeJson(f, g);
-  });
-  console.log("Added " + Object.values(data).reduce((a, m) => a + Object.keys(m).length, 0) + " glossary entries.");
+// How each name and term is spelled in a language, from Vraki Atlas's glossary (tools/glossary.js copies it).
+// Later lists win. The names of a question that is still open for this site (issue #161: places made of plain words, in
+// Portuguese and Spanish) stay in English until it is answered: then it leaves questions.json, and they are translated.
+function shared(file) {
+  const f = path.join(STORE, ".cache", "atlas", file);
+  if (!fs.existsSync(f)) throw new Error("The glossaries aren't here yet: node tools/glossary.js takes them from Vraki Atlas.");
+  return readJson(f, {});
 }
-
 function glossaryNames(lang) {
-  const g = readJson(storePath(lang, "glossary.json"), {});
-  const out = {};
-  [g.terms, g.names, g.campaign].forEach((m) => Object.entries(m || {}).forEach(([k, v]) => { if (typeof v === "string" && !/->|\(|;/.test(v)) out[k] = v; }));
-  (g.keep_as_is || []).forEach((k) => { out[k] = k; });
-  return out;
+  const g = shared(`glossary/${lang}.json`), rules = shared("rules.json");
+  const open = shared("questions.json").questions.find((q) => q.id === "campaign-place-names" && q.languages.includes(lang));
+  const own = rules.projects.find((x) => x.id === "campaign") || {};
+  const words = Object.assign({}, g.landmarks, g.terms, g.projects.websites, g.projects["campaign-parts"], g.names, g.projects.campaign);
+  ((open || {}).names || []).forEach((k) => { delete words[k]; });
+  [...rules.keep_as_is, ...(own.keep_as_is || []), ...(g.keep_as_is || [])].forEach((k) => { words[k] = k; });
+  return words;
 }
 
 // One language's words for the site: what create() in src/lib/i18n.js takes. The build's pages use it (src/lib/words.js),
@@ -410,6 +408,6 @@ if (process.argv[1] && path.resolve(process.argv[1]) === FILE) {
   const cmd = process.argv[2];
   const o = args();
   try {
-    ({ status, todo, apply, prune, build, report, names, addnames }[cmd] || (() => { console.log(fs.readFileSync(FILE, "utf8").split("*/")[0]); }))(o);
+    ({ status, todo, apply, prune, build, report, names }[cmd] || (() => { console.log(fs.readFileSync(FILE, "utf8").split("*/")[0]); }))(o);
   } catch (e) { console.error(e.message); process.exit(cmd === "report" ? 0 : 1); }
 }
