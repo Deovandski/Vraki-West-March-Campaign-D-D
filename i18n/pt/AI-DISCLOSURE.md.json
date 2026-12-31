@@ -87,10 +87,6 @@
   "en": "[Stat Blocks/Beasts](D&D%20Campaign/Stat%20Blocks/Beasts.md), [Fauna](D&D%20Campaign/Stat%20Blocks/Fauna.md)",
   "t": "[Fichas de estatísticas/Feras](D&D%20Campaign/Stat%20Blocks/Beasts.md), [Fauna](D&D%20Campaign/Stat%20Blocks/Fauna.md)"
  },
- "2fe50f5a3857": {
-  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: [marked](https://github.com/markedjs/marked) (MIT License) and the TeX Gyre Schola and Heros Cn fonts (GUST Font License). The travel map's Interactive World Map and the Time Keeper pocket watch come from the HusbandOutWorld website as they are (copied at each deploy, not changed here); the Time Keeper's picture is the series' own (human art). The city views come from that website as they are too: Deovandski's city sketches and map, with layouts and pixel pictures drafted by the AI in Vraki Atlas for him to correct.",
-  "t": "Lê os arquivos Markdown deste repositório como estão. Os ícones do aplicativo são o emblema de Forway (arte humana), redimensionado e posto sobre o verde do site; os ícones de atalho são recortes do mapa de viagem e do material do quadro de missões. Arte de Mitsukiven e Feiourm e a fonte Vraki de Deovandski, reaproveitadas da pasta Handouts (humano). Arquivos de terceiros, sem modificações: [marked](https://github.com/markedjs/marked) (licença MIT) e as fontes TeX Gyre Schola e Heros Cn (GUST Font License). O Mapa-múndi interativo do mapa de viagem e o relógio de bolso Time Keeper vêm do site HusbandOutWorld como são (copiados a cada deploy, sem mudanças aqui); a imagem do Time Keeper é da própria série (arte humana). As vistas das cidades também vêm daquele site como são: os esboços de cidades e o mapa de Deovandski, com layouts e imagens em pixel art rascunhados pela IA no Vraki Atlas para ele corrigir."
- },
  "31ee7617126d": {
   "en": "The short version",
   "t": "A versão curta"
@@ -155,6 +151,10 @@
   "en": "Deovandski's request to match the main repo; the Vraki typeface license (human).",
   "t": "Pedido de Deovandski para igualar o repositório principal; a licença da fonte Vraki (humano)."
  },
+ "6b1627199b98": {
+  "en": "**The world map was drawn by people, and its seasons were made with AI.** Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change the map's own layers, so that it has a spring, a fall, a winter and snowy days, and above all to turn one season into the next. No image model was used, and the original map is unchanged. How and why is in [The Writers' Room](https://www.husbandoutworld.com/writers-room/#seasons).",
+  "t": "**O mapa-múndi foi desenhado por pessoas, e as estações dele foram feitas com IA.** Mitsukiven e Feiourm desenharam o mapa-múndi original. Em cima dele, usou-se IA para mudar as próprias camadas do mapa, para que ele tenha primavera, outono, inverno e dias de neve, e acima de tudo para transformar uma estação na seguinte. Nenhum modelo de imagem foi usado, e o mapa original não mudou. Como e por quê está em [A Sala dos Escritores](https://www.husbandoutworld.com/writers-room/#seasons)."
+ },
  "6b5a4f9d1d96": {
   "en": "[LICENSE.md](LICENSE.md)",
   "t": "[LICENSE.md](LICENSE.md)"
@@ -207,9 +207,9 @@
   "en": "**The translations are AI translations.** The site in Chinese, Japanese, Portuguese, Spanish, Arabic and Korean, and the translated handouts, were translated from the English by Claude. Every translated page says so at the top, with a link back to the English, which stays the original.",
   "t": "**As traduções são traduções de IA.** O site em chinês, japonês, português, espanhol, árabe e coreano, e os materiais traduzidos, foram traduzidos do inglês por Claude. Toda página traduzida diz isso no topo, com um link de volta para o inglês, que continua sendo o original."
  },
- "8f578d438ad2": {
-  "en": "Website ([`index.html`](index.html), [site](site), [`sw.js`](sw.js), `.nojekyll`)",
-  "t": "Site ([`index.html`](index.html), [site](site), [`sw.js`](sw.js), `.nojekyll`)"
+ "92268dc3aa3c": {
+  "en": "Reads this repo's Markdown files as they are. The app icons are the Forway emblem (human art), resized and placed on the site's green; the shortcut icons are crops of the travel map and the quest board handout. Art by Mitsukiven and Feiourm and the Vraki font by Deovandski, reused from the Handouts folder (human). Third-party files, unmodified: the TeX Gyre Schola and Heros Cn fonts (GUST Font License). The site is built with [Astro](https://astro.build/) and [marked](https://github.com/markedjs/marked) (MIT License). The travel map and its trip planner come from Vraki Atlas, and the Time Keeper pocket watch from the HusbandOutWorld website, as they are (copied at each deploy, not changed here); the Time Keeper's picture is the series' own (human art). The city views come from that website as they are too: Deovandski's city sketches and map, with layouts and pixel pictures drafted by the AI in Vraki Atlas for him to correct.",
+  "t": "Lê os arquivos Markdown deste repositório como estão. Os ícones do aplicativo são o emblema de Forway (arte humana), redimensionado e posto sobre o verde do site; os ícones de atalho são recortes do mapa de viagem e do material do quadro de missões. Arte de Mitsukiven e Feiourm e a fonte Vraki de Deovandski, reaproveitadas da pasta Handouts (humano). Arquivos de terceiros, sem modificações: as fontes TeX Gyre Schola e Heros Cn (GUST Font License). O site é construído com [Astro](https://astro.build/) e [marked](https://github.com/markedjs/marked) (licença MIT). O mapa de viagem e o planejador de viagens dele vêm do Vraki Atlas, e o relógio de bolso Time Keeper vem do site HusbandOutWorld, como são (copiados a cada deploy, sem mudanças aqui); a imagem do Time Keeper é da própria série (arte humana). As vistas das cidades também vêm do site HusbandOutWorld como são: os esboços de cidades e o mapa de Deovandski, com layouts e imagens em pixel art rascunhados pela IA no Vraki Atlas para ele corrigir."
  },
  "94b962df00c8": {
   "en": "**Much of the writing is AI-assisted.** The World Lore summaries, most of the West March rules, the new stat blocks, the handouts' text and layout, the website (its code and text), and this page were written by Claude, following Deovandski's direction and the existing lore.",
@@ -270,6 +270,10 @@
  "cf4ddc6a2d4e": {
   "en": "[Adventurers](D&D%20Campaign/Adventurers)",
   "t": "[Aventureiros](D&D%20Campaign/Adventurers)"
+ },
+ "d0025d5c2dd6": {
+  "en": "Website ([src](src), [public](public), [site](site), [`sw.js`](sw.js))",
+  "t": "Site ([src](src), [public](public), [site](site), [`sw.js`](sw.js))"
  },
  "d2c6cc28a537": {
   "en": "**Translated by the AI:** every page except the license, the site's own text and the handouts, into Chinese (Simplified), Japanese, Portuguese (Brazil), Spanish (Spain), Arabic and Korean, and wrote the tools that store, check and build the translations and render the translated handouts. Not reviewed by native speakers yet.",

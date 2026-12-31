@@ -27,13 +27,17 @@
   "en": "Players: read [The World at a Glance](World%20Lore/01%20-%20The%20World%20at%20a%20Glance.md) and [Making an Adventurer](D&D%20Campaign/02%20-%20Making%20an%20Adventurer.md).\nDMs: start with the [DM Guide](D&D%20Campaign/README.md).",
   "t": "プレイヤーは：[世界のあらまし](World%20Lore/01%20-%20The%20World%20at%20a%20Glance.md)と[冒険者の作り方](D&D%20Campaign/02%20-%20Making%20an%20Adventurer.md)を読もう。\nDMは：[DMガイド](D&D%20Campaign/README.md)から始めよう。"
  },
- "08aa70078857": {
-  "en": "[units.js](site/js/units.js), [units.css](site/css/units.css)",
-  "t": "[units.js](site/js/units.js), [units.css](site/css/units.css)"
+ "08667e0b2ddd": {
+  "en": "[install-app.js](src/scripts/install-app.js), [install-app.css](src/styles/install-app.css)",
+  "t": "[install-app.js](src/scripts/install-app.js), [install-app.css](src/styles/install-app.css)"
  },
  "0999be7b0407": {
   "en": "ShrugDeo *(from Deovandski-repo-template)*",
   "t": "ShrugDeo *（Deovandski-repo-templateから）*"
+ },
+ "0cb2eb09b9af": {
+  "en": "A city, kingdom or village seen from above, in a dialog: the picture (zoom and pan, by MapViewer), its spots numbered on it and named in a list, and its ways out, which open the next place. A place can have more than one view (a mountain town from outside and from inside, a lighthouse up close, its embassy cut open, Sanbi Castle floor by floor), picked over the picture or reached through the doors it lists. Floors and rooms are listed with who may go there, and pressing one outlines it. Press a spot in either to find it in the other; the numbers come off for showing the picture at the table; a page can let its reader keep their own pins and notes on it (here, a DM), and they follow their spots when a picture is drawn again; a village that's only a spot in another place's view opens that one; a place with several kinds of picture (pixel art first) gets a menu. Anything with `data-city-view=\"forway\"` opens it. **The views aren't kept here:** they're made in [Vraki Atlas](https://github.com/Deovandski/vraki-atlas), published by the lore site, and copied into `data/city-views/` by [city-views.js](tools/city-views.js) on every deploy.",
+  "t": "都市、王国、村を上から見た姿をダイアログで表示します。絵(MapViewer によるズームと移動)、絵の上に番号が付き一覧に名前が並ぶスポット、次の場所を開く出口があります。一つの場所に複数のビューがあることもあり(外からと中から見た山の町、灯台の近景、断面で見せる大使館、一階ずつ見せるサンビ城)、絵の上で選ぶか、一覧にある扉から入れます。階と部屋は、誰が入れるかと一緒に一覧に並び、押すと絵の上で輪郭が示されます。どちらかでスポットを押すと、もう一方でも見つかります。卓で絵を見せるために番号は消せます。ページによっては、読者が自分のピンとメモを置けます(ここでは DM)。絵が描き直されても、ピンはそのスポットについていきます。別の場所のビューの中の一つのスポットでしかない村は、そのビューを開きます。絵の種類がいくつかある場所(最初はドット絵)にはメニューが出ます。`data-city-view=\"forway\"` を付けた要素なら何でも開けます。**ビューはここでは管理しません:** [Vraki Atlas](https://github.com/Deovandski/vraki-atlas) で作られ、世界観サイトが公開し、デプロイのたびに [city-views.js](tools/city-views.js) が `data/city-views/` にコピーします。"
  },
  "0cdd6742a8e5": {
   "en": "[![The Vraki West March travel map: the world map with coloured circles along the roads and sea lanes between places](Maps/web/west-march-map-2400.jpg)](Maps)",
@@ -47,13 +51,21 @@
   "en": "What is this?",
   "t": "これは何？"
  },
+ "1484a6ab9caa": {
+  "en": "From anywhere on the map to anywhere, with the days and the cost by the World Lore's travel rules, and the way drawn on the map. This site gives it the DM's pace (1, 2 or 3 days a circle). Copied with the map.",
+  "t": "地図のどこからどこへでも、世界観の旅のルールで日数と費用を出し、道のりを地図に描く。このサイトは、DMが決めたペース（1サークルに1日、2日、3日）を渡す。地図と一緒にコピーされる。"
+ },
+ "1552cb0f8644": {
+  "en": "[auto-link.js](src/scripts/auto-link.js)",
+  "t": "[auto-link.js](src/scripts/auto-link.js)"
+ },
+ "17c9016744fc": {
+  "en": "The lore site's calculator for the mood of Bahyum's castle: a real date to a Vraki date to one of five moods. **Not kept here:** the Pages workflow copies `castle-mood.js`, `castle-mood.css` and `castle-mood.html` from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo. [mood.js](src/scripts/mood.js) asks it for the mood on any in-world date or today's real date (`VW.mood.load()`, `.on(date)`, `.today()`); the sign itself isn't shown, because it only shows today's real date.",
+  "t": "バヒュムの城の機嫌を出す、世界観サイトの計算機。現実の日付からヴラキの日付へ、そこから五つの機嫌のどれかへ。**ここには置いていない：** Pages のワークフローがデプロイのたびに、www.husbandoutworld.com から `castle-mood.js`、`castle-mood.css`、`castle-mood.html` を `data/` にコピーする。ここでは決して編集しないこと。必要なことが増えたら、HusbandOutWorld リポジトリに新しいオプションを足す。[mood.js](src/scripts/mood.js) が、世界の日付や現実の今日の日付の機嫌をそれに尋ねる（`VW.mood.load()`、`.on(date)`、`.today()`）。掲示そのものは現実の今日の日付しか示せないので、表示しない。"
+ },
  "19937d6ca5f8": {
   "en": "Time Keeper *(from HusbandOutWorld)*",
   "t": "時計 *（HusbandOutWorldから）*"
- },
- "1cd71ccc7384": {
-  "en": "LayerMap *(from HusbandOutWorld)*",
-  "t": "LayerMap *(HusbandOutWorld から)*"
  },
  "1edf385a3514": {
   "en": "The campaign takes place **in the world** of the light novels, but it is **not tied to their story**. The famous characters exist and might show up as NPCs or rumors, but the West March has its own adventures, set by default in the 1040s A.G.",
@@ -62,14 +74,6 @@
  "20ea0ece43c0": {
   "en": "What is Vraki?",
   "t": "ヴラキとは？"
- },
- "21c6ce0547de": {
-  "en": "The 404 page and a wrong route inside the site (both from [site/js/lost.js](site/js/lost.js))",
-  "t": "404ページと、サイト内の間違った行き先（どちらも[site/js/lost.js](site/js/lost.js)から）"
- },
- "225f3cd49665": {
-  "en": "[site/js/shrug-deo.js](site/js/shrug-deo.js), [site/css/shrug-deo.css](site/css/shrug-deo.css)",
-  "t": "[site/js/shrug-deo.js](site/js/shrug-deo.js)、[site/css/shrug-deo.css](site/css/shrug-deo.css)"
  },
  "25c0110d6a16": {
   "en": "Where do I start?",
@@ -95,6 +99,10 @@
   "en": "Monetized videos, streams and social media posts about the series are welcome, and so are streams and 3D prints made from the source files: just credit us. Any other commercial use needs approval first. See [Permissions beyond the license](LICENSE.md#permissions-beyond-the-license).",
   "t": "シリーズについての収益化された動画、配信、SNSの投稿は歓迎で、元データから作った配信や3Dプリントも歓迎だ：クレジットを入れてくれればいい。それ以外の商用利用は事前に承認が必要。[Permissions beyond the license](LICENSE.md#permissions-beyond-the-license)を参照。"
  },
+ "362dd503de02": {
+  "en": "[map-viewer.js](src/scripts/map-viewer.js), [map-viewer.css](src/styles/map-viewer.css)",
+  "t": "[map-viewer.js](src/scripts/map-viewer.js)、[map-viewer.css](src/styles/map-viewer.css)"
+ },
  "363096c22fc8": {
   "en": "Read everything and use the table tools at **[westmarch.husbandoutworld.com](https://westmarch.husbandoutworld.com/)**. It has a Player section and a DM section, search across the rules and lore, a dice tray, calculators, the travel map with zoom and a \"how far is it?\" route finder, a travel planner that counts the circles for you and lays out each trip circle by circle and shift by shift (with events, fights and HP), party and campaign trackers, and save files you can download and load again. It installs as an app on your phone and works offline at the table. [How the website works](site/README.md).",
   "t": "**[westmarch.husbandoutworld.com](https://westmarch.husbandoutworld.com/)** で、すべてを読み、卓で使うツールを使える。プレイヤー用とDM用のセクション、ルールと設定の検索、ダイストレイ、計算ツール、拡大できる旅の地図と「どのくらい遠い？」ルート検索、サークルを数えて旅をサークルごと・時間帯ごとに並べてくれる旅のプランナー（イベント、戦闘、HP付き）、パーティーとキャンペーンの記録、ダウンロードして読み込み直せるセーブファイルがある。スマホにアプリとしてインストールでき、卓ではオフラインでも動く。[ウェブサイトのしくみ](site/README.md)。"
@@ -102,10 +110,6 @@
  "37cea368e0fe": {
   "en": "Settings (⚙) › App, in the installed app",
   "t": "設定（⚙）› アプリ、インストール済みアプリの中"
- },
- "381c1b4d779c": {
-  "en": "[install-app.js](site/js/install-app.js), [install-app.css](site/css/install-app.css)",
-  "t": "[install-app.js](site/js/install-app.js), [install-app.css](site/css/install-app.css)"
  },
  "399292953438": {
   "en": "[D&D Campaign](D&D%20Campaign)",
@@ -134,10 +138,6 @@
  "41211c3fa4c4": {
   "en": "DM guide, travel by circles, character creation, soul energy rules, nari gels, revival debt, quest board, encounters, the bandits' \"Inside Job\" offer, dangerous places, factions, stat blocks, pre-gens, DM secrets",
   "t": "DMガイド、サークルで旅する、キャラクター作成、魂のエネルギーのルール、ナリジェル、蘇生の借金、依頼掲示板、遭遇、盗賊の「内部の手引き」の持ちかけ、危険な場所、派閥、データ、作成済みキャラクター、DMの秘密"
- },
- "45c2e5aba8f1": {
-  "en": "The lore site's calculator for the mood of Bahyum's castle: a real date to a Vraki date to one of five moods. **Not kept here:** the Pages workflow copies `castle-mood.js`, `castle-mood.css` and `castle-mood.html` from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo. [mood.js](site/js/mood.js) asks it for the mood on any in-world date or today's real date (`VW.mood.load()`, `.on(date)`, `.today()`); the sign itself isn't shown, because it only shows today's real date.",
-  "t": "バヒュムの城の機嫌を出す、世界観サイトの計算機。現実の日付からヴラキの日付へ、そこから五つの機嫌のどれかへ。**ここには置いていない：** Pages のワークフローがデプロイのたびに、www.husbandoutworld.com から `castle-mood.js`、`castle-mood.css`、`castle-mood.html` を `data/` にコピーする。ここでは決して編集しないこと。必要なことが増えたら、HusbandOutWorld リポジトリに新しいオプションを足す。[mood.js](site/js/mood.js) が、世界の日付や現実の今日の日付の機嫌をそれに尋ねる（`VW.mood.load()`、`.on(date)`、`.today()`）。掲示そのものは現実の今日の日付しか示せないので、表示しない。"
  },
  "4d654f0b4c21": {
   "en": "Time, Calendar & Units; Campaign; Travel planner",
@@ -187,10 +187,6 @@
   "en": "Used on",
   "t": "使われている場所"
  },
- "626fb1b1b1ff": {
-  "en": "[castle-mood.js](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/js/castle-mood.js), [castle-mood.css](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/css/castle-mood.css) (in HusbandOutWorld), [mood.js](site/js/mood.js)",
-  "t": "[castle-mood.js](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/js/castle-mood.js)、[castle-mood.css](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/css/castle-mood.css)（HusbandOutWorld 内）、[mood.js](site/js/mood.js)"
- },
  "65130f580db8": {
   "en": "Are you an artist, illustrator, etc?",
   "t": "アーティストやイラストレーターの方？"
@@ -215,6 +211,10 @@
   "en": "Create an issue or feel free to send a PR!",
   "t": "issueを作るか、気軽にPRを送ってほしい！"
  },
+ "7081fcaa8c1d": {
+  "en": "Pixel Deo in his yellow robes and crown hat, shrugging: one inline SVG drawn from the same sprite as every pixel Deo (no image file), crisp at any size. He drops his arms and shrugs again every few seconds, and holds still with reduced motion. `shrugDeo(label)`; theme with `--shrug-width`.",
+  "t": "黄色いローブと王冠の帽子で肩をすくめる、ドット絵のデオ。すべてのドット絵のデオと同じスプライトから描いた一つのインラインSVG（画像ファイルなし）で、どんな大きさでもくっきり見える。数秒ごとに腕を下ろしてまた肩をすくめ、動きを減らす設定ではじっとしている。`shrugDeo(label)`。テーマは`--shrug-width`で設定する。"
+ },
  "71df4c634c8d": {
   "en": "A list of languages to choose from, each written in its own language and script (with `lang` and `dir` set), plus how complete each translation is. Arrow keys move between them. Saves the choice and reloads, or hands it to your own code through a `langpick` event. Set up from data attributes; no libraries. Written after the language menu in HusbandOutWorld's settings.",
   "t": "選べる言語の一覧。それぞれがその言語自身の言葉と文字で書かれ（`lang`と`dir`付き）、各翻訳がどこまでできているかも表示する。矢印キーで移動できる。選んだ言語を保存して再読み込みするか、`langpick`イベントで自分のコードに渡す。データ属性で設定する。ライブラリ不要。HusbandOutWorldの設定にある言語メニューをもとに作った。"
@@ -227,17 +227,21 @@
   "en": "Zoom-and-pan viewer for one big picture: drag, pinch, Ctrl + scroll, keyboard, full screen, and a sharper copy loaded when you zoom in. An optional SVG layer (markers, routes) moves and zooms with the picture. Set up from data attributes; no libraries.",
   "t": "大きな画像1枚のためのズーム&パン表示:ドラッグ、ピンチ、Ctrl + スクロール、キーボード、全画面、ズームするとより鮮明な画像を読み込みます。任意のSVGレイヤー(マーカー、道のり)が画像と一緒に動き、ズームします。データ属性で設定し、ライブラリは不要です。"
  },
- "74ebf599defb": {
-  "en": "A city, kingdom or village seen from above, in a dialog: the picture (zoom and pan, by MapViewer), its spots numbered on it and named in a list, and its ways out, which open the next place. A place can have more than one view (a mountain town from outside and from inside, a lighthouse up close, its embassy cut open, Sanbi Castle floor by floor), picked over the picture or reached through the doors it lists. Floors and rooms are listed with who may go there, and pressing one outlines it. Press a spot in either to find it in the other; the numbers come off for showing the picture at the table; a page can let its reader keep their own pins and notes on it (here, a DM), and they follow their spots when a picture is drawn again; a place with several kinds of picture (pixel art first) gets a menu. Anything with `data-city-view=\"forway\"` opens it. **The views aren't kept here:** they're made in [Vraki Atlas](https://github.com/Deovandski/vraki-atlas), published by the lore site, and copied into `data/city-views/` by [city-views.js](tools/city-views.js) on every deploy.",
-  "t": "都市、王国、村を上から見た姿をダイアログで表示します。絵(MapViewer によるズームと移動)、絵の上に番号が付き一覧に名前が並ぶスポット、次の場所を開く出口があります。一つの場所に複数のビューがあることもあり(外からと中から見た山の町、灯台の近景、断面で見せる大使館、一階ずつ見せるサンビ城)、絵の上で選ぶか、一覧にある扉から入れます。階と部屋は、誰が入れるかと一緒に一覧に並び、押すと絵の上で輪郭が示されます。どちらかでスポットを押すと、もう一方でも見つかります。卓で絵を見せるために番号は消せます。ページによっては、読者が自分のピンとメモを置けます(ここでは DM)。絵が描き直されても、ピンはそのスポットについていきます。絵の種類がいくつかある場所(最初はドット絵)にはメニューが出ます。`data-city-view=\"forway\"` を付けた要素なら何でも開けます。**ビューはここでは管理しません:** [Vraki Atlas](https://github.com/Deovandski/vraki-atlas) で作られ、世界観サイトが公開し、デプロイのたびに [city-views.js](tools/city-views.js) が `data/city-views/` にコピーします。"
- },
  "763a23d69043": {
   "en": "Units",
   "t": "Units"
  },
+ "775c7b5b2d49": {
+  "en": "[shrug-deo.js](src/lib/shrug-deo.js), [shrug-deo.css](src/styles/shrug-deo.css)",
+  "t": "[shrug-deo.js](src/lib/shrug-deo.js), [shrug-deo.css](src/styles/shrug-deo.css)"
+ },
  "77920fb913b0": {
   "en": "[Maps](Maps)",
   "t": "[地図](Maps)"
+ },
+ "7863a28278c5": {
+  "en": "[src/shared-map/](https://github.com/Deovandski/vraki-atlas/tree/main/src/shared-map) (in vraki-atlas)",
+  "t": "[src/shared-map/](https://github.com/Deovandski/vraki-atlas/tree/main/src/shared-map)（vraki-atlas内）"
  },
  "79858384e79d": {
   "en": "A **Share this page** button: the device's share sheet with the page's title and address as it is right now (query and hash included); without one it copies the address and says \"Link copied. Paste it anywhere.\", and if the clipboard is refused it shows the address. Can show only inside the installed app, which has no address bar. Saves and sends nothing. Words from a data attribute, so translations reach it. Ported from Deovandski/Deovandski's SharePage.",
@@ -247,21 +251,17 @@
   "en": "PhotoViewer",
   "t": "PhotoViewer"
  },
+ "800e5f1ab1e5": {
+  "en": "[city-view.js](src/scripts/city-view.js), [city-view.css](src/styles/city-view.css)",
+  "t": "[city-view.js](src/scripts/city-view.js), [city-view.css](src/styles/city-view.css)"
+ },
  "80b07d3b198f": {
   "en": "A complete, self-contained campaign: a summary of the world's lore, rules for running an open-table West March, travel maps, quests, encounters, stat blocks and pre-generated adventurers. You don't need anything from the main #HusbandOutWorld repo to play.",
   "t": "完結した、これだけで遊べるキャンペーン：世界設定のまとめ、誰でも参加できる卓でウェストマーチを回すためのルール、旅の地図、依頼、遭遇、データ、作成済みの冒険者。遊ぶのに#HusbandOutWorldの本体リポジトリのものは何もいらない。"
  },
- "83d70367628f": {
-  "en": "[layer-map.js](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/js/layer-map.js), [layer-map.css](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/css/layer-map.css) (in HusbandOutWorld)",
-  "t": "[layer-map.js](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/js/layer-map.js)、[layer-map.css](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/css/layer-map.css)(HusbandOutWorld 内)"
- },
- "89f6cc559e3e": {
-  "en": "[terminal-screen.js](site/js/terminal-screen.js), [terminal-screen.css](site/css/terminal-screen.css)",
-  "t": "[terminal-screen.js](site/js/terminal-screen.js), [terminal-screen.css](site/css/terminal-screen.css)"
- },
- "9110ed77fe17": {
-  "en": "Pixel Deo in his yellow robes and crown hat, shrugging: one inline SVG drawn from the same sprite as every pixel Deo (no image file), crisp at any size. He drops his arms and shrugs again every few seconds, and holds still with reduced motion. `VW.shrugDeo(label)`; theme with `--shrug-width`.",
-  "t": "黄色いローブと王冠の帽子で肩をすくめる、ドット絵のデオ。すべてのドット絵のデオと同じスプライトから描いた一つのインラインSVG（画像ファイルなし）で、どんな大きさでもくっきり見える。数秒ごとに腕を下ろしてまた肩をすくめ、動きを減らす設定ではじっとしている。`VW.shrugDeo(label)`。テーマは`--shrug-width`で設定する。"
+ "8bb311b74eb3": {
+  "en": "[castle-mood.js](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/js/castle-mood.js), [castle-mood.css](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/css/castle-mood.css) (in HusbandOutWorld), [mood.js](src/scripts/mood.js)",
+  "t": "[castle-mood.js](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/js/castle-mood.js)、[castle-mood.css](https://github.com/Deovandski/HusbandOutWorld/blob/main/site/css/castle-mood.css)（HusbandOutWorld 内）、[mood.js](src/scripts/mood.js)"
  },
  "950f7ced1047": {
   "en": "Settings (⚙) in the top bar; every page and tool; the translated handouts",
@@ -271,9 +271,21 @@
   "en": "Feel free to peruse. If you have any questions, let us know. We’re open for collabs and crossposts!",
   "t": "ご自由に見ていってほしい。質問があれば知らせてほしい。コラボやクロスポストも歓迎だ！"
  },
+ "95f25815b95b": {
+  "en": "The one map that every website of the project shows: layers to switch on and off, road circles with their numbers, places that say what they are, the towns close up, the seasons, zoom. **Not kept here:** [shared-map.js](tools/shared-map.js) copies it from [Vraki Atlas](https://github.com/Deovandski/vraki-atlas) into `data/vraki/` on every deploy. Never edit it here; a new need is a new option in the vraki-atlas repo, so the sites stay the same. This site says which layers are on, drives it through `el.vrakiMap` (`marks()`, `layer()`, `day()`, `snow()`) and the `vraki-map:press` event, and colours it with the `--vraki-map-…` custom properties.",
+  "t": "プロジェクトのすべてのサイトが表示する、ただ一つの地図。オンとオフを切り替えられるレイヤー、番号付きの道のサークル、何であるかを教えてくれる場所、近くから見た町、季節、ズーム。**ここには置いていない：** [shared-map.js](tools/shared-map.js)がデプロイのたびに[Vraki Atlas](https://github.com/Deovandski/vraki-atlas)から`data/vraki/`にコピーする。ここでは決して編集しないこと。新しく必要なものはvraki-atlasリポジトリの新しいオプションにして、どのサイトも同じに保つ。このサイトは、どのレイヤーを表示するかを決め、`el.vrakiMap`（`marks()`、`layer()`、`day()`、`snow()`）と`vraki-map:press`イベントで操作し、`--vraki-map-…`カスタムプロパティで色を付ける。"
+ },
+ "96768cf9663e": {
+  "en": "[pwa.js](src/scripts/pwa.js), [sw.js](sw.js), [manifest](public/site/manifest.webmanifest)",
+  "t": "[pwa.js](src/scripts/pwa.js)、[sw.js](sw.js)、[manifest](public/site/manifest.webmanifest)"
+ },
  "973414ba2732": {
   "en": "Makes a site an installable app that works offline: registers the service worker and runs an \"Install as an app\" button, the iPhone \"Add to Home Screen\" hint, an offline status line and \"save these files for offline\" buttons. Set up from data attributes; pair it with a service worker like [sw.js](sw.js) (adapted from Deovandski/Deovandski).",
   "t": "サイトを、オフラインでも動くインストール可能なアプリにする：サービスワーカーを登録し、「アプリとしてインストール」ボタン、iPhoneの「ホーム画面に追加」の案内、オフライン状態の表示、「これらのファイルをオフライン用に保存」ボタンを動かす。データ属性で設定する。[sw.js](sw.js)のようなサービスワーカーと組み合わせて使う（Deovandski/Deovandskiから流用）。"
+ },
+ "9764662400d1": {
+  "en": "The lore site's pocket watch that tells the time in half timehunks: pressing it opens the Time Keeper's dial with the half timehunk it is right now lit up (by the device's clock), and the list of all sixteen. **Not kept here:** the Pages workflow copies `time-keeper.js`, `time-keeper.css` and the finished watch (`time-keeper.html`, and `time-keeper.<lang>.html` for zh, ja, pt, es, ar and ko) from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo. [watch.js](src/scripts/watch.js) loads it once and moves it into the page's `data-watch-slot` (the component allows one per page, and the tools draw their page again after a change), turns the half timehunk names on the Time page into buttons (`data-time-keeper=\"Monnalow\"`), and gives the travel planner's shifts a button that lights theirs. Themed with the `--time-keeper-…` custom properties.",
+  "t": "半timehunkで時刻を示す、世界観サイトの懐中時計。押すと時計の文字盤が開き、今の半timehunk（端末の時計による）が光り、十六個すべての一覧が出る。**ここには置いていない：** Pagesのワークフローがデプロイのたびに、`time-keeper.js`、`time-keeper.css`、完成した時計（`time-keeper.html`と、zh、ja、pt、es、ar、ko用の`time-keeper.<lang>.html`）をwww.husbandoutworld.comから`data/`にコピーする。ここでは決して編集しないこと。新しく必要なものは、HusbandOutWorldリポジトリの新しいオプションにする。[watch.js](src/scripts/watch.js)が一度だけ読み込んでページの`data-watch-slot`に移し（コンポーネントは1ページに一つまでで、ツールは変更のあとにページを描き直す）、時間のページにある半timehunkの名前をボタンにし（`data-time-keeper=\"Monnalow\"`）、旅のプランナーのシフトに、そのシフトを光らせるボタンを付ける。テーマは`--time-keeper-…`カスタムプロパティで設定する。"
  },
  "996221fb895d": {
   "en": "SharePage",
@@ -290,14 +302,6 @@
  "9e4b175156de": {
   "en": "The Campaign page",
   "t": "キャンペーンのページ"
- },
- "a0ae90bcaaa5": {
-  "en": "[pwa.js](site/js/pwa.js), [sw.js](sw.js), [manifest](site/manifest.webmanifest)",
-  "t": "[pwa.js](site/js/pwa.js)、[sw.js](sw.js)、[manifest](site/manifest.webmanifest)"
- },
- "a2529d5bbddf": {
-  "en": "[lang-picker.js](site/js/lang-picker.js), [lang-picker.css](site/css/lang-picker.css)",
-  "t": "[lang-picker.js](site/js/lang-picker.js)、[lang-picker.css](site/css/lang-picker.css)"
  },
  "a2e834c3246b": {
   "en": "Are you a D&D DM and want to run this campaign?",
@@ -327,21 +331,17 @@
   "en": "Shows distances in feet and miles or in meters and kilometers (`30 ft` → `9 m`, `1 mile` → `1.5 km`, the D&D metric convention), in English, Spanish, Portuguese, Japanese, Chinese, Korean or Arabic text, plus a picker to switch. Converts a part of the page and anything added to it later, and switching back restores the original text. Set up from data attributes; no libraries.",
   "t": "距離をフィートとマイル、またはメートルとキロメートルで表示する（`30 ft` → `9 m`、`1 mile` → `1.5 km`、D&Dのメートル法の換算）。英語、スペイン語、ポルトガル語、日本語、中国語、韓国語、アラビア語の文章に対応し、切り替え用のピッカーも付く。ページの一部と、あとから追加された内容も変換し、元に戻すと元の文章が戻る。データ属性で設定し、ライブラリは使わない。"
  },
- "b67e6a202987": {
-  "en": "[share-page.js](site/js/share-page.js), [share-page.css](site/css/share-page.css)",
-  "t": "[share-page.js](site/js/share-page.js), [share-page.css](site/css/share-page.css)"
- },
- "bb17dcb1c282": {
-  "en": "[auto-link.js](site/js/auto-link.js)",
-  "t": "[auto-link.js](site/js/auto-link.js)"
+ "bb50d5f87466": {
+  "en": "The shared trip planner *(from Vraki Atlas)*",
+  "t": "共有の旅のプランナー*（Vraki Atlasから）*"
  },
  "bbd935af3549": {
   "en": "The whole site (offline status in the save menu, handouts, travel map; the Install app button is InstallApp)",
   "t": "サイト全体（保存メニューのオフライン表示、配布物、旅の地図。アプリのインストールボタンは InstallApp）"
  },
- "bbfcf52145f8": {
-  "en": "[map-viewer.js](site/js/map-viewer.js), [map-viewer.css](site/css/map-viewer.css)",
-  "t": "[map-viewer.js](site/js/map-viewer.js)、[map-viewer.css](site/css/map-viewer.css)"
+ "bdf3a9ff219f": {
+  "en": "[photo-viewer.js](src/scripts/photo-viewer.js), [photo-viewer.css](src/styles/photo-viewer.css), [PhotoViewer.astro](src/components/PhotoViewer.astro)",
+  "t": "[photo-viewer.js](src/scripts/photo-viewer.js), [photo-viewer.css](src/styles/photo-viewer.css), [PhotoViewer.astro](src/components/PhotoViewer.astro)"
  },
  "beab13b7fe02": {
   "en": "The whole site",
@@ -350,10 +350,6 @@
  "bf3e97c9f5e9": {
   "en": "A page's side menu that becomes a drawer on narrow screens, behind a ☰ button: Esc closes it and puts focus back on the button, a press outside it or following a link closes it, rows are 44px, it slides in unless reduced motion is on, and comes from the right in a right-to-left page. Wide, it stays a normal sidebar. Set up from data attributes; no libraries, no scroll or resize listeners. Follows the header-menu standard of Deovandski-repo-template#23.",
   "t": "ページのサイドメニューが、狭い画面では ☰ ボタンの奥に隠れる引き出しになる。Esc で閉じてフォーカスがボタンに戻り、外側を押すかリンクをたどると閉じる。行の高さは44px、動きを減らす設定でなければスライドして出てきて、右から左のページでは右から出る。広い画面では普通のサイドバーのまま。データ属性で設定し、ライブラリもスクロールやリサイズのリスナーも使わない。Deovandski-repo-template#23 のヘッダーメニューの標準に沿う。"
- },
- "bf5fec24a2ad": {
-  "en": "[side-drawer.js](site/js/side-drawer.js), [side-drawer.css](site/css/side-drawer.css)",
-  "t": "[side-drawer.js](site/js/side-drawer.js), [side-drawer.css](site/css/side-drawer.css)"
  },
  "c1cde754c253": {
   "en": "Summary of the world: calendar, money, laws, peoples, kingdoms, cities, factions, soul energy, nari gels, beasts, history, famous people, food and festivals",
@@ -367,13 +363,21 @@
   "en": "The site menu on phones and small tablets",
   "t": "スマホと小さいタブレットでのサイトのメニュー"
  },
- "cdfbccdb1a8c": {
-  "en": "[city-view.js](site/js/city-view.js), [city-view.css](site/css/city-view.css)",
-  "t": "[city-view.js](site/js/city-view.js), [city-view.css](site/css/city-view.css)"
+ "ca18268e387a": {
+  "en": "[terminal-screen.js](src/scripts/terminal-screen.js), [terminal-screen.css](src/styles/terminal-screen.css)",
+  "t": "[terminal-screen.js](src/scripts/terminal-screen.js), [terminal-screen.css](src/styles/terminal-screen.css)"
  },
- "d181774a8c61": {
-  "en": "[photo-viewer.js](site/js/photo-viewer.js), [photo-viewer.css](site/css/photo-viewer.css), the `<dialog id=\"photo-viewer\">` in [index.html](index.html)",
-  "t": "[photo-viewer.js](site/js/photo-viewer.js), [photo-viewer.css](site/css/photo-viewer.css), [index.html](index.html) の `<dialog id=\"photo-viewer\">`"
+ "cb2158b54103": {
+  "en": "[lang-picker.js](src/scripts/lang-picker.js), [lang-picker.css](src/styles/lang-picker.css)",
+  "t": "[lang-picker.js](src/scripts/lang-picker.js)、[lang-picker.css](src/styles/lang-picker.css)"
+ },
+ "cdc97e6be30a": {
+  "en": "[side-drawer.js](src/scripts/side-drawer.js), [side-drawer.css](src/styles/side-drawer.css)",
+  "t": "[side-drawer.js](src/scripts/side-drawer.js), [side-drawer.css](src/styles/side-drawer.css)"
+ },
+ "ce16d0dcb6e5": {
+  "en": "The [404 page](src/pages/404.astro)",
+  "t": "[404ページ](src/pages/404.astro)"
  },
  "d1e590800c7c": {
   "en": "The Maps page; the travel map page when the world map can't load",
@@ -382,6 +386,14 @@
  "d7cd62355106": {
   "en": "The site also comes in 中文, 日本語, Português, Español, العربية and 한국어: pick one under Settings (⚙) in the top bar. These are AI translations of the English, made ahead of time; English stays the original. [How the translations work](i18n/README.md).",
   "t": "サイトは中文、日本語、Português、Español、العربية、한국어でも読める：上のバーの設定（⚙）から選ぼう。これは英語をAIで前もって翻訳したもので、原文はあくまで英語だ。[翻訳のしくみ](i18n/README.md)。"
+ },
+ "dcb84ab1ed27": {
+  "en": "[units.js](src/scripts/units.js), [units.css](src/styles/units.css)",
+  "t": "[units.js](src/scripts/units.js), [units.css](src/styles/units.css)"
+ },
+ "de4197884071": {
+  "en": "[pixel-loader.js](src/scripts/pixel-loader.js), [pixel-loader.css](src/styles/pixel-loader.css)",
+  "t": "[pixel-loader.js](src/scripts/pixel-loader.js), [pixel-loader.css](src/styles/pixel-loader.css)"
  },
  "e0c47275e609": {
   "en": "[site](site)",
@@ -395,25 +407,25 @@
   "en": "Every picture opens bigger when pressed (handouts, the reference card, pictures in pages), with its caption and its date when there is one; ‹ › between pictures. Keeps working as pages are drawn. Ported from Deovandski/Deovandski by way of HusbandOutWorld.",
   "t": "どの画像も押すと大きく開く（配布物、早見表、ページ内の画像）。キャプションと、わかる場合は日付も表示し、‹ › で画像を切り替えられる。ページが描き直されても動き続ける。Deovandski/Deovandski から HusbandOutWorld を経て移植。"
  },
- "e2b752da21a2": {
-  "en": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)",
-  "t": "[pixel-loader.js](site/js/pixel-loader.js), [pixel-loader.css](site/css/pixel-loader.css)"
- },
  "e31a355d960b": {
   "en": "Spot something wrong, or want to make a change?",
   "t": "間違いを見つけた？ 何か変えたい？"
+ },
+ "e5fbe4f84a3e": {
+  "en": "[vraki-travel.ts](https://github.com/Deovandski/vraki-atlas/blob/main/src/shared-map/vraki-travel.ts) (in vraki-atlas)",
+  "t": "[vraki-travel.ts](https://github.com/Deovandski/vraki-atlas/blob/main/src/shared-map/vraki-travel.ts)（vraki-atlas内）"
  },
  "e8443b75865e": {
   "en": "Component",
   "t": "コンポーネント"
  },
- "ea7f4c51c08d": {
-  "en": "The lore site's Interactive World Map: layers to switch on and off, road circles with their numbers, places that open a panel, zoom. **Not kept here:** the Pages workflow copies `layer-map.js`, `layer-map.css` and the finished map (`world-map.html`) from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo, so both sites stay the same. This site drives it through its hooks (`el.layerMap.tag(\"ringed\", …)`, `.tag(\"marked\", …)`, `.option(\"show-numbers\", …)` and the `layer-map:open` and `layer-map:opened` events) and themes it with the `--layer-map-…` custom properties.",
-  "t": "世界観サイトのインタラクティブ世界地図:オン・オフできるレイヤー、番号付きの道のサークル、パネルが開く場所、ズーム。**ここでは管理しません:** Pages のワークフローが、デプロイのたびに `layer-map.js`、`layer-map.css` と完成した地図(`world-map.html`)を www.husbandoutworld.com から `data/` にコピーします。ここでは決して編集しないでください。新しく必要なものは HusbandOutWorld リポジトリの新しいオプションにし、両方のサイトを同じに保ちます。このサイトはフック(`el.layerMap.tag(\"ringed\", …)`、`.tag(\"marked\", …)`、`.option(\"show-numbers\", …)` と `layer-map:open`・`layer-map:opened` イベント)で操作し、`--layer-map-…` カスタムプロパティでテーマを付けます。"
- },
  "ee3d2570ab0b": {
   "en": "Use it as a website",
   "t": "ウェブサイトとして使う"
+ },
+ "efaa7b293c61": {
+  "en": "[share-page.js](src/scripts/share-page.js), [share-page.css](src/styles/share-page.css)",
+  "t": "[share-page.js](src/scripts/share-page.js), [share-page.css](src/styles/share-page.css)"
  },
  "f136e37c80a7": {
   "en": "CityView",
@@ -439,13 +451,13 @@
   "en": "What's AI-assisted here?",
   "t": "AIの手が入っているのはどこ？"
  },
- "f7218687bb36": {
-  "en": "The lore site's pocket watch that tells the time in half timehunks: pressing it opens the Time Keeper's dial with the half timehunk it is right now lit up (by the device's clock), and the list of all sixteen. **Not kept here:** the Pages workflow copies `time-keeper.js`, `time-keeper.css` and the finished watch (`time-keeper.html`, and `time-keeper.<lang>.html` for zh, ja, pt, es, ar and ko) from www.husbandoutworld.com into `data/` on every deploy. Never edit them here; a new need is a new option in the HusbandOutWorld repo. [watch.js](site/js/watch.js) loads it once and moves it into the page's `data-watch-slot` (the component allows one per page, and this site swaps pages without reloading), turns the half timehunk names on the Time page into buttons (`data-time-keeper=\"Monnalow\"`), and gives the travel planner's shifts a button that lights theirs. Themed with the `--time-keeper-…` custom properties.",
-  "t": "半timehunkで時刻を示す、世界観サイトの懐中時計。押すと時計の文字盤が開き、今の半timehunk（端末の時計による）が光り、十六個すべての一覧が出る。**ここには置いていない：** Pagesのワークフローがデプロイのたびに、`time-keeper.js`、`time-keeper.css`、完成した時計（`time-keeper.html`と、zh、ja、pt、es、ar、ko用の`time-keeper.<lang>.html`）をwww.husbandoutworld.comから`data/`にコピーする。ここでは決して編集しないこと。新しく必要なものは、HusbandOutWorldリポジトリの新しいオプションにする。[watch.js](site/js/watch.js)が一度だけ読み込んでページの`data-watch-slot`に移し（コンポーネントは1ページに一つまでで、このサイトは再読み込みなしでページを切り替える）、時間のページにある半timehunkの名前をボタンにし（`data-time-keeper=\"Monnalow\"`）、旅のプランナーのシフトに、そのシフトを光らせるボタンを付ける。テーマは`--time-keeper-…`カスタムプロパティで設定する。"
- },
  "f8b3f111065d": {
   "en": "Want to reach out to the author? We’re open to a copyright/trademark transfer for an Omnibus vol or other publishing ideas, including a new version through a ghostwriter. Reach out on [LinkedIn](https://www.linkedin.com/in/deovandski/) or email [Deovandski@outlook.com](mailto:Deovandski@outlook.com) for more info!",
   "t": "作者に連絡したい？ 合本版などの出版企画、ゴーストライターによる新しい版も含め、著作権・商標の譲渡に前向きだ。詳しくは[LinkedIn](https://www.linkedin.com/in/deovandski/)か、メール[Deovandski@outlook.com](mailto:Deovandski@outlook.com)で連絡してほしい！"
+ },
+ "f8d010069f6a": {
+  "en": "The shared world map *(from Vraki Atlas)*",
+  "t": "共有の世界地図*（Vraki Atlasから）*"
  },
  "fca0668bb1ab": {
   "en": "Travel map page",

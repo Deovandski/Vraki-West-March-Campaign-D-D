@@ -3,21 +3,17 @@
   "en": "**`llms.txt`** ([format](https://llmstxt.org/)): a short summary of the campaign, then every page grouped as in the side menu (Start here, Player rules, Adventurers, World lore, Maps & handouts), each linked to its raw `.md` file with a one-line description. The DM pages come last, in their own **DM only (spoilers)** sections.",
   "t": "**`llms.txt`**（[格式](https://llmstxt.org/)）：先是战役的简短概述，然后是按侧边菜单分组的所有页面（Start here、Player rules、Adventurers、World lore、Maps & handouts），每个页面都链接到原始的`.md`文件并附一行说明。DM页面放在最后，在单独的**DM only (spoilers)** 部分里。"
  },
+ "022da2ae3430": {
+  "en": "**Once, by hand:** submit `https://westmarch.husbandoutworld.com/sitemap.xml` in [Bing Webmaster Tools](https://www.bing.com/webmasters) and [Google Search Console](https://search.google.com/search-console). The site's `robots.txt` names it too, for the others.",
+  "t": "**手动做一次：** 在[Bing Webmaster Tools](https://www.bing.com/webmasters)和[Google Search Console](https://search.google.com/search-console)提交`https://westmarch.husbandoutworld.com/sitemap.xml`。网站的`robots.txt`也写明了它，供其他搜索引擎使用。"
+ },
  "038933819340": {
   "en": "Publishing",
   "t": "发布"
  },
- "092def80d401": {
-  "en": "`site/js/pwa.js` — registers the service worker and runs the install button, the iPhone hint, the offline status and the \"save for offline\" buttons (a reusable component)",
-  "t": "`site/js/pwa.js`——注册service worker，并管理安装按钮、iPhone提示、离线状态和“保存以便离线使用”按钮（一个可复用组件）"
- },
- "0b31c4c1a5e8": {
-  "en": "**`sitemap.xml`**: the home page, the two files above and every page, for search engines.",
-  "t": "**`sitemap.xml`**：首页、上面两个文件和所有页面，供搜索引擎使用。"
- },
- "0bc07fbce4b8": {
-  "en": "Then open http://localhost:8000. (If you do open `index.html` directly, the site falls back to the copy of the pages bundled in `site/snapshot.js`, which may be older.)",
-  "t": "然后打开 http://localhost:8000 。（如果你直接打开`index.html`，网站会改用`site/snapshot.js`里打包的页面副本，那可能是旧版本。）"
+ "0aea7b3dc7b5": {
+  "en": "Then open the address it prints. It shows a change as you make it. To see the finished site, as it's deployed:",
+  "t": "然后打开它显示的地址。你一改动，它就会显示出来。要看部署后的成品网站："
  },
  "0c44c8518ab6": {
   "en": "On the way it writes the translations the site loads (`node tools/i18n.js build`, into `site/i18n/`) and renders the handouts in each language (`Handouts/<lang>/`). If the handouts can't be rendered, the site still deploys with the English ones. The step summary of each run, and of the **Translations** workflow on every pull request, says how much of each language is translated; neither ever fails because of a missing translation.",
@@ -27,33 +23,21 @@
   "en": "The website",
   "t": "网站"
  },
- "0edb88e12d72": {
-  "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
-  "t": "`tools/fonts.py` — 用 TeX Gyre 原版生成 `site/fonts/` 里的小号 WOFF2 字体"
+ "0e752d98f126": {
+  "en": "[marked](https://github.com/markedjs/marked) (MIT License) turns the Markdown into HTML when the site is built, and [linkedom](https://github.com/WebReflection/linkedom) (ISC License) reads the result. Neither is part of the site itself",
+  "t": "[marked](https://github.com/markedjs/marked)（MIT许可证）在构建网站时把Markdown变成HTML，[linkedom](https://github.com/WebReflection/linkedom)（ISC许可证）读取结果。两者都不是网站本身的一部分"
  },
- "14127a057a28": {
-  "en": "`site/city-pins-first.json` — where the spots were on the first pictures, for pins from before a pin kept that itself. A record: never change it",
-  "t": "`site/city-pins-first.json` — 最初的图片上各个地点的位置，供图钉自己还不会记录位置时放下的那些图钉使用。这是一份记录：永远不要改动"
+ "153c83a18836": {
+  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, the embassy (one view for many towns) gets the list of the towns whose doors lead to it, a view that also shows a village with no view of its own says so, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
+  "t": "`tools/city-views.js` — 把城市俯视图（图片和数据）从世界观网站复制到 `data/city-views/`，该文件夹不提交到仓库。Pages工作流在每次部署时运行它。不完整的俯视图会被略过并给出警告；网站还不能显示的俯视图种类会被跳过；大使馆（一张俯视图供许多城镇共用）会得到一份清单，列出哪些城镇的门通向它；如果一张俯视图还展示了一个没有自己俯视图的村庄，它会注明这一点；如果一张都没有，旅行地图页面就不会提到城市俯视图。本地网站：运行 `node tools/city-views.js`，或者把世界观网站本地构建的 `data/city-views` 文件夹交给它"
  },
- "1c08d79c7d17": {
-  "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
-  "t": "**Google Search Console：** 仓库顶层的`google0c08003a2b869d98.html`向Google证明这个网站属于Deovandski。工作流会按文件名把它复制到网站上。千万不要删除或修改它：Google会不时重新检查，没有它网站就不再处于已验证状态。"
- },
- "240c0ac4564f": {
-  "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
-  "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
- },
- "2bb1456e6486": {
-  "en": "The publishing workflow does this on every push. To refresh the copy in the repo too, run `node site/build-snapshot.js`.",
-  "t": "发布工作流在每次推送时都会这样做。如果也想刷新仓库里的副本，运行`node site/build-snapshot.js`。"
+ "24aaf01f2122": {
+  "en": "`tools/stats.js` — writes `stats.json`, the build facts that **Stats for nerds** (Settings › DEBUG) shows",
+  "t": "`tools/stats.js` — 写出`stats.json`，也就是**详细统计信息**（设置 › DEBUG）显示的构建信息"
  },
  "2cfb6fdc3ce6": {
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**玩家入门和DM入门：** 在开始页选择玩家或DM，一份简短的分步指南会告诉你需要做什么准备，每一步都附有相关页面和工具的链接。进度会保存，所以回来时会打开下一步。"
- },
- "316cc6878c98": {
-  "en": "`site/js/share-page.js` and `site/css/share-page.css` — **Share this page** under Install app, only in the installed app (a reusable component)",
-  "t": "`site/js/share-page.js` 和 `site/css/share-page.css` — 安装应用下面的**分享此页**，只在已安装的应用里显示（一个可复用组件）"
  },
  "348caab604d6": {
   "en": "**Arabic** reads right to left: the whole layout flips, while dice, numbers and the map don't. Chinese, Japanese, Korean and Arabic use system fonts made for their scripts.",
@@ -63,9 +47,13 @@
   "en": "Change a rule, a stat block or an encounter table",
   "t": "修改规则、数据卡或遭遇表"
  },
- "399bff32f249": {
-  "en": "The site is one page that JavaScript fills in, and its pages live after a `#` in the address. Most AI tools and many crawlers don't run JavaScript and ignore everything after the `#`, so to them the site looks empty. These files point them to the Markdown instead:",
-  "t": "网站是一个由JavaScript填充内容的单页，各个页面位于地址里的`#`之后。大多数AI工具和许多爬虫不运行JavaScript，而且会忽略`#`之后的所有内容，所以在它们看来网站是空的。下面这些文件会把它们引向Markdown："
+ "394711d1a1f8": {
+  "en": "`tools/llms.js` — writes `llms.txt`, `llms-full.txt` and `sitemap.xml` for AI tools and search engines",
+  "t": "`tools/llms.js` — 为AI工具和搜索引擎写出`llms.txt`、`llms-full.txt`和`sitemap.xml`"
+ },
+ "3ba22adfca6c": {
+  "en": "Wrap it: `__(\"Roll anything\")`, `__.n(n, \"{n} day\", \"{n} days\")`, in the scripts and in the `.astro` files. `node tools/i18n.js todo` then lists it for translating.",
+  "t": "把它包起来：`__(\"Roll anything\")`、`__.n(n, \"{n} day\", \"{n} days\")`，在脚本和`.astro`文件里都一样。之后`node tools/i18n.js todo`就会把它列为待翻译。"
  },
  "3e5798257d73": {
   "en": "Languages",
@@ -87,61 +75,57 @@
   "en": "Add text to the site's own code",
   "t": "给网站本身的代码添加文字"
  },
- "48ab4e65e049": {
-  "en": "`site/js/units.js` and `site/css/units.css` — feet or meters: converts the distances on the page and runs the Distances choice in Settings (a reusable component)",
-  "t": "`site/js/units.js` 和 `site/css/units.css` — 英尺还是米：转换页面上的距离，并负责设置中的“距离”选项（一个可复用组件）"
- },
- "49624bfb046c": {
-  "en": "It reads the same Markdown files you see in the repo, so there's nothing to keep in sync by hand: edit a rule, push, and the site shows the change.",
-  "t": "它读取的就是你在仓库里看到的那些Markdown文件，所以不需要手动同步任何东西：改一条规则，推送，网站就会显示改动。"
+ "4b14b25a2ab0": {
+  "en": "`src/styles/` — the look: `site.css`, and a stylesheet for each component",
+  "t": "`src/styles/` — 外观：`site.css`，以及每个组件各自的样式表"
  },
  "4b80f36e000f": {
   "en": "Do this",
   "t": "这样做"
  },
- "4c3cda6e289a": {
-  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `watch.js` (the lore site's Time Keeper from `data/`, placed on the pages that have a slot for it), `auto-link.js` (AutoLink: every #HusbandOutWorld on a page links to the series' site; a reusable component), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
-  "t": "`site/js/` —— `parse.js`（把 Markdown 读成数据）、`core.js`（骰子和保存）、`content.js`（页面列表和加载）、`app.js`（菜单、页面、搜索、骰子盘）、`tools.js`（计算器、冒险者卡片、道具）、`travel.js`（旅行计划）、`dm.js`（队伍、战役、魔兽图鉴、随机表）、`start.js`（玩家入门和 DM 入门）、`map.js`（旅行地图页：来自 `data/` 的世界观网站世界地图、路线长度和道路圈面板）、`watch.js`（世界观网站的时计，来自 `data/`，放在留有位置的页面上）、`auto-link.js`（AutoLink：页面上的每个 #HusbandOutWorld 都链接到本系列的网站；一个可复用组件）、`map-viewer.js`（缩放平移地图查看器，一个可复用组件，有自己的 `site/css/map-viewer.css`）"
- },
  "4df7a2e30816": {
   "en": "Files",
   "t": "文件"
  },
- "501446e4829f": {
-  "en": "`tools/check-site.js` — run by the **Check** workflow on every pull request: every script's syntax, every page in `content.js` and the links inside them, the files `index.html` loads, and that no page outside that list can be loaded. It fails when one is broken",
-  "t": "`tools/check-site.js`——由**Check**工作流在每个拉取请求上运行：检查每个脚本的语法、`content.js`中的每个页面及其中的链接、`index.html`加载的文件，以及不在该列表中的页面都无法被加载。只要有一项出错就会失败"
+ "5833a3e06d70": {
+  "en": "The maps, the city views, the Time Keeper and the Castle Mood are copied on each deploy and aren't in the repo. Without them the site works and leaves them out; `node tools/shared-map.js` and `node tools/city-views.js` fetch the first two.",
+  "t": "地图、城市俯视图、时计和城堡心情是在每次部署时复制的，不在仓库里。没有它们，网站也能运行，只是不显示它们；`node tools/shared-map.js`和`node tools/city-views.js`会取来前两样。"
  },
- "530e0f040f7f": {
-  "en": "`site/css/site.css` — the look",
-  "t": "`site/css/site.css`——外观"
- },
- "570fccb1d16f": {
-  "en": "With a connection, the site always checks the server for its pages, Markdown, scripts and styles, so the first visit after a deploy already shows the new version; with no answer in 4 seconds, the saved copy is used. Pictures and fonts come from the saved copy and refresh in the background. Each deploy saves a fresh copy and drops the old one.",
-  "t": "有网络时，网站总会向服务器确认页面、Markdown、脚本和样式，所以发布后的第一次访问就能看到新版本；4秒内没有响应就使用保存的副本。图片和字体使用保存的副本，并在后台更新。每次发布都会保存一份新副本并丢弃旧的。"
+ "5aa231d9d71d": {
+  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. It matches a road by its two ends and, where two roads join the same places, by the place one passes (`via`). The Pages workflow's first step fetches that file into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
+  "t": "`tools/world-map.js` —— `sync` 把世界观网站 `world-map.json`（道路圈的权威来源）里的圈数复制到 `Maps/README.md` 的路线表；`check` 只指出哪里不一致。它用两端来匹配一条路，如果两条路连接同样的地方，就用其中一条经过的地方（`via`）来匹配。Pages 工作流的第一步把那个文件取到 `data/`，然后运行 `sync`，所以整个网站都用世界观文件的圈数构建。它只警告，从不让构建失败。`data/` 不提交。本地网站："
  },
  "5e3b5e9dc9fa": {
   "en": "Running it on your computer",
   "t": "在你的电脑上运行"
  },
- "5f7b617d599b": {
-  "en": "`index.html` — the page itself",
-  "t": "`index.html`——页面本身"
- },
  "60757df821f3": {
   "en": "**Not translated yet:** when the English changes, the new or changed text shows in English until the next translation batch. The site never waits for a translation.",
   "t": "**尚未翻译的内容：** 英文改动后，新增或改动的文字会以英文显示，直到下一批翻译完成。网站从不等待翻译。"
- },
- "62185d2ee6e2": {
-  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. It matches a road by its two ends and, where two roads join the same places, by the place one passes (`via`). The Pages workflow's first step fetches that file and the lore site's world map (`world-map.html`, `layer-map.js`, `layer-map.css`) into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
-  "t": "`tools/world-map.js` —— `sync` 把世界观网站 `world-map.json`（道路圈的权威来源）里的圈数复制到 `Maps/README.md` 的路线表；`check` 只指出哪里不一致。它用两端来匹配一条路，如果两条路连接同样的地方，就用其中一条经过的地方（`via`）来匹配。Pages 工作流的第一步把那个文件和世界观网站的世界地图（`world-map.html`、`layer-map.js`、`layer-map.css`）取到 `data/`，然后运行 `sync`，所以整个网站都用世界观文件的圈数构建。它只警告，从不让构建失败。`data/` 不提交。本地网站："
  },
  "63d7d38a3435": {
   "en": "**Search** across all the rules and lore. Player mode leaves DM pages out of the results.",
   "t": "**搜索**所有规则和设定。玩家模式下，搜索结果不包括DM页面。"
  },
+ "64382c6adeaa": {
+  "en": "`src/lib/` — what the build and the browser share: `doc.js` (a Markdown page into HTML), `parse.js` (the Markdown into data for the tools), `i18n.js` (splits pages into pieces and finds each piece's translation), `words.js` (the words of a language, for the build)",
+  "t": "`src/lib/` — 构建过程和浏览器共用的部分：`doc.js`（把Markdown页面变成HTML）、`parse.js`（把Markdown变成工具用的数据）、`i18n.js`（把页面拆成小段，并找到每一段的翻译）、`words.js`（某种语言的文字，供构建使用）"
+ },
+ "649fd5b37409": {
+  "en": "`site.config.json`, `astro.config.mjs` — the site's address and Astro's settings",
+  "t": "`site.config.json`、`astro.config.mjs` — 网站的地址和Astro的设置"
+ },
  "64a1fdc64f69": {
   "en": "© Deovandski Skibinski Junior. Licensed under CC‑BY‑NC‑SA‑4.0 (third-party files keep their own licenses, listed above).",
   "t": "© Deovandski Skibinski Junior。以CC‑BY‑NC‑SA‑4.0许可发布（第三方文件保留各自的许可证，见上文）。"
+ },
+ "66f733382940": {
+  "en": "`tools/shared-map.js` — copies the world map and the trip planner that every website of the project shares from Vraki Atlas into `data/vraki/`, which isn't committed. The Pages workflow runs it on every deploy. It warns and never fails: without them the travel map shows the campaign's own picture. For the local site: `node tools/shared-map.js`, or give it the `_site` folder of a local build of Vraki Atlas. The map's words, names and World Lore links in the reader's language are the lore site's `data/map-words.<lang>.json`",
+  "t": "`tools/shared-map.js` — 把本项目每个网站共用的世界地图和旅行计划从Vraki Atlas复制到`data/vraki/`，该文件夹不提交到仓库。Pages工作流在每次部署时运行它。它只警告，从不让构建失败：没有它们，旅行地图就显示战役自己的图片。本地网站：运行`node tools/shared-map.js`，或者把Vraki Atlas本地构建的`_site`文件夹交给它。地图上用读者语言显示的文字、名称和世界观链接，来自世界观网站的`data/map-words.<lang>.json`"
+ },
+ "6895f4393f05": {
+  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner. **City views** show every city, kingdom and village from above, with its spots numbered and its ways out leading to the next place's view; pick one from the list, or press a place on the map and then **City view**. Sundeath and Gandew open from outside, with a button for the inside, and 19 lighthouses have a view up close (the **Lighthouses** in the list, or the button on their village's view).",
+  "t": "**旅行地图：** 可缩放和平移的西境地图（拖动、双指缩放、Ctrl + 滚轮、键盘、全屏），一个能把任意两地之间的圈数加起来的“有多远？”查询，以及所有路线的表格。在DM模式下，**在旅行计划中规划这次旅程**会把它打开到旅行计划里。**城市俯视图**从上方展示每座城市、王国和村庄，地点都有编号，出口通向下一个地方的俯视图；可以从列表中选一个，或者在地图上点一个地点，再按**城市俯视图**。桑德斯和甘杜会先显示从外面看的视图，有一个按钮可以看里面；19座灯塔有近景视图（列表里的**灯塔**，或者它们所在村庄的视图上的按钮）。"
  },
  "6c782fa08e4a": {
   "en": "**What changes:** the menus, buttons and tools, every rules and lore page, the creature names in the tools, and the handouts (their pictures and PDF). Numbers, dice and AC, HP, DC, CR and SP stay as they are, and the Vraki-script lines on the handouts stay in Vraki. The license stays in English, because the English is the legal text.",
@@ -155,53 +139,37 @@
   "en": "Just change it. The translations show the old text's translation until the English is translated again; new or changed text shows in English until then. See [i18n/README.md](../i18n/README.md).",
   "t": "直接改就行。在英文重新翻译之前，译文会显示旧文字的翻译；新增或改动的文字在那之前以英文显示。见[i18n/README.md](../i18n/README.md)。"
  },
- "76c4ac4a2da2": {
-  "en": "Browsers block a page opened straight from a file from loading other files, so start a tiny local server in the repo folder:",
-  "t": "浏览器会阻止直接从文件打开的页面加载其他文件，所以要在仓库文件夹里启动一个小小的本地服务器："
+ "750d4ab17093": {
+  "en": "You need [Node](https://nodejs.org/) 22 or newer. In the repo folder:",
+  "t": "你需要[Node](https://nodejs.org/) 22或更新的版本。在仓库文件夹里："
  },
- "77cc837e57df": {
-  "en": "Wrap it: `__(\"Roll anything\")`, `__.n(n, \"{n} day\", \"{n} days\")`, or `data-i18n` on an element in `index.html`. `node tools/i18n.js todo` then lists it for translating.",
-  "t": "把它包起来：`__(\"Roll anything\")`、`__.n(n, \"{n} day\", \"{n} days\")`，或者在`index.html`的元素上加`data-i18n`。之后`node tools/i18n.js todo`就会把它列为待翻译。"
- },
- "77d9ed85823d": {
-  "en": "`sw.js` — the service worker that saves the site for offline use (at the top of the repo so it covers the whole site)",
-  "t": "`sw.js`——为离线使用保存网站的service worker（放在仓库根目录，以覆盖整个网站）"
- },
- "795d931ab02d": {
-  "en": "`site/js/lang-boot.js` — picks the language and theme before a page draws (shared by `index.html` and `debug/index.html`)",
-  "t": "`site/js/lang-boot.js` — 在页面绘制之前选好语言和主题（`index.html` 和 `debug/index.html` 共用）"
- },
- "7ab1f14adfb4": {
-  "en": "**Try it on your computer:** run `node site/build-llms.js` in the repo folder (it writes the three files there; git ignores them), start the local server below, and open http://localhost:8000/llms.txt. To see what a reader without JavaScript gets, turn JavaScript off for the page (in Chrome: DevTools → ⋮ → Run command → \"Disable JavaScript\") and reload. The script also lists any `.md` file that isn't in `site/js/content.js`.",
-  "t": "**在你的电脑上试试：** 在仓库文件夹里运行`node site/build-llms.js`（它会把三个文件写在那里；git会忽略它们），启动下面的本地服务器，然后打开 http://localhost:8000/llms.txt 。想看看没有JavaScript的读者看到什么，就为该页面关闭JavaScript（在Chrome中：DevTools → ⋮ → Run command → “Disable JavaScript”）并刷新。脚本还会列出所有不在`site/js/content.js`里的`.md`文件。"
+ "752c71628303": {
+  "en": "Before a pull request, `npm run check` (types), `npm test` (every page, link and file of the built site) and `npm run perf` (what each page costs to open). The **Check** workflow runs them too.",
+  "t": "在提交拉取请求之前，运行`npm run check`（类型）、`npm test`（构建好的网站的每个页面、链接和文件）和`npm run perf`（打开每个页面要加载多少内容）。**Check**工作流也会运行它们。"
  },
  "7c22248ab66f": {
   "en": "**Player mode:** the rules, the world lore, the pre-made adventurers, the handout gallery, calculators (balls and change, travel time and quest deadlines, revival window and debt, splitting quest pay, Soul Points and tiers) and a tracker for your own adventurers.",
   "t": "**玩家模式：** 规则、世界设定、预制冒险者、道具图库、计算器（球与找零、旅行时间与委托期限、复活时限与债务、分配委托报酬、灵魂点数与级别），以及你自己的冒险者记录。"
  },
- "7cff1b5a568b": {
-  "en": "**Once, by hand:** submit `https://deovandski.github.io/Vraki-West-March-Campaign-D-D/sitemap.xml` in [Bing Webmaster Tools](https://www.bing.com/webmasters) and [Google Search Console](https://search.google.com/search-console). A project site can't name its sitemap in a `robots.txt`, because that file only counts at the top of `deovandski.github.io`.",
-  "t": "**手动做一次：** 在[Bing Webmaster Tools](https://www.bing.com/webmasters)和[Google Search Console](https://search.google.com/search-console)提交`https://deovandski.github.io/Vraki-West-March-Campaign-D-D/sitemap.xml`。项目网站不能在`robots.txt`里写明自己的站点地图，因为那个文件只有放在`deovandski.github.io`的根目录才有效。"
+ "7d4ad5b4c9a5": {
+  "en": "`src/lib/pages.js` — the list of pages and tools, with the address of each one",
+  "t": "`src/lib/pages.js` — 页面和工具的列表，以及每一个的地址"
  },
- "802718ba03f8": {
-  "en": "The workflow in `.github/workflows/pages.yml` publishes the site on every push to `main`, and once a day so changes on the lore site (the map, the travel planner, the Time Keeper) show up here too: it refreshes `site/snapshot.js`, gathers the site and the Markdown it reads, and deploys them to GitHub Pages. You can also run it by hand from the Actions tab (**Website → Run workflow**).",
-  "t": "`.github/workflows/pages.yml`中的工作流会在每次推送到`main`时发布网站，并且每天发布一次，好让世界观网站上的改动（地图、旅行计划、时计）也出现在这里：它会刷新`site/snapshot.js`，收集网站及其读取的Markdown，并部署到GitHub Pages。你也可以在Actions标签页手动运行它（**Website → Run workflow**）。"
+ "8044870c30ed": {
+  "en": "Every page links them in its head and its footer.",
+  "t": "每个页面都在页头和页脚里链接了它们。"
  },
  "80cb266b2c6d": {
   "en": "The site's code and text are AI-assisted; see the [AI Disclosure](../AI-DISCLOSURE.md).",
   "t": "网站的代码和文字有AI辅助；见[AI使用说明](../AI-DISCLOSURE.md)。"
  },
- "84601473510b": {
-  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner. **City views** show every city, kingdom and village from above, with its spots numbered and its ways out leading to the next place's view; pick one from the list, or press **City view** in a place's panel on the map. Sundeath and Gandew open from outside, with a button for the inside, and 19 lighthouses have a view up close (the **Lighthouses** in the list, or the button on their village's view).",
-  "t": "**旅行地图：** 可缩放和平移的西境地图（拖动、双指缩放、Ctrl + 滚轮、键盘、全屏），一个能把任意两地之间的圈数加起来的“有多远？”查询，以及所有路线的表格。在DM模式下，**在旅行计划中规划这次旅程**会把它打开到旅行计划里。**城市俯视图**从上方展示每座城市、王国和村庄，地点都有编号，出口通向下一个地方的俯视图；可以从列表中选一个，或者在地图上某个地点的面板里按**城市俯视图**。桑德斯和甘杜会先显示从外面看的视图，有一个按钮可以看里面；19座灯塔有近景视图（列表里的**灯塔**，或者它们所在村庄的视图上的按钮）。"
+ "815e3a3e3450": {
+  "en": "`tools/perf-budget.ts` and `perf-budget.json` — what each page may cost a visitor before they touch anything",
+  "t": "`tools/perf-budget.ts`和`perf-budget.json` — 在访客还没有碰任何东西之前，每个页面最多可以让他们加载多少内容"
  },
- "88b7bd9f157d": {
-  "en": "A road's circles change in the HusbandOutWorld repo's `content/world-map.json`, never here by hand. For a new road, add its row to the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table) and run `node tools/world-map.js sync`. When two roads join the same places, the one with a `via` in `world-map.json` names that place in its From cell: `Triangle (by Sandwich)`. The travel map page and the travel planner read the table directly and take the fewest circles to the place picked: players pick where they're going, never the road.",
-  "t": "道路的圈只在HusbandOutWorld仓库的`content/world-map.json`里修改，绝不在这里手动改。要加一条新路，就在`Maps/README.md`的**Route lengths**表里加上它的一行（From、To、Circles、On the map、Encounter table），然后运行`node tools/world-map.js sync`。当两条路连接同样的地方时，在`world-map.json`里有`via`的那条会在From格里写明那个地方：`Triangle (by Sandwich)`。旅行地图页和旅行计划直接读取这张表，并取到所选地点圈数最少的那条：玩家选的是目的地，绝不是道路。"
- },
- "88f7fb74a3ca": {
-  "en": "`site/build-llms.js` — writes `llms.txt`, `llms-full.txt` and `sitemap.xml` for AI tools and search engines (run by the publishing workflow)",
-  "t": "`site/build-llms.js`——为AI工具和搜索引擎写出`llms.txt`、`llms-full.txt`和`sitemap.xml`（由发布工作流运行）"
+ "81d8e6760cc1": {
+  "en": "A road's circles change in Vraki Atlas's `world/world-map.json`, never here by hand. For a new road, add its row to the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table) and run `node tools/world-map.js sync`. When two roads join the same places, the one with a `via` in `world-map.json` names that place in its From cell: `Triangle (by Sandwich)`. The travel map page and the travel planner read the table directly and take the fewest circles to the place picked: players pick where they're going, never the road.",
+  "t": "道路的圈只在Vraki Atlas的`world/world-map.json`里修改，绝不在这里手动改。要加一条新路，就在`Maps/README.md`的**Route lengths**表里加上它的一行（From、To、Circles、On the map、Encounter table），然后运行`node tools/world-map.js sync`。当两条路连接同样的地方时，在`world-map.json`里有`via`的那条会在From格里写明那个地方：`Triangle (by Sandwich)`。旅行地图页和旅行计划直接读取这张表，并取到所选地点圈数最少的那条：玩家选的是目的地，绝不是道路。"
  },
  "8a3683207893": {
   "en": "One-time setup in the repo on GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions.**",
@@ -211,25 +179,25 @@
   "en": "Saving",
   "t": "保存"
  },
- "8cfe9158658d": {
-  "en": "`site/vendor/marked.umd.js` — [marked](https://github.com/markedjs/marked), the Markdown renderer (MIT License, see `LICENSE-marked.md`)",
-  "t": "`site/vendor/marked.umd.js`——[marked](https://github.com/markedjs/marked)，Markdown渲染器（MIT许可证，见`LICENSE-marked.md`）"
- },
- "91b7c491add1": {
-  "en": "The page also links them for readers that never get past the HTML: `<link rel=\"alternate\">` tags in `index.html`, a short list of links that shows when JavaScript is off, and a footer on every page.",
-  "t": "页面本身也为那些只读HTML的读者链接了它们：`index.html`里的`<link rel=\"alternate\">`标签、JavaScript关闭时显示的一小串链接，以及每页的页脚。"
+ "8e835680a066": {
+  "en": "It's built with [Astro](https://astro.build/) from the same Markdown files you see in the repo, so there's nothing to keep in sync by hand: edit a rule, push, and the site shows the change. Every page has an address of its own, in every language (`/lore/races/`, `/ja/lore/races/`). Links from before, with a `#/` in them, still open the right page.",
+  "t": "它用[Astro](https://astro.build/)构建，内容就是你在仓库里看到的那些Markdown文件，所以不需要手动同步任何东西：改一条规则，推送，网站就会显示改动。每个页面在每种语言里都有自己的地址（`/lore/races/`、`/ja/lore/races/`）。以前带有`#/`的链接仍然能打开正确的页面。"
  },
  "9384751d45ac": {
   "en": "**Dice tray** on every page, and every roll written in the rules (like 2d6+3) is a button.",
   "t": "每一页都有**骰盘**，规则里写的每个掷骰（比如2d6+3）都是一个按钮。"
  },
- "94ce95bc1f35": {
-  "en": "`debug/index.html`, `site/js/debug.js` and `site/js/terminal-screen.js` + `site/css/terminal-screen.css` — **Stats for nerds** (Settings › DEBUG): build, device, network and translation details typed out like an old terminal (the terminal is a reusable component). It reads `stats.json`, which `tools/stats.js` writes when the site is deployed. Not for search engines (noindex, not in the sitemap or llms.txt); it saves and sends nothing",
-  "t": "`debug/index.html`、`site/js/debug.js` 和 `site/js/terminal-screen.js` + `site/css/terminal-screen.css` — **详细统计信息**（设置 › DEBUG）：像老式终端一样打出构建、设备、网络和翻译详情（终端是一个可复用组件）。它读取 `stats.json`，由 `tools/stats.js` 在网站部署时写出。不面向搜索引擎（noindex，不在站点地图或 llms.txt 中）；它不保存也不发送任何东西"
+ "9c3525f27180": {
+  "en": "Its step summary also lists how big the deployed site is and what fills it (about 95 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB), and what each page costs to open (`perf-budget.json`).",
+  "t": "它的步骤摘要还会列出部署的网站有多大、里面都是什么（约95 MB，大部分是34 MB的打印用地图和7种语言的道具；Pages的上限是1 GB），以及打开每个页面要加载多少内容（`perf-budget.json`）。"
  },
- "95b4c590c974": {
-  "en": "`site/js/i18n.js` — the translations: splits pages into pieces, finds each piece's translation and picks the language (works in the browser and in Node)",
-  "t": "`site/js/i18n.js`——翻译：把页面拆成片段，找出每个片段的译文并选择语言（在浏览器和Node里都能运行）"
+ "9f075949f3d9": {
+  "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The build copies it to the site as it is. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
+  "t": "**Google Search Console：** 仓库顶层的`google0c08003a2b869d98.html`向Google证明这个网站属于Deovandski。构建时会把它原样复制到网站上。千万不要删除或修改它：Google会不时重新检查，没有它网站就不再处于已验证状态。"
+ },
+ "9f46f6697d3b": {
+  "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `public/site/fonts/` from the TeX Gyre originals in `tools/fonts/source/`",
+  "t": "`tools/fonts.py` — 用`tools/fonts/source/`里的TeX Gyre原版生成`public/site/fonts/`里的小号WOFF2字体"
  },
  "9fee70bd27f7": {
   "en": "**What works offline:** the whole site and its tools, every rules and lore page (even ones you haven't opened), and the travel map at normal zoom. Pictures you've looked at stay saved too. To save more ahead of time, use **Save the handouts for offline use** on the handout page (about 4 MB) and **Save the sharp map** on the travel map page (2 MB). **Save every city view for offline use** there saves all the city views (about 4 MB). The 34 MB print map and the handouts PDF aren't saved.",
@@ -239,9 +207,17 @@
   "en": "**Android and Chrome/Edge:** use the browser's install button, or **Install app** in **Settings** (the gear in the top bar). No button there? It says why: on Android, open the page in Chrome first (links opened from WhatsApp, Instagram or Gmail show it in a viewer that can't install). Long-press the app icon for shortcuts to the travel map, the travel planner and the handouts.",
   "t": "**Android和Chrome/Edge：** 使用浏览器的安装按钮，或者**设置**（顶栏中的齿轮）里的**安装应用**。那里没有按钮？它会说明原因：在 Android 上，先用 Chrome 打开页面（从 WhatsApp、Instagram 或 Gmail 打开的链接会显示在无法安装的查看器里）。长按应用图标可以看到旅行地图、旅行计划和道具的快捷方式。"
  },
- "a0d1b0c29279": {
-  "en": "`site/i18n/` — what `node tools/i18n.js build` writes for the site to load: `languages.js`, `<lang>.js` (the site's own text and names) and `<lang>.docs.js` (pages and handouts). Generated, not kept in the repo.",
-  "t": "`site/i18n/`——`node tools/i18n.js build`为网站加载而写出的文件：`languages.js`、`<lang>.js`（网站本身的文字和名称）和`<lang>.docs.js`（页面和道具）。自动生成，不保存在仓库里。"
+ "a8771aeaa07d": {
+  "en": "**Pins on the city views.** On the travel map page, a DM can put named pins with notes on any city view: add, move, edit, delete. A pin belongs to the view it was put on, and when a view is drawn again it stays by the same spots. When a village's picture is merged into another place's (Bahyum's), its pins show around the village there. They're kept with the campaign, so they're in the save file. Player mode shows nothing of them, and turning the numbers off hides them too, for showing the picture at the table.",
+  "t": "**城市俯视图上的图钉。** 在旅行地图页面，DM可以在任何城市俯视图上放带名称和笔记的图钉：添加、移动、编辑、删除。图钉属于放上它的那张视图，视图重画时，它会留在同样的地点旁边。当一个村庄的图片并入另一个地方的图片时（巴休姆的图片就是这样），它的图钉会显示在那张图上村庄的周围。它们和战役一起保存，所以也在存档文件里。玩家模式完全不显示它们；关掉编号时它们也会隐藏，方便在桌上展示图片。"
+ },
+ "a94c6bbbfece": {
+  "en": "`tools/llms.js` writes all three into the built site from the page list in `src/lib/pages.js`, so a page added to the menus is added here too. To leave the DM pages out of the first two, set `INCLUDE_DM` to `false` at the top of the script.",
+  "t": "`tools/llms.js`根据`src/lib/pages.js`里的页面列表把这三个文件写进构建好的网站，所以加到菜单里的页面也会自动加到这里。如果不想让前两个文件包含DM页面，就把脚本开头的`INCLUDE_DM`设为`false`。"
+ },
+ "aaf7c7a988f6": {
+  "en": "`src/pages/` — which pages get built, in which languages; `src/layouts/Base.astro` and `src/components/` — what they look like (the top bar, the menu, a rules page, a tool's page, the start page, search, Stats for nerds)",
+  "t": "`src/pages/` — 要构建哪些页面、用哪些语言；`src/layouts/Base.astro`和`src/components/` — 它们的样子（顶栏、菜单、规则页面、工具页面、起始页、搜索、详细统计信息）"
  },
  "ac0e8711c7e3": {
   "en": "The repo doubles as a website on GitHub Pages: **https://westmarch.husbandoutworld.com/**",
@@ -259,6 +235,10 @@
   "en": "**Distances:** the rules are written in feet and miles, as in D&D. English shows them that way; the translations show them in meters and kilometers (`5 ft` = `1.5 m`, `1 mile` = `1.5 km`, the usual D&D conversion), on every page, in the tools and on the translated handouts. **Settings → Distances** switches between the two in any language, and the choice is remembered. Heights and altitudes the lore already gives in meters and kilometers (the world's own units) stay as they are.",
   "t": "**距离：** 规则和D&D一样用英尺和英里书写。英语版照原样显示；各翻译版则以米和公里显示（`5 ft` = `1.5 m`，`1 mile` = `1.5 km`，即D&D常用的换算），适用于每个页面、各个工具和翻译版讲义。在任何语言下都可以用**设置 → 距离**在两者之间切换，选择会被记住。设定中本来就以米和公里给出的高度和海拔（这个世界自己的单位）保持不变。"
  },
+ "b21d84a15c0d": {
+  "en": "`src/scripts/` — `core.js` (dice and saving), `content.js` (the Markdown in the browser), `app.js` (what every page has: menus, dice tray, save files, Settings), `search.js`, `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: Vraki Atlas's world map and trip planner from `data/vraki/`, the route lengths, and the road circles panel), `watch.js` (the lore site's Time Keeper from `data/`, placed on the pages that have a slot for it), `mood.js` (the lore site's Castle Mood calculator), `debug.js` (Stats for nerds), and the reusable components, which [README.md](../README.md#reusable-components) lists. `entries/` holds one short file for each kind of page: the scripts that page loads",
+  "t": "`src/scripts/` — `core.js`（骰子和保存）、`content.js`（浏览器里的Markdown）、`app.js`（每个页面都有的东西：菜单、骰子盘、存档文件、设置）、`search.js`、`tools.js`（计算器、冒险者卡片、道具）、`travel.js`（旅行计划）、`dm.js`（队伍、战役、魔兽图鉴、随机表）、`start.js`（玩家入门和DM入门）、`map.js`（旅行地图页：来自`data/vraki/`的Vraki Atlas世界地图和旅行计划、路线长度和道路圈面板）、`watch.js`（世界观网站的时计，来自`data/`，放在留有位置的页面上）、`mood.js`（世界观网站的城堡心情计算器）、`debug.js`（详细统计信息），以及[README.md](../README.md#reusable-components)列出的可复用组件。`entries/`里每种页面有一个短文件：那个页面要加载的脚本"
+ },
  "b70a8ac2bc53": {
   "en": "**Party.** HP, temp HP, Soul Points, exhaustion, conditions, revival debt and death tracking, shared with the travel planner's fights.",
   "t": "**队伍。** HP、临时HP、灵魂点数、力竭、状态、复活债和死亡记录，与旅行计划中的战斗共享。"
@@ -266,14 +246,6 @@
  "ba1cdcc07a20": {
   "en": "Edit the `.md` file. The site and its tools read it directly. Keep the existing format (for example `## Name (CR 3) — Region` and `Large · AC 14 · HP 80` in the stat blocks, the 5e size first, numbered lists under each region in Events & Encounters) so the tools can read it.",
   "t": "编辑`.md`文件。网站及其工具会直接读取它。请保持现有格式（例如数据卡中的`## Name (CR 3) — Region`和`Large · AC 14 · HP 80`，5e体型写在最前，以及Events & Encounters中每个地区下的编号列表），这样工具才能读取。"
- },
- "bd9e20382f78": {
-  "en": "Its step summary also lists how big the deployed site is and what fills it (about 80 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB). The workflows use the Node 24 releases of GitHub's actions.",
-  "t": "它的步骤摘要还会列出部署的网站有多大、里面都是什么（约80 MB，大部分是34 MB的打印用地图和7种语言的道具；Pages的上限是1 GB）。工作流使用GitHub各个action的Node 24版本。"
- },
- "bda3664d9e93": {
-  "en": "`site/js/city-view.js` and `site/css/city-view.css` — the city views' dialog (a reusable component), set up by `map.js`",
-  "t": "`site/js/city-view.js` 和 `site/css/city-view.css` — 城市俯视图的对话框（一个可复用组件），由 `map.js` 设置"
  },
  "be1ab3934370": {
   "en": "**The banner:** every translated page starts with \"AI-Translated to (language) from Original works by Deovandski and Mitsukiven/Feiourm\" in that language, and a one-click switch back to English.",
@@ -283,65 +255,57 @@
   "en": "**Picking one:** open **Settings** (the gear in the top bar, there at every screen size). It lists every language in its own script with how much of it is done, has the distance and light/dark choices, and links to [issue #7](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/issues/7) for asking for another language. On a first visit the site picks your browser's language by itself, once that translation is at least 90% done. A link can force one with `?lang=ja`.",
   "t": "**选择语言：** 打开**设置**（顶栏中的齿轮，在任何屏幕尺寸下都会显示）。那里用各自的文字列出每种语言及其完成度，还有距离和浅色/深色选项，以及一个用来申请新语言的[issue #7](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/issues/7)链接。第一次访问时，只要你浏览器语言的翻译完成度至少达到90%，网站就会自动选择它。链接里加上`?lang=ja`可以强制指定语言。"
  },
- "bf5e2b39295b": {
-  "en": "Add the `.md` file, then add a line for it in the list at the top of `site/js/content.js` so it appears in the menus, search, `llms.txt` and the sitemap.",
-  "t": "添加`.md`文件，然后在`site/js/content.js`顶部的列表里为它加一行，这样它就会出现在菜单、搜索、`llms.txt`和站点地图中。"
- },
  "c0ff188c3eaa": {
   "en": "**`llms-full.txt`**: every page in one file, in the same order, with links made absolute.",
   "t": "**`llms-full.txt`**：所有页面按相同顺序合成一个文件，链接改为绝对路径。"
- },
- "c12662ad82f0": {
-  "en": "**Pins on the city views.** On the travel map page, a DM can put named pins with notes on any city view: add, move, edit, delete. A pin belongs to the view it was put on, and when a view is drawn again it stays by the same spots. They're kept with the campaign, so they're in the save file. Player mode shows nothing of them, and turning the numbers off hides them too, for showing the picture at the table.",
-  "t": "**城市俯视图上的图钉。** 在旅行地图页面，DM可以在任何城市俯视图上放带名称和笔记的图钉：添加、移动、编辑、删除。图钉属于放上它的那张视图，视图重画时，它会留在同样的地点旁边。它们和战役一起保存，所以也在存档文件里。玩家模式完全不显示它们；关掉编号时它们也会隐藏，方便在桌上展示图片。"
  },
  "c1f154a148c3": {
   "en": "Everything you enter saves in your browser as you go (local storage). Use the save button in the top bar to **download a save file (.json)** and **load it** on another device or browser, or to keep a backup. Nothing is sent anywhere: there's no server, no account, no cookies and no analytics.",
   "t": "你输入的一切都会随时保存在浏览器里（本地存储）。用顶栏的保存按钮可以**下载存档文件（.json）**，在另一台设备或浏览器上**载入**，或者留作备份。不会向任何地方发送任何东西：没有服务器、没有账号、没有Cookie、没有统计分析。"
  },
- "c5fc4728f296": {
-  "en": "`site/js/install-app.js` and `site/css/install-app.css` — the Install app button and hints in Settings (a reusable component)",
-  "t": "`site/js/install-app.js` 和 `site/css/install-app.css` — 设置中的安装应用按钮和提示（一个可复用组件）"
- },
- "c795334a2b9e": {
-  "en": "Refresh the offline copy",
-  "t": "刷新离线副本"
+ "c7818eb5dfbd": {
+  "en": "`public/site/` — files that go in as they are: the app's manifest and icons (made from the Forway emblem), the fonts, and `city-pins-first.json` (where the spots were on the first pictures, for pins from before a pin kept that itself; a record: never change it)",
+  "t": "`public/site/` — 原样放进网站的文件：应用的清单和图标（用福威徽章制作）、字体，以及`city-pins-first.json`（最初的图片上各个地点的位置，供图钉自己还不会记录位置时放下的那些图钉使用；这是一份记录：永远不要改动）"
  },
  "c98977f81652": {
   "en": "**iPhone and iPad:** in Safari, tap Share, then **Add to Home Screen**.",
   "t": "**iPhone和iPad：** 在Safari中点“分享”，然后选**添加到主屏幕**。"
  },
+ "cd527caf7721": {
+  "en": "With a connection, the site always checks the server for its pages, so the first visit after a deploy already shows the new version; with no answer in 4 seconds, the saved copy is used. Pictures come from the saved copy and refresh in the background. Each deploy saves a fresh copy and drops the old one.",
+  "t": "有网络时，网站总会向服务器确认页面，所以发布后的第一次访问就能看到新版本；4秒内没有响应就使用保存的副本。图片使用保存的副本，并在后台更新。每次发布都会保存一份新副本并丢弃旧的。"
+ },
+ "d0767ede7055": {
+  "en": "`src/integrations/repo-files.js` — copies the repo's own files into the built site at the addresses they always had, and writes `site/docs.json` (the text of every page, for the search and the tools) and `site/offline.json` (what to save for offline use)",
+  "t": "`src/integrations/repo-files.js` — 把仓库自己的文件按一直以来的地址复制到构建好的网站，并写出`site/docs.json`（每个页面的文字，供搜索和工具使用）和`site/offline.json`（离线使用时要保存什么）"
+ },
+ "d1a32143b757": {
+  "en": "Add the `.md` file, then add a line for it in the list at the top of `src/lib/pages.js`, with its title and its address, so it gets a page and appears in the menus, search, `llms.txt` and the sitemap. An address that's out there never changes.",
+  "t": "添加`.md`文件，然后在`src/lib/pages.js`顶部的列表里为它加一行，写上标题和地址，这样它就会有自己的页面，并出现在菜单、搜索、`llms.txt`和站点地图中。已经公开的地址永远不变。"
+ },
+ "d32d3b694995": {
+  "en": "`tools/i18n.js` — the translations: what's left to translate, saving them, and `build`, which writes `site/i18n/`: `languages.js`, `<lang>.js` (the site's own text and names) and `<lang>.docs.js` (pages and handouts). Generated, not kept in the repo",
+  "t": "`tools/i18n.js` — 翻译：还有什么要翻译、保存译文，以及`build`，它会写出`site/i18n/`：`languages.js`、`<lang>.js`（网站本身的文字和名称）和`<lang>.docs.js`（页面和道具）。自动生成，不保存在仓库里"
+ },
  "d5a0fd62cc4a": {
   "en": "**DM mode:** everything players see, plus the DM pages and:",
   "t": "**DM模式：** 玩家能看到的一切，加上DM页面以及："
  },
- "d7f731c7f615": {
-  "en": "`site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: the Forway emblem (art by Mitsukiven & Feiourm) spins under \"Please wait a sec\" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)",
-  "t": "`site/js/pixel-loader.js` 和 `site/css/pixel-loader.css` — 加载遮罩：在第一个页面画好之前，福威的徽记（画作：Mitsukiven & Feiourm）在“请稍等一下”下面旋转（一个可复用组件；`app.js` 会发出 `app:ready`）"
- },
- "d89a0a9bfcbe": {
-  "en": "`site/manifest.webmanifest` and `site/icons/` — the app's name, colours, icons (made from the Forway emblem) and shortcuts",
-  "t": "`site/manifest.webmanifest`和`site/icons/`——应用的名称、颜色、图标（用福威徽章制作）和快捷方式"
+ "dc0aa5803ba7": {
+  "en": "`tools/check-site.js` — run by the **Check** workflow on every pull request: every script's syntax and names, every page in `src/lib/pages.js`, the links inside the Markdown, and every link, heading, script and picture of the built site. It fails when one is broken",
+  "t": "`tools/check-site.js` — 由**Check**工作流在每个拉取请求上运行：检查每个脚本的语法和名称、`src/lib/pages.js`中的每个页面、Markdown里的链接，以及构建好的网站的每个链接、标题、脚本和图片。只要有一项出错就会失败"
  },
  "de3caeb1cd83": {
   "en": "Add a new page",
   "t": "添加新页面"
  },
- "e02dd0b09522": {
-  "en": "`site/build-llms.js` writes all three from the page list in `site/js/content.js`, so a page added to the menus is added here too. The publishing workflow runs it on every deploy; the files aren't kept in the repo. To leave the DM pages out, set `INCLUDE_DM` to `false` at the top of the script.",
-  "t": "`site/build-llms.js`根据`site/js/content.js`里的页面列表写出这三个文件，所以加到菜单里的页面也会自动加到这里。发布工作流在每次部署时运行它；这些文件不保存在仓库里。如果不想包含DM页面，就把脚本开头的`INCLUDE_DM`设为`false`。"
- },
- "e194197fc0bc": {
-  "en": "`site/snapshot.js` — the bundled offline copy (generated); the installed app uses it to read every page offline",
-  "t": "`site/snapshot.js`——打包的离线副本（自动生成）；已安装的应用用它离线读取每个页面"
+ "de773111e578": {
+  "en": "The workflow in `.github/workflows/pages.yml` publishes the site on every push to `main`, and once a day so changes in Vraki Atlas (the map, the trip planner) and on the lore site (the Time Keeper) show up here too: it copies what comes from those two, builds every page in every language, and deploys them to GitHub Pages. You can also run it by hand from the Actions tab (**Website → Run workflow**).",
+  "t": "`.github/workflows/pages.yml`中的工作流会在每次推送到`main`时发布网站，并且每天发布一次，好让Vraki Atlas（地图、旅行计划）和世界观网站（时计）上的改动也出现在这里：它会复制来自这两处的内容，构建每种语言的每个页面，并部署到GitHub Pages。你也可以在Actions标签页手动运行它（**Website → Run workflow**）。"
  },
  "e27b617aa841": {
   "en": "**Save files** don't depend on the language: one saved in Japanese loads in English and the other way round.",
   "t": "**存档文件**与语言无关：用日语保存的存档可以在英文版中载入，反之亦然。"
- },
- "e4f891bce4de": {
-  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, the embassy (one view for many towns) gets the list of the towns whose doors lead to it, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
-  "t": "`tools/city-views.js` — 把城市俯视图（图片和数据）从世界观网站复制到 `data/city-views/`，该文件夹不提交到仓库。Pages工作流在每次部署时运行它。不完整的俯视图会被略过并给出警告；网站还不能显示的俯视图种类会被跳过；大使馆（一张俯视图供许多城镇共用）会得到一份清单，列出哪些城镇的门通向它；如果一张都没有，旅行地图页面就不会提到城市俯视图。本地网站：运行 `node tools/city-views.js`，或者把世界观网站本地构建的 `data/city-views` 文件夹交给它"
  },
  "e56cfa5d7cde": {
   "en": "The site comes in English and six translations: 中文 (Simplified Chinese), 日本語 (Japanese), Português (Brazil), Español (Spain), العربية (Arabic) and 한국어 (Korean). They are AI translations of the English, written ahead of time and kept in the repo; nothing is translated on the fly, and English stays the original.",
@@ -359,6 +323,10 @@
   "en": "Change English text",
   "t": "修改英文文字"
  },
+ "eb78d6ccefc9": {
+  "en": "**`sitemap.xml`**: every page in every language, without the DM pages, for search engines.",
+  "t": "**`sitemap.xml`**：每种语言的每个页面，不含DM页面，供搜索引擎使用。"
+ },
  "eb8e9f5f308b": {
   "en": "Install it as an app (works offline)",
   "t": "安装为应用（可离线使用）"
@@ -367,21 +335,21 @@
   "en": "Change a route's length, or add a route",
   "t": "修改一条路线的长度，或添加一条路线"
  },
- "ebe9a6c9e97e": {
-  "en": "`site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn (GUST Font License, see `GUST-FONT-LICENSE.txt`): the unmodified originals in `source/`, and the small WOFF2 copies the site loads, cut down to the characters it uses and renamed \"VWM\" as the license asks (`MANIFEST-vwm.txt`, made by `tools/fonts.py`). The Vraki font and the art come from the `Handouts/source/assets` folder.",
-  "t": "`site/fonts/`——TeX Gyre Schola和TeX Gyre Heros Cn（GUST Font License，见`GUST-FONT-LICENSE.txt`）：`source/` 里是未经修改的原版，网站加载的是精简过的 WOFF2 版本，只保留网站用到的字符，并按许可证的要求改名为“VWM”（`MANIFEST-vwm.txt`，由 `tools/fonts.py` 生成）。Vraki字体和美术来自`Handouts/source/assets`文件夹。"
- },
- "f164e463e3f4": {
-  "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",
-  "t": "`site/js/side-drawer.js` 和 `site/css/side-drawer.css` — 在900px及以下把侧边菜单变成抽屉（一个可复用组件）"
+ "ecdb70eba369": {
+  "en": "`sw.js` — the service worker that saves the site for offline use (at the top of the site so it covers all of it)",
+  "t": "`sw.js`——为离线使用保存网站的service worker（放在网站的最顶层，以覆盖整个网站）"
  },
  "f2de4b10ebd5": {
   "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (worked out from the in-world date or today's real date, or picked by the DM), the Inside Job Heat, faction reputation and a session log.",
   "t": "**战役。** 世界内日期、巴休姆的城堡心情（由世界内日期或今天的现实日期推算，或由DM选择）、内应计划的热度、派系声望和跑团日志。"
  },
- "fe7c0b8f9905": {
-  "en": "`site/js/lang-picker.js` and `site/css/lang-picker.css` — the language list in Settings (a reusable component)",
-  "t": "`site/js/lang-picker.js`和`site/css/lang-picker.css`——设置中的语言列表（一个可复用组件）"
+ "f7ccfbb1983f": {
+  "en": "`public/site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn (GUST Font License, see `GUST-FONT-LICENSE.txt`): small WOFF2 copies, cut down to the characters the site uses and renamed \"VWM\" as the license asks (`MANIFEST-vwm.txt`). The Vraki font and the art come from the `Handouts/source/assets` folder",
+  "t": "`public/site/fonts/` — TeX Gyre Schola和TeX Gyre Heros Cn（GUST Font License，见`GUST-FONT-LICENSE.txt`）：小号的WOFF2版本，只保留网站用到的字符，并按许可证的要求改名为“VWM”（`MANIFEST-vwm.txt`）。Vraki字体和美术来自`Handouts/source/assets`文件夹"
+ },
+ "fc7b5fb2948c": {
+  "en": "Every rules and lore page is finished HTML with its own address, title and description, so search engines and AI tools can read it without running any JavaScript. The tools need JavaScript, because they draw what's saved in your browser. These files help too:",
+  "t": "每个规则和世界观页面都是做好的HTML，有自己的地址、标题和描述，所以搜索引擎和AI工具不用运行任何JavaScript就能读到。工具则需要JavaScript，因为它们显示的是保存在你浏览器里的内容。这些文件也有帮助："
  },
  "febe621a1e51": {
   "en": "For AI tools and search engines",

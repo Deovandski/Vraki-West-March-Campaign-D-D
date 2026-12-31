@@ -11,10 +11,6 @@
   "en": "Questions: open an [issue](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/issues).",
   "t": "有问题：请开一个 [issue](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/issues)。"
  },
- "30832edf8296": {
-  "en": "`vraki-west-march:map`: the travel map's Layers list: which layers are on, their order and how see-through they are. Reset in the list clears it.",
-  "t": "`vraki-west-march:map`：旅行地图的图层列表：打开了哪些图层、它们的顺序和透明度。列表里的“重置”会清除它。"
- },
  "30e70172e175": {
   "en": "Privacy",
   "t": "隐私"
@@ -23,24 +19,28 @@
   "en": "**What your browser keeps.** The site saves these in your browser's local storage, so they're there next time. They never leave your device; clearing the site's data removes them, and the save menu can download them as a file.",
   "t": "**浏览器里保存的内容。** 网站把下面这些保存在浏览器的本地存储里，下次来时还在。它们从不离开你的设备；清除网站数据就会删除它们，也可以通过保存菜单把它们下载成文件。"
  },
- "84d5364f3147": {
-  "en": "The website at https://westmarch.husbandoutworld.com/ has no cookies, no analytics, no ads and no accounts. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) sees your IP address when it sends you a page. One picture on the Maps page comes straight from GitHub too (the original world map in the HusbandOutWorld repository). The travel map page shows the Interactive World Map from the #HusbandOutWorld website: the map itself is copied onto this site, but its pictures load from www.husbandoutworld.com, so that site (also on GitHub Pages) sees your IP address when you open the travel map; its links to the World Lore go there too. Only its pictures load from there: no script or cookie from that site runs on this one. The travel planner on the travel map page comes from there the same way: copied onto this site, it reads nothing from your device, saves nothing and sends nothing. The city views on that page are copied onto this site too, pictures included, so opening one asks no other website for anything. The Time Keeper comes from there as well (the pocket watch on the Time, Campaign and travel planner pages): copied onto this site, with its picture and its two links loading from www.husbandoutworld.com. It reads your device's clock to light the time right now, and saves and sends nothing. The Castle Mood calculator on the Campaign page comes from that website too and is copied onto this one: it reads your device's date, and saves and sends nothing (your choice of where the mood comes from is kept with your campaign, below).",
-  "t": "https://westmarch.husbandoutworld.com/ 这个网站没有 Cookie、没有统计分析、没有广告，也没有账号。所有东西都在你的浏览器里运行；你输入的内容不会发送到任何地方。网站托管在 GitHub Pages 上，所以 [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) 在给你发送页面时能看到你的 IP 地址。地图页上有一张图片也直接来自 GitHub（HusbandOutWorld 仓库里的原版世界地图）。旅行地图页显示的是 #HusbandOutWorld 网站的互动世界地图：地图本身复制到了本网站，但它的图片从 www.husbandoutworld.com 加载，所以你打开旅行地图时，那个网站（同样在 GitHub Pages 上）能看到你的 IP 地址；它指向世界观的链接也通往那里。从那里加载的只有图片：那个网站的脚本和 Cookie 都不会在本网站运行。旅行地图页面上的旅行计划也以同样的方式来自那里：它被复制到本网站上，不从你的设备读取任何内容，不保存任何内容，也不发送任何内容。该页面上的城市俯视图也复制到了本网站上，包括图片，所以打开它们不会向任何其他网站请求内容。时计（时间、战役和旅行计划页面上的怀表）也来自那里：它被复制到本网站上，图片和两个链接从www.husbandoutworld.com加载。它会读取你设备的时钟来亮起此刻的时间，但不保存也不发送任何内容。战役页面上的城堡心情计算器也来自那个网站，并被复制到本网站上：它会读取你设备的日期，但不保存也不发送任何内容（你选择的心情来源会和你的战役一起保存，见下文）。"
+ "89f6796be54c": {
+  "en": "`vraki-west-march:v1`: everything you enter in the tools (adventurers, party, trips, campaign tracker, the season and snow on the travel map, the DM's pins and notes on city views, dice log) and whether you're a player or the DM.",
+  "t": "`vraki-west-march:v1`：你在工具里输入的一切（冒险者、队伍、旅程、战役记录、旅行地图上的季节和雪、DM放在城市俯视图上的图钉和笔记、骰子记录），以及你是玩家还是 DM。"
  },
  "9a24b3414369": {
   "en": "`vraki-west-march:lang`, `vraki-west-march:theme` and `vraki-west-march:units`: your Language, Theme (light or dark) and Distances choices from Settings.",
   "t": "`vraki-west-march:lang`、`vraki-west-march:theme` 和 `vraki-west-march:units`：你在设置里选择的语言、主题（浅色或深色）和距离。"
  },
- "9bffa3f165d6": {
-  "en": "**Offline copies.** So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the site's pages, scripts, styles and fonts, and of the pictures you look at, in your browser's Cache Storage (the travel map's world map included, once you've opened it). Nothing from other websites is saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
-  "t": "**离线副本。** 为了让网站（如果你安装了，还有应用）在没有网络时也能打开，服务工作线程会把网站的页面、脚本、样式和字体，以及你看过的图片，保存到浏览器的 Cache Storage 里（旅行地图的世界地图也一样，只要你打开过一次）。其他网站的东西都不保存。这些副本留在你的设备上，绝不会发送到任何地方；清除网站数据就会删除它们。"
+ "b041c8ab6f9d": {
+  "en": "The website at https://westmarch.husbandoutworld.com/ has no cookies, no analytics, no ads and no accounts. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) sees your IP address when it sends you a page. One picture on the Maps page comes straight from GitHub too (the original world map in the HusbandOutWorld repository). The travel map page shows the world map of Vraki Atlas, the map editor of the same world. It is copied onto this site, pictures included, so opening it asks no other website for anything; only its links to the World Lore go to www.husbandoutworld.com, when you press one. The travel planner on that page is copied the same way: it saves nothing and sends nothing. The city views on that page are copied onto this site too, pictures included, so opening one asks no other website for anything. The Time Keeper comes from there as well (the pocket watch on the Time, Campaign and travel planner pages): copied onto this site, with its picture and its two links loading from www.husbandoutworld.com. It reads your device's clock to light the time right now, and saves and sends nothing. The Castle Mood calculator on the Campaign page comes from that website too and is copied onto this one: it reads your device's date, and saves and sends nothing (your choice of where the mood comes from is kept with your campaign, below).",
+  "t": "https://westmarch.husbandoutworld.com/ 这个网站没有 Cookie、没有统计分析、没有广告，也没有账号。所有东西都在你的浏览器里运行；你输入的内容不会发送到任何地方。网站托管在 GitHub Pages 上，所以 [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) 在给你发送页面时能看到你的 IP 地址。地图页上有一张图片也直接来自 GitHub（HusbandOutWorld 仓库里的原版世界地图）。旅行地图页显示的是 Vraki Atlas（同一个世界的地图编辑器）的世界地图。它连同图片一起复制到了本网站，所以打开它不会向任何其他网站请求内容；只有它指向世界观的链接会在你点按时通往 www.husbandoutworld.com 网站。该页面上的旅行计划也是这样复制来的：它不保存任何内容，也不发送任何内容。该页面上的城市俯视图也复制到了本网站上，包括图片，所以打开它们不会向任何其他网站请求内容。时计（时间、战役和旅行计划页面上的怀表）来自 #HusbandOutWorld 网站：它被复制到本网站上，图片和两个链接从www.husbandoutworld.com加载。它会读取你设备的时钟来亮起此刻的时间，但不保存也不发送任何内容。战役页面上的城堡心情计算器也来自那个网站，并被复制到本网站上：它会读取你设备的日期，但不保存也不发送任何内容（你选择的心情来源会和你的战役一起保存，见下文）。"
+ },
+ "bc9a028922e1": {
+  "en": "**Offline copies.** So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the site's pages (in English and in the language you read), scripts, styles and fonts, and of the pictures you look at, in your browser's Cache Storage (the travel map's world map included, once you've opened it). Nothing from other websites is saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
+  "t": "**离线副本。** 为了让网站（如果你安装了，还有应用）在没有网络时也能打开，服务工作线程会把网站的页面（英文和你阅读的语言）、脚本、样式和字体，以及你看过的图片，保存到浏览器的 Cache Storage 里（旅行地图的世界地图也一样，只要你打开过一次）。其他网站的东西都不保存。这些副本留在你的设备上，绝不会发送到任何地方；清除网站数据就会删除它们。"
+ },
+ "c9ef56f81f44": {
+  "en": "`vraki-west-march:map`: the travel map's Layers list: which layers are on.",
+  "t": "`vraki-west-march:map`：旅行地图的图层列表：打开了哪些图层。"
  },
  "da768e5a7605": {
   "en": "**Translations.** The website is also offered in Chinese, Japanese, Portuguese, Spanish, Arabic and Korean. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top; nothing is sent to a translation service while you read.",
   "t": "**翻译。** 本网站还提供中文、日语、葡萄牙语、西班牙语、阿拉伯语和韩语版本。这些版本是由 AI（Claude）根据英文原文预先翻译的，页面顶部的横幅也会说明；你阅读时不会有任何内容发送给翻译服务。"
- },
- "fa687a59414a": {
-  "en": "`vraki-west-march:v1`: everything you enter in the tools (adventurers, party, trips, campaign tracker, the DM's pins and notes on city views, dice log) and whether you're a player or the DM.",
-  "t": "`vraki-west-march:v1`：你在工具里输入的一切（冒险者、队伍、旅程、战役记录、DM放在城市俯视图上的图钉和笔记、骰子记录），以及你是玩家还是 DM。"
  }
 }

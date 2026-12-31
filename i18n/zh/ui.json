@@ -3,6 +3,10 @@
   "en": "0 (cantrip ring)",
   "t": "0（戏法戒指）"
  },
+ "00212673d134": {
+  "en": "The map is Vraki Atlas’s, the same as the <a href=\"{url}\">Interactive World Map</a> on the #HusbandOutWorld site: its places, villages, landmarks, regions (forests, highlands, lowlands, open land, swamps, water and economic), where creatures and plants live, factions and danger types. Pick what it shows under Layers, and press a place or a road circle to see what it is.",
+  "t": "这张地图来自Vraki Atlas，和#HusbandOutWorld网站上的<a href=\"{url}\">互动世界地图</a>是同一张：上面有地点、村庄、地标、区域（森林、高地、低地、开阔地、沼泽、水域和经济区）、生物和植物的栖息地、派系和危险类型。在“图层”里选择要显示的内容，点一个地点或一个道路圈就能看到它是什么。"
+ },
  "005af12d9be9": {
   "en": "{page} is for the DM",
   "t": "{page}仅供DM使用"
@@ -139,6 +143,10 @@
   "en": "Kaiana",
   "t": "凯阿娜"
  },
+ "09b1cd59bafe": {
+  "en": "The map’s pictures are saved for offline use",
+  "t": "地图的图片已保存，可离线使用"
+ },
  "0a5e54ffd7f1": {
   "en": "Character voices (Sound-Alike)",
   "t": "角色声音（Sound-Alike）"
@@ -171,6 +179,10 @@
   "en": "Lower",
   "t": "降低"
  },
+ "0d0319126cc0": {
+  "en": "The Leaders' rooms",
+  "t": "领袖们的房间"
+ },
  "0d1046bdad4d": {
   "en": "d6 {n} against Heat {h}: {what}",
   "t": "d6 {n} 对热度 {h}：{what}"
@@ -182,6 +194,10 @@
  "0d92c49ae3f7": {
   "en": "One way",
   "t": "单程"
+ },
+ "0da323a6d301": {
+  "en": "The Farm King's room",
+  "t": "农场之王的房间"
  },
  "0df5a124f1dc": {
   "en": "<b>Travel by circles:</b> count the circles on the travel map (Forway to Sanbi is 6); each is 1, 2 or 3 days.",
@@ -318,6 +334,10 @@
  "1c037f803608": {
   "en": "Search rules, lore, creatures",
   "t": "搜索规则、世界观、生物"
+ },
+ "1c6e2f4fdb5b": {
+  "en": "The Courtroom Scientist's study",
+  "t": "宫廷科学家的书房"
  },
  "1d0b0dcd4d4c": {
   "en": "On the <b>Campaign</b> page: name it, set the in-world date, choose what sets the Castle Mood (the in-world date, the real date or you), and start the Heat and faction reputation.",
@@ -471,6 +491,10 @@
   "en": "All pre-made adventurers",
   "t": "所有预制冒险者"
  },
+ "278b57696e03": {
+  "en": "Bar",
+  "t": "酒吧"
+ },
  "27be80977c16": {
   "en": "Add the adventurers who signed up on the <b>Party</b> page (pre-mades load in one click).",
   "t": "在<b>队伍</b>页面添加报名的冒险者（预设冒险者一键载入）。"
@@ -539,6 +563,10 @@
   "en": "Next step",
   "t": "下一步"
  },
+ "2b33bc70f404": {
+  "en": "Guards' quarters",
+  "t": "卫兵宿舍"
+ },
  "2b661624c9a2": {
   "en": "a cantrip ring",
   "t": "一枚戏法戒指"
@@ -570,6 +598,10 @@
  "2d9112504f35": {
   "en": "Not rolled",
   "t": "未掷骰"
+ },
+ "2d9f76bc3f59": {
+  "en": "The season on the map",
+  "t": "地图上的季节"
  },
  "2da0d506129b": {
   "en": "{n} pearl",
@@ -618,6 +650,10 @@
  "30490aa8812d": {
   "en": "Keep a shared copy of the travel map to mark explored circles.",
   "t": "保留一份共享的旅行地图，用来标记探索过的圈。"
+ },
+ "30dacde7c2a0": {
+  "en": "Show the season of the campaign’s date",
+  "t": "显示战役日期所在的季节"
  },
  "30e70172e175": {
   "en": "Privacy",
@@ -855,6 +891,10 @@
   "en": "The Castle Mood follows this date, unless you set it another way.",
   "t": "城堡心情跟随这个日期，除非你另行设定。"
  },
+ "3f1ca1a5c23d": {
+  "en": "Communal toilets",
+  "t": "公共厕所"
+ },
  "3f22bdc32c96": {
   "en": "Count the circles between two places. Each circle is 1, 2 or 3 days of travel, and the DM picks which.",
   "t": "数一数两地之间有几个圈。每个圈是1、2或3天的路程，由DM决定。"
@@ -886,6 +926,10 @@
  "43570e0f7ad6": {
   "en": "Start at the embassy, run the trip shift by shift, and end with the party back somewhere safe.",
   "t": "从大使馆出发，一个时段一个时段地推进旅程，最后让队伍回到某个安全的地方。"
+ },
+ "436f5a875747": {
+  "en": "Fireplace",
+  "t": "壁炉"
  },
  "438bdebde806": {
   "en": "Landmark",
@@ -947,6 +991,10 @@
   "en": "Contract room",
   "t": "合同室"
  },
+ "4684e58af79b": {
+  "en": "Bahyum village",
+  "t": "巴休姆村"
+ },
  "46b2d525a804": {
   "en": "Hidden from players.",
   "t": "对玩家隐藏。"
@@ -990,6 +1038,10 @@
  "49c673a3212f": {
   "en": "Handouts and props",
   "t": "道具"
+ },
+ "49c84d6976fe": {
+  "en": "Feast table",
+  "t": "宴会桌"
  },
  "49e40318c7a0": {
   "en": "the trip",
@@ -1075,6 +1127,10 @@
   "en": "Started over.",
   "t": "已重新开始。"
  },
+ "4ef0674f2b3d": {
+  "en": "Lookout",
+  "t": "瞭望台"
+ },
  "4ef6cb0d5c55": {
   "en": "In",
   "t": "单位"
@@ -1138,10 +1194,6 @@
  "51e06d6677ee": {
   "en": "The biggest you can afford is {what}.",
   "t": "你负担得起的最高是{what}。"
- },
- "52756b0b8396": {
-  "en": "You opened the site straight from a file. Pages load best when the site is served: open it on GitHub Pages, or run <code>python -m http.server</code> in the repo folder and visit <code>http://localhost:8000</code>.",
-  "t": "你是直接从文件打开本站的。通过服务器访问时页面加载效果最好：在 GitHub Pages 上打开，或在仓库文件夹中运行 <code>python -m http.server</code> 并访问 <code>http://localhost:8000</code>。"
  },
  "5297a254825f": {
   "en": "<b>Hash:</b> double HP, +2 to attack and damage, special abilities +1d6 damage and +2 save DCs, always hostile. Eating its meat gives 1 Exposure.",
@@ -1243,10 +1295,6 @@
   "en": "Cargo:",
   "t": "货物："
  },
- "57b5616fa6cb": {
-  "en": "Showing the copy bundled with the site.",
-  "t": "正在显示随网站打包的副本。"
- },
  "57dccde67826": {
   "en": "I'm running it",
   "t": "我来主持"
@@ -1335,6 +1383,10 @@
   "en": "No road or sea lane on the map joins these. The DM decides how many circles it's worth.",
   "t": "地图上没有道路或航线连接这两个地方。值几个圈由DM决定。"
  },
+ "5bf3e6d6240b": {
+  "en": "Feast hall",
+  "t": "宴会厅"
+ },
  "5c0ebe62c3eb": {
   "en": "Hash {name}",
   "t": "哈什{name}"
@@ -1342,6 +1394,10 @@
  "5c0fdc7bfe0b": {
   "en": ": ",
   "t": "："
+ },
+ "5c4a1eb1b518": {
+  "en": "Great hall",
+  "t": "大厅"
  },
  "5c7b10517158": {
   "en": "Pearl",
@@ -1398,6 +1454,10 @@
  "6003ecad9b4e": {
   "en": "Revival window",
   "t": "复活期限"
+ },
+ "605fffdd153d": {
+  "en": "Courtroom",
+  "t": "朝堂"
  },
  "607d3a25513f": {
   "en": "Start from a pre-made one",
@@ -1703,6 +1763,10 @@
   "en": "Rolled {n} shifts.",
   "t": "已为{n}个时段掷骰。"
  },
+ "7457b3fcf350": {
+  "en": "The map without them is already saved when the site is installed.",
+  "t": "安装本站时，不带这些图片的地图已经保存好了。"
+ },
  "7482ff889232": {
   "en": "Cleanup desk",
   "t": "清理服务台"
@@ -1778,6 +1842,10 @@
  "7a7f4479f2d2": {
   "en": "Heat",
   "t": "热度"
+ },
+ "7aceb02451e0": {
+  "en": "Loft",
+  "t": "阁楼"
  },
  "7ae1b64d77df": {
   "en": "Pick Player or DM above for a step-by-step guide, or:",
@@ -2063,10 +2131,6 @@
   "en": "Each debtor keeps",
   "t": "每个欠债者拿到"
  },
- "8b47d4d60c73": {
-  "en": "{n} on this trip",
-  "t": "本次旅程 {n} 人"
- },
  "8b59700fbe91": {
   "en": "Theme",
   "t": "主题"
@@ -2219,6 +2283,10 @@
   "en": "Danger",
   "t": "危险"
  },
+ "941fe0ca86b7": {
+  "en": "Save the map’s pictures for offline use: the towns and the seasons ({n} MB)",
+  "t": "保存地图的图片以便离线使用：城镇和季节（{n} MB）"
+ },
  "947a0a39c960": {
   "en": "Read the DM guide",
   "t": "阅读DM指南"
@@ -2250,6 +2318,10 @@
  "9586003ce71b": {
   "en": "Run it, then wrap it up",
   "t": "主持，然后收尾"
+ },
+ "95a9dd2953bd": {
+  "en": "The Alcohol King's room",
+  "t": "酒之王的房间"
  },
  "95b596f70549": {
   "en": "Rolled {n} shift.",
@@ -2419,6 +2491,10 @@
   "en": "I'm playing",
   "t": "我来玩"
  },
+ "a33df185d2e0": {
+  "en": "Snow on the map",
+  "t": "地图上的雪"
+ },
  "a348695eecca": {
   "en": "You're ready. Grab a quest, sign in blood, and come back alive.",
   "t": "准备好了。接下委托，以血签名，活着回来。"
@@ -2430,6 +2506,10 @@
  "a49efba97da0": {
   "en": "Label, like Long Bridge",
   "t": "标签，例如 朗布里奇"
+ },
+ "a4a0f1d24899": {
+  "en": "Snow comes with the weather, not with the season, so how much there is is up to you. The date is the one on the Campaign page.",
+  "t": "雪随天气而来，不随季节而来，所以有多少雪由你决定。日期就是战役页面上的日期。"
  },
  "a4af28c2205e": {
   "en": "Circle {n}, {days}, by boat",
@@ -2627,6 +2707,10 @@
   "en": "Untitled trip",
   "t": "未命名的旅程"
  },
+ "af6a4952fca7": {
+  "en": "The original world map was drawn by Mitsukiven and Feiourm. On top of it, AI was used to change its layers for the seasons, and for the transition between them.",
+  "t": "原版世界地图由Mitsukiven和Feiourm绘制。在此基础上，AI被用来改变地图的图层，呈现各个季节以及季节之间的过渡。"
+ },
  "afca1e32887d": {
   "en": "Circle {n} <span class=\"muted\">of {total}</span>",
   "t": "第 {n} 圈 <span class=\"muted\">/ 共 {total} 圈</span>"
@@ -2779,6 +2863,10 @@
   "en": "Stat block for {name}",
   "t": "{name}的数据卡"
  },
+ "bb78dacd05d4": {
+  "en": "This tool needs JavaScript.",
+  "t": "这个工具需要JavaScript。"
+ },
  "bb7f81b66eb5": {
   "en": "Look up the creatures you'll need in the bestiary.",
   "t": "在怪物图鉴里查好你需要的生物。"
@@ -2910,14 +2998,6 @@
  "c388207782c5": {
   "en": "Back to the planner",
   "t": "返回计划"
- },
- "c38ae85a7237": {
-  "en": "Couldn't load this page",
-  "t": "无法加载此页面"
- },
- "c390055b0adc": {
-  "en": "The map is the <a href=\"{url}\">Interactive World Map</a> from the #HusbandOutWorld site, with its places, villages, landmarks, regions (forests, highlands, lowlands, open land, swamps, water and economic), where creatures and plants live, factions, danger types and the lands past its edge (in English for now). Pick layers in the Layers list beside the map (on a phone, the Layers tab at the bottom of the screen), and press a place or a road circle for its notes.",
-  "t": "这张地图是#HusbandOutWorld网站的<a href=\"{url}\">互动世界地图</a>，上面有地点、村庄、地标、区域（森林、高地、低地、开阔地、沼泽、水域和经济区）、生物和植物的栖息地、派系、危险类型，以及地图边缘之外的土地（目前是英文）。在地图旁边的图层列表里选择图层（在手机上是屏幕底部的“图层”标签），点一个地点或一个道路圈就能看到它的说明。"
  },
  "c4c39aa5c54b": {
   "en": "Trip",
@@ -3455,6 +3535,10 @@
   "en": "Boat to {place}",
   "t": "乘船前往{place}"
  },
+ "ea1ff5e91d0c": {
+  "en": "Player and DM companion for the Vraki West March, an open-table D&D 5e campaign in the world of #HusbandOutWorld: rules, lore, dice, calculators and a travel planner.",
+  "t": "弗拉基西境（Vraki West March）的玩家与DM助手，这是一场以#HusbandOutWorld世界为舞台的开放式D&D 5e战役：规则、世界观、骰子、计算器和旅行计划。"
+ },
  "ea7972ec280c": {
   "en": "The Inside Job",
   "t": "内应计划"
@@ -3523,6 +3607,10 @@
   "en": "nothing",
   "t": "无"
  },
+ "f009ae481959": {
+  "en": "The travel planner, with the days and the cost of a trip, comes from Vraki Atlas and couldn’t load here. The circle counts above still work.",
+  "t": "能算出行程天数和花费的旅行计划来自Vraki Atlas，在这里没能加载。上面的圈数仍然可用。"
+ },
  "f062360efb26": {
   "en": "From outside",
   "t": "从外面看"
@@ -3554,10 +3642,6 @@
  "f21e0482a573": {
   "en": ", plus one for a dangerous trip",
   "t": "，危险的旅程再加一个"
- },
- "f226267b5670": {
-  "en": "The travel planner, with the days and the cost of a trip, comes from the #HusbandOutWorld site and couldn’t load here. The circle counts above still work.",
-  "t": "能算出行程天数和花费的旅行计划来自#HusbandOutWorld网站，在这里没能加载。上面的圈数仍然可用。"
  },
  "f2be7a7f42df": {
   "en": "Pick an entry…",

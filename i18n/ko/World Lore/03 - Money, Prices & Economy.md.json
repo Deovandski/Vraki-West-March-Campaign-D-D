@@ -107,6 +107,10 @@
   "en": "News/quest postings: 1 pearl (general), 1 amethyst (local warning/quest), 1 aquamarine (kingdom alert), 1 sapphire (emergency)",
   "t": "뉴스/의뢰 게시: 1 펄(일반), 1 애머시스트(지역 경고/의뢰), 1 아쿠아마린(왕국 경보), 1 사파이어(긴급)"
  },
+ "68d5c0c3bef2": {
+  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again. Wingas leave once a day, at Sunnulow, and follow the roads and the coast, never the open ocean or the open desert. It flies only between embassies, and to One Way Camp in Hifuna: a letter to any other place waits at the nearest embassy town until somebody picks it up",
+  "t": "어느 대사관으로든 윙가 우편: **1 펄**(엽서 크기, 최대 무게는 펄 볼 4개). 하루에 길 서클 두 개를 날고(날수는 올림, 최소 하루), 답장에도 똑같은 시간이 또 걸린다. 윙가는 하루에 한 번, 순누로에 떠나고, 길과 해안을 따라 날며 넓은 대양이나 넓은 사막 위로는 절대 날지 않는다. 대사관 사이와 히푸나의 일방통행 야영지까지만 난다: 그 밖의 곳으로 보낸 편지는 누군가 찾으러 올 때까지 대사관이 있는 가장 가까운 마을에서 기다린다"
+ },
  "6a17f305cd94": {
   "en": "**Food highlights** — see Daily Life for each city's signature dishes and prices.",
   "t": "**음식 하이라이트** — 도시별 대표 요리와 가격은 ‘일상’을 보세요."
@@ -234,10 +238,6 @@
  "e1851a410692": {
   "en": "**Another shark** may take the debt over at a discount. Do that a few times and the sharks start to talk: it all becomes one debt that any of them collects.",
   "t": "**다른 고리대금업자**가 빚을 할인된 값에 넘겨받기도 한다. 몇 번 그러다 보면 업자들끼리 말을 나누기 시작한다: 모두 하나의 빚이 되고, 그중 누구든 받으러 온다."
- },
- "edb20f88cbfb": {
-  "en": "Winga mail to any embassy: **1 pearl** (postcard size, max weight of 4 pearl balls); it flies two road circles a day (rounded up, never less than a day), and the answer takes as long again. It flies only between embassies: a letter to a place without one waits at the nearest embassy town until somebody picks it up",
-  "t": "어느 대사관으로든 윙가 우편: **1 펄**(엽서 크기, 최대 무게는 펄 볼 4개). 하루에 길 서클 두 개를 날고(날수는 올림, 최소 하루), 답장에도 똑같은 시간이 또 걸린다. 대사관 사이만 난다: 대사관이 없는 곳으로 보낸 편지는 누군가 찾으러 올 때까지 대사관이 있는 가장 가까운 마을에서 기다린다"
  },
  "eef38c7fb2a7": {
   "en": "Loan sharks are private lenders found wherever there's a market (often people in factions). They lend more than Forway and ask no questions, and make it sound like no problem: 100 to 500 pearls, due in 30 days, at 4% a day around Sanbi, 4.5% around Tolerideme, 5% around Freeish and 5.5% around Gandew. It compounds. The debt is paid to a shark in the region it was taken in.",

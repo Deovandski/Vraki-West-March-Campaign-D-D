@@ -3,21 +3,17 @@
   "en": "**`llms.txt`** ([format](https://llmstxt.org/)): a short summary of the campaign, then every page grouped as in the side menu (Start here, Player rules, Adventurers, World lore, Maps & handouts), each linked to its raw `.md` file with a one-line description. The DM pages come last, in their own **DM only (spoilers)** sections.",
   "t": "**`llms.txt`**（[形式](https://llmstxt.org/)）：キャンペーンの短い要約のあと、サイドメニューと同じようにまとめた全ページ（Start here、Player rules、Adventurers、World lore、Maps & handouts）。どれも元の`.md`ファイルへのリンクと一行の説明つき。DMのページは最後に、専用の**DM only (spoilers)** セクションにまとめてある。"
  },
+ "022da2ae3430": {
+  "en": "**Once, by hand:** submit `https://westmarch.husbandoutworld.com/sitemap.xml` in [Bing Webmaster Tools](https://www.bing.com/webmasters) and [Google Search Console](https://search.google.com/search-console). The site's `robots.txt` names it too, for the others.",
+  "t": "**一度だけ手作業で：** `https://westmarch.husbandoutworld.com/sitemap.xml`を[Bing Webmaster Tools](https://www.bing.com/webmasters)と[Google Search Console](https://search.google.com/search-console)に登録する。ほかの検索エンジンのために、サイトの`robots.txt`にも書いてある。"
+ },
  "038933819340": {
   "en": "Publishing",
   "t": "公開"
  },
- "092def80d401": {
-  "en": "`site/js/pwa.js` — registers the service worker and runs the install button, the iPhone hint, the offline status and the \"save for offline\" buttons (a reusable component)",
-  "t": "`site/js/pwa.js` — サービスワーカーを登録し、インストールボタン、iPhone向けの案内、オフライン状態、「オフライン用に保存」ボタンを動かす（再利用可能なコンポーネント）"
- },
- "0b31c4c1a5e8": {
-  "en": "**`sitemap.xml`**: the home page, the two files above and every page, for search engines.",
-  "t": "**`sitemap.xml`**：検索エンジン向けの、トップページ、上の二つのファイル、そして全ページ。"
- },
- "0bc07fbce4b8": {
-  "en": "Then open http://localhost:8000. (If you do open `index.html` directly, the site falls back to the copy of the pages bundled in `site/snapshot.js`, which may be older.)",
-  "t": "それから http://localhost:8000 を開く。（`index.html`を直接開いた場合、サイトは`site/snapshot.js`に入っているページの写しを使うが、それは古いかもしれない。）"
+ "0aea7b3dc7b5": {
+  "en": "Then open the address it prints. It shows a change as you make it. To see the finished site, as it's deployed:",
+  "t": "そして、表示されたアドレスを開く。変更はその場で表示される。デプロイされるとおりの完成したサイトを見るには："
  },
  "0c44c8518ab6": {
   "en": "On the way it writes the translations the site loads (`node tools/i18n.js build`, into `site/i18n/`) and renders the handouts in each language (`Handouts/<lang>/`). If the handouts can't be rendered, the site still deploys with the English ones. The step summary of each run, and of the **Translations** workflow on every pull request, says how much of each language is translated; neither ever fails because of a missing translation.",
@@ -27,33 +23,21 @@
   "en": "The website",
   "t": "ウェブサイト"
  },
- "0edb88e12d72": {
-  "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `site/fonts/` from the TeX Gyre originals",
-  "t": "`tools/fonts.py` — TeX Gyre の原本から `site/fonts/` の小さな WOFF2 フォントを作る"
+ "0e752d98f126": {
+  "en": "[marked](https://github.com/markedjs/marked) (MIT License) turns the Markdown into HTML when the site is built, and [linkedom](https://github.com/WebReflection/linkedom) (ISC License) reads the result. Neither is part of the site itself",
+  "t": "[marked](https://github.com/markedjs/marked)（MITライセンス）がサイトのビルド時にMarkdownをHTMLにし、[linkedom](https://github.com/WebReflection/linkedom)（ISCライセンス）がその結果を読む。どちらもサイトそのものの一部ではない"
  },
- "14127a057a28": {
-  "en": "`site/city-pins-first.json` — where the spots were on the first pictures, for pins from before a pin kept that itself. A record: never change it",
-  "t": "`site/city-pins-first.json` — 最初の絵でスポットがあった位置。ピンが自分でそれを覚えるようになる前に置かれたピンのためのもの。記録なので、決して変更しない"
+ "153c83a18836": {
+  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, the embassy (one view for many towns) gets the list of the towns whose doors lead to it, a view that also shows a village with no view of its own says so, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
+  "t": "`tools/city-views.js` — 都市ビュー（絵とデータ）を世界観サイトから `data/city-views/` にコピーする。このフォルダーはコミットしない。Pagesのワークフローがデプロイのたびに実行する。そろっていないビューは警告を出して省き、サイトがまだ表示できない種類のビューは飛ばし、大使館（多くの町で共用する一つのビュー）には、扉がそこへ通じる町の一覧を付け、自分のビューを持たない村も映すビューにはそのことを記し、一つもなければ旅の地図のページは都市ビューに触れない。ローカルのサイトでは `node tools/city-views.js` を実行するか、世界観サイトのローカルビルドの `data/city-views` フォルダーを渡す"
  },
- "1c08d79c7d17": {
-  "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
-  "t": "**Google Search Console：** リポジトリの一番上にある`google0c08003a2b869d98.html`は、このサイトがDeovandskiのものだとGoogleに示すファイル。ワークフローが名前を指定してサイトにコピーする。消したり変えたりしないこと：Googleはときどき確認し直し、これがないとサイトの確認が外れる。"
- },
- "240c0ac4564f": {
-  "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
-  "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
- },
- "2bb1456e6486": {
-  "en": "The publishing workflow does this on every push. To refresh the copy in the repo too, run `node site/build-snapshot.js`.",
-  "t": "公開のワークフローがpushのたびにやる。リポジトリ内の写しも更新するなら、`node site/build-snapshot.js`を実行する。"
+ "24aaf01f2122": {
+  "en": "`tools/stats.js` — writes `stats.json`, the build facts that **Stats for nerds** (Settings › DEBUG) shows",
+  "t": "`tools/stats.js` — **詳細統計情報**（設定 › DEBUG）が表示するビルド情報、`stats.json`を書き出す"
  },
  "2cfb6fdc3ce6": {
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**プレイヤー入門とDM入門：** スタートページでプレイヤーかDMを選ぶと、準備のためにやることを示す短い手順ガイドが出て、各手順のページやツールへのリンクもある。進み具合は保存されるので、戻ってくると次の手順が開く。"
- },
- "316cc6878c98": {
-  "en": "`site/js/share-page.js` and `site/css/share-page.css` — **Share this page** under Install app, only in the installed app (a reusable component)",
-  "t": "`site/js/share-page.js` と `site/css/share-page.css` — アプリのインストールの下にある**このページを共有**。インストール済みアプリの中だけ（再利用できるコンポーネント）"
  },
  "348caab604d6": {
   "en": "**Arabic** reads right to left: the whole layout flips, while dice, numbers and the map don't. Chinese, Japanese, Korean and Arabic use system fonts made for their scripts.",
@@ -63,9 +47,13 @@
   "en": "Change a rule, a stat block or an encounter table",
   "t": "ルール、データ、遭遇表を変える"
  },
- "399bff32f249": {
-  "en": "The site is one page that JavaScript fills in, and its pages live after a `#` in the address. Most AI tools and many crawlers don't run JavaScript and ignore everything after the `#`, so to them the site looks empty. These files point them to the Markdown instead:",
-  "t": "サイトはJavaScriptが中身を埋める一枚のページで、各ページはアドレスの`#`の後ろにある。ほとんどのAIツールと多くのクローラーはJavaScriptを実行せず、`#`より後ろを無視するので、彼らにはサイトが空っぽに見える。そこで次のファイルが、代わりにMarkdownの場所を教える："
+ "394711d1a1f8": {
+  "en": "`tools/llms.js` — writes `llms.txt`, `llms-full.txt` and `sitemap.xml` for AI tools and search engines",
+  "t": "`tools/llms.js` — AIツールと検索エンジン向けに`llms.txt`、`llms-full.txt`、`sitemap.xml`を書き出す"
+ },
+ "3ba22adfca6c": {
+  "en": "Wrap it: `__(\"Roll anything\")`, `__.n(n, \"{n} day\", \"{n} days\")`, in the scripts and in the `.astro` files. `node tools/i18n.js todo` then lists it for translating.",
+  "t": "包む：`__(\"Roll anything\")`、`__.n(n, \"{n} day\", \"{n} days\")`。スクリプトでも`.astro`ファイルでも同じ。そうすれば`node tools/i18n.js todo`が翻訳対象として挙げる。"
  },
  "3e5798257d73": {
   "en": "Languages",
@@ -87,61 +75,57 @@
   "en": "Add text to the site's own code",
   "t": "サイト自身のコードに文を足す"
  },
- "48ab4e65e049": {
-  "en": "`site/js/units.js` and `site/css/units.css` — feet or meters: converts the distances on the page and runs the Distances choice in Settings (a reusable component)",
-  "t": "`site/js/units.js` と `site/css/units.css` — フィートかメートルか：ページ上の距離を変換し、設定の「距離」の選択を動かす（再利用できるコンポーネント）"
- },
- "49624bfb046c": {
-  "en": "It reads the same Markdown files you see in the repo, so there's nothing to keep in sync by hand: edit a rule, push, and the site shows the change.",
-  "t": "リポジトリで見えるのと同じMarkdownファイルを読むので、手作業で同期するものは何もない：ルールを編集してpushすれば、サイトに変更が反映される。"
+ "4b14b25a2ab0": {
+  "en": "`src/styles/` — the look: `site.css`, and a stylesheet for each component",
+  "t": "`src/styles/` — 見た目：`site.css`と、コンポーネントごとのスタイルシート"
  },
  "4b80f36e000f": {
   "en": "Do this",
   "t": "やり方"
  },
- "4c3cda6e289a": {
-  "en": "`site/js/` — `parse.js` (reads the Markdown into data), `core.js` (dice and saving), `content.js` (page list and loading), `app.js` (menus, pages, search, dice tray), `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: the lore site's world map from `data/`, the route lengths, and the road circles panel), `watch.js` (the lore site's Time Keeper from `data/`, placed on the pages that have a slot for it), `auto-link.js` (AutoLink: every #HusbandOutWorld on a page links to the series' site; a reusable component), `map-viewer.js` (the zoom-and-pan map viewer, a reusable component with its own `site/css/map-viewer.css`)",
-  "t": "`site/js/` — `parse.js`(Markdown をデータとして読む)、`core.js`(ダイスと保存)、`content.js`(ページ一覧と読み込み)、`app.js`(メニュー、ページ、検索、ダイストレイ)、`tools.js`(計算ツール、冒険者カード、配布物)、`travel.js`(旅のプランナー)、`dm.js`(パーティー、キャンペーン、魔獣図鑑、ランダム表)、`start.js`(プレイヤー入門と DM 入門)、`map.js`(旅の地図のページ:`data/` からの世界観サイトの世界地図、道のりの長さ、道のサークルのパネル)、`watch.js`(`data/` からの世界観サイトの時計を、置き場所のあるページに置く)、`auto-link.js`(AutoLink:ページ上のすべての #HusbandOutWorld をシリーズのサイトにリンクする。再利用可能なコンポーネント)、`map-viewer.js`(ズーム&パンの地図ビューア。専用の `site/css/map-viewer.css` を持つ再利用可能なコンポーネント)"
- },
  "4df7a2e30816": {
   "en": "Files",
   "t": "ファイル"
  },
- "501446e4829f": {
-  "en": "`tools/check-site.js` — run by the **Check** workflow on every pull request: every script's syntax, every page in `content.js` and the links inside them, the files `index.html` loads, and that no page outside that list can be loaded. It fails when one is broken",
-  "t": "`tools/check-site.js` — すべてのプルリクエストで**Check**ワークフローが実行する。各スクリプトの構文、`content.js`にあるすべてのページとその中のリンク、`index.html`が読み込むファイル、そしてその一覧にないページは読み込めないことを確かめる。どれかひとつでも壊れていれば失敗する"
+ "5833a3e06d70": {
+  "en": "The maps, the city views, the Time Keeper and the Castle Mood are copied on each deploy and aren't in the repo. Without them the site works and leaves them out; `node tools/shared-map.js` and `node tools/city-views.js` fetch the first two.",
+  "t": "地図、都市ビュー、時計、城の機嫌はデプロイのたびにコピーされるもので、リポジトリにはない。なくてもサイトは動き、それらを省くだけ。最初の二つは`node tools/shared-map.js`と`node tools/city-views.js`で取ってこられる。"
  },
- "530e0f040f7f": {
-  "en": "`site/css/site.css` — the look",
-  "t": "`site/css/site.css` — 見た目"
- },
- "570fccb1d16f": {
-  "en": "With a connection, the site always checks the server for its pages, Markdown, scripts and styles, so the first visit after a deploy already shows the new version; with no answer in 4 seconds, the saved copy is used. Pictures and fonts come from the saved copy and refresh in the background. Each deploy saves a fresh copy and drops the old one.",
-  "t": "接続があるときは、ページ、Markdown、スクリプト、スタイルを毎回サーバーに確かめるので、公開後の最初の訪問から新しい版が表示される。4秒たっても応答がなければ保存した写しを使う。画像とフォントは保存した写しを使い、裏で更新する。公開のたびに新しい写しを保存し、古いものは捨てる。"
+ "5aa231d9d71d": {
+  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. It matches a road by its two ends and, where two roads join the same places, by the place one passes (`via`). The Pages workflow's first step fetches that file into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
+  "t": "`tools/world-map.js` — `sync` は世界観サイトの `world-map.json`(道のサークルの正しい情報源)のサークルの数を `Maps/README.md` の道のりの表にコピーし、`check` は食い違う場所を示すだけ。道は両端で見分け、二つの道が同じ場所を結ぶところでは、片方が通る場所(`via`)で見分ける。Pages のワークフローの最初のステップがそのファイルを `data/` に取ってきてから `sync` を実行するので、サイト全体が世界観ファイルの数で作られる。警告は出すが、失敗にはしない。`data/` はコミットしない。ローカルのサイトでは:"
  },
  "5e3b5e9dc9fa": {
   "en": "Running it on your computer",
   "t": "手元のパソコンで動かす"
  },
- "5f7b617d599b": {
-  "en": "`index.html` — the page itself",
-  "t": "`index.html` — ページそのもの"
- },
  "60757df821f3": {
   "en": "**Not translated yet:** when the English changes, the new or changed text shows in English until the next translation batch. The site never waits for a translation.",
   "t": "**まだ訳されていないもの：** 英語が変わると、新しい文や変わった文は次の翻訳のまとまりまで英語で表示される。サイトが翻訳を待つことはない。"
- },
- "62185d2ee6e2": {
-  "en": "`tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. It matches a road by its two ends and, where two roads join the same places, by the place one passes (`via`). The Pages workflow's first step fetches that file and the lore site's world map (`world-map.html`, `layer-map.js`, `layer-map.css`) into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:",
-  "t": "`tools/world-map.js` — `sync` は世界観サイトの `world-map.json`(道のサークルの正しい情報源)のサークルの数を `Maps/README.md` の道のりの表にコピーし、`check` は食い違う場所を示すだけ。道は両端で見分け、二つの道が同じ場所を結ぶところでは、片方が通る場所(`via`)で見分ける。Pages のワークフローの最初のステップがそのファイルと世界観サイトの世界地図(`world-map.html`、`layer-map.js`、`layer-map.css`)を `data/` に取ってきてから `sync` を実行するので、サイト全体が世界観ファイルの数で作られる。警告は出すが、失敗にはしない。`data/` はコミットしない。ローカルのサイトでは:"
  },
  "63d7d38a3435": {
   "en": "**Search** across all the rules and lore. Player mode leaves DM pages out of the results.",
   "t": "すべてのルールと設定を**検索**できる。プレイヤーモードでは、DMのページは結果に出ない。"
  },
+ "64382c6adeaa": {
+  "en": "`src/lib/` — what the build and the browser share: `doc.js` (a Markdown page into HTML), `parse.js` (the Markdown into data for the tools), `i18n.js` (splits pages into pieces and finds each piece's translation), `words.js` (the words of a language, for the build)",
+  "t": "`src/lib/` — ビルドとブラウザが共有するもの：`doc.js`（MarkdownのページをHTMLにする）、`parse.js`（Markdownをツール用のデータにする）、`i18n.js`（ページを断片に分け、それぞれの翻訳を見つける）、`words.js`（ビルドで使う、その言語の言葉）"
+ },
+ "649fd5b37409": {
+  "en": "`site.config.json`, `astro.config.mjs` — the site's address and Astro's settings",
+  "t": "`site.config.json`、`astro.config.mjs` — サイトのアドレスとAstroの設定"
+ },
  "64a1fdc64f69": {
   "en": "© Deovandski Skibinski Junior. Licensed under CC‑BY‑NC‑SA‑4.0 (third-party files keep their own licenses, listed above).",
   "t": "© Deovandski Skibinski Junior。CC‑BY‑NC‑SA‑4.0のもとで提供（サードパーティーのファイルは、上に挙げたそれぞれのライセンスに従う）。"
+ },
+ "66f733382940": {
+  "en": "`tools/shared-map.js` — copies the world map and the trip planner that every website of the project shares from Vraki Atlas into `data/vraki/`, which isn't committed. The Pages workflow runs it on every deploy. It warns and never fails: without them the travel map shows the campaign's own picture. For the local site: `node tools/shared-map.js`, or give it the `_site` folder of a local build of Vraki Atlas. The map's words, names and World Lore links in the reader's language are the lore site's `data/map-words.<lang>.json`",
+  "t": "`tools/shared-map.js` — プロジェクトのすべてのサイトが共有する世界地図と旅のプランナーを、Vraki Atlasから`data/vraki/`にコピーする。このフォルダーはコミットしない。Pagesのワークフローがデプロイのたびに実行する。警告は出すが、失敗にはしない：なければ、旅の地図はキャンペーン自身の絵を表示する。ローカルのサイトでは`node tools/shared-map.js`を実行するか、Vraki Atlasのローカルビルドの`_site`フォルダーを渡す。読者の言語での地図の言葉、名前、世界観へのリンクは、世界観サイトの`data/map-words.<lang>.json`のもの"
+ },
+ "6895f4393f05": {
+  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner. **City views** show every city, kingdom and village from above, with its spots numbered and its ways out leading to the next place's view; pick one from the list, or press a place on the map and then **City view**. Sundeath and Gandew open from outside, with a button for the inside, and 19 lighthouses have a view up close (the **Lighthouses** in the list, or the button on their village's view).",
+  "t": "**旅の地図：** 拡大・移動できるウェストマーチの地図（ドラッグ、ピンチ、Ctrl＋スクロール、キーボード、全画面）、任意の二地点間のサークルを足し合わせる「どのくらい遠い？」検索、そして全ルートの表。DMモードでは、**この旅を旅のプランナーで計画する**でそのルートを旅のプランナーで開ける。**都市ビュー**は、すべての都市、王国、村を上から見せる。スポットには番号が付き、出口は次の場所のビューにつながる。一覧から選ぶか、地図の場所を押してから**都市ビュー**を押す。サンデスとガンデューは外からのビューで開き、中を見るボタンがある。19の灯台には近くから見たビューがある（一覧の**灯台**、またはその村のビューのボタン）。"
  },
  "6c782fa08e4a": {
   "en": "**What changes:** the menus, buttons and tools, every rules and lore page, the creature names in the tools, and the handouts (their pictures and PDF). Numbers, dice and AC, HP, DC, CR and SP stay as they are, and the Vraki-script lines on the handouts stay in Vraki. The license stays in English, because the English is the legal text.",
@@ -155,53 +139,37 @@
   "en": "Just change it. The translations show the old text's translation until the English is translated again; new or changed text shows in English until then. See [i18n/README.md](../i18n/README.md).",
   "t": "そのまま変えればいい。英語がもう一度訳されるまで、翻訳には古い文の訳が出る。新しい文や変わった文は、それまで英語で表示される。[i18n/README.md](../i18n/README.md)を参照。"
  },
- "76c4ac4a2da2": {
-  "en": "Browsers block a page opened straight from a file from loading other files, so start a tiny local server in the repo folder:",
-  "t": "ブラウザは、ファイルから直接開いたページがほかのファイルを読み込むのを止めるので、リポジトリのフォルダーで小さなローカルサーバーを起動しよう："
+ "750d4ab17093": {
+  "en": "You need [Node](https://nodejs.org/) 22 or newer. In the repo folder:",
+  "t": "[Node](https://nodejs.org/) 22以降が必要。リポジトリのフォルダーで："
  },
- "77cc837e57df": {
-  "en": "Wrap it: `__(\"Roll anything\")`, `__.n(n, \"{n} day\", \"{n} days\")`, or `data-i18n` on an element in `index.html`. `node tools/i18n.js todo` then lists it for translating.",
-  "t": "包む：`__(\"Roll anything\")`、`__.n(n, \"{n} day\", \"{n} days\")`、あるいは`index.html`の要素に`data-i18n`。そうすれば`node tools/i18n.js todo`が翻訳対象として挙げる。"
- },
- "77d9ed85823d": {
-  "en": "`sw.js` — the service worker that saves the site for offline use (at the top of the repo so it covers the whole site)",
-  "t": "`sw.js` — サイトをオフライン用に保存するサービスワーカー（サイト全体を対象にするため、リポジトリの最上位にある）"
- },
- "795d931ab02d": {
-  "en": "`site/js/lang-boot.js` — picks the language and theme before a page draws (shared by `index.html` and `debug/index.html`)",
-  "t": "`site/js/lang-boot.js` — ページが描かれる前に言語とテーマを選ぶ（`index.html` と `debug/index.html` で共有）"
- },
- "7ab1f14adfb4": {
-  "en": "**Try it on your computer:** run `node site/build-llms.js` in the repo folder (it writes the three files there; git ignores them), start the local server below, and open http://localhost:8000/llms.txt. To see what a reader without JavaScript gets, turn JavaScript off for the page (in Chrome: DevTools → ⋮ → Run command → \"Disable JavaScript\") and reload. The script also lists any `.md` file that isn't in `site/js/content.js`.",
-  "t": "**手元で試す：** リポジトリのフォルダーで`node site/build-llms.js`を実行し（三つのファイルがそこに書き出される。gitは無視する）、下のローカルサーバーを起動して、http://localhost:8000/llms.txt を開く。JavaScriptなしの読み手に何が見えるかを確かめるには、そのページでJavaScriptを切って（Chromeなら：DevTools → ⋮ → Run command → 「Disable JavaScript」）再読み込みする。スクリプトは、`site/js/content.js`に載っていない`.md`ファイルも一覧にする。"
+ "752c71628303": {
+  "en": "Before a pull request, `npm run check` (types), `npm test` (every page, link and file of the built site) and `npm run perf` (what each page costs to open). The **Check** workflow runs them too.",
+  "t": "プルリクエストの前に、`npm run check`（型）、`npm test`（できあがったサイトのすべてのページ、リンク、ファイル）、`npm run perf`（各ページを開くのにどれだけ読み込むか）を実行する。**Check**ワークフローもこれらを実行する。"
  },
  "7c22248ab66f": {
   "en": "**Player mode:** the rules, the world lore, the pre-made adventurers, the handout gallery, calculators (balls and change, travel time and quest deadlines, revival window and debt, splitting quest pay, Soul Points and tiers) and a tracker for your own adventurers.",
   "t": "**プレイヤーモード：** ルール、世界設定、作成済みの冒険者、配布物のギャラリー、計算ツール（ボールとおつり、旅の日数と依頼の期限、蘇生の猶予と借金、依頼の報酬の分け方、ソウルポイントとティア）、自分の冒険者の記録。"
  },
- "7cff1b5a568b": {
-  "en": "**Once, by hand:** submit `https://deovandski.github.io/Vraki-West-March-Campaign-D-D/sitemap.xml` in [Bing Webmaster Tools](https://www.bing.com/webmasters) and [Google Search Console](https://search.google.com/search-console). A project site can't name its sitemap in a `robots.txt`, because that file only counts at the top of `deovandski.github.io`.",
-  "t": "**一度だけ手作業で：** `https://deovandski.github.io/Vraki-West-March-Campaign-D-D/sitemap.xml`を[Bing Webmaster Tools](https://www.bing.com/webmasters)と[Google Search Console](https://search.google.com/search-console)に登録する。プロジェクトのサイトは`robots.txt`でサイトマップを指定できない：そのファイルは`deovandski.github.io`の最上位にあるときしか効かないからだ。"
+ "7d4ad5b4c9a5": {
+  "en": "`src/lib/pages.js` — the list of pages and tools, with the address of each one",
+  "t": "`src/lib/pages.js` — ページとツールの一覧と、それぞれのアドレス"
  },
- "802718ba03f8": {
-  "en": "The workflow in `.github/workflows/pages.yml` publishes the site on every push to `main`, and once a day so changes on the lore site (the map, the travel planner, the Time Keeper) show up here too: it refreshes `site/snapshot.js`, gathers the site and the Markdown it reads, and deploys them to GitHub Pages. You can also run it by hand from the Actions tab (**Website → Run workflow**).",
-  "t": "`.github/workflows/pages.yml`のワークフローが、`main`へのpushのたびにサイトを公開する。世界観サイトの変更（地図、旅のプランナー、時計）がここにも現れるよう、1日1回も公開する：`site/snapshot.js`を更新し、サイトとそれが読むMarkdownを集めて、GitHub Pagesにデプロイする。Actionsタブから手動でも実行できる（**Website → Run workflow**）。"
+ "8044870c30ed": {
+  "en": "Every page links them in its head and its footer.",
+  "t": "すべてのページが、headとフッターでこれらにリンクしている。"
  },
  "80cb266b2c6d": {
   "en": "The site's code and text are AI-assisted; see the [AI Disclosure](../AI-DISCLOSURE.md).",
   "t": "サイトのコードと文章にはAIの手が入っている。[AIの使用についての説明](../AI-DISCLOSURE.md)を参照。"
  },
- "84601473510b": {
-  "en": "**Travel map:** the West March map with zoom and pan (drag, pinch, Ctrl + scroll, keyboard, full screen), a \"how far is it?\" finder that adds up the circles between any two places, and the table of every route. In DM mode, **Plan this trip** opens it in the travel planner. **City views** show every city, kingdom and village from above, with its spots numbered and its ways out leading to the next place's view; pick one from the list, or press **City view** in a place's panel on the map. Sundeath and Gandew open from outside, with a button for the inside, and 19 lighthouses have a view up close (the **Lighthouses** in the list, or the button on their village's view).",
-  "t": "**旅の地図：** 拡大・移動できるウェストマーチの地図（ドラッグ、ピンチ、Ctrl＋スクロール、キーボード、全画面）、任意の二地点間のサークルを足し合わせる「どのくらい遠い？」検索、そして全ルートの表。DMモードでは、**この旅を旅のプランナーで計画する**でそのルートを旅のプランナーで開ける。**都市ビュー**は、すべての都市、王国、村を上から見せる。スポットには番号が付き、出口は次の場所のビューにつながる。一覧から選ぶか、地図の場所のパネルで**都市ビュー**を押す。サンデスとガンデューは外からのビューで開き、中を見るボタンがある。19の灯台には近くから見たビューがある（一覧の**灯台**、またはその村のビューのボタン）。"
+ "815e3a3e3450": {
+  "en": "`tools/perf-budget.ts` and `perf-budget.json` — what each page may cost a visitor before they touch anything",
+  "t": "`tools/perf-budget.ts`と`perf-budget.json` — 訪れた人が何かに触れる前に、各ページがどれだけ読み込んでよいか"
  },
- "88b7bd9f157d": {
-  "en": "A road's circles change in the HusbandOutWorld repo's `content/world-map.json`, never here by hand. For a new road, add its row to the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table) and run `node tools/world-map.js sync`. When two roads join the same places, the one with a `via` in `world-map.json` names that place in its From cell: `Triangle (by Sandwich)`. The travel map page and the travel planner read the table directly and take the fewest circles to the place picked: players pick where they're going, never the road.",
-  "t": "道のサークルが変わるのはHusbandOutWorldリポジトリの`content/world-map.json`で、ここで手で変えることは決してない。新しい道を足すには、`Maps/README.md`の**Route lengths**の表に行を加え（From、To、Circles、On the map、Encounter table）、`node tools/world-map.js sync`を実行する。二つの道が同じ場所を結ぶときは、`world-map.json`に`via`のあるほうがFromのセルにその場所の名前を書く：`Triangle (by Sandwich)`。旅の地図のページと旅のプランナーは表を直接読み、選んだ場所までサークルのいちばん少ないほうを使う：プレイヤーが選ぶのは行き先で、道ではない。"
- },
- "88f7fb74a3ca": {
-  "en": "`site/build-llms.js` — writes `llms.txt`, `llms-full.txt` and `sitemap.xml` for AI tools and search engines (run by the publishing workflow)",
-  "t": "`site/build-llms.js` — AIツールと検索エンジン向けに`llms.txt`、`llms-full.txt`、`sitemap.xml`を書き出す（公開のワークフローが実行する）"
+ "81d8e6760cc1": {
+  "en": "A road's circles change in Vraki Atlas's `world/world-map.json`, never here by hand. For a new road, add its row to the **Route lengths** table in `Maps/README.md` (From, To, Circles, On the map, Encounter table) and run `node tools/world-map.js sync`. When two roads join the same places, the one with a `via` in `world-map.json` names that place in its From cell: `Triangle (by Sandwich)`. The travel map page and the travel planner read the table directly and take the fewest circles to the place picked: players pick where they're going, never the road.",
+  "t": "道のサークルが変わるのはVraki Atlasの`world/world-map.json`で、ここで手で変えることは決してない。新しい道を足すには、`Maps/README.md`の**Route lengths**の表に行を加え（From、To、Circles、On the map、Encounter table）、`node tools/world-map.js sync`を実行する。二つの道が同じ場所を結ぶときは、`world-map.json`に`via`のあるほうがFromのセルにその場所の名前を書く：`Triangle (by Sandwich)`。旅の地図のページと旅のプランナーは表を直接読み、選んだ場所までサークルのいちばん少ないほうを使う：プレイヤーが選ぶのは行き先で、道ではない。"
  },
  "8a3683207893": {
   "en": "One-time setup in the repo on GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions.**",
@@ -211,25 +179,25 @@
   "en": "Saving",
   "t": "保存"
  },
- "8cfe9158658d": {
-  "en": "`site/vendor/marked.umd.js` — [marked](https://github.com/markedjs/marked), the Markdown renderer (MIT License, see `LICENSE-marked.md`)",
-  "t": "`site/vendor/marked.umd.js` — [marked](https://github.com/markedjs/marked)、Markdownのレンダラー（MITライセンス、`LICENSE-marked.md`を参照）"
- },
- "91b7c491add1": {
-  "en": "The page also links them for readers that never get past the HTML: `<link rel=\"alternate\">` tags in `index.html`, a short list of links that shows when JavaScript is off, and a footer on every page.",
-  "t": "HTMLより先に進まない読み手のために、ページからもリンクしている：`index.html`の`<link rel=\"alternate\">`タグ、JavaScriptがオフのときに出る短いリンクの一覧、そして全ページのフッター。"
+ "8e835680a066": {
+  "en": "It's built with [Astro](https://astro.build/) from the same Markdown files you see in the repo, so there's nothing to keep in sync by hand: edit a rule, push, and the site shows the change. Every page has an address of its own, in every language (`/lore/races/`, `/ja/lore/races/`). Links from before, with a `#/` in them, still open the right page.",
+  "t": "[Astro](https://astro.build/)で、リポジトリで見えるのと同じMarkdownファイルから作られるので、手作業で同期するものは何もない：ルールを編集してpushすれば、サイトに変更が反映される。どのページにも、言語ごとに自分のアドレスがある（`/lore/races/`、`/ja/lore/races/`）。`#/`の付いた以前のリンクも、正しいページを開く。"
  },
  "9384751d45ac": {
   "en": "**Dice tray** on every page, and every roll written in the rules (like 2d6+3) is a button.",
   "t": "どのページにも**ダイストレイ**があり、ルールに書かれたロール（2d6+3など）はすべてボタンになっている。"
  },
- "94ce95bc1f35": {
-  "en": "`debug/index.html`, `site/js/debug.js` and `site/js/terminal-screen.js` + `site/css/terminal-screen.css` — **Stats for nerds** (Settings › DEBUG): build, device, network and translation details typed out like an old terminal (the terminal is a reusable component). It reads `stats.json`, which `tools/stats.js` writes when the site is deployed. Not for search engines (noindex, not in the sitemap or llms.txt); it saves and sends nothing",
-  "t": "`debug/index.html`、`site/js/debug.js`、`site/js/terminal-screen.js` + `site/css/terminal-screen.css` — **詳細統計情報**（設定 › DEBUG）：ビルド、端末、ネットワーク、翻訳の詳細を昔の端末のように打ち出す（端末は再利用できるコンポーネント）。サイトを公開するときに `tools/stats.js` が書く `stats.json` を読む。検索エンジン向けではない（noindex、サイトマップにも llms.txt にも載らない）。何も保存せず、何も送らない"
+ "9c3525f27180": {
+  "en": "Its step summary also lists how big the deployed site is and what fills it (about 95 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB), and what each page costs to open (`perf-budget.json`).",
+  "t": "ステップの概要には、デプロイされるサイトの大きさと、その中身も出る（約95 MB。大半は34 MBの印刷用の地図と7言語の配布物で、Pagesの上限は1 GB）。各ページを開くのにどれだけ読み込むかも出る（`perf-budget.json`）。"
  },
- "95b4c590c974": {
-  "en": "`site/js/i18n.js` — the translations: splits pages into pieces, finds each piece's translation and picks the language (works in the browser and in Node)",
-  "t": "`site/js/i18n.js` — 翻訳：ページを小片に分け、それぞれの訳を見つけ、言語を選ぶ（ブラウザでもNodeでも動く）"
+ "9f075949f3d9": {
+  "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The build copies it to the site as it is. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
+  "t": "**Google Search Console：** リポジトリの一番上にある`google0c08003a2b869d98.html`は、このサイトがDeovandskiのものだとGoogleに示すファイル。ビルドがそのままサイトにコピーする。消したり変えたりしないこと：Googleはときどき確認し直し、これがないとサイトの確認が外れる。"
+ },
+ "9f46f6697d3b": {
+  "en": "`tools/fonts.py` — makes the small WOFF2 fonts in `public/site/fonts/` from the TeX Gyre originals in `tools/fonts/source/`",
+  "t": "`tools/fonts.py` — `tools/fonts/source/`にあるTeX Gyreの原本から`public/site/fonts/`の小さなWOFF2フォントを作る"
  },
  "9fee70bd27f7": {
   "en": "**What works offline:** the whole site and its tools, every rules and lore page (even ones you haven't opened), and the travel map at normal zoom. Pictures you've looked at stay saved too. To save more ahead of time, use **Save the handouts for offline use** on the handout page (about 4 MB) and **Save the sharp map** on the travel map page (2 MB). **Save every city view for offline use** there saves all the city views (about 4 MB). The 34 MB print map and the handouts PDF aren't saved.",
@@ -239,9 +207,17 @@
   "en": "**Android and Chrome/Edge:** use the browser's install button, or **Install app** in **Settings** (the gear in the top bar). No button there? It says why: on Android, open the page in Chrome first (links opened from WhatsApp, Instagram or Gmail show it in a viewer that can't install). Long-press the app icon for shortcuts to the travel map, the travel planner and the handouts.",
   "t": "**AndroidとChrome/Edge：** ブラウザのインストールボタンか、**設定**（上のバーの歯車）の**アプリをインストール**を使う。ボタンがない？ そこに理由が出る：Android では、まずページを Chrome で開くこと（WhatsApp、Instagram、Gmail から開いたリンクは、インストールできないビューアで表示される）。アプリのアイコンを長押しすると、旅の地図、旅のプランナー、配布物へのショートカットが出る。"
  },
- "a0d1b0c29279": {
-  "en": "`site/i18n/` — what `node tools/i18n.js build` writes for the site to load: `languages.js`, `<lang>.js` (the site's own text and names) and `<lang>.docs.js` (pages and handouts). Generated, not kept in the repo.",
-  "t": "`site/i18n/` — サイトが読み込むために`node tools/i18n.js build`が書き出すもの：`languages.js`、`<lang>.js`（サイト自身の文と名前）、`<lang>.docs.js`（ページと配布物）。生成物で、リポジトリには置かない。"
+ "a8771aeaa07d": {
+  "en": "**Pins on the city views.** On the travel map page, a DM can put named pins with notes on any city view: add, move, edit, delete. A pin belongs to the view it was put on, and when a view is drawn again it stays by the same spots. When a village's picture is merged into another place's (Bahyum's), its pins show around the village there. They're kept with the campaign, so they're in the save file. Player mode shows nothing of them, and turning the numbers off hides them too, for showing the picture at the table.",
+  "t": "**都市ビューのピン。** 旅の地図のページで、DMはどの都市ビューにも名前とメモ付きのピンを置ける：追加、移動、編集、削除。ピンは置いたビューのもので、ビューが描き直されても同じスポットのそばに残る。村の絵が別の場所の絵（バヒュムの絵）にまとめられると、そのピンはそこの村のまわりに表示される。キャンペーンと一緒に保存されるので、セーブファイルにも入る。プレイヤーモードでは一切表示されず、番号を消すとピンも隠れるので、卓で絵を見せられる。"
+ },
+ "a94c6bbbfece": {
+  "en": "`tools/llms.js` writes all three into the built site from the page list in `src/lib/pages.js`, so a page added to the menus is added here too. To leave the DM pages out of the first two, set `INCLUDE_DM` to `false` at the top of the script.",
+  "t": "`tools/llms.js`が`src/lib/pages.js`のページ一覧から三つとも、できあがったサイトに書き出すので、メニューに足したページはここにも足される。最初の二つからDMのページを外すには、スクリプトの先頭で`INCLUDE_DM`を`false`にする。"
+ },
+ "aaf7c7a988f6": {
+  "en": "`src/pages/` — which pages get built, in which languages; `src/layouts/Base.astro` and `src/components/` — what they look like (the top bar, the menu, a rules page, a tool's page, the start page, search, Stats for nerds)",
+  "t": "`src/pages/` — どのページをどの言語で作るか。`src/layouts/Base.astro`と`src/components/` — その見た目（上のバー、メニュー、ルールのページ、ツールのページ、スタートページ、検索、詳細統計情報）"
  },
  "ac0e8711c7e3": {
   "en": "The repo doubles as a website on GitHub Pages: **https://westmarch.husbandoutworld.com/**",
@@ -259,6 +235,10 @@
   "en": "**Distances:** the rules are written in feet and miles, as in D&D. English shows them that way; the translations show them in meters and kilometers (`5 ft` = `1.5 m`, `1 mile` = `1.5 km`, the usual D&D conversion), on every page, in the tools and on the translated handouts. **Settings → Distances** switches between the two in any language, and the choice is remembered. Heights and altitudes the lore already gives in meters and kilometers (the world's own units) stay as they are.",
   "t": "**距離：** ルールはD&Dと同じくフィートとマイルで書かれている。英語ではそのまま表示し、翻訳版ではメートルとキロメートルで表示する（`5 ft` = `1.5 m`、`1 mile` = `1.5 km`、D&Dでよく使う換算）。すべてのページ、ツール、翻訳版の配布資料が対象。**設定 → 距離**でどの言語でも切り替えられ、選んだ方が記憶される。世界設定ですでにメートルやキロメートルで書かれている高さや標高（この世界の単位）はそのまま。"
  },
+ "b21d84a15c0d": {
+  "en": "`src/scripts/` — `core.js` (dice and saving), `content.js` (the Markdown in the browser), `app.js` (what every page has: menus, dice tray, save files, Settings), `search.js`, `tools.js` (calculators, adventurer cards, handouts), `travel.js` (travel planner), `dm.js` (party, campaign, bestiary, random tables), `start.js` (Player 101 and DM 101), `map.js` (travel map page: Vraki Atlas's world map and trip planner from `data/vraki/`, the route lengths, and the road circles panel), `watch.js` (the lore site's Time Keeper from `data/`, placed on the pages that have a slot for it), `mood.js` (the lore site's Castle Mood calculator), `debug.js` (Stats for nerds), and the reusable components, which [README.md](../README.md#reusable-components) lists. `entries/` holds one short file for each kind of page: the scripts that page loads",
+  "t": "`src/scripts/` — `core.js`（ダイスと保存）、`content.js`（ブラウザの中のMarkdown）、`app.js`（どのページにもあるもの：メニュー、ダイストレイ、セーブファイル、設定）、`search.js`、`tools.js`（計算ツール、冒険者カード、配布物）、`travel.js`（旅のプランナー）、`dm.js`（パーティー、キャンペーン、魔獣図鑑、ランダム表）、`start.js`（プレイヤー入門とDM入門）、`map.js`（旅の地図のページ：`data/vraki/`からのVraki Atlasの世界地図と旅のプランナー、道のりの長さ、道のサークルのパネル）、`watch.js`（`data/`からの世界観サイトの時計を、置き場所のあるページに置く）、`mood.js`（世界観サイトの城の機嫌の計算機）、`debug.js`（詳細統計情報）、そして[README.md](../README.md#reusable-components)に載っている再利用できるコンポーネント。`entries/`にはページの種類ごとに短いファイルが一つずつあり、そのページが読み込むスクリプトを並べている"
+ },
  "b70a8ac2bc53": {
   "en": "**Party.** HP, temp HP, Soul Points, exhaustion, conditions, revival debt and death tracking, shared with the travel planner's fights.",
   "t": "**パーティー。** HP、一時的HP、ソウルポイント、消耗、状態、蘇生の借金、死亡の記録。旅のプランナーの戦闘と共有される。"
@@ -266,14 +246,6 @@
  "ba1cdcc07a20": {
   "en": "Edit the `.md` file. The site and its tools read it directly. Keep the existing format (for example `## Name (CR 3) — Region` and `Large · AC 14 · HP 80` in the stat blocks, the 5e size first, numbered lists under each region in Events & Encounters) so the tools can read it.",
   "t": "`.md`ファイルを編集する。サイトとツールはそれを直接読む。ツールが読めるよう、今の書式を守ること（たとえばデータの`## Name (CR 3) — Region`と`Large · AC 14 · HP 80`、5版のサイズが先頭、Events & Encountersの各地域の下の番号付きリスト）。"
- },
- "bd9e20382f78": {
-  "en": "Its step summary also lists how big the deployed site is and what fills it (about 80 MB, mostly the 34 MB print map and the handouts in seven languages; the Pages limit is 1 GB). The workflows use the Node 24 releases of GitHub's actions.",
-  "t": "ステップの概要には、デプロイされるサイトの大きさと、その中身も出る（約80 MB。大半は34 MBの印刷用の地図と7言語の配布物で、Pagesの上限は1 GB）。ワークフローはGitHubのアクションのNode 24版を使う。"
- },
- "bda3664d9e93": {
-  "en": "`site/js/city-view.js` and `site/css/city-view.css` — the city views' dialog (a reusable component), set up by `map.js`",
-  "t": "`site/js/city-view.js` と `site/css/city-view.css` — 都市ビューのダイアログ（再利用できるコンポーネント）。`map.js` が設定する"
  },
  "be1ab3934370": {
   "en": "**The banner:** every translated page starts with \"AI-Translated to (language) from Original works by Deovandski and Mitsukiven/Feiourm\" in that language, and a one-click switch back to English.",
@@ -283,65 +255,57 @@
   "en": "**Picking one:** open **Settings** (the gear in the top bar, there at every screen size). It lists every language in its own script with how much of it is done, has the distance and light/dark choices, and links to [issue #7](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/issues/7) for asking for another language. On a first visit the site picks your browser's language by itself, once that translation is at least 90% done. A link can force one with `?lang=ja`.",
   "t": "**選び方：** **設定**（上のバーの歯車。どの画面サイズでも表示される）を開く。すべての言語がそれぞれの文字で、どこまでできているかとともに並び、距離とライト／ダークの選択と、ほかの言語を頼むための[issue #7](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/issues/7)へのリンクもある。初めて訪れたときは、その翻訳が90%以上できていれば、サイトがブラウザの言語を自動で選ぶ。リンクに`?lang=ja`を付ければ言語を指定できる。"
  },
- "bf5e2b39295b": {
-  "en": "Add the `.md` file, then add a line for it in the list at the top of `site/js/content.js` so it appears in the menus, search, `llms.txt` and the sitemap.",
-  "t": "`.md`ファイルを足し、`site/js/content.js`の先頭の一覧にそのための行を足す。そうすればメニュー、検索、`llms.txt`、サイトマップに載る。"
- },
  "c0ff188c3eaa": {
   "en": "**`llms-full.txt`**: every page in one file, in the same order, with links made absolute.",
   "t": "**`llms-full.txt`**：全ページを同じ順に一つのファイルにまとめ、リンクを絶対パスにしたもの。"
- },
- "c12662ad82f0": {
-  "en": "**Pins on the city views.** On the travel map page, a DM can put named pins with notes on any city view: add, move, edit, delete. A pin belongs to the view it was put on, and when a view is drawn again it stays by the same spots. They're kept with the campaign, so they're in the save file. Player mode shows nothing of them, and turning the numbers off hides them too, for showing the picture at the table.",
-  "t": "**都市ビューのピン。** 旅の地図のページで、DMはどの都市ビューにも名前とメモ付きのピンを置ける：追加、移動、編集、削除。ピンは置いたビューのもので、ビューが描き直されても同じスポットのそばに残る。キャンペーンと一緒に保存されるので、セーブファイルにも入る。プレイヤーモードでは一切表示されず、番号を消すとピンも隠れるので、卓で絵を見せられる。"
  },
  "c1f154a148c3": {
   "en": "Everything you enter saves in your browser as you go (local storage). Use the save button in the top bar to **download a save file (.json)** and **load it** on another device or browser, or to keep a backup. Nothing is sent anywhere: there's no server, no account, no cookies and no analytics.",
   "t": "入力したものはすべて、その場でブラウザに保存される（ローカルストレージ）。上のバーの保存ボタンで**保存ファイル（.json）をダウンロード**し、別の端末やブラウザで**読み込める**し、バックアップにもなる。どこにも何も送られない：サーバーもアカウントもCookieも分析もない。"
  },
- "c5fc4728f296": {
-  "en": "`site/js/install-app.js` and `site/css/install-app.css` — the Install app button and hints in Settings (a reusable component)",
-  "t": "`site/js/install-app.js` と `site/css/install-app.css` — 設定のアプリのインストールボタンとヒント（再利用できるコンポーネント）"
- },
- "c795334a2b9e": {
-  "en": "Refresh the offline copy",
-  "t": "オフライン用の写しを更新する"
+ "c7818eb5dfbd": {
+  "en": "`public/site/` — files that go in as they are: the app's manifest and icons (made from the Forway emblem), the fonts, and `city-pins-first.json` (where the spots were on the first pictures, for pins from before a pin kept that itself; a record: never change it)",
+  "t": "`public/site/` — そのまま入るファイル：アプリのマニフェストとアイコン（フォーウェイの紋章から作成）、フォント、そして`city-pins-first.json`（最初の絵でスポットがあった位置。ピンが自分でそれを覚えるようになる前に置かれたピンのためのもの。記録なので、決して変更しない）"
  },
  "c98977f81652": {
   "en": "**iPhone and iPad:** in Safari, tap Share, then **Add to Home Screen**.",
   "t": "**iPhoneとiPad：** Safariで共有をタップし、**ホーム画面に追加**を選ぶ。"
  },
+ "cd527caf7721": {
+  "en": "With a connection, the site always checks the server for its pages, so the first visit after a deploy already shows the new version; with no answer in 4 seconds, the saved copy is used. Pictures come from the saved copy and refresh in the background. Each deploy saves a fresh copy and drops the old one.",
+  "t": "接続があるときは、ページを毎回サーバーに確かめるので、公開後の最初の訪問から新しい版が表示される。4秒たっても応答がなければ保存した写しを使う。画像は保存した写しを使い、裏で更新する。公開のたびに新しい写しを保存し、古いものは捨てる。"
+ },
+ "d0767ede7055": {
+  "en": "`src/integrations/repo-files.js` — copies the repo's own files into the built site at the addresses they always had, and writes `site/docs.json` (the text of every page, for the search and the tools) and `site/offline.json` (what to save for offline use)",
+  "t": "`src/integrations/repo-files.js` — リポジトリ自身のファイルを、これまでと同じアドレスでできあがったサイトにコピーし、`site/docs.json`（検索とツールのための、すべてのページの文）と`site/offline.json`（オフライン用に何を保存するか）を書き出す"
+ },
+ "d1a32143b757": {
+  "en": "Add the `.md` file, then add a line for it in the list at the top of `src/lib/pages.js`, with its title and its address, so it gets a page and appears in the menus, search, `llms.txt` and the sitemap. An address that's out there never changes.",
+  "t": "`.md`ファイルを足し、`src/lib/pages.js`の先頭の一覧に、タイトルとアドレスを付けてそのための行を足す。そうすればページができ、メニュー、検索、`llms.txt`、サイトマップに載る。一度公開したアドレスは決して変えない。"
+ },
+ "d32d3b694995": {
+  "en": "`tools/i18n.js` — the translations: what's left to translate, saving them, and `build`, which writes `site/i18n/`: `languages.js`, `<lang>.js` (the site's own text and names) and `<lang>.docs.js` (pages and handouts). Generated, not kept in the repo",
+  "t": "`tools/i18n.js` — 翻訳：残っている翻訳の確認、その保存、そして`build`。これは`site/i18n/`を書き出す：`languages.js`、`<lang>.js`（サイト自身の文と名前）、`<lang>.docs.js`（ページと配布物）。生成物で、リポジトリには置かない"
+ },
  "d5a0fd62cc4a": {
   "en": "**DM mode:** everything players see, plus the DM pages and:",
   "t": "**DMモード：** プレイヤーが見られるものすべてに加えて、DMのページと次のもの："
  },
- "d7f731c7f615": {
-  "en": "`site/js/pixel-loader.js` and `site/css/pixel-loader.css` — the loading cover: the Forway emblem (art by Mitsukiven & Feiourm) spins under \"Please wait a sec\" until the first page is drawn (a reusable component; `app.js` fires `app:ready`)",
-  "t": "`site/js/pixel-loader.js` と `site/css/pixel-loader.css` — 読み込み中のカバー：最初のページが描かれるまで、フォーウェイの紋章（絵は Mitsukiven & Feiourm）が「ちょっと待ってね」の下で回る（再利用できるコンポーネント。`app.js` が `app:ready` を出す）"
- },
- "d89a0a9bfcbe": {
-  "en": "`site/manifest.webmanifest` and `site/icons/` — the app's name, colours, icons (made from the Forway emblem) and shortcuts",
-  "t": "`site/manifest.webmanifest`と`site/icons/` — アプリの名前、色、アイコン（フォーウェイの紋章から作った）、ショートカット"
+ "dc0aa5803ba7": {
+  "en": "`tools/check-site.js` — run by the **Check** workflow on every pull request: every script's syntax and names, every page in `src/lib/pages.js`, the links inside the Markdown, and every link, heading, script and picture of the built site. It fails when one is broken",
+  "t": "`tools/check-site.js` — すべてのプルリクエストで**Check**ワークフローが実行する。各スクリプトの構文と名前、`src/lib/pages.js`にあるすべてのページ、Markdownの中のリンク、そしてできあがったサイトのすべてのリンク、見出し、スクリプト、画像を確かめる。どれかひとつでも壊れていれば失敗する"
  },
  "de3caeb1cd83": {
   "en": "Add a new page",
   "t": "新しいページを足す"
  },
- "e02dd0b09522": {
-  "en": "`site/build-llms.js` writes all three from the page list in `site/js/content.js`, so a page added to the menus is added here too. The publishing workflow runs it on every deploy; the files aren't kept in the repo. To leave the DM pages out, set `INCLUDE_DM` to `false` at the top of the script.",
-  "t": "`site/build-llms.js`が`site/js/content.js`のページ一覧から三つとも書き出すので、メニューに足したページはここにも足される。公開のワークフローがデプロイのたびに実行し、ファイルはリポジトリには置かない。DMのページを外すには、スクリプトの先頭で`INCLUDE_DM`を`false`にする。"
- },
- "e194197fc0bc": {
-  "en": "`site/snapshot.js` — the bundled offline copy (generated); the installed app uses it to read every page offline",
-  "t": "`site/snapshot.js` — 同梱のオフライン用の写し（生成物）。インストールしたアプリは、これで全ページをオフラインで読む"
+ "de773111e578": {
+  "en": "The workflow in `.github/workflows/pages.yml` publishes the site on every push to `main`, and once a day so changes in Vraki Atlas (the map, the trip planner) and on the lore site (the Time Keeper) show up here too: it copies what comes from those two, builds every page in every language, and deploys them to GitHub Pages. You can also run it by hand from the Actions tab (**Website → Run workflow**).",
+  "t": "`.github/workflows/pages.yml`のワークフローが、`main`へのpushのたびにサイトを公開する。Vraki Atlas（地図、旅のプランナー）と世界観サイト（時計）の変更がここにも現れるよう、1日1回も公開する：その二つから来るものをコピーし、すべての言語のすべてのページを作り、GitHub Pagesにデプロイする。Actionsタブから手動でも実行できる（**Website → Run workflow**）。"
  },
  "e27b617aa841": {
   "en": "**Save files** don't depend on the language: one saved in Japanese loads in English and the other way round.",
   "t": "**保存ファイル**は言語に左右されない：日本語で保存したものは英語でも読み込めるし、その逆もできる。"
- },
- "e4f891bce4de": {
-  "en": "`tools/city-views.js` — copies the city views (pictures and data) from the lore site into `data/city-views/`, which isn't committed. The Pages workflow runs it on every deploy. A view that isn't whole is left out with a warning, a kind of view the site can't show yet is skipped, the embassy (one view for many towns) gets the list of the towns whose doors lead to it, and with none at all the travel map page doesn't mention City views. For the local site: `node tools/city-views.js`, or give it the `data/city-views` folder of a local build of the lore site",
-  "t": "`tools/city-views.js` — 都市ビュー（絵とデータ）を世界観サイトから `data/city-views/` にコピーする。このフォルダーはコミットしない。Pagesのワークフローがデプロイのたびに実行する。そろっていないビューは警告を出して省き、サイトがまだ表示できない種類のビューは飛ばし、大使館（多くの町で共用する一つのビュー）には、扉がそこへ通じる町の一覧を付け、一つもなければ旅の地図のページは都市ビューに触れない。ローカルのサイトでは `node tools/city-views.js` を実行するか、世界観サイトのローカルビルドの `data/city-views` フォルダーを渡す"
  },
  "e56cfa5d7cde": {
   "en": "The site comes in English and six translations: 中文 (Simplified Chinese), 日本語 (Japanese), Português (Brazil), Español (Spain), العربية (Arabic) and 한국어 (Korean). They are AI translations of the English, written ahead of time and kept in the repo; nothing is translated on the fly, and English stays the original.",
@@ -359,6 +323,10 @@
   "en": "Change English text",
   "t": "英語の文を変える"
  },
+ "eb78d6ccefc9": {
+  "en": "**`sitemap.xml`**: every page in every language, without the DM pages, for search engines.",
+  "t": "**`sitemap.xml`**：検索エンジン向けの、すべての言語のすべてのページ。DMのページは入らない。"
+ },
  "eb8e9f5f308b": {
   "en": "Install it as an app (works offline)",
   "t": "アプリとしてインストールする（オフラインで動く）"
@@ -367,21 +335,21 @@
   "en": "Change a route's length, or add a route",
   "t": "ルートの長さを変える、ルートを足す"
  },
- "ebe9a6c9e97e": {
-  "en": "`site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn (GUST Font License, see `GUST-FONT-LICENSE.txt`): the unmodified originals in `source/`, and the small WOFF2 copies the site loads, cut down to the characters it uses and renamed \"VWM\" as the license asks (`MANIFEST-vwm.txt`, made by `tools/fonts.py`). The Vraki font and the art come from the `Handouts/source/assets` folder.",
-  "t": "`site/fonts/` — TeX Gyre ScholaとTeX Gyre Heros Cn（GUST Font License、`GUST-FONT-LICENSE.txt`を参照）：`source/` にある無改変の原本と、サイトが読み込む小さな WOFF2 版（サイトで使う文字だけに絞り、ライセンスの求めに従って \"VWM\" と改名。`MANIFEST-vwm.txt`、`tools/fonts.py` で作成）。Vrakiフォントと絵は`Handouts/source/assets`フォルダーから来ている。"
- },
- "f164e463e3f4": {
-  "en": "`site/js/side-drawer.js` and `site/css/side-drawer.css` — the side menu as a drawer at 900px and narrower (a reusable component)",
-  "t": "`site/js/side-drawer.js` と `site/css/side-drawer.css` — 幅900px以下でサイドメニューを引き出しにする（再利用できるコンポーネント）"
+ "ecdb70eba369": {
+  "en": "`sw.js` — the service worker that saves the site for offline use (at the top of the site so it covers all of it)",
+  "t": "`sw.js` — サイトをオフライン用に保存するサービスワーカー（サイト全体を対象にするため、サイトの最上位にある）"
  },
  "f2de4b10ebd5": {
   "en": "**Campaign.** The in-world date, Bahyum's Castle Mood (worked out from the in-world date or today's real date, or picked by the DM), the Inside Job Heat, faction reputation and a session log.",
   "t": "**キャンペーン。** 世界の日付、バヒュムの城の機嫌（世界の日付か現実の今日の日付から計算、またはDMが選ぶ）、内部の手引きの警戒度、派閥ごとの評判、セッション記録。"
  },
- "fe7c0b8f9905": {
-  "en": "`site/js/lang-picker.js` and `site/css/lang-picker.css` — the language list in Settings (a reusable component)",
-  "t": "`site/js/lang-picker.js`と`site/css/lang-picker.css` — 設定の中の言語一覧（再利用可能なコンポーネント）"
+ "f7ccfbb1983f": {
+  "en": "`public/site/fonts/` — TeX Gyre Schola and TeX Gyre Heros Cn (GUST Font License, see `GUST-FONT-LICENSE.txt`): small WOFF2 copies, cut down to the characters the site uses and renamed \"VWM\" as the license asks (`MANIFEST-vwm.txt`). The Vraki font and the art come from the `Handouts/source/assets` folder",
+  "t": "`public/site/fonts/` — TeX Gyre ScholaとTeX Gyre Heros Cn（GUST Font License、`GUST-FONT-LICENSE.txt`を参照）：小さなWOFF2版で、サイトで使う文字だけに絞り、ライセンスの求めに従って「VWM」と改名してある（`MANIFEST-vwm.txt`）。Vrakiフォントと絵は`Handouts/source/assets`フォルダーから来ている"
+ },
+ "fc7b5fb2948c": {
+  "en": "Every rules and lore page is finished HTML with its own address, title and description, so search engines and AI tools can read it without running any JavaScript. The tools need JavaScript, because they draw what's saved in your browser. These files help too:",
+  "t": "ルールと世界観のページはどれも、自分のアドレス、タイトル、説明を持つ完成したHTMLなので、検索エンジンやAIツールはJavaScriptを動かさずに読める。ツールのほうは、ブラウザに保存されたものを描くので、JavaScriptが必要になる。次のファイルも役に立つ："
  },
  "febe621a1e51": {
   "en": "For AI tools and search engines",
