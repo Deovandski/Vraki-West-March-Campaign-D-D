@@ -35,6 +35,10 @@
   "en": "`tools/stats.js` — writes `stats.json`, the build facts that **Stats for nerds** (Settings › DEBUG) shows",
   "t": "`tools/stats.js` — **詳細統計情報**（設定 › DEBUG）が表示するビルド情報、`stats.json`を書き出す"
  },
+ "2c94d3c73e83": {
+  "en": "`tools/glossary.js` — copies the glossaries and the translation rules that every project shares from Vraki Atlas into `i18n/.cache/atlas/`, which isn't committed. A build does it when they aren't there yet, and the Pages workflow on every deploy. Without them the build stops.",
+  "t": "`tools/glossary.js` — 全プロジェクト共通の用語集と翻訳ルールを、Vraki Atlasから`i18n/.cache/atlas/`へコピーする。このフォルダーはコミットしない。まだないときはビルドがコピーし、Pagesのワークフローはデプロイのたびにコピーする。これがないとビルドは止まる。"
+ },
  "2cfb6fdc3ce6": {
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**プレイヤー入門とDM入門：** スタートページでプレイヤーかDMを選ぶと、準備のためにやることを示す短い手順ガイドが出て、各手順のページやツールへのリンクもある。進み具合は保存されるので、戻ってくると次の手順が開く。"

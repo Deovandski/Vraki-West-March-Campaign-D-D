@@ -2333,7 +2333,7 @@
  },
  "973dd791b9ed": {
   "en": "<b>Soul Points</b> = proficiency bonus + Constitution modifier. Sigil rings and nari gels spend them.",
-  "t": "<b>Soul Points</b> = bonificador por competencia + modificador de Constitución. Los anillos de sigilo y los nari gels los gastan."
+  "t": "<b>Soul Points</b> = bonificador por competencia + modificador de Constitución. Los anillos de sigilo y los geles nari los gastan."
  },
  "97fc9445a06c": {
   "en": "Go-between, cut, cargo and payment. Roll the secret Deal roll in the travel planner when the party accepts.",
@@ -2345,7 +2345,7 @@
  },
  "993700571014": {
   "en": "Nari gels & gear",
-  "t": "Geles de nari y equipo"
+  "t": "Geles nari y equipo"
  },
  "99846cefae5f": {
   "en": "{n} circle",
@@ -2881,7 +2881,7 @@
  },
  "bc14ce1f16c1": {
   "en": "{n} nari stones",
-  "t": "{n} nari stones"
+  "t": "{n} piedras nari"
  },
  "bc7624272372": {
   "en": "Enlarge",
@@ -3545,7 +3545,7 @@
  },
  "ea96707ee3a1": {
   "en": "Nari gels, bombs & stones",
-  "t": "Geles de nari, bombas y piedras"
+  "t": "Geles nari, bombas y piedras"
  },
  "eac6a30d75b8": {
   "en": "<b>Heat</b> {n} · talking their way out: DC {dc}",

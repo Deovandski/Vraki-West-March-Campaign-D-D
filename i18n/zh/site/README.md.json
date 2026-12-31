@@ -35,6 +35,10 @@
   "en": "`tools/stats.js` — writes `stats.json`, the build facts that **Stats for nerds** (Settings › DEBUG) shows",
   "t": "`tools/stats.js` — 写出`stats.json`，也就是**详细统计信息**（设置 › DEBUG）显示的构建信息"
  },
+ "2c94d3c73e83": {
+  "en": "`tools/glossary.js` — copies the glossaries and the translation rules that every project shares from Vraki Atlas into `i18n/.cache/atlas/`, which isn't committed. A build does it when they aren't there yet, and the Pages workflow on every deploy. Without them the build stops.",
+  "t": "`tools/glossary.js` — 把所有项目共用的词汇表和翻译规则从Vraki Atlas复制到`i18n/.cache/atlas/`，这个文件夹不会提交。构建时如果还没有这些文件，就会复制；Pages工作流每次部署时也会复制。没有它们，构建就会停止。"
+ },
  "2cfb6fdc3ce6": {
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**玩家入门和DM入门：** 在开始页选择玩家或DM，一份简短的分步指南会告诉你需要做什么准备，每一步都附有相关页面和工具的链接。进度会保存，所以回来时会打开下一步。"

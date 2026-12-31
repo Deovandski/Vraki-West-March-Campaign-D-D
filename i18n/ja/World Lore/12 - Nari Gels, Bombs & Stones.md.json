@@ -37,7 +37,7 @@
  },
  "0fd9b916a28f": {
   "en": "**Soul wood** — green, metallic-barked; stops soul energy leaking. Badges, rings, nari casings.",
-  "t": "**ソウルウッド** — 緑色で金属のような樹皮。魂のエネルギーが漏れるのを防ぐ。身分証、指輪、ナリの外装に使う。"
+  "t": "**魂の木** — 緑色で金属のような樹皮。魂のエネルギーが漏れるのを防ぐ。身分証、指輪、ナリの外装に使う。"
  },
  "13339c6d53f8": {
   "en": "Dexterity",
@@ -125,7 +125,7 @@
  },
  "2db838b24dff": {
   "en": "Ground worm shell, heated until it recrystallizes, set into **soul wood** and polished to a point so stones stack into a **nari stone stick**. Full: blue, like liquid trapped inside. Spent: clear and hollow like a diamond (sold in bulk to be melted into a plasticky glass).",
-  "t": "虫の殻を砕き、再結晶するまで熱し、**ソウルウッド**にはめ込んで先を尖らせるまで磨く。こうすると石を重ねて**ナリストーン・スティック**にできる。満タンなら青く、中に液体が閉じ込められているように見える。使い切ると透明で、ダイヤモンドのように中が空っぽになる（まとめて売られ、溶かしてプラスチックのようなガラスにされる）。"
+  "t": "虫の殻を砕き、再結晶するまで熱し、**魂の木**にはめ込んで先を尖らせるまで磨く。こうすると石を重ねて**ナリストーン・スティック**にできる。満タンなら青く、中に液体が閉じ込められているように見える。使い切ると透明で、ダイヤモンドのように中が空っぽになる（まとめて売られ、溶かしてプラスチックのようなガラスにされる）。"
  },
  "2eeb6e2c2fff": {
   "en": "Wozen nose and whiskers",
@@ -173,7 +173,7 @@
  },
  "409184056ad6": {
   "en": "Soul-wood seeds, Cocona water",
-  "t": "ソウルウッドの種、ココナの水"
+  "t": "魂の木の種、ココナの水"
  },
  "41ea2f5a489b": {
   "en": "Color",
@@ -249,7 +249,7 @@
  },
  "5c4b76b13bff": {
   "en": "**Bone wood** — bone, iron, ground nari and greenbread core. Lasts longer than wood; armor and buildings.",
-  "t": "**骨木** — 骨、鉄、砕いたナリ、グリーンブレッドの芯。木より長持ちし、鎧や建物に使う。"
+  "t": "**ボーンウッド** — 骨、鉄、砕いたナリ、グリーンブレッドの芯。木より長持ちし、鎧や建物に使う。"
  },
  "5cb87ce06209": {
   "en": "Everything here comes from the shed shells of the **Nari Worms** living under Blood. Forway protects those worms fiercely.",
@@ -325,7 +325,7 @@
  },
  "875ac4056dac": {
   "en": "**Black honey** — from Sweet Stings; extremely caloric and a little addictive; speeds healing and revival.",
-  "t": "**黒い蜜** — スイートスティングが作る。非常に高カロリーで少し中毒性があり、治癒と蘇生を早める。"
+  "t": "**黒蜜** — スイートスティングが作る。非常に高カロリーで少し中毒性があり、治癒と蘇生を早める。"
  },
  "89a4de75db56": {
   "en": "Bouncy skin → bendy limbs → flat squeezing body → slime",

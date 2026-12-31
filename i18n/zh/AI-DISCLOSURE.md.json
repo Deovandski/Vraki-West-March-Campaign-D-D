@@ -65,7 +65,7 @@
  },
  "21528474094e": {
   "en": "Added regions, loot and fixes (\"Monica\" → Monika), and new entries: Shapeshifter, Trunk People, Nari Worm, Flinga, Bruntos, White Roundies and the Hash template.",
-  "t": "加上了地区、战利品和修正（“Monica”→莫妮卡），以及新条目：谢普希夫特、特朗克皮普尔、纳里虫、弗林加、布伦托斯、怀特朗迪斯和哈什模板。"
+  "t": "加上了地区、战利品和修正（“Monica”→莫妮卡），以及新条目：谢普希夫特、特朗克皮普尔、纳里沃姆、弗林加、布伦托斯、怀特朗迪斯和哈什模板。"
  },
  "22395c22f6fe": {
   "en": "Written by the AI.",
@@ -90,6 +90,10 @@
  "31ee7617126d": {
   "en": "The short version",
   "t": "简短版"
+ },
+ "3218860b1a40": {
+  "en": "The English pages, site text and handouts of this repo; the names and their spellings from the glossaries that every project shares, in Vraki Atlas; the official D&D 5e terms in each language. Deovandski chose the languages and asked for the banner, the language menu and the way names are written.",
+  "t": "本仓库的英文页面、网站文字和道具；名字及其写法来自Vraki Atlas里所有项目共用的词汇表；各语言的D&D 5e官方术语。语言由Deovandski选定，提示横幅、语言菜单和名字的写法也是按他的要求做的。"
  },
  "330ffd158080": {
   "en": "Wrote the new sections (what this repo is, West Marches, travel without math, the folder table, the AI disclosure link).",
@@ -254,10 +258,6 @@
  "c641e9e8421d": {
   "en": "The main repo moved its original files into `Legacy/Behind The Scenes` and retired the blog.",
   "t": "主仓库把原始文件移到了`Legacy/Behind The Scenes`，并停用了博客。"
- },
- "c7fd99c97d2b": {
-  "en": "The English pages, site text and handouts of this repo; the names and their spellings from HusbandOutWorld's translation glossaries; the official D&D 5e terms in each language. Deovandski chose the languages and asked for the banner, the language menu and the way names are written.",
-  "t": "本仓库的英文页面、网站文字和道具；名字及其写法来自HusbandOutWorld的翻译词汇表；各语言的D&D 5e官方术语。语言由Deovandski选定，提示横幅、语言菜单和名字的写法也是按他的要求做的。"
  },
  "cb67e9306a1b": {
   "en": "**No AI-generated images.** Every picture in this repo is existing series art by Mitsukiven and Feiourm. The AI only cropped, scaled and removed white backgrounds from some of it (for the handouts).",

@@ -161,7 +161,7 @@
  },
  "4c938f422c33": {
   "en": "**Fencing goods:** black markets (Ganyrami, Old Fuhrair, Flatland's underground, smugglers) pay **50%** of value with no questions. Legit markets pay **80%**, but each sale adds +1 Heat.",
-  "t": "**تصريف البضائع:** الأسواق السوداء (غانيرامي، فورير القديمة، عالم فلاتلاند السفلي، المهرّبون) تدفع **50%** من القيمة بلا أسئلة. والأسواق الشرعية تدفع **80%**، لكن كل عملية بيع تضيف +1 درجة ملاحقة."
+  "t": "**تصريف البضائع:** الأسواق السوداء (غانيرامي، أولد فورير، عالم فلاتلاند السفلي، المهرّبون) تدفع **50%** من القيمة بلا أسئلة. والأسواق الشرعية تدفع **80%**، لكن كل عملية بيع تضيف +1 درجة ملاحقة."
  },
  "4ce5034c213b": {
   "en": "**Offer** (departure d6 = 1, or a night encounter swap) → **cut** d6 (20–50%) → **accept / refuse / report / double-cross** → secret **Deal roll** d10 → stage the **raid** → track **Heat** → **patrols** (d6 < Heat) → **debrief** Deception DC 10 + 2 × Heat.",
@@ -209,7 +209,7 @@
  },
  "64a127a33c10": {
   "en": "**Banned** nari gels",
-  "t": "جل ناري **محظور**"
+  "t": "هلام ناري **محظور**"
  },
  "64ebed38b99d": {
   "en": "A kid with a note and a smoke bomb",
@@ -373,7 +373,7 @@
  },
  "a0f7dc1af4ac": {
   "en": "A crate of nari gels",
-  "t": "صندوق من جل ناري"
+  "t": "صندوق من هلام ناري"
  },
  "a1ae9e90235a": {
   "en": "Quest rank",
@@ -405,7 +405,7 @@
  },
  "ad838f2e538e": {
   "en": "**The cargo is valuable** (nari stones, black honey, banned gels): the departure roll succeeds on a **1–2**.",
-  "t": "**إن كانت البضاعة ثمينة** (أحجار ناري، عسل أسود، جل محظور): تنجح رمية الانطلاق عند **1–2**."
+  "t": "**إن كانت البضاعة ثمينة** (أحجار ناري، عسل أسود، هلام محظور): تنجح رمية الانطلاق عند **1–2**."
  },
  "adab8dadcb78": {
   "en": "Notes",
@@ -529,7 +529,7 @@
  },
  "ebf3cf324afc": {
   "en": "**Crashed.** Mid-raid, someone else shows up: a rival gang, Bagarisa Brothers vigilantes, or a passing guard patrol. Three-way chaos.",
-  "t": "**اقتحام.** في منتصف الغارة يظهر طرف آخر: عصابة منافسة، أو مقتصّو الأخوين باغاريسا، أو دورية حراس عابرة. فوضى ثلاثية."
+  "t": "**اقتحام.** في منتصف الغارة يظهر طرف آخر: عصابة منافسة، أو مقتصّو الإخوة باغاريسا، أو دورية حراس عابرة. فوضى ثلاثية."
  },
  "ecd5b4e71b14": {
   "en": "The go-between (d8)",

@@ -105,7 +105,7 @@
  },
  "4117cd44db38": {
   "en": "To revive someone in the field you need **Body RESTORE** to fix the body (enough Tier to heal the damage), **Storm CREATE** to restart the heart, and something energy-dense like **black honey** to feed the healing. Mechanically: *revivify* (Tier III) within its normal limit, or the embassy's service. See [Death, Revival & Debt](05%20-%20Death,%20Revival%20&%20Debt.md).",
-  "t": "現場で誰かを蘇生させるには、体を直す**ボディ・リストア**（傷を治せるだけのティア）、心臓を再始動させる**ストーム・クリエイト**、そして治癒の燃料になる**黒い蜜**のようなエネルギーの濃いものが必要だ。ルール上は、通常の制限内での*リヴィヴィファイ*（ティアIII）か、大使館のサービス。[死、蘇生、借金](05%20-%20Death,%20Revival%20&%20Debt.md)を参照。"
+  "t": "現場で誰かを蘇生させるには、体を直す**ボディ・リストア**（傷を治せるだけのティア）、心臓を再始動させる**ストーム・クリエイト**、そして治癒の燃料になる**黒蜜**のようなエネルギーの濃いものが必要だ。ルール上は、通常の制限内での*リヴィヴィファイ*（ティアIII）か、大使館のサービス。[死、蘇生、借金](05%20-%20Death,%20Revival%20&%20Debt.md)を参照。"
  },
  "42ea9981654a": {
   "en": "Body RESTORE (Tier VI)",
@@ -133,7 +133,7 @@
  },
  "4b440302cbe6": {
   "en": "Sigil rings (everyone with a Darfaries interface)",
-  "t": "シジルリング（ダルファリエスのインターフェースを持つ全員）"
+  "t": "印章指輪（ダルファリエスのインターフェースを持つ全員）"
  },
  "4d3babe3e234": {
   "en": "ENTANGLE (shared hearing)",
@@ -197,7 +197,7 @@
  },
  "6a5182000767": {
   "en": "Soul Energy, Interfaces & Sigil Rings",
-  "t": "魂のエネルギー、インターフェース、シジルリング"
+  "t": "魂のエネルギー、インターフェース、印章指輪"
  },
  "6a623c2b702a": {
   "en": "Unchanged. Your class magic is your soul energy flowing through your interface; even a \"pure\" human or a Cruro caster has learned to shape their soul directly. Describe your spells as interfaces — rings of white flame around your forearm, the \"eating\" gesture, the kick when you release.",
@@ -261,7 +261,7 @@
  },
  "912cfd420a9b": {
   "en": "Magic in Vraki is **soul energy** pushed through an **interface**. These rules sit on top of normal 5e spellcasting: class casters keep their spell slots; everyone else gets access to magic through **sigil rings** and **nari stones**.",
-  "t": "ヴラキの魔法とは、**インターフェース**を通して押し出される**魂のエネルギー**のことだ。これらのルールは第5版の通常の呪文発動に上乗せされる：クラスの呪文使いは呪文スロットをそのまま使い、それ以外の誰もが**シジルリング**と**ナリストーン**を通じて魔法を使える。"
+  "t": "ヴラキの魔法とは、**インターフェース**を通して押し出される**魂のエネルギー**のことだ。これらのルールは第5版の通常の呪文発動に上乗せされる：クラスの呪文使いは呪文スロットをそのまま使い、それ以外の誰もが**印章指輪**と**ナリストーン**を通じて魔法を使える。"
  },
  "917d9104bc2a": {
   "en": "*control water*",
@@ -321,7 +321,7 @@
  },
  "b21f27d65692": {
   "en": "Sigil rings carry a spell's logograms (OBJECT + VERB). Anyone with the **Darfaries Interface** trait can cast a ring's spell:",
-  "t": "シジルリングには呪文の表語文字（オブジェクト＋ヴァーブ）が刻まれている。**ダルファリエスのインターフェース**の特徴を持つ者なら誰でも、指輪の呪文を唱えられる。"
+  "t": "印章指輪には呪文の表語文字（オブジェクト＋ヴァーブ）が刻まれている。**ダルファリエスのインターフェース**の特徴を持つ者なら誰でも、指輪の呪文を唱えられる。"
  },
  "b2f986b7d45b": {
   "en": "*enlarge/reduce*",

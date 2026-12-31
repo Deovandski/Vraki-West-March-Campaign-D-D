@@ -45,7 +45,7 @@
  },
  "18b9355e72b5": {
   "en": "Most adventurers owe someone for their gear. Roll 1d6:\n1–2: no debt (lucky you) · 3–4: **1 amethyst** owed to your guild · 5: **2 amethysts** owed to a private lender (who's not nice) · 6: **1 aquamarine** owed to an investor guild like the Cliff-Jumpers (they take 30% of your quest pay until it's paid).",
-  "t": "معظم المغامرين مدينون لأحد بثمن عتادهم. ارمِ 1d6:\n1–2: لا دين (يا لحظك) · 3–4: **1 أميثيست** دين لنقابتك · 5: **2 أميثيست** دين لمُقرض خاص (ليس لطيفًا) · 6: **1 أكوامارين** دين لنقابة استثمار مثل الكليف جامبرز (يأخذون 30% من أجر مهامك حتى تسدّده)."
+  "t": "معظم المغامرين مدينون لأحد بثمن عتادهم. ارمِ 1d6:\n1–2: لا دين (يا لحظك) · 3–4: **1 أميثيست** دين لنقابتك · 5: **2 أميثيست** دين لمُقرض خاص (ليس لطيفًا) · 6: **1 أكوامارين** دين لنقابة استثمار مثل الكليف جمبرز (يأخذون 30% من أجر مهامك حتى تسدّده)."
  },
  "18f1d59acc99": {
   "en": "**Rogues:** guild agents, Red Winga runaways, Ganyrami squatters.",
@@ -113,7 +113,7 @@
  },
  "3f7638d309ec": {
   "en": "**Druids and rangers:** hunters of Blood, Freeish Soil-Group farmers, Endlessfog Brunto-friends. Wild Shape is \"soul shaping\" (or you're just really good with nari gels).",
-  "t": "**الدرويد والجوّالون:** صيادو بلاد، ومزارعو مجموعة التربة في فريئيش، وأصدقاء البرونتوس في إندلس فوغ. و«الشكل البري» هو «تشكيل الروح» (أو أنك بارع جدًا في جل ناري فحسب)."
+  "t": "**الدرويد والجوّالون:** صيادو بلاد، ومزارعو مجموعة التربة في فريئيش، وأصدقاء البرونتوس في إندلس فوغ. و«الشكل البري» هو «تشكيل الروح» (أو أنك بارع جدًا في هلام ناري فحسب)."
  },
  "424080a9a3ab": {
   "en": "5. Money",
@@ -217,7 +217,7 @@
  },
  "80790f3d2aab": {
   "en": "**Darfaries Veins.** You sense soul energy: you know when a spell is cast or a nari gel is used within 30 ft, and you can tell the weather coming in the next day (no check).",
-  "t": "**عروق الدارفاريس.** تستشعر طاقة الروح: تعرف متى تُلقى تعويذة أو يُستخدم جل ناري ضمن 30 قدمًا، وتعرف طقس اليوم التالي (بلا اختبار)."
+  "t": "**عروق الدارفاريس.** تستشعر طاقة الروح: تعرف متى تُلقى تعويذة أو يُستخدم هلام ناري ضمن 30 قدمًا، وتعرف طقس اليوم التالي (بلا اختبار)."
  },
  "81843314c8e8": {
   "en": "Any 5e background works with a Vraki twist. Ideas: **Goodbye Cliff Survivor** (Wozefaries/Sorefaries raised in Flatland), **Guild Debtor**, **Blood Hunter**, **Sanbi Fisher**, **Toleridemian Brewer**, **Gandew Duelist**, **Freeish Villager** (Soil or Blood group), **Embassy Clerk**, **Runaway Courtesan**, **Contract Servant** (you sold your freedom and bought it back), **Ex-Bandit** (Beer Balls, Wood People…), **Half-Cruro Laborer**, **Soul Energy School Dropout**, **Lighthouse Keeper**.",
@@ -261,7 +261,7 @@
  },
  "a039ee591f53": {
   "en": "**Neutralizing Saliva.** Once per long rest, as an action, lick a creature or object you touch to end one ongoing nari gel or spell effect of Tier/level 2 or lower on it.",
-  "t": "**لعاب معادِل.** مرة في كل استراحة طويلة، كفعل، الحس مخلوقًا أو شيئًا تلمسه لتُنهي عليه تأثيرًا جاريًا واحدًا لجل ناري أو تعويذة من المستوى 2 أو أدنى."
+  "t": "**لعاب معادِل.** مرة في كل استراحة طويلة، كفعل، الحس مخلوقًا أو شيئًا تلمسه لتُنهي عليه تأثيرًا جاريًا واحدًا لهلام ناري أو تعويذة من المستوى 2 أو أدنى."
  },
  "a75bd8087902": {
   "en": "Use the 5e **Human**.",

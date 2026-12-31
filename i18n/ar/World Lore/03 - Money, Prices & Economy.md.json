@@ -45,7 +45,7 @@
  },
  "1f80948eae1e": {
   "en": "**Tier IV (nobility):** custom gear, master-crafted household items, top hides, banned nari gels.",
-  "t": "**المستوى IV (للنبلاء):** العتاد المصنوع حسب الطلب، الأدوات المنزلية من صنع المعلمين، أفخر الجلود، جل ناري المحظور."
+  "t": "**المستوى IV (للنبلاء):** العتاد المصنوع حسب الطلب، الأدوات المنزلية من صنع المعلمين، أفخر الجلود، هلام ناري المحظور."
  },
  "202e6ad33591": {
   "en": "Ink: black 5, yellow 11, red 11, white (Cruro coral) 10, pink (Wood People sap) 15, blue (lapis) 28",
@@ -81,7 +81,7 @@
  },
  "4d02a923994f": {
   "en": "A nari stone, household goods, average gear, decent lodging with breakfast, maps, most nari gels, sigil rings, a tamed Winga, a badge",
-  "t": "حجر ناري، أدوات منزلية، عتاد متوسط، مبيت لائق مع فطور، خرائط، معظم أنواع جل ناري، خواتم سيجيل، وينغا مروّض، بطاقة"
+  "t": "حجر ناري، أدوات منزلية، عتاد متوسط، مبيت لائق مع فطور، خرائط، معظم أنواع هلام ناري، خواتم سيجيل، وينغا مروّض، بطاقة"
  },
  "4dd2195cd8ac": {
   "en": "Wine mug: 13 / 16 / 23 / 29 / 2 amethysts / 3 aquamarines",
@@ -117,7 +117,7 @@
  },
  "6e207365c61b": {
   "en": "**Tier III (expensive):** gold, titanium, good gear, nari gels, jerky, small/quality furs, live animals, rare parts.",
-  "t": "**المستوى III (غالٍ):** الذهب، التيتانيوم، العتاد الجيد، جل ناري، اللحم المجفف، الفراء الصغير أو الجيد، الحيوانات الحية، القطع النادرة."
+  "t": "**المستوى III (غالٍ):** الذهب، التيتانيوم، العتاد الجيد، هلام ناري، اللحم المجفف، الفراء الصغير أو الجيد، الحيوانات الحية، القطع النادرة."
  },
  "6e40807439ce": {
   "en": "**Tier II (common):** nari stones, gems, black honey, sigil rings, low-quality gear, inks, processed meat, large furs.",
@@ -153,7 +153,7 @@
  },
  "98bc66231a79": {
   "en": "**Freeish region** (Freeish, Blood, Sweetlake, Deltacross, Triangle, Sundeath, Ganyrami, Cocona Island, Midridge): flora and fauna.",
-  "t": "**منطقة فريئيش** (فريئيش، بلاد، سويت ليك، دلتاكروس، ترايانغل، صنديث، غانيرامي، جزيرة كوكونا، ميدريدج): النباتات والحيوانات."
+  "t": "**منطقة فريئيش** (فريئيش، بلاد، سويت ليك، دلتاكروس، ترايانغل، صنديث، غانيرامي، كوكونا آيلاند، ميدريدج): النباتات والحيوانات."
  },
  "9be133ff5aa9": {
   "en": "The treaty bans mass production of goods unless a region holds a **comparative advantage** granted by Forway (renewed every 5 years, with price ceilings and quotas). Forway sits in every region.",
@@ -161,7 +161,7 @@
  },
  "9e9f34a821c9": {
   "en": "Nari bombs: 10–30 per ~100 g · Nari gels: 25–750 per ~200 g (see Nari Gels)",
-  "t": "قنابل ناري: 10–30 لكل ~100 غ · جل ناري: 25–750 لكل ~200 غ (انظر جل ناري)"
+  "t": "قنابل ناري: 10–30 لكل ~100 غ · هلام ناري: 25–750 لكل ~200 غ (انظر هلام ناري)"
  },
  "9fc3809b0dd3": {
   "en": "**Buying a month:** pay a fifth of what you owe and the deadline moves a month. The next time it's two fifths, then three, then four, and the rest keeps growing.",
@@ -201,7 +201,7 @@
  },
  "c16544d2d14b": {
   "en": "Food and beer, a hostel bed, a wagon ride, used clothes, paper and ink, cheap gear, weak nari gels",
-  "t": "طعام وجعة، سرير في نُزُل، ركوب عربة، ملابس مستعملة، ورق وحبر، عتاد رخيص، جل ناري ضعيف"
+  "t": "طعام وجعة، سرير في نُزُل، ركوب عربة، ملابس مستعملة، ورق وحبر، عتاد رخيص، هلام ناري ضعيف"
  },
  "c20e7dd4b491": {
   "en": "Banking",

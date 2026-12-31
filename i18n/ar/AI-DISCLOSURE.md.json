@@ -65,7 +65,7 @@
  },
  "21528474094e": {
   "en": "Added regions, loot and fixes (\"Monica\" → Monika), and new entries: Shapeshifter, Trunk People, Nari Worm, Flinga, Bruntos, White Roundies and the Hash template.",
-  "t": "أضاف الأقاليم والغنائم والتصحيحات («Monica» ← مونيكا)، ومداخل جديدة: شيبشيفتر، والترانك بيبول، ودودة ناري، والفلينغا، والبرونتوس، والوايت راونديز، وقالب الهاش."
+  "t": "أضاف الأقاليم والغنائم والتصحيحات («Monica» ← مونيكا)، ومداخل جديدة: شيبشيفتر، والترانك بيبول، وناري وورم، والفلينغا، والبرونتوس، والوايت راونديز، وقالب الهاش."
  },
  "22395c22f6fe": {
   "en": "Written by the AI.",
@@ -77,7 +77,7 @@
  },
  "2544372fad3c": {
   "en": "[02 – 09](D&D%20Campaign) (Making an Adventurer, Soul Energy, Nari Gels, Death & Revival, Quest Board, Events, Dangerous Places, Factions)",
-  "t": "[02 – 09](D&D%20Campaign) (صنع مغامر، وطاقة الروح، وجل ناري، والموت والإحياء، ولوحة المهام، والأحداث، والأماكن الخطرة، والفصائل)"
+  "t": "[02 – 09](D&D%20Campaign) (صنع مغامر، وطاقة الروح، وهلام ناري، والموت والإحياء، ولوحة المهام، والأحداث، والأماكن الخطرة، والفصائل)"
  },
  "25fbcf856981": {
   "en": "[Stat Blocks/People](D&D%20Campaign/Stat%20Blocks/People.md)",
@@ -90,6 +90,10 @@
  "31ee7617126d": {
   "en": "The short version",
   "t": "باختصار"
+ },
+ "3218860b1a40": {
+  "en": "The English pages, site text and handouts of this repo; the names and their spellings from the glossaries that every project shares, in Vraki Atlas; the official D&D 5e terms in each language. Deovandski chose the languages and asked for the banner, the language menu and the way names are written.",
+  "t": "صفحات هذا المستودع الإنجليزية ونص الموقع والمطبوعات؛ والأسماء وتهجئتها من المسارد التي تتشاركها كل المشاريع في Vraki Atlas؛ ومصطلحات D&D 5e الرسمية في كل لغة. اختار Deovandski اللغات وطلب الشريط وقائمة اللغات وطريقة كتابة الأسماء."
  },
  "330ffd158080": {
   "en": "Wrote the new sections (what this repo is, West Marches, travel without math, the folder table, the AI disclosure link).",
@@ -217,7 +221,7 @@
  },
  "9708748530b0": {
   "en": "Built on canon lore: peoples, prices, ranks, interfaces, nari gels, laws, revival, factions (human).",
-  "t": "مبنية على الحكاية الأصلية: الشعوب، والأسعار، والرتب، والواجهات، وجل ناري، والقوانين، والإحياء، والفصائل (بشري)."
+  "t": "مبنية على الحكاية الأصلية: الشعوب، والأسعار، والرتب، والواجهات، وهلام ناري، والقوانين، والإحياء، والفصائل (بشري)."
  },
  "9750c4a46579": {
   "en": "World maps and art from the main repo (human). **The West March travel map** (`Vraki World Map - West March.png`, the circles and routes) is **hand-drawn by a human artist**, with the route lengths Deovandski gave as examples.",
@@ -254,10 +258,6 @@
  "c641e9e8421d": {
   "en": "The main repo moved its original files into `Legacy/Behind The Scenes` and retired the blog.",
   "t": "نقل المستودع الرئيسي ملفاته الأصلية إلى `Legacy/Behind The Scenes` وأوقف المدونة."
- },
- "c7fd99c97d2b": {
-  "en": "The English pages, site text and handouts of this repo; the names and their spellings from HusbandOutWorld's translation glossaries; the official D&D 5e terms in each language. Deovandski chose the languages and asked for the banner, the language menu and the way names are written.",
-  "t": "صفحات هذا المستودع الإنجليزية ونص الموقع والمطبوعات؛ والأسماء وتهجئتها من مسارد ترجمة HusbandOutWorld؛ ومصطلحات D&D 5e الرسمية في كل لغة. اختار Deovandski اللغات وطلب الشريط وقائمة اللغات وطريقة كتابة الأسماء."
  },
  "cb67e9306a1b": {
   "en": "**No AI-generated images.** Every picture in this repo is existing series art by Mitsukiven and Feiourm. The AI only cropped, scaled and removed white backgrounds from some of it (for the handouts).",

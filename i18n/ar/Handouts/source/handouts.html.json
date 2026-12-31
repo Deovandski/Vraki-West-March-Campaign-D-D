@@ -257,7 +257,7 @@
  },
  "2a531556a7ea": {
   "en": "<b>NOT SOLD HERE:</b> Sleep Inducer and Skin Melt above Tier I, Mind Enabler, Walking Heart stones, Nari Worm eggs, Koalin anything. Don't ask. We have to report you if you ask.",
-  "t": "<b>لا يُباع هنا:</b> سليب إندوسر وسكين ميلت فوق المستوى I، ومايند إينيبلر، وأحجار ووكينغ هارت، وبيض دودة ناري، وأي شيء من الكوالين. لا تسأل. إن سألت فعلينا أن نبلّغ عنك."
+  "t": "<b>لا يُباع هنا:</b> سليب إندوسر وسكين ميلت فوق المستوى I، ومايند إينيبلر، وأحجار ووكينغ هارت، وبيض ناري وورم، وأي شيء من الكوالين. لا تسأل. إن سألت فعلينا أن نبلّغ عنك."
  },
  "2a5f1b665280": {
   "en": "CONTRACT OF<br>CARGO PROTECTION",
@@ -829,7 +829,7 @@
  },
  "7eb9240e8ccf": {
   "en": "The cargo turns out to be <b>banned or undeclared</b> (banned nari gels, Walking Heart stones, Koalin parts, stolen goods). The Poster then owes the Contracted Adventurers the full reward and answers to Forway Law.",
-  "t": "تبيّن أن البضاعة <b>محظورة أو غير مصرَّح بها</b> (جل ناري محظور، أو أحجار ووكينغ هارت، أو أجزاء كوالين، أو بضائع مسروقة). وعندئذ يدين صاحب الإعلان للمغامرين المتعاقدين بالمكافأة كاملة ويُحاسَب أمام قانون فورواي."
+  "t": "تبيّن أن البضاعة <b>محظورة أو غير مصرَّح بها</b> (هلام ناري محظور، أو أحجار ووكينغ هارت، أو أجزاء كوالين، أو بضائع مسروقة). وعندئذ يدين صاحب الإعلان للمغامرين المتعاقدين بالمكافأة كاملة ويُحاسَب أمام قانون فورواي."
  },
  "7ec1b11ca6d9": {
   "en": "20 p",
@@ -849,7 +849,7 @@
  },
  "80f2a666fb3e": {
   "en": "Sorenos have moved into a Forway grain silo and are chewing through the season's stores. Clear them out before there's nothing left to guard. Bring your own sacks.",
-  "t": "استوطنت السورينو صومعة حبوب في فورواي وتقضم مخزون الموسم. أخرجها قبل ألا يبقى ما يُحرس. أحضر أكياسك."
+  "t": "استوطنت السورينوس صومعة حبوب في فورواي وتقضم مخزون الموسم. أخرجها قبل ألا يبقى ما يُحرس. أحضر أكياسك."
  },
  "81435cd83dd4": {
   "en": "Text &amp; layout AI-assisted · World © Deovandski Skibinski Junior · CC-BY-NC-SA-4.0",
@@ -1273,7 +1273,7 @@
  },
  "be16c3c04ebb": {
   "en": "The Bagarisa Brothers' Recruiter",
-  "t": "مجنِّد الأخوين باغاريسا"
+  "t": "مجنِّد الإخوة باغاريسا"
  },
  "be2326901242": {
   "en": "Travel by Circles",
@@ -1321,7 +1321,7 @@
  },
  "c6c3a53c0bdb": {
   "en": "Nari Gels · per jar (4 scoops), coarse",
-  "t": "جل ناري · لكل جرة (4 مغارف)، خشن"
+  "t": "هلام ناري · لكل جرة (4 مغارف)، خشن"
  },
  "c7070eca4304": {
   "en": "Received by",
@@ -1345,7 +1345,7 @@
  },
  "c953dce063b5": {
   "en": "Princess Maiara's team took the finals for another year, carrying the ball to the nest on their third chance. The other four teams are reportedly \"considering their options,\" which in Homeegg means buying better gels.",
-  "t": "فاز فريق الأميرة مايارا بالنهائي لعام آخر، حاملًا الكرة إلى العشّ في فرصته الثالثة. ويُقال إن الفرق الأربعة الأخرى «تدرس خياراتها»، وهذا في هوم إغ يعني شراء جل أفضل."
+  "t": "فاز فريق الأميرة مايارا بالنهائي لعام آخر، حاملًا الكرة إلى العشّ في فرصته الثالثة. ويُقال إن الفرق الأربعة الأخرى «تدرس خياراتها»، وهذا في هوم إغ يعني شراء هلام أفضل."
  },
  "c99b50cb40d4": {
   "en": "Restless",
@@ -1589,7 +1589,7 @@
  },
  "f3d306caeafa": {
   "en": "Sigil rings · nari gels · stones &amp; bombs · Forway prices (other cities charge more for distance)",
-  "t": "خواتم سيجيل · جل ناري · أحجار وقنابل · أسعار فورواي (المدن الأخرى تتقاضى أكثر بسبب المسافة)"
+  "t": "خواتم سيجيل · هلام ناري · أحجار وقنابل · أسعار فورواي (المدن الأخرى تتقاضى أكثر بسبب المسافة)"
  },
  "f466616ff023": {
   "en": "Money (balls)",
@@ -1597,7 +1597,7 @@
  },
  "f4d19ca4b670": {
   "en": "A recruiter for the Bagarisa Brothers vigilantes has been signing up farmhands to \"punish bandits\" outside Forway Law. Bring him to the embassy <b>alive</b>. Forway does not pay for corpses on this one.",
-  "t": "مجنِّد لجماعة الأخوين باغاريسا الأهلية يجنّد عمّال المزارع «لمعاقبة قطّاع الطرق» خارج قانون فورواي. أحضره إلى السفارة <b>حيًّا</b>. فورواي لا تدفع ثمن الجثث في هذه."
+  "t": "مجنِّد لجماعة الإخوة باغاريسا الأهلية يجنّد عمّال المزارع «لمعاقبة قطّاع الطرق» خارج قانون فورواي. أحضره إلى السفارة <b>حيًّا</b>. فورواي لا تدفع ثمن الجثث في هذه."
  },
  "f5890b93de7b": {
   "en": "The man himself, breathing",

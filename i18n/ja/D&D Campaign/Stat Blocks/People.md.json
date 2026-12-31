@@ -13,7 +13,7 @@
  },
  "1230de140aac": {
   "en": "**Black Honey Pot (1/day).** When reduced to 0 HP, an adjacent guard can use an action to revive it at 1 HP. Steal the pot (leg pocket) to stop it.",
-  "t": "**黒い蜜の壺（1回/日）。** HPが0になったとき、隣の衛兵はアクションを使ってHP 1で蘇生させられる。止めたければ壺（脚のポケット）を盗め。"
+  "t": "**黒蜜の壺（1回/日）。** HPが0になったとき、隣の衛兵はアクションを使ってHP 1で蘇生させられる。止めたければ壺（脚のポケット）を盗め。"
  },
  "13511c528b67": {
   "en": "AC 17 (shiny plate-ish armor) · HP 25 · speed 25 ft",
@@ -41,7 +41,7 @@
  },
  "3b8e5cbbaa7c": {
   "en": "Sigil rings for four spells; a satchel of three random nari gels; lab notes worth 1 aquamarine to the right buyer; terrible people skills.",
-  "t": "四つの呪文用のシジルリング。ランダムなナリジェル三つ入りの鞄。しかるべき買い手にはアクアマリン1個の価値がある研究ノート。人付き合いは最悪。"
+  "t": "四つの呪文用の印章指輪。ランダムなナリジェル三つ入りの鞄。しかるべき買い手にはアクアマリン1個の価値がある研究ノート。人付き合いは最悪。"
  },
  "4459a6e3416b": {
   "en": "Big Winga Guard (CR 4)",
@@ -193,7 +193,7 @@
  },
  "e1eec0c0e3a4": {
   "en": "AC 14 (bone-wood) · HP 22",
-  "t": "AC 14（骨木） · HP 22"
+  "t": "AC 14（ボーンウッド） · HP 22"
  },
  "ef072a0e73ec": {
   "en": "**Everything Is a Weapon.** Improvised weapons count as proficient (1d6).",

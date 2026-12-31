@@ -161,7 +161,7 @@
  },
  "4c938f422c33": {
   "en": "**Fencing goods:** black markets (Ganyrami, Old Fuhrair, Flatland's underground, smugglers) pay **50%** of value with no questions. Legit markets pay **80%**, but each sale adds +1 Heat.",
-  "t": "**销赃：** 黑市（加尼拉米、老弗莱尔、弗拉特兰的地下、走私者）不问来路，按价值的**50%** 付款。正规市场付**80%**，但每卖一次热度+1。"
+  "t": "**销赃：** 黑市（加尼拉米、旧弗莱尔、弗拉特兰的地下、走私者）不问来路，按价值的**50%** 付款。正规市场付**80%**，但每卖一次热度+1。"
  },
  "4ce5034c213b": {
   "en": "**Offer** (departure d6 = 1, or a night encounter swap) → **cut** d6 (20–50%) → **accept / refuse / report / double-cross** → secret **Deal roll** d10 → stage the **raid** → track **Heat** → **patrols** (d6 < Heat) → **debrief** Deception DC 10 + 2 × Heat.",

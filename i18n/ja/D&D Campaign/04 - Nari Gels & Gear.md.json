@@ -61,7 +61,7 @@
  },
  "155b086ce724": {
   "en": "**Sigil rings**: see Soul Energy rules.",
-  "t": "**シジルリング**：魂のエネルギーのルールを参照。"
+  "t": "**印章指輪**：魂のエネルギーのルールを参照。"
  },
  "19993e45d672": {
   "en": "Walk on water (Large/Darfaries)",
@@ -437,7 +437,7 @@
  },
  "726d99fe9103": {
   "en": "1 SP of energy for interfaces. Comes in soul wood; stack into sticks",
-  "t": "インターフェース用の1 SP分のエネルギー。ソウルウッドにはまっていて、重ねてスティックにできる"
+  "t": "インターフェース用の1 SP分のエネルギー。魂の木にはまっていて、重ねてスティックにできる"
  },
  "7595824c0ba4": {
   "en": "Nari stones, bombs and other consumables",
@@ -469,7 +469,7 @@
  },
  "7b3c162b3bdd": {
   "en": "**Bone wood** (bone, iron, ground nari, greenbread core): as wood or metal; lasts longer. Freeish guards wear bone-wood armor (as hide/scale).",
-  "t": "**骨木**（骨、鉄、砕いたナリ、グリーンブレッドの芯）：木か金属として扱う。より長持ちする。フリーイッシュの衛兵は骨木の鎧を着る（ハイド／スケイル相当）。"
+  "t": "**ボーンウッド**（骨、鉄、砕いたナリ、グリーンブレッドの芯）：木か金属として扱う。より長持ちする。フリーイッシュの衛兵はボーンウッドの鎧を着る（ハイド／スケイル相当）。"
  },
  "7b58eccef4ad": {
   "en": "Squeeze through 1-inch gaps; must hold breath",
@@ -501,7 +501,7 @@
  },
  "8220146365f2": {
   "en": "Black honey (jar)",
-  "t": "黒い蜜（瓶）"
+  "t": "黒蜜（瓶）"
  },
  "835f5431c341": {
   "en": "Neck gills: hold breath 6 minutes; mute",
@@ -673,7 +673,7 @@
  },
  "b76af4cfe69d": {
   "en": "Black honey revival pot",
-  "t": "黒い蜜の蘇生壺"
+  "t": "黒蜜の蘇生壺"
  },
  "b7cbdc7d1bc4": {
   "en": "Bright light 20 ft",

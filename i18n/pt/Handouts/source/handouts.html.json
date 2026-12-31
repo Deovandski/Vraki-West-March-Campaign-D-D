@@ -161,7 +161,7 @@
  },
  "179a77dc6934": {
   "en": "<b>Ranks:</b> Pearl (lv 1–4) · Amethyst (5–8) · Aquamarine (9–12) · Sapphire (13+). Promotion needs a quest or the Adventurer Feast.",
-  "t": "<b>Patentes:</b> Pearl (nv 1–4) · Amethyst (5–8) · Aquamarine (9–12) · Sapphire (13+). A promoção exige uma missão ou a Festa dos Aventureiros."
+  "t": "<b>Patentes:</b> Pearl (nv 1–4) · Amethyst (5–8) · Aquamarine (9–12) · Sapphire (13+). A promoção exige uma missão ou o Banquete dos Aventureiros."
  },
  "1849787a7bcc": {
   "en": "Water CREATE / ATTRACT <i>create water, shape water</i>",
@@ -193,11 +193,11 @@
  },
  "20076adf52a3": {
   "en": "<b>Max SP</b> = proficiency bonus + Con modifier (min. 1). +1 SP per long rest. 1 SP = 1 nari stone.",
-  "t": "<b>SP máx.</b> = bônus de proficiência + modificador de Con (mín. 1). +1 SP por descanso longo. 1 SP = 1 pedra de nari."
+  "t": "<b>SP máx.</b> = bônus de proficiência + modificador de Con (mín. 1). +1 SP por descanso longo. 1 SP = 1 pedra nari."
  },
  "21f5cc284cc4": {
   "en": "<b>Dates:</b> <i>Moacir 12th, 1042 A.G.</i> (After Ganyrami). <b>Paulin 100th:</b> Adventurer Feast, promotions.",
-  "t": "<b>Datas:</b> <i>12 de Moacir de 1042 A.G.</i> (After Ganyrami). <b>100 de Paulin:</b> Festa dos Aventureiros, promoções."
+  "t": "<b>Datas:</b> <i>12 de Moacir de 1042 A.G.</i> (After Ganyrami). <b>100 de Paulin:</b> Banquete dos Aventureiros, promoções."
  },
  "22274ba2f160": {
   "en": "Type",
@@ -829,7 +829,7 @@
  },
  "7eb9240e8ccf": {
   "en": "The cargo turns out to be <b>banned or undeclared</b> (banned nari gels, Walking Heart stones, Koalin parts, stolen goods). The Poster then owes the Contracted Adventurers the full reward and answers to Forway Law.",
-  "t": "A carga se revelar <b>proibida ou não declarada</b> (géis de nari proibidos, pedras de Walking Heart, partes de Koalin, bens roubados). O Anunciante então deve aos Aventureiros Contratados a recompensa inteira e responde à Lei de Forway."
+  "t": "A carga se revelar <b>proibida ou não declarada</b> (géis nari proibidos, pedras de Walking Heart, partes de Koalin, bens roubados). O Anunciante então deve aos Aventureiros Contratados a recompensa inteira e responde à Lei de Forway."
  },
  "7ec1b11ca6d9": {
   "en": "20 p",
@@ -837,7 +837,7 @@
  },
  "8025694c5b0e": {
   "en": "Bahyum village reports the Bahyum-meter at <b>4 (Bad Mood)</b>. Thin the undead before it turns Furious (5) and every adventurer is called. Bring nari stones; when it's Furious, the fog drinks souls.",
-  "t": "A aldeia de Bahyum informa que o Bahyumômetro está em <b>4 (Mau Humor)</b>. Reduza os mortos-vivos antes que fique Furioso (5) e todos os aventureiros sejam convocados. Traga pedras de nari; quando está Furioso, a névoa bebe almas."
+  "t": "A aldeia de Bahyum informa que o Bahyumômetro está em <b>4 (Mau Humor)</b>. Reduza os mortos-vivos antes que fique Furioso (5) e todos os aventureiros sejam convocados. Traga pedras nari; quando está Furioso, a névoa bebe almas."
  },
  "804c738183d1": {
   "en": "6 aq",
@@ -873,7 +873,7 @@
  },
  "84610a41263d": {
   "en": "<b>SEEKING:</b> 3–5 adventurers for Lighthouse Duty at Cliffbay. Bring a fost lamp. Leave word at the counter.",
-  "t": "<b>PROCURAM-SE:</b> 3–5 aventureiros para o serviço do farol em Cliffbay. Tragam uma lâmpada de fost. Deixem recado no balcão."
+  "t": "<b>PROCURAM-SE:</b> 3–5 aventureiros para o serviço do farol em Cliffbay. Tragam uma luminária de fost. Deixem recado no balcão."
  },
  "849cc321f202": {
   "en": "Level",
@@ -1321,7 +1321,7 @@
  },
  "c6c3a53c0bdb": {
   "en": "Nari Gels · per jar (4 scoops), coarse",
-  "t": "Géis de nari · por pote (4 colheradas), grosso"
+  "t": "Géis nari · por pote (4 colheradas), grosso"
  },
  "c7070eca4304": {
   "en": "Received by",
@@ -1409,7 +1409,7 @@
  },
  "d2ec99b3097f": {
   "en": "Under the Prosperity Treaty · witnessed at the ______________ Embassy",
-  "t": "Nos termos do Tratado de Prosperidade · testemunhado na embaixada de ______________"
+  "t": "Nos termos do Tratado da Prosperidade · testemunhado na embaixada de ______________"
  },
  "d3fbdddf0ef8": {
   "en": "Water Gravity ATTRACT <i>control water</i> (IV)",
@@ -1449,7 +1449,7 @@
  },
  "db4d33ed5b1f": {
   "en": "a nari stone, a map, a badge, most rings",
-  "t": "uma pedra de nari, um mapa, um distintivo, a maioria dos anéis"
+  "t": "uma pedra nari, um mapa, um distintivo, a maioria dos anéis"
  },
  "db86f5d8e66f": {
   "en": "cut out this marker, or use a paperclip:",
@@ -1465,7 +1465,7 @@
  },
  "dec64fbe04ed": {
   "en": "Nari stone stick (5 stones)",
-  "t": "Bastão de pedras de nari (5 pedras)"
+  "t": "Bastão de pedras nari (5 pedras)"
  },
  "df9bde780933": {
   "en": "Issued",
@@ -1489,7 +1489,7 @@
  },
  "e4f04707207a": {
   "en": "Nari stone (1 SP of energy)",
-  "t": "Pedra de nari (1 SP de energia)"
+  "t": "Pedra nari (1 SP de energia)"
  },
  "e54e1a482bf0": {
   "en": "· Poachers swear they saw a <b>living Fuhraies</b>.<br>· A gore-soaked figure in insect armor, <b>\"The Stinger,\"</b> was seen near a road again. Forway is curious, not hostile.<br>· A <b>new room</b> appeared in Bahyum Castle.<br>· Someone is selling <b>Walking Hearts</b> again.<br>· This year's <b>Black Magina</b> field is \"somewhere warm.\"<br>· A Teefyro exploded near Tastyleaf and <b>left something</b> in the crater.",
@@ -1589,7 +1589,7 @@
  },
  "f3d306caeafa": {
   "en": "Sigil rings · nari gels · stones &amp; bombs · Forway prices (other cities charge more for distance)",
-  "t": "Anéis de sigilo · géis de nari · pedras e bombas · preços de Forway (outras cidades cobram mais pela distância)"
+  "t": "Anéis de sigilo · géis nari · pedras e bombas · preços de Forway (outras cidades cobram mais pela distância)"
  },
  "f466616ff023": {
   "en": "Money (balls)",
