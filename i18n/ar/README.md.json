@@ -99,6 +99,10 @@
   "en": "Monetized videos, streams and social media posts about the series are welcome, and so are streams and 3D prints made from the source files: just credit us. Any other commercial use needs approval first. See [Permissions beyond the license](LICENSE.md#permissions-beyond-the-license).",
   "t": "الفيديوهات الربحية والبث والمنشورات على وسائل التواصل عن السلسلة مرحّب بها، وكذلك البث والطباعة ثلاثية الأبعاد من الملفات المصدرية: فقط اذكرنا. وأي استخدام تجاري آخر يحتاج موافقة مسبقة. انظر [Permissions beyond the license](LICENSE.md#permissions-beyond-the-license)."
  },
+ "363096c22fc8": {
+  "en": "Read everything and use the table tools at **[westmarch.husbandoutworld.com](https://westmarch.husbandoutworld.com/)**. It has a Player section and a DM section, search across the rules and lore, a dice tray, calculators, the travel map with zoom and a \"how far is it?\" route finder, a travel planner that counts the circles for you and lays out each trip circle by circle and shift by shift (with events, fights and HP), party and campaign trackers, and save files you can download and load again. It installs as an app on your phone and works offline at the table. [How the website works](site/README.md).",
+  "t": "اقرأ كل شيء واستخدم أدوات الطاولة على **[westmarch.husbandoutworld.com](https://westmarch.husbandoutworld.com/)**. فيه قسم للاعبين وقسم لمدير اللعبة، وبحث في القواعد والحكاية، وصينية نرد، وحاسبات، وخريطة السفر مع التكبير وأداة «كم يبعد؟» لإيجاد الطرق، ومخطط سفر يعدّ الدوائر نيابةً عنك ويعرض كل رحلة دائرةً بدائرة ونوبةً بنوبة (مع الأحداث والمعارك وHP)، ومتابعة للمجموعة والحملة، وملفات حفظ تنزّلها وتحمّلها من جديد. ويُثبَّت كتطبيق على هاتفك ويعمل دون اتصال على الطاولة. [كيف يعمل الموقع](site/README.md)."
+ },
  "37cea368e0fe": {
   "en": "Settings (⚙) › App, in the installed app",
   "t": "الإعدادات (⚙) › التطبيق، داخل التطبيق المثبَّت"
@@ -230,10 +234,6 @@
  "763a23d69043": {
   "en": "Units",
   "t": "Units"
- },
- "773391089b63": {
-  "en": "Read everything and use the table tools at **[deovandski.github.io/Vraki-West-March-Campaign-D-D](https://deovandski.github.io/Vraki-West-March-Campaign-D-D/)**. It has a Player section and a DM section, search across the rules and lore, a dice tray, calculators, the travel map with zoom and a \"how far is it?\" route finder, a travel planner that counts the circles for you and lays out each trip circle by circle and shift by shift (with events, fights and HP), party and campaign trackers, and save files you can download and load again. It installs as an app on your phone and works offline at the table. [How the website works](site/README.md).",
-  "t": "اقرأ كل شيء واستخدم أدوات الطاولة على **[deovandski.github.io/Vraki-West-March-Campaign-D-D](https://deovandski.github.io/Vraki-West-March-Campaign-D-D/)**. فيه قسم للاعبين وقسم لمدير اللعبة، وبحث في القواعد والحكاية، وصينية نرد، وحاسبات، وخريطة السفر مع التكبير وأداة «كم يبعد؟» لإيجاد الطرق، ومخطط سفر يعدّ الدوائر نيابةً عنك ويعرض كل رحلة دائرةً بدائرة ونوبةً بنوبة (مع الأحداث والمعارك وHP)، ومتابعة للمجموعة والحملة، وملفات حفظ تنزّلها وتحمّلها من جديد. ويُثبَّت كتطبيق على هاتفك ويعمل دون اتصال على الطاولة. [كيف يعمل الموقع](site/README.md)."
  },
  "77920fb913b0": {
   "en": "[Maps](Maps)",

@@ -103,7 +103,9 @@ const keyOf = (url) => url.origin + url.pathname; // no ?query or #hash
 
 // Always asks the server. A request can't be copied with new options when it's a page visit (mode
 // "navigate"), so it fetches the address instead; same site only, so the cookies rule doesn't matter.
-const fresh = (request) => fetch(request.url, { cache: 'no-cache', credentials: 'same-origin' });
+// A page that moved, to its address with a slash or to another website, comes back as a "go there" that the browser
+// follows by itself ('manual'): it refuses a page that the worker fetched through such a hop.
+const fresh = (request) => fetch(request.url, { cache: 'no-cache', credentials: 'same-origin', redirect: request.mode === 'navigate' ? 'manual' : 'follow' });
 
 async function networkFirst(request, key) {
   const cache = await caches.open(CACHE);
@@ -127,13 +129,11 @@ function small(res) {
 // The world map fetches some of its pictures from its script, so the browser doesn't call those pictures.
 const isPicture = (request) => request.destination === 'image' || /\.webp$/i.test(new URL(request.url).pathname);
 
-// A page of the site. Its address ends in a slash; GitHub sends one without it on to the one with it, and a page visit
-// can't be answered with the page behind such a hop, so the browser is told to go there itself.
+// A page of the site. Its address ends in a slash; GitHub sends one without it on to the one with it.
 async function page(request, url) {
   const key = url.origin + url.pathname.replace(/index\.html$/, '');
   try {
-    const res = await networkFirst(request, key);
-    return res.redirected ? Response.redirect(res.url, 302) : res;
+    return await networkFirst(request, key);
   } catch (e) {
     if (!key.endsWith('/') && await caches.match(key + '/')) return Response.redirect(key + '/' + url.search, 302);
     // Not saved in the reader's language: the English page, at the address they asked for.

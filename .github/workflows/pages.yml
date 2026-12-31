@@ -99,7 +99,21 @@ jobs:
         # Each deploy saves a fresh copy of the site on people's devices and drops the old one.
         run: sed -i "s/__BUILD__/${GITHUB_SHA::8}/" sw.js
 
-      # The pages, in every language, and llms.txt, llms-full.txt and sitemap.xml, into dist/. The Markdown, the maps, the
+      # Where GitHub serves the site: the root of the custom domain under Settings > Pages, or /<repo>/ on github.io
+      # without one. It goes into the build copy only, so links and styles are right in both. After changing the custom
+      # domain, run this workflow again.
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+        id: address
+      - name: The site's address
+        env:
+          ORIGIN: ${{ steps.address.outputs.origin }}
+          BASE_PATH: ${{ steps.address.outputs.base_path }}
+        run: |
+          jq --arg site "${ORIGIN/#http:/https:}" --arg base "${BASE_PATH%/}" '.site = $site | .base = $base' site.config.json > "$RUNNER_TEMP/site.config.json"
+          mv "$RUNNER_TEMP/site.config.json" site.config.json
+          echo "Building for ${ORIGIN/#http:/https:}${BASE_PATH%/}/" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      # The pages, in every language, and llms.txt, llms-full.txt, sitemap.xml and robots.txt, into dist/. The Markdown, the maps, the
       # handouts and what the first steps took into data/ go in as they are (src/integrations/repo-files.js).
       - run: npm run build
 
@@ -112,8 +126,6 @@ jobs:
           node tools/world-map.js check dist/data/world-map.json
           # stats.json: build facts for the "Stats for nerds" page (debug/, issue #34), read from what's deployed.
           node tools/stats.js dist
-
-      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
 
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:

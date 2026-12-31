@@ -39,10 +39,6 @@
   "en": "**Google Search Console:** `google0c08003a2b869d98.html` at the top of the repo proves to Google that the site is Deovandski's. The workflow copies it to the site by name. Never remove or change it: Google checks it again from time to time, and the site stops being verified without it.",
   "t": "**Google Search Console:** `google0c08003a2b869d98.html`, na raiz do repositório, prova ao Google que o site é de Deovandski. O workflow o copia para o site pelo nome. Nunca o apague nem o altere: o Google o confere de novo de tempos em tempos, e sem ele o site deixa de estar verificado."
  },
- "20ff53c34759": {
-  "en": "The repo doubles as a website on GitHub Pages: **https://deovandski.github.io/Vraki-West-March-Campaign-D-D/**",
-  "t": "O repositório também é um site no GitHub Pages: **https://deovandski.github.io/Vraki-West-March-Campaign-D-D/**"
- },
  "240c0ac4564f": {
   "en": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`",
   "t": "`mkdir -p data && for f in data/world-map.json data/world-map.html js/layer-map.js css/layer-map.css; do curl -fsSL \"https://www.husbandoutworld.com/$f\" -o \"data/${f##*/}\"; done`"
@@ -246,6 +242,10 @@
  "a0d1b0c29279": {
   "en": "`site/i18n/` — what `node tools/i18n.js build` writes for the site to load: `languages.js`, `<lang>.js` (the site's own text and names) and `<lang>.docs.js` (pages and handouts). Generated, not kept in the repo.",
   "t": "`site/i18n/` — o que o `node tools/i18n.js build` escreve para o site carregar: `languages.js`, `<lang>.js` (o texto do próprio site e os nomes) e `<lang>.docs.js` (páginas e materiais). Gerado, não fica no repositório."
+ },
+ "ac0e8711c7e3": {
+  "en": "The repo doubles as a website on GitHub Pages: **https://westmarch.husbandoutworld.com/**",
+  "t": "O repositório também é um site no GitHub Pages: **https://westmarch.husbandoutworld.com/**"
  },
  "acb3bd3d3067": {
   "en": "The site installs like an app on a phone, tablet or computer, and once installed (or after one visit in the browser) it works with **no signal**: handy at the table.",

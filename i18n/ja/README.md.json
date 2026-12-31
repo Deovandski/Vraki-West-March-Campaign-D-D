@@ -99,6 +99,10 @@
   "en": "Monetized videos, streams and social media posts about the series are welcome, and so are streams and 3D prints made from the source files: just credit us. Any other commercial use needs approval first. See [Permissions beyond the license](LICENSE.md#permissions-beyond-the-license).",
   "t": "シリーズについての収益化された動画、配信、SNSの投稿は歓迎で、元データから作った配信や3Dプリントも歓迎だ：クレジットを入れてくれればいい。それ以外の商用利用は事前に承認が必要。[Permissions beyond the license](LICENSE.md#permissions-beyond-the-license)を参照。"
  },
+ "363096c22fc8": {
+  "en": "Read everything and use the table tools at **[westmarch.husbandoutworld.com](https://westmarch.husbandoutworld.com/)**. It has a Player section and a DM section, search across the rules and lore, a dice tray, calculators, the travel map with zoom and a \"how far is it?\" route finder, a travel planner that counts the circles for you and lays out each trip circle by circle and shift by shift (with events, fights and HP), party and campaign trackers, and save files you can download and load again. It installs as an app on your phone and works offline at the table. [How the website works](site/README.md).",
+  "t": "**[westmarch.husbandoutworld.com](https://westmarch.husbandoutworld.com/)** で、すべてを読み、卓で使うツールを使える。プレイヤー用とDM用のセクション、ルールと設定の検索、ダイストレイ、計算ツール、拡大できる旅の地図と「どのくらい遠い？」ルート検索、サークルを数えて旅をサークルごと・時間帯ごとに並べてくれる旅のプランナー（イベント、戦闘、HP付き）、パーティーとキャンペーンの記録、ダウンロードして読み込み直せるセーブファイルがある。スマホにアプリとしてインストールでき、卓ではオフラインでも動く。[ウェブサイトのしくみ](site/README.md)。"
+ },
  "37cea368e0fe": {
   "en": "Settings (⚙) › App, in the installed app",
   "t": "設定（⚙）› アプリ、インストール済みアプリの中"
@@ -230,10 +234,6 @@
  "763a23d69043": {
   "en": "Units",
   "t": "Units"
- },
- "773391089b63": {
-  "en": "Read everything and use the table tools at **[deovandski.github.io/Vraki-West-March-Campaign-D-D](https://deovandski.github.io/Vraki-West-March-Campaign-D-D/)**. It has a Player section and a DM section, search across the rules and lore, a dice tray, calculators, the travel map with zoom and a \"how far is it?\" route finder, a travel planner that counts the circles for you and lays out each trip circle by circle and shift by shift (with events, fights and HP), party and campaign trackers, and save files you can download and load again. It installs as an app on your phone and works offline at the table. [How the website works](site/README.md).",
-  "t": "**[deovandski.github.io/Vraki-West-March-Campaign-D-D](https://deovandski.github.io/Vraki-West-March-Campaign-D-D/)** で、すべてを読み、卓で使うツールを使える。プレイヤー用とDM用のセクション、ルールと設定の検索、ダイストレイ、計算ツール、拡大できる旅の地図と「どのくらい遠い？」ルート検索、サークルを数えて旅をサークルごと・時間帯ごとに並べてくれる旅のプランナー（イベント、戦闘、HP付き）、パーティーとキャンペーンの記録、ダウンロードして読み込み直せるセーブファイルがある。スマホにアプリとしてインストールでき、卓ではオフラインでも動く。[ウェブサイトのしくみ](site/README.md)。"
  },
  "77920fb913b0": {
   "en": "[Maps](Maps)",

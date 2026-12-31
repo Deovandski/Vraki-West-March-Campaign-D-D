@@ -5,6 +5,8 @@
    menus and is found by the search. An address that is out there is never changed: people have links to it.
 
    In a language other than English every address starts with the language: /ja/lore/races/. */
+import cfg from "../../site.config.json" with { type: "json" };   // the site's address
+
 const D = "D&D Campaign/";
 const L = "World Lore/";
 
@@ -132,8 +134,8 @@ export const tools = {
 };
 
 /* ---------------- addresses ---------------- */
-const env = import.meta.env;   // set by Astro; the tools in tools/ run without it
-export const BASE = ((env && env.BASE_URL) || "/Vraki-West-March-Campaign-D-D/").replace(/\/*$/, "/");
+export const BASE = (cfg.base || "").replace(/\/*$/, "/");   // "/" at the root of its own address
+export const SITE = cfg.site + BASE;   // the whole address, with a slash at the end
 export const LANGS = ["zh", "ja", "pt", "es", "ar", "ko"];   // the languages besides English, in the menu's order
 
 const enc = (p) => p.split("/").map(encodeURIComponent).join("/");

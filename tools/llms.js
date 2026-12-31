@@ -6,10 +6,10 @@
    Same idea as the Deovandski site's scripts/llms.mjs.
 
    Usage:  node tools/llms.js [folder]       (the folder the site is built in: dist by default)
-   `npm run build` runs it last. Set SITE_URL to publish somewhere else. */
+   `npm run build` runs it last. The site's address is in site.config.json. */
 import fs from "node:fs";
 import path from "node:path";
-import { groups, folders, docs, tools, pageUrl, docUrl, toolUrl, LANGS } from "../src/lib/pages.js";
+import { groups, folders, docs, tools, pageUrl, docUrl, toolUrl, LANGS, SITE as HERE, BASE } from "../src/lib/pages.js";
 import { ready } from "../src/lib/words.js";
 
 // DM pages ("Running the game", "Stat blocks") are public files, but the site hides them in Player
@@ -18,7 +18,7 @@ const INCLUDE_DM = true;
 
 const root = path.resolve(import.meta.dirname, "..");
 const out = path.resolve(process.argv[2] || path.join(root, "dist"));
-const SITE = (process.env.SITE_URL || "https://deovandski.github.io/Vraki-West-March-Campaign-D-D").replace(/\/+$/, "");
+const SITE = HERE.replace(/\/+$/, "");
 const REPO = "https://github.com/Deovandski/Vraki-West-March-Campaign-D-D";
 
 // Folder and file names have spaces and "&" ("D&D Campaign/…"), so every link is percent-encoded.
@@ -165,6 +165,8 @@ fs.mkdirSync(out, { recursive: true });
 fs.writeFileSync(path.join(out, "llms.txt"), index.join("\n"));
 fs.writeFileSync(path.join(out, "llms-full.txt"), full.join("\n").replace(/\n{3,}/g, "\n\n") + "\n");
 fs.writeFileSync(path.join(out, "sitemap.xml"), sitemap);
+// A robots.txt only counts at the top of an address, so there is none when the site is in a folder (github.io).
+if (BASE === "/") fs.writeFileSync(path.join(out, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
 // Pages in the repo that no menu lists would be missing from the site and from these files.
 const listed = new Set(groups.flatMap((g) => g.docs.map(([p]) => p)));
