@@ -91,6 +91,10 @@
   "en": "The short version",
   "t": "手短に言うと"
  },
+ "3218860b1a40": {
+  "en": "The English pages, site text and handouts of this repo; the names and their spellings from the glossaries that every project shares, in Vraki Atlas; the official D&D 5e terms in each language. Deovandski chose the languages and asked for the banner, the language menu and the way names are written.",
+  "t": "このリポジトリの英語のページ、サイトの文章、配布物。名前とその表記は、Vraki Atlasにある全プロジェクト共通の用語集から。各言語のD&D第5版の公式用語。言語はDeovandskiが選び、お知らせの帯、言語メニュー、名前の書き方も彼の希望による。"
+ },
  "330ffd158080": {
   "en": "Wrote the new sections (what this repo is, West Marches, travel without math, the folder table, the AI disclosure link).",
   "t": "新しい節を書いた（このリポジトリが何か、ウェストマーチ、計算なしの旅、フォルダーの表、AIの使用についての説明へのリンク）。"
@@ -254,10 +258,6 @@
  "c641e9e8421d": {
   "en": "The main repo moved its original files into `Legacy/Behind The Scenes` and retired the blog.",
   "t": "本体リポジトリが原本のファイルを`Legacy/Behind The Scenes`に移し、ブログを閉じた。"
- },
- "c7fd99c97d2b": {
-  "en": "The English pages, site text and handouts of this repo; the names and their spellings from HusbandOutWorld's translation glossaries; the official D&D 5e terms in each language. Deovandski chose the languages and asked for the banner, the language menu and the way names are written.",
-  "t": "このリポジトリの英語のページ、サイトの文章、配布物。名前とその表記はHusbandOutWorldの翻訳用語集から。各言語のD&D第5版の公式用語。言語はDeovandskiが選び、お知らせの帯、言語メニュー、名前の書き方も彼の希望による。"
  },
  "cb67e9306a1b": {
   "en": "**No AI-generated images.** Every picture in this repo is existing series art by Mitsukiven and Feiourm. The AI only cropped, scaled and removed white backgrounds from some of it (for the handouts).",

@@ -91,6 +91,10 @@
   "en": "The short version",
   "t": "짧게 말하면"
  },
+ "3218860b1a40": {
+  "en": "The English pages, site text and handouts of this repo; the names and their spellings from the glossaries that every project shares, in Vraki Atlas; the official D&D 5e terms in each language. Deovandski chose the languages and asked for the banner, the language menu and the way names are written.",
+  "t": "이 저장소의 영어 페이지, 사이트 글, 배포물. 이름과 표기는 모든 프로젝트가 함께 쓰는 Vraki Atlas의 용어집에서. 각 언어의 D&D 5판 공식 용어. 언어는 Deovandski가 골랐고, 안내 문구, 언어 메뉴, 이름 쓰는 방식도 그가 요청했다."
+ },
  "330ffd158080": {
   "en": "Wrote the new sections (what this repo is, West Marches, travel without math, the folder table, the AI disclosure link).",
   "t": "새 섹션을 썼다(이 저장소가 무엇인지, 웨스트 마치, 계산 없는 여행, 폴더 표, AI 사용 안내 링크)."
@@ -254,10 +258,6 @@
  "c641e9e8421d": {
   "en": "The main repo moved its original files into `Legacy/Behind The Scenes` and retired the blog.",
   "t": "본 저장소가 원본 파일을 `Legacy/Behind The Scenes`로 옮기고 블로그를 닫았다."
- },
- "c7fd99c97d2b": {
-  "en": "The English pages, site text and handouts of this repo; the names and their spellings from HusbandOutWorld's translation glossaries; the official D&D 5e terms in each language. Deovandski chose the languages and asked for the banner, the language menu and the way names are written.",
-  "t": "이 저장소의 영어 페이지, 사이트 글, 배포물. 이름과 표기는 HusbandOutWorld의 번역 용어집에서. 각 언어의 D&D 5판 공식 용어. 언어는 Deovandski가 골랐고, 안내 문구, 언어 메뉴, 이름 쓰는 방식도 그가 요청했다."
  },
  "cb67e9306a1b": {
   "en": "**No AI-generated images.** Every picture in this repo is existing series art by Mitsukiven and Feiourm. The AI only cropped, scaled and removed white backgrounds from some of it (for the handouts).",

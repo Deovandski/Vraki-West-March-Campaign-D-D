@@ -161,7 +161,7 @@
  },
  "4c938f422c33": {
   "en": "**Fencing goods:** black markets (Ganyrami, Old Fuhrair, Flatland's underground, smugglers) pay **50%** of value with no questions. Legit markets pay **80%**, but each sale adds +1 Heat.",
-  "t": "**장물 처분:** 암시장(가니라미, 올드 푸레어, 플랫랜드 지하, 밀수꾼)은 묻지도 않고 가치의 **50%** 를 준다. 합법 시장은 **80%** 를 주지만, 팔 때마다 경계도 +1."
+  "t": "**장물 처분:** 암시장(가니라미, 옛 푸레어, 플랫랜드 지하, 밀수꾼)은 묻지도 않고 가치의 **50%** 를 준다. 합법 시장은 **80%** 를 주지만, 팔 때마다 경계도 +1."
  },
  "4ce5034c213b": {
   "en": "**Offer** (departure d6 = 1, or a night encounter swap) → **cut** d6 (20–50%) → **accept / refuse / report / double-cross** → secret **Deal roll** d10 → stage the **raid** → track **Heat** → **patrols** (d6 < Heat) → **debrief** Deception DC 10 + 2 × Heat.",
@@ -381,7 +381,7 @@
  },
  "a1d4dcf5664c": {
   "en": "Booze from the Alcohol District",
-  "t": "술 지구의 술"
+  "t": "술 구역의 술"
  },
  "a2f682fb22d5": {
   "en": "Bandit and guard stats: [People](Stat%20Blocks/People.md).",

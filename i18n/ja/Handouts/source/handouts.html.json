@@ -29,7 +29,7 @@
  },
  "05a55fcc6f2e": {
   "en": "<b>Debt:</b> 100 p × level; 50% of rewards until paid. Die again while owing → drafted into the Forway Guard.",
-  "t": "<b>借金：</b> 100 p × レベル。返し終えるまで報酬の50%。借金を抱えたまままた死ぬ → フォーウェイ衛兵に徴用。"
+  "t": "<b>借金：</b> 100 p × レベル。返し終えるまで報酬の50%。借金を抱えたまままた死ぬ → フォーウェイ衛兵隊に徴用。"
  },
  "05c5fe2c2f91": {
   "en": "45 p",
@@ -377,7 +377,7 @@
  },
  "39083fb03746": {
   "en": "Sigil Rings · Tier II–IV",
-  "t": "シジルリング · ティアII–IV"
+  "t": "印章指輪 · ティアII–IV"
  },
  "3942594c3ae3": {
   "en": "Pin to the embassy lounge board. First to sign, first to go. (Players: this is how a West March session gets scheduled.)",
@@ -673,7 +673,7 @@
  },
  "65283b7e6485": {
   "en": "Water-reactive nari bomb",
-  "t": "水に反応するナリ爆弾"
+  "t": "水に反応するナリボム"
  },
  "65aacdae9a47": {
   "en": "Time Quicken",
@@ -693,7 +693,7 @@
  },
  "67678652e8d1": {
   "en": "Sigil Rings · Tier I",
-  "t": "シジルリング · ティアI"
+  "t": "印章指輪 · ティアI"
  },
  "68012185b59b": {
   "en": "FORWAY-OFFICIAL SIGNAL SMOKE",
@@ -857,7 +857,7 @@
  },
  "8220146365f2": {
   "en": "Black honey (jar)",
-  "t": "黒い蜜（瓶）"
+  "t": "黒蜜（瓶）"
  },
  "8272fa4c3df6": {
   "en": "The route becomes impassable by the judgment of the nearest embassy (a Furious Bahyum, a flooded Long Bridge, a Sand Worm season).",
@@ -1029,7 +1029,7 @@
  },
  "9aec1ff25096": {
   "en": "Sigil Rings · Tier 0",
-  "t": "シジルリング · ティア0"
+  "t": "印章指輪 · ティア0"
  },
  "9b52525e6e52": {
   "en": "1 PEARL",
@@ -1189,7 +1189,7 @@
  },
  "b1e9c61f07f2": {
   "en": "<b>FOR SALE:</b> bone-wood Picker, barely chewed. 8 pearls.",
-  "t": "<b>売ります：</b> 骨木のピッカー、ほとんどかじられていない。パール8枚。"
+  "t": "<b>売ります：</b> ボーンウッドのピッカー、ほとんどかじられていない。パール8枚。"
  },
  "b2a9480250bc": {
   "en": "FURIOUS",
@@ -1201,11 +1201,11 @@
  },
  "b3b4d9f426af": {
   "en": "<b>Revival debt</b> is 100 pearls per level, and 50% of every quest reward goes to Forway until it is paid. Fleeing your debt makes you wanted. Dying again while you owe drafts you into the Forway Guard. <i>Forway thanks you for your service.</i>",
-  "t": "<b>蘇生の借金</b>はレベルごとにパール100枚で、返し終わるまで、すべての依頼の報酬の50%がフォーウェイに入る。借金から逃げれば手配される。借金を抱えたまままた死ねば、フォーウェイ衛兵に徴用される。<i>フォーウェイはあなたの奉仕に感謝します。</i>"
+  "t": "<b>蘇生の借金</b>はレベルごとにパール100枚で、返し終わるまで、すべての依頼の報酬の50%がフォーウェイに入る。借金から逃げれば手配される。借金を抱えたまままた死ねば、フォーウェイ衛兵隊に徴用される。<i>フォーウェイはあなたの奉仕に感謝します。</i>"
  },
  "b48145507a19": {
   "en": "Should you <b>die again while you still owe</b>, Forway drafts you into the <b>Forway Guard</b>, unless your companions pay the full remaining debt plus the new debt on the spot.",
-  "t": "<b>借金が残っているうちにまた死んだら</b>、仲間がその場で残りの借金と新しい借金を全額払わない限り、フォーウェイはあなたを<b>フォーウェイ衛兵</b>に徴用する。"
+  "t": "<b>借金が残っているうちにまた死んだら</b>、仲間がその場で残りの借金と新しい借金を全額払わない限り、フォーウェイはあなたを<b>フォーウェイ衛兵隊</b>に徴用する。"
  },
  "b4929305944f": {
   "en": "Adventurer (Name · Place · Guild)",
@@ -1229,7 +1229,7 @@
  },
  "b76af4cfe69d": {
   "en": "Black honey revival pot",
-  "t": "黒い蜜の蘇生壺"
+  "t": "黒蜜の蘇生壺"
  },
  "b82f0df11b51": {
   "en": "ENTANGLE, shared hearing <i>message</i>",
@@ -1589,7 +1589,7 @@
  },
  "f3d306caeafa": {
   "en": "Sigil rings · nari gels · stones &amp; bombs · Forway prices (other cities charge more for distance)",
-  "t": "シジルリング · ナリジェル · 石と爆弾 · フォーウェイ価格（ほかの都市では距離の分だけ高い）"
+  "t": "印章指輪 · ナリジェル · 石と爆弾 · フォーウェイ価格（ほかの都市では距離の分だけ高い）"
  },
  "f466616ff023": {
   "en": "Money (balls)",

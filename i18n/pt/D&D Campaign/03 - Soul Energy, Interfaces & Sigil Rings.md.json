@@ -217,7 +217,7 @@
  },
  "7346ff374941": {
   "en": "**Fueling slots with stones or SP:** as part of casting a spell you know or have prepared, a caster may spend **nari stones and/or SP equal to the Tier** (table above) instead of expending a spell slot. You can only do this for a Tier you have spell slots for, and you can do it **as often as you have the stones** — stones are expensive, and that's the limit.",
-  "t": "**Alimentando espaços com pedras ou SP:** como parte de conjurar uma magia que você conhece ou preparou, um conjurador pode gastar **pedras de nari e/ou SP iguais ao Nível** (tabela acima) em vez de gastar um espaço de magia. Você só pode fazer isso para um Nível para o qual tenha espaços de magia, e pode fazer isso **quantas vezes tiver pedras** — pedras são caras, e esse é o limite."
+  "t": "**Alimentando espaços com pedras ou SP:** como parte de conjurar uma magia que você conhece ou preparou, um conjurador pode gastar **pedras nari e/ou SP iguais ao Nível** (tabela acima) em vez de gastar um espaço de magia. Você só pode fazer isso para um Nível para o qual tenha espaços de magia, e pode fazer isso **quantas vezes tiver pedras** — pedras são caras, e esse é o limite."
  },
  "75bb02d2c64b": {
   "en": "IX",
@@ -261,7 +261,7 @@
  },
  "912cfd420a9b": {
   "en": "Magic in Vraki is **soul energy** pushed through an **interface**. These rules sit on top of normal 5e spellcasting: class casters keep their spell slots; everyone else gets access to magic through **sigil rings** and **nari stones**.",
-  "t": "A magia em Vraki é **energia da alma** empurrada por uma **interface**. Estas regras ficam por cima da conjuração normal de 5e: conjuradores de classe mantêm seus espaços de magia; todos os outros acessam a magia por meio de **anéis de sigilo** e **pedras de nari**."
+  "t": "A magia em Vraki é **energia da alma** empurrada por uma **interface**. Estas regras ficam por cima da conjuração normal de 5e: conjuradores de classe mantêm seus espaços de magia; todos os outros acessam a magia por meio de **anéis de sigilo** e **pedras nari**."
  },
  "917d9104bc2a": {
   "en": "*control water*",
@@ -309,7 +309,7 @@
  },
  "a7aab77b1ef0": {
   "en": "**Nari stones / SP needed**",
-  "t": "**Pedras de nari / SP necessários**"
+  "t": "**Pedras nari / SP necessários**"
  },
  "ab0aeb8031f1": {
   "en": "Body RESTORE (Tier II)",
@@ -317,7 +317,7 @@
  },
  "aca4abec6d2a": {
   "en": "**1 SP = 1 nari stone's worth of energy.**",
-  "t": "**1 SP = a energia de 1 pedra de nari.**"
+  "t": "**1 SP = a energia de 1 pedra nari.**"
  },
  "b21f27d65692": {
   "en": "Sigil rings carry a spell's logograms (OBJECT + VERB). Anyone with the **Darfaries Interface** trait can cast a ring's spell:",
@@ -341,7 +341,7 @@
  },
  "c1e07714facc": {
   "en": "**Cost:** spend nari stones and/or SP for the ring's Tier (table above). Cantrip rings cost 1 SP or 1 stone per cast.",
-  "t": "**Custo:** gaste pedras de nari e/ou SP pelo Nível do anel (tabela acima). Anéis de truque custam 1 SP ou 1 pedra por conjuração."
+  "t": "**Custo:** gaste pedras nari e/ou SP pelo Nível do anel (tabela acima). Anéis de truque custam 1 SP ou 1 pedra por conjuração."
  },
  "c82a6424b090": {
   "en": "Fire CREATE (ball)",

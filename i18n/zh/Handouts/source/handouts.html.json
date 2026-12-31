@@ -29,7 +29,7 @@
  },
  "05a55fcc6f2e": {
   "en": "<b>Debt:</b> 100 p × level; 50% of rewards until paid. Die again while owing → drafted into the Forway Guard.",
-  "t": "<b>债务：</b> 100 p × 等级；还清前扣报酬的50%。欠着债又死了 → 被征召进福威卫兵。"
+  "t": "<b>债务：</b> 100 p × 等级；还清前扣报酬的50%。欠着债又死了 → 被征召进福威卫队。"
  },
  "05c5fe2c2f91": {
   "en": "45 p",
@@ -257,7 +257,7 @@
  },
  "2a531556a7ea": {
   "en": "<b>NOT SOLD HERE:</b> Sleep Inducer and Skin Melt above Tier I, Mind Enabler, Walking Heart stones, Nari Worm eggs, Koalin anything. Don't ask. We have to report you if you ask.",
-  "t": "<b>本店不卖：</b> 第I级以上的斯利普因杜瑟和斯金梅尔特、迈恩德伊内布勒、沃金哈特石、纳里虫卵，以及任何科阿林制品。别问。你问了我们就得举报你。"
+  "t": "<b>本店不卖：</b> 第I级以上的斯利普因杜瑟和斯金梅尔特、迈恩德伊内布勒、沃金哈特石、纳里沃姆卵，以及任何科阿林制品。别问。你问了我们就得举报你。"
  },
  "2a5f1b665280": {
   "en": "CONTRACT OF<br>CARGO PROTECTION",
@@ -1129,7 +1129,7 @@
  },
  "aa813860b56e": {
   "en": "Walking Dead",
-  "t": "沃金戴德"
+  "t": "沃金德德"
  },
  "aaa3a908692f": {
   "en": "aq = aquamarine (500 p)",
@@ -1201,11 +1201,11 @@
  },
  "b3b4d9f426af": {
   "en": "<b>Revival debt</b> is 100 pearls per level, and 50% of every quest reward goes to Forway until it is paid. Fleeing your debt makes you wanted. Dying again while you owe drafts you into the Forway Guard. <i>Forway thanks you for your service.</i>",
-  "t": "<b>复活债</b>是每级100枚珀尔，还清之前每笔委托报酬的50%都归福威。逃债会让你被通缉。欠着债又死了，就会被征召进福威卫兵。<i>福威感谢你的服务。</i>"
+  "t": "<b>复活债</b>是每级100枚珀尔，还清之前每笔委托报酬的50%都归福威。逃债会让你被通缉。欠着债又死了，就会被征召进福威卫队。<i>福威感谢你的服务。</i>"
  },
  "b48145507a19": {
   "en": "Should you <b>die again while you still owe</b>, Forway drafts you into the <b>Forway Guard</b>, unless your companions pay the full remaining debt plus the new debt on the spot.",
-  "t": "如果你<b>在还欠着债时又死了</b>，福威会把你征召进<b>福威卫兵</b>，除非你的同伴当场付清剩余的全部债务和新的债务。"
+  "t": "如果你<b>在还欠着债时又死了</b>，福威会把你征召进<b>福威卫队</b>，除非你的同伴当场付清剩余的全部债务和新的债务。"
  },
  "b4929305944f": {
   "en": "Adventurer (Name · Place · Guild)",

@@ -35,6 +35,10 @@
   "en": "`tools/stats.js` — writes `stats.json`, the build facts that **Stats for nerds** (Settings › DEBUG) shows",
   "t": "`tools/stats.js` — escreve `stats.json`, os dados do build que as **Estatísticas para nerds** (Configurações › DEBUG) mostram"
  },
+ "2c94d3c73e83": {
+  "en": "`tools/glossary.js` — copies the glossaries and the translation rules that every project shares from Vraki Atlas into `i18n/.cache/atlas/`, which isn't committed. A build does it when they aren't there yet, and the Pages workflow on every deploy. Without them the build stops.",
+  "t": "`tools/glossary.js` — copia do Vraki Atlas para `i18n/.cache/atlas/` os glossários e as regras de tradução que todos os projetos compartilham; essa pasta não entra no commit. O build faz isso quando eles ainda não estão lá, e o workflow do Pages faz a cada deploy. Sem eles, o build para."
+ },
  "2cfb6fdc3ce6": {
   "en": "**Player 101 and DM 101:** pick Player or DM on the start page and a short step-by-step guide shows what you need to do to get ready, with links to the pages and tools for each step. Progress saves, so coming back opens the next step.",
   "t": "**Jogador 101 e Mestre 101:** escolha Jogador ou Mestre na página inicial e um guia curto, passo a passo, mostra o que você precisa fazer para se preparar, com links para as páginas e ferramentas de cada passo. O progresso fica salvo, então ao voltar abre o próximo passo."

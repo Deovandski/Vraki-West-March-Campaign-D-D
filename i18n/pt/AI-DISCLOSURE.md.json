@@ -73,11 +73,11 @@
  },
  "2426792c3604": {
   "en": "Art by Mitsukiven and Feiourm from the main repo's Illustrations (emblems, Forway stamp, gemstone balls, nari stones, Kozaku Forway, Walking Flathead, Winga) and the Vraki font by Deovandski (human). Facts and prices from the rules above.",
-  "t": "Arte de Mitsukiven e Feiourm das ilustrações do repositório principal (emblemas, carimbo de Forway, bolas de gema, pedras de nari, Kozaku Forway, Walking Flathead, Winga) e a fonte Vraki de Deovandski (humano). Fatos e preços das regras acima."
+  "t": "Arte de Mitsukiven e Feiourm das ilustrações do repositório principal (emblemas, carimbo de Forway, bolas de gema, pedras nari, Kozaku Forway, Walking Flathead, Winga) e a fonte Vraki de Deovandski (humano). Fatos e preços das regras acima."
  },
  "2544372fad3c": {
   "en": "[02 – 09](D&D%20Campaign) (Making an Adventurer, Soul Energy, Nari Gels, Death & Revival, Quest Board, Events, Dangerous Places, Factions)",
-  "t": "[02 – 09](D&D%20Campaign) (Criando um aventureiro, Energia da alma, Géis de nari, Morte e reanimação, Quadro de missões, Eventos, Lugares perigosos, Facções)"
+  "t": "[02 – 09](D&D%20Campaign) (Criando um aventureiro, Energia da alma, Géis nari, Morte e reanimação, Quadro de missões, Eventos, Lugares perigosos, Facções)"
  },
  "25fbcf856981": {
   "en": "[Stat Blocks/People](D&D%20Campaign/Stat%20Blocks/People.md)",
@@ -90,6 +90,10 @@
  "31ee7617126d": {
   "en": "The short version",
   "t": "A versão curta"
+ },
+ "3218860b1a40": {
+  "en": "The English pages, site text and handouts of this repo; the names and their spellings from the glossaries that every project shares, in Vraki Atlas; the official D&D 5e terms in each language. Deovandski chose the languages and asked for the banner, the language menu and the way names are written.",
+  "t": "As páginas em inglês, o texto do site e os materiais deste repositório; os nomes e suas grafias, dos glossários que todos os projetos compartilham, no Vraki Atlas; os termos oficiais de D&D 5e em cada idioma. Deovandski escolheu os idiomas e pediu o aviso, o menu de idiomas e a forma de escrever os nomes."
  },
  "330ffd158080": {
   "en": "Wrote the new sections (what this repo is, West Marches, travel without math, the folder table, the AI disclosure link).",
@@ -217,7 +221,7 @@
  },
  "9708748530b0": {
   "en": "Built on canon lore: peoples, prices, ranks, interfaces, nari gels, laws, revival, factions (human).",
-  "t": "Construído sobre a ambientação canônica: povos, preços, patentes, interfaces, géis de nari, leis, reanimação, facções (humano)."
+  "t": "Construído sobre a ambientação canônica: povos, preços, patentes, interfaces, géis nari, leis, reanimação, facções (humano)."
  },
  "9750c4a46579": {
   "en": "World maps and art from the main repo (human). **The West March travel map** (`Vraki World Map - West March.png`, the circles and routes) is **hand-drawn by a human artist**, with the route lengths Deovandski gave as examples.",
@@ -254,10 +258,6 @@
  "c641e9e8421d": {
   "en": "The main repo moved its original files into `Legacy/Behind The Scenes` and retired the blog.",
   "t": "O repositório principal moveu seus arquivos originais para `Legacy/Behind The Scenes` e aposentou o blog."
- },
- "c7fd99c97d2b": {
-  "en": "The English pages, site text and handouts of this repo; the names and their spellings from HusbandOutWorld's translation glossaries; the official D&D 5e terms in each language. Deovandski chose the languages and asked for the banner, the language menu and the way names are written.",
-  "t": "As páginas em inglês, o texto do site e os materiais deste repositório; os nomes e suas grafias, dos glossários de tradução de HusbandOutWorld; os termos oficiais de D&D 5e em cada idioma. Deovandski escolheu os idiomas e pediu o aviso, o menu de idiomas e a forma de escrever os nomes."
  },
  "cb67e9306a1b": {
   "en": "**No AI-generated images.** Every picture in this repo is existing series art by Mitsukiven and Feiourm. The AI only cropped, scaled and removed white backgrounds from some of it (for the handouts).",

@@ -73,11 +73,11 @@
  },
  "2426792c3604": {
   "en": "Art by Mitsukiven and Feiourm from the main repo's Illustrations (emblems, Forway stamp, gemstone balls, nari stones, Kozaku Forway, Walking Flathead, Winga) and the Vraki font by Deovandski (human). Facts and prices from the rules above.",
-  "t": "Arte de Mitsukiven y Feiourm de las ilustraciones del repositorio principal (emblemas, sello de Forway, bolas de gemas, piedras de nari, Kozaku Forway, Walking Flathead, Winga) y la fuente Vraki de Deovandski (humano). Datos y precios de las reglas de arriba."
+  "t": "Arte de Mitsukiven y Feiourm de las ilustraciones del repositorio principal (emblemas, sello de Forway, bolas de gemas, piedras nari, Kozaku Forway, Walking Flathead, Winga) y la fuente Vraki de Deovandski (humano). Datos y precios de las reglas de arriba."
  },
  "2544372fad3c": {
   "en": "[02 – 09](D&D%20Campaign) (Making an Adventurer, Soul Energy, Nari Gels, Death & Revival, Quest Board, Events, Dangerous Places, Factions)",
-  "t": "[02 – 09](D&D%20Campaign) (Crear un aventurero, Energía del alma, Geles de nari, Muerte y resurrección, Tablón de misiones, Eventos, Lugares peligrosos, Facciones)"
+  "t": "[02 – 09](D&D%20Campaign) (Crear un aventurero, Energía del alma, Geles nari, Muerte y resurrección, Tablón de misiones, Eventos, Lugares peligrosos, Facciones)"
  },
  "25fbcf856981": {
   "en": "[Stat Blocks/People](D&D%20Campaign/Stat%20Blocks/People.md)",
@@ -90,6 +90,10 @@
  "31ee7617126d": {
   "en": "The short version",
   "t": "La versión corta"
+ },
+ "3218860b1a40": {
+  "en": "The English pages, site text and handouts of this repo; the names and their spellings from the glossaries that every project shares, in Vraki Atlas; the official D&D 5e terms in each language. Deovandski chose the languages and asked for the banner, the language menu and the way names are written.",
+  "t": "Las páginas en inglés, el texto de la web y el material de este repositorio; los nombres y su escritura, de los glosarios que comparten todos los proyectos, en Vraki Atlas; los términos oficiales de D&D 5e en cada idioma. Deovandski eligió los idiomas y pidió el aviso, el menú de idiomas y la forma de escribir los nombres."
  },
  "330ffd158080": {
   "en": "Wrote the new sections (what this repo is, West Marches, travel without math, the folder table, the AI disclosure link).",
@@ -217,7 +221,7 @@
  },
  "9708748530b0": {
   "en": "Built on canon lore: peoples, prices, ranks, interfaces, nari gels, laws, revival, factions (human).",
-  "t": "Construido sobre el trasfondo canónico: pueblos, precios, rangos, interfaces, geles de nari, leyes, resurrección, facciones (humano)."
+  "t": "Construido sobre el trasfondo canónico: pueblos, precios, rangos, interfaces, geles nari, leyes, resurrección, facciones (humano)."
  },
  "9750c4a46579": {
   "en": "World maps and art from the main repo (human). **The West March travel map** (`Vraki World Map - West March.png`, the circles and routes) is **hand-drawn by a human artist**, with the route lengths Deovandski gave as examples.",
@@ -254,10 +258,6 @@
  "c641e9e8421d": {
   "en": "The main repo moved its original files into `Legacy/Behind The Scenes` and retired the blog.",
   "t": "El repositorio principal movió sus archivos originales a `Legacy/Behind The Scenes` y retiró el blog."
- },
- "c7fd99c97d2b": {
-  "en": "The English pages, site text and handouts of this repo; the names and their spellings from HusbandOutWorld's translation glossaries; the official D&D 5e terms in each language. Deovandski chose the languages and asked for the banner, the language menu and the way names are written.",
-  "t": "Las páginas en inglés, el texto de la web y el material de este repositorio; los nombres y su escritura, de los glosarios de traducción de HusbandOutWorld; los términos oficiales de D&D 5e en cada idioma. Deovandski eligió los idiomas y pidió el aviso, el menú de idiomas y la forma de escribir los nombres."
  },
  "cb67e9306a1b": {
   "en": "**No AI-generated images.** Every picture in this repo is existing series art by Mitsukiven and Feiourm. The AI only cropped, scaled and removed white backgrounds from some of it (for the handouts).",

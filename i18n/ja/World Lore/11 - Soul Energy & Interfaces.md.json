@@ -1,7 +1,7 @@
 {
  "03de3cd85eea": {
   "en": "**Body RESTORE** heals: Tier I bruises · II minor cuts · III deep cuts · IV broken bones · V many fractures and blood loss · VI lost limbs · VII lost head · VIII lost torso · IX near-instant regeneration (if you have the fat or black honey to burn). **Body DISASSEMBLE/DESTROY** causes bleeding, convulsions, explosions.",
-  "t": "**ボディ・リストア**は傷を治す：ティアI 打ち身 · II 浅い切り傷 · III 深い切り傷 · IV 骨折 · V 多数の骨折と失血 · VI 手足の欠損 · VII 頭の欠損 · VIII 胴体の欠損 · IX ほぼ瞬時の再生（燃やせる脂肪か黒い蜜があれば）。**ボディ・ディスアセンブル／デストロイ**は出血、けいれん、爆発を起こす。"
+  "t": "**ボディ・リストア**は傷を治す：ティアI 打ち身 · II 浅い切り傷 · III 深い切り傷 · IV 骨折 · V 多数の骨折と失血 · VI 手足の欠損 · VII 頭の欠損 · VIII 胴体の欠損 · IX ほぼ瞬時の再生（燃やせる脂肪か黒蜜があれば）。**ボディ・ディスアセンブル／デストロイ**は出血、けいれん、爆発を起こす。"
  },
  "13dd49d5034d": {
   "en": "Made by the Buhraies to control the Darfaries as soldiers. Works for anyone with a drop of Darfaries/Wozefaries blood — nearly every human today.",
@@ -9,7 +9,7 @@
  },
  "14c1e1875566": {
   "en": "Revival is routine: heal the body, restart the heart (a jolt of **storm** energy), feed it something energy-dense like **black honey**. Embassies sell it as a service.",
-  "t": "蘇生はありふれた作業だ。体を治し、心臓を再始動させ（**嵐**のエネルギーで一撃）、**黒い蜜**のようなエネルギーの濃いものを与える。大使館がサービスとして売っている。"
+  "t": "蘇生はありふれた作業だ。体を治し、心臓を再始動させ（**嵐**のエネルギーで一撃）、**黒蜜**のようなエネルギーの濃いものを与える。大使館がサービスとして売っている。"
  },
  "1920b8108b65": {
   "en": "Soul Energy (SE)",
@@ -57,7 +57,7 @@
  },
  "84f18aae9429": {
   "en": "You can draw the logograms on your palm (slow, risky, and forbidden inside city limits) or wear **sigil rings** with them carved in (fast, safe; sold in Soul Energy shops; blank rings are banned except for courtroom scientists and Aquamarine+ adventurers).",
-  "t": "表語文字は手のひらに描くこともできるし（遅く危険で、市内では禁止）、表語文字を刻んだ**シジルリング**をはめることもできる（速く安全。魂のエネルギーの店で売っている。何も刻んでいない指輪は、宮廷科学者とアクアマリン以上の冒険者を除き禁止）。"
+  "t": "表語文字は手のひらに描くこともできるし（遅く危険で、市内では禁止）、表語文字を刻んだ**印章指輪**をはめることもできる（速く安全。魂のエネルギーの店で売っている。何も刻んでいない指輪は、宮廷科学者とアクアマリン以上の冒険者を除き禁止）。"
  },
  "8b6493801e36": {
   "en": "There are no gods and no \"magic\" in Vraki — there is **Soul Energy**, and everybody calls it science. Scientists publish papers, peer-review each other brutally, and blow themselves up.",

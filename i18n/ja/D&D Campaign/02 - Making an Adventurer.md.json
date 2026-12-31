@@ -89,7 +89,7 @@
  },
  "2df1de50ad75": {
   "en": "**Darfaries Interface.** You can use sigil rings and drawn logograms (see Soul Energy rules).",
-  "t": "**ダルファリエスのインターフェース。** シジルリングと手描きの表語文字を使える（魂のエネルギーのルールを参照）。"
+  "t": "**ダルファリエスのインターフェース。** 印章指輪と手描きの表語文字を使える（魂のエネルギーのルールを参照）。"
  },
  "2e59c978609a": {
   "en": "Wozefaries",
@@ -97,7 +97,7 @@
  },
  "32dbf3519281": {
   "en": "**Clerics and paladins:** there are no gods. Make them **soul medics**, ancestor-revering duelists, oath-bound contract enforcers, or devotees of the sea, the Smart Ladies, the Tastyleaf tree or the Triangle. Their power is still soul energy.",
-  "t": "**クレリックとパラディン：** 神は存在しない。**魂の医者**、祖先を敬う決闘者、誓いに縛られた契約の執行者、あるいは海やスマートレディーズ、テイスティリーフの木、トライアングルの信奉者にしよう。その力はやはり魂のエネルギーだ。"
+  "t": "**クレリックとパラディン：** 神は存在しない。**魂の医者**、祖先を敬う決闘者、誓いに縛られた契約の執行者、あるいは海や賢い淑女たち、テイスティリーフの木、トライアングルの信奉者にしよう。その力はやはり魂のエネルギーだ。"
  },
  "35d1c0c26295": {
   "en": "No Darfaries or Wozefaries blood at all — maybe from a remote bloodline, or somewhere stranger.",
@@ -277,11 +277,11 @@
  },
  "ad5a671c847e": {
   "en": "Every character has **Soul Points (SP)** = **proficiency bonus + Constitution modifier** (minimum 1). See [Soul Energy, Interfaces & Sigil Rings](03%20-%20Soul%20Energy,%20Interfaces%20&%20Sigil%20Rings.md).",
-  "t": "すべてのキャラクターは**ソウルポイント（SP）** ＝ **習熟ボーナス＋【耐久力】修正値**（最低1）を持つ。[魂のエネルギー、インターフェース、シジルリング](03%20-%20Soul%20Energy,%20Interfaces%20&%20Sigil%20Rings.md)を参照。"
+  "t": "すべてのキャラクターは**ソウルポイント（SP）** ＝ **習熟ボーナス＋【耐久力】修正値**（最低1）を持つ。[魂のエネルギー、インターフェース、印章指輪](03%20-%20Soul%20Energy,%20Interfaces%20&%20Sigil%20Rings.md)を参照。"
  },
  "adcd6b2aef13": {
   "en": "Tolerideme names have 4 or 6 letters; Gandew names sound Chinese/Japanese and your place must be High-, Mid- or Low-Gandew; Sanbi names are unique and changeable; Freeish and Sanbi names often sound Brazilian.",
-  "t": "トレリデメの名前は4文字か6文字。ガンデューの名前は中国語や日本語のように聞こえ、場所はハイ・ガンデュー、ミッド・ガンデュー、ロー・ガンデューのいずれかでなければならない。サンビの名前は唯一無二で、変えることもできる。フリーイッシュとサンビの名前はブラジル風に聞こえることが多い。"
+  "t": "トレリデメの名前は4文字か6文字。ガンデューの名前は中国語や日本語のように聞こえ、場所はハイ・ガンデュー、ミッド・ガンデュー、ロウ・ガンデューのいずれかでなければならない。サンビの名前は唯一無二で、変えることもできる。フリーイッシュとサンビの名前はブラジル風に聞こえることが多い。"
  },
  "b1495099a386": {
   "en": "**Huge Soul.** Your maximum Soul Points increase by 2.",
@@ -305,7 +305,7 @@
  },
  "bf25b878618a": {
   "en": "**Cruro Interface.** You can't use sigil rings (no Darfaries blood), but your Fade and Itchy Back use soul energy.",
-  "t": "**クルロのインターフェース。** シジルリングは使えない（ダルファリエスの血がない）が、「消える」と「背中のむずむず」は魂のエネルギーを使う。"
+  "t": "**クルロのインターフェース。** 印章指輪は使えない（ダルファリエスの血がない）が、「消える」と「背中のむずむず」は魂のエネルギーを使う。"
  },
  "c7b48369c89f": {
   "en": "Prices in the PHB convert easily:",
@@ -369,7 +369,7 @@
  },
  "f330256022e7": {
   "en": "**No Interface.** You can't use sigil rings or logograms. (Class spellcasting still works — see Soul Energy rules for why.)",
-  "t": "**インターフェースなし。** シジルリングも表語文字も使えない。（クラスの呪文発動は使える — 理由は魂のエネルギーのルールを参照。）"
+  "t": "**インターフェースなし。** 印章指輪も表語文字も使えない。（クラスの呪文発動は使える — 理由は魂のエネルギーのルールを参照。）"
  },
  "f4b689fbd2c0": {
   "en": "**Soften the Fall.** Reaction when falling: take no damage from the first 30 ft of a fall.",
