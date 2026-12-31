@@ -21,6 +21,8 @@ The castle (also called **Moody Castle**) is alive, moody, and still running Buh
 
 **Siege.** When the castle is Furious for a fifth day in a row, a wave of undead pours out with **five commanders** (Flatheads). **Kingdom Alert.** By the date alone that's about four times a year; the Campaign page counts the days.
 
+**The rampage.** That's the old word for Furious, from when Bahyum was far less contained and a Furious day was usually a much bigger mess. A siege is what comes closest to it now, and people call it a rampage too. These days, though, it's mostly the adventurers, the guards and anyone who gets pumped for a fight who do the massacring: they cut down the already dead and keep things in order, instead of the living flesh massacring the land.
+
 **Loot:** Buhraies research notes, Walking Heart stones (illegal), soul wood, black wood, ancient sigil rings (old-style rings are collectibles), and the occasional thing that should never leave.
 **New rooms** are a great excuse for one-shot dungeons.
 
