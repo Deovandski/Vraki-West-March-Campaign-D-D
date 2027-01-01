@@ -3,6 +3,10 @@
   "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage** (or **fish**: [Fishing](11%20-%20Fishing.md)), **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
   "t": "في كل نوبة تختار كل شخصية شيئًا واحدًا: **السفر**، أو **الحراسة**، أو **الراحة**، أو **الصيد/الجمع** (أو **صيد السمك**: [صيد السمك](11%20-%20Fishing.md))، أو **الاستطلاع** (مع رفيق مثل ساينا أو وينغا أو سوريفاريس)، أو **الإصلاح**، أو **التحضير** (هلام ناري، خواتم سيجيل، فخاخ)، أو **المخالطة** (في البلدة أو مع قوافل أخرى: مقايضة، غزل، قمار، ثرثرة، سرقة). ويُفترض أن السفر يجري نهارًا؛ وعدد الدوائر يغطيه أصلًا."
  },
+ "13be6c703d65": {
+  "en": "**Hiding from a letter:** a letter counts once the person it's for has received it, so somebody in debt can stay away from it for a while. Forway officials can be paid to deliver one in person, and the sender is notified (the lore's ruling). The price and the days are the DM's call.",
+  "t": "**التهرّب من رسالة:** لا تُحتسب الرسالة إلا حين يتسلّمها صاحبها، لذا يستطيع من عليه دين أن يتهرّب منها لبعض الوقت. ويمكن الدفع لمسؤولي فورواي ليسلّموها باليد، ويُبلَّغ المُرسِل بذلك (قرار عالم القصة). أما السعر وعدد الأيام فيقررهما مدير اللعبة."
+ },
  "16c2ba8e971a": {
   "en": "Getting lost",
   "t": "الضياع"

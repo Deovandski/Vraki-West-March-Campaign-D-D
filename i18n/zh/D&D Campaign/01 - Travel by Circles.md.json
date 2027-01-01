@@ -3,6 +3,10 @@
   "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage** (or **fish**: [Fishing](11%20-%20Fishing.md)), **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
   "t": "每个时段，每个角色选一件事：**赶路**、**守夜**、**休息**、**打猎／采集**（或**钓鱼**：[钓鱼](11%20-%20Fishing.md)）、**侦察**（带着赛纳、温加或索雷法里斯之类的伙伴）、**修理**、**准备**（纳里凝胶、印戒、陷阱），或者**社交**（在镇上或和其他商队：以物易物、调情、赌博、八卦、偷东西）。默认赶路在白天进行；圈数已经把它算进去了。"
  },
+ "13be6c703d65": {
+  "en": "**Hiding from a letter:** a letter counts once the person it's for has received it, so somebody in debt can stay away from it for a while. Forway officials can be paid to deliver one in person, and the sender is notified (the lore's ruling). The price and the days are the DM's call.",
+  "t": "**躲信：** 信要等收件人收到才算数，所以欠了债的人可以躲上一阵子。可以付钱请福威官员当面送达，寄信人也会收到通知（世界观的裁定）。价钱和天数由DM决定。"
+ },
  "16c2ba8e971a": {
   "en": "Getting lost",
   "t": "迷路"
