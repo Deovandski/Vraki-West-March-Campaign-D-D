@@ -3,6 +3,10 @@
   "en": "Each shift, every character picks one thing: **travel**, **keep watch**, **rest**, **hunt/forage** (or **fish**: [Fishing](11%20-%20Fishing.md)), **scout** (with a companion like a Sayna, Winga or Sorefaries), **repair**, **prep** (nari gels, sigil rings, traps), or **socialize** (in town or with other caravans: barter, flirt, gamble, gossip, steal). Travel is assumed to happen during the day; the circle count already covers it.",
   "t": "시간대마다 각 캐릭터는 한 가지를 고른다: **이동**, **보초**, **휴식**, **사냥/채집**(또는 **낚시**: [낚시](11%20-%20Fishing.md)), **정찰**(사이나, 윙가, 소레파리에스 같은 동료와 함께), **수리**, **준비**(나리 젤, 시질 링, 덫), 또는 **교류**(마을에서, 혹은 다른 대상과: 물물교환, 수작 걸기, 도박, 뒷말, 도둑질). 이동은 낮에 한다고 보고, 서클 수에 이미 들어가 있다."
  },
+ "13be6c703d65": {
+  "en": "**Hiding from a letter:** a letter counts once the person it's for has received it, so somebody in debt can stay away from it for a while. Forway officials can be paid to deliver one in person, and the sender is notified (the lore's ruling). The price and the days are the DM's call.",
+  "t": "**편지 피하기:** 편지는 받을 사람이 받아야 효력이 생기므로, 빚진 사람은 한동안 편지를 피해 다닐 수 있다. 포웨이 관리에게 돈을 내면 본인에게 직접 전달해 주고, 보낸 사람은 통지를 받는다(세계관의 결정). 값과 날수는 DM이 정한다."
+ },
  "16c2ba8e971a": {
   "en": "Getting lost",
   "t": "길을 잃음"
