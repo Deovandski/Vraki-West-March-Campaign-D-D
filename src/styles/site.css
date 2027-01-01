@@ -60,7 +60,7 @@
 }
 
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--top-h) + 12px); }   /* what a link points at stops under the top bar, not behind it */
 body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--serif); }
 a { color: var(--sapphire); text-underline-offset: 2px; }
 a:hover { text-decoration-thickness: 2px; }
