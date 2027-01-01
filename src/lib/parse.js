@@ -3,11 +3,16 @@
    with the rules. It needs no browser: the site's scripts use it (as VW.parse), and so do the build and tools/. */
 
 const norm = (md) => String(md || "").replace(/\r\n?/g, "\n");
-const slug = (s) => String(s).toLowerCase()
-  .replace(/[‘’'"*_`]/g, "")
-  .replace(/&[a-z]+;/g, "")
-  .replace(/[^a-z0-9À-ɏ]+/g, "-")
-  .replace(/^-+|-+$/g, "");
+// A heading that got new words keeps the address it had, because people have links to it: new -> old.
+const KEPT = { "ganyrami-bay-water": "ganyrami-bay" };
+const slug = (s) => {
+  const id = String(s).toLowerCase()
+    .replace(/[‘’'"*_`]/g, "")
+    .replace(/&[a-z]+;/g, "")
+    .replace(/[^a-z0-9À-ɏ]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+  return Object.hasOwn(KEPT, id) ? KEPT[id] : id;
+};
 const stripMd = (s) => String(s || "")
   .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
   .replace(/\*\*([^*]+)\*\*/g, "$1")
