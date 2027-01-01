@@ -319,7 +319,7 @@ Each water's table lists the fish that live there; a fish that is "also" found t
 | 93–96 | Serrame *(also)* | By day |
 | 97–00 | Tainhamu *(also)* | By day |
 
-### Ganyrami Bay
+### Ganyrami Bay (water)
 *Salt water · Hash band 5 (Rarest).* Off Freeish's south coast, between Cliffbay and Cocona Island.
 
 | d100 | Fish | Bites |
