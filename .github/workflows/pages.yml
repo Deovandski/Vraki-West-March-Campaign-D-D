@@ -17,8 +17,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
@@ -30,6 +28,9 @@ jobs:
   # named github-pages were found").
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read        # which address the site is at
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -138,6 +139,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:         # only this job can publish; it runs no code of the repo or its packages
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
