@@ -30,7 +30,12 @@ const WAIT = 5;
 /* Astro fills in import.meta.env when it builds. The same number of letters goes in, so that the coverage still points
    at the right places. */
 globalThis.VITE_DEV = false;
+let served = {};   // the files that only the deploy has, as the test wrote them: a page can import one too
 registerHooks({
+  resolve(specifier, context, next) {
+    const code = specifier.startsWith(BASE) && served[specifier.slice(BASE.length)];
+    return code ? { url: "data:text/javascript," + encodeURIComponent(code), format: "module", shortCircuit: true } : next(specifier, context);
+  },
   load(url, context, next) {
     const out = next(url, context);
     if (!/\/src\/scripts\//.test(url) || !out.source) return out;
@@ -73,6 +78,7 @@ export async function openPage(address, { entry = null, store, local = {}, serve
 /* The same for a page written in the test itself, which needs no build. */
 export async function openHtml(html, url = new URL(SITE), { entry = null, store, local = {}, serve = {} } = {}) {
   const page = { moved: [], toasts: [], asked: [], downloads: [], yes: true, fetched: [] };
+  served = serve;
   const window = parseHTML(html);
   const { document } = window;
   page.document = document;
@@ -81,6 +87,15 @@ export async function openHtml(html, url = new URL(SITE), { entry = null, store,
   for (const name of ["document", "Event", "CustomEvent", "HTMLElement", "Element", "Node", "MutationObserver", "customElements", "DocumentFragment", "DOMParser", "Image"]) {
     if (window[name]) set(name, window[name]);
   }
+  /* linkedom also tells an observer about attributes when it only asked for what comes and goes. */
+  const Observer = window.MutationObserver;
+  set("MutationObserver", class {
+    #on = new Observer((all) => { const mine = all.filter((r) => r.type !== "attributes" || this.attributes); if (mine.length) this.tell(mine, this); });
+    constructor(tell) { this.tell = tell; }
+    observe(what, options) { this.attributes = options.attributes || options.attributeFilter; this.#on.observe(what, options); }
+    disconnect() { this.#on.disconnect(); }
+    takeRecords() { return this.#on.takeRecords(); }
+  });
   listeners();
 
   const here = new URL(url);
