@@ -93,6 +93,10 @@ export const has = (path) => Object.prototype.hasOwnProperty.call(docs, path);
 // The license stays in English: it's the legal text.
 export const keptEnglish = (path) => path === "LICENSE.md";
 
+// A page's Markdown as the website uses it. The badges under README.md's title are for GitHub: they would load pictures
+// from another site, and their numbers aren't about the campaign.
+export const siteText = (md) => md.replace(/\r\n?/g, "\n").replace(/^(?:\[!\[[^\]]*\]\([^)\s]*\/badges\/[^)\s]*\.svg\)\]\([^)\s]*\)[ \n]*)+/m, "");
+
 // Folder links inside the Markdown point at these pages.
 export const folders = {
   "D&D Campaign": D + "README.md", "World Lore": L + "README.md", "Maps": "Maps/README.md",

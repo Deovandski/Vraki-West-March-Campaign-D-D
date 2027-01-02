@@ -27,6 +27,7 @@ scratch/
 # npm, and what Astro writes (package-lock.json is kept; the handout tooling's own is not)
 node_modules/
 /dist/
+/tests.xml
 /.astro/
 /Handouts/source/package-lock.json
 /Handouts/source/package.json

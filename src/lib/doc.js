@@ -7,7 +7,7 @@
 import { readFileSync } from "node:fs";
 import { marked } from "marked";
 import { parseHTML } from "linkedom";
-import { docs, folders, has, keptEnglish, docUrl, toolUrl, fileUrl } from "./pages.js";
+import { docs, folders, has, keptEnglish, docUrl, toolUrl, fileUrl, siteText } from "./pages.js";
 import { slug } from "./parse.js";
 import { mapFigure } from "./travel-map.js";
 import { words } from "./words.js";
@@ -18,7 +18,7 @@ const onGitHub = (path) => REPO + (/\.[^/]+$/.test(path) ? "/blob/main/" : "/tre
 const onSite = (path) => /^(Maps|Handouts)\/.*\.(pdf|jpe?g|png|webp|ttf)$|^sw\.js$/i.test(path);
 const HEADS = "h1,h2,h3,h4";
 
-const read = (path) => readFileSync(path, "utf8").replace(/\r\n?/g, "\n");
+const read = (path) => siteText(readFileSync(path, "utf8"));
 // Chinese and Japanese write no space before "*（…）*", and Markdown then doesn't take the stars for italics (or bold).
 const cjkStars = (md) => md.replace(/(?<=[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af])(\*{1,2})([（「『][^*\n]*[）」』])\1/g,
   (_all, stars, text) => (stars.length === 2 ? `<strong>${text}</strong>` : `<em>${text}</em>`))

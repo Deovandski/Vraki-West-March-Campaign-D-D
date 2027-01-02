@@ -50,6 +50,9 @@ Settings › **Stats for nerds** (the black DEBUG button) opens `/debug/`: a ter
 - **Add a line:** add `[label, key]` to a section in `SECTIONS` in `src/scripts/debug.js`, then `set(key, text)` where the value is known (`fromStats` for build facts, which may need a new field in `tools/stats.js`; `fromBrowser`, `fromNetwork` or `live` for the browser's). A value the browser doesn't share shows `n/a`; no line may stay `...`.
 - The terminal stays in English (`translate="no"`, machine output) and left to right; only the page title, description and "Back to the site" go through `__()`. It saves nothing and sends nothing (see PRIVACY.md); keep it that way.
 
+## The tests badge in README.md
+It counts the checks of `npm test` (`CHECKS` and `BUILT` in `tools/check-site.js`) and is drawn again after each merge by the `badges` job in `check.yml`, with [Repo-Badges](https://github.com/Deovandski/Repo-Badges). The picture is on the `badges` branch: never delete it. A new check is a line there. There is no coverage badge, because nothing tests the site's own scripts yet. The website leaves the badge out (`siteText()` in `src/lib/pages.js`), because its pages load nothing from another site.
+
 ## One source
 Anything the site shows in more than one place comes from one source; never paste it twice. The rules, lore, stat blocks, tables, quests and handout list live in the Markdown files, and every page and tool reads them from there (`site/docs.json` and the `site/i18n/` bundles are generated from them at each build). Pieces of UI used in several places are the reusable components above. The handout pictures are rendered from `Handouts/source/handouts.html`. If something truly has to exist twice, say why in the PR.
 

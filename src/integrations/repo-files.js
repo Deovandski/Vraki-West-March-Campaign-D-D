@@ -8,7 +8,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { docs, tools, pageUrl, docUrl, toolUrl, BASE, LANGS } from "../lib/pages.js";
+import { docs, tools, pageUrl, docUrl, toolUrl, siteText, BASE, LANGS } from "../lib/pages.js";
 
 const ROOT = process.cwd();
 const FOLDERS = ["World Lore", "D&D Campaign", "Maps", "Handouts", "data", "site"];
@@ -18,7 +18,7 @@ const FILES = ["sw.js", "google0c08003a2b869d98.html"];
 const SKIP = /(^|\/)(\.[^/]*|node_modules|package(-lock)?\.json)(\/|$)/;
 const isRepoFile = (p) => !SKIP.test(p) && (FOLDERS.includes(p.split("/")[0]) || FILES.includes(p) || /^[^/]+\.md$/.test(p));
 
-const docsJson = () => JSON.stringify(Object.fromEntries(Object.keys(docs).map((p) => [p, fs.readFileSync(path.join(ROOT, p), "utf8").replace(/\r\n?/g, "\n")])));
+const docsJson = () => JSON.stringify(Object.fromEntries(Object.keys(docs).map((p) => [p, siteText(fs.readFileSync(path.join(ROOT, p), "utf8"))])));
 
 function offlineJson(out) {
   const assets = fs.readdirSync(path.join(out, "_astro")).sort().map((f) => BASE + "_astro/" + f);
