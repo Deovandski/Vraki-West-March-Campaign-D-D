@@ -9,7 +9,7 @@
    `npm run build` runs it last. The site's address is in site.config.json. */
 import fs from "node:fs";
 import path from "node:path";
-import { groups, folders, docs, tools, pageUrl, docUrl, toolUrl, LANGS, SITE as HERE, BASE } from "../src/lib/pages.js";
+import { groups, folders, docs, tools, pageUrl, docUrl, toolUrl, LANGS, SITE as HERE, siteText, BASE } from "../src/lib/pages.js";
 import { ready } from "../src/lib/words.js";
 
 // DM pages ("Running the game", "Stat blocks") are public files, but the site hides them in Player
@@ -26,7 +26,7 @@ const REPO = "https://github.com/Deovandski/Vraki-West-March-Campaign-D-D";
 const enc = (p) => p.split("/").map((s) => encodeURIComponent(s).replace(/\(/g, "%28").replace(/\)/g, "%29")).join("/");
 const url = (p) => SITE + "/" + enc(p);
 
-const read = (p) => fs.readFileSync(path.join(root, p), "utf8").replace(/\r\n?/g, "\n");
+const read = (p) => siteText(fs.readFileSync(path.join(root, p), "utf8"));
 const exists = (p) => fs.existsSync(path.join(root, p));
 
 // Each page once. A page in "Start here" that also has a home in another group is listed there instead.

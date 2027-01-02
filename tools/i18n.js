@@ -43,7 +43,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import * as I from "../src/lib/i18n.js";
-import { groups, docs, tools, keptEnglish, LANGS } from "../src/lib/pages.js";
+import { groups, docs, tools, keptEnglish, siteText, LANGS } from "../src/lib/pages.js";
 
 const FILE = fileURLToPath(import.meta.url);
 const ROOT = path.resolve(path.dirname(FILE), "..");
@@ -51,7 +51,7 @@ const STORE = path.join(ROOT, "i18n");
 const COVERAGE = 0.9; // a language is picked automatically from the browser only once this much is done
 const HANDOUTS = "Handouts/source/handouts.html";
 
-const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8").replace(/\r\n?/g, "\n");
+const read = (p) => siteText(fs.readFileSync(path.join(ROOT, p), "utf8"));
 const readJson = (p, d) => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch (e) { return d; } };
 const writeJson = (p, o) => { fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, JSON.stringify(o, null, 1) + "\n"); };
 const words = (s) => {
