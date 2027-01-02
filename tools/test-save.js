@@ -144,6 +144,14 @@ test("A place in the save is found by its path, and made when it's missing", () 
   assert.equal(store.getPath("a.x.c", to), undefined);
 });
 
+test("A path never leads out of the save", () => {
+  const to = {};
+  for (const path of ["__proto__.odd", "constructor.prototype.odd", "a.__proto__.odd", "a.__proto__"]) store.setPath(path, { odd: 1 }, to);
+  assert.equal({}.odd, undefined);
+  assert.equal(Object.getPrototypeOf(to.a), Object.prototype);
+  assert.deepEqual(to, { a: {} });
+});
+
 test("Another site's file that is missing can be asked for again", async () => {
   await assert.rejects(VW.loadOnce("Nothing", "/data/nothing.js", "/data/nothing.css"));
   assert.equal(document.querySelector('link[href="/data/nothing.css"]'), null);

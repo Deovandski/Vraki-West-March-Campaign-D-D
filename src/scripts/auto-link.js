@@ -25,9 +25,19 @@
   "use strict";
   const SKIP = "a, button, code, pre, kbd, samp, script, style, textarea, input, select, option, svg, [contenteditable], [data-no-auto-link]";
 
+  // Where the links go: a web address, whole or on this site, and never a script ("javascript:…").
+  function hrefOf(el) {
+    const href = el.getAttribute("data-auto-link-href");
+    if (!href) return "";
+    try {
+      const url = new URL(href, location.href);
+      return url.protocol === "https:" || url.protocol === "http:" ? url.href : "";
+    } catch (e) { return ""; }
+  }
+
   function linkText(el) {
     const text = el.getAttribute("data-auto-link");
-    const href = el.getAttribute("data-auto-link-href");
+    const href = hrefOf(el);
     if (!text || !href) return;
     const skip = SKIP + (el.getAttribute("data-auto-link-skip") ? ", " + el.getAttribute("data-auto-link-skip") : "");
     const title = el.getAttribute("data-auto-link-title");
@@ -57,7 +67,7 @@
 
   function relink(el) {
     // Links this component made earlier keep up with a changed href (a language switch, say).
-    const href = el.getAttribute("data-auto-link-href");
+    const href = hrefOf(el);
     el.querySelectorAll("a.auto-link").forEach((a) => { if (href) a.href = href; });
     linkText(el);
   }

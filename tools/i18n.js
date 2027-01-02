@@ -69,7 +69,8 @@ const PHASE1 = (p) => p === "ui" || /^World Lore\//.test(p) || p === "D&D Campai
 function uiStrings() {
   const out = new Set();
   const lit = /("(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*')/;
-  const str = (s) => (s[0] === "'" ? JSON.parse('"' + s.slice(1, -1).replace(/\\'/g, "'").replace(/"/g, '\\"') + '"') : JSON.parse(s));
+  // '…' as "…": a \' needs no backslash any more, a " needs one, and every other \… stays as it is.
+  const str = (s) => (s[0] === "'" ? JSON.parse('"' + s.slice(1, -1).replace(/\\.|"/g, (c) => (c === '"' ? '\\"' : c === "\\'" ? "'" : c)) + '"') : JSON.parse(s));
   const files = fs.readdirSync(path.join(ROOT, "src"), { recursive: true }).map((f) => "src/" + f.split(path.sep).join("/")).filter((f) => /\.(js|ts|astro)$/.test(f)).sort();
   for (const f of files) {
     const src = read(f).replace(/^\s*\/\*[\s\S]*?\*\//, ""); // without the comment at the top, whose examples aren't text

@@ -87,7 +87,7 @@ if (process.argv[2]) {
       if (e.isDirectory()) { if (!["Handouts", "data", "_astro"].includes(e.name)) walk(p); } else if (e.name.endsWith(".html") && !e.name.startsWith("google")) html.push(p);
     }
   })(OUT);
-  const text = (s) => s.replace(/&#38;|&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;|&#34;/g, '"');
+  const text = (s) => s.replace(/&#39;/g, "'").replace(/&quot;|&#34;/g, '"').replace(/&#38;|&amp;/g, "&");
   const ids = new Map();   // a page's file -> the ids in it
   const idsOf = (f) => {
     if (!ids.has(f)) ids.set(f, new Set([...fs.readFileSync(f, "utf8").matchAll(/\sid="([^"]+)"/g)].map((m) => text(m[1]))));
@@ -99,7 +99,7 @@ if (process.argv[2]) {
     // Astro writes the inside of a <style is:inline> as it is, braces and quotes too, and the browser then drops the rule.
     if (/<style\b[^>]*>[^<]*\{'[{}]'\}/.test(fs.readFileSync(f, "utf8"))) say(`has a style written as {'{'}: write plain braces inside <style is:inline>.`, "styles");
     const seen = new Set();
-    for (const m of fs.readFileSync(f, "utf8").replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, (s) => s.slice(0, s.indexOf(">") + 1)).matchAll(/\s(?:href|src|data-src|data-hires|data-full)="([^"]*)"/g)) {
+    for (const m of fs.readFileSync(f, "utf8").replace(/<script\b[^>]*>[\s\S]*?<\/script\b[^>]*>/gi, (s) => s.slice(0, s.indexOf(">") + 1)).matchAll(/\s(?:href|src|data-src|data-hires|data-full)="([^"]*)"/g)) {
       const to = text(m[1]);
       if (seen.has(to)) continue;
       seen.add(to);

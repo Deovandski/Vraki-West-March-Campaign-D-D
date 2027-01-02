@@ -223,11 +223,13 @@ import "./i18n.js";
   function setPath(path, value, obj) {
     const keys = path.split(".");
     let o = obj || state;
-    for (let i = 0; i < keys.length - 1; i++) {
-      if (o[keys[i]] == null) o[keys[i]] = {};
-      o = o[keys[i]];
+    for (let i = 0; i < keys.length; i++) {
+      const key = keys[i];
+      if (key === "__proto__" || key === "constructor" || key === "prototype") return;   // as clean() does
+      if (i === keys.length - 1) { o[key] = value; return; }
+      if (o[key] == null) o[key] = {};
+      o = o[key];
     }
-    o[keys[keys.length - 1]] = value;
   }
 
   VW.store = {
