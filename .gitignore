@@ -28,6 +28,7 @@ scratch/
 node_modules/
 /dist/
 /tests.xml
+/coverage.lcov
 /.astro/
 /Handouts/source/package-lock.json
 /Handouts/source/package.json

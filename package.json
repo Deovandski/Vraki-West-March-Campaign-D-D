@@ -10,8 +10,8 @@
   "scripts": {
     "dev": "node tools/glossary.js --if-missing && astro dev",
     "check": "astro sync && tsc --noEmit --runExternalCode",
-    "test": "node --test-reporter=spec tools/check-site.js dist",
-    "test:report": "node --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=tests.xml tools/check-site.js dist",
+    "test": "node --test --test-force-exit --test-reporter=spec \"tools/test-*.js\"",
+    "test:report": "node --test --test-force-exit --experimental-test-coverage --test-coverage-include=\"**/src/**/*.js\" --test-coverage-include=\"**/tools/**/*.js\" --test-coverage-include=\"**/tools/**/*.ts\" --test-coverage-exclude=\"**/node_modules/**\" --test-coverage-exclude=\"**/tools/test-*\" --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=tests.xml --test-reporter=lcov --test-reporter-destination=coverage.lcov \"tools/test-*.js\"",
     "build": "node tools/glossary.js --if-missing && node tools/i18n.js build && astro build && node tools/llms.js",
     "preview": "astro preview",
     "perf": "node tools/perf-budget.ts",

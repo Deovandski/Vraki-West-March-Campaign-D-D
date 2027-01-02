@@ -1,8 +1,7 @@
 name: Check
 
 # Runs on every pull request, so a broken script, page or link is caught before it's deployed, and after each merge, which
-# draws the badge in README.md again. The translations are
-# only counted (translations.yml) and never block anything.
+# draws the badges in README.md again. The translations are only counted (translations.yml) and never block anything.
 on:
   push:
     branches: [main]
@@ -31,25 +30,27 @@ jobs:
       - name: Everything the deploy builds
         run: npm run build
 
-      - name: Scripts, pages and links
+      - name: The site's code, its pages and its links
         run: npm run test:report
 
-      - name: Keep the results for the badge
+      - name: Keep the results for the badges
         if: ${{ !cancelled() && github.event_name == 'push' }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: test-results
-          path: tests.xml
+          path: |
+            tests.xml
+            coverage.lcov
           retention-days: 5
 
       - name: What a page costs to open
         # It only warns (perf-budget.json).
         run: node tools/perf-budget.ts --markdown >> "$GITHUB_STEP_SUMMARY" || echo "::warning title=Performance::A page is over its budget; see the summary."
 
-  # The tests badge at the top of README.md, drawn again after each merge. The only job here that may write, and only to the
-  # "badges" branch. Deovandski's own repositories share Deovandski/Repo-Badges and take its main, so it isn't pinned.
+  # The badges at the top of README.md, drawn again after each merge: how many tests passed, and how much of the code they
+  # ran. The only job here that may write, and only to the "badges" branch. Deovandski's own repositories share Deovandski/Repo-Badges and take its main, so it isn't pinned.
   badges:
-    name: Badge for the README
+    name: Badges for the README
     needs: site
     if: ${{ !cancelled() && github.event_name == 'push' }}
     runs-on: ubuntu-latest
@@ -66,3 +67,13 @@ jobs:
       - uses: Deovandski/Repo-Badges@main
         with:
           tests: tests.xml
+          coverage: coverage.lcov
+          # Every script of the site and of its build. One that no test touches counts as 0%.
+          source: |
+            src/**/*.js
+            tools/*.js
+            tools/*.ts
+            !tools/test-*.js
+            !tools/check-site.js
+            !tools/fake-page.js
+            !tools/run-tool.js

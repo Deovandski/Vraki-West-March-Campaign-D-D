@@ -83,7 +83,7 @@ npm run preview
 
 The maps, the city views, the Time Keeper and the Castle Mood are copied on each deploy and aren't in the repo. Without them the site works and leaves them out; `node tools/shared-map.js` and `node tools/city-views.js` fetch the first two.
 
-Before a pull request, `npm run check` (types), `npm test` (every page, link and file of the built site) and `npm run perf` (what each page costs to open). The **Check** workflow runs them too.
+Before a pull request, `npm run check` (types), `npm test` (the site's code, and every page, link and file of the built site) and `npm run perf` (what each page costs to open). The **Check** workflow runs them too.
 
 ## Editing
 | You want to… | Do this |
@@ -108,6 +108,7 @@ Before a pull request, `npm run check` (types), `npm test` (every page, link and
 - `tools/llms.js` — writes `llms.txt`, `llms-full.txt` and `sitemap.xml` for AI tools and search engines
 - `tools/stats.js` — writes `stats.json`, the build facts that **Stats for nerds** (Settings › DEBUG) shows
 - `tools/check-site.js` — run by the **Check** workflow on every pull request: every script's syntax and names, every page in `src/lib/pages.js`, the links inside the Markdown, and every link, heading, script and picture of the built site. It fails when one is broken
+- `tools/test-*.js` — the tests of the site's code and of these tools, run together with `check-site.js` by `npm test`. `tools/fake-page.js` opens a built page for them without a browser, and `tools/run-tool.js` runs a tool without touching the repo
 - `tools/perf-budget.ts` and `perf-budget.json` — what each page may cost a visitor before they touch anything
 - `tools/world-map.js` — `sync` copies the circle counts of the lore site's `world-map.json` (the road circles' source of truth) into the route table in `Maps/README.md`; `check` only says where they disagree. It matches a road by its two ends and, where two roads join the same places, by the place one passes (`via`). The Pages workflow's first step fetches that file into `data/`, then runs `sync`, so the whole site is built with the lore file's counts. It warns and never fails. `data/` isn't committed. For the local site:
 - `tools/glossary.js` — copies the glossaries and the translation rules that every project shares from Vraki Atlas into `i18n/.cache/atlas/`, which isn't committed. A build does it when they aren't there yet, and the Pages workflow on every deploy. Without them the build stops.
