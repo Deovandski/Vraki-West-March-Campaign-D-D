@@ -143,7 +143,7 @@ sections.forEach((g) => {
 /* ---------------- sitemap.xml ---------------- */
 // Every page says which languages it's in (hreflang), as its <head> does (src/components/Head.astro): the ones that are at
 // least 90% translated.
-const xml = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const xml = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const ORIGIN = new URL(SITE).origin;
 const languages = ready.filter((l) => l.code === "en" || LANGS.includes(l.code));
 const shown = [

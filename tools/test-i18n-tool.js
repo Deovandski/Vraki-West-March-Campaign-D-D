@@ -96,7 +96,7 @@ test("How much is done: the same in status and in CI's report", () => {
   const status = i18n(disk, "status", "--lang", "ja").out, report = i18n(disk, "report").out;
   const [, done, all] = status.match(/^ja: [\d.]+% \((\d+)\/(\d+) words\)/);
   assert.equal(+done, 5);
-  assert.match(status, new RegExp(`${FILE.replace(/[()&.]/g, "\\$&")}: 0/`));
+  assert.match(status, new RegExp(`${FILE.replace(/[\\^$.*+?()[\]{}|]/g, "\\$&")}: 0/`));
   assert.ok(report.includes(`| ja | 0% |`) && report.includes(`| ${all - done} |`));
 });
 
