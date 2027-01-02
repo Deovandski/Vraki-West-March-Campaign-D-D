@@ -1,6 +1,6 @@
 # Vraki West March Campaign D&D
 
-[![Tests](https://raw.githubusercontent.com/Deovandski/Vraki-West-March-Campaign-D-D/badges/tests.svg)](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/actions/workflows/check.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/Vraki-West-March-Campaign-D-D/badges/coverage.svg)](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/actions/workflows/check.yml)
+[![Group](https://raw.githubusercontent.com/Deovandski/Vraki-West-March-Campaign-D-D/badges/group.svg)](https://github.com/Deovandski/Repo-Badges#who-uses-it) [![Tests](https://raw.githubusercontent.com/Deovandski/Vraki-West-March-Campaign-D-D/badges/tests.svg)](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/actions/workflows/check.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/Vraki-West-March-Campaign-D-D/badges/coverage.svg)](https://github.com/Deovandski/Vraki-West-March-Campaign-D-D/actions/workflows/check.yml)
 
 [![The Vraki West March travel map: the world map with coloured circles along the roads and sea lanes between places](Maps/web/west-march-map-2400.jpg)](Maps)
 

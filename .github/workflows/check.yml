@@ -66,6 +66,7 @@ jobs:
           name: test-results
       - uses: Deovandski/Repo-Badges@main
         with:
+          group: HusbandOutWorld Project
           tests: tests.xml
           coverage: coverage.lcov
           # Every script of the site and of its build. One that no test touches counts as 0%.
